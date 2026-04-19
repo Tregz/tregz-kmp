@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Account – Tregz</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #222;
+            background: #fff;
+            margin: 0;
+            padding: 2rem 1rem;
+            line-height: 1.6;
+        }
+        main {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        h1 { font-size: 1.75rem; margin-bottom: 0.25rem; }
+        p, li { font-size: 0.95rem; color: #444; }
+        ul { padding-left: 1.4rem; }
+        a { color: #333; }
+
+        form { margin-top: 2rem; }
+        label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 0.35rem;
+            color: #222;
+        }
+        input[type="email"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 0.65rem 0.75rem;
+            font-size: 0.95rem;
+            font-family: inherit;
+            color: #222;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            outline: none;
+            transition: border-color 0.15s;
+            margin-bottom: 1.25rem;
+        }
+        input[type="email"]:focus,
+        textarea:focus,
+        select:focus { border-color: #555; }
+        textarea { resize: vertical; min-height: 100px; }
+        .note {
+            font-size: 0.82rem;
+            color: #888;
+            margin-top: -1rem;
+            margin-bottom: 1.25rem;
+        }
+        button[type="submit"] {
+            display: inline-block;
+            padding: 0.65rem 1.5rem;
+            font-size: 0.95rem;
+            font-family: inherit;
+            font-weight: 600;
+            color: #fff;
+            background: #c0392b;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.15s;
+        }
+        button[type="submit"]:hover { background: #a93226; }
+        button[type="submit"]:disabled { background: #aaa; cursor: default; }
+
+        #confirmation {
+            display: none;
+            margin-top: 2rem;
+            padding: 1rem 1.25rem;
+            border: 1px solid #c3e6cb;
+            border-radius: 6px;
+            background: #f0fff4;
+            color: #2d6a4f;
+            font-size: 0.95rem;
+        }
+        #error-msg {
+            display: none;
+            margin-top: 1rem;
+            color: #c0392b;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+<main>
+    <h1>Delete Account &amp; Data</h1>
+
+    <p>
+        You can use this form to request the deletion of your Tregz account and all associated
+        personal data. Once submitted, we will process your request within <strong>30 days</strong>
+        and send a confirmation to your email address.
+    </p>
+    <p>Please note:</p>
+    <ul>
+        <li>Deletion is permanent and cannot be undone.</li>
+        <li>Any active subscriptions should be cancelled before requesting deletion.</li>
+        <li>We may retain certain data where required by law or for legitimate business purposes
+            (e.g., fraud prevention, legal obligations).</li>
+    </ul>
+
+    <form id="deletion-form" novalidate>
+        <label for="email">Email address associated with your account</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+
+        <label for="reason">Reason for deletion (optional)</label>
+        <select id="reason" name="reason">
+            <option value="">Select a reason…</option>
+            <option value="no_longer_needed">I no longer need the app</option>
+            <option value="privacy_concerns">Privacy concerns</option>
+            <option value="switching_service">Switching to another service</option>
+            <option value="too_many_emails">Too many emails / notifications</option>
+            <option value="other">Other</option>
+        </select>
+
+        <label for="details">Additional details (optional)</label>
+        <textarea id="details" name="details" placeholder="Anything else you'd like us to know…"></textarea>
+        <p class="note">Do not include passwords or payment information here.</p>
+
+        <button type="submit">Submit deletion request</button>
+        <p id="error-msg">Please enter a valid email address.</p>
+    </form>
+
+    <div id="confirmation" role="alert">
+        Your deletion request has been received. We will email <strong id="confirmed-email"></strong>
+        once the process is complete (within 30 days).
+    </div>
+
+    <p style="margin-top:2.5rem; font-size:0.85rem; color:#888;">
+        Questions? Contact us at <a href="mailto:privacy@tregz.com">privacy@tregz.com</a>.
+    </p>
+</main>
+
+<script>
+    document.getElementById('deletion-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        var emailInput = document.getElementById('email');
+        var errorMsg = document.getElementById('error-msg');
+
+        if (!emailInput.validity.valid || emailInput.value.trim() === '') {
+            errorMsg.style.display = 'block';
+            emailInput.focus();
+            return;
+        }
+
+        errorMsg.style.display = 'none';
+
+        var form = document.getElementById('deletion-form');
+        var confirmation = document.getElementById('confirmation');
+        var confirmedEmail = document.getElementById('confirmed-email');
+        var submitBtn = form.querySelector('button[type="submit"]');
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending…';
+
+        var subject = encodeURIComponent('Account Deletion Request');
+        var reason = document.getElementById('reason').value;
+        var details = document.getElementById('details').value.trim();
+        var body = encodeURIComponent(
+            'Account deletion request\n\n' +
+            'Email: ' + emailInput.value.trim() + '\n' +
+            'Reason: ' + (reason || 'Not specified') + '\n' +
+            (details ? 'Details: ' + details : '')
+        );
+
+        window.location.href = 'mailto:privacy@tregz.com?subject=' + subject + '&body=' + body;
+
+        confirmedEmail.textContent = emailInput.value.trim();
+        form.style.display = 'none';
+        confirmation.style.display = 'block';
+    });
+</script>
+</body>
+</html>

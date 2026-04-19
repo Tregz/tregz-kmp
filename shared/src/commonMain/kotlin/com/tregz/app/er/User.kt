@@ -1,0 +1,23 @@
+package com.tregz.app.er
+
+import com.tregz.reusable.er.User
+import dev.gitlive.firebase.firestore.CollectionReference
+import dev.gitlive.firebase.firestore.DocumentSnapshot
+
+suspend fun User.retrieve(
+    collection: CollectionReference,
+    document: DocumentSnapshot
+) : User {
+    var data = document.data<User>()
+    data.id = document.id
+    if (uid != data.uid) {
+        // TODO console.log(file, ::retrieve.name, "Should update uid: $uid")
+        collection.document(document.id).updateFields { "uid" to uid }
+        data.uid = uid
+    }
+    if (name != data.name) {
+        collection.document(document.id).updateFields { "name" to name }
+        data = data.copy(name = name)
+    }
+    return data
+}

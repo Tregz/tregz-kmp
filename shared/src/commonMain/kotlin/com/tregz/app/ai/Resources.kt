@@ -1,0 +1,79 @@
+package com.tregz.app.ai
+
+import com.tregz.compose.di.Translator
+import com.tregz.app.io.Cloud
+import com.tregz.reusable.er.Localized
+import com.tregz.reusable.di.console
+import com.tregz.reusable.er.Strings
+import com.tregz.reusable.er.Trivia
+import com.tregz.reusable.di.language
+import dev.shreyaspatil.ai.client.generativeai.type.ServerException
+import dev.shreyaspatil.ai.client.generativeai.type.content
+import io.ktor.client.network.sockets.SocketTimeoutException
+import kotlinx.serialization.json.Json
+
+class Resources : Translator {
+    private val file = this::class.simpleName
+
+    private val json by lazy { Json { ignoreUnknownKeys = true } }
+
+    override suspend fun initialize() : Strings? {
+        return try {
+            Gemini.flash?.generateContent(content {
+                text("Translate the values of this map of strings ${Strings.en}" +
+                        " using language code: ${language.code}." +
+                        " Format the response in json, starting it with '{', as an object," +
+                        " where map keys are the serial name of the values translated.")
+            })?.text?.let {
+                json.decodeFromString<Strings>(it)
+            }
+        } catch (ex: ServerException) {
+            console.log(file, ::initialize.name, ex.message)
+            null
+        } catch (ex: SocketTimeoutException) {
+            console.log(file, ::initialize.name, ex.message)
+            null
+        } catch (ex: Exception) {
+            console.log(file, ::initialize.name, ex.message)
+            null
+        }
+    }
+
+    override suspend fun localize(trivia: Trivia) {
+        trivia.id?.let { id ->
+            Translator.isTranslating = true
+            localized(id,trivia.questions.map {
+                Localized(it.inquiry, it.options)
+            })?.let {
+                trivia.translated = true
+                trivia.questions = trivia.questions.zip(it) { question, translation ->
+                    question.copy(inquiry = translation.inquiry, options = translation.options)
+                }
+            }
+            Translator.isTranslating = false
+        }
+    }
+
+    private suspend fun localized(id: String, questions: List<Localized>) : List<Localized>? {
+        try {
+            val encoded = Json.encodeToString(questions)
+            Gemini.flash?.generateContent(content {
+                text("Translate the values of this list of questions $encoded" +
+                        " using language code: ${language.code}." +
+                        " Format the response in json, starting it on the start of the array '['"
+                )
+            })?.text?.let {
+                val data = Json.decodeFromString<List<Localized>>(it)
+                Cloud.upload(id, data)
+                return data
+            }
+        } catch (ex: ServerException) {
+            console.log(file, ::localized.name, ex.message)
+        } catch (ex: SocketTimeoutException) {
+            console.log(file, ::localized.name, ex.message)
+        } catch (ex: Exception) {
+            console.log(file, ::localized.name, ex.message)
+        }
+        return null
+    }
+}
