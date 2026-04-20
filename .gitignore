@@ -19,5 +19,5 @@ captures
 node_modules/
 
 .firebase/*
-ios/Tregz/GoogleService-Info.plist
+ios/App/GoogleService-Info.plist
 android/src/google-services.json

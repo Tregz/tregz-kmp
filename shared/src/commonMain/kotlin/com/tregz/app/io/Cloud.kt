@@ -85,7 +85,7 @@ object Cloud : Backend {
                     onAuthStateChanged(retrieve(it))
             }
         } catch (ex: Throwable) {
-            // console.log(file, ::login.name, ex.message)
+            console.log(file, ::login.name, ex.message)
         }
     }
 

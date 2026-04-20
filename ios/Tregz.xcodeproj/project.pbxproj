@@ -7,11 +7,12 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		02AFA9872F9562A5000BEA84 /* TregzLight.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 02AFA97F2F9562A5000BEA84 /* TregzLight.framework */; };
-		02AFA9882F9562A5000BEA84 /* TregzLight.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 02AFA97F2F9562A5000BEA84 /* TregzLight.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		02AFA9872F9562A5000BEA84 /* AppLight.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 02AFA97F2F9562A5000BEA84 /* AppLight.framework */; };
+		02AFA9882F9562A5000BEA84 /* AppLight.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 02AFA97F2F9562A5000BEA84 /* AppLight.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		02AFA9972F957608000BEA84 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 02AFA9962F957608000BEA84 /* FirebaseAnalytics */; };
 		02AFA9992F957608000BEA84 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 02AFA9982F957608000BEA84 /* FirebaseAuth */; };
 		02AFA99B2F957608000BEA84 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 02AFA99A2F957608000BEA84 /* FirebaseFirestore */; };
+		02AFAA6C2F964BFD000BEA84 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = 02AFAA6B2F964BFD000BEA84 /* FirebaseCrashlytics */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -45,7 +46,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 10;
 			files = (
-				02AFA9882F9562A5000BEA84 /* TregzLight.framework in Embed Frameworks */,
+				02AFA9882F9562A5000BEA84 /* AppLight.framework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -53,44 +54,44 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		02AFA6012F951077000BEA84 /* Tregz.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Tregz.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		02AFA60E2F951078000BEA84 /* TregzTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TregzTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		02AFA6182F951078000BEA84 /* TregzUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TregzUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		02AFA97F2F9562A5000BEA84 /* TregzLight.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = TregzLight.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		02AFA6012F951077000BEA84 /* App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = App.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		02AFA60E2F951078000BEA84 /* AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		02AFA6182F951078000BEA84 /* AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		02AFA97F2F9562A5000BEA84 /* AppLight.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AppLight.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		02AFA9542F951301000BEA84 /* Exceptions for "Tregz" folder in "Tregz" target */ = {
+		02AFA9542F951301000BEA84 /* Exceptions for "App" folder in "App" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 02AFA6002F951077000BEA84 /* Tregz */;
+			target = 02AFA6002F951077000BEA84 /* App */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		02AFA6032F951077000BEA84 /* Tregz */ = {
+		02AFA6032F951077000BEA84 /* App */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				02AFA9542F951301000BEA84 /* Exceptions for "Tregz" folder in "Tregz" target */,
+				02AFA9542F951301000BEA84 /* Exceptions for "App" folder in "App" target */,
 			);
-			path = Tregz;
+			path = App;
 			sourceTree = "<group>";
 		};
-		02AFA6112F951078000BEA84 /* TregzTests */ = {
+		02AFA6112F951078000BEA84 /* AppTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = TregzTests;
+			path = AppTests;
 			sourceTree = "<group>";
 		};
-		02AFA61B2F951078000BEA84 /* TregzUITests */ = {
+		02AFA61B2F951078000BEA84 /* AppUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = TregzUITests;
+			path = AppUITests;
 			sourceTree = "<group>";
 		};
-		02AFA9802F9562A5000BEA84 /* TregzLight */ = {
+		02AFA9802F9562A5000BEA84 /* AppLight */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = TregzLight;
+			path = AppLight;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -102,8 +103,9 @@
 			files = (
 				02AFA9972F957608000BEA84 /* FirebaseAnalytics in Frameworks */,
 				02AFA99B2F957608000BEA84 /* FirebaseFirestore in Frameworks */,
+				02AFAA6C2F964BFD000BEA84 /* FirebaseCrashlytics in Frameworks */,
 				02AFA9992F957608000BEA84 /* FirebaseAuth in Frameworks */,
-				02AFA9872F9562A5000BEA84 /* TregzLight.framework in Frameworks */,
+				02AFA9872F9562A5000BEA84 /* AppLight.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -134,10 +136,10 @@
 		02AFA5F82F951077000BEA84 = {
 			isa = PBXGroup;
 			children = (
-				02AFA6032F951077000BEA84 /* Tregz */,
-				02AFA9802F9562A5000BEA84 /* TregzLight */,
-				02AFA6112F951078000BEA84 /* TregzTests */,
-				02AFA61B2F951078000BEA84 /* TregzUITests */,
+				02AFA6032F951077000BEA84 /* App */,
+				02AFA9802F9562A5000BEA84 /* AppLight */,
+				02AFA6112F951078000BEA84 /* AppTests */,
+				02AFA61B2F951078000BEA84 /* AppUITests */,
 				02AFA99C2F95764B000BEA84 /* Frameworks */,
 				02AFA6022F951077000BEA84 /* Products */,
 			);
@@ -146,10 +148,10 @@
 		02AFA6022F951077000BEA84 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				02AFA6012F951077000BEA84 /* Tregz.app */,
-				02AFA60E2F951078000BEA84 /* TregzTests.xctest */,
-				02AFA6182F951078000BEA84 /* TregzUITests.xctest */,
-				02AFA97F2F9562A5000BEA84 /* TregzLight.framework */,
+				02AFA6012F951077000BEA84 /* App.app */,
+				02AFA60E2F951078000BEA84 /* AppTests.xctest */,
+				02AFA6182F951078000BEA84 /* AppUITests.xctest */,
+				02AFA97F2F9562A5000BEA84 /* AppLight.framework */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -174,9 +176,9 @@
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
-		02AFA6002F951077000BEA84 /* Tregz */ = {
+		02AFA6002F951077000BEA84 /* App */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 02AFA6222F951078000BEA84 /* Build configuration list for PBXNativeTarget "Tregz" */;
+			buildConfigurationList = 02AFA6222F951078000BEA84 /* Build configuration list for PBXNativeTarget "App" */;
 			buildPhases = (
 				02AFA6372F951099000BEA84 /* ShellScript */,
 				02AFA5FD2F951077000BEA84 /* Sources */,
@@ -190,21 +192,22 @@
 				02AFA9862F9562A5000BEA84 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				02AFA6032F951077000BEA84 /* Tregz */,
+				02AFA6032F951077000BEA84 /* App */,
 			);
-			name = Tregz;
+			name = App;
 			packageProductDependencies = (
 				02AFA9962F957608000BEA84 /* FirebaseAnalytics */,
 				02AFA9982F957608000BEA84 /* FirebaseAuth */,
 				02AFA99A2F957608000BEA84 /* FirebaseFirestore */,
+				02AFAA6B2F964BFD000BEA84 /* FirebaseCrashlytics */,
 			);
 			productName = Tregz;
-			productReference = 02AFA6012F951077000BEA84 /* Tregz.app */;
+			productReference = 02AFA6012F951077000BEA84 /* App.app */;
 			productType = "com.apple.product-type.application";
 		};
-		02AFA60D2F951078000BEA84 /* TregzTests */ = {
+		02AFA60D2F951078000BEA84 /* AppTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 02AFA6252F951078000BEA84 /* Build configuration list for PBXNativeTarget "TregzTests" */;
+			buildConfigurationList = 02AFA6252F951078000BEA84 /* Build configuration list for PBXNativeTarget "AppTests" */;
 			buildPhases = (
 				02AFA60A2F951078000BEA84 /* Sources */,
 				02AFA60B2F951078000BEA84 /* Frameworks */,
@@ -216,18 +219,18 @@
 				02AFA6102F951078000BEA84 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				02AFA6112F951078000BEA84 /* TregzTests */,
+				02AFA6112F951078000BEA84 /* AppTests */,
 			);
-			name = TregzTests;
+			name = AppTests;
 			packageProductDependencies = (
 			);
 			productName = TregzTests;
-			productReference = 02AFA60E2F951078000BEA84 /* TregzTests.xctest */;
+			productReference = 02AFA60E2F951078000BEA84 /* AppTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		02AFA6172F951078000BEA84 /* TregzUITests */ = {
+		02AFA6172F951078000BEA84 /* AppUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 02AFA6282F951078000BEA84 /* Build configuration list for PBXNativeTarget "TregzUITests" */;
+			buildConfigurationList = 02AFA6282F951078000BEA84 /* Build configuration list for PBXNativeTarget "AppUITests" */;
 			buildPhases = (
 				02AFA6142F951078000BEA84 /* Sources */,
 				02AFA6152F951078000BEA84 /* Frameworks */,
@@ -239,18 +242,18 @@
 				02AFA61A2F951078000BEA84 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				02AFA61B2F951078000BEA84 /* TregzUITests */,
+				02AFA61B2F951078000BEA84 /* AppUITests */,
 			);
-			name = TregzUITests;
+			name = AppUITests;
 			packageProductDependencies = (
 			);
 			productName = TregzUITests;
-			productReference = 02AFA6182F951078000BEA84 /* TregzUITests.xctest */;
+			productReference = 02AFA6182F951078000BEA84 /* AppUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
-		02AFA97E2F9562A5000BEA84 /* TregzLight */ = {
+		02AFA97E2F9562A5000BEA84 /* AppLight */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 02AFA9892F9562A5000BEA84 /* Build configuration list for PBXNativeTarget "TregzLight" */;
+			buildConfigurationList = 02AFA9892F9562A5000BEA84 /* Build configuration list for PBXNativeTarget "AppLight" */;
 			buildPhases = (
 				02AFA98C2F9562E6000BEA84 /* ShellScript */,
 				02AFA97A2F9562A5000BEA84 /* Headers */,
@@ -263,13 +266,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				02AFA9802F9562A5000BEA84 /* TregzLight */,
+				02AFA9802F9562A5000BEA84 /* AppLight */,
 			);
-			name = TregzLight;
+			name = AppLight;
 			packageProductDependencies = (
 			);
 			productName = TregzLightweight;
-			productReference = 02AFA97F2F9562A5000BEA84 /* TregzLight.framework */;
+			productReference = 02AFA97F2F9562A5000BEA84 /* AppLight.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
@@ -315,10 +318,10 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				02AFA6002F951077000BEA84 /* Tregz */,
-				02AFA97E2F9562A5000BEA84 /* TregzLight */,
-				02AFA60D2F951078000BEA84 /* TregzTests */,
-				02AFA6172F951078000BEA84 /* TregzUITests */,
+				02AFA6002F951077000BEA84 /* App */,
+				02AFA97E2F9562A5000BEA84 /* AppLight */,
+				02AFA60D2F951078000BEA84 /* AppTests */,
+				02AFA6172F951078000BEA84 /* AppUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -425,17 +428,17 @@
 /* Begin PBXTargetDependency section */
 		02AFA6102F951078000BEA84 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 02AFA6002F951077000BEA84 /* Tregz */;
+			target = 02AFA6002F951077000BEA84 /* App */;
 			targetProxy = 02AFA60F2F951078000BEA84 /* PBXContainerItemProxy */;
 		};
 		02AFA61A2F951078000BEA84 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 02AFA6002F951077000BEA84 /* Tregz */;
+			target = 02AFA6002F951077000BEA84 /* App */;
 			targetProxy = 02AFA6192F951078000BEA84 /* PBXContainerItemProxy */;
 		};
 		02AFA9862F9562A5000BEA84 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 02AFA97E2F9562A5000BEA84 /* TregzLight */;
+			target = 02AFA97E2F9562A5000BEA84 /* AppLight */;
 			targetProxy = 02AFA9852F9562A5000BEA84 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -570,7 +573,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = Tregz/Info.plist;
+				INFOPLIST_FILE = App/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -581,7 +584,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.tregz.Tregz;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tregz.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -603,7 +606,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = Tregz/Info.plist;
+				INFOPLIST_FILE = App/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -614,7 +617,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.tregz.Tregz;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tregz.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -636,7 +639,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.tregz.TregzTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tregz.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -658,7 +661,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.tregz.TregzTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tregz.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -678,7 +681,7 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.tregz.TregzUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tregz.uitests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -698,7 +701,7 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.tregz.TregzUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tregz.uitests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -738,7 +741,7 @@
 				MARKETING_VERSION = 1.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
-				PRODUCT_BUNDLE_IDENTIFIER = com.tregz.TregzLightweight;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tregz.light;
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SDKROOT = auto;
 				SKIP_INSTALL = YES;
@@ -785,7 +788,7 @@
 				MARKETING_VERSION = 1.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
-				PRODUCT_BUNDLE_IDENTIFIER = com.tregz.TregzLightweight;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tregz.light;
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SDKROOT = auto;
 				SKIP_INSTALL = YES;
@@ -816,7 +819,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		02AFA6222F951078000BEA84 /* Build configuration list for PBXNativeTarget "Tregz" */ = {
+		02AFA6222F951078000BEA84 /* Build configuration list for PBXNativeTarget "App" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				02AFA6232F951078000BEA84 /* Debug */,
@@ -825,7 +828,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		02AFA6252F951078000BEA84 /* Build configuration list for PBXNativeTarget "TregzTests" */ = {
+		02AFA6252F951078000BEA84 /* Build configuration list for PBXNativeTarget "AppTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				02AFA6262F951078000BEA84 /* Debug */,
@@ -834,7 +837,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		02AFA6282F951078000BEA84 /* Build configuration list for PBXNativeTarget "TregzUITests" */ = {
+		02AFA6282F951078000BEA84 /* Build configuration list for PBXNativeTarget "AppUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				02AFA6292F951078000BEA84 /* Debug */,
@@ -843,7 +846,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		02AFA9892F9562A5000BEA84 /* Build configuration list for PBXNativeTarget "TregzLight" */ = {
+		02AFA9892F9562A5000BEA84 /* Build configuration list for PBXNativeTarget "AppLight" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				02AFA98A2F9562A5000BEA84 /* Debug */,
@@ -880,6 +883,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 02AFA9952F957608000BEA84 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseFirestore;
+		};
+		02AFAA6B2F964BFD000BEA84 /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 02AFA9952F957608000BEA84 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

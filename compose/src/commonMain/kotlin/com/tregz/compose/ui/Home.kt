@@ -32,6 +32,7 @@ import com.tregz.compose.di.runtime
 import com.tregz.compose.io.Presenter
 import com.tregz.reusable.di.Backend
 import com.tregz.reusable.di.BackendPreview
+import com.tregz.reusable.di.console
 import com.tregz.reusable.er.Initializer
 import org.jetbrains.compose.resources.painterResource
 import tregz.compose.generated.resources.Res
@@ -47,6 +48,9 @@ fun Home(initializer: Initializer, backend: Backend, intelligence: Intelligence)
     val trivia by presenter.trivia.collectAsState()
     val user by presenter.user.collectAsState()
     presenter.reauth(runtime.getContext())
+
+    val isPreview = runtime.isPreview()
+    console.log("Home", "Create","isPreview $isPreview")
 
     MaterialTheme(colorScheme = MaterialTheme.colorScheme.copy(
         primaryContainer = Color(0xFFECECEC),

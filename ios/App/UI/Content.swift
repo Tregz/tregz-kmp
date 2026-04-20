@@ -6,7 +6,7 @@
 //
 
 import SwiftUI
-import TregzLight
+import AppLight
 
 struct Content: View {
     
