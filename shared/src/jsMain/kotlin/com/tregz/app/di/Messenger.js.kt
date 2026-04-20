@@ -47,18 +47,18 @@
 //    override suspend fun user(context: Any?) : Flow<User> = callbackFlow {
 //        getRedirectResult(getAuth()).then { response ->
 //            val uid = response?.user?.uid
-//            console.log(file, ::user.name, "redirect uid: $uid}")
+//            logging.log(file, ::user.name, "redirect uid: $uid}")
 //            val email = response?.user?.asDynamic()?.email as? String
 //            val name = response?.user?.asDynamic()?.displayName as? String
 //            if (email != null) trySend(User(email, name, response.user.uid))
 //        }.catch { error: dynamic ->
-//            console.log(file, ::user.name, "redirect error: $error")
+//            logging.log(file, ::user.name, "redirect error: $error")
 //        }
 //        val unsubscribe = onAuthStateChanged(getAuth()) { user ->
 //            user?.uid?.let {
 //                val email = user.asDynamic().email as? String
 //                val name = user.asDynamic().displayName as? String
-//                console.log(file, ::user.name, "uid: $it email: $email")
+//                logging.log(file, ::user.name, "uid: $it email: $email")
 //                trySend(User(email, name, it))
 //            }
 //        }

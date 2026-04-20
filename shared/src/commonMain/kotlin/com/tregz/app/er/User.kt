@@ -1,6 +1,6 @@
 package com.tregz.app.er
 
-import com.tregz.reusable.di.console
+import com.tregz.app.di.logging
 import com.tregz.reusable.er.User
 import dev.gitlive.firebase.firestore.CollectionReference
 import dev.gitlive.firebase.firestore.DocumentSnapshot
@@ -13,7 +13,7 @@ suspend fun User.retrieve(
     data.id = document.id
 
     if (uid != data.uid) {
-        console.log(User::class.simpleName, ::retrieve.name, "Update uid: $uid")
+        logging.log(User::class.simpleName, ::retrieve.name, "Update uid: $uid")
         collection.document(document.id).updateFields { "uid" to uid }
         data.uid = uid
     }

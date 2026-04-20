@@ -9,6 +9,7 @@ import com.google.android.libraries.identity.googleid.GetGoogleIdOption
 import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 import com.tregz.app.di.Secrets.Companion.OAUTH_CLIENT_ID
+import com.tregz.reusable.
 
 import com.tregz.reusable.er.Response
 import com.tregz.reusable.er.User
@@ -20,10 +21,15 @@ import kotlinx.coroutines.flow.flow
 
 class AuthAndroid : Auth {
     private val file = AuthAndroid::class.simpleName
+
     override suspend fun login(context: Any?): Response<User> {
         val id = secrets.getEnv(OAUTH_CLIENT_ID)
         val option = GetSignInWithGoogleOption.Builder(id).build()
         return sign(context, option)
+    }
+
+    override suspend fun logout(context: Any?) {
+        Firebase.auth.signOut()
     }
 
     private suspend fun sign(context: Any?, option: CredentialOption) : Response<User> {
@@ -47,7 +53,7 @@ class AuthAndroid : Auth {
                 })
             } catch (ex: GetCredentialException) {
                 val message = "type=${ex.type} message=${ex.message}"
-                //console.log(file, ::login.name, message)
+                logging.log(file, ::login.name, message)
                 return Response(exception = ex)
             }
         }

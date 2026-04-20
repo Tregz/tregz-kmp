@@ -76,7 +76,6 @@ kotlin {
             // Firebase
             implementation(libs.firebase.analytics)
             implementation(libs.firebase.auth)
-            implementation(libs.firebase.crashlytics)
             implementation(libs.firebase.firestore)
 
             // Gemini
@@ -110,6 +109,7 @@ kotlin {
         }
 
         iosMain.dependencies {
+            implementation(libs.firebase.crashlytics)
         }
 
         getByName("androidDeviceTest").dependencies {

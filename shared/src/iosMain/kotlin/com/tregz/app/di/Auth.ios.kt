@@ -1,34 +1,43 @@
 package com.tregz.app.di
 
+import com.tregz.app.io.Bridge
 import com.tregz.reusable.er.Response
 import com.tregz.reusable.er.User
-import kotlinx.coroutines.MainScope
+import dev.gitlive.firebase.Firebase
+import dev.gitlive.firebase.auth.GoogleAuthProvider
+import dev.gitlive.firebase.auth.auth
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flow
-import kotlinx.coroutines.launch
-import kotlinx.coroutines.suspendCancellableCoroutine
 
 class AuthIOS : Auth {
 
     override suspend fun login(context: Any?): Response<User> {
-        // TODO handle error thrown by iOS
-//        if (Bridge.user.value.id == null)
-//            Bridge.google?.login()
-//        else
-//            Bridge.google?.logout()
-        return suspendCancellableCoroutine { continuation ->
-            MainScope().launch {
-//                Bridge.user.collect {
-//                    console.log("AuthIOS", ::login.name, "user: ${it.name}")
-//                    continuation.resume(Response(it))
-//                }
-            }
+        val provider = Bridge.google
+            ?: return Response(exception = Exception("Google Provider not initialized"))
+        val token = provider.login()
+            ?: return Response(exception = Exception("Google Sign In failed"))
+        return try {
+            val credential = GoogleAuthProvider.credential(token.id, token.access)
+            val response = Firebase.auth.signInWithCredential(credential)
+            Response(User(
+                response.user?.email,
+                response.user?.displayName,
+                response.user?.uid
+            ))
+        } catch (e: Exception) {
+            Response(exception = e)
         }
     }
 
-    override suspend fun user(context: Any?) : Flow<User> = flow {
-        // TODO not getting currently logged user
-//        emit(Bridge.user.value)
+    override suspend fun logout(context: Any?) {
+        Bridge.google?.logout()
+        Firebase.auth.signOut()
+    }
+
+    override suspend fun user(context: Any?): Flow<User> = flow {
+        Firebase.auth.currentUser?.let {
+            emit(User(it.email, it.displayName, it.uid))
+        }
     }
 }
 

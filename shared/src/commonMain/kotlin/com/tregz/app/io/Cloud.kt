@@ -1,9 +1,9 @@
 package com.tregz.app.io
 
 import com.tregz.app.di.auth
+import com.tregz.app.di.logging
 import com.tregz.app.er.retrieve
 import com.tregz.reusable.di.Backend
-import com.tregz.reusable.di.console
 import com.tregz.reusable.di.language
 import com.tregz.reusable.er.Ask
 import com.tregz.reusable.er.Localized
@@ -29,7 +29,7 @@ object Cloud : Backend {
                 Firebase.auth.currentUser?.uid
             )
         } catch (ex: Exception) {
-            console.log(file, ::current.name, ex.message)
+            logging.log(file, ::current.name, ex.message)
             User(null, null, null)
         }
     }
@@ -62,7 +62,7 @@ object Cloud : Backend {
         if (!snapshot.exists) return null
         val version = snapshot.get<Int?>("version")
         if (version != Strings.Companion.VERSION_INT) {
-            console.log(file, ::localize.name, "Delete outdated strings")
+            logging.log(file, ::localize.name, "Delete outdated strings")
             document.delete()
             return null
         }
@@ -71,7 +71,7 @@ object Cloud : Backend {
         try {
             data = snapshot.data<Strings>()
         } catch (ex: Exception) {
-            console.log(file, ::localize.name, ex.message)
+            logging.log(file, ::localize.name, ex.message)
         }
         return data
     }
@@ -85,7 +85,7 @@ object Cloud : Backend {
                     onAuthStateChanged(retrieve(it))
             }
         } catch (ex: Throwable) {
-            console.log(file, ::login.name, ex.message)
+            logging.log(file, ::login.name, ex.message)
         }
     }
 
@@ -111,14 +111,14 @@ object Cloud : Backend {
             val snapshots = collection.where { "name".equalTo(subject) }.get().documents
             val snapshot = snapshots.firstOrNull()
             val data = snapshot?.data<Trivia?>()
-            //console.log(file, ::quiz.name,"${data?.questions?.size} questions.")
+            //logging.log(file, ::quiz.name,"${data?.questions?.size} questions.")
             if (data?.questions?.isEmpty() != false) return null
             data.id = snapshot.id
             if (language.code != "en") {
                 val path = FieldPath("strings", language.code)
                 val strings = snapshot.get<List<Localized>?>(path)
                 val questions = data.questions
-                //console.log(file, ::quiz.name, "strings? ${strings != null}")
+                //logging.log(file, ::quiz.name, "strings? ${strings != null}")
                 strings?.let {
                     data.questions = questions.zip(it) { question, translation ->
                         question.copy(inquiry = translation.inquiry, options = translation.options)
@@ -129,7 +129,7 @@ object Cloud : Backend {
             }
             return data
         } catch (ex: Exception) {
-            console.log(file, ::quiz.name, ex.message)
+            logging.log(file, ::quiz.name, ex.message)
             return null
         }
     }
@@ -140,12 +140,10 @@ object Cloud : Backend {
             response.result?.let { user ->
                 return retrieve(user)
             } ?: run {
-                console.log(file, ::login.name, response.throwable?.message)
+                logging.log(file, ::login.name, response.throwable?.message)
             }
         } else {
-            // TODO Google sign out
-            console.log(file, ::login.name, "email? ${Firebase.auth.currentUser?.email}")
-            //Firebase.auth.signOut()
+            auth.logout(context)
         }
 
         return User(
@@ -162,7 +160,7 @@ object Cloud : Backend {
 
         user.uid?.let {
             val documents = collection.where { "uid".equalTo(user.uid) }.get().documents
-            console.log(file, ::retrieve.name, "documents: ${documents.size}")
+            logging.log(file, ::retrieve.name, "documents: ${documents.size}")
             documents.firstOrNull()?.let { document ->
                 val data = document.data<User>()
                 data.id = document.id
@@ -206,7 +204,7 @@ object Cloud : Backend {
     }
 
     override suspend fun upload(id: String?, position: Int, success: Boolean) {
-        console.log(file, "upload", "Id: $id at position: $position")
+        logging.log(file, "upload", "Id: $id at position: $position")
         if (id == null) return
         if (Firebase.auth.currentUser == null) Firebase.auth.signInAnonymously()
         val collection = Firebase.firestore.collection("quizzes")
@@ -217,7 +215,7 @@ object Cloud : Backend {
                 questions[position].score += 1
             questions[position].total += 1
         } catch (ex: Exception) {
-            console.log(file, "upload", ex.message)
+            logging.log(file, "upload", ex.message)
         }
         document.updateFields { "questions" to questions }
     }
@@ -230,7 +228,7 @@ object Cloud : Backend {
     }
 
     override suspend fun upload(user: User) {
-        console.log(file, "upload", "Should update user ${user.id}")
+        logging.log(file, "upload", "Should update user ${user.id}")
         if (Firebase.auth.currentUser == null || user.id == null) return
         val collection = Firebase.firestore.collection("users")
         user.id?.let {

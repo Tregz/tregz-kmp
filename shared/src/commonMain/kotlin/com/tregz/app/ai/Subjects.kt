@@ -1,8 +1,9 @@
 package com.tregz.app.ai
 
+import com.tregz.app.di.logging
 import com.tregz.compose.di.Creator
 import com.tregz.reusable.er.Response
-import com.tregz.reusable.di.console
+import com.tregz.reusable.
 import com.tregz.reusable.er.Trivia
 import com.tregz.reusable.er.User
 import dev.shreyaspatil.ai.client.generativeai.type.content
@@ -27,14 +28,14 @@ class Subjects : Creator {
                 Trivia(subject, Json.Default.decodeFromString(it), user)
             }
         } catch (ex: Throwable) {
-            console.log(file, ::initialize.name, ex.message)
+            logging.log(file, ::initialize.name, ex.message)
             null
         }
     }
 
     override suspend fun submit(subject: String) : Response<String> {
         return try {
-            console.log(file, ::submit.name, "Subject: $subject")
+            logging.log(file, ::submit.name, "Subject: $subject")
             Gemini.flash?.generateContent(content {
                 text("Format subject '$subject' to be a valid proper noun," +
                         " starting with a capital letter. If the subject is 'the Beatles band'," +
@@ -43,7 +44,7 @@ class Subjects : Creator {
                 Response(it)
             } ?: Response(exception = Exception("AI error"))
         } catch (ex: Throwable) {
-            console.log(file, ::initialize.name, ex.message)
+            logging.log(file, ::initialize.name, ex.message)
             Response(throwable = ex)
         }
     }

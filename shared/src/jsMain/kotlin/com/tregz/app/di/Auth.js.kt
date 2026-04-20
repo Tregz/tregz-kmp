@@ -36,10 +36,14 @@ class AuthJS : Auth {
         }
     }
 
+    override suspend fun logout(context: Any?) {
+        Firebase.auth.signOut()
+    }
+
     override suspend fun user(context: Any?) : Flow<User> = callbackFlow {
         val unsubscribe = onAuthStateChanged(getAuth()) { user ->
             user?.uid?.let {
-                //console.log(file, ::user.name, "uid: $it email: ${user.email}")
+                //logging.log(file, ::user.name, "uid: $it email: ${user.email}")
                 trySend(User(user.email, user.displayName, it))
             }
         }

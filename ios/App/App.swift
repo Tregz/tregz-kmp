@@ -25,7 +25,7 @@ class Delegate: NSObject, UIApplicationDelegate {
         didFinishLaunchingWithOptions options: [UIApplication.LaunchOptionsKey : Any]? = nil
     ) -> Bool {
         FirebaseApp.configure()
-        // TODO Bridge.shared.google = GoogleAuth()
+        Bridge.shared.google = GoogleAuth()
         return true
     }
 }

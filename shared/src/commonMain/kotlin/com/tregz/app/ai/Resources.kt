@@ -1,9 +1,10 @@
 package com.tregz.app.ai
 
+import com.tregz.app.di.logging
 import com.tregz.compose.di.Translator
 import com.tregz.app.io.Cloud
 import com.tregz.reusable.er.Localized
-import com.tregz.reusable.di.console
+import com.tregz.reusable.
 import com.tregz.reusable.er.Strings
 import com.tregz.reusable.er.Trivia
 import com.tregz.reusable.di.language
@@ -28,13 +29,13 @@ class Resources : Translator {
                 json.decodeFromString<Strings>(it)
             }
         } catch (ex: ServerException) {
-            console.log(file, ::initialize.name, ex.message)
+            logging.log(file, ::initialize.name, ex.message)
             null
         } catch (ex: SocketTimeoutException) {
-            console.log(file, ::initialize.name, ex.message)
+            logging.log(file, ::initialize.name, ex.message)
             null
         } catch (ex: Exception) {
-            console.log(file, ::initialize.name, ex.message)
+            logging.log(file, ::initialize.name, ex.message)
             null
         }
     }
@@ -68,11 +69,11 @@ class Resources : Translator {
                 return data
             }
         } catch (ex: ServerException) {
-            console.log(file, ::localized.name, ex.message)
+            logging.log(file, ::localized.name, ex.message)
         } catch (ex: SocketTimeoutException) {
-            console.log(file, ::localized.name, ex.message)
+            logging.log(file, ::localized.name, ex.message)
         } catch (ex: Exception) {
-            console.log(file, ::localized.name, ex.message)
+            logging.log(file, ::localized.name, ex.message)
         }
         return null
     }
