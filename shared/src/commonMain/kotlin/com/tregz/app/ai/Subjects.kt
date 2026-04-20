@@ -3,7 +3,6 @@ package com.tregz.app.ai
 import com.tregz.app.di.logging
 import com.tregz.compose.di.Creator
 import com.tregz.reusable.er.Response
-import com.tregz.reusable.
 import com.tregz.reusable.er.Trivia
 import com.tregz.reusable.er.User
 import dev.shreyaspatil.ai.client.generativeai.type.content

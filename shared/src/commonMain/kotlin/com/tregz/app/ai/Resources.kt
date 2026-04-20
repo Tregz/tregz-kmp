@@ -4,7 +4,6 @@ import com.tregz.app.di.logging
 import com.tregz.compose.di.Translator
 import com.tregz.app.io.Cloud
 import com.tregz.reusable.er.Localized
-import com.tregz.reusable.
 import com.tregz.reusable.er.Strings
 import com.tregz.reusable.er.Trivia
 import com.tregz.reusable.di.language

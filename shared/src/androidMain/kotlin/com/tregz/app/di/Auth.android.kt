@@ -9,8 +9,6 @@ import com.google.android.libraries.identity.googleid.GetGoogleIdOption
 import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 import com.tregz.app.di.Secrets.Companion.OAUTH_CLIENT_ID
-import com.tregz.reusable.
-
 import com.tregz.reusable.er.Response
 import com.tregz.reusable.er.User
 import dev.gitlive.firebase.Firebase
@@ -33,7 +31,8 @@ class AuthAndroid : Auth {
     }
 
     private suspend fun sign(context: Any?, option: CredentialOption) : Response<User> {
-        with(context as Context) {
+        val ctx = (context as? Context) ?: return Response(exception = Exception("Invalid Context"))
+        with(ctx) {
             try {
                 val request = GetCredentialRequest.Builder().addCredentialOption(option).build()
                 val manager = CredentialManager.create(this)

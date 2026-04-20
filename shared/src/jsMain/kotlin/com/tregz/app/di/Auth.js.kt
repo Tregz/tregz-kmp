@@ -27,8 +27,7 @@ class AuthJS : Auth {
                 val user = User(
                     credential.user.email,
                     credential.user.displayName,
-                    uid ?: credential.user.uid
-                )
+                    uid ?: credential.user.uid)
                 continuation.resume(Response(user))
             }.catch { error ->
                 continuation.resume(Response(throwable = error))

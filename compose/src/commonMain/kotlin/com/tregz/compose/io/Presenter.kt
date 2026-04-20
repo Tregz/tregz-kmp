@@ -27,7 +27,7 @@ class Presenter(
     val strings: StateFlow<Strings> = _strings.asStateFlow()
 
     private val default = Ask(
-        strings.value.tvLoadingText,
+        initializer.inquiry ?: strings.value.tvLoadingText,
         listOf(
             strings.value.tvLoadingText,
             strings.value.tvLoadingText,
