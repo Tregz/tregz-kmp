@@ -27,7 +27,7 @@ class Presenter(
     val strings: StateFlow<Strings> = _strings.asStateFlow()
 
     private val default = Ask(
-        initializer.inquiry ?: strings.value.tvLoadingText,
+        strings.value.tvLoadingText,
         listOf(
             strings.value.tvLoadingText,
             strings.value.tvLoadingText,
@@ -64,7 +64,7 @@ class Presenter(
             try {
                 console.log(file, ::launch.name, "Init")
                 if (language.code != "en") {
-                   backend.localize()?.let {
+                   backend.interpret?.retrieve()?.let {
                         _strings.value = it
                         console.log(file, ::launch.name, "Cloud strings")
                     } ?: run {
@@ -72,7 +72,7 @@ class Presenter(
                             _strings.value = it
                             detached.launch {
                                 try {
-                                    backend.upload(it)
+                                    backend.interpret?.upload(it)
                                 } catch (ex: Throwable) {
                                     console.log(file, ::launch.name, ex.message)
                                 }
@@ -83,7 +83,7 @@ class Presenter(
 
                 console.log(file, ::launch.name, "Should get cloud quiz")
                  if (_subject.value != Initializer.DEFAULT &&
-                     !backend.exists(_subject.value)) {
+                     !(backend.exercise?.exists(_subject.value) ?: false)) {
                      console.log(file, ::launch.name, "Validate subject")
                      intelligence.creator?.submit(_subject.value)?.result?.let {
                          _subject.value = it
@@ -97,8 +97,10 @@ class Presenter(
     }
 
     private suspend fun board() {
-        _trivia.value.id?.let {
-            _players.value = backend.players(it)
+        _trivia.value.id?.let { id ->
+            backend.account?.players(id)?.let {
+                _players.value = it
+            }
         }
     }
 
@@ -116,7 +118,8 @@ class Presenter(
     fun login(context: Any?) {
         scope.launch {
             try {
-                _user.value = backend.retrieve(context)
+                _user.value = backend.account?.retrieve(context)
+                    ?: User(null, null, null)
             } catch (e: Throwable) {
                 console.log(file, ::login.name, e.message)
             }
@@ -126,10 +129,10 @@ class Presenter(
     fun next(success: Boolean) {
         detached.launch {
             try {
-                backend.upload(_trivia.value.id, _question.value.index, success)
+                backend.exercise?.update(_trivia.value.id, _question.value.index, success)
                 console.log(file, ::next.name, "email? ${_user.value.email}")
                 if (_user.value.email != null)
-                    backend.upload(_user.value)
+                    backend.account?.upload(_user.value)
             } catch (ex: Throwable) {
                 console.log(file, ::next.name, ex.message)
             }
@@ -149,7 +152,7 @@ class Presenter(
     }
 
     suspend fun quiz() {
-        backend.quiz(_subject.value) { data ->
+        backend.exercise?.retrieve(_subject.value) { data ->
             intelligence.translator?.localize(data)
         }?.let {
             it.user = { _user.value }
@@ -162,7 +165,7 @@ class Presenter(
                     _trivia.value = it
                     first()
                 }
-                it.id = backend.upload(it)
+                it.id = backend.exercise?.insert(it)
                 translate(it)
             }
         }
@@ -173,7 +176,7 @@ class Presenter(
     fun reauth(context: Any?) {
         if (_user.value.id == null) {
             detached.launch {
-                backend.login(context, _user.value) {
+                backend.account?.login(context, _user.value) {
                     _user.value = it
                 }
             }

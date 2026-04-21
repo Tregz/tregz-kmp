@@ -1,0 +1,47 @@
+package com.tregz.app.io
+
+import com.tregz.app.di.logging
+import com.tregz.reusable.di.Interpret
+import com.tregz.reusable.di.language
+import com.tregz.reusable.er.Strings
+import dev.gitlive.firebase.Firebase
+import dev.gitlive.firebase.auth.auth
+import dev.gitlive.firebase.firestore.firestore
+
+class Localize : Interpret {
+    private val file = Localize::class.simpleName
+
+    override suspend fun retrieve() : Strings? {
+        if (Firebase.auth.currentUser == null) Firebase.auth.signInAnonymously()
+        val collection = Firebase.firestore.collection("strings")
+        val document = collection.document(language.code)
+        val snapshot = document.get()
+
+        if (!snapshot.exists) return null
+        val version = snapshot.get<Int?>("version")
+        if (version != Strings.VERSION_INT) {
+            logging.log(file, ::retrieve.name, "Delete outdated strings")
+            document.delete()
+            return null
+        }
+
+        var data: Strings? = null
+        try {
+            data = snapshot.data<Strings>()
+        } catch (ex: Exception) {
+            logging.log(file, ::retrieve.name, ex.message)
+        }
+        return data
+    }
+
+    override suspend fun upload(data: Strings) {
+        if (Firebase.auth.currentUser == null) Firebase.auth.signInAnonymously()
+        val collection = Firebase.firestore.collection("strings")
+        val ref = collection.document(language.code)
+        val document = ref.get()
+        if (!document.exists)
+            ref.set(data)
+        else
+            ref.update(data)
+    }
+}

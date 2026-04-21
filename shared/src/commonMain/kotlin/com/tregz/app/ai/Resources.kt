@@ -64,7 +64,7 @@ class Resources : Translator {
                 )
             })?.text?.let {
                 val data = Json.decodeFromString<List<Localized>>(it)
-                Cloud.upload(id, data)
+                Cloud.localize(id, data)
                 return data
             }
         } catch (ex: ServerException) {

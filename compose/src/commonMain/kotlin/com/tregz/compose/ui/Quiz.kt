@@ -117,11 +117,7 @@ fun Quiz() {
             {
                 IndexedValue(
                     0, Ask(
-                        "Long question, longer than 3 lines. " +
-                                "Long question, longer than 3 lines. " +
-                                "Long question, longer than 3 lines. " +
-                                "Long question, longer than 3 lines. " +
-                                "Long question, longer than 3 lines.",
+                        "Inquiry",
                         listOf("Option 1", "Option 2", "Option 3", "Option 4")
                     )
                 )

@@ -12,7 +12,7 @@ import com.tregz.reusable.er.Initializer.Companion.DEFAULT
 @Composable
 fun App(subject: String = DEFAULT) {
     val user = try {
-        Cloud.current()
+        Cloud.account.current()
     } catch (ex: Exception) {
         logging.log(Cloud::class.simpleName, "current user", ex.message)
         User(null, null, null)
