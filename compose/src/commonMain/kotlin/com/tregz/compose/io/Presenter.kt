@@ -19,20 +19,18 @@ import kotlinx.coroutines.launch
 class Presenter(
     initializer: Initializer,
     private val backend: Backend,
-    private val intelligence: Intelligence
+    private val intelligence: Intelligence,
+    private val strings: () -> Strings
 ) : Retain() {
     private val file = Presenter::class.simpleName
 
-    private val _strings = MutableStateFlow(Strings.instance)
-    val strings: StateFlow<Strings> = _strings.asStateFlow()
-
     private val default = Ask(
-        strings.value.tvLoadingText,
+        strings().tvLoadingText,
         listOf(
-            strings.value.tvLoadingText,
-            strings.value.tvLoadingText,
-            strings.value.tvLoadingText,
-            strings.value.tvLoadingText
+            strings().tvLoadingText,
+            strings().tvLoadingText,
+            strings().tvLoadingText,
+            strings().tvLoadingText
         )
     )
 
@@ -59,28 +57,8 @@ class Presenter(
     private var i = 1
 
     init {
-        backend.initialize(platform.name)
         scope.launch {
             try {
-                console.log(file, ::launch.name, "Init")
-                if (language.code != "en") {
-                   backend.interpret?.retrieve()?.let {
-                        _strings.value = it
-                        console.log(file, ::launch.name, "Cloud strings")
-                    } ?: run {
-                        intelligence.translator?.initialize()?.let {
-                            _strings.value = it
-                            detached.launch {
-                                try {
-                                    backend.interpret?.upload(it)
-                                } catch (ex: Throwable) {
-                                    console.log(file, ::launch.name, ex.message)
-                                }
-                            }
-                        }
-                    }
-                }
-
                 console.log(file, ::launch.name, "Should get cloud quiz")
                  if (_subject.value != Initializer.DEFAULT &&
                      !(backend.exercise?.exists(_subject.value) ?: false)) {
@@ -119,7 +97,7 @@ class Presenter(
         scope.launch {
             _user.value = backend.account?.retrieve(context) { error ->
                 if (error == "Missing or insufficient permissions.")
-                    onAuthFailure(strings.value.txAuthPermissionsFailure)
+                    onAuthFailure(strings().txAuthPermissionsFailure)
                 else
                     onAuthFailure(error)
             } ?: User(null, null, null)
@@ -130,7 +108,6 @@ class Presenter(
         detached.launch {
             try {
                 backend.exercise?.update(_trivia.value.id, _question.value.index, success)
-                console.log(file, ::next.name, "email? ${_user.value.email}")
                 if (_user.value.email != null)
                     backend.account?.upload(_user.value)
             } catch (ex: Throwable) {

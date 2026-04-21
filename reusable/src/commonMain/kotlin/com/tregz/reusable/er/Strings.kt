@@ -55,10 +55,12 @@ class Strings(val version: Int = VERSION_INT) {
 
     val txErrorTitle = "Error"
 
+    val txEmbedded = "View is embedded. Please, copy the URL in your browser, to enable user authentication."
+
     companion object {
         val file = Strings::class.simpleName
         val json = Json { encodeDefaults = true }
-        const val VERSION_INT = 9
+        const val VERSION_INT = 10
         
         // Fix: Use lazy initialization for 'instance' and 'en' to avoid circular dependencies
         // or issues during class loading in environments like Android Studio Preview.

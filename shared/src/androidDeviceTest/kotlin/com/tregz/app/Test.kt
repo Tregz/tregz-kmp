@@ -1,7 +1,7 @@
 package com.tregz.app
 
 import com.tregz.reusable.di.language
-import com.tregz.app.ai.Resources
+import com.tregz.app.ai.Texts
 import io.github.cdimascio.dotenv.dotenv
 import io.mockk.every
 import io.mockk.mockkObject
@@ -26,7 +26,7 @@ class Test {
             directory = "/assets"
             filename = "env"
         }
-        val strings = Resources(dotenv[System.GEMINI_API_KEY]).initialize()
+        val strings = Texts(dotenv[System.GEMINI_API_KEY]).initialize()
         assertEquals("Bonjour !", strings?.txTitle)
     }
 

@@ -2,11 +2,13 @@ package com.tregz.app
 
 import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.window.ComposeViewport
-import com.tregz.app.ai.Subjects
+import com.tregz.app.di.IntelligenceShared
 import com.tregz.app.di.Secrets
 import com.tregz.app.di.secrets
-import com.tregz.compose.di.Runtime
+import com.tregz.app.io.Cloud
+import com.tregz.app.io.Window
 import com.tregz.app.ui.App
+import com.tregz.compose.ui.Embedded
 import com.tregz.reusable.er.Initializer
 import kotlinx.browser.window
 import org.w3c.dom.url.URLSearchParams
@@ -35,6 +37,9 @@ fun main() {
     }
 
     ComposeViewport {
-        App(subject)
+        if (Window.isEmbedded())
+            Embedded(subject, Cloud, IntelligenceShared())
+        else
+            App(subject)
     }
 }

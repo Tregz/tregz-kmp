@@ -12,7 +12,7 @@ import dev.shreyaspatil.ai.client.generativeai.type.content
 import io.ktor.client.network.sockets.SocketTimeoutException
 import kotlinx.serialization.json.Json
 
-class Resources : Translator {
+class Texts : Translator {
     private val file = this::class.simpleName
 
     private val json by lazy { Json { ignoreUnknownKeys = true } }
@@ -25,7 +25,11 @@ class Resources : Translator {
                         " Format the response in json, starting it with '{', as an object," +
                         " where map keys are the serial name of the values translated.")
             })?.text?.let {
-                json.decodeFromString<Strings>(it)
+                val cleanJson = it.trim()
+                    .removePrefix("```json")
+                    .removePrefix("```")
+                    .removeSuffix("```").trim()
+                json.decodeFromString<Strings>(cleanJson)
             }
         } catch (ex: ServerException) {
             logging.log(file, ::initialize.name, ex.message)
@@ -63,7 +67,8 @@ class Resources : Translator {
                         " Format the response in json, starting it on the start of the array '['"
                 )
             })?.text?.let {
-                val data = Json.decodeFromString<List<Localized>>(it)
+                val cleanJson = it.trim().removePrefix("```json").removePrefix("```").removeSuffix("```").trim()
+                val data = Json.decodeFromString<List<Localized>>(cleanJson)
                 Cloud.localize(id, data)
                 return data
             }
