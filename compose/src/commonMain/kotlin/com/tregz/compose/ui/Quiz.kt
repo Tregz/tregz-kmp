@@ -26,6 +26,8 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
+import com.tregz.compose.ui.components.Container
+import com.tregz.compose.ui.components.Layout
 import com.tregz.reusable.er.Ask
 import com.tregz.reusable.er.Strings
 import com.tregz.reusable.er.Trivia
@@ -72,7 +74,8 @@ fun Quiz(
                         Text(
                             option.first, modifier = Modifier.weight(1f),
                             fontWeight = if (isAnswerRevealed &&
-                                question().value.answers.first { it.second }.first == option.first)
+                                question().value.answers.first { it.second }.first == option.first
+                            )
                                 FontWeight.Bold else FontWeight.Normal
                         )
                     }

@@ -51,6 +51,10 @@ class Strings(val version: Int = VERSION_INT) {
 
     val tvDifficulty = "Selecting difficulty will order questions by successful answers count."
 
+    val txAuthPermissionsFailure = "Cloud service failure. Please try again later."
+
+    val txErrorTitle = "Error"
+
     companion object {
         val file = Strings::class.simpleName
         val json = Json { encodeDefaults = true }

@@ -108,21 +108,21 @@ class Presenter(
         _user.value.board(_trivia.value.id).level = level
         _trivia.value.mix()
         _question.value = _trivia.value.first(default)
-        console.log(file, ::first.name, "Trivia: ${_trivia.value.id}")
-        console.log(file, ::first.name, "Experts: ${_trivia.value.difficults}")
-        console.log(file, ::first.name, "level: $level. Level: ${_user.value.board(_trivia.value.id).level}")
-        console.log(file, ::first.name, "Question difficulty: ${_question.value.value.difficulty}")
+//        console.log(file, ::first.name, "Trivia: ${_trivia.value.id}")
+//        console.log(file, ::first.name, "Experts: ${_trivia.value.difficults}")
+//        console.log(file, ::first.name, "level: $level. Level: ${_user.value.board(_trivia.value.id).level}")
+//        console.log(file, ::first.name, "Question difficulty: ${_question.value.value.difficulty}")
         // TODO update cloud level
     }
 
-    fun login(context: Any?) {
+    fun login(context: Any?, onAuthFailure: (String) -> Unit = {}) {
         scope.launch {
-            try {
-                _user.value = backend.account?.retrieve(context)
-                    ?: User(null, null, null)
-            } catch (e: Throwable) {
-                console.log(file, ::login.name, e.message)
-            }
+            _user.value = backend.account?.retrieve(context) { error ->
+                if (error == "Missing or insufficient permissions.")
+                    onAuthFailure(strings.value.txAuthPermissionsFailure)
+                else
+                    onAuthFailure(error)
+            } ?: User(null, null, null)
         }
     }
 
@@ -176,7 +176,7 @@ class Presenter(
     fun reauth(context: Any?) {
         if (_user.value.id == null) {
             detached.launch {
-                backend.account?.login(context, _user.value) {
+                backend.account?.observe(context, _user.value) {
                     _user.value = it
                 }
             }

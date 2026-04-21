@@ -1,4 +1,4 @@
-package com.tregz.compose.ui
+package com.tregz.compose.ui.popups
 
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Text
@@ -9,7 +9,7 @@ import androidx.compose.ui.text.AnnotatedString
 import com.tregz.reusable.er.Strings
 
 @Composable
-fun Dialog(message: String, strings: () -> Strings, onDismiss: () -> Unit) {
+fun Clipboard(message: String, strings: () -> Strings, onDismiss: () -> Unit) {
     val clipboard = LocalClipboardManager.current
 //  val clipboard = LocalClipboard.current
     AlertDialog(

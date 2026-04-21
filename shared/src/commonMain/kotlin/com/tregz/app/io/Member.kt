@@ -4,6 +4,7 @@ import com.tregz.app.di.auth
 import com.tregz.app.di.logging
 import com.tregz.app.er.retrieve
 import com.tregz.reusable.di.Account
+import com.tregz.reusable.di.console
 import com.tregz.reusable.er.User
 import dev.gitlive.firebase.Firebase
 import dev.gitlive.firebase.auth.auth
@@ -26,7 +27,11 @@ class Member : Account {
         }
     }
 
-    override suspend fun login(context: Any?, current: User, onAuthStateChanged: (User) -> Unit) {
+    override suspend fun observe(
+        context: Any?,
+        current: User,
+        onAuthStateChanged: (User) -> Unit
+    ) {
         try {
             auth.user(context).collect {
                 if (current.id?.isEmpty() == false)
@@ -35,7 +40,7 @@ class Member : Account {
                     onAuthStateChanged(sync(it))
             }
         } catch (ex: Throwable) {
-            logging.log(file, ::login.name, ex.message)
+            logging.log(file, ::observe.name, ex.message)
         }
     }
 
@@ -53,13 +58,21 @@ class Member : Account {
         return users.sortedByDescending { it.board(id).points }
     }
 
-    override suspend fun retrieve(context: Any?) : User {
+    override suspend fun retrieve(context: Any?, onAuthFailure: (String) -> Unit) : User {
+        console.log(file, ::retrieve.name, "Email: ${Firebase.auth.currentUser?.email}")
+
         if (Firebase.auth.currentUser?.email == null) {
-            val response = auth.login(context)
-            response.result?.let { user ->
-                return retrieve(user)
-            } ?: run {
-                logging.log(file, ::retrieve.name, response.throwable?.message)
+            try {
+                val response = auth.login(context)
+                response.result?.let { user ->
+                    logging.log(file, ::retrieve.name, "User: ${user.email}")
+                    return sync(user)
+                } ?: run {
+                    logging.log(file, ::retrieve.name, response.throwable?.message)
+                }
+            } catch (ex: Throwable) {
+                logging.log(file, ::retrieve.name, ex.message)
+                ex.message?.let { onAuthFailure(it) }
             }
         } else {
             auth.logout(context)

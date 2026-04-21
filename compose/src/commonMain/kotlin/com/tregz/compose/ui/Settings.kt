@@ -39,6 +39,10 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.tregz.compose.di.Translator
+import com.tregz.compose.ui.components.Container
+import com.tregz.compose.ui.components.Icon
+import com.tregz.compose.ui.components.Layout
+import com.tregz.compose.ui.popups.Clipboard
 import com.tregz.reusable.er.Response
 import com.tregz.reusable.er.Strings
 import com.tregz.reusable.er.Trivia
@@ -68,7 +72,7 @@ fun Settings(
             var isSubjectError by remember { mutableStateOf(false) }
 
             if (isEditing) {
-                Button(Res.drawable.ic_undo, strings().btUndo) {
+                com.tregz.compose.ui.components.Button(Res.drawable.ic_undo, strings().btUndo) {
                     subject = subject()
                     isSubjectError = false
                 }
@@ -134,7 +138,7 @@ fun Settings(
                 }
             }
             if (!isProgressShown) {
-                Button(resource, description) {
+                com.tregz.compose.ui.components.Button(resource, description) {
                     if (isEditing) {
                         if (subject() != subject) {
                             isProgressShown = true
@@ -179,7 +183,7 @@ fun Settings(
     }, {
         var showDialog by remember { mutableStateOf(false) }
         if (showDialog) {
-            Dialog("https://tregz.com/?quiz=${trivia().name}", strings, {
+            Clipboard("https://tregz.com/?quiz=${trivia().name}", strings, {
                 showDialog = false
             })
         }

@@ -1,4 +1,4 @@
-package com.tregz.compose.ui
+package com.tregz.compose.ui.components
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable

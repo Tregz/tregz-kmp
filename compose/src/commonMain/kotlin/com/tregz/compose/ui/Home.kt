@@ -18,7 +18,10 @@ import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.retain.retain
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.paint
@@ -30,6 +33,8 @@ import com.tregz.compose.di.Intelligence
 import com.tregz.compose.di.IntelligencePreview
 import com.tregz.compose.di.runtime
 import com.tregz.compose.io.Presenter
+import com.tregz.compose.ui.components.Toolbar
+import com.tregz.compose.ui.popups.Failure
 import com.tregz.reusable.di.Backend
 import com.tregz.reusable.di.BackendPreview
 import com.tregz.reusable.di.console
@@ -101,7 +106,8 @@ fun Home(initializer: Initializer, backend: Backend, intelligence: Intelligence)
                     { strings },
                     toLogin,
                     toQuiz,
-                    toSettings)
+                    toSettings
+                )
 
                 Spacer(modifier = Modifier.height(4.dp))
 
@@ -135,11 +141,22 @@ fun Home(initializer: Initializer, backend: Backend, intelligence: Intelligence)
                             }
                             /*2*/ Route.Profile.page -> {
                                 val context = runtime.getContext()
+                                var failure by remember { mutableStateOf(strings.txErrorTitle) }
+                                var showDialog by remember { mutableStateOf(false) }
+                                if (showDialog) {
+                                    Failure(failure,
+                                        { strings },
+                                        { showDialog = false }
+                                    )
+                                }
                                 Profile(
                                     { user },
                                     { strings },
                                     { trivia },
-                                    { presenter.login(context) },
+                                    { presenter.login(context) { error ->
+                                        failure = error
+                                        showDialog = true
+                                    } },
                                     { presenter.first(it)
                                     })
                             }
