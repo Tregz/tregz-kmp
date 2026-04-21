@@ -56,8 +56,28 @@ kotlin {
     }
 
     js {
-        browser()
+        browser {
+            testTask {
+                useKarma {
+                    useSafari()
+                }
+            }
+        }
         binaries.executable()
+
+        // In jsBrowserDevelopmentRun, Webpack will pack source in one file for fast "Hot Reload"
+//        compilerOptions {
+//            sourceMap.set(false)
+//            sourceMapEmbedSources.set(JsSourceMapEmbedMode.SOURCE_MAP_SOURCE_CONTENT_NEVER)
+//        }
+        
+        nodejs {
+            testTask {
+                useMocha()
+                environment("FIREBASE_API_KEY", "FIREBASE_API_KEY")
+                environment("GEMINI_API_KEY", "GEMINI_API_KEY")
+            }
+        }
     }
 
     sourceSets {

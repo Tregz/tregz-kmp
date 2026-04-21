@@ -40,7 +40,7 @@ class Strings(val version: Int = VERSION_INT) {
     val txNoTranslationYet = "Translations not yet available."
     val txPrivacyPolicy = "Privacy Policy"
     val txSecond = "Second"
-    val txTitle = "Quiz"
+    val txTitle = "Tregz | Quiz"
 
     val txRequest = "Request!"
 
@@ -54,7 +54,7 @@ class Strings(val version: Int = VERSION_INT) {
     companion object {
         val file = Strings::class.simpleName
         val json = Json { encodeDefaults = true }
-        const val VERSION_INT = 8
+        const val VERSION_INT = 9
         
         // Fix: Use lazy initialization for 'instance' and 'en' to avoid circular dependencies
         // or issues during class loading in environments like Android Studio Preview.
