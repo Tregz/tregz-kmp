@@ -1,6 +1,6 @@
 package com.tregz.app
 
-import com.tregz.reusable.di.language
+import com.tregz.compose.di.language
 import com.tregz.app.ai.Texts
 import io.github.cdimascio.dotenv.dotenv
 import io.mockk.every

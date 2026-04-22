@@ -52,8 +52,6 @@ kotlin {
     sourceSets {
         commonMain {
             dependencies {
-                implementation(projects.reusable)
-
                 // Compose
                 implementation(libs.compose.components.resources)
                 implementation(libs.compose.foundation)
@@ -65,6 +63,7 @@ kotlin {
                 // Kotlin
                 implementation(libs.kotlin.stdlib)
                 implementation(libs.kotlinx.coroutines.core)
+                implementation(libs.kotlinx.serialization.json)
             }
         }
 

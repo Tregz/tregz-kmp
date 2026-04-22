@@ -1,6 +1,6 @@
 package com.tregz.app.di
 
-import com.tregz.reusable.di.console
+import com.tregz.compose.di.console
 import dev.gitlive.firebase.Firebase
 import dev.gitlive.firebase.crashlytics.crashlytics
 

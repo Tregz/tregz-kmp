@@ -1,7 +1,7 @@
 package com.tregz.app.di
 
-import com.tregz.reusable.er.Response
-import com.tregz.reusable.er.User
+import com.tregz.compose.io.Response
+import com.tregz.compose.er.User
 import kotlinx.coroutines.flow.Flow
 
 interface Auth {

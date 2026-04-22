@@ -3,9 +3,9 @@ package com.tregz.app.io
 import com.tregz.app.di.auth
 import com.tregz.app.di.logging
 import com.tregz.app.er.retrieve
-import com.tregz.reusable.di.Account
-import com.tregz.reusable.di.console
-import com.tregz.reusable.er.User
+import com.tregz.compose.io.cloud.Account
+import com.tregz.compose.di.console
+import com.tregz.compose.er.User
 import dev.gitlive.firebase.Firebase
 import dev.gitlive.firebase.auth.auth
 import dev.gitlive.firebase.firestore.Direction

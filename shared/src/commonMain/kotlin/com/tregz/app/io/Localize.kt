@@ -1,9 +1,9 @@
 package com.tregz.app.io
 
 import com.tregz.app.di.logging
-import com.tregz.reusable.di.Interpret
-import com.tregz.reusable.di.language
-import com.tregz.reusable.er.Strings
+import com.tregz.compose.io.cloud.Interpret
+import com.tregz.compose.di.language
+import com.tregz.compose.ai.Strings
 import dev.gitlive.firebase.Firebase
 import dev.gitlive.firebase.auth.auth
 import dev.gitlive.firebase.firestore.firestore

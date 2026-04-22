@@ -1,7 +1,7 @@
 package com.tregz.app.di
 
 import com.google.firebase.crashlytics.crashlytics
-import com.tregz.reusable.di.console
+import com.tregz.compose.di.console
 import com.google.firebase.Firebase
 
 class LoggingAndroid : Logging {

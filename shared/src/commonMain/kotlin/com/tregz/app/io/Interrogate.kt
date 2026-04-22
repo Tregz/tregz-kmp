@@ -1,19 +1,24 @@
 package com.tregz.app.io
 
 import com.tregz.app.di.logging
-import com.tregz.reusable.di.Exercise
-import com.tregz.reusable.di.language
-import com.tregz.reusable.er.Ask
-import com.tregz.reusable.er.Localized
-import com.tregz.reusable.er.Trivia
+import com.tregz.compose.io.cloud.Exam
+import com.tregz.compose.di.language
+import com.tregz.compose.er.Ask
+import com.tregz.compose.ai.Localized
+import com.tregz.compose.er.Trivia
 import dev.gitlive.firebase.Firebase
 import dev.gitlive.firebase.auth.auth
 import dev.gitlive.firebase.firestore.FieldPath
 import dev.gitlive.firebase.firestore.firestore
 
-class Interrogate : Exercise {
+class Interrogate : Exam {
     private val file = Interrogate::class.simpleName
 
+    override suspend fun all() : List<String> {
+        if (Firebase.auth.currentUser == null) Firebase.auth.signInAnonymously()
+        val snapshots = Firebase.firestore.collection("quizzes").get().documents
+        return snapshots.map { it.get<String>("name") }
+    }
 
     override suspend fun exists(subject: String) : Boolean {
         if (Firebase.auth.currentUser == null) Firebase.auth.signInAnonymously()
@@ -26,7 +31,6 @@ class Interrogate : Exercise {
         if (Firebase.auth.currentUser == null) Firebase.auth.signInAnonymously()
         return Firebase.firestore.collection("quizzes").add(data).id
     }
-
 
     override suspend fun retrieve(subject: String, onLocalize: suspend (Trivia) -> Unit) : Trivia? {
         if (Firebase.auth.currentUser == null) Firebase.auth.signInAnonymously()

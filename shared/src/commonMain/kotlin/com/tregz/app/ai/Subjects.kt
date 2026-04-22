@@ -1,10 +1,10 @@
 package com.tregz.app.ai
 
 import com.tregz.app.di.logging
-import com.tregz.compose.di.Creator
-import com.tregz.reusable.er.Response
-import com.tregz.reusable.er.Trivia
-import com.tregz.reusable.er.User
+import com.tregz.compose.ai.Creator
+import com.tregz.compose.io.Response
+import com.tregz.compose.er.Trivia
+import com.tregz.compose.er.User
 import dev.shreyaspatil.ai.client.generativeai.type.content
 import kotlinx.serialization.json.Json
 

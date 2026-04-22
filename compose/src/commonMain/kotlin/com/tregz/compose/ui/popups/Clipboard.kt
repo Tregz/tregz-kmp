@@ -6,7 +6,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalClipboardManager
 import androidx.compose.ui.text.AnnotatedString
-import com.tregz.reusable.er.Strings
+import com.tregz.compose.ai.Strings
 
 @Composable
 fun Clipboard(message: String, strings: () -> Strings, onDismiss: () -> Unit) {

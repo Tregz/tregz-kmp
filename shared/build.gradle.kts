@@ -82,7 +82,6 @@ kotlin {
 
     sourceSets {
         commonMain.dependencies {
-            implementation(projects.reusable)
             implementation(projects.compose)
 
             // Compose

@@ -22,12 +22,12 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.tregz.compose.di.Intelligence
-import com.tregz.compose.di.IntelligencePreview
-import com.tregz.compose.io.Resources
-import com.tregz.reusable.di.Backend
-import com.tregz.reusable.di.BackendPreview
-import com.tregz.reusable.er.Initializer
+import com.tregz.compose.ai.Intelligence
+import com.tregz.compose.ai.IntelligencePreview
+import com.tregz.compose.ai.Resources
+import com.tregz.compose.io.cloud.Backend
+import com.tregz.compose.io.cloud.BackendPreview
+import com.tregz.compose.io.Initializer
 
 @Composable
 fun Embedded(subject: String, backend: Backend, intelligence: Intelligence) {

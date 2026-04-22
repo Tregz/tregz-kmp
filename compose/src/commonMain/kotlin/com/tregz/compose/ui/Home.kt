@@ -8,13 +8,10 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
-import androidx.compose.foundation.layout.safeContentPadding
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -24,25 +21,19 @@ import androidx.compose.runtime.retain.retain
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.paint
-import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.tregz.compose.di.Intelligence
-import com.tregz.compose.di.IntelligencePreview
+import com.tregz.compose.ai.Intelligence
+import com.tregz.compose.ai.IntelligencePreview
 import com.tregz.compose.di.runtime
 import com.tregz.compose.io.Presenter
-import com.tregz.compose.io.Resources
+import com.tregz.compose.ai.Resources
 import com.tregz.compose.ui.components.Toolbar
 import com.tregz.compose.ui.popups.Failure
-import com.tregz.reusable.di.Backend
-import com.tregz.reusable.di.BackendPreview
-import com.tregz.reusable.di.console
-import com.tregz.reusable.er.Initializer
-import org.jetbrains.compose.resources.painterResource
-import tregz.compose.generated.resources.Res
-import tregz.compose.generated.resources.bg_launcher_gold
+import com.tregz.compose.io.cloud.Backend
+import com.tregz.compose.io.cloud.BackendPreview
+import com.tregz.compose.di.console
+import com.tregz.compose.io.Initializer
 
 @Composable
 fun Home(initializer: Initializer, backend: Backend, intelligence: Intelligence) {

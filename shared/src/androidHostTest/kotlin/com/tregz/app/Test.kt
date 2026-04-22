@@ -1,6 +1,6 @@
 package com.tregz.app
 
-import com.tregz.reusable.di.language
+import com.tregz.compose.di.language
 import com.tregz.app.er.Strings
 import io.mockk.every
 import io.mockk.mockkObject

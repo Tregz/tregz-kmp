@@ -9,7 +9,7 @@ import com.tregz.app.io.Cloud
 import com.tregz.app.io.Window
 import com.tregz.app.ui.App
 import com.tregz.compose.ui.Embedded
-import com.tregz.reusable.er.Initializer
+import com.tregz.compose.io.Initializer
 import kotlinx.browser.window
 import org.w3c.dom.url.URLSearchParams
 

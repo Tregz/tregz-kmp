@@ -1,6 +1,6 @@
 package com.tregz.app.di
 
-import com.tregz.reusable.di.console
+import com.tregz.compose.di.console
 
 class LoggingJS : Logging {
 

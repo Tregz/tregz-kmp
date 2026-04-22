@@ -4,10 +4,10 @@ import androidx.compose.runtime.*
 import com.tregz.app.di.IntelligenceShared
 import com.tregz.app.di.logging
 import com.tregz.compose.ui.Home
-import com.tregz.reusable.er.Initializer
-import com.tregz.reusable.er.User
+import com.tregz.compose.io.Initializer
+import com.tregz.compose.er.User
 import com.tregz.app.io.Cloud
-import com.tregz.reusable.er.Initializer.Companion.DEFAULT
+import com.tregz.compose.io.Initializer.Companion.DEFAULT
 
 @Composable
 fun App(subject: String = DEFAULT) {

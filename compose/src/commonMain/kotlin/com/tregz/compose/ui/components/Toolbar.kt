@@ -20,8 +20,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.tregz.reusable.er.Strings
-import com.tregz.reusable.er.User
+import androidx.compose.ui.unit.sp
+import com.tregz.compose.ai.Strings
+import com.tregz.compose.er.User
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.painterResource
 import tregz.compose.generated.resources.Res
@@ -40,7 +41,7 @@ fun Toolbar(
     toSettings: suspend () -> Unit
 ) {
     Box(
-        modifier = Modifier.width(360.dp),
+        modifier = Modifier.width(380.dp),
         contentAlignment = Alignment.Center
     ) {
         val scope = rememberCoroutineScope()
@@ -74,37 +75,41 @@ fun Toolbar(
             modifier = Modifier.wrapContentWidth(),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Row(modifier = Modifier.width(285.dp)) {
+            Row(modifier = Modifier.width(280.dp)) {
                 Text(
                     strings().txTitle,
                     textAlign = TextAlign.Start,
-                    modifier = Modifier.width(130.dp).clickable(
+                    fontSize = 13.sp,
+                    modifier = Modifier.width(120.dp).clickable(
                         interactionSource = null,
                         indication = null,
                         onClick = { scope.launch { toSettings() } }))
-                Spacer(modifier = Modifier.width(25.dp))
+                Spacer(modifier = Modifier.width(40.dp))
                 Text(
                     user().username ?: strings().txAnonymous,
                     textAlign = TextAlign.End,
-                    modifier = Modifier.width(130.dp).clickable(
+                    fontSize = 13.sp,
+                    modifier = Modifier.width(120.dp).clickable(
                         interactionSource = null,
                         indication = null,
                         onClick = { scope.launch { toLogin() } }))
             }
-            Row(modifier = Modifier.width(285.dp)) {
+            Row(modifier = Modifier.width(280.dp)) {
                 Text(
                     subject(),
                     textAlign = TextAlign.Start,
-                    modifier = Modifier.width(130.dp).clickable(
+                    fontSize = 13.sp,
+                    modifier = Modifier.width(120.dp).clickable(
                         interactionSource = null,
                         indication = null,
                         onClick = { scope.launch { toSettings() } }))
-                Spacer(modifier = Modifier.width(25.dp))
+                Spacer(modifier = Modifier.width(40.dp))
                 Text(
                     if (user().username?.isEmpty() == false)
                         strings().btLogoutText else strings().btLoginText,
                     textAlign = TextAlign.End,
-                    modifier = Modifier.width(130.dp).clickable(
+                    fontSize = 13.sp,
+                    modifier = Modifier.width(120.dp).clickable(
                         interactionSource = null,
                         indication = null,
                         onClick = { scope.launch { toLogin() } }))

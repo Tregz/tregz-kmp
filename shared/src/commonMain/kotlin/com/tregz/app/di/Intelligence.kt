@@ -2,9 +2,9 @@ package com.tregz.app.di
 
 import com.tregz.app.ai.Texts
 import com.tregz.app.ai.Subjects
-import com.tregz.compose.di.Creator
-import com.tregz.compose.di.Intelligence
-import com.tregz.compose.di.Translator
+import com.tregz.compose.ai.Creator
+import com.tregz.compose.ai.Intelligence
+import com.tregz.compose.ai.Translator
 
 class IntelligenceShared : Intelligence {
     override val creator: Creator? by lazy { Subjects() }

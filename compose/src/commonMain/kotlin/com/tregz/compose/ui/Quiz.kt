@@ -28,10 +28,10 @@ import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 import com.tregz.compose.ui.components.Container
 import com.tregz.compose.ui.components.Layout
-import com.tregz.reusable.er.Ask
-import com.tregz.reusable.er.Strings
-import com.tregz.reusable.er.Trivia
-import com.tregz.reusable.er.User
+import com.tregz.compose.er.Ask
+import com.tregz.compose.ai.Strings
+import com.tregz.compose.er.Trivia
+import com.tregz.compose.er.User
 import kotlin.collections.set
 
 @Composable

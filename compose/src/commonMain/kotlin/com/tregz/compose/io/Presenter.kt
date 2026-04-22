@@ -1,16 +1,13 @@
 package com.tregz.compose.io
 
-import com.tregz.compose.di.Intelligence
-import com.tregz.reusable.di.Backend
-import com.tregz.reusable.di.console
-import com.tregz.reusable.di.language
-import com.tregz.reusable.di.platform
-import com.tregz.reusable.er.Ask
-import com.tregz.reusable.er.Initializer
-import com.tregz.reusable.er.Response
-import com.tregz.reusable.er.Strings
-import com.tregz.reusable.er.Trivia
-import com.tregz.reusable.er.User
+import com.tregz.compose.ai.Intelligence
+import com.tregz.compose.io.cloud.Backend
+import com.tregz.compose.di.console
+import com.tregz.compose.di.language
+import com.tregz.compose.er.Ask
+import com.tregz.compose.ai.Strings
+import com.tregz.compose.er.Trivia
+import com.tregz.compose.er.User
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -60,13 +57,19 @@ class Presenter(
         scope.launch {
             try {
                 console.log(file, ::launch.name, "Should get cloud quiz")
-                 if (_subject.value != Initializer.DEFAULT &&
-                     !(backend.exercise?.exists(_subject.value) ?: false)) {
-                     console.log(file, ::launch.name, "Validate subject")
-                     intelligence.creator?.submit(_subject.value)?.result?.let {
-                         _subject.value = it
-                     }
-                 }
+                val subjects = backend.exam?.all()
+                for (subject in subjects ?: emptyList()) {
+                    console.log(file, ::launch.name, "Subject: $subject")
+                }
+
+                if (_subject.value != Initializer.DEFAULT &&
+                    !(backend.exam?.exists(_subject.value) ?: false)
+                ) {
+                    console.log(file, ::launch.name, "Validate subject")
+                    intelligence.creator?.submit(_subject.value)?.result?.let {
+                        _subject.value = it
+                    }
+                }
                 quiz()
             } catch (ex: Throwable) {
                 console.log(file, ::launch.name, ex.message)
@@ -107,7 +110,7 @@ class Presenter(
     fun next(success: Boolean) {
         detached.launch {
             try {
-                backend.exercise?.update(_trivia.value.id, _question.value.index, success)
+                backend.exam?.update(_trivia.value.id, _question.value.index, success)
                 if (_user.value.email != null)
                     backend.account?.upload(_user.value)
             } catch (ex: Throwable) {
@@ -129,7 +132,7 @@ class Presenter(
     }
 
     suspend fun quiz() {
-        backend.exercise?.retrieve(_subject.value) { data ->
+        backend.exam?.retrieve(_subject.value) { data ->
             intelligence.translator?.localize(data)
         }?.let {
             it.user = { _user.value }
@@ -142,7 +145,7 @@ class Presenter(
                     _trivia.value = it
                     first()
                 }
-                it.id = backend.exercise?.insert(it)
+                it.id = backend.exam?.insert(it)
                 translate(it)
             }
         }
@@ -160,7 +163,7 @@ class Presenter(
         }
     }
 
-    suspend fun submit(subject: String) : Response<String> {
+    suspend fun submit(subject: String): Response<String> {
         val response = intelligence.creator?.submit(subject)
         if (_subject.value != response?.result) {
             response?.result?.let {

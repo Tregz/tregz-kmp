@@ -1,12 +1,12 @@
 package com.tregz.app.ai
 
 import com.tregz.app.di.logging
-import com.tregz.compose.di.Translator
+import com.tregz.compose.ai.Translator
 import com.tregz.app.io.Cloud
-import com.tregz.reusable.er.Localized
-import com.tregz.reusable.er.Strings
-import com.tregz.reusable.er.Trivia
-import com.tregz.reusable.di.language
+import com.tregz.compose.ai.Localized
+import com.tregz.compose.ai.Strings
+import com.tregz.compose.er.Trivia
+import com.tregz.compose.di.language
 import dev.shreyaspatil.ai.client.generativeai.type.ServerException
 import dev.shreyaspatil.ai.client.generativeai.type.content
 import io.ktor.client.network.sockets.SocketTimeoutException

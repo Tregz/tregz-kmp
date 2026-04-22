@@ -1,14 +1,11 @@
 package com.tregz.app.io
 
-import com.tregz.app.di.logging
-import com.tregz.reusable.di.Account
-import com.tregz.reusable.di.Backend
-import com.tregz.reusable.di.Exercise
-import com.tregz.reusable.di.Interpret
-import com.tregz.reusable.di.language
-import com.tregz.reusable.er.Ask
-import com.tregz.reusable.er.Localized
-import com.tregz.reusable.er.Trivia
+import com.tregz.compose.io.cloud.Account
+import com.tregz.compose.io.cloud.Backend
+import com.tregz.compose.io.cloud.Exam
+import com.tregz.compose.io.cloud.Interpret
+import com.tregz.compose.di.language
+import com.tregz.compose.ai.Localized
 import dev.gitlive.firebase.Firebase
 import dev.gitlive.firebase.analytics.analytics
 import dev.gitlive.firebase.auth.auth
@@ -21,7 +18,7 @@ object Cloud : Backend {
 
     override val account: Account by lazy { Member() }
     override val interpret: Interpret by lazy { Localize() }
-    override val exercise: Exercise by lazy { Interrogate() }
+    override val exam: Exam by lazy { Interrogate() }
 
     override fun initialize(platform: String) {
         try {

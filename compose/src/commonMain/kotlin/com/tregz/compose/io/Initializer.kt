@@ -1,0 +1,13 @@
+package com.tregz.compose.io
+
+import com.tregz.compose.er.User
+
+data class Initializer(
+    val subject: String = DEFAULT,
+    val user: User = User(null, null, null)
+) {
+
+    companion object {
+        const val DEFAULT = "The Beatles"
+    }
+}

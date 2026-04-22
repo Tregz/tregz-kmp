@@ -1,10 +1,10 @@
 package com.tregz.app
 
 
-import com.tregz.reusable.er.Ask
-import com.tregz.reusable.er.Difficulty
-import com.tregz.reusable.er.Trivia
-import com.tregz.reusable.er.User
+import com.tregz.compose.er.Ask
+import com.tregz.compose.er.Difficulty
+import com.tregz.compose.er.Trivia
+import com.tregz.compose.er.User
 import kotlin.test.Test
 import kotlin.test.assertEquals
 

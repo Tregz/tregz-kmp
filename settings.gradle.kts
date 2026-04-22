@@ -33,6 +33,5 @@ dependencyResolutionManagement {
 
 include(":android")
 include(":shared")
-include(":reusable")
 include(":compose")
 

@@ -1,7 +1,7 @@
 package com.tregz.app.er
 
 import com.tregz.app.di.logging
-import com.tregz.reusable.er.User
+import com.tregz.compose.er.User
 import dev.gitlive.firebase.firestore.CollectionReference
 import dev.gitlive.firebase.firestore.DocumentSnapshot
 
