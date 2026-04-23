@@ -13,6 +13,7 @@ import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -110,11 +111,12 @@ fun Home(initializer: Initializer, backend: Backend, intelligence: Intelligence)
                         /*0*/ Route.Settings.page -> {
                         Settings(
                             { subject },
+                            { presenter.all() },
                             { players },
                             { strings },
                             { trivia },
-                            { subject ->
-                                presenter.submit(subject)
+                            { subject, isValid ->
+                                presenter.submit(subject, isValid)
                             }, {
                                 presenter.translate(trivia)
                             })

@@ -1,5 +1,6 @@
 package com.tregz.compose.ui
 
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.FlowColumn
 import androidx.compose.foundation.layout.FlowRow
@@ -32,6 +33,7 @@ import com.tregz.compose.er.Ask
 import com.tregz.compose.ai.Strings
 import com.tregz.compose.er.Trivia
 import com.tregz.compose.er.User
+import kotlinx.coroutines.launch
 import kotlin.collections.set
 
 @Composable
@@ -72,7 +74,10 @@ fun Quiz(
                             onClick = { selected.value = option })
 
                         Text(
-                            option.first, modifier = Modifier.weight(1f),
+                            option.first, modifier = Modifier.weight(1f).clickable(
+                                interactionSource = null,
+                                indication = null,
+                                onClick = { selected.value = option  }),
                             fontWeight = if (isAnswerRevealed &&
                                 question().value.answers.first { it.second }.first == option.first
                             )

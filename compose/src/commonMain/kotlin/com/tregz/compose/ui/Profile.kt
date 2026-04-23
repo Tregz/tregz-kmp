@@ -93,8 +93,6 @@ fun Profile(
 //                                    }
             content = {
                 Text(
-                    // Guard Firebase access in Preview mode
-                    //if (!isPreview && Firebase.auth.currentUser?.email != null)
                     if (user().username?.isEmpty() == false)
                         strings().btLogoutText
                     else strings().btLoginText

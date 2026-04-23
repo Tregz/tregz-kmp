@@ -40,6 +40,8 @@ class Presenter(
     private var _subject = MutableStateFlow(initializer.subject)
     var subject: StateFlow<String> = _subject.asStateFlow()
 
+    private var subjects = listOf(Initializer.DEFAULT)
+
     private val _trivia = MutableStateFlow(
         Trivia(
             subject.value,
@@ -57,11 +59,6 @@ class Presenter(
         scope.launch {
             try {
                 console.log(file, ::launch.name, "Should get cloud quiz")
-                val subjects = backend.exam?.all()
-                for (subject in subjects ?: emptyList()) {
-                    console.log(file, ::launch.name, "Subject: $subject")
-                }
-
                 if (_subject.value != Initializer.DEFAULT &&
                     !(backend.exam?.exists(_subject.value) ?: false)
                 ) {
@@ -75,6 +72,12 @@ class Presenter(
                 console.log(file, ::launch.name, ex.message)
             }
         }
+    }
+
+    suspend fun all(): List<String> {
+        console.log(file, ::all.name, "subjects: ${subjects.size}")
+        if (subjects.size == 1) subjects = backend.exam?.all() ?: listOf(Initializer.DEFAULT)
+        return subjects
     }
 
     private suspend fun board() {
@@ -163,13 +166,20 @@ class Presenter(
         }
     }
 
-    suspend fun submit(subject: String): Response<String> {
-        val response = intelligence.creator?.submit(subject)
+    suspend fun submit(subject: String, isValid: Boolean): Response<String> {
+        val response = if (!isValid)
+            intelligence.creator?.submit(subject)
+        else
+            Response(subject)
+
         if (_subject.value != response?.result) {
             response?.result?.let {
-                _subject.value
+                _subject.value = it
                 quiz()
             }
+        } else if (_subject.value != subject) {
+            _subject.value = subject
+            quiz()
         }
         return response ?: Response(subject)
     }

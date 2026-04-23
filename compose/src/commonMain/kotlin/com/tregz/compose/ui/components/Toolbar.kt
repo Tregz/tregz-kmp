@@ -51,11 +51,11 @@ fun Toolbar(
             modifier = Modifier.padding(start = 32.dp, end = 32.dp)
         )
         Row(modifier = Modifier.fillMaxWidth()) {
-            Button(Res.drawable.ic_question_mark,
+            Icon(Res.drawable.ic_question_mark,
                 strings().btSettingText,
                 { scope.launch { toSettings() } })
             Spacer(modifier = Modifier.weight(1f))
-            Button(if (user().username?.isEmpty() == false)
+            Icon(if (user().username?.isEmpty() == false)
                     Res.drawable.ic_account_on
                 else Res.drawable.ic_account_off,
                 strings().btLoginText,

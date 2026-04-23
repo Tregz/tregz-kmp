@@ -16,6 +16,8 @@ import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
@@ -45,9 +47,11 @@ import com.tregz.compose.ui.components.Layout
 import com.tregz.compose.ui.popups.Clipboard
 import com.tregz.compose.io.Response
 import com.tregz.compose.ai.Strings
+import com.tregz.compose.di.console
 import com.tregz.compose.er.Trivia
 import com.tregz.compose.er.User
 import com.tregz.compose.di.language
+import com.tregz.compose.io.Initializer
 import kotlinx.coroutines.launch
 import tregz.compose.generated.resources.Res
 import tregz.compose.generated.resources.ic_done
@@ -58,30 +62,80 @@ import tregz.compose.generated.resources.ic_undo
 @Composable
 fun Settings(
     subject: () -> String,
+    subjects: suspend () -> List<String>,
     players: () -> List<User>,
     strings: () -> Strings,
     trivia: () -> Trivia,
-    onSubjectChanged: suspend (String) -> Response<String>,
+    onSubjectChanged: suspend (String, Boolean) -> Response<String>,
     onReloadTranslations: () -> Unit
 ) {
     Layout({
         Row(verticalAlignment = Alignment.CenterVertically) {
+            val scope = rememberCoroutineScope()
             var subject by remember { mutableStateOf(subject()) }
+            var subjects by remember { mutableStateOf( listOf(Initializer.DEFAULT)) }
+            var isSelectable by remember { mutableStateOf(false) }
             var isEditing by remember { mutableStateOf(false) }
             var isProgressShown by remember { mutableStateOf(false) }
             var isSubjectError by remember { mutableStateOf(false) }
 
             if (isEditing) {
-                com.tregz.compose.ui.components.Button(Res.drawable.ic_undo, strings().btUndo) {
+                Icon(Res.drawable.ic_undo, strings().btUndo) {
                     subject = subject()
                     isSubjectError = false
                 }
             } else {
-                Icon(Res.drawable.ic_quiz, strings().tfSubjectLabel)
+                Icon(Res.drawable.ic_quiz, strings().tfSubjectLabel) {
+                    if (!isProgressShown) {
+                        console.log("Settings", "Icon", "size ${subjects.size}")
+                        if (!isSelectable && subjects.size == 1)
+                            scope.launch {
+                                isProgressShown = true
+                                subjects = subjects()
+                                isProgressShown = false
+                            }
+                        isSelectable = !isSelectable
+                    }
+                }
             }
 
             Column {
-                if (isEditing) {
+                if (isSelectable) {
+                    Box {
+                        Text(
+                            subject,
+                            color = Color.White,
+                            modifier = Modifier.width(240.dp).height(56.dp)
+                                .background(Color(0xFFCE9720), RoundedCornerShape(10))
+                                .padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 8.dp)
+                                .wrapContentHeight(align = Alignment.CenterVertically)
+                        )
+                        DropdownMenu(
+                            expanded = isSelectable,
+                            onDismissRequest = { isSelectable = false },
+                            modifier = Modifier.width(240.dp)
+                        ) {
+                            subjects.forEach { selection ->
+                                DropdownMenuItem(
+                                    text = { Text(selection) },
+                                    onClick = {
+                                        if (subject != selection) {
+                                            isProgressShown = true
+                                            scope.launch {
+                                                val response = onSubjectChanged(selection, true)
+                                                if (response.error == null)
+                                                    subject = selection
+                                                isProgressShown = false
+                                            }
+                                        }
+                                        isSelectable = false
+                                    }
+                                )
+                            }
+                        }
+                    }
+                    Spacer(modifier = Modifier.height(8.dp))
+                } else if (isEditing) {
                     OutlinedTextField(
                         modifier = Modifier.width(240.dp),
                         value = subject,
@@ -113,7 +167,6 @@ fun Settings(
             var resource by remember { mutableStateOf(Res.drawable.ic_edit) }
             var description by remember { mutableStateOf(strings().btEdit) }
 
-            val scope = rememberCoroutineScope()
             fun onEditingEnd() {
                 isEditing = !isEditing
                 resource = if (isEditing) Res.drawable.ic_done else Res.drawable.ic_edit
@@ -138,12 +191,12 @@ fun Settings(
                 }
             }
             if (!isProgressShown) {
-                com.tregz.compose.ui.components.Button(resource, description) {
+                Icon(resource, description) {
                     if (isEditing) {
                         if (subject() != subject) {
                             isProgressShown = true
                             scope.launch {
-                                val response = onSubjectChanged(subject)
+                                val response = onSubjectChanged(subject, false)
                                 if (response.error != null) {
                                     isSubjectError = true
                                     return@launch
@@ -183,9 +236,9 @@ fun Settings(
     }, {
         var showDialog by remember { mutableStateOf(false) }
         if (showDialog) {
-            Clipboard("https://tregz.com/?quiz=${trivia().name}", strings, {
+            Clipboard("https://tregz.com/?quiz=${trivia().name}", strings) {
                 showDialog = false
-            })
+            }
         }
         Button(
             onClick = { showDialog = true },
@@ -234,10 +287,11 @@ fun Settings() {
         val user = User(null, null, null)
         Settings(
             { "The Beatles" },
+            { listOf("The Beatles", "The Rolling Stones") },
             { emptyList() },
             { Strings.instance },
-            { Trivia("The Beatles", emptyList(), { user }) },
-            { Response() },
+            { Trivia("The Beatles", emptyList()) { user } },
+            { _,_ -> Response() },
             {})
     }
 }

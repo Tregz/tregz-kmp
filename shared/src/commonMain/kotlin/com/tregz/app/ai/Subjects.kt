@@ -44,6 +44,7 @@ class Subjects : Creator {
             } ?: Response(exception = Exception("AI error"))
         } catch (ex: Throwable) {
             logging.log(file, ::initialize.name, ex.message)
+            // TODO Response(subject) if AI is busy
             Response(throwable = ex)
         }
     }
