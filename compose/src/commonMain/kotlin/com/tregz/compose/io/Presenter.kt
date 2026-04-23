@@ -12,6 +12,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import kotlin.collections.set
 
 class Presenter(
     initializer: Initializer,
@@ -110,17 +111,17 @@ class Presenter(
         }
     }
 
-    fun next(success: Boolean) {
-        detached.launch {
-            try {
-                backend.exam?.update(_trivia.value.id, _question.value.index, success)
-                if (_user.value.email != null)
-                    backend.account?.upload(_user.value)
-            } catch (ex: Throwable) {
-                console.log(file, ::next.name, ex.message)
+    fun member(context: Any?) {
+        if (_user.value.id == null) {
+            detached.launch {
+                backend.account?.observe(context, _user.value) {
+                    _user.value = it
+                }
             }
         }
+    }
 
+    fun next() {
         val answered = _user.value.board(_trivia.value.id).scores.map { it.key }
         var question: IndexedValue<Ask>? = null
         while (question == null && _trivia.value.questions.size > i) {
@@ -156,12 +157,21 @@ class Presenter(
         board()
     }
 
-    fun reauth(context: Any?) {
-        if (_user.value.id == null) {
-            detached.launch {
-                backend.account?.observe(context, _user.value) {
-                    _user.value = it
+    fun record(success: Boolean, onUpdated: () -> Unit) {
+        detached.launch {
+            try {
+                val position = _question.value.index
+                _trivia.value.id?.let {
+                    _user.value.quizzes[it] = _user.value.board(it).points
+                    _user.value.board(it).scores[position.toString()] = success
+                    onUpdated()
+                    backend.exam?.update(it, position, success)
                 }
+
+                if (_user.value.email != null)
+                    backend.account?.upload(_user.value)
+            } catch (ex: Throwable) {
+                console.log(file, ::next.name, ex.message)
             }
         }
     }

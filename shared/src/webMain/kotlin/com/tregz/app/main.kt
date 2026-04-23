@@ -5,7 +5,7 @@ import androidx.compose.ui.window.ComposeViewport
 import com.tregz.app.di.IntelligenceShared
 import com.tregz.app.di.Secrets
 import com.tregz.app.di.secrets
-import com.tregz.app.io.Cloud
+import com.tregz.app.io.cloud.Cloud
 import com.tregz.app.io.Window
 import com.tregz.app.ui.App
 import com.tregz.compose.ui.Embedded

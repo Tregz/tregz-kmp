@@ -2,7 +2,7 @@ package com.tregz.app.ai
 
 import com.tregz.app.di.logging
 import com.tregz.compose.ai.Translator
-import com.tregz.app.io.Cloud
+import com.tregz.app.io.cloud.Cloud
 import com.tregz.compose.ai.Localized
 import com.tregz.compose.ai.Strings
 import com.tregz.compose.er.Trivia

@@ -13,7 +13,6 @@ import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -56,7 +55,7 @@ fun Home(initializer: Initializer, backend: Backend, intelligence: Intelligence)
     val subject by presenter.subject.collectAsState()
     val trivia by presenter.trivia.collectAsState()
     val user by presenter.user.collectAsState()
-    presenter.reauth(runtime.getContext())
+    presenter.member(runtime.getContext())
 
     val isPreview = runtime.isPreview()
     console.log("Home", "Create", "isPreview $isPreview")
@@ -127,9 +126,8 @@ fun Home(initializer: Initializer, backend: Backend, intelligence: Intelligence)
                             { user },
                             { question },
                             { strings },
-                            {
-                                presenter.next(it)
-                            })
+                            { success, onUpdated -> presenter.record(success, { onUpdated() }) },
+                            { presenter.next() })
                     }
                         /*2*/ Route.Profile.page -> {
                         val context = runtime.getContext()

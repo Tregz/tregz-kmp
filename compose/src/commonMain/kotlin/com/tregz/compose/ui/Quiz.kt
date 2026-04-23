@@ -42,7 +42,8 @@ fun Quiz(
     user: () -> User,
     question: () -> IndexedValue<Ask>,
     strings: () -> Strings,
-    toNext: (Boolean) -> Unit
+    record: (Boolean, onUpdated: () -> Unit) -> Unit,
+    toNext: () -> Unit
 ) {
     var isAnswerRevealed by remember { mutableStateOf(false) }
     val selected = remember { mutableStateOf<Pair<String, Boolean>?>(null) }
@@ -90,15 +91,12 @@ fun Quiz(
             Button(onClick = {
                 isAnswerRevealed = !isAnswerRevealed
                 if (isAnswerRevealed) {
-                    val success = selected.value?.second ?: false
-                    user().board(trivia().id).scores[question().index.toString()] = success
-                    trivia().id?.let {
-                        user().quizzes[it] = user().board(trivia().id).points
+                    record(selected.value?.second ?: false) {
+                        points = user().board(trivia().id).points
+                        answered = user().board(trivia().id).answered
                     }
-                    points = user().board(trivia().id).points
-                    answered = user().board(trivia().id).answered
                 } else {
-                    toNext(selected.value?.second ?: false)
+                    toNext()
                     selected.value = null
                 }
             }) {
@@ -131,6 +129,7 @@ fun Quiz() {
                 )
             },
             { Strings.instance },
+            { _, _ -> },
             {})
     }
 }

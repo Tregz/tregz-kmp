@@ -6,7 +6,7 @@ import com.tregz.app.di.logging
 import com.tregz.compose.ui.Home
 import com.tregz.compose.io.Initializer
 import com.tregz.compose.er.User
-import com.tregz.app.io.Cloud
+import com.tregz.app.io.cloud.Cloud
 import com.tregz.compose.io.Initializer.Companion.DEFAULT
 
 @Composable

@@ -2,7 +2,7 @@ package com.tregz.app
 
 import androidx.test.core.app.ApplicationProvider
 import com.tregz.app.di.language
-import com.tregz.app.io.Cloud
+import com.tregz.app.io.cloud.Cloud
 import dev.gitlive.firebase.Firebase
 import dev.gitlive.firebase.initialize
 import io.mockk.every
