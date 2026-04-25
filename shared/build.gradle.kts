@@ -1,5 +1,6 @@
 import org.gradle.api.tasks.Copy
 import org.jetbrains.kotlin.gradle.plugin.mpp.apple.XCFramework
+import sun.jvmstat.monitor.MonitoredVmUtil.jvmArgs
 
 plugins {
     alias(libs.plugins.androidMultiplatform)
@@ -7,6 +8,7 @@ plugins {
     alias(libs.plugins.composeCompiler)
     alias(libs.plugins.kotlinMultiplatform)
     alias(libs.plugins.kotlinSerialization)
+    id("dev.mokkery") version "3.3.0"
 }
 
 kotlin {
@@ -136,11 +138,10 @@ kotlin {
             implementation(libs.androidx.test.runner)
             implementation(libs.dotenv.kotlin)
             implementation(libs.kotlin.test)
-            implementation(libs.mockk.v11317)
         }
 
         getByName("androidHostTest") .dependencies {
-            implementation(libs.mockk.v11317)
+            implementation(libs.mockk)
         }
     }
 }

@@ -33,8 +33,6 @@ import com.tregz.compose.er.Ask
 import com.tregz.compose.ai.Strings
 import com.tregz.compose.er.Trivia
 import com.tregz.compose.er.User
-import kotlinx.coroutines.launch
-import kotlin.collections.set
 
 @Composable
 fun Quiz(

@@ -4,7 +4,7 @@ plugins {
     alias(libs.plugins.composeCompiler)
     alias(libs.plugins.firebase.crashlytics)
     alias(libs.plugins.google.services)
-    id("de.mannodermaus.android-junit5")
+    id("de.mannodermaus.android-junit")
 }
 
 kotlin {
@@ -37,15 +37,23 @@ kotlin {
     }
 
     dependencies {
+        implementation(projects.shared)
+        debugImplementation(projects.shared)
+        androidTestImplementation(projects.shared)
+        androidTestImplementation(projects.compose)
+
         implementation(libs.androidx.activity.compose)
         implementation(libs.compose.uiToolingPreview)
         implementation(libs.compose.components.resources)
         implementation(libs.firebase.crashlytics)
-        implementation(projects.shared)
+
         debugImplementation(libs.compose.uiTooling)
-        androidTestImplementation(libs.firebase.crashlytics)
+
+        androidTestImplementation(libs.firebase.auth)
+        androidTestImplementation(libs.android.test.core)
+        androidTestRuntimeOnly(libs.android.test.runner)
         androidTestImplementation(libs.junit.jupiter.api)
-        androidTestImplementation(libs.mockk.v11317)
         androidTestImplementation(libs.kotlinx.coroutines.test)
+        androidTestImplementation(libs.mockk.android)
     }
 }
