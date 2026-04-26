@@ -4,7 +4,7 @@ import com.tregz.compose.di.console
 
 class LoggingJS : Logging {
 
-    override fun log(file: String?, function: String, message: String?) {
+    override fun debug(file: String?, function: String, message: String?) {
         console.log(file, function, message)
     }
 }

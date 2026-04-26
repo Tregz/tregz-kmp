@@ -28,7 +28,7 @@ class Resources(
                         _strings.value = it
                         console.log(file, ::launch.name, "Cloud strings")
                     } ?: run {
-                        intelligence.translator?.initialize()?.let {
+                        intelligence.translator?.generate()?.let {
                             _strings.value = it
                             detached.launch {
                                 try {

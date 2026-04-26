@@ -52,7 +52,7 @@ class AuthAndroid : Auth {
                 })
             } catch (ex: GetCredentialException) {
                 val message = "type=${ex.type} message=${ex.message}"
-                logging.log(file, ::login.name, message)
+                logging.debug(file, ::login.name, message)
                 return Response(exception = ex)
             }
         }

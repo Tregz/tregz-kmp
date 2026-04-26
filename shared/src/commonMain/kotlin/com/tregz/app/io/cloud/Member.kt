@@ -22,7 +22,7 @@ class Member : Account {
                 Firebase.auth.currentUser?.uid
             )
         } catch (ex: Exception) {
-            logging.log(file, ::current.name, ex.message)
+            logging.debug(file, ::current.name, ex.message)
             User(null, null, null)
         }
     }
@@ -40,7 +40,7 @@ class Member : Account {
                     onAuthStateChanged(sync(it))
             }
         } catch (ex: Throwable) {
-            logging.log(file, ::observe.name, ex.message)
+            logging.debug(file, ::observe.name, ex.message)
         }
     }
 
@@ -65,13 +65,13 @@ class Member : Account {
             try {
                 val response = auth.login(context)
                 response.result?.let { user ->
-                    logging.log(file, ::retrieve.name, "User: ${user.email}")
+                    logging.debug(file, ::retrieve.name, "User: ${user.email}")
                     return sync(user)
                 } ?: run {
-                    logging.log(file, ::retrieve.name, response.throwable?.message)
+                    logging.debug(file, ::retrieve.name, response.throwable?.message)
                 }
             } catch (ex: Throwable) {
-                logging.log(file, ::retrieve.name, ex.message)
+                logging.debug(file, ::retrieve.name, ex.message)
                 ex.message?.let { onAuthFailure(it) }
             }
         } else {
@@ -92,7 +92,7 @@ class Member : Account {
 
         user.uid?.let {
             val documents = collection.where { "uid".equalTo(user.uid) }.get().documents
-            logging.log(file, ::sync.name, "documents: ${documents.size}")
+            logging.debug(file, ::sync.name, "documents: ${documents.size}")
             documents.firstOrNull()?.let { document ->
                 val data = document.data<User>()
                 data.id = document.id
@@ -120,7 +120,7 @@ class Member : Account {
     }
 
     override suspend fun upload(user: User) {
-        logging.log(file, "upload", "Should update user ${user.id}")
+        logging.debug(file, "upload", "Should update user ${user.id}")
         if (Firebase.auth.currentUser == null || user.id == null) return
         val collection = Firebase.firestore.collection("users")
         user.id?.let {

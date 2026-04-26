@@ -1,6 +1,5 @@
 import org.gradle.api.tasks.Copy
 import org.jetbrains.kotlin.gradle.plugin.mpp.apple.XCFramework
-import sun.jvmstat.monitor.MonitoredVmUtil.jvmArgs
 
 plugins {
     alias(libs.plugins.androidMultiplatform)

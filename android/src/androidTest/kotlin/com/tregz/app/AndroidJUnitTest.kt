@@ -31,7 +31,7 @@ class AndroidJUnitTest {
 
     @Test
     fun resources() = runTest {
-        val strings = Texts().initialize()
+        val strings = Texts().generate()
         assertEquals("Tregz | Quiz", strings?.txTitle)
         assertEquals("Anonyme", strings?.txAnonymous)
     }

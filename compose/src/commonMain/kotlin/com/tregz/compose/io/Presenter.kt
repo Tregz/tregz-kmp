@@ -13,6 +13,8 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 import kotlin.collections.set
+import kotlin.text.append
+import kotlin.text.insert
 
 class Presenter(
     initializer: Initializer,
@@ -136,20 +138,30 @@ class Presenter(
     }
 
     suspend fun quiz() {
-        backend.exam?.retrieve(_subject.value) { data ->
+        console.log(file, ::quiz.name, "Should get data")
+        backend.exam?.retrieve(_subject.value, { data ->
+            console.log(file, ::quiz.name, "Should append new data")
+            intelligence.creator?.append(data)?.let { ask ->
+                data.questions = data.questions.toMutableList().apply { add(ask) }.toList()
+                data.id?.let { backend.exam?.insert(it, ask) }
+                console.log(file, ::quiz.name, "New answer generated")
+            }
+        }) { data ->
             intelligence.translator?.localize(data)
         }?.let {
             it.user = { _user.value }
             _trivia.value = it
             first()
         } ?: run {
-            intelligence.creator?.initialize(_subject.value) { _user.value }?.let {
+            console.log(file, ::quiz.name, "Will generate new data")
+            intelligence.creator?.generate(_subject.value) { _user.value }?.let {
                 if (language.code == "en") {
                     it.user = { _user.value }
                     _trivia.value = it
                     first()
                 }
                 it.id = backend.exam?.insert(it)
+                // TODO
                 translate(it)
             }
         }

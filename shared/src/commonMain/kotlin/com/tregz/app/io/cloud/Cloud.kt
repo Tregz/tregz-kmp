@@ -6,6 +6,8 @@ import com.tregz.compose.io.cloud.Exam
 import com.tregz.compose.io.cloud.Interpret
 import com.tregz.compose.di.language
 import com.tregz.compose.ai.Localized
+import com.tregz.compose.di.console
+import com.tregz.compose.er.Ask
 import dev.gitlive.firebase.Firebase
 import dev.gitlive.firebase.analytics.analytics
 import dev.gitlive.firebase.auth.auth
@@ -17,8 +19,8 @@ object Cloud : Backend {
     private val file = Cloud::class.simpleName
 
     override val account: Account by lazy { Member() }
-    override val interpret: Interpret by lazy { Localize() }
     override val exam: Exam by lazy { Interrogate() }
+    override val interpret: Interpret by lazy { Localize() }
 
     override fun initialize(platform: String) {
         try {
@@ -28,14 +30,7 @@ object Cloud : Backend {
             ))
         } catch (ex: Exception) {
             // Firebase may not be initialized
-            println(ex.message)
+            console.log(file, ::initialize.name, ex.message)
         }
-    }
-
-    suspend fun localize(id: String, data: List<Localized>) {
-        if (Firebase.auth.currentUser == null) Firebase.auth.signInAnonymously()
-        val collection = Firebase.firestore.collection("quizzes")
-        val path = FieldPath("strings", language.code)
-        collection.document(id).update(path  to data)
     }
 }

@@ -38,7 +38,6 @@ kotlin {
 
     dependencies {
         implementation(projects.shared)
-        debugImplementation(projects.shared)
         androidTestImplementation(projects.shared)
         androidTestImplementation(projects.compose)
 
@@ -47,13 +46,11 @@ kotlin {
         implementation(libs.compose.components.resources)
         implementation(libs.firebase.crashlytics)
 
-        debugImplementation(libs.compose.uiTooling)
-
         androidTestImplementation(libs.firebase.auth)
         androidTestImplementation(libs.android.test.core)
-        androidTestRuntimeOnly(libs.android.test.runner)
         androidTestImplementation(libs.junit.jupiter.api)
         androidTestImplementation(libs.kotlinx.coroutines.test)
         androidTestImplementation(libs.mockk.android)
+        androidTestRuntimeOnly(libs.android.test.runner)
     }
 }

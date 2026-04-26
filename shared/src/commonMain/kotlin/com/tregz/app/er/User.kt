@@ -13,7 +13,7 @@ suspend fun User.retrieve(
     data.id = document.id
 
     if (uid != data.uid) {
-        logging.log(User::class.simpleName, ::retrieve.name, "Update uid: $uid")
+        logging.debug(User::class.simpleName, ::retrieve.name, "Update uid: $uid")
         collection.document(document.id).updateFields { "uid" to uid }
         data.uid = uid
     }

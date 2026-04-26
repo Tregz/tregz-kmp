@@ -15,11 +15,11 @@ object Gemini {
         try {
             GenerativeModel("gemini-3.1-flash-lite-preview", secret)
         } catch (ex: Throwable) {
-            logging.log(file, ::flash.name, ex.message)
+            logging.debug(file, ::flash.name, ex.message)
             try {
                 GenerativeModel("gemini-2.0-flash-lite", secret)
             } catch (ex: Throwable) {
-                logging.log(file, ::flash.name, ex.message)
+                logging.debug(file, ::flash.name, ex.message)
                 null
             }
         }

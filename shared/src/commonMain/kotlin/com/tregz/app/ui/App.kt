@@ -14,7 +14,7 @@ fun App(subject: String = DEFAULT) {
     val user = try {
         Cloud.account.current()
     } catch (ex: Exception) {
-        logging.log(Cloud::class.simpleName, "current user", ex.message)
+        logging.debug(Cloud::class.simpleName, "current user", ex.message)
         User(null, null, null)
     }
 

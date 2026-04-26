@@ -1,11 +1,20 @@
 package com.tregz.compose.io.cloud
 
+import com.tregz.compose.ai.Localized
+import com.tregz.compose.er.Ask
 import com.tregz.compose.er.Trivia
 
 interface Exam {
     suspend fun all() : List<String>
     suspend fun exists(subject: String) : Boolean
     suspend fun insert(data: Trivia) : String
-    suspend fun retrieve(subject: String, onLocalize: suspend (Trivia) -> Unit) : Trivia?
+    suspend fun insert(id: String, data: Ask)
+    suspend fun localize(id: String, data: Localized)
+    suspend fun localize(id: String, data: List<Localized>)
+    suspend fun retrieve(
+        subject: String,
+        onAppend: suspend (Trivia) -> Unit,
+        onLocalize: suspend (Trivia) -> Unit
+    ) : Trivia?
     suspend fun update(id: String?, position: Int, success: Boolean)
 }

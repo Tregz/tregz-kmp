@@ -20,7 +20,7 @@ class Localize : Interpret {
         if (!snapshot.exists) return null
         val version = snapshot.get<Int?>("version")
         if (version != Strings.VERSION_INT) {
-            logging.log(file, ::retrieve.name, "Delete outdated strings")
+            logging.debug(file, ::retrieve.name, "Delete outdated strings")
             document.delete()
             return null
         }
@@ -29,7 +29,7 @@ class Localize : Interpret {
         try {
             data = snapshot.data<Strings>()
         } catch (ex: Exception) {
-            logging.log(file, ::retrieve.name, ex.message)
+            logging.debug(file, ::retrieve.name, ex.message)
         }
         return data
     }
