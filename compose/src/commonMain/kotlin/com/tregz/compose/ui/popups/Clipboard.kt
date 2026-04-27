@@ -6,21 +6,27 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.platform.LocalClipboard
+import androidx.compose.ui.tooling.preview.Preview
 import com.tregz.compose.ai.Strings
+import com.tregz.compose.di.runtime
+import com.tregz.compose.di.share
 import com.tregz.compose.di.toClipEntry
 import kotlinx.coroutines.launch
 
 @Composable
-fun Clipboard(message: String, strings: () -> Strings, onDismiss: () -> Unit) {
+fun Clipboard(url: String, strings: () -> Strings, onDismiss: () -> Unit) {
     val clipboard = LocalClipboard.current
     val scope = rememberCoroutineScope()
+    val context = runtime.getContext()
+    // TODO share button
     AlertDialog(
         onDismissRequest = onDismiss,
         title = { Text(text = strings().btShareText) },
-        text = { Text(message) },
+        text = { Text(url) },
         confirmButton = {
             TextButton(onClick = {
-                scope.launch { clipboard.setClipEntry(message.toClipEntry()) }
+                share(url, context)
+                scope.launch { clipboard.setClipEntry(url.toClipEntry()) }
                 onDismiss()
             }) {
                 Text(strings().btCopy)
@@ -32,4 +38,10 @@ fun Clipboard(message: String, strings: () -> Strings, onDismiss: () -> Unit) {
             }
         }
     )
+}
+
+@Preview
+@Composable
+fun Clipboard() {
+    Clipboard("https://tregz.com", { Strings.instance }, {})
 }

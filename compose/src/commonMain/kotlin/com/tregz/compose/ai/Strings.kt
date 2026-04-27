@@ -10,6 +10,9 @@ class Strings(val version: Int = VERSION_INT) {
 
     val btCancel = "Cancel"
     val btCopy = "Copy"
+    val btCopyAndShare = "Copy / Share"
+    val btOpenInBrowser = "Open in browser"
+    val tvContinue = "Continue"
 
     val btDone = "Done"
     val btEdit = "Edit"
@@ -55,12 +58,12 @@ class Strings(val version: Int = VERSION_INT) {
 
     val txErrorTitle = "Error"
 
-    val txEmbedded = "View is embedded. Please, copy the URL in your browser, to enable user authentication."
+    val txEmbedded = "This view appear to be embedded. Open in your browser, to enable authentication."
 
     companion object {
         val file = Strings::class.simpleName
         val json = Json { encodeDefaults = true }
-        const val VERSION_INT = 10
+        const val VERSION_INT = 11
 
         // Fix: Use lazy initialization for 'instance' and 'en' to avoid circular dependencies
         // or issues during class loading in environments like Android Studio Preview.

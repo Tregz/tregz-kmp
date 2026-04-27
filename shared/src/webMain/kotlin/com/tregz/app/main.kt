@@ -1,5 +1,9 @@
 package com.tregz.app
 
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.window.ComposeViewport
 import com.tregz.app.di.IntelligenceShared
@@ -35,10 +39,11 @@ fun main() {
     URLSearchParams(window.location.search).get("quiz")?.let {
         if (it.isNotEmpty()) subject = it
     }
-
+    
     ComposeViewport {
-        if (Window.isEmbedded())
-            Embedded(subject, Cloud, IntelligenceShared())
+        var isEmbedded by remember { mutableStateOf(Window.isEmbedded()) }
+        if (isEmbedded)
+            Embedded(subject, Cloud, IntelligenceShared()) { isEmbedded = false }
         else
             App(subject)
     }

@@ -274,8 +274,7 @@ fun Settings(
                 strings().txAbout,
                 textAlign = TextAlign.Center,
                 fontWeight = FontWeight.Bold,
-                modifier = Modifier.padding(end = 72.dp, start = 72.dp)
-            )
+                modifier = Modifier.padding(end = 72.dp, start = 72.dp))
         }
     })
 }
