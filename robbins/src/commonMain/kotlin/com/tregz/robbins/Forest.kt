@@ -79,39 +79,22 @@ fun Forest(modifier: Modifier = Modifier) {
                 for (i in 0 until count) {
                     launch {
                         delay(50L * i)
-                        drawTree(width, height, foliageNodes) { c, w, b -> drawPersistent(c, w, b) }
+                        tree(width, height, foliageNodes) { c, w, b -> drawPersistent(c, w, b) }
                     }
                 }
                 
                 delay(count * 50L + 2000L)
-                drawFoliage(foliageNodes) { c, w, b -> drawPersistent(c, w, b) }
+                foliage(foliageNodes) { c, w, b -> drawPersistent(c, w, b) }
             }
         }
     }
 }
 
-private fun real(number: Float): Float = number * if (Random.nextBoolean()) -1f else 1f
-
-private fun shaded(color: Color): Color {
-    val percent = -0.2f * Random.nextFloat()
-    return Color(
-        red = (color.red * (1 + percent)).coerceIn(0f, 1f),
-        green = (color.green * (1 + percent)).coerceIn(0f, 1f),
-        blue = (color.blue * (1 + percent)).coerceIn(0f, 1f),
-        alpha = color.alpha
-    )
-}
-
 private fun angle(previous: Float, height: Float): Float {
-    return previous + real(height / 100f + Random.nextInt(50).toFloat())
+    return previous + real(height / 100f + next(50))
 }
 
-private fun curve(node: Node, straight: Boolean): Float {
-    return if (straight && node.curve != null) -node.curve
-    else real(Random.nextInt(5).toFloat() + 1f)
-}
-
-private fun drawBranch(
+private fun branch(
     node: Node,
     curve: Float,
     sizing: Float,
@@ -135,7 +118,7 @@ private fun drawBranch(
     return end
 }
 
-private fun drawBranches(
+private fun branches(
     nodes: List<Node>,
     color: Color,
     sizing: Float,
@@ -143,73 +126,41 @@ private fun drawBranches(
     height: Float,
     draw: (Color, Float, Path.() -> Unit) -> Unit
 ) {
-    val reduction = (Random.nextInt(20) + 50).toFloat() / 100f
-    val nextSizing = sizing * reduction
-    val newNodes = mutableListOf<Node>()
+    val reduction = (next(20) + 50) / 100f
+    val smaller = sizing * reduction
+    val list = mutableListOf<Node>()
     
     nodes.forEach { node ->
-        val nodeRadius = node.radius * reduction
-        val baseNode = node.copy(radius = nodeRadius)
+        val base = node.copy(radius = node.radius * reduction)
         
         var straight = Random.nextBoolean()
-        var c = curve(baseNode, straight)
-        newNodes.add(drawBranch(baseNode, c, nextSizing + c, color, height, draw))
+        var curve = curve(base, straight)
+        list.add(branch(base, curve, smaller + curve, color, height, draw))
         
         straight = if (straight) false else Random.nextBoolean()
-        c = curve(baseNode, straight)
-        newNodes.add(drawBranch(baseNode, c, nextSizing - c, color, height, draw))
+        curve = curve(base, straight)
+        list.add(branch(base, curve, smaller - curve, color, height, draw))
         
         straight = if (straight) false else Random.nextBoolean()
-        c = curve(baseNode, straight)
-        newNodes.add(drawBranch(baseNode, c, nextSizing + c * 2f, color, height, draw))
+        curve = curve(base, straight)
+        list.add(branch(base, curve, smaller + curve * 2f, color, height, draw))
         
         straight = false
-        c = curve(baseNode, straight)
-        newNodes.add(drawBranch(baseNode, c, nextSizing - c * 2f, color, height, draw))
+        curve = curve(base, straight)
+        list.add(branch(base, curve, smaller - curve * 2f, color, height, draw))
     }
     
     foliage.add(nodes)
-    if (nextSizing > 10f)
-        drawBranches(newNodes, color, nextSizing, foliage, height, draw)
+    if (smaller > 10f)
+        branches(list, color, smaller, foliage, height, draw)
 }
 
-private fun drawTree(
-    width: Float,
-    height: Float,
-    foliage: MutableList<List<Node>>,
-    draw: (Color, Float, Path.() -> Unit) -> Unit
-) {
-    val sizing = height / ((Random.nextFloat() * 5f + 5f) * 2f) + Random.nextInt(50).toFloat()
-    val root = width * 0.5f + real(Random.nextInt(50).toFloat() + 1f) * width * 0.01f
-    val color = shaded(Color(0xFFDDEEDD))
-    
-    drawTrunk(root, height, 10f, color, sizing, foliage, draw)
-    drawTrunk(root, height - sizing / 2f, 7f, color, sizing / 2f, foliage, draw)
-    drawTrunk(root, height - sizing / 2f - sizing / 3f, 3f, color, sizing / 3f, foliage, draw)
+private fun curve(node: Node, straight: Boolean): Float {
+    return if (straight && node.curve != null) - node.curve
+    else real(next(5) + 1f)
 }
 
-private fun drawTrunk(
-    root: Float,
-    height: Float,
-    radius: Float,
-    color: Color,
-    sizing: Float,
-    foliage: MutableList<List<Node>>,
-    draw: (Color, Float, Path.() -> Unit) -> Unit
-) {
-    val curve = real(Random.nextInt(5).toFloat() + 1f)
-    val trunkY = height - sizing - 50f
-    val trunk = Node(root, trunkY, 90f, radius)
-    
-    draw(color, radius) {
-        moveTo(root, height - 50f)
-        cubicTo(root, height - 100f, root + curve, trunkY, root, trunkY)
-    }
-    
-    drawBranches(listOf(trunk), color, sizing, foliage, height, draw)
-}
-
-private suspend fun drawFoliage(
+private suspend fun foliage(
     foliage: List<List<Node>>,
     draw: (Color, Float, Path.() -> Unit) -> Unit
 ) {
@@ -221,12 +172,12 @@ private suspend fun drawFoliage(
             val multiplier = (node.angle * kotlin.math.PI / 180f).toFloat()
             val endX = node.x + real(sizing * cos(multiplier))
             val endY = node.y + real(sizing * sin(multiplier))
-            drawLeaf(node.x, node.y, sizing / 5f, endX, endY, color, draw)
+            leaf(node.x, node.y, sizing / 5f, endX, endY, color, draw)
         }
     }
 }
 
-private fun drawLeaf(
+private fun leaf(
     startX: Float,
     startY: Float,
     curve: Float,
@@ -240,7 +191,58 @@ private fun drawLeaf(
         moveTo(startX, startY)
         cubicTo(startX, startY, startX + curve, endY + curve, endX, endY)
     }
+
     if (!inverted) {
-        drawLeaf(startX, startY, -curve, endX, endY, color, draw, true)
+        leaf(startX, startY, -curve, endX, endY, color, draw, true)
     }
+}
+
+private fun next(until: Int) : Float = Random.nextInt(until).toFloat()
+
+private fun real(number: Float): Float = number * if (Random.nextBoolean()) -1f else 1f
+
+private fun shaded(color: Color): Color {
+    val percent = -0.2f * Random.nextFloat()
+    return Color(
+        red = (color.red * (1 + percent)).coerceIn(0f, 1f),
+        green = (color.green * (1 + percent)).coerceIn(0f, 1f),
+        blue = (color.blue * (1 + percent)).coerceIn(0f, 1f),
+        alpha = color.alpha
+    )
+}
+
+private fun tree(
+    width: Float,
+    height: Float,
+    foliage: MutableList<List<Node>>,
+    draw: (Color, Float, Path.() -> Unit) -> Unit
+) {
+    val sizing = height / ((Random.nextFloat() * 5f + 5f) * 2f) + next(50)
+    val root = width * 0.5f + real(next(50) + 1f) * width * 0.01f
+    val color = shaded(Color(0xFFDDEEDD))
+    
+    trunk(root, height, 10f, color, sizing, foliage, draw)
+    trunk(root, height - sizing / 2f, 7f, color, sizing / 2f, foliage, draw)
+    trunk(root, height - sizing / 2f - sizing / 3f, 3f, color, sizing / 3f, foliage, draw)
+}
+
+private fun trunk(
+    root: Float,
+    height: Float,
+    radius: Float,
+    color: Color,
+    sizing: Float,
+    foliage: MutableList<List<Node>>,
+    draw: (Color, Float, Path.() -> Unit) -> Unit
+) {
+    val curve = real(next(5) + 1f)
+    val trunkY = height - sizing - 50f
+    val trunk = Node(root, trunkY, 90f, radius)
+    
+    draw(color, radius) {
+        moveTo(root, height - 50f)
+        cubicTo(root, height - 100f, root + curve, trunkY, root, trunkY)
+    }
+    
+    branches(listOf(trunk), color, sizing, foliage, height, draw)
 }
