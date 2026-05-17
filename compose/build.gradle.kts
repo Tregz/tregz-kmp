@@ -35,6 +35,12 @@ kotlin {
     js {
         browser()
         binaries.executable()
+        nodejs {
+            testTask {
+                useMocha()
+                environment("GEMINI_API_KEY", "GEMINI_API_KEY")
+            }
+        }
     }
 
     val xcfName = "ComposeKit"
@@ -45,7 +51,6 @@ kotlin {
     ).forEach { iosTarget ->
         iosTarget.binaries.framework {
             baseName = xcfName
-            isStatic = false
         }
     }
 

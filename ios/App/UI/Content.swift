@@ -14,3 +14,7 @@ struct Content: View {
         Representable()
     }
 }
+
+#Preview {
+    Content()
+}
