@@ -53,9 +53,9 @@ kotlin {
 
     sourceSets {
         commonMain {
+            resources.srcDirs("src/commonMain/composeResources")
             dependencies {
                 implementation(libs.kotlin.stdlib)
-                // Add KMP dependencies here
 
                 // Compose
                 implementation(libs.compose.components.resources)
@@ -111,4 +111,9 @@ val copyWebpackResources = tasks.register<Copy>("copyWebpackResources") {
 
 tasks.named("jsBrowserProductionWebpack") {
     finalizedBy(copyWebpackResources)
+}
+
+compose.resources {
+    publicResClass = true
+    generateResClass = auto
 }

@@ -2,6 +2,7 @@ package com.tregz.robbins
 
 import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.window.ComposeViewport
+import kotlinx.browser.window
 
 @JsModule("firebase/app")
 @JsNonModule
@@ -20,8 +21,15 @@ fun main() {
     config.appId = "1:435963043053:web:038affc15ce7ec861500e4"
     config.measurementId = "G-011DB34L8B"
     FirebaseApp.initializeApp(config)
-    
+
+    val path = window.location.pathname.lowercase()
+    val initialScreen = when {
+        path.contains("jerome") -> Screen.Jerome
+        path.contains("terrence") -> Screen.Terrence
+        else -> Screen.Main
+    }
+
     ComposeViewport {
-        App()
+        App(initialScreen)
     }
 }

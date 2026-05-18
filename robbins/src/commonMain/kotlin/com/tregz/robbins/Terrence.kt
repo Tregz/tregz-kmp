@@ -1,9 +1,10 @@
 package com.tregz.robbins
 
 import androidx.compose.foundation.*
+import androidx.compose.foundation.gestures.snapping.rememberSnapFlingBehavior
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.pager.HorizontalPager
-import androidx.compose.foundation.pager.rememberPagerState
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
@@ -13,6 +14,8 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.draw.paint
 import androidx.compose.ui.graphics.*
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalInspectionMode
@@ -34,6 +37,22 @@ fun Terrence(onBack: () -> Unit) {
     val ashRose = Color(0xFFAA9999)
     val scope = rememberCoroutineScope()
 
+    // Slideshow state moved to top for stability
+    val slides = remember {
+        listOf(
+            Res.drawable.tr012004,
+            Res.drawable.fishing1,
+            Res.drawable.fishing2,
+            Res.drawable.flowerz1,
+            Res.drawable.flowerz2,
+            Res.drawable.flybird1,
+            Res.drawable.oldship1,
+            Res.drawable.rivieres
+        )
+    }
+    val listState = rememberLazyListState()
+    val snapBehavior = rememberSnapFlingBehavior(lazyListState = listState)
+
     // Fallback for MissingResourceException in Android Studio Preview
     val isPreview = LocalInspectionMode.current
     val image = if (isPreview) null else imageResource(Res.drawable.bacwhite)
@@ -50,167 +69,145 @@ fun Terrence(onBack: () -> Unit) {
         contentAlignment = Alignment.Center
     ) {
         //(modifier = Modifier.widthIn(max = 800.dp))
-        Column {
+        Column(
+            modifier = Modifier.wrapContentWidth().verticalScroll(rememberScrollState()),
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.Center
+        ) {
             Button(
                 onClick = onBack,
-                modifier = Modifier.align(Alignment.Start),
+                modifier = Modifier.padding(4.dp).align(Alignment.Start),
                 colors = ButtonDefaults.buttonColors(containerColor = deepRed)
             ) {
                 Text("Back", color = Color.White)
             }
 
-            Surface(modifier = Modifier.wrapContentHeight().widthIn(max = 450.dp)
-                .clip(RoundedCornerShape(8.dp))) {
+            Column(
+                modifier = Modifier
+                    .widthIn(max = 450.dp)
+                    .clip(RoundedCornerShape(8.dp))
+                    .background(ashRose),
+                horizontalAlignment = Alignment.CenterHorizontally,
+            ) {
+                // Header Section
                 Column(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .verticalScroll(rememberScrollState())
-                        .background(ashRose),
+                    modifier = Modifier.padding(4.dp),
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
+                    Text(
+                        text = "Canadian Leathercarving Art Studio",
+                        color = deepRed,
+                        fontSize = 24.sp,
+                        fontWeight = FontWeight.Bold,
+                        fontStyle = FontStyle.Italic,
+                        textAlign = TextAlign.Center
+                    )
+                }
 
-                    //Spacer(modifier = Modifier.height(24.dp))
 
-                    // Header Section
+                Surface(
+                    color = rose,
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Text(
+                        text = "5310 Silver Standard Rd, New Hazelton (British Columbia) V0J 1Y1",
+                        color = Color.White,
+                        fontSize = 12.sp,
+                        modifier = Modifier.padding(4.dp),
+                        textAlign = TextAlign.Center
+                    )
+                }
 
+                Column(modifier = Modifier.height(340.dp).background(deepRed)) {
+                    // Slideshow Section
+                    BoxWithConstraints(modifier = Modifier
+                        .fillMaxWidth()
+                        .height(300.dp)
+                        .clipToBounds()) {
+                        val width = maxWidth
+                        LazyRow(
+                            state = listState,
+                            flingBehavior = snapBehavior,
+                            modifier = Modifier.fillMaxSize()
+                        ) {
+                            items(slides.size) { index ->
+                                Box(
+                                    modifier = Modifier
+                                        .width(width)
+                                        .height(300.dp)
+                                        .then(
+                                            if (isPreview) Modifier.background(ashRose)
+                                            else Modifier.paint(
+                                                painter = painterResource(slides[index]),
+                                                contentScale = ContentScale.FillWidth
+                                            )
+                                        )
+                                )
+                            }
+                        }
+                    }
+
+                    // Page Indicator
+                    Row(
+                        modifier = Modifier
+                            .height(40.dp)
+                            .padding(horizontal = 16.dp)
+                            .fillMaxWidth(),
+                        horizontalArrangement = Arrangement.Center,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        repeat(slides.size) { iteration ->
+                            val color = if (listState.firstVisibleItemIndex == iteration) Color.White else Color.White.copy(alpha = 0.5f)
+                            Box(
+                                modifier = Modifier
+                                    .padding(horizontal = 16.dp)
+                                    .size(10.dp)
+                                    .clip(CircleShape)
+                                    .background(color)
+                                    .clickable {
+                                        scope.launch {
+                                            listState.animateScrollToItem(iteration)
+                                        }
+                                    }
+                            )
+                        }
+                    }
+                }
+
+                // Contact Info
+                Surface(
+                    color = rose,
+                    modifier = Modifier.fillMaxWidth()
+                ) {
                     Column(
                         modifier = Modifier.padding(4.dp),
                         horizontalAlignment = Alignment.CenterHorizontally
                     ) {
                         Text(
-                            text = "Canadian Leathercarving Art Studio",
-                            color = deepRed,
-                            fontSize = 24.sp,
-                            fontWeight = FontWeight.Bold,
-                            fontStyle = FontStyle.Italic,
-                            textAlign = TextAlign.Center
-                        )
-                    }
-
-
-                    Surface(
-                        color = rose,
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                        Text(
-                            text = "5310 Silver Standard Rd, New Hazelton (British Columbia) V0J 1Y1",
-                            color = deepRed,
+                            text = "Phone: 1 (778) 641-4500 | E-mail: canleather@hotmail.com",
+                            color = Color.White,
                             fontSize = 12.sp,
-                            modifier = Modifier.padding(4.dp),
                             textAlign = TextAlign.Center
                         )
                     }
-
-                    // Main Content Card
-                    Card(
-                        colors = CardDefaults.cardColors(containerColor = deepRed),
-                        modifier = Modifier.fillMaxWidth(),
-                        shape = RoundedCornerShape(4.dp)
-                    ) {
-                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                            Image(
-                                painter = painterResource(Res.drawable.tr012004),
-                                modifier = Modifier.fillMaxWidth().height(300.dp),
-                                contentScale = ContentScale.FillWidth,
-                                contentDescription = "Main Artwork"
-                            )
-
-                            // Slideshow Section
-                            val slides = remember {
-                                listOf(
-                                    Res.drawable.fishing1,
-                                    Res.drawable.fishing2,
-                                    Res.drawable.flowerz1,
-                                    Res.drawable.flowerz2,
-                                    Res.drawable.flybird1,
-                                    Res.drawable.oldship1,
-                                    Res.drawable.rivieres
-                                )
-                            }
-                            val pagerState = rememberPagerState(pageCount = { slides.size })
-
-                            HorizontalPager(
-                                state = pagerState,
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .height(200.dp)
-                                    .padding(vertical = 8.dp)
-                            ) { page ->
-                                Card(
-                                    modifier = Modifier
-                                        .fillMaxSize()
-                                        .padding(horizontal = 16.dp),
-                                    shape = RoundedCornerShape(8.dp)
-                                ) {
-                                    Image(
-                                        painter = painterResource(slides[page]),
-                                        contentDescription = "Slideshow Image ${page + 1}",
-                                        modifier = Modifier.fillMaxSize(),
-                                        contentScale = ContentScale.Crop
-                                    )
-                                }
-                            }
-
-                            // Page Indicator
-                            Row(
-                                Modifier
-                                    .height(20.dp)
-                                    .fillMaxWidth(),
-                                horizontalArrangement = Arrangement.Center
-                            ) {
-                                repeat(slides.size) { iteration ->
-                                    val color = if (pagerState.currentPage == iteration) Color.White else Color.White.copy(alpha = 0.5f)
-                                    Box(
-                                        modifier = Modifier
-                                            .padding(4.dp)
-                                            .clip(CircleShape)
-                                            .background(color)
-                                            .size(10.dp)
-                                            .clickable {
-                                                scope.launch {
-                                                    pagerState.animateScrollToPage(iteration)
-                                                }
-                                            }
-                                    )
-                                }
-                            }
-                        }
-                    }
-
-                    // Contact Info
-                    Surface(
-                        color = rose,
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                        Column(
-                            modifier = Modifier.padding(4.dp),
-                            horizontalAlignment = Alignment.CenterHorizontally
-                        ) {
-                            Text(
-                                text = "Phone: 1 (778) 641-4500 | E-mail: canleather@hotmail.com",
-                                color = deepRed,
-                                fontSize = 12.sp,
-                                textAlign = TextAlign.Center
-                            )
-                        }
-                    }
-
-                    Text(
-                        text = "Terrence Y Robbins, leathercarver",
-                        color = deepRed,
-                        fontSize = 20.sp,
-                        fontWeight = FontWeight.Bold,
-                        fontStyle = FontStyle.Italic,
-                        modifier = Modifier.padding(4.dp),
-                        textAlign = TextAlign.Center
-                    )
                 }
+
+                Text(
+                    text = "Terrence Y Robbins, leathercarver",
+                    color = deepRed,
+                    fontSize = 20.sp,
+                    fontWeight = FontWeight.Bold,
+                    fontStyle = FontStyle.Italic,
+                    modifier = Modifier.padding(4.dp),
+                    textAlign = TextAlign.Center
+                )
             }
+
+            Spacer(modifier = Modifier.height(16.dp))
         }
-
-
     }
 }
+
 
 @Preview(device = "id:pixel_tablet")
 @Composable

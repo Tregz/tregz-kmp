@@ -56,6 +56,7 @@ kotlin {
 
     sourceSets {
         commonMain {
+            resources.srcDirs("src/commonMain/composeResources")
             dependencies {
                 // Compose
                 implementation(libs.compose.components.resources)
@@ -99,10 +100,6 @@ kotlin {
     }
 }
 
-composeCompiler {
-    enableStrongSkippingMode = true
-}
-
 val copyWebpackResources = tasks.register<Copy>("copyWebpackResources") {
     from(layout.buildDirectory.dir("processedResources/js/main"))
     into(layout.buildDirectory.dir("kotlin-webpack/js/productionExecutable"))
@@ -110,4 +107,9 @@ val copyWebpackResources = tasks.register<Copy>("copyWebpackResources") {
 
 tasks.named("jsBrowserProductionWebpack") {
     finalizedBy(copyWebpackResources)
+}
+
+compose.resources {
+    publicResClass = true
+    generateResClass = auto
 }

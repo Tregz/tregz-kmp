@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "public": "shared/build/kotlin-webpack/js/productionExecutable",
+    "public": "build/kotlin-webpack/js/productionExecutable",
     "ignore": [
       "firebase.json",
       "**/.*",

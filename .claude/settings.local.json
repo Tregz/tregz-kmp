@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(superpowers:brainstorming)",
+      "WebFetch(domain:api.anthropic.com)",
+      "Bash(gunzip -c \"/Users/Jerome/.claude/projects/-Users-Jerome-Code-Kotlin-Tregz/48d85445-96d4-477e-8afc-9ef9a90851b9/tool-results/webfetch-1779104846752-5u3ngd.bin\")",
+      "Bash(tar -x --to-stdout jerome-robbins/project/sections.jsx)",
+      "Bash(tar -x --to-stdout jerome-robbins/project/index.html)",
+      "Bash(curl -s -A \"Mozilla/5.0 \\(X11; Linux x86_64\\) AppleWebKit/537.36\" \"https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&display=swap\")",
+      "Bash(mkdir -p /Users/Jerome/Code/Kotlin/Tregz/robbins/src/commonMain/composeResources/font)",
+      "Bash(curl -s -o geist_light.ttf    \"https://fonts.gstatic.com/s/geist/v5/gyBhhwUxId8gMGYQMKR3pzfaWI_RwuM4nQ.ttf\")",
+      "Bash(curl -s -o geist_regular.ttf  \"https://fonts.gstatic.com/s/geist/v5/gyBhhwUxId8gMGYQMKR3pzfaWI_RnOM4nQ.ttf\")",
+      "Bash(curl -s -o geist_medium.ttf   \"https://fonts.gstatic.com/s/geist/v5/gyBhhwUxId8gMGYQMKR3pzfaWI_RruM4nQ.ttf\")",
+      "Bash(curl -s -o geist_semibold.ttf \"https://fonts.gstatic.com/s/geist/v5/gyBhhwUxId8gMGYQMKR3pzfaWI_RQuQ4nQ.ttf\")"
+    ]
+  }
+}
