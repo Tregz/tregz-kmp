@@ -1,4 +1,4 @@
-package com.tregz.robbins
+package com.tregz.robbins.ui
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize

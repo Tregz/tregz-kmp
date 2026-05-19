@@ -1,4 +1,4 @@
-package com.tregz.robbins
+package com.tregz.robbins.ui.terrence
 
 import androidx.compose.foundation.*
 import androidx.compose.foundation.gestures.snapping.rememberSnapFlingBehavior

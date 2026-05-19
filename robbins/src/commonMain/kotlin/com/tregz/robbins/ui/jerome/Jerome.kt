@@ -1,4 +1,4 @@
-package com.tregz.robbins
+package com.tregz.robbins.ui.jerome
 
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.RepeatMode
@@ -61,6 +61,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDecoration
@@ -160,9 +161,9 @@ fun Jerome(onBack: () -> Unit) {
 @Composable
 private fun JeromeNavBar(
     onBack: () -> Unit,
-    geist: androidx.compose.ui.text.font.FontFamily,
-    mono: androidx.compose.ui.text.font.FontFamily,
-    serif: androidx.compose.ui.text.font.FontFamily,
+    geist: FontFamily,
+    mono: FontFamily,
+    serif: FontFamily,
     onNavigate: (Section) -> Unit = {},
 ) {
     BoxWithConstraints {
@@ -253,9 +254,9 @@ private fun JeromeNavBar(
 
 @Composable
 private fun JeromeHero(
-    geist: androidx.compose.ui.text.font.FontFamily,
-    mono: androidx.compose.ui.text.font.FontFamily,
-    serif: androidx.compose.ui.text.font.FontFamily,
+    geist: FontFamily,
+    mono: FontFamily,
+    serif: FontFamily,
 ) {
     val infiniteTransition = rememberInfiniteTransition(label = "pulse")
     val pulse by infiniteTransition.animateFloat(
@@ -308,7 +309,7 @@ private fun JeromeHero(
 }
 
 @Composable
-private fun HeroEyebrow(pulse: Float, mono: androidx.compose.ui.text.font.FontFamily) {
+private fun HeroEyebrow(pulse: Float, mono: FontFamily) {
     Row(
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(10.dp),
@@ -325,8 +326,8 @@ private fun HeroEyebrow(pulse: Float, mono: androidx.compose.ui.text.font.FontFa
 
 @Composable
 private fun HeroHeadline(
-    geist: androidx.compose.ui.text.font.FontFamily,
-    serif: androidx.compose.ui.text.font.FontFamily,
+    geist: FontFamily,
+    serif: FontFamily,
 ) {
     Text(
         buildAnnotatedString {
@@ -344,7 +345,7 @@ private fun HeroHeadline(
 }
 
 @Composable
-private fun HeroLede(geist: androidx.compose.ui.text.font.FontFamily) {
+private fun HeroLede(geist: FontFamily) {
     Text(
         "Très actif, je cumule des réalisations qui m'ont permis d'acquérir des compétences variées en conception d'interfaces et en programmation.",
         fontFamily = geist, color = Ink2, fontSize = 17.sp, lineHeight = 28.sp,
@@ -353,7 +354,7 @@ private fun HeroLede(geist: androidx.compose.ui.text.font.FontFamily) {
 }
 
 @Composable
-private fun HeroActions(geist: androidx.compose.ui.text.font.FontFamily) {
+private fun HeroActions(geist: FontFamily) {
     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
         CtaButton("En savoir plus →", geist)
         GhostButton("Voir le portfolio", geist)
@@ -362,9 +363,9 @@ private fun HeroActions(geist: androidx.compose.ui.text.font.FontFamily) {
 
 @Composable
 private fun HeroStats(
-    geist: androidx.compose.ui.text.font.FontFamily,
-    mono: androidx.compose.ui.text.font.FontFamily,
-    serif: androidx.compose.ui.text.font.FontFamily,
+    geist: FontFamily,
+    mono: FontFamily,
+    serif: FontFamily,
 ) {
     Box(modifier = Modifier.fillMaxWidth().height(0.5.dp).background(Rule))
     Row(modifier = Modifier.fillMaxWidth().height(IntrinsicSize.Min)) {
@@ -395,7 +396,7 @@ private fun HeroStats(
 @Composable
 private fun StatCell(
     label: String, value: AnnotatedString, sub: String,
-    mono: androidx.compose.ui.text.font.FontFamily,
+    mono: FontFamily,
     modifier: Modifier = Modifier,
 ) {
     Column(modifier = modifier.padding(end = 12.dp, top = 20.dp, bottom = 20.dp)) {
@@ -411,9 +412,9 @@ private fun StatCell(
 
 @Composable
 private fun DeviceSection(
-    geist: androidx.compose.ui.text.font.FontFamily,
-    mono: androidx.compose.ui.text.font.FontFamily,
-    serif: androidx.compose.ui.text.font.FontFamily,
+    geist: FontFamily,
+    mono: FontFamily,
+    serif: FontFamily,
 ) {
     Box(
         modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 24.dp),
@@ -443,7 +444,7 @@ private fun DeviceSection(
 private fun TechChip(
     text: String,
     swatchColor: Color,
-    geist: androidx.compose.ui.text.font.FontFamily,
+    geist: FontFamily,
     modifier: Modifier = Modifier,
 ) {
     Row(
@@ -462,9 +463,9 @@ private fun TechChip(
 
 @Composable
 private fun PhoneMockup(
-    geist: androidx.compose.ui.text.font.FontFamily,
-    mono: androidx.compose.ui.text.font.FontFamily,
-    serif: androidx.compose.ui.text.font.FontFamily,
+    geist: FontFamily,
+    mono: FontFamily,
+    serif: FontFamily,
     modifier: Modifier = Modifier,
 ) {
     Box(
@@ -570,8 +571,8 @@ private fun AppSkillRow(
     color: Color,
     name: String,
     progress: Float,
-    geist: androidx.compose.ui.text.font.FontFamily,
-    mono: androidx.compose.ui.text.font.FontFamily,
+    geist: FontFamily,
+    mono: FontFamily,
 ) {
     Row(
         modifier = Modifier.fillMaxWidth().padding(vertical = 9.dp),
@@ -593,7 +594,7 @@ private fun AppSkillRow(
 // ── Button helpers ────────────────────────────────────────────────────────────
 
 @Composable
-private fun CtaButton(text: String, geist: androidx.compose.ui.text.font.FontFamily, onClick: () -> Unit = {}) {
+private fun CtaButton(text: String, geist: FontFamily, onClick: () -> Unit = {}) {
     Button(
         onClick = onClick, shape = CircleShape,
         colors = ButtonDefaults.buttonColors(containerColor = Ink, contentColor = Cream),
@@ -604,7 +605,7 @@ private fun CtaButton(text: String, geist: androidx.compose.ui.text.font.FontFam
 }
 
 @Composable
-private fun GhostButton(text: String, geist: androidx.compose.ui.text.font.FontFamily, darkBg: Boolean = false) {
+private fun GhostButton(text: String, geist: FontFamily, darkBg: Boolean = false) {
     val borderColor = if (darkBg) Cream.copy(alpha = 0.25f) else Rule2
     val textColor   = if (darkBg) Cream else Ink
     Row(
@@ -623,7 +624,7 @@ private fun GhostButton(text: String, geist: androidx.compose.ui.text.font.FontF
 // ── Marquee ───────────────────────────────────────────────────────────────────
 
 @Composable
-private fun JeromeMarquee(serif: androidx.compose.ui.text.font.FontFamily) {
+private fun JeromeMarquee(serif: FontFamily) {
     val items = listOf(
         "Kotlin" to false, "Swift" to true, "Compose" to false, "Firebase" to true, "Claude" to false, "Gemini" to true
     )
@@ -669,7 +670,7 @@ private fun JeromeMarquee(serif: androidx.compose.ui.text.font.FontFamily) {
 // ── Section helpers ───────────────────────────────────────────────────────────
 
 @Composable
-private fun SectionTag(n: String, label: String, mono: androidx.compose.ui.text.font.FontFamily) {
+private fun SectionTag(n: String, label: String, mono: FontFamily) {
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         Box(modifier = Modifier.size(24.dp).clip(CircleShape).border(0.5.dp, Rule2, CircleShape), contentAlignment = Alignment.Center) {
             Text(n, fontFamily = mono, color = Ink2, fontSize = 10.sp)
@@ -681,7 +682,7 @@ private fun SectionTag(n: String, label: String, mono: androidx.compose.ui.text.
 @Composable
 private fun SectionTitle(
     text: AnnotatedString,
-    geist: androidx.compose.ui.text.font.FontFamily,
+    geist: FontFamily,
 ) {
     Text(
         text,
@@ -697,7 +698,7 @@ private fun PhotoPlaceholder(
     cornerLabel: String,
     bottomLabel: String,
     aspectRatio: Float,
-    mono: androidx.compose.ui.text.font.FontFamily,
+    mono: FontFamily,
     modifier: Modifier = Modifier
 ) {
     val isPreview = LocalInspectionMode.current
@@ -726,9 +727,9 @@ private fun PhotoPlaceholder(
 
 @Composable
 private fun JeromeAbout(
-    geist: androidx.compose.ui.text.font.FontFamily,
-    mono: androidx.compose.ui.text.font.FontFamily,
-    serif: androidx.compose.ui.text.font.FontFamily,
+    geist: FontFamily,
+    mono: FontFamily,
+    serif: FontFamily,
 ) {
     Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 56.dp)) {
         SectionTag("01", "Profil", mono)
@@ -757,7 +758,7 @@ private fun JeromeAbout(
 }
 
 @Composable
-private fun MetaRow(key: String, value: String, n: String, geist: androidx.compose.ui.text.font.FontFamily, mono: androidx.compose.ui.text.font.FontFamily) {
+private fun MetaRow(key: String, value: String, n: String, geist: FontFamily, mono: FontFamily) {
     Column {
         Row(modifier = Modifier.fillMaxWidth().padding(vertical = 14.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(24.dp)) {
             Text(key.uppercase(), fontFamily = mono, color = Ink3, fontSize = 11.sp, letterSpacing = 0.8.sp, modifier = Modifier.width(100.dp))
@@ -772,9 +773,9 @@ private fun MetaRow(key: String, value: String, n: String, geist: androidx.compo
 
 @Composable
 private fun JeromeSkills(
-    geist: androidx.compose.ui.text.font.FontFamily,
-    mono: androidx.compose.ui.text.font.FontFamily,
-    serif: androidx.compose.ui.text.font.FontFamily,
+    geist: FontFamily,
+    mono: FontFamily,
+    serif: FontFamily,
 ) {
     Box(modifier = Modifier.fillMaxWidth().height(0.5.dp).background(Rule))
     Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 56.dp)) {
@@ -803,9 +804,9 @@ private fun JeromeSkills(
 @Composable
 private fun SkillCard(
     number: String, title: String, desc: String, tags: List<String>, bg: String,
-    geist: androidx.compose.ui.text.font.FontFamily,
-    mono: androidx.compose.ui.text.font.FontFamily,
-    serif: androidx.compose.ui.text.font.FontFamily,
+    geist: FontFamily,
+    mono: FontFamily,
+    serif: FontFamily,
 ) {
     Box(modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(22.dp)).border(0.5.dp, Rule, RoundedCornerShape(22.dp)).background(Paper)) {
         Text(
@@ -848,9 +849,9 @@ private val TechStack = listOf(
 
 @Composable
 private fun JeromeExpertise(
-    geist: androidx.compose.ui.text.font.FontFamily,
-    mono: androidx.compose.ui.text.font.FontFamily,
-    serif: androidx.compose.ui.text.font.FontFamily,
+    geist: FontFamily,
+    mono: FontFamily,
+    serif: FontFamily,
 ) {
     Box(modifier = Modifier.fillMaxWidth().height(0.5.dp).background(Rule))
     Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 56.dp)) {
@@ -877,7 +878,7 @@ private fun JeromeExpertise(
 }
 
 @Composable
-private fun TechRow(tech: Tech, geist: androidx.compose.ui.text.font.FontFamily, mono: androidx.compose.ui.text.font.FontFamily) {
+private fun TechRow(tech: Tech, geist: FontFamily, mono: FontFamily) {
     Row(modifier = Modifier.fillMaxWidth().padding(vertical = 18.dp).padding(start = 4.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
         Box(modifier = Modifier.size(36.dp).clip(RoundedCornerShape(10.dp)).background(tech.color), contentAlignment = Alignment.Center) {
             Text(tech.ico, fontFamily = mono, color = Color.White, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
@@ -892,9 +893,9 @@ private fun TechRow(tech: Tech, geist: androidx.compose.ui.text.font.FontFamily,
 
 @Composable
 private fun JeromeContact(
-    geist: androidx.compose.ui.text.font.FontFamily,
-    mono: androidx.compose.ui.text.font.FontFamily,
-    serif: androidx.compose.ui.text.font.FontFamily,
+    geist: FontFamily,
+    mono: FontFamily,
+    serif: FontFamily,
 ) {
     Column(modifier = Modifier.fillMaxWidth().background(Ink).padding(horizontal = 24.dp).padding(top = 56.dp, bottom = 40.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.padding(bottom = 32.dp)) {
@@ -931,7 +932,7 @@ private fun JeromeContact(
 }
 
 @Composable
-private fun ContactBlock(label: String, value: String, sub: String, geist: androidx.compose.ui.text.font.FontFamily, mono: androidx.compose.ui.text.font.FontFamily) {
+private fun ContactBlock(label: String, value: String, sub: String, geist: FontFamily, mono: FontFamily) {
     Column {
         Text(label.uppercase(), fontFamily = mono, color = Cream.copy(alpha = 0.4f), fontSize = 10.5.sp, letterSpacing = 1.4.sp)
         Spacer(Modifier.height(12.dp))
@@ -944,7 +945,7 @@ private fun ContactBlock(label: String, value: String, sub: String, geist: andro
 // ── Footer ────────────────────────────────────────────────────────────────────
 
 @Composable
-private fun JeromeFooter(mono: androidx.compose.ui.text.font.FontFamily) {
+private fun JeromeFooter(mono: FontFamily) {
     Column(modifier = Modifier.fillMaxWidth().background(Ink)) {
         Box(modifier = Modifier.fillMaxWidth().height(0.5.dp).background(Cream.copy(alpha = 0.12f)))
         Row(modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 24.dp), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {

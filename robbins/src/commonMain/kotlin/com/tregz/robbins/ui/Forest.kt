@@ -1,4 +1,4 @@
-package com.tregz.robbins
+package com.tregz.robbins.ui
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -11,6 +11,7 @@ import androidx.compose.ui.unit.IntSize
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
+import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.sin
 import kotlin.random.Random
@@ -106,7 +107,7 @@ private fun branch(
     if (reduction > 1f) reduction = 1f
     val radius = node.radius * reduction
     val a = angle(node.angle, height)
-    val multiplier = (a * kotlin.math.PI / 180f).toFloat() + real(Random.nextFloat() / 2f)
+    val multiplier = (a * PI / 180f).toFloat() + real(Random.nextFloat() / 2f)
     val x = node.x + sizing * cos(multiplier)
     val y = node.y - sizing * sin(multiplier)
     val end = Node(x, y, a, radius, curve)
@@ -169,7 +170,7 @@ private suspend fun foliage(
         val color = shaded(Color(0xFFCCEECC))
         val sizing = 5f
         nodes.forEach { node ->
-            val multiplier = (node.angle * kotlin.math.PI / 180f).toFloat()
+            val multiplier = (node.angle * PI / 180f).toFloat()
             val endX = node.x + real(sizing * cos(multiplier))
             val endY = node.y + real(sizing * sin(multiplier))
             leaf(node.x, node.y, sizing / 5f, endX, endY, color, draw)
