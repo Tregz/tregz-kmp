@@ -53,7 +53,6 @@ kotlin {
 
     sourceSets {
         commonMain {
-            resources.srcDirs("src/commonMain/composeResources")
             dependencies {
                 implementation(libs.kotlin.stdlib)
 
@@ -77,6 +76,7 @@ kotlin {
         }
 
         androidMain {
+            resources.srcDirs("src/commonMain/composeResources")
             dependencies {
                 implementation(libs.compose.uiTooling)
                 implementation(libs.google.firebase.analytics)

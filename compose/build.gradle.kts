@@ -56,7 +56,6 @@ kotlin {
 
     sourceSets {
         commonMain {
-            resources.srcDirs("src/commonMain/composeResources")
             dependencies {
                 // Compose
                 implementation(libs.compose.components.resources)
@@ -80,6 +79,7 @@ kotlin {
         }
 
         androidMain {
+            resources.srcDirs("src/commonMain/composeResources")
             dependencies {
                 implementation(libs.compose.uiTooling)
             }

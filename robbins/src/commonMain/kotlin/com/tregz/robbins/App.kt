@@ -22,7 +22,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import org.jetbrains.compose.resources.painterResource
 import tregz.robbins.generated.resources.Res
-import tregz.robbins.generated.resources.image
+import tregz.robbins.generated.resources.ic_branding
 
 enum class Screen {
     Main, Terrence, Jerome
@@ -50,9 +50,8 @@ fun MainView(onNavigate: (Screen) -> Unit) {
 
         Spacer(modifier = Modifier.weight(1f))
 
-
         Image(
-            painter = painterResource(Res.drawable.image),
+            painter = painterResource(Res.drawable.ic_branding),
             contentDescription = "Logo",
             modifier = Modifier.width(200.dp)
         )
@@ -64,6 +63,7 @@ fun MainView(onNavigate: (Screen) -> Unit) {
 
         Text("Mobile Developer",
             textAlign = TextAlign.Center)
+
         Spacer(modifier = Modifier.height(4.dp))
 
         Button(
