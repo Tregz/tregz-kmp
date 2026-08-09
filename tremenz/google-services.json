@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "32234575730",
+    "project_id": "tremenz",
+    "storage_bucket": "tremenz.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:32234575730:android:da8e2b36233d251952afeb",
+        "android_client_info": {
+          "package_name": "com.tregz.tremenz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBb4JYQJJgs52Q2Eq6d1vn37TWx2a1-zk0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:32234575730:android:96f30ad7f65a2f2e52afeb",
+        "android_client_info": {
+          "package_name": "com.tregz.tremenz.android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBb4JYQJJgs52Q2Eq6d1vn37TWx2a1-zk0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

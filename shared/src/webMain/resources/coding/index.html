@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Codewars - Multi-Armed Bandit RL Kata</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+
+  <!-- Firebase JS SDK (compat mode) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+</head>
+<body>
+
+  <!-- Top Navigation Bar (Responsive 2-Row on Small Screens) -->
+  <header class="navbar">
+    <div class="navbar-row navbar-row-top">
+      <div class="brand">
+        <img src="logo.png" alt="Coffee + Laptop = Code" class="brand-logo-img">
+        <div class="kata-meta">
+          <span class="kyu-badge">3 kyu</span>
+          <span id="titleMeta" class="title-meta">Agent Q-Learning Bandit Manchot</span>
+        </div>
+      </div>
+      <!-- Language Switcher -->
+      <div class="lang-switcher">
+        <button class="btn-lang active-lang" id="btnLangFR">FR 🇫🇷</button>
+        <button class="btn-lang" id="btnLangEN">EN 🇬🇧</button>
+      </div>
+    </div>
+    <div class="navbar-row navbar-row-bottom actions">
+      <button class="btn btn-secondary" id="btnReset">Réinitialiser</button>
+      <button class="btn btn-secondary" id="btnRunTests">⚡ Tester la Solution</button>
+      <button class="btn btn-primary" id="btnSubmit">🚀 Tenter & Soumettre</button>
+    </div>
+  </header>
+
+  <!-- Main Split Workbench -->
+  <main class="main-container">
+    <nav class="tab-bar" id="mainTabBar">
+      <div class="tab active" id="tabInstructions">Instructions</div>
+      <div class="tab mobile-only-tab" id="tabSolution">Solution</div>
+      <div class="tab" id="tabDiscussion">Discussion</div>
+    </nav>
+
+    <div class="workbench-split">
+      <!-- Left Column: Instructions & Details -->
+      <section class="panel-left" id="panelLeft">
+        <div class="content-body" id="instructionsBody">
+          <!-- Content will be injected dynamically via i18n in app.js -->
+        </div>
+        <div class="content-body" id="discussionBody" hidden>
+          <!-- Populated dynamically from Firestore when Discussion tab is opened -->
+        </div>
+      </section>
+
+      <!-- Right Column: Code Editor & Output Visualizer -->
+      <section class="panel-right" id="panelRight">
+        <div class="editor-header">
+          <span>JavaScript (Node.js ES6)</span>
+          <span id="editorLabel">Éditeur de Solution</span>
+        </div>
+
+        <div class="editor-area">
+          <textarea id="codeEditor" spellcheck="false"></textarea>
+        </div>
+
+        <!-- Test Output Console & Visualizer -->
+        <div class="output-panel collapsed" id="outputPanel">
+          <div class="output-header">
+            <span id="consoleTitle">RÉSULTATS DE TEST & CONVERGENCE DES RÉCOMPENSES</span>
+            <span id="testSummaryText">Prêt à lancer les tests</span>
+          </div>
+          <div class="output-content" id="consoleOutput">
+            <p style="color: var(--text-muted);" id="consoleIntroText">Cliquez sur "⚡ Tester la Solution" ou "🚀 Tenter & Soumettre" pour exécuter le moteur de simulation.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- Name Prompt Dialog -->
+  <div id="nameDialog" class="dialog-overlay" role="dialog" aria-modal="true" aria-labelledby="dialogTitle" hidden>
+    <div class="dialog-box">
+      <div class="dialog-header">
+        <span class="dialog-icon">🚀</span>
+        <h2 id="dialogTitle" class="dialog-title">Soumettre la Solution</h2>
+      </div>
+      <p id="dialogSubtitle" class="dialog-subtitle">Entrez votre nom pour enregistrer votre soumission.</p>
+      <input
+        type="text"
+        id="dialogNameInput"
+        class="dialog-input"
+        placeholder="Votre nom..."
+        maxlength="64"
+        autocomplete="off"
+      />
+      <p id="dialogError" class="dialog-error" hidden></p>
+      <div class="dialog-actions">
+        <button class="btn btn-secondary" id="dialogCancelBtn">Annuler</button>
+        <button class="btn btn-primary" id="dialogConfirmBtn">✓ Confirmer &amp; Soumettre</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

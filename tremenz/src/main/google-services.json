@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "601275890536",
+    "project_id": "tregz-web",
+    "storage_bucket": "tregz-web.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:601275890536:android:bbce318bd0a97b8215b4dd",
+        "android_client_info": {
+          "package_name": "com.tregz.tremenz.android"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "601275890536-83gkioag3sfnh727ssn9cnqq5b71kiie.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tregz.tremenz.android",
+            "certificate_hash": "be6f7127cdd18f8e9998c8bb40ca89fbacdeb3b3"
+          }
+        },
+        {
+          "client_id": "601275890536-qgjmd5eeptp8mfkkfj7567rv3ja458e2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0bhyvFzXouXGIUyTJ5rCViqX6AtGtquU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "601275890536-qgjmd5eeptp8mfkkfj7567rv3ja458e2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "601275890536-ulg2ospkbfc9rg56j917rrp36iik6edi.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.tregz.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -36,3 +36,4 @@ include(":shared")
 include(":compose")
 
 include(":robbins")
+include(":tremenz")

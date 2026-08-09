@@ -12,9 +12,22 @@ This is a Kotlin Multiplatform project targeting Android, iOS, Web.
 * [/ios](./ios/App) contains iOS applications. Even if you’re sharing your UI with Compose Multiplatform,
   you need this entry point for your iOS app. This is also where you should add SwiftUI code for your project.
 
-* [/shared](./shared/src) is for the code that will be shared between all targets in the project.
+"* [/shared](./shared/src) is for the code that will be shared between all targets in the project.
   The most important subfolder is [commonMain](./shared/src/commonMain/kotlin). If preferred, you
   can add code to the platform-specific folders here too.
+
+* [/tremenz](./tremenz) is the Jetpack Compose Android app module (`com.tregz.tremenz`) migrated from standalone `tremenz`. See [:tremenz README](./tremenz/README.md) for detailed architecture, Firebase App Check setup, and testing documentation.
+
+### Build and Run Tremenz App Module
+
+- on macOS/Linux
+  ```shell
+  ./gradlew :tremenz:assembleDebug
+  ```
+- on Windows
+  ```shell
+  .\gradlew.bat :tremenz:assembleDebug
+  ```
 
 ### Build and Run Android Application
 

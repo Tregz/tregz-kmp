@@ -1,3 +1,4 @@
+import org.gradle.api.file.DuplicatesStrategy
 import org.gradle.api.tasks.Copy
 import org.jetbrains.kotlin.gradle.plugin.mpp.apple.XCFramework
 
@@ -7,7 +8,7 @@ plugins {
     alias(libs.plugins.composeCompiler)
     alias(libs.plugins.kotlinMultiplatform)
     alias(libs.plugins.kotlinSerialization)
-    id("dev.mokkery") version "3.3.0"
+    id("dev.mokkery") version "3.4.1"
 }
 
 kotlin {
@@ -132,6 +133,11 @@ kotlin {
             implementation(libs.firebase.crashlytics)
         }
 
+        jsMain {
+            kotlin.srcDir("src/webMain/kotlin")
+            resources.srcDir("src/webMain/resources")
+        }
+
         getByName("androidDeviceTest").dependencies {
             implementation(libs.androidx.test.core)
             implementation(libs.androidx.test.runner)
@@ -145,8 +151,13 @@ kotlin {
     }
 }
 
+tasks.withType<Copy>().configureEach {
+    duplicatesStrategy = DuplicatesStrategy.INCLUDE
+}
+
 // Copy all web resources (HTML, CSS, composeResources, Skiko) for Kotlin/JS production build.
 val copyWebpackResources = tasks.register<Copy>("copyWebpackResources") {
+    description = "Copy webpack resources"
     from(layout.buildDirectory.dir("processedResources/js/main"))
     into(layout.buildDirectory.dir("kotlin-webpack/js/productionExecutable"))
 }
