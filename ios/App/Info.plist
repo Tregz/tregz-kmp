@@ -4,6 +4,11 @@
 <dict>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
+	<!-- Substituted at build time from Configuration/Config.xcconfig.
+	     Read by SecretsIOS via NSBundle.objectForInfoDictionaryKey. Note this
+	     means the key ships in the app bundle and is readable from the IPA. -->
+	<key>GEMINI_API_KEY</key>
+	<string>$(GEMINI_API_KEY)</string>
 	<key>CFBundleURLTypes</key>
 	<array>
 		<dict>

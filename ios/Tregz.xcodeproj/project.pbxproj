@@ -60,6 +60,8 @@
 		02AFA60E2F951078000BEA84 /* AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		02AFA6182F951078000BEA84 /* AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		02AFA97F2F9562A5000BEA84 /* AppLight.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AppLight.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		02AFAA012F9600A0000BEA84 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+		02AFAA032F9600A0000BEA84 /* Config.example.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.example.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -144,9 +146,19 @@
 				02AFA9802F9562A5000BEA84 /* AppLight */,
 				02AFA6112F951078000BEA84 /* AppTests */,
 				02AFA61B2F951078000BEA84 /* AppUITests */,
+				02AFAA022F9600A0000BEA84 /* Configuration */,
 				02AFA99C2F95764B000BEA84 /* Frameworks */,
 				02AFA6022F951077000BEA84 /* Products */,
 			);
+			sourceTree = "<group>";
+		};
+		02AFAA022F9600A0000BEA84 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				02AFAA012F9600A0000BEA84 /* Config.xcconfig */,
+				02AFAA032F9600A0000BEA84 /* Config.example.xcconfig */,
+			);
+			path = Configuration;
 			sourceTree = "<group>";
 		};
 		02AFA6022F951077000BEA84 /* Products */ = {
@@ -576,6 +588,7 @@
 		};
 		02AFA6232F951078000BEA84 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 02AFAA012F9600A0000BEA84 /* Config.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -609,6 +622,7 @@
 		};
 		02AFA6242F951078000BEA84 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 02AFAA012F9600A0000BEA84 /* Config.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;

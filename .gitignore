@@ -18,6 +18,15 @@ captures
 **/xcshareddata/WorkspaceSettings.xcsettings
 node_modules/
 
-.firebase/*
+**/.firebase/
 ios/App/GoogleService-Info.plist
 android/src/google-services.json
+
+# Release artifacts bundle assets/env, which embeds real API keys.
+# Never commit them: .gitignore on the source env file is useless if the
+# built artifact that contains it is tracked.
+*.aab
+*.apk
+*.ipa
+android/release/
+miksing/

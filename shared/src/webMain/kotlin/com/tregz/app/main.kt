@@ -6,9 +6,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.window.ComposeViewport
+import com.tregz.app.di.Config
 import com.tregz.app.di.IntelligenceShared
-import com.tregz.app.di.Secrets
-import com.tregz.app.di.secrets
 import com.tregz.app.io.cloud.Cloud
 import com.tregz.app.io.Window
 import com.tregz.app.ui.App
@@ -26,13 +25,13 @@ external object FirebaseApp {
 @OptIn(ExperimentalComposeUiApi::class)
 fun main() {
     val config = js("{}")
-    config.apiKey = secrets.getEnv(Secrets.FIREBASE_API_KEY)
-    config.authDomain = "tregz-web.firebaseapp.com"
-    config.projectId = "tregz-web"
-    config.storageBucket = "tregz-web.appspot.com"
-    config.messagingSenderId = "601275890536"
-    config.appId = "1:601275890536:web:60764bf061be93fd15b4dd"
-    config.measurementId = "G-FH6TGREMEB"
+    config.apiKey = Config.Web.API_KEY
+    config.authDomain = Config.Web.AUTH_DOMAIN
+    config.projectId = Config.Web.PROJECT_ID
+    config.storageBucket = Config.Web.STORAGE_BUCKET
+    config.messagingSenderId = Config.Web.MESSAGING_SENDER_ID
+    config.appId = Config.Web.APP_ID
+    config.measurementId = Config.Web.MEASUREMENT_ID
     FirebaseApp.initializeApp(config)
 
     var subject: String = Initializer.DEFAULT

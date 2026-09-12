@@ -1,4 +1,7 @@
 {
+  "firestore": {
+    "rules": "firestore.rules"
+  },
   "hosting": {
     "public": "build/kotlin-webpack/js/productionExecutable",
     "ignore": [

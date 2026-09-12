@@ -6,12 +6,8 @@ import kotlin.test.assertTrue
 class JsTest {
     @Test
     fun testJs() {
-        val firebaseKey = secrets.getEnv(Secrets.FIREBASE_API_KEY)
-        println("FIREBASE API KEY FROM SECRETS: '$firebaseKey'")
-        assertTrue(firebaseKey.isNotEmpty(), "API KEY must not be empty")
-
+        // Never print the value — test logs are not a safe place for a key.
         val geminiKey = secrets.getEnv(Secrets.GEMINI_API_KEY)
-        println("GEMINI API KEY LUE: '$geminiKey'")
-        assertTrue(geminiKey.isNotEmpty(), "API KEY must not be empty")
+        assertTrue(geminiKey.isNotEmpty(), "GEMINI_API_KEY must be resolvable on JS")
     }
 }

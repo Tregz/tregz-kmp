@@ -1,0 +1,53 @@
+rules_version = '2';
+
+// Security Rules for the tregz-web project (web, Android and iOS all share it).
+//
+// These mirror what the client actually does today: every read/write path calls
+// signInAnonymously() first (see CloudMember, Interrogate, Localize), so requiring
+// auth costs nothing and closes the door on unauthenticated traffic.
+//
+// Known limits, deliberate rather than overlooked:
+//  - `quizzes` and `strings` are crowd-sourced: any signed-in client may append to
+//    them, and anonymous sign-in is open to anyone. That is inherent to the current
+//    design. Locking it down means moving writes behind a Cloud Function.
+//  - `users` documents are readable by any signed-in client because players() builds
+//    a leaderboard by querying across users. Those documents contain email addresses.
+//    Narrowing the stored shape (display name + score only) would fix that.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    // Leaderboard needs cross-user reads. Writes are restricted to the document
+    // that carries the caller's own uid, so one player cannot edit another's score.
+    match /users/{userId} {
+      allow read: if signedIn();
+      allow create: if signedIn() && request.resource.data.uid == request.auth.uid;
+      allow update: if signedIn()
+                    && resource.data.uid == request.auth.uid
+                    && request.resource.data.uid == request.auth.uid;
+      allow delete: if false;
+    }
+
+    // Shared quiz bank: readable and appendable by any signed-in client, never deletable.
+    match /quizzes/{quizId} {
+      allow read: if signedIn();
+      allow create, update: if signedIn();
+      allow delete: if false;
+    }
+
+    // Cached translations, keyed by language code. The client deletes its own stale
+    // entries when Strings.VERSION_INT moves, so delete has to stay open here.
+    match /strings/{languageCode} {
+      allow read: if signedIn();
+      allow create, update, delete: if signedIn();
+    }
+
+    // Anything not named above is denied.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

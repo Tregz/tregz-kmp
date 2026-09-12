@@ -8,7 +8,7 @@ import androidx.credentials.exceptions.GetCredentialException
 import com.google.android.libraries.identity.googleid.GetGoogleIdOption
 import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
-import com.tregz.app.di.Secrets.Companion.OAUTH_CLIENT_ID
+import com.tregz.app.di.Config.OAUTH_CLIENT_ID
 import com.tregz.compose.io.Response
 import com.tregz.compose.io.model.User
 import dev.gitlive.firebase.Firebase
@@ -21,8 +21,7 @@ class AuthAndroid : Auth {
     private val file = AuthAndroid::class.simpleName
 
     override suspend fun login(context: Any?): Response<User> {
-        val id = secrets.getEnv(OAUTH_CLIENT_ID)
-        val option = GetSignInWithGoogleOption.Builder(id).build()
+        val option = GetSignInWithGoogleOption.Builder(OAUTH_CLIENT_ID).build()
         return sign(context, option)
     }
 
@@ -61,7 +60,7 @@ class AuthAndroid : Auth {
     override suspend fun user(context: Any?): Flow<User> = flow {
         sign(context, GetGoogleIdOption.Builder()
             .setFilterByAuthorizedAccounts(false)
-            .setServerClientId(secrets.getEnv(OAUTH_CLIENT_ID))
+            .setServerClientId(OAUTH_CLIENT_ID)
             .build()).result?.let { emit(it) }
     }
 }

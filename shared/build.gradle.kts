@@ -76,8 +76,8 @@ kotlin {
         nodejs {
             testTask {
                 useMocha()
-                environment("FIREBASE_API_KEY", "FIREBASE_API_KEY")
-                environment("GEMINI_API_KEY", "GEMINI_API_KEY")
+                // Placeholder so the resolution path is exercised; not a real key.
+                environment("GEMINI_API_KEY", "test-gemini-api-key")
             }
         }
     }
@@ -133,10 +133,6 @@ kotlin {
             implementation(libs.firebase.crashlytics)
         }
 
-        jsMain {
-            kotlin.srcDir("src/webMain/kotlin")
-            resources.srcDir("src/webMain/resources")
-        }
 
         getByName("androidDeviceTest").dependencies {
             implementation(libs.androidx.test.core)

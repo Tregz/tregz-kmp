@@ -1,0 +1,6 @@
+// Copy this file to Config.xcconfig (same directory) and fill in a real key.
+// Config.xcconfig is gitignored; this template is committed so a fresh clone builds.
+//
+// The value is substituted into App/Info.plist as $(GEMINI_API_KEY) and read at
+// runtime by SecretsIOS. It ships inside the app bundle and is readable from the IPA.
+GEMINI_API_KEY=your-gemini-api-key-here

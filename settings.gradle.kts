@@ -37,3 +37,5 @@ include(":compose")
 
 include(":robbins")
 include(":tremenz")
+include(":miksing")
+include(":miksing:androidApp")

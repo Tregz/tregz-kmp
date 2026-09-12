@@ -15,7 +15,8 @@ external object FirebaseApp {
 @OptIn(ExperimentalComposeUiApi::class)
 fun main() {
     val config = js("{}")
-    config.apiKey = js("process.env['FIREBASE_API_KEY']") as? String ?: ""
+    // Public client identifier, not a secret — Google publishes it in every web bundle.
+    config.apiKey = "AIzaSyBnjpNFPT4NwkoI6_HpEZQrOA0JSVstZSw"
     config.authDomain = "robbins-bb140.firebaseapp.com"
     config.projectId = "robbins-bb140"
     config.storageBucket = "robbins-bb140.firebasestorage.app"
