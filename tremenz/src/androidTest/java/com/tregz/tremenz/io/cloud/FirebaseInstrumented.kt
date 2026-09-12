@@ -1,4 +1,4 @@
-package com.tregz.tremenz.io.firebase
+package com.tregz.tremenz.io.cloud
 
 import android.content.Context
 import android.util.Log
@@ -7,8 +7,7 @@ import com.google.firebase.Firebase
 import com.google.firebase.appcheck.FirebaseAppCheck
 import com.google.firebase.appcheck.debug.DebugAppCheckProviderFactory
 import com.google.firebase.auth.auth
-import com.tregz.tremenz.io.firebase.FirebaseCloud
-import com.tregz.tremenz.io.firebase.FirebaseCloud.Path
+import com.tregz.tremenz.io.cloud.FirebaseCloud.Path
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.tasks.await
 import org.junit.Assert.assertEquals

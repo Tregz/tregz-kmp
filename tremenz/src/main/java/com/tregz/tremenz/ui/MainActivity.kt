@@ -37,7 +37,7 @@ import com.tregz.tremenz.io.build.BuildUtil
 import com.tregz.tremenz.io.cast.CastListener
 import com.tregz.tremenz.io.cast.CastManager
 import com.tregz.tremenz.io.cast.CastView
-import com.tregz.tremenz.io.firebase.FirebaseCloud
+import com.tregz.tremenz.io.cloud.FirebaseCloud
 import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.io.notify.NotifyService
 import com.tregz.tremenz.io.player.PlayerVideo

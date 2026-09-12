@@ -1,4 +1,4 @@
-package com.tregz.tremenz.io.firebase
+package com.tregz.tremenz.io.cloud
 
 import android.content.Context
 import android.util.Log

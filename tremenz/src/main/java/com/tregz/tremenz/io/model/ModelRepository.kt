@@ -4,7 +4,7 @@ import androidx.lifecycle.MutableLiveData
 import com.google.firebase.Firebase
 import com.google.firebase.storage.storage
 import com.tregz.tremenz.R
-import com.tregz.tremenz.io.firebase.FirebaseCloud
+import com.tregz.tremenz.io.cloud.FirebaseCloud
 
 object ModelRepository {
 
