@@ -3,111 +3,386 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Codewars - Multi-Armed Bandit RL Kata</title>
+  <title>Café Coding – Meetup Développeurs &amp; Tech à Trois-Rivières</title>
+  <meta name="description" content="Café Coding : le meetup convivial des développeurs, codeurs et passionnés de tech à Trois-Rivières. Échanges, code, IA et réseautage autour d'un café.">
+  <link rel="canonical" href="https://tregz-web.web.app/coding/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Café Coding">
+  <meta property="og:url" content="https://tregz-web.web.app/coding/">
+  <meta property="og:title" content="Café Coding – Meetup Développeurs &amp; Tech à Trois-Rivières">
+  <meta property="og:description" content="Le rassemblement convivial des développeurs, codeurs et créateurs technologiques à Trois-Rivières. Code, café, IA et réseautage.">
+  <meta property="og:image" content="https://tregz-web.web.app/coding/og-image.jpg">
+  <meta property="og:image:secure_url" content="https://tregz-web.web.app/coding/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Café Coding Trois-Rivières – Meetup Développeurs &amp; Tech">
+  <meta property="og:locale" content="fr_CA">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://tregz-web.web.app/coding/">
+  <meta name="twitter:title" content="Café Coding – Meetup Développeurs &amp; Tech à Trois-Rivières">
+  <meta name="twitter:description" content="Le rassemblement convivial des développeurs, codeurs et créateurs technologiques à Trois-Rivières. Code, café, IA et réseautage.">
+  <meta name="twitter:image" content="https://tregz-web.web.app/coding/og-image.jpg">
+  <meta name="twitter:image:alt" content="Café Coding Trois-Rivières – Meetup Développeurs &amp; Tech">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="index.css">
-
-  <!-- Firebase JS SDK (compat mode) -->
-  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="cafe.css">
 </head>
 <body>
 
-  <!-- Top Navigation Bar (Responsive 2-Row on Small Screens) -->
-  <header class="navbar">
-    <div class="navbar-row navbar-row-top">
-      <div class="brand">
-        <img src="logo.png" alt="Coffee + Laptop = Code" class="brand-logo-img">
-        <div class="kata-meta">
-          <span class="kyu-badge">3 kyu</span>
-          <span id="titleMeta" class="title-meta">Agent Q-Learning Bandit Manchot</span>
+  <!-- Ambient Glowing Orbs Background -->
+  <div class="ambient-glow" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand-wrapper" title="Café Coding - Accueil">
+        <img src="logo.png" alt="Café Coding Logo" class="brand-logo-img">
+        <div class="brand-text">
+          <span class="brand-title">Café Coding</span>
+          <span class="brand-subtitle">Trois-Rivières</span>
         </div>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+          <li><a href="#evenements" class="nav-link">Événements</a></li>
+          <li><a href="kata.html" class="nav-link">Défi Kata RL ⚡</a></li>
+          <li><a href="ia.html" class="nav-link">Présentation IA 🤖</a></li>
+          <li><a href="#apropos" class="nav-link">À propos</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://www.eventbrite.ca/e/cafe-coding-tickets-1999225046933?aff=oddtdtcreator" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          🎟 Billets Meetup
+        </a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Ouvrir le menu de navigation">
+          ☰
+        </button>
       </div>
-      <!-- Language Switcher -->
-      <div class="lang-switcher">
-        <button class="btn-lang active-lang" id="btnLangFR">FR 🇫🇷</button>
-        <button class="btn-lang" id="btnLangEN">EN 🇬🇧</button>
-      </div>
-    </div>
-    <div class="navbar-row navbar-row-bottom actions">
-      <button class="btn btn-secondary" id="btnReset">Réinitialiser</button>
-      <button class="btn btn-secondary" id="btnRunTests">⚡ Tester la Solution</button>
-      <button class="btn btn-primary" id="btnSubmit">🚀 Tenter & Soumettre</button>
     </div>
   </header>
 
-  <!-- Main Split Workbench -->
-  <main class="main-container">
-    <nav class="tab-bar" id="mainTabBar">
-      <div class="tab active" id="tabInstructions">Instructions</div>
-      <div class="tab mobile-only-tab" id="tabSolution">Solution</div>
-      <div class="tab" id="tabDiscussion">Discussion</div>
-    </nav>
+  <!-- Main Content Wrapper -->
+  <main class="main-wrapper" id="accueil">
 
-    <div class="workbench-split">
-      <!-- Left Column: Instructions & Details -->
-      <section class="panel-left" id="panelLeft">
-        <div class="content-body" id="instructionsBody">
-          <!-- Content will be injected dynamically via i18n in app.js -->
-        </div>
-        <div class="content-body" id="discussionBody" hidden>
-          <!-- Populated dynamically from Firestore when Discussion tab is opened -->
-        </div>
-      </section>
-
-      <!-- Right Column: Code Editor & Output Visualizer -->
-      <section class="panel-right" id="panelRight">
-        <div class="editor-header">
-          <span>JavaScript (Node.js ES6)</span>
-          <span id="editorLabel">Éditeur de Solution</span>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-content">
+        <div class="hero-pill">
+          <span class="hero-pill-dot"></span>
+          <span>📍 Trois-Rivières • Communauté Dev &amp; Tech</span>
         </div>
 
-        <div class="editor-area">
-          <textarea id="codeEditor" spellcheck="false"></textarea>
+        <h1 class="hero-title">
+          Café Coding<br>
+          <span class="hero-title-gradient">Code, Café &amp; Intelligence Artificielle</span>
+        </h1>
+
+        <p class="hero-lead">
+          Le rassemblement convivial et décontracté des développeurs, codeurs et créateurs technologiques en Mauricie. Venez échanger sur l'architecture, expérimenter des défis algorithmiques et explorer le futur des logiciels et des agents IA.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="https://www.eventbrite.ca/e/cafe-coding-tickets-1999225046933?aff=oddtdtcreator" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            🎟 Prochain Meetup (Eventbrite)
+          </a>
+          <a href="https://www.facebook.com/CodeursTroisRivieres" target="_blank" rel="noopener noreferrer" class="btn btn-facebook">
+            👥 Groupe Facebook
+          </a>
+          <a href="kata.html" class="btn btn-secondary">
+            ⚡ Défi Kata Q-Learning
+          </a>
+          <a href="ia.html" class="btn btn-accent-blue">
+            🤖 Slides : Apps &amp; IA
+          </a>
         </div>
 
-        <!-- Test Output Console & Visualizer -->
-        <div class="output-panel collapsed" id="outputPanel">
-          <div class="output-header">
-            <span id="consoleTitle">RÉSULTATS DE TEST & CONVERGENCE DES RÉCOMPENSES</span>
-            <span id="testSummaryText">Prêt à lancer les tests</span>
+        <div class="hero-tags">
+          <span class="tag-badge">☕ Café de spécialité &amp; Rencontres</span>
+          <span class="tag-badge">🤖 Agents IA &amp; MCP Protocol</span>
+          <span class="tag-badge">📱 Mobile, Web &amp; KMP</span>
+          <span class="tag-badge">💡 Entraide &amp; Open Source</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Event Section -->
+    <section id="evenements">
+      <div class="section-header">
+        <span class="section-badge">Prochaine Rencontre</span>
+        <h2 class="section-title">Rejoignez-nous au prochain Café Coding</h2>
+        <p class="section-desc">Nos rencontres sont gratuites et ouvertes à tous. Venez avec votre ordinateur portable, vos questions ou simplement votre curiosité !</p>
+      </div>
+
+      <div class="event-spotlight">
+        <div class="event-spotlight-inner">
+          <div class="event-date-badge">
+            <div class="event-month">Meetup</div>
+            <div class="event-icon-big">☕</div>
+            <div class="event-time">Trois-Rivières</div>
           </div>
-          <div class="output-content" id="consoleOutput">
-            <p style="color: var(--text-muted);" id="consoleIntroText">Cliquez sur "⚡ Tester la Solution" ou "🚀 Tenter & Soumettre" pour exécuter le moteur de simulation.</p>
+
+          <div class="event-info">
+            <div class="event-badge-live">● Inscriptions Ouvertes</div>
+            <h3 class="event-title">Café Coding – Édition Rencontre &amp; Partage</h3>
+            <p class="event-location">📍 Trois-Rivières, QC • En présentiel</p>
+            <p class="event-desc">
+              Au programme : discussions ouvertes autour de nos projets en cours, démonstrations d'outils d'IA pour le développement (MCP, App Intents, assistants), session de code libre et échanges bienveillants.
+            </p>
+          </div>
+
+          <div class="event-actions">
+            <a href="https://www.eventbrite.ca/e/cafe-coding-tickets-1999225046933?aff=oddtdtcreator" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              🎟 Réserver mon billet gratuit
+            </a>
+            <a href="https://www.facebook.com/CodeursTroisRivieres" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+              📢 Suivre sur Facebook
+            </a>
           </div>
         </div>
-      </section>
-    </div>
+      </div>
+    </section>
+
+    <!-- Interactive Resources & Workshops Grid -->
+    <section id="ateliers">
+      <div class="section-header">
+        <span class="section-badge">Ateliers &amp; Ressources</span>
+        <h2 class="section-title">Explorez les projets du groupe</h2>
+        <p class="section-desc">Accédez directement aux défis de code interactifs et aux présentations animées lors de nos sessions.</p>
+      </div>
+
+      <div class="feature-grid">
+
+        <!-- Card 1: Kata RL -->
+        <article class="feature-card feature-card-coffee">
+          <div class="card-top">
+            <div class="card-icon">⚡</div>
+            <span class="card-badge badge-amber">3 kyu • Interactif</span>
+          </div>
+          <h3 class="card-title">Défi Q-Learning : Bandit Manchot</h3>
+          <p class="card-body">
+            Résolvez le problème fondamental du <em>Multi-Armed Bandit</em> directement dans le navigateur. Écrivez votre algorithme ε-Greedy en JavaScript, lancez le moteur de simulation de 200 étapes et observez la convergence des récompenses en temps réel.
+          </p>
+          <ul class="card-features-list">
+            <li><span class="check">✓</span> Éditeur de code intégré avec coloration syntaxique</li>
+            <li><span class="check">✓</span> Simulateur de récompenses &amp; graphiques en direct</li>
+            <li><span class="check">✓</span> Soumission et partage de solutions via Firestore</li>
+          </ul>
+          <div class="card-footer">
+            <a href="kata.html" class="btn btn-primary btn-sm">
+              Lancer le défi ⚡
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 2: AI Slides -->
+        <article class="feature-card feature-card-tech">
+          <div class="card-top">
+            <div class="card-icon">🤖</div>
+            <span class="card-badge badge-purple">Présentation • 10 Slides</span>
+          </div>
+          <h3 class="card-title">Quand les Apps parlent aux IA</h3>
+          <p class="card-body">
+            Diaporama interactif complet sur les nouveaux protocoles d'intégration applicative : Apple Intelligence (App Intents, View Annotations), OpenAI Responses API, Anthropic Model Context Protocol (MCP) et Google Gemini.
+          </p>
+          <ul class="card-features-list">
+            <li><span class="check">✓</span> Navigation clavier, plein écran &amp; minuteur de débat</li>
+            <li><span class="check">✓</span> Comparatif architectural complet des écosystèmes</li>
+            <li><span class="check">✓</span> 6 questions ouvertes pour animer la discussion de groupe</li>
+          </ul>
+          <div class="card-footer">
+            <a href="ia.html" class="btn btn-accent-blue btn-sm">
+              Voir la présentation 🤖
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 3: Facebook Community -->
+        <article class="feature-card feature-card-facebook">
+          <div class="card-top">
+            <div class="card-icon">👥</div>
+            <span class="card-badge badge-blue">Communauté</span>
+          </div>
+          <h3 class="card-title">Codeurs Trois-Rivières</h3>
+          <p class="card-body">
+            Le groupe Facebook officiel pour rester connecté entre deux éditions du Café Coding. Partagez vos découvertes technologiques, posez des questions de programmation, annoncez des projets et échangez avec les développeurs de la région.
+          </p>
+          <ul class="card-features-list">
+            <li><span class="check">✓</span> Annonces des prochaines dates de meetup</li>
+            <li><span class="check">✓</span> Échanges sur les opportunités locales et le télétravail</li>
+            <li><span class="check">✓</span> Partage d'articles, tutoriels et astuces tech</li>
+          </ul>
+          <div class="card-footer">
+            <a href="https://www.facebook.com/CodeursTroisRivieres" target="_blank" rel="noopener noreferrer" class="btn btn-facebook btn-sm">
+              Rejoindre le groupe Facebook ↗
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="apropos">
+      <div class="about-box">
+        <div class="section-header" style="margin-bottom: 24px;">
+          <span class="section-badge">À propos</span>
+          <h2 class="section-title">L'esprit Café Coding</h2>
+          <p class="section-desc">Une ambiance décontractée sans prétention, où tout le monde apprend de tout le monde.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-item">
+            <div class="about-icon-circle">🎯</div>
+            <h3 class="about-item-title">Pour tous les niveaux</h3>
+            <p class="about-item-desc">Que vous débutiez en programmation ou que vous ayez 15 ans d'expérience en architecture logicielle, vous avez votre place à notre table.</p>
+          </div>
+
+          <div class="about-item">
+            <div class="about-icon-circle">💬</div>
+            <h3 class="about-item-title">Échanges authentiques</h3>
+            <p class="about-item-desc">Pas de présentations corporatives figées : nous privilégions les discussions ouvertes, les retours d'expérience réels et les démos de code concrètes.</p>
+          </div>
+
+          <div class="about-item">
+            <div class="about-icon-circle">🚀</div>
+            <h3 class="about-item-title">Technologies d'avenir</h3>
+            <p class="about-item-desc">De Kotlin Multiplatform aux agents MCP en passant par SwiftUI, React, Rust, Python ou le Cloud, nous explorons les outils modernes qui façonnent notre industrie.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="contact-card">
+        <span class="section-badge">Contact</span>
+        <h2 class="section-title" style="margin-top: 10px;">Une question ? Une idée de sujet ?</h2>
+        <p class="section-desc">
+          Vous souhaitez proposer une thématique pour le prochain Café Coding, faire une courte démonstration de votre projet ou simplement entrer en contact avec l'organisation ?
+        </p>
+
+        <div class="contact-email-box">
+          <span id="emailText">jerome@tregz.com</span>
+          <button class="btn-copy" id="btnCopyEmail" title="Copier l'adresse email">
+            📋 Copier
+          </button>
+        </div>
+
+        <div>
+          <a href="mailto:jerome@tregz.com?subject=Caf%C3%A9%20Coding%20Trois-Rivi%C3%A8res" class="btn btn-primary">
+            ✉️ Envoyer un courriel à Jérôme
+          </a>
+        </div>
+      </div>
+    </section>
 
   </main>
 
-  <!-- Name Prompt Dialog -->
-  <div id="nameDialog" class="dialog-overlay" role="dialog" aria-modal="true" aria-labelledby="dialogTitle" hidden>
-    <div class="dialog-box">
-      <div class="dialog-header">
-        <span class="dialog-icon">🚀</span>
-        <h2 id="dialogTitle" class="dialog-title">Soumettre la Solution</h2>
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite">Adresse email copiée dans le presse-papier !</div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="logo.png" alt="Café Coding" class="brand-logo-img">
+          <span style="font-weight: 800; font-size: 1.1rem; color: #fff;">Café Coding</span>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="#accueil" class="footer-link">Accueil</a></li>
+          <li><a href="#evenements" class="footer-link">Événements</a></li>
+          <li><a href="kata.html" class="footer-link">Défi Kata RL</a></li>
+          <li><a href="ia.html" class="footer-link">Présentation IA</a></li>
+          <li><a href="https://www.facebook.com/CodeursTroisRivieres" target="_blank" rel="noopener noreferrer" class="footer-link">Facebook</a></li>
+          <li><a href="mailto:jerome@tregz.com" class="footer-link">Contact</a></li>
+        </ul>
       </div>
-      <p id="dialogSubtitle" class="dialog-subtitle">Entrez votre nom pour enregistrer votre soumission.</p>
-      <input
-        type="text"
-        id="dialogNameInput"
-        class="dialog-input"
-        placeholder="Votre nom..."
-        maxlength="64"
-        autocomplete="off"
-      />
-      <p id="dialogError" class="dialog-error" hidden></p>
-      <div class="dialog-actions">
-        <button class="btn btn-secondary" id="dialogCancelBtn">Annuler</button>
-        <button class="btn btn-primary" id="dialogConfirmBtn">✓ Confirmer &amp; Soumettre</button>
+
+      <div class="footer-bottom">
+        <p>© 2026 Café Coding Trois-Rivières • Propulsé avec passion &amp; caféine.</p>
+        <p>Créé par <a href="https://tregz.com" target="_blank" rel="noopener noreferrer" style="color: var(--coffee-gold); text-decoration: none;">Jérôme / Tregz</a></p>
       </div>
     </div>
-  </div>
+  </footer>
 
-  <script src="app.js"></script>
+  <!-- Interactive Scripts -->
+  <script>
+    // Mobile navigation toggle
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    if (mobileToggle && navMenu) {
+      mobileToggle.addEventListener('click', () => {
+        navMenu.classList.toggle('open');
+      });
+
+      // Close menu when clicking a link
+      navMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navMenu.classList.remove('open');
+        });
+      });
+    }
+
+    // Copy email to clipboard
+    const btnCopyEmail = document.getElementById('btnCopyEmail');
+    const toast = document.getElementById('toast');
+
+    if (btnCopyEmail && toast) {
+      btnCopyEmail.addEventListener('click', () => {
+        navigator.clipboard.writeText('jerome@tregz.com').then(() => {
+          toast.classList.add('show');
+          btnCopyEmail.textContent = '✓ Copié !';
+          setTimeout(() => {
+            toast.classList.remove('show');
+            btnCopyEmail.textContent = '📋 Copier';
+          }, 2500);
+        }).catch(err => {
+          console.error('Erreur lors de la copie :', err);
+        });
+      });
+    }
+
+    // Smooth scroll spy for active nav link
+    const sections = document.querySelectorAll('section[id], main[id]');
+    const navLinks = document.querySelectorAll('.nav-link[href^="#"]');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      const scrollPos = window.scrollY + 120;
+
+      sections.forEach(section => {
+        const top = section.offsetTop;
+        const height = section.offsetHeight;
+        if (scrollPos >= top && scrollPos < top + height) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + current) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
 </body>
 </html>

@@ -28,15 +28,15 @@ import com.tregz.compose.ai.IntelligencePreview
 import com.tregz.compose.di.runtime
 import com.tregz.compose.io.Presenter
 import com.tregz.compose.ai.Resources
-import com.tregz.compose.ui.components.Toolbar
-import com.tregz.compose.ui.popups.Failure
-import com.tregz.compose.io.cloud.Backend
-import com.tregz.compose.io.cloud.BackendPreview
+import com.tregz.compose.ui.component.Toolbar
+import com.tregz.compose.ui.popup.PopupFailure
+import com.tregz.compose.io.cloud.CloudBackend
+import com.tregz.compose.io.cloud.CloudBackendPreview
 import com.tregz.compose.di.console
 import com.tregz.compose.io.Initializer
 
 @Composable
-fun Home(initializer: Initializer, backend: Backend, intelligence: Intelligence) {
+fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intelligence) {
     val resources = retain {
         Resources(
             backend, intelligence
@@ -134,7 +134,7 @@ fun Home(initializer: Initializer, backend: Backend, intelligence: Intelligence)
                         var failure by remember { mutableStateOf(strings.txErrorTitle) }
                         var showDialog by remember { mutableStateOf(false) }
                         if (showDialog) {
-                            Failure(
+                            PopupFailure(
                                 failure,
                                 { strings },
                                 { showDialog = false }
@@ -164,5 +164,5 @@ fun Home(initializer: Initializer, backend: Backend, intelligence: Intelligence)
 @Preview
 @Composable
 fun HomePreview() {
-    Home(Initializer(), BackendPreview(), IntelligencePreview())
+    Home(Initializer(), CloudBackendPreview(), IntelligencePreview())
 }

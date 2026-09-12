@@ -1,14 +1,14 @@
 package com.tregz.tremenz.data
 
-import com.tregz.tremenz.er.DataModels
+import com.tregz.tremenz.io.model.ModelData
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
-class DataModelsTest {
+class ModelDataTest {
 
     @Test
     fun testTrackModelInitializationAndFormatting() {
-        val track = DataModels.Track(
+        val track = ModelData.Track(
             id = "track_1",
             artist = "Artist Name",
             cut = "Video Cut",
@@ -27,7 +27,7 @@ class DataModelsTest {
 
     @Test
     fun testTrackModelMinimalInitialization() {
-        val track = DataModels.Track(
+        val track = ModelData.Track(
             id = "track_2",
             artist = "Solo Artist",
             cut = null,
@@ -46,7 +46,7 @@ class DataModelsTest {
 
     @Test
     fun testSectionModelProperties() {
-        val section = DataModels.Section(genre = "Apero", icon = 101)
+        val section = ModelData.Section(genre = "Apero", icon = 101)
         assertEquals("Apero", section.genre)
         assertEquals("Apero", section.name)
         assertEquals(101, section.icon)

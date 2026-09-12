@@ -1,9 +1,9 @@
 package com.tregz.compose.ai
 
-import com.tregz.compose.er.Ask
+import com.tregz.compose.io.model.Ask
 import com.tregz.compose.io.Response
-import com.tregz.compose.er.Trivia
-import com.tregz.compose.er.User
+import com.tregz.compose.io.model.Trivia
+import com.tregz.compose.io.model.User
 
 interface Creator {
     suspend fun append(trivia: Trivia): Ask?

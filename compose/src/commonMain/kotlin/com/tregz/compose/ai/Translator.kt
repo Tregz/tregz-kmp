@@ -1,6 +1,6 @@
 package com.tregz.compose.ai
 
-import com.tregz.compose.er.Trivia
+import com.tregz.compose.io.model.Trivia
 
 interface Translator {
     suspend fun generate() : Strings?

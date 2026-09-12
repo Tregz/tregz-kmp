@@ -1,7 +1,7 @@
 package com.tregz.app.di
 
 import com.tregz.compose.io.Response
-import com.tregz.compose.er.User
+import com.tregz.compose.io.model.User
 import dev.gitlive.firebase.Firebase
 import dev.gitlive.firebase.auth.auth
 import dev.gitlive.firebase.auth.externals.GoogleAuthProvider

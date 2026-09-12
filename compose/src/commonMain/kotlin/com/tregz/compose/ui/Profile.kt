@@ -26,12 +26,12 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.tregz.compose.ui.components.Container
-import com.tregz.compose.ui.components.Layout
-import com.tregz.compose.er.Difficulty
+import com.tregz.compose.ui.component.Container
+import com.tregz.compose.ui.component.Layout
+import com.tregz.compose.io.model.Difficulty
 import com.tregz.compose.ai.Strings
-import com.tregz.compose.er.Trivia
-import com.tregz.compose.er.User
+import com.tregz.compose.io.model.Trivia
+import com.tregz.compose.io.model.User
 
 @Composable
 fun Profile(

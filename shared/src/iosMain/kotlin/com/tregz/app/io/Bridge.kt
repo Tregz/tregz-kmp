@@ -1,7 +1,7 @@
 package com.tregz.app.io
 
 import com.tregz.app.di.Google
-import com.tregz.compose.er.User
+import com.tregz.compose.io.model.User
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow

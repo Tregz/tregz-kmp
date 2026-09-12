@@ -41,15 +41,15 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.tregz.compose.ai.Translator
-import com.tregz.compose.ui.components.Container
-import com.tregz.compose.ui.components.Icon
-import com.tregz.compose.ui.components.Layout
-import com.tregz.compose.ui.popups.Clipboard
+import com.tregz.compose.ui.component.Container
+import com.tregz.compose.ui.component.Icon
+import com.tregz.compose.ui.component.Layout
+import com.tregz.compose.ui.popup.PopupClipboard
 import com.tregz.compose.io.Response
 import com.tregz.compose.ai.Strings
 import com.tregz.compose.di.console
-import com.tregz.compose.er.Trivia
-import com.tregz.compose.er.User
+import com.tregz.compose.io.model.Trivia
+import com.tregz.compose.io.model.User
 import com.tregz.compose.di.language
 import com.tregz.compose.io.Initializer
 import kotlinx.coroutines.launch
@@ -236,7 +236,7 @@ fun Settings(
     }, {
         var showDialog by remember { mutableStateOf(false) }
         if (showDialog) {
-            Clipboard("https://tregz.com/?quiz=${trivia().name}", strings) {
+            PopupClipboard("https://tregz.com/?quiz=${trivia().name}", strings) {
                 showDialog = false
             }
         }

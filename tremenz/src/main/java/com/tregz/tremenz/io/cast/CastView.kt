@@ -1,7 +1,7 @@
 package com.tregz.tremenz.io.cast
 
-import com.tregz.tremenz.er.DataModels
+import com.tregz.tremenz.io.model.ModelData
 
 interface CastView {
-    fun onChromecast(data: DataModels.Media, duration: Long, time: Long, auto: Boolean): Boolean
+    fun onChromecast(data: ModelData.Media, duration: Long, time: Long, auto: Boolean): Boolean
 }

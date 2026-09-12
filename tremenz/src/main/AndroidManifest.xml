@@ -33,11 +33,11 @@
         </activity>
 
         <receiver
-            android:name=".io.receivers.MainReceiver"
+            android:name=".io.receiver.ReceiverMain"
             android:exported="true" />
 
         <service
-            android:name=".io.services.notification.NotificationService"
+            android:name=".io.notify.NotifyService"
             android:foregroundServiceType="mediaPlayback"
             android:exported="false"/>
 

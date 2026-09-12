@@ -1,10 +1,10 @@
 package com.tregz.app.ai
 
 import com.tregz.app.di.logging
-import com.tregz.app.er.localize
+import com.tregz.app.io.model.localize
 import com.tregz.compose.ai.Translator
 import com.tregz.compose.ai.Strings
-import com.tregz.compose.er.Trivia
+import com.tregz.compose.io.model.Trivia
 import com.tregz.compose.di.language
 import dev.shreyaspatil.ai.client.generativeai.type.ServerException
 import dev.shreyaspatil.ai.client.generativeai.type.content

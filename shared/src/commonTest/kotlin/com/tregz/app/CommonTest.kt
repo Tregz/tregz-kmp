@@ -1,10 +1,10 @@
 package com.tregz.app
 
 
-import com.tregz.compose.er.Ask
-import com.tregz.compose.er.Difficulty
-import com.tregz.compose.er.Trivia
-import com.tregz.compose.er.User
+import com.tregz.compose.io.model.Ask
+import com.tregz.compose.io.model.Difficulty
+import com.tregz.compose.io.model.Trivia
+import com.tregz.compose.io.model.User
 import kotlin.test.Test
 import kotlin.test.assertEquals
 

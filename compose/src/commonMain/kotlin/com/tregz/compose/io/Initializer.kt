@@ -1,6 +1,6 @@
 package com.tregz.compose.io
 
-import com.tregz.compose.er.User
+import com.tregz.compose.io.model.User
 
 data class Initializer(
     val subject: String = DEFAULT,

@@ -10,7 +10,7 @@ import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 import com.tregz.app.di.Secrets.Companion.OAUTH_CLIENT_ID
 import com.tregz.compose.io.Response
-import com.tregz.compose.er.User
+import com.tregz.compose.io.model.User
 import dev.gitlive.firebase.Firebase
 import dev.gitlive.firebase.auth.GoogleAuthProvider
 import dev.gitlive.firebase.auth.auth

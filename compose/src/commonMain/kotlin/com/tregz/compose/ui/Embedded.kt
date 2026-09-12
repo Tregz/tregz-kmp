@@ -25,14 +25,14 @@ import com.tregz.compose.ai.IntelligencePreview
 import com.tregz.compose.ai.Resources
 import com.tregz.compose.di.openInBrowser
 import com.tregz.compose.di.runtime
-import com.tregz.compose.io.cloud.Backend
-import com.tregz.compose.io.cloud.BackendPreview
+import com.tregz.compose.io.cloud.CloudBackend
+import com.tregz.compose.io.cloud.CloudBackendPreview
 import com.tregz.compose.io.Initializer
 
 @Composable
 fun Embedded(
     subject: String,
-    backend: Backend,
+    backend: CloudBackend,
     intelligence: Intelligence,
     onContinue: () -> Unit
 ) {
@@ -65,5 +65,5 @@ fun Embedded(
 @Composable
 @Preview
 fun EmbeddedPreview() {
-    Embedded(Initializer.DEFAULT, BackendPreview(), IntelligencePreview()) {}
+    Embedded(Initializer.DEFAULT, CloudBackendPreview(), IntelligencePreview()) {}
 }

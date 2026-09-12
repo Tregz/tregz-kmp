@@ -1,13 +1,13 @@
 package com.tregz.compose.io
 
 import com.tregz.compose.ai.Intelligence
-import com.tregz.compose.io.cloud.Backend
+import com.tregz.compose.io.cloud.CloudBackend
 import com.tregz.compose.di.console
 import com.tregz.compose.di.language
-import com.tregz.compose.er.Ask
+import com.tregz.compose.io.model.Ask
 import com.tregz.compose.ai.Strings
-import com.tregz.compose.er.Trivia
-import com.tregz.compose.er.User
+import com.tregz.compose.io.model.Trivia
+import com.tregz.compose.io.model.User
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -18,7 +18,7 @@ import kotlin.text.insert
 
 class Presenter(
     initializer: Initializer,
-    private val backend: Backend,
+    private val backend: CloudBackend,
     private val intelligence: Intelligence,
     private val strings: () -> Strings
 ) : Retain() {

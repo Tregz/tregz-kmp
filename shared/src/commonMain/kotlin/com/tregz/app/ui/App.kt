@@ -5,7 +5,7 @@ import com.tregz.app.di.IntelligenceShared
 import com.tregz.app.di.logging
 import com.tregz.compose.ui.Home
 import com.tregz.compose.io.Initializer
-import com.tregz.compose.er.User
+import com.tregz.compose.io.model.User
 import com.tregz.app.io.cloud.Cloud
 import com.tregz.compose.io.Initializer.Companion.DEFAULT
 

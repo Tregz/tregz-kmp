@@ -46,7 +46,7 @@ kotlin {
         implementation(libs.androidx.compose.ui.tooling.preview)
         implementation(libs.androidx.core.ktx)
         implementation(libs.androidx.lifecycle.runtime.ktx)
-        implementation("androidx.compose.runtime:runtime-livedata")
+        implementation(libs.androidx.compose.runtime.livedata)
 
         // Firebase
         implementation(libs.google.firebase.analytics)

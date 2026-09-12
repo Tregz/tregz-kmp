@@ -1,7 +1,7 @@
 package com.tregz.compose.ai
 
 import com.tregz.compose.io.Retain
-import com.tregz.compose.io.cloud.Backend
+import com.tregz.compose.io.cloud.CloudBackend
 import com.tregz.compose.di.console
 import com.tregz.compose.di.language
 import com.tregz.compose.di.platform
@@ -11,7 +11,7 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 
 class Resources(
-    private val backend: Backend,
+    private val backend: CloudBackend,
     private val intelligence: Intelligence
 ) : Retain() {
     private val file = Resources::class.simpleName

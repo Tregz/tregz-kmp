@@ -1,7 +1,7 @@
 //package com.tregz.app.ps
 //
-//import com.tregz.app.er.Response
-//import com.tregz.app.er.User
+//import com.tregz.app.io.model.Response
+//import com.tregz.app.io.model.User
 //import dev.gitlive.firebase.auth.externals.GoogleAuthProvider
 //import dev.gitlive.firebase.auth.externals.getAuth
 //import dev.gitlive.firebase.auth.externals.getRedirectResult
