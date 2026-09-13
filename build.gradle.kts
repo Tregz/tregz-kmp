@@ -14,4 +14,5 @@ plugins {
     alias(libs.plugins.google.services) apply false
     alias(libs.plugins.kotlinMultiplatform) apply false
     alias(libs.plugins.android.lint) apply false
+    //id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
 }

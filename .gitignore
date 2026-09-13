@@ -20,6 +20,7 @@ node_modules/
 
 **/.firebase/
 ios/App/GoogleService-Info.plist
+quiz/android/src/google-services.json
 android/src/google-services.json
 
 # Release artifacts bundle assets/env, which embeds real API keys.
@@ -28,5 +29,17 @@ android/src/google-services.json
 *.aab
 *.apk
 *.ipa
+quiz/android/release/
 android/release/
 miksing/
+
+# Environment & Secrets
+environment/settings.local.json
+.claude/settings.local.json
+environment/.env
+environment/.env.*
+.env
+.env.*
+tregz-secrets.zip
+environment/tregz-secrets.zip
+environment/*.zip

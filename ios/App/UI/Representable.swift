@@ -6,7 +6,7 @@
 //
 
 import SwiftUI
-import SharedKit
+import QuizSharedKit
 
 struct Representable: UIViewControllerRepresentable {
     

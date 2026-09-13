@@ -6,7 +6,7 @@
 //
 
 import SwiftUI
-import ComposeKit
+import QuizComposeKit
 
 struct Lightweight: UIViewControllerRepresentable {
     

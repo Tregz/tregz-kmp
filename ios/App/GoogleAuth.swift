@@ -8,7 +8,7 @@ import Foundation
 import Firebase
 import FirebaseAuth
 import GoogleSignIn
-import SharedKit
+import QuizSharedKit
 
 class GoogleAuth : Google {
     

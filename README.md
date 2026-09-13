@@ -1,20 +1,16 @@
 This is a Kotlin Multiplatform project targeting Android, iOS, Web.
 
-* [/shared](./shared/src) is for code that will be shared across your Compose Multiplatform applications.
+* [/quiz/shared](./quiz/shared/src) is for Quiz domain logic and UI shared across Android, iOS, and Web.
   It contains several subfolders:
-  - [commonMain](./shared/src/commonMain/kotlin) is for code that’s common for all targets.
-  - Other folders are for Kotlin code that will be compiled for only the platform indicated in the folder name.
-    For example, if you want to use Apple’s CoreCrypto for the iOS part of your Kotlin app,
-    the [iosMain](./shared/src/iosMain/kotlin) folder would be the right place for such calls.
-    Similarly, if you want to edit the Desktop (JVM) specific part, the [jvmMain](./shared/src/jvmMain/kotlin)
-    folder is the appropriate location.
+  - [commonMain](./quiz/shared/src/commonMain/kotlin) is for code that’s common for all targets.
+  - Other folders are for Kotlin code that will be compiled for only the platform indicated in the folder name (e.g. `androidMain`, `iosMain`, `jsMain`, `webMain`).
+
+* [/quiz/compose](./quiz/compose/src) provides Compose Multiplatform UI components and design system for Quiz (`QuizComposeKit`).
+
+* [/quiz/android](./quiz/android/src) is the Quiz Android application host (`com.tregz.quiz.android`).
 
 * [/ios](./ios/App) contains iOS applications. Even if you’re sharing your UI with Compose Multiplatform,
   you need this entry point for your iOS app. This is also where you should add SwiftUI code for your project.
-
-"* [/shared](./shared/src) is for the code that will be shared between all targets in the project.
-  The most important subfolder is [commonMain](./shared/src/commonMain/kotlin). If preferred, you
-  can add code to the platform-specific folders here too.
 
 * [/tremenz](./tremenz) is the Jetpack Compose Android app module (`com.tregz.tremenz`) migrated from standalone `tremenz`. See [:tremenz README](./tremenz/README.md) for detailed architecture, Firebase App Check setup, and testing documentation.
 
@@ -29,17 +25,16 @@ This is a Kotlin Multiplatform project targeting Android, iOS, Web.
   .\gradlew.bat :tremenz:assembleDebug
   ```
 
-### Build and Run Android Application
+### Build and Run Quiz Android Application
 
-To build and run the development version of the Android app, use the run configuration from the run widget
-in your IDE’s toolbar or build it directly from the terminal:
+To build the development version of the Quiz Android app:
 - on macOS/Linux
   ```shell
-  ./gradlew :shared:assembleDebug
+  ./gradlew :quiz:android:assembleDebug
   ```
 - on Windows
   ```shell
-  .\gradlew.bat :shared:assembleDebug
+  .\gradlew.bat :quiz:android:assembleDebug
   ```
 
 ### Build and Run Web Application
@@ -49,21 +44,21 @@ in your IDE's toolbar or run it directly from the terminal:
 - for the Wasm target (faster, modern browsers):
   - on macOS/Linux
     ```shell
-    ./gradlew :shared:wasmJsBrowserDevelopmentRun
+    ./gradlew :quiz:shared:wasmJsBrowserDevelopmentRun
     ```
   - on Windows
     ```shell
-    .\gradlew.bat :shared:wasmJsBrowserDevelopmentRun
+    .\gradlew.bat :quiz:shared:wasmJsBrowserDevelopmentRun
     ```
 - for the JS target (slower, supports older browsers):
   - on macOS/Linux
     ```shell
-    ./gradlew :shared:jsBrowserDevelopmentRun
-    ./gradlew :shared:jsBrowserProductionWebpack
+    ./gradlew :quiz:shared:jsBrowserDevelopmentRun
+    ./gradlew :quiz:shared:jsBrowserProductionWebpack
     ```
   - on Windows
     ```shell
-    .\gradlew.bat :shared:jsBrowserDevelopmentRun
+    .\gradlew.bat :quiz:shared:jsBrowserDevelopmentRun
     ```
 
 ### Build and Run iOS Application

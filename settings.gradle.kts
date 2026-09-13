@@ -31,11 +31,9 @@ dependencyResolutionManagement {
     }
 }
 
-include(":android")
-include(":shared")
-include(":compose")
-
+include(":quiz:android")
+include(":quiz:compose")
+include(":quiz:shared")
+include(":miksing")
 include(":robbins")
 include(":tremenz")
-include(":miksing")
-include(":miksing:androidApp")
