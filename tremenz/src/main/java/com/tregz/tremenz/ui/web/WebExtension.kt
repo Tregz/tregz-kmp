@@ -25,3 +25,20 @@ fun WebView.play(url: String?) {
         "UTF-8",
         null)
 }
+
+@SuppressLint("SetJavaScriptEnabled")
+fun WebView.playYouTube(id: String) {
+    val embedUrl = "https://www.youtube.com/embed/$id?autoplay=1&playsinline=1"
+    val allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    val iframe = "<iframe id=\"player\" width=\"100%\" height=\"100%\" src=\"$embedUrl\" frameborder=\"0\" allow=\"$allow\" allowfullscreen style=\"position:absolute;top:0;left:0;width:100%;height:100%;\"></iframe>"
+    settings.javaScriptEnabled = true
+    settings.mediaPlaybackRequiresUserGesture = false
+    webViewClient = WebViewClient()
+    loadDataWithBaseURL(
+        "https://www.youtube.com",
+        "<html><head><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><style>body{margin:0;padding:0;background-color:#000000;overflow:hidden;}</style></head><body>$iframe</body></html>",
+        "text/html",
+        "UTF-8",
+        null
+    )
+}

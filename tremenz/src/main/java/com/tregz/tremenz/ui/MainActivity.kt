@@ -39,6 +39,7 @@ import com.tregz.tremenz.io.cast.CastManager
 import com.tregz.tremenz.io.cast.CastView
 import com.tregz.tremenz.io.cloud.FirebaseCloud
 import com.tregz.tremenz.io.model.ModelData
+import com.tregz.tremenz.io.model.ModelRepository
 import com.tregz.tremenz.io.notify.NotifyService
 import com.tregz.tremenz.io.player.PlayerVideo
 import com.tregz.tremenz.io.receiver.ReceiverMain
@@ -95,6 +96,7 @@ class MainActivity : ComponentActivity(), CastView {
                 FirebaseCloud().sync(this)
             }
         }
+        ModelRepository.loadSongs(this)
 
         setContent {
             TregzTheme {
@@ -230,6 +232,14 @@ class MainActivity : ComponentActivity(), CastView {
                 }
                 isVideoPlayingState.value = false
                 AudioHelper.request = null
+                fsNotification?.onPlayChanged(true)
+            }
+            is ModelData.Song -> {
+                if (player.isPlaying) {
+                    player.stop()
+                }
+                isVideoPlayingState.value = false
+                AudioHelper.stop(this)
                 fsNotification?.onPlayChanged(true)
             }
             is ModelData.Video -> {

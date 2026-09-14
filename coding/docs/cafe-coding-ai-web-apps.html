@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Coding – Créer des sites et apps avec l'IA</title>
+  <meta name="description" content="Présentation Café Coding grand format : créer des sites et applications avec l'IA – prompts efficaces, Claude Design, Google AI Studio, v0, Lovable, Cursor, Managed Agents et MCP." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0a0a10;
+      --surface: #131320;
+      --surface2: #1c1c2e;
+      --border: rgba(255,255,255,0.12);
+      --text: #f8f8fc;
+      --muted: #a6a6c4;
+      --accent-claude:  #f59e0b;
+      --accent-google:  #4285f4;
+      --accent-v0:      #ffffff;
+      --accent-lovable: #ec4899;
+      --accent-cursor:  #38bdf8;
+      --accent-mcp:     #c084fc;
+      --accent-green:   #34d399;
+      --accent-rose:    #fb7185;
+      --grad-claude: linear-gradient(135deg, #f59e0b, #fb923c);
+      --grad-google: linear-gradient(135deg, #4285f4, #818cf8);
+      --grad-cursor: linear-gradient(135deg, #38bdf8, #818cf8);
+      --grad-mcp:    linear-gradient(135deg, #c084fc, #6366f1);
+      --grad-hero:   linear-gradient(135deg, #1e1b4b 0%, #0a0a10 55%, #311042 100%);
+      --radius: 20px;
+      --radius-sm: 12px;
+      --slide-w: 1280px;
+      --slide-h: 720px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #000;
+      font-family: 'Inter', system-ui, sans-serif;
+      color: var(--text);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      user-select: none;
+    }
+    #stage {
+      position: relative;
+      width: var(--slide-w);
+      height: var(--slide-h);
+      overflow: hidden;
+    }
+    .slide {
+      position: absolute;
+      inset: 0;
+      width: var(--slide-w);
+      height: var(--slide-h);
+      padding: 52px 76px;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateX(60px);
+      transition: opacity .45s cubic-bezier(0.16, 1, 0.3, 1), transform .45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .slide.active {
+      opacity: 1;
+      pointer-events: all;
+      transform: translateX(0);
+    }
+    .slide.out {
+      opacity: 0;
+      transform: translateX(-60px);
+    }
+    #controls {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-top: 14px;
+      z-index: 100;
+    }
+    .nav-btn {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 50px;
+      padding: 10px 26px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all .2s;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-btn:hover { background: var(--surface); border-color: rgba(255,255,255,0.3); }
+    .nav-btn:active { transform: scale(.97); }
+    .nav-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+    #slide-counter {
+      font-size: 15px;
+      color: var(--muted);
+      min-width: 80px;
+      text-align: center;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+    .slide-chip {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      padding: 6px 18px;
+      border-radius: 50px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      background: rgba(255,255,255,0.03);
+    }
+    h2 { font-size: 52px; font-weight: 900; line-height: 1.1; letter-spacing: -2px; }
+    h3 { font-size: 26px; font-weight: 800; letter-spacing: -0.5px; }
+    p  { font-size: 22px; line-height: 1.55; color: var(--muted); }
+    
+    .gradient-text {
+      background: var(--grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 18px;
+      border-radius: 50px;
+      font-size: 15px;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.05);
+    }
+    .dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+    .tag {
+      display: inline-flex;
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: .5px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px 34px;
+      position: relative;
+      overflow: hidden;
+    }
+    .card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      opacity: 0;
+      transition: opacity .3s;
+    }
+    .card-glow-claude::before { background: radial-gradient(ellipse at 0% 0%, rgba(245,158,11,.18) 0%, transparent 65%); opacity: 1; }
+    .card-glow-google::before { background: radial-gradient(ellipse at 0% 0%, rgba(66,133,244,.18) 0%, transparent 65%); opacity: 1; }
+    .card-glow-mcp::before    { background: radial-gradient(ellipse at 0% 0%, rgba(192,132,252,.18) 0%, transparent 65%); opacity: 1; }
+    .card-glow-cursor::before { background: radial-gradient(ellipse at 0% 0%, rgba(56,189,248,.18) 0%, transparent 65%); opacity: 1; }
+    .card-glow-green::before  { background: radial-gradient(ellipse at 0% 0%, rgba(52,211,153,.18) 0%, transparent 65%); opacity: 1; }
+    .card-glow-rose::before   { background: radial-gradient(ellipse at 0% 0%, rgba(251,113,133,.18) 0%, transparent 65%); opacity: 1; }
+    
+    .code-block {
+      background: #06060e;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--radius-sm);
+      padding: 20px 24px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 16px;
+      line-height: 1.7;
+      overflow: hidden;
+    }
+    .code-block .kw  { color: #fb7185; }
+    .code-block .fn  { color: #38bdf8; }
+    .code-block .str { color: #34d399; }
+    .code-block .cm  { color: #71719a; }
+    .code-block .attr{ color: #fbbf24; }
+    .code-block .val { color: #c084fc; }
+
+    #progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #f59e0b, #4285f4, #c084fc, #38bdf8, #34d399);
+      transition: width .4s ease;
+      z-index: 1000;
+      border-radius: 0 2px 2px 0;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .hero-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(95px);
+      opacity: .35;
+    }
+    .orb-1 { width: 520px; height: 520px; background: #c084fc; top: -160px; right: -90px; animation: float 8s ease-in-out infinite; }
+    .orb-2 { width: 400px; height: 400px; background: #4285f4; bottom: -120px; left: -90px; animation: float 10s ease-in-out infinite reverse; }
+    .orb-3 { width: 280px; height: 280px; background: #f59e0b; top: 35%; left: 45%; animation: float 7s ease-in-out infinite 2s; }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px) scale(1); }
+      50%       { transform: translateY(-20px) scale(1.05); }
+    }
+    .hero-title {
+      font-size: 76px;
+      font-weight: 900;
+      line-height: 1.02;
+      letter-spacing: -3.5px;
+      margin-bottom: 22px;
+    }
+    .hero-sub {
+      font-size: 25px;
+      color: var(--muted);
+      max-width: 880px;
+      line-height: 1.5;
+      margin-bottom: 38px;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 26px;
+      flex: 1;
+      align-items: stretch;
+    }
+    .slide-num-badge {
+      position: absolute;
+      bottom: 24px;
+      right: 44px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.25);
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    #kbd-hint { font-size: 13px; color: rgba(255,255,255,0.35); margin-top: 8px; }
+    kbd {
+      display: inline-block;
+      padding: 3px 8px;
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .slide-header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+    .big-num {
+      font-size: 68px;
+      font-weight: 900;
+      line-height: 1;
+      opacity: 0.25;
+    }
+
+    /* Matrix Table Styling */
+    .matrix-table {
+      width: 100%;
+      border-collapse: collapse;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      font-size: 17px;
+    }
+    .matrix-table th, .matrix-table td {
+      padding: 13px 16px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+    .matrix-table th {
+      background: var(--surface2);
+      font-size: 15px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      font-weight: 800;
+      color: #fff;
+    }
+    .matrix-table th:first-child, .matrix-table td:first-child {
+      text-align: left;
+      font-weight: 700;
+      color: var(--text);
+      padding-left: 20px;
+    }
+    .matrix-table tr:hover td {
+      background: rgba(255,255,255,0.03);
+    }
+    .chk { color: #34d399; font-size: 20px; font-weight: 900; }
+    .crs { color: #fb7185; font-size: 20px; font-weight: 900; }
+    .par { color: #fbbf24; font-size: 18px; font-weight: 900; }
+  </style>
+</head>
+<body>
+
+<div id="progress-bar"></div>
+
+<div id="stage">
+
+  <!-- SLIDE 1 : HERO -->
+  <div class="slide active" id="slide-1">
+    <div class="hero-bg">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-orb orb-3"></div>
+    </div>
+    <div style="position:relative; z-index:1; display:flex; flex-direction:column; justify-content:center; height:100%;">
+      <div style="display:flex; align-items:center; gap:16px; margin-bottom:24px;">
+        <span class="pill"><span class="dot" style="background:#f59e0b"></span>Café Coding</span>
+        <span style="font-size:16px; color:var(--muted); font-weight:600; letter-spacing:1px;">Spécial Web &amp; Apps IA</span>
+      </div>
+      <div class="hero-title">
+        Créer des sites &amp; apps<br />
+        <span style="--grad: var(--grad-claude); background:var(--grad-claude); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">avec l'intelligence artificielle</span>
+      </div>
+      <p class="hero-sub">
+        Du "Vibe Coding" au code de production : prompting chirurgical, comparatif (Claude Design, AI Studio, Lovable, Cursor), Managed Agents et MCP.
+      </p>
+      <div style="display:flex; flex-wrap:wrap; gap:12px;">
+        <span class="pill"><span class="dot" style="background:var(--accent-claude)"></span>Claude Design</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-google)"></span>Google AI Studio</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-lovable)"></span>Lovable &amp; v0</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-cursor)"></span>Cursor &amp; Claude Code</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-green)"></span>Managed Agents</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-mcp)"></span>MCP</span>
+      </div>
+    </div>
+    <div class="slide-num-badge">01 / 19</div>
+  </div>
+
+  <!-- SLIDE 2 : LE NOUVEAU PARADIGME -->
+  <div class="slide" id="slide-2">
+    <div class="slide-header"><span class="slide-chip">Changement d'ère</span></div>
+    <h2 style="margin-bottom:12px;">Les 3 niveaux de création IA</h2>
+    <p style="margin-bottom:34px;">On ne fait plus de simples copier-coller de code dans un chatbot.</p>
+    <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:24px; flex:1;">
+      <div class="card card-glow-claude" style="display:flex; flex-direction:column; justify-content:space-between;">
+        <div>
+          <div style="font-size:44px; margin-bottom:16px;">💬</div>
+          <h3 style="color:var(--accent-claude); margin-bottom:12px; font-size:24px;">1. Le Chat Snippet</h3>
+          <p style="font-size:19px; line-height:1.5;">Génère du code isolé à coller manuellement. Aucun retour visuel direct.</p>
+        </div>
+        <div style="font-size:15px; color:var(--muted); padding-top:14px; border-top:1px solid var(--border);">
+          ChatGPT, Claude Chat classique
+        </div>
+      </div>
+      <div class="card card-glow-mcp" style="display:flex; flex-direction:column; justify-content:space-between;">
+        <div>
+          <div style="font-size:44px; margin-bottom:16px;">🎨</div>
+          <h3 style="color:var(--accent-mcp); margin-bottom:12px; font-size:24px;">2. Visual Canvas</h3>
+          <p style="font-size:19px; line-height:1.5;">Prototypage en direct, multi-écrans et manipulation visuelle interactive.</p>
+        </div>
+        <div style="font-size:15px; color:var(--muted); padding-top:14px; border-top:1px solid var(--border);">
+          Claude Design, v0, Lovable, AI Studio
+        </div>
+      </div>
+      <div class="card card-glow-cursor" style="display:flex; flex-direction:column; justify-content:space-between;">
+        <div>
+          <div style="font-size:44px; margin-bottom:16px;">⚡</div>
+          <h3 style="color:var(--accent-cursor); margin-bottom:12px; font-size:24px;">3. L'IDE Agentique</h3>
+          <p style="font-size:19px; line-height:1.5;">L'IA édite directement votre dépôt local, lance les builds et corrige les tests.</p>
+        </div>
+        <div style="font-size:15px; color:var(--muted); padding-top:14px; border-top:1px solid var(--border);">
+          Cursor, Windsurf, Claude Code
+        </div>
+      </div>
+    </div>
+    <div class="slide-num-badge">02 / 19</div>
+  </div>
+
+  <!-- SLIDE 3 : POURQUOI LE PROMPT RATE ? -->
+  <div class="slide" id="slide-3">
+    <div class="slide-header"><span class="slide-chip" style="color:var(--accent-rose); border-color:rgba(251,113,133,0.3);">Diagnostic</span></div>
+    <h2 style="margin-bottom:14px;">Pourquoi la plupart des prompts échouent ?</h2>
+    <p style="margin-bottom:34px;">Le prompt vague mène inévitablement au <strong>code jetable</strong>.</p>
+    <div class="two-col">
+      <div class="card card-glow-rose" style="display:flex; flex-direction:column; justify-content:center;">
+        <span class="tag" style="background:rgba(251,113,133,0.15); color:var(--accent-rose); margin-bottom:16px; width:max-content;">❌ LE PIÈGE CLASSIQUE</span>
+        <h3 style="font-size:26px; margin-bottom:16px; color:#fff;"><em>"Fais-moi une belle landing page moderne pour mon app"</em></h3>
+        <p style="font-size:20px; line-height:1.5;">
+          • L'IA invente un design générique violet/bleu.<br/>
+          • Elle utilise des dépendances inconnues ou obsolètes.<br/>
+          • Zéro gestion des états vides ou de chargement.<br/>
+          • Code monolithique impossible à maintenir.
+        </p>
+      </div>
+      <div class="card card-glow-green" style="display:flex; flex-direction:column; justify-content:center;">
+        <span class="tag" style="background:rgba(52,211,153,0.15); color:var(--accent-green); margin-bottom:16px; width:max-content;">✅ LE CHANGEMENT D'ATTITUDE</span>
+        <h3 style="font-size:26px; margin-bottom:16px; color:#fff;">Traitez l'IA comme un développeur junior très rapide</h3>
+        <p style="font-size:20px; line-height:1.5;">
+          Elle a besoin de :<br/>
+          • <strong>Contraintes strictes</strong> de stack technique.<br/>
+          • <strong>Contexte métier</strong> précis et utilisateurs cibles.<br/>
+          • <strong>Données réalistes</strong> (schéma JSON d'exemple).<br/>
+          • <strong>Un objectif unitaire</strong> plutôt que tout d'un coup.
+        </p>
+      </div>
+    </div>
+    <div class="slide-num-badge">03 / 19</div>
+  </div>
+
+  <!-- SLIDE 4 : LA MÉTHODE RC-TEC -->
+  <div class="slide" id="slide-4">
+    <div class="slide-header"><span class="slide-chip">Méthodologie</span></div>
+    <h2 style="margin-bottom:12px;">La formule du prompt idéal : <span style="--grad:var(--grad-claude);" class="gradient-text">RC-TEC</span></h2>
+    <p style="margin-bottom:30px;">4 piliers pour obtenir une interface prête pour la production.</p>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px; flex:1;">
+      <div class="card card-glow-claude">
+        <div style="display:flex; align-items:center; gap:12px; margin-bottom:8px;">
+          <span style="font-size:32px; font-weight:900; color:var(--accent-claude);">R</span>
+          <h3 style="font-size:24px;">Rôle &amp; Posture</h3>
+        </div>
+        <p style="font-size:19px;">Définissez son niveau d'expertise : <em>"Expert UI/UX et Tech Lead React 19 / Tailwind"</em>.</p>
+      </div>
+      <div class="card card-glow-cursor">
+        <div style="display:flex; align-items:center; gap:12px; margin-bottom:8px;">
+          <span style="font-size:32px; font-weight:900; color:var(--accent-cursor);">C</span>
+          <h3 style="font-size:24px;">Contexte Métier</h3>
+        </div>
+        <p style="font-size:19px;">Pour qui et pourquoi : <em>"Dashboard pour baristas pressés gérant des stocks en direct"</em>.</p>
+      </div>
+      <div class="card card-glow-green">
+        <div style="display:flex; align-items:center; gap:12px; margin-bottom:8px;">
+          <span style="font-size:32px; font-weight:900; color:var(--accent-green);">T</span>
+          <h3 style="font-size:24px;">Stack Technique</h3>
+        </div>
+        <p style="font-size:19px;">Impératifs : <em>"Next.js App Router, Tailwind CSS, Lucide Icons, composants shadcn/ui"</em>.</p>
+      </div>
+      <div class="card card-glow-mcp">
+        <div style="display:flex; align-items:center; gap:12px; margin-bottom:8px;">
+          <span style="font-size:32px; font-weight:900; color:var(--accent-mcp);">E</span>
+          <h3 style="font-size:24px;">Exemples &amp; Contraintes</h3>
+        </div>
+        <p style="font-size:19px;">Esthétique &amp; données : <em>"Dark mode sombre, pas de dégradés flashy, palette café ambrée"</em>.</p>
+      </div>
+    </div>
+    <div class="slide-num-badge">04 / 19</div>
+  </div>
+
+  <!-- SLIDE 5 : EXEMPLE DE PROMPT EN ACTION -->
+  <div class="slide" id="slide-5">
+    <div class="slide-header"><span class="slide-chip">Exemple concret</span></div>
+    <h2 style="margin-bottom:12px;">À quoi ressemble un prompt qui marche ?</h2>
+    <p style="margin-bottom:24px;">Structure claire, contraintes explicites, résultat immédiat.</p>
+    <div class="code-block" style="flex:1; font-size:16.5px; line-height:1.75;">
+<span class="cm"># PROMPT UI POUR CLAUDE DESIGN, AI STUDIO OU V0 :</span><br/>
+<span class="kw">Agis en tant que</span> Product Designer senior.<br/>
+<span class="kw">Crée</span> le composant <span class="fn">&lt;CoffeeOrderCard /&gt;</span> pour un point de vente café.<br/><br/>
+<span class="attr">Contraintes techniques :</span><br/>
+• React 19, TypeScript strict, Tailwind CSS.<br/>
+• Utilise les icônes de <span class="str">"lucide-react"</span> (Coffee, Clock, CheckCircle).<br/>
+• Prévois 3 états : <span class="val">En préparation</span>, <span class="val">Prêt à servir</span>, <span class="val">Livré</span>.<br/><br/>
+<span class="attr">Style visuel :</span> Fond <span class="str">#121218</span>, accents ambrés subtils, micro-badge de temps écoulé.<br/>
+<span class="attr">Données d'exemple :</span> <span class="str">{ id: "C-42", client: "Sophie", items: ["Flat White", "Croissant"], time: "2 min" }</span>
+    </div>
+    <div class="slide-num-badge">05 / 19</div>
+  </div>
+
+  <!-- SLIDE 6 : PANORAMA DES OUTILS -->
+  <div class="slide" id="slide-6">
+    <div class="slide-header"><span class="slide-chip">L'Écosystème 2026</span></div>
+    <h2 style="margin-bottom:14px;">Les 4 grandes approches d'outils</h2>
+    <p style="margin-bottom:32px;">Chaque solution brille à un moment précis du projet.</p>
+    <div style="display:grid; grid-template-columns:repeat(4, 1fr); gap:18px; flex:1;">
+      <div class="card" style="border-top:4px solid var(--accent-claude);">
+        <h3 style="font-size:21px; color:var(--accent-claude); margin-bottom:10px;">Visual Design</h3>
+        <p style="font-size:16.5px; margin-bottom:14px;">Studio de design multi-vues avec ingestion de Design System.</p>
+        <div style="font-size:15px; font-weight:800; color:#fff;">Claude Design</div>
+      </div>
+      <div class="card" style="border-top:4px solid var(--accent-google);">
+        <h3 style="font-size:21px; color:var(--accent-google); margin-bottom:10px;">AI Lab &amp; Multimodal</h3>
+        <p style="font-size:16.5px; margin-bottom:14px;">Prototypage expérimental, contexte géant 2M, réglage système fin.</p>
+        <div style="font-size:15px; font-weight:800; color:#fff;">Google AI Studio</div>
+      </div>
+      <div class="card" style="border-top:4px solid var(--accent-lovable);">
+        <h3 style="font-size:21px; color:var(--accent-lovable); margin-bottom:10px;">Web Sandboxes</h3>
+        <p style="font-size:16.5px; margin-bottom:14px;">Génération d'apps complètes avec Supabase, BDD et Auth.</p>
+        <div style="font-size:15px; font-weight:800; color:#fff;">v0 &amp; Lovable</div>
+      </div>
+      <div class="card" style="border-top:4px solid var(--accent-cursor);">
+        <h3 style="font-size:21px; color:var(--accent-cursor); margin-bottom:10px;">IDEs Locaux</h3>
+        <p style="font-size:16.5px; margin-bottom:14px;">Développement direct dans vos fichiers locaux avec git &amp; tests.</p>
+        <div style="font-size:15px; font-weight:800; color:#fff;">Cursor &amp; Claude Code</div>
+      </div>
+    </div>
+    <div class="slide-num-badge">06 / 19</div>
+  </div>
+
+  <!-- SLIDE 7 : CLAUDE DESIGN -->
+  <div class="slide" id="slide-7">
+    <div class="slide-header">
+      <span class="slide-chip" style="color:var(--accent-claude); border-color:rgba(245,158,11,0.3);">Focus Anthropic</span>
+    </div>
+    <h2 style="margin-bottom:12px; --grad:var(--grad-claude);" class="gradient-text">Claude Design (Nouveauté 2026)</h2>
+    <p style="margin-bottom:30px;">Au-delà du simple "Artifact" de chat : un studio de design IA interactif.</p>
+    <div class="two-col">
+      <div class="card card-glow-claude" style="display:flex; flex-direction:column; justify-content:center;">
+        <h3 style="font-size:26px; margin-bottom:16px;">🖼️ Canvas Visuel Multi-Écrans</h3>
+        <p style="font-size:20px; line-height:1.55;">
+          Plus besoin de générer écran par écran dans une conversation linéaire. Vous disposez d'un canvas où organiser tous les écrans d'un parcours utilisateur complet.
+        </p>
+      </div>
+      <div class="card card-glow-claude" style="display:flex; flex-direction:column; justify-content:center;">
+        <h3 style="font-size:26px; margin-bottom:16px;">🎯 Respect des Design Systems</h3>
+        <p style="font-size:20px; line-height:1.55;">
+          Claude Design ingère vos tokens de design, polices et couleurs de marque. Les interfaces générées respectent scrupuleusement votre identité visuelle existante.
+        </p>
+      </div>
+    </div>
+    <div class="slide-num-badge">07 / 19</div>
+  </div>
+
+  <!-- SLIDE 8 : GOOGLE AI STUDIO -->
+  <div class="slide" id="slide-8">
+    <div class="slide-header">
+      <span class="slide-chip" style="color:var(--accent-google); border-color:rgba(66,133,244,0.3);">Focus Google</span>
+    </div>
+    <h2 style="margin-bottom:12px; --grad:var(--grad-google);" class="gradient-text">Google AI Studio : Le lab ultra-puissant</h2>
+    <p style="margin-bottom:30px;">L'environnement de prototypage rapide le plus complet pour les modèles Gemini.</p>
+    <div class="two-col">
+      <div class="card card-glow-google" style="display:flex; flex-direction:column; justify-content:space-between;">
+        <div>
+          <h3 style="font-size:25px; color:#fff; margin-bottom:14px;">🧠 Contexte Géant &amp; Multimodal</h3>
+          <p style="font-size:19.5px; line-height:1.55;">
+            • Jusqu'à <strong>2 millions de tokens</strong> : uploadez des maquettes complètes, des vidéos de parcours UX ou une doc entière.<br/>
+            • Vision ultra-précise pour reproduire une interface depuis un screenshot.<br/>
+            • Bac à sable interactif de <strong>Function Calling</strong> intégré.
+          </p>
+        </div>
+        <div style="font-size:15px; color:var(--accent-google); font-weight:700;">Idéal pour : prototyper les interactions complexes et la logique métier</div>
+      </div>
+      <div class="card card-glow-google" style="display:flex; flex-direction:column; justify-content:space-between;">
+        <div>
+          <h3 style="font-size:25px; color:#fff; margin-bottom:14px;">⚡ "Get Code" &amp; Contrôle Total</h3>
+          <p style="font-size:19.5px; line-height:1.55;">
+            • Bouton <strong>Get Code</strong> : exporte instantanément votre prompt en TypeScript, Python, curl ou Flutter.<br/>
+            • Contrôle chirurgical des <em>System Instructions</em>, de la température et du schéma de sortie JSON (Structured Outputs).
+          </p>
+        </div>
+        <div style="font-size:15px; color:var(--accent-green); font-weight:700;">Passerelle directe vers les Managed Agents de Google Cloud</div>
+      </div>
+    </div>
+    <div class="slide-num-badge">08 / 19</div>
+  </div>
+
+  <!-- SLIDE 9 : V0 & LOVABLE -->
+  <div class="slide" id="slide-9">
+    <div class="slide-header"><span class="slide-chip">Prototypage Rapide</span></div>
+    <h2 style="margin-bottom:12px;">v0 (Vercel) &amp; Lovable</h2>
+    <p style="margin-bottom:30px;">Deux approches redoutables pour passer de l'idée au prototype vivant.</p>
+    <div class="two-col">
+      <div class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
+        <div>
+          <h3 style="font-size:26px; color:#fff; margin-bottom:14px;">v0.dev — L'as de React &amp; shadcn</h3>
+          <p style="font-size:20px; line-height:1.55;">
+            • Génère des blocs React immédiatement copiables.<br/>
+            • Intégration parfaite avec l'écosystème Next.js.<br/>
+            • Déploiement en 1 clic sur Vercel.
+          </p>
+        </div>
+        <div style="font-size:16px; color:var(--accent-green); font-weight:700;">Idéal pour : landing pages et composants UI précis</div>
+      </div>
+      <div class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
+        <div>
+          <h3 style="font-size:26px; color:#ec4899; margin-bottom:14px;">Lovable — L'accélérateur de MVP</h3>
+          <p style="font-size:20px; line-height:1.55;">
+            • Environnement complet Node.js dans le navigateur.<br/>
+            • Connecte automatiquement une base Supabase et l'Auth.<br/>
+            • Export direct vers un dépôt GitHub.
+          </p>
+        </div>
+        <div style="font-size:16px; color:#ec4899; font-weight:700;">Idéal pour : valider un produit complet en 1 après-midi</div>
+      </div>
+    </div>
+    <div class="slide-num-badge">09 / 19</div>
+  </div>
+
+  <!-- SLIDE 10 : CURSOR & CLAUDE CODE -->
+  <div class="slide" id="slide-10">
+    <div class="slide-header"><span class="slide-chip">Production</span></div>
+    <h2 style="margin-bottom:12px; --grad:var(--grad-cursor);" class="gradient-text">Cursor, Windsurf &amp; Claude Code</h2>
+    <p style="margin-bottom:30px;">Quand il faut intégrer le code dans votre véritable application en production.</p>
+    <div class="two-col">
+      <div class="card card-glow-cursor" style="display:flex; flex-direction:column; justify-content:center;">
+        <h3 style="font-size:26px; margin-bottom:16px;">💻 L'IA au cœur de votre codebase</h3>
+        <p style="font-size:20px; line-height:1.55;">
+          L'IA indexe l'ensemble de votre projet local. Elle comprend vos conventions de nommage, vos abstractions maison et vos types existants.
+        </p>
+      </div>
+      <div class="card card-glow-cursor" style="display:flex; flex-direction:column; justify-content:center;">
+        <h3 style="font-size:26px; margin-bottom:16px;">🤖 Boucles de vérification</h3>
+        <p style="font-size:20px; line-height:1.55;">
+          L'agent exécute le compilateur TypeScript et les tests unitaires. S'il y a une erreur, il se corrige lui-même avant de vous proposer le commit.
+        </p>
+      </div>
+    </div>
+    <div class="slide-num-badge">10 / 19</div>
+  </div>
+
+  <!-- SLIDE 11 : LA MATRICE COMPARATIVE AVEC CHECKMARKS -->
+  <div class="slide" id="slide-11">
+    <div class="slide-header"><span class="slide-chip">Comparatif Synthétique</span></div>
+    <h2 style="margin-bottom:8px;">Qui fait quoi ? La matrice 2026</h2>
+    <p style="margin-bottom:20px; font-size:19px;">Vue d'ensemble des capacités et forces de chaque outil.</p>
+    <div style="flex:1; display:flex; flex-direction:column; justify-content:center;">
+      <table class="matrix-table">
+        <thead>
+          <tr>
+            <th>Capacités clés</th>
+            <th style="color:var(--accent-claude);">Claude Design</th>
+            <th style="color:var(--accent-google);">AI Studio</th>
+            <th style="color:#fff;">v0</th>
+            <th style="color:var(--accent-lovable);">Lovable</th>
+            <th style="color:var(--accent-cursor);">Cursor</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Aperçu visuel en direct (Canvas)</td>
+            <td class="chk">✓</td>
+            <td class="par">◑</td>
+            <td class="chk">✓</td>
+            <td class="chk">✓</td>
+            <td class="crs">✗</td>
+          </tr>
+          <tr>
+            <td>Édition de codebase locale (Git/fichiers)</td>
+            <td class="par">◑ (via Code)</td>
+            <td class="crs">✗</td>
+            <td class="crs">✗</td>
+            <td class="par">◑ (Sync)</td>
+            <td class="chk">✓</td>
+          </tr>
+          <tr>
+            <td>Backend &amp; Base de données native</td>
+            <td class="crs">✗</td>
+            <td class="crs">✗</td>
+            <td class="par">◑</td>
+            <td class="chk">✓ (Supabase)</td>
+            <td class="chk">✓</td>
+          </tr>
+          <tr>
+            <td>Support MCP (Outils &amp; BDD externes)</td>
+            <td class="chk">✓</td>
+            <td class="chk">✓</td>
+            <td class="crs">✗</td>
+            <td class="crs">✗</td>
+            <td class="chk">✓</td>
+          </tr>
+          <tr>
+            <td>Agents Gérés / Sandbox Cloud</td>
+            <td class="par">◑</td>
+            <td class="chk">✓ (Cloud)</td>
+            <td class="par">◑</td>
+            <td class="chk">✓</td>
+            <td class="par">◑</td>
+          </tr>
+          <tr>
+            <td>Contrôle fin du modèle (2M ctx / params)</td>
+            <td class="par">◑</td>
+            <td class="chk">✓</td>
+            <td class="crs">✗</td>
+            <td class="crs">✗</td>
+            <td class="par">◑</td>
+          </tr>
+        </tbody>
+      </table>
+      <div style="display:flex; justify-content:center; gap:24px; margin-top:16px; font-size:15px; font-weight:600; color:var(--muted);">
+        <span><strong class="chk">✓</strong> Pris en charge nativement</span>
+        <span><strong class="par">◑</strong> Partiel ou via extension</span>
+        <span><strong class="crs">✗</strong> Non prévu pour cet usage</span>
+      </div>
+    </div>
+    <div class="slide-num-badge">11 / 19</div>
+  </div>
+
+  <!-- SLIDE 12 : LES MANAGED AGENTS -->
+  <div class="slide" id="slide-12">
+    <div class="slide-header">
+      <span class="slide-chip" style="color:var(--accent-green); border-color:rgba(52,211,153,0.3);">Infrastructure IA</span>
+    </div>
+    <h2 style="margin-bottom:12px; --grad:linear-gradient(135deg, #34d399, #38bdf8);" class="gradient-text">Le rôle clé des "Managed Agents"</h2>
+    <p style="margin-bottom:30px;">Pourquoi l'avenir du dev IA passe par des environnements d'exécution cloud isolés.</p>
+    <div class="two-col">
+      <div class="card card-glow-green" style="display:flex; flex-direction:column; justify-content:center;">
+        <h3 style="font-size:26px; margin-bottom:16px;">🏖️ Qu'est-ce qu'un Managed Agent ?</h3>
+        <p style="font-size:20px; line-height:1.55;">
+          C'est un <strong>conteneur Linux sécurisé dans le cloud</strong> où l'IA dispose de son propre terminal, de Node.js, de Docker et d'un navigateur headless sans rien installer sur votre machine.
+        </p>
+      </div>
+      <div class="card card-glow-green" style="display:flex; flex-direction:column; justify-content:center;">
+        <h3 style="font-size:26px; margin-bottom:16px;">🚀 Ce qu'il apporte à votre app</h3>
+        <p style="font-size:20px; line-height:1.55;">
+          • <strong>Auto-guérison</strong> : l'agent lance <code style="font-size:17px; color:#38bdf8;">npm run build</code>, voit l'erreur, la corrige et reteste.<br/>
+          • <strong>Zéro risque local</strong> : l'agent peut exécuter du code arbitraire sans toucher vos fichiers persos.<br/>
+          • <strong>Déploiement continu</strong> sans gérer d'infrastructure.
+        </p>
+      </div>
+    </div>
+    <div class="slide-num-badge">12 / 19</div>
+  </div>
+
+  <!-- SLIDE 13 : MCP C'EST QUOI ? -->
+  <div class="slide" id="slide-13">
+    <div class="slide-header">
+      <span class="slide-chip" style="color:var(--accent-mcp); border-color:rgba(192,132,252,0.3);">Révolution</span>
+    </div>
+    <h2 style="margin-bottom:12px; --grad:var(--grad-mcp);" class="gradient-text">Qu'est-ce que MCP ?</h2>
+    <p style="margin-bottom:32px;">Le <strong>Model Context Protocol</strong> : le standard ouvert initié par Anthropic.</p>
+    <div class="two-col">
+      <div class="card card-glow-mcp" style="display:flex; flex-direction:column; justify-content:center;">
+        <div style="font-size:52px; margin-bottom:14px;">🔌</div>
+        <h3 style="font-size:28px; margin-bottom:14px; color:#fff;">Le "USB-C" de l'Intelligence Artificielle</h3>
+        <p style="font-size:21px; line-height:1.55;">
+          Au lieu de créer un connecteur spécifique pour chaque IA et chaque outil, MCP standardise la façon dont les modèles lisent vos données et déclenchent des actions.
+        </p>
+      </div>
+      <div class="card" style="display:flex; flex-direction:column; justify-content:center; background:rgba(255,255,255,0.02);">
+        <h3 style="font-size:24px; color:var(--muted); margin-bottom:20px;">Une architecture simple en 2 parties :</h3>
+        <div style="padding:16px 20px; background:var(--surface2); border-radius:12px; margin-bottom:14px;">
+          <strong style="color:var(--accent-mcp); font-size:20px;">MCP Host (Client)</strong>
+          <p style="font-size:18px; margin-top:4px;">Claude Desktop, Cursor, AI Studio, vos agents.</p>
+        </div>
+        <div style="text-align:center; font-size:22px; color:var(--muted); margin:-4px 0 6px 0;">↕️</div>
+        <div style="padding:16px 20px; background:var(--surface2); border-radius:12px;">
+          <strong style="color:var(--accent-green); font-size:20px;">MCP Server</strong>
+          <p style="font-size:18px; margin-top:4px;">Figma, PostgreSQL, GitHub, Chrome DevTools, API locale…</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-num-badge">13 / 19</div>
+  </div>
+
+  <!-- SLIDE 14 : MCP EN ACTION POUR LE DEV -->
+  <div class="slide" id="slide-14">
+    <div class="slide-header"><span class="slide-chip">Super-Pouvoirs MCP</span></div>
+    <h2 style="margin-bottom:12px;">MCP en action pour créer des apps</h2>
+    <p style="margin-bottom:30px;">L'IA n'est plus isolée : elle voit et interagit avec vos outils réels.</p>
+    <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:22px; flex:1;">
+      <div class="card card-glow-claude">
+        <div style="font-size:38px; margin-bottom:12px;">🎨</div>
+        <h3 style="font-size:22px; color:var(--accent-claude); margin-bottom:10px;">MCP Figma</h3>
+        <p style="font-size:18px; line-height:1.5;">
+          L'IA inspecte directement la maquette Figma. Elle extrait les couleurs hexadécimales, les espacements et génère le composant fidèle au pixel.
+        </p>
+      </div>
+      <div class="card card-glow-cursor">
+        <div style="font-size:38px; margin-bottom:12px;">🗄️</div>
+        <h3 style="font-size:22px; color:var(--accent-cursor); margin-bottom:10px;">MCP Base de données</h3>
+        <p style="font-size:18px; line-height:1.5;">
+          L'IA consulte vos vraies tables (Postgres, Supabase, Firestore). Elle tape vos modèles TypeScript sans jamais inventer de mauvaises colonnes.
+        </p>
+      </div>
+      <div class="card card-glow-green">
+        <div style="font-size:38px; margin-bottom:12px;">🔍</div>
+        <h3 style="font-size:22px; color:var(--accent-green); margin-bottom:10px;">MCP Chrome DevTools</h3>
+        <p style="font-size:18px; line-height:1.5;">
+          L'IA ouvre votre page web, lit la console navigateur, détecte les erreurs JS ou de contraste (a11y) et corrige le code d'elle-même.
+        </p>
+      </div>
+    </div>
+    <div class="slide-num-badge">14 / 19</div>
+  </div>
+
+  <!-- SLIDE 15 : LE WORKFLOW RECOMMANDÉ -->
+  <div class="slide" id="slide-15">
+    <div class="slide-header"><span class="slide-chip">Bonne Pratique</span></div>
+    <h2 style="margin-bottom:12px;">Le workflow moderne en 4 étapes</h2>
+    <p style="margin-bottom:30px;">Pour aller 5× plus vite sans créer de dette technique.</p>
+    <div style="display:grid; grid-template-columns:1fr 1fr 1fr 1fr; gap:18px; flex:1;">
+      <div class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
+        <div>
+          <div class="big-num" style="color:var(--accent-claude);">01</div>
+          <h3 style="font-size:22px; margin-bottom:10px;">Spécification</h3>
+          <p style="font-size:17px; line-height:1.5;">Définir les User Stories et le schéma JSON (sur AI Studio ou Claude).</p>
+        </div>
+        <span class="tag" style="background:rgba(245,158,11,0.15); color:var(--accent-claude);">Specs claires</span>
+      </div>
+      <div class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
+        <div>
+          <div class="big-num" style="color:var(--accent-mcp);">02</div>
+          <h3 style="font-size:22px; margin-bottom:10px;">Prototype UI</h3>
+          <p style="font-size:17px; line-height:1.5;">Valider la disposition sur Claude Design, Lovable ou v0.</p>
+        </div>
+        <span class="tag" style="background:rgba(192,132,252,0.15); color:var(--accent-mcp);">Validation UX</span>
+      </div>
+      <div class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
+        <div>
+          <div class="big-num" style="color:var(--accent-cursor);">03</div>
+          <h3 style="font-size:22px; margin-bottom:10px;">Intégration</h3>
+          <p style="font-size:17px; line-height:1.5;">Importer dans Cursor pour câbler state, API &amp; auth.</p>
+        </div>
+        <span class="tag" style="background:rgba(56,189,248,0.15); color:var(--accent-cursor);">Code pérenne</span>
+      </div>
+      <div class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
+        <div>
+          <div class="big-num" style="color:var(--accent-green);">04</div>
+          <h3 style="font-size:22px; margin-bottom:10px;">Tests &amp; MCP</h3>
+          <p style="font-size:17px; line-height:1.5;">Validation par Managed Agent et DevTools avant mise en prod.</p>
+        </div>
+        <span class="tag" style="background:rgba(52,211,153,0.15); color:var(--accent-green);">Qualité prod</span>
+      </div>
+    </div>
+    <div class="slide-num-badge">15 / 19</div>
+  </div>
+
+  <!-- SLIDE 16 : PIÈGES À ÉVITER -->
+  <div class="slide" id="slide-16">
+    <div class="slide-header"><span class="slide-chip" style="color:var(--accent-rose); border-color:rgba(251,113,133,0.3);">Mise en garde</span></div>
+    <h2 style="margin-bottom:14px;">Les 3 pièges majeurs du "Vibe Coding"</h2>
+    <p style="margin-bottom:30px;">Aller vite, oui, mais sans se tirer une balle dans le pied.</p>
+    <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:22px; flex:1;">
+      <div class="card card-glow-rose">
+        <div style="font-size:36px; margin-bottom:12px;">🫠</div>
+        <h3 style="font-size:22px; color:var(--accent-rose); margin-bottom:12px;">1. Le "Context Rot"</h3>
+        <p style="font-size:18px; line-height:1.55;">
+          Après 25 messages dans le même fil, l'IA commence à régresser ou oublier des règles.<br/><br/>
+          <strong>Règle d'or :</strong> 1 tâche = 1 session fraîche.
+        </p>
+      </div>
+      <div class="card card-glow-rose">
+        <div style="font-size:36px; margin-bottom:12px;">🎭</div>
+        <h3 style="font-size:22px; color:var(--accent-rose); margin-bottom:12px;">2. L'illusion visuelle</h3>
+        <p style="font-size:18px; line-height:1.55;">
+          L'interface est superbe à l'œil, mais le code sous-jacent est un plat de spaghettis sans typage.<br/><br/>
+          <strong>Règle d'or :</strong> TypeScript strict obligatoire.
+        </p>
+      </div>
+      <div class="card card-glow-rose">
+        <div style="font-size:36px; margin-bottom:12px;">🔓</div>
+        <h3 style="font-size:22px; color:var(--accent-rose); margin-bottom:12px;">3. Les fuites de clés</h3>
+        <p style="font-size:18px; line-height:1.55;">
+          Par facilité, l'IA injecte souvent les clés API secrètes directement côté client.<br/><br/>
+          <strong>Règle d'or :</strong> Toujours auditer les variables d'environnement.
+        </p>
+      </div>
+    </div>
+    <div class="slide-num-badge">16 / 19</div>
+  </div>
+
+  <!-- SLIDE 17 : DÉBATS PARTIE 1 -->
+  <div class="slide" id="slide-17">
+    <div class="slide-header"><span class="slide-chip">Discussion ☕</span></div>
+    <h2 style="margin-bottom:14px;">Débat Café Coding (1/2)</h2>
+    <p style="margin-bottom:30px;">À vous la parole : vos retours d'expérience !</p>
+    <div style="display:flex; flex-direction:column; gap:18px; flex:1;">
+      <div class="card" style="display:flex; align-items:center; gap:24px; padding:24px 32px;">
+        <div style="font-size:36px; font-weight:900; color:var(--accent-claude);">01</div>
+        <div>
+          <h3 style="font-size:23px; margin-bottom:6px;">Quel est votre outil favori entre Claude Design, AI Studio, Lovable et Cursor ?</h3>
+          <p style="font-size:18px;">Êtes-vous plutôt "canvas visuel", "laboratoire d'expérimentation", ou "contrôle total dans l'IDE" ?</p>
+        </div>
+      </div>
+      <div class="card" style="display:flex; align-items:center; gap:24px; padding:24px 32px;">
+        <div style="font-size:36px; font-weight:900; color:var(--accent-cursor);">02</div>
+        <div>
+          <h3 style="font-size:23px; margin-bottom:6px;">Le "Vibe Coding" produit-il de la dette technique incontrôlable ?</h3>
+          <p style="font-size:18px;">Comment maintenir sereinement une application générée à 80% par une IA dans 2 ans ?</p>
+        </div>
+      </div>
+      <div class="card" style="display:flex; align-items:center; gap:24px; padding:24px 32px;">
+        <div style="font-size:36px; font-weight:900; color:var(--accent-mcp);">03</div>
+        <div>
+          <h3 style="font-size:23px; margin-bottom:6px;">Quelles sont vos meilleures astuces pour éviter le look "générique" ?</h3>
+          <p style="font-size:18px;">Comment forcez-vous les modèles à sortir des sentiers battus en matière de design ?</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-num-badge">17 / 19</div>
+  </div>
+
+  <!-- SLIDE 18 : DÉBATS PARTIE 2 -->
+  <div class="slide" id="slide-18">
+    <div class="slide-header"><span class="slide-chip">Discussion ☕</span></div>
+    <h2 style="margin-bottom:14px;">Débat Café Coding (2/2)</h2>
+    <p style="margin-bottom:30px;">Comment nos métiers sont-ils en train de se transformer ?</p>
+    <div style="display:flex; flex-direction:column; gap:18px; flex:1;">
+      <div class="card" style="display:flex; align-items:center; gap:24px; padding:24px 32px;">
+        <div style="font-size:36px; font-weight:900; color:var(--accent-green);">04</div>
+        <div>
+          <h3 style="font-size:23px; margin-bottom:6px;">Faites-vous confiance aux Managed Agents pour exécuter du code en autonomie ?</h3>
+          <p style="font-size:18px;">Jusqu'où laisser un agent cloud tester, debugger et déployer une application sans supervision humaine ?</p>
+        </div>
+      </div>
+      <div class="card" style="display:flex; align-items:center; gap:24px; padding:24px 32px;">
+        <div style="font-size:36px; font-weight:900; color:var(--accent-rose);">05</div>
+        <div>
+          <h3 style="font-size:23px; margin-bottom:6px;">Le rôle du développeur frontend devient-il celui d'un "Tech Lead / Reviewer" ?</h3>
+          <p style="font-size:18px;">Écrit-on encore du CSS à la main en 2026, ou passe-t-on 90% de son temps à valider et orchestrer ?</p>
+        </div>
+      </div>
+      <div class="card" style="display:flex; align-items:center; gap:24px; padding:24px 32px;">
+        <div style="font-size:36px; font-weight:900; color:#fff;">06</div>
+        <div>
+          <h3 style="font-size:23px; margin-bottom:6px;">La frontière maquette / code existe-t-elle encore ?</h3>
+          <p style="font-size:18px;">Avec Claude Design, v0 et MCP Figma, a-t-on encore besoin d'étapes de prototypage traditionnelles ?</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-num-badge">18 / 19</div>
+  </div>
+
+  <!-- SLIDE 19 : CONCLUSION -->
+  <div class="slide" id="slide-19" style="background:var(--grad-hero); justify-content:center; align-items:center; text-align:center;">
+    <div class="hero-bg">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-orb orb-3"></div>
+    </div>
+    <div style="position:relative; z-index:1; display:flex; flex-direction:column; align-items:center; justify-content:center;">
+      <div style="font-size:96px; margin-bottom:20px; animation:pulse 2s ease-in-out infinite;">🚀</div>
+      <h2 style="font-size:74px; letter-spacing:-3px; margin-bottom:20px;">À vos claviers !</h2>
+      <p style="font-size:24px; max-width:820px; margin:0 auto 38px; line-height:1.6;">
+        L'IA ne remplace pas votre créativité :<br />
+        elle démultiplie la vitesse de ceux qui savent orchestrer les bons outils.
+      </p>
+      <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
+        <span class="pill"><span class="dot" style="background:var(--accent-claude)"></span>claude.ai/design</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-google)"></span>aistudio.google.com</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-lovable)"></span>lovable.dev</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-cursor)"></span>cursor.com</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-mcp)"></span>modelcontextprotocol.io</span>
+      </div>
+    </div>
+    <div class="slide-num-badge">19 / 19</div>
+  </div>
+
+</div>
+
+<!-- CONTROLS BAR -->
+<div id="controls">
+  <button class="nav-btn" id="btn-prev" disabled>← Précédent</button>
+  <span id="slide-counter">1 / 19</span>
+  <button class="nav-btn" id="btn-next">Suivant →</button>
+  <button class="nav-btn" id="btn-pause" style="background:rgba(192,132,252,.15); border-color:rgba(192,132,252,.35); color:#c084fc;">⏸ Pause</button>
+  <button class="nav-btn" id="btn-fullscreen" title="Plein écran (F)" style="padding:10px 16px; font-size:18px; line-height:1;">⛶</button>
+  
+  <!-- Countdown ring -->
+  <div id="countdown-ring" title="Prochaine diapo dans 1 minute" style="display:flex; align-items:center; justify-content:center;">
+    <svg width="46" height="46" viewBox="0 0 46 46">
+      <circle cx="23" cy="23" r="19" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="3.5"/>
+      <circle id="countdown-circle" cx="23" cy="23" r="19" fill="none"
+        stroke="url(#ringGrad)" stroke-width="3.5"
+        stroke-linecap="round"
+        transform="rotate(-90 23 23)"
+        style="transition: stroke-dashoffset 0.2s linear;"/>
+      <defs>
+        <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#f59e0b"/>
+          <stop offset="100%" stop-color="#4285f4"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+</div>
+<div id="kbd-hint">Naviguer : <kbd>←</kbd> <kbd>→</kbd> ou <kbd>Espace</kbd> &nbsp;|&nbsp; <kbd>P</kbd> Pause &nbsp;|&nbsp; <kbd>F</kbd> Plein écran</div>
+
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const total = slides.length;
+  let current = 0;
+  const btnPrev = document.getElementById('btn-prev');
+  const btnNext = document.getElementById('btn-next');
+  const counter = document.getElementById('slide-counter');
+  const progressBar = document.getElementById('progress-bar');
+
+  function goTo(index) {
+    if (index < 0 || index >= total) return;
+    slides[current].classList.remove('active');
+    slides[current].classList.add('out');
+    setTimeout(() => slides[current].classList.remove('out'), 500);
+    current = index;
+    slides[current].classList.add('active');
+    counter.textContent = (current + 1) + ' / ' + total;
+    btnPrev.disabled = current === 0;
+    btnNext.disabled = current === total - 1;
+    progressBar.style.width = ((current + 1) / total * 100) + '%';
+  }
+
+  // ── Auto-advance & Loop (1 minute) ──────────────────────────────
+  const INTERVAL_MS = 60000;
+  let autoTimer = null;
+  let paused = false;
+  let elapsed = 0;
+  let tickTimer = null;
+
+  const ring = document.getElementById('countdown-ring');
+  const ringCircle = document.getElementById('countdown-circle');
+  const pauseBtn = document.getElementById('btn-pause');
+  const CIRCUMFERENCE = 2 * Math.PI * 19; // r=19
+  ringCircle.style.strokeDasharray = CIRCUMFERENCE;
+
+  function setRingProgress(fraction) {
+    ringCircle.style.strokeDashoffset = CIRCUMFERENCE * (1 - fraction);
+  }
+
+  function startAuto() {
+    elapsed = 0;
+    setRingProgress(1);
+    clearInterval(tickTimer);
+    clearTimeout(autoTimer);
+    tickTimer = setInterval(() => {
+      elapsed += 100;
+      setRingProgress(1 - elapsed / INTERVAL_MS);
+    }, 100);
+    autoTimer = setTimeout(() => {
+      const next = (current + 1) % total; // Loop back to start
+      goTo(next);
+      startAuto();
+    }, INTERVAL_MS);
+  }
+
+  function pauseAuto() {
+    paused = true;
+    clearTimeout(autoTimer);
+    clearInterval(tickTimer);
+    pauseBtn.textContent = '▶ Reprendre';
+    ring.style.opacity = '0.35';
+  }
+
+  function resumeAuto() {
+    paused = false;
+    pauseBtn.textContent = '⏸ Pause';
+    ring.style.opacity = '1';
+    const remaining = INTERVAL_MS - elapsed;
+    clearInterval(tickTimer);
+    tickTimer = setInterval(() => {
+      elapsed += 100;
+      setRingProgress(1 - elapsed / INTERVAL_MS);
+    }, 100);
+    autoTimer = setTimeout(() => {
+      const next = (current + 1) % total;
+      goTo(next);
+      startAuto();
+    }, remaining);
+  }
+
+  pauseBtn.addEventListener('click', () => {
+    if (paused) resumeAuto(); else pauseAuto();
+  });
+
+  // ── Fullscreen Toggle ──────────────────────────────────────────
+  const fsBtn = document.getElementById('btn-fullscreen');
+  function toggleFullscreen() {
+    if (!document.fullscreenElement) {
+      document.documentElement.requestFullscreen().catch(err => console.log(err));
+    } else {
+      document.exitFullscreen().catch(err => console.log(err));
+    }
+  }
+  fsBtn.addEventListener('click', toggleFullscreen);
+  document.addEventListener('fullscreenchange', () => {
+    fsBtn.textContent = document.fullscreenElement ? '✕' : '⛶';
+    fsBtn.title = document.fullscreenElement ? 'Quitter le plein écran (F)' : 'Plein écran (F)';
+  });
+
+  // ── Controls & Keyboard ─────────────────────────────────────────
+  btnNext.addEventListener('click', () => { goTo((current + 1) % total); startAuto(); });
+  btnPrev.addEventListener('click', () => { goTo((current - 1 + total) % total); startAuto(); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); goTo((current + 1) % total); startAuto(); }
+    if (e.key === 'ArrowLeft') { goTo((current - 1 + total) % total); startAuto(); }
+    if (e.key === 'p' || e.key === 'P') { if (paused) resumeAuto(); else pauseAuto(); }
+    if (e.key === 'f' || e.key === 'F') toggleFullscreen();
+  });
+
+  goTo(0);
+  startAuto();
+</script>
+</body>
+</html>

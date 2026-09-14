@@ -55,4 +55,43 @@ class ModelDataTest {
         section.isSelected = true
         assertEquals(true, section.isSelected)
     }
+
+    @Test
+    fun testSongModelInitializationAndFormatting() {
+        val song = ModelData.Song(
+            id = "3C8meRrrSDg",
+            artist = "Major Lazer",
+            featuring = "Amber Coffman",
+            mixedBy = "Willy William",
+            name = "Get Free",
+            genre = "Mashup",
+            year = 2012L
+        )
+
+        assertEquals("3C8meRrrSDg", song.id)
+        assertEquals("Major Lazer", song.artist)
+        assertEquals("Amber Coffman", song.featuring)
+        assertEquals("Willy William", song.mixedBy)
+        assertEquals("Major Lazer ft Amber Coffman", song.author)
+        assertEquals("Get Free", song.name)
+        assertEquals("Major Lazer ft Amber Coffman - Get Free", song.toString())
+        assertEquals("https://img.youtube.com/vi/3C8meRrrSDg/hqdefault.jpg", song.posterUrl)
+        assertEquals("https://www.youtube.com/watch?v=3C8meRrrSDg", song.mediaUrl)
+        assertEquals(2012L, song.year)
+    }
+
+    @Test
+    fun testSongModelMinimalInitialization() {
+        val song = ModelData.Song(
+            id = "5-q3meXJ6W4",
+            artist = "Jennifer Lopez",
+            name = "I'm Real"
+        )
+
+        assertEquals("5-q3meXJ6W4", song.id)
+        assertEquals("Jennifer Lopez", song.author)
+        assertEquals("Jennifer Lopez - I'm Real", song.toString())
+        assertEquals("https://img.youtube.com/vi/5-q3meXJ6W4/hqdefault.jpg", song.posterUrl)
+        assertEquals("https://www.youtube.com/watch?v=5-q3meXJ6W4", song.mediaUrl)
+    }
 }

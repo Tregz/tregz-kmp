@@ -34,6 +34,7 @@ dependencyResolutionManagement {
 include(":quiz:android")
 include(":quiz:compose")
 include(":quiz:shared")
+include(":learning")
 include(":miksing")
 include(":robbins")
 include(":tremenz")

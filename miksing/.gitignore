@@ -1,0 +1,29 @@
+# Gradle build files and cache
+.gradle/
+build/
+/*/build/
+
+# Kotlin Multiplatform
+.kotlin/
+
+# Android-specific
+local.properties
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aar
+
+# IDEs (IntelliJ IDEA, Android Studio, VS Code)
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Java heap dumps and JVM logs
+*.hprof
+hs_err_pid*.log

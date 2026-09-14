@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Coding – Intégration Apps & IA</title>
+  <meta name="description" content="Présentation Café Coding : comment nos applications parlent (enfin) aux IA – Apple Intelligence, ChatGPT, Claude, Gemini." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0a0a0f;
+      --surface: #12121a;
+      --surface2: #1a1a26;
+      --border: rgba(255,255,255,0.08);
+      --text: #f0f0f8;
+      --muted: #8888aa;
+      --accent-apple:   #fc6c8f;
+      --accent-openai:  #19c37d;
+      --accent-claude:  #c87a3a;
+      --accent-gemini:  #5b8af8;
+      --accent-mcp:     #b47cf8;
+      --accent-gold:    #f5c542;
+      --grad-apple:  linear-gradient(135deg, #fc6c8f, #ff9a3c);
+      --grad-openai: linear-gradient(135deg, #19c37d, #00b4d8);
+      --grad-claude: linear-gradient(135deg, #e8943a, #f5c542);
+      --grad-gemini: linear-gradient(135deg, #5b8af8, #c86dd7);
+      --grad-mcp:    linear-gradient(135deg, #b47cf8, #5b8af8);
+      --grad-hero:   linear-gradient(135deg, #1a1a40 0%, #0a0a1a 50%, #1a0a2a 100%);
+      --radius: 16px;
+      --radius-sm: 10px;
+      --slide-w: 1280px;
+      --slide-h: 720px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #000;
+      font-family: 'Inter', system-ui, sans-serif;
+      color: var(--text);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      user-select: none;
+    }
+    #stage {
+      position: relative;
+      width: var(--slide-w);
+      height: var(--slide-h);
+      overflow: hidden;
+    }
+    .slide {
+      position: absolute;
+      inset: 0;
+      width: var(--slide-w);
+      height: var(--slide-h);
+      padding: 56px 72px;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateX(60px);
+      transition: opacity .45s ease, transform .45s ease;
+    }
+    .slide.active {
+      opacity: 1;
+      pointer-events: all;
+      transform: translateX(0);
+    }
+    .slide.out {
+      opacity: 0;
+      transform: translateX(-60px);
+    }
+    #controls {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-top: 16px;
+      z-index: 100;
+    }
+    .nav-btn {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 50px;
+      padding: 10px 28px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all .2s;
+      letter-spacing: .5px;
+    }
+    .nav-btn:hover { background: var(--surface); border-color: rgba(255,255,255,0.2); }
+    .nav-btn:active { transform: scale(.97); }
+    .nav-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+    #slide-counter {
+      font-size: 13px;
+      color: var(--muted);
+      min-width: 70px;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+    }
+    .slide-chip {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 50px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+    h2 { font-size: 48px; font-weight: 800; line-height: 1.1; letter-spacing: -1.5px; }
+    h3 { font-size: 26px; font-weight: 700; }
+    p  { line-height: 1.65; color: var(--muted); }
+    .gradient-text {
+      background: var(--grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+    .tag {
+      display: inline-flex;
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .4px;
+    }
+    .code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 3px 10px;
+      color: var(--accent-gemini);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 30px;
+      position: relative;
+      overflow: hidden;
+    }
+    .card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      opacity: 0;
+      transition: opacity .3s;
+    }
+    .card-glow-apple::before  { background: radial-gradient(ellipse at 0% 0%, rgba(252,108,143,.12) 0%, transparent 60%); opacity: 1; }
+    .card-glow-openai::before { background: radial-gradient(ellipse at 0% 0%, rgba(25,195,125,.12) 0%, transparent 60%); opacity: 1; }
+    .card-glow-claude::before { background: radial-gradient(ellipse at 0% 0%, rgba(200,122,58,.12) 0%, transparent 60%); opacity: 1; }
+    .card-glow-gemini::before { background: radial-gradient(ellipse at 0% 0%, rgba(91,138,248,.12) 0%, transparent 60%); opacity: 1; }
+    .code-block {
+      background: #060610;
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: var(--radius-sm);
+      padding: 20px 24px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      line-height: 1.7;
+      overflow: hidden;
+      position: relative;
+    }
+    .code-block .kw  { color: #fc6c8f; }
+    .code-block .fn  { color: #5b8af8; }
+    .code-block .str { color: #19c37d; }
+    .code-block .cm  { color: #555577; }
+    .code-block .attr{ color: #f5c542; }
+    .code-block .val { color: #b47cf8; }
+    #progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #fc6c8f, #5b8af8, #19c37d, #f5c542);
+      transition: width .4s ease;
+      z-index: 1000;
+      border-radius: 0 2px 2px 0;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .hero-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: .35;
+    }
+    .orb-1 { width: 500px; height: 500px; background: #5b3af8; top: -150px; right: -100px; animation: float 8s ease-in-out infinite; }
+    .orb-2 { width: 350px; height: 350px; background: #fc6c8f; bottom: -100px; left: -80px; animation: float 10s ease-in-out infinite reverse; }
+    .orb-3 { width: 250px; height: 250px; background: #19c37d; top: 40%; left: 40%; animation: float 7s ease-in-out infinite 2s; }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px) scale(1); }
+      50%       { transform: translateY(-20px) scale(1.05); }
+    }
+    .hero-title {
+      font-size: 80px;
+      font-weight: 900;
+      line-height: 1.0;
+      letter-spacing: -3px;
+      margin-bottom: 24px;
+    }
+    .hero-sub {
+      font-size: 22px;
+      color: var(--muted);
+      font-weight: 400;
+      max-width: 680px;
+      line-height: 1.55;
+      margin-bottom: 44px;
+    }
+    .hero-tags { display: flex; flex-wrap: wrap; gap: 10px; }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      flex: 1;
+    }
+    .timeline-item { display: flex; gap: 16px; align-items: flex-start; }
+    .timeline-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+    .insight-row { display: flex; flex-direction: column; gap: 18px; flex: 1; }
+    .insight-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 20px 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+    .insight-icon { font-size: 28px; flex-shrink: 0; }
+    .apple-accent { --grad: var(--grad-apple); }
+    .openai-accent { --grad: var(--grad-openai); }
+    .claude-accent { --grad: var(--grad-claude); }
+    .gemini-accent { --grad: var(--grad-gemini); }
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+    .brand-name { font-size: 16px; font-weight: 700; color: var(--muted); }
+    .concept-row { display: flex; gap: 14px; flex: 1; }
+    .concept-col { flex: 1; display: flex; flex-direction: column; gap: 14px; }
+    .concept-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .5px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      flex: 1;
+    }
+    .compare-table th,
+    .compare-table td {
+      padding: 16px 20px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+    .compare-table th {
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: var(--surface2);
+    }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table tr:hover td { background: rgba(255,255,255,0.02); }
+    .check { color: #19c37d; font-size: 16px; }
+    .cross { color: #fc6c8f; font-size: 16px; }
+    .partial { color: #f5c542; font-size: 16px; }
+    .question-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      padding: 22px 26px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      transition: border-color .2s;
+    }
+    .question-card:hover { border-color: rgba(255,255,255,0.2); }
+    .q-num { font-size: 32px; font-weight: 900; line-height: 1; opacity: .25; min-width: 32px; }
+    .q-text { font-size: 17px; font-weight: 600; line-height: 1.45; }
+    .q-sub  { font-size: 13px; color: var(--muted); margin-top: 5px; line-height: 1.5; }
+    #slide-end {
+      background: var(--grad-hero);
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    .end-coffee { font-size: 96px; animation: pulse 2s ease-in-out infinite; margin-bottom: 24px; }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+    }
+    .slide-num-badge {
+      position: absolute;
+      bottom: 28px;
+      right: 40px;
+      font-size: 11px;
+      color: rgba(255,255,255,0.15);
+      font-weight: 500;
+      letter-spacing: 1px;
+    }
+    #kbd-hint { font-size: 12px; color: rgba(255,255,255,0.25); margin-top: 8px; }
+    kbd {
+      display: inline-block;
+      padding: 2px 7px;
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 5px;
+      font-family: inherit;
+      font-size: 11px;
+    }
+    .divider { width: 48px; height: 3px; border-radius: 2px; margin: 14px 0; }
+    .stat-num { font-size: 42px; font-weight: 900; line-height: 1; }
+    .stat-lbl { font-size: 12px; color: var(--muted); letter-spacing: .5px; }
+    .slide-header { display: flex; align-items: center; gap: 14px; margin-bottom: 36px; }
+  </style>
+</head>
+<body>
+
+<div id="progress-bar"></div>
+
+<div id="stage">
+
+  <!-- SLIDE 1 HERO -->
+  <div class="slide active" id="slide-1">
+    <div class="hero-bg">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-orb orb-3"></div>
+    </div>
+    <div style="position:relative; z-index:1; display:flex; flex-direction:column; justify-content:center; height:100%;">
+      <div style="display:flex; align-items:center; gap:16px; margin-bottom:28px;">
+        <span class="pill"><span class="dot" style="background:#fc6c8f"></span>Café Coding</span>
+        <span style="font-size:13px; color:var(--muted); letter-spacing:1px;">Août 2026</span>
+      </div>
+      <div class="hero-title">
+        Quand les apps<br />
+        <span style="--grad: var(--grad-gemini); background:var(--grad-gemini); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">parlent aux IA</span>
+      </div>
+      <p class="hero-sub">
+        Apple Intelligence, ChatGPT, Claude, Gemini —<br />
+        comment nos applications s'intègrent (vraiment) avec l'intelligence artificielle.
+      </p>
+      <div class="hero-tags">
+        <span class="pill"><span class="dot" style="background:var(--accent-apple)"></span>Apple Intelligence</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-openai)"></span>ChatGPT / OpenAI</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-claude)"></span>Claude / Anthropic</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-gemini)"></span>Gemini / Google</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-mcp)"></span>MCP Protocol</span>
+      </div>
+    </div>
+    <div class="slide-num-badge">01 / 10</div>
+  </div>
+
+  <!-- SLIDE 2 LE GRAND CHANGEMENT -->
+  <div class="slide" id="slide-2">
+    <div class="slide-header"><span class="slide-chip">Contexte</span></div>
+    <h2 style="margin-bottom:8px;">Le grand changement</h2>
+    <p style="font-size:16px; margin-bottom:28px;">On passe de l'IA qui <em>répond</em> à l'IA qui <em>agit</em>.</p>
+    <div class="two-col" style="align-items:start;">
+      <div class="insight-row">
+        <div class="insight-card">
+          <div class="insight-icon">🧠</div>
+          <div>
+            <h3 style="font-size:17px; margin-bottom:6px;">Avant : IA isolée</h3>
+            <p style="font-size:14px;">L'IA vit dans sa bulle. Vous lui posez une question, elle répond avec ses données d'entraînement. Elle ne sait rien de <em>votre</em> app ni de <em>votre</em> contexte.</p>
+          </div>
+        </div>
+        <div class="insight-card">
+          <div class="insight-icon">🔗</div>
+          <div>
+            <h3 style="font-size:17px; margin-bottom:6px;">Maintenant : IA agentique</h3>
+            <p style="font-size:14px;">L'IA peut appeler des fonctions, lire vos données, naviguer dans vos apps. Elle n'est plus un oracle — c'est un <strong>collaborateur actif</strong>.</p>
+          </div>
+        </div>
+        <div class="insight-card">
+          <div class="insight-icon">🚀</div>
+          <div>
+            <h3 style="font-size:17px; margin-bottom:6px;">Demain : IA multi-apps</h3>
+            <p style="font-size:14px;">Plusieurs apps coopèrent via l'IA pour accomplir des tâches complexes, en respectant le contexte de l'utilisateur et la sécurité de ses données.</p>
+          </div>
+        </div>
+      </div>
+      <div class="card" style="height:100%;">
+        <h3 style="font-size:17px; margin-bottom:20px; color:var(--muted);">Le problème N×M</h3>
+        <p style="font-size:14px; margin-bottom:20px;">Sans standard commun, chaque IA doit s'intégrer individuellement à chaque app. <strong style="color:var(--text);">10 IA × 100 apps = 1 000 intégrations.</strong></p>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:20px;">
+          <div>
+            <span class="stat-num" style="background:var(--grad-apple); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">4</span>
+            <p class="stat-lbl">Grands acteurs IA</p>
+          </div>
+          <div>
+            <span class="stat-num" style="background:var(--grad-gemini); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">∞</span>
+            <p class="stat-lbl">Apps à intégrer</p>
+          </div>
+        </div>
+        <div class="divider" style="background:var(--grad-mcp); width:100%;"></div>
+        <p style="font-size:13px; color:var(--accent-mcp); font-weight:600; margin-top:14px;">La solution : des <strong>protocoles standardisés</strong> pour que l'IA comprenne n'importe quelle app.</p>
+      </div>
+    </div>
+    <div class="slide-num-badge">02 / 10</div>
+  </div>
+
+  <!-- SLIDE 3 APPLE INTELLIGENCE -->
+  <div class="slide" id="slide-3">
+    <div class="slide-header">
+      <div class="brand-logo" style="background:var(--grad-apple);">🍎</div>
+      <div class="brand-name">Apple Intelligence — WWDC 2026</div>
+    </div>
+    <h2 class="apple-accent gradient-text" style="margin-bottom:6px;">App Intents</h2>
+    <p style="font-size:15px; margin-bottom:24px;">Le contrat entre votre app et Siri : exposer vos <strong>noms</strong> (données) et vos <strong>verbes</strong> (actions).</p>
+    <div class="concept-row">
+      <div class="concept-col">
+        <div class="card card-glow-apple">
+          <div class="concept-badge" style="background:rgba(252,108,143,.12); color:var(--accent-apple);">📦 AppEntity</div>
+          <p style="font-size:13px;">Décrit un <strong>objet métier</strong> de votre app (une tâche, un contact, une photo…). Siri peut le référencer, le chercher, le manipuler par langage naturel.</p>
+          <div class="code-block" style="margin-top:12px; font-size:12px;">
+<span class="kw">struct</span> <span class="fn">TaskEntity</span>: <span class="fn">AppEntity</span> {<br/>
+&nbsp;&nbsp;<span class="kw">static var</span> <span class="attr">defaultQuery</span> = <span class="fn">TaskQuery</span>()<br/>
+&nbsp;&nbsp;<span class="kw">var</span> <span class="attr">id</span>: UUID<br/>
+&nbsp;&nbsp;<span class="kw">var</span> <span class="attr">title</span>: String<br/>
+&nbsp;&nbsp;<span class="kw">var</span> <span class="attr">isCompleted</span>: Bool<br/>
+}
+          </div>
+        </div>
+        <div class="card card-glow-apple">
+          <div class="concept-badge" style="background:rgba(252,108,143,.12); color:var(--accent-apple);">⚡ AppIntent</div>
+          <p style="font-size:13px;">Une <strong>action</strong> que Siri peut déclencher. Chaque intent a des paramètres typés, une description, et un retour structuré.</p>
+        </div>
+      </div>
+      <div class="concept-col">
+        <div class="card card-glow-apple">
+          <div class="concept-badge" style="background:rgba(252,108,143,.12); color:var(--accent-apple);">👁 View Annotations API &nbsp;<span class="tag" style="background:rgba(245,197,66,.15); color:var(--accent-gold); font-size:10px;">Nouveau 2026</span></div>
+          <p style="font-size:13px;">Cartographie vos vues SwiftUI/UIKit vers des AppEntities. Siri peut <strong>voir l'écran</strong> et agir sur ce qui est affiché : <em>"Ajoute cette photo à l'album vacances"</em>.</p>
+        </div>
+        <div class="card card-glow-apple">
+          <div class="concept-badge" style="background:rgba(252,108,143,.12); color:var(--accent-apple);">🗂 App Schemas</div>
+          <p style="font-size:13px;">Structures standardisées par catégorie (calendrier, tâches, communication…). Les adopter garantit la <strong>compatibilité future automatique</strong> avec les améliorations Siri.</p>
+        </div>
+        <div class="card card-glow-apple">
+          <div class="concept-badge" style="background:rgba(252,108,143,.12); color:var(--accent-apple);">🔍 IndexedEntity + Spotlight</div>
+          <p style="font-size:13px;">Indexez vos entités pour que l'IA retrouve vos données même avec des requêtes vagues ou contextuelles.</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-num-badge">03 / 10</div>
+  </div>
+
+  <!-- SLIDE 4 APPLE FLUX AGENTIQUE -->
+  <div class="slide" id="slide-4">
+    <div class="slide-header">
+      <div class="brand-logo" style="background:var(--grad-apple);">🍎</div>
+      <div class="brand-name">Apple Intelligence — Flux agentique</div>
+    </div>
+    <h2 class="apple-accent gradient-text" style="margin-bottom:6px;">Siri devient un agent</h2>
+    <p style="font-size:15px; margin-bottom:28px;">L'utilisateur parle en langage naturel. Siri orchestre des actions multi-apps, multi-étapes.</p>
+    <div style="display:flex; gap:20px; flex:1; align-items:stretch;">
+      <div style="flex:1; display:flex; flex-direction:column; gap:14px;">
+        <div style="padding:16px 20px; background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-sm); border-left:3px solid var(--accent-apple);">
+          <div style="font-size:12px; color:var(--muted); margin-bottom:6px; font-weight:600;">UTILISATEUR DIT</div>
+          <p style="font-size:15px; font-style:italic; color:var(--text);">"Envoie le PDF ouvert à Léa avec un résumé en 3 points"</p>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <div class="timeline-item">
+            <div class="timeline-num" style="background:rgba(252,108,143,.15); color:var(--accent-apple);">1</div>
+            <div><strong style="font-size:14px;">View Annotations</strong><br/><span style="font-size:13px; color:var(--muted);">Siri identifie le PDF via l'annotation de vue vers DocumentEntity</span></div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-num" style="background:rgba(252,108,143,.15); color:var(--accent-apple);">2</div>
+            <div><strong style="font-size:14px;">AppIntent : SummarizeDocument</strong><br/><span style="font-size:13px; color:var(--muted);">Apple Intelligence génère le résumé on-device</span></div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-num" style="background:rgba(252,108,143,.15); color:var(--accent-apple);">3</div>
+            <div><strong style="font-size:14px;">IndexedEntity : ContactEntity</strong><br/><span style="font-size:13px; color:var(--muted);">Spotlight trouve "Léa" dans Contacts</span></div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-num" style="background:rgba(252,108,143,.15); color:var(--accent-apple);">4</div>
+            <div><strong style="font-size:14px;">AppIntent : SendEmail</strong><br/><span style="font-size:13px; color:var(--muted);">Mail reçoit la commande, confirmation utilisateur, envoi</span></div>
+          </div>
+        </div>
+      </div>
+      <div style="width:380px; display:flex; flex-direction:column; gap:14px;">
+        <div class="card card-glow-apple" style="flex:1;">
+          <h3 style="font-size:16px; margin-bottom:14px;">Points clés</h3>
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <div style="display:flex; gap:10px; font-size:13px;"><span style="color:var(--accent-apple);">✓</span><span><strong>On-device first</strong> — données privées, modèles locaux</span></div>
+            <div style="display:flex; gap:10px; font-size:13px;"><span style="color:var(--accent-apple);">✓</span><span><strong>Multi-step</strong> — enchaîne plusieurs intents automatiquement</span></div>
+            <div style="display:flex; gap:10px; font-size:13px;"><span style="color:var(--accent-apple);">✓</span><span><strong>Cross-app</strong> — coordonne plusieurs applications</span></div>
+            <div style="display:flex; gap:10px; font-size:13px;"><span style="color:var(--accent-apple);">✓</span><span><strong>Confirmation utilisateur</strong> — actions destructives nécessitent un accord</span></div>
+            <div style="display:flex; gap:10px; font-size:13px;"><span style="color:var(--muted);">○</span><span>Siri peut déléguer à <strong>ChatGPT ou Gemini</strong> via cloud</span></div>
+          </div>
+        </div>
+        <div style="padding:14px 18px; background:rgba(252,108,143,.08); border:1px solid rgba(252,108,143,.2); border-radius:var(--radius-sm);">
+          <p style="font-size:12px; color:var(--accent-apple); font-weight:700; margin-bottom:4px;">POUR LES DEVS</p>
+          <p style="font-size:13px;">Framework <strong>App Intents Testing</strong> (Xcode 27) pour valider les intégrations Siri, Spotlight, et Raccourcis sans automatisation UI.</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-num-badge">04 / 10</div>
+  </div>
+
+  <!-- SLIDE 5 OPENAI -->
+  <div class="slide" id="slide-5">
+    <div class="slide-header">
+      <div class="brand-logo" style="background:var(--grad-openai);">⚡</div>
+      <div class="brand-name">OpenAI — Responses API (2026)</div>
+    </div>
+    <h2 class="openai-accent gradient-text" style="margin-bottom:6px;">Tool Use &amp; Agents</h2>
+    <p style="font-size:15px; margin-bottom:24px;">L'Assistants API est <strong>deprecated</strong> — place à la <strong>Responses API</strong> unifiée et agentique.</p>
+    <div class="concept-row">
+      <div class="concept-col">
+        <div class="card card-glow-openai">
+          <div class="concept-badge" style="background:rgba(25,195,125,.12); color:var(--accent-openai);">🛠 Tool Use (Function Calling)</div>
+          <p style="font-size:13px; margin-bottom:12px;">Vous décrivez vos fonctions en <strong>JSON Schema</strong>. Le modèle décide quand les appeler et génère les arguments structurés.</p>
+          <div class="code-block" style="font-size:11.5px;">
+<span class="str">"tools"</span>: [{<br/>
+&nbsp;&nbsp;<span class="str">"type"</span>: <span class="str">"function"</span>,<br/>
+&nbsp;&nbsp;<span class="str">"function"</span>: {<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"name"</span>: <span class="str">"get_weather"</span>,<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"description"</span>: <span class="str">"Météo actuelle"</span>,<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"parameters"</span>: { <span class="str">"city"</span>: <span class="str">"string"</span> },<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="attr">"strict"</span>: <span class="val">true</span><br/>
+&nbsp;&nbsp;}<br/>
+}]
+          </div>
+        </div>
+        <div class="card card-glow-openai">
+          <div class="concept-badge" style="background:rgba(25,195,125,.12); color:var(--accent-openai);">🔄 Boucle agentique intégrée</div>
+          <p style="font-size:13px;">La Responses API gère nativement les <strong>chaînes d'appels</strong> : le modèle peut appeler plusieurs outils en parallèle dans un seul échange.</p>
+        </div>
+      </div>
+      <div class="concept-col">
+        <div class="card card-glow-openai">
+          <div class="concept-badge" style="background:rgba(25,195,125,.12); color:var(--accent-openai);">📐 Structured Outputs</div>
+          <p style="font-size:13px;">Alternative au Tool Use pour l'<strong>extraction de données</strong>. Plus rapide et économique : pas de boucle agentique, juste du JSON garanti par schéma.</p>
+        </div>
+        <div class="card card-glow-openai">
+          <div class="concept-badge" style="background:rgba(25,195,125,.12); color:var(--accent-openai);">🔌 MCP Support natif &nbsp;<span class="tag" style="background:rgba(245,197,66,.15); color:var(--accent-gold); font-size:10px;">2026</span></div>
+          <p style="font-size:13px;">OpenAI supporte désormais le protocole MCP comme standard de connexion aux sources de données et outils externes.</p>
+        </div>
+        <div style="padding:16px 20px; background:rgba(252,140,79,.07); border:1px solid rgba(252,140,79,.25); border-radius:var(--radius-sm);">
+          <p style="font-size:12px; color:#fc9e4f; font-weight:700; margin-bottom:4px;">⚠️ MIGRATION URGENTE</p>
+          <p style="font-size:13px;">L'Assistants API est supprimée le <strong>26 août 2026</strong>. Si vous avez des intégrations, migrez vers la Responses API maintenant.</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-num-badge">05 / 10</div>
+  </div>
+
+  <!-- SLIDE 6 CLAUDE MCP -->
+  <div class="slide" id="slide-6">
+    <div class="slide-header">
+      <div class="brand-logo" style="background:var(--grad-claude);">🧡</div>
+      <div class="brand-name">Anthropic Claude — Model Context Protocol</div>
+    </div>
+    <h2 class="claude-accent gradient-text" style="margin-bottom:6px;">MCP : le standard ouvert</h2>
+    <p style="font-size:15px; margin-bottom:24px;">Un protocole <strong>open-source</strong> créé par Anthropic, adopté par l'industrie entière — le "USB-C de l'IA".</p>
+    <div class="concept-row">
+      <div class="concept-col">
+        <div class="card card-glow-claude">
+          <div class="concept-badge" style="background:rgba(200,122,58,.12); color:var(--accent-claude);">🏗 Architecture Client/Serveur</div>
+          <div style="display:flex; flex-direction:column; gap:10px; margin-top:8px;">
+            <div style="padding:12px 14px; background:rgba(255,255,255,.04); border-radius:8px;">
+              <strong style="font-size:13px; color:var(--accent-claude);">MCP Host (Client)</strong>
+              <p style="font-size:12px; color:var(--muted); margin-top:3px;">Claude Desktop, Claude Code, IDEs, votre app</p>
+            </div>
+            <div style="text-align:center; font-size:18px; color:var(--muted);">⟷</div>
+            <div style="padding:12px 14px; background:rgba(255,255,255,.04); border-radius:8px;">
+              <strong style="font-size:13px; color:var(--accent-claude);">MCP Server</strong>
+              <p style="font-size:12px; color:var(--muted); margin-top:3px;">GitHub, Slack, base de données, votre API…</p>
+            </div>
+          </div>
+        </div>
+        <div class="card card-glow-claude">
+          <div class="concept-badge" style="background:rgba(200,122,58,.12); color:var(--accent-claude);">📦 Ce qu'un serveur expose</div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:8px;">
+            <span class="tag" style="background:rgba(200,122,58,.15); color:var(--accent-claude);">Resources (données)</span>
+            <span class="tag" style="background:rgba(200,122,58,.15); color:var(--accent-claude);">Tools (actions)</span>
+            <span class="tag" style="background:rgba(200,122,58,.15); color:var(--accent-claude);">Prompts (templates)</span>
+          </div>
+        </div>
+      </div>
+      <div class="concept-col">
+        <div class="card card-glow-claude" style="flex:1;">
+          <div class="concept-badge" style="background:rgba(200,122,58,.12); color:var(--accent-claude);">🌐 Évolutions 2026</div>
+          <div style="display:flex; flex-direction:column; gap:12px; margin-top:8px;">
+            <div style="display:flex; gap:12px;">
+              <span style="font-size:20px;">🏢</span>
+              <div>
+                <strong style="font-size:14px;">Architecture Stateless</strong>
+                <p style="font-size:12px; color:var(--muted);">Déployable derrière des load balancers et Kubernetes. Prêt pour l'entreprise.</p>
+              </div>
+            </div>
+            <div style="display:flex; gap:12px;">
+              <span style="font-size:20px;">🖥</span>
+              <div>
+                <strong style="font-size:14px;">MCP Apps</strong>
+                <p style="font-size:12px; color:var(--muted);">Le serveur peut envoyer des <strong>UI interactives</strong> (formulaires, dashboards) directement dans l'interface chat.</p>
+              </div>
+            </div>
+            <div style="display:flex; gap:12px;">
+              <span style="font-size:20px;">🤝</span>
+              <div>
+                <strong style="font-size:14px;">Adoption industrie</strong>
+                <p style="font-size:12px; color:var(--muted);">OpenAI, Google, Microsoft Copilot, Cursor, Xcode… tous supportent MCP en 2026.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style="padding:16px 20px; background:rgba(180,124,248,.08); border:1px solid rgba(180,124,248,.2); border-radius:var(--radius-sm);">
+          <p style="font-size:12px; color:var(--accent-mcp); font-weight:700; margin-bottom:4px;">L'AVANTAGE MCP</p>
+          <p style="font-size:13px;">Construire un MCP Server <em>une seule fois</em>, votre app devient accessible à <strong>toutes les IA compatibles</strong> sans réécrire l'intégration.</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-num-badge">06 / 10</div>
+  </div>
+
+  <!-- SLIDE 7 GEMINI -->
+  <div class="slide" id="slide-7">
+    <div class="slide-header">
+      <div class="brand-logo" style="background:var(--grad-gemini);">✦</div>
+      <div class="brand-name">Google Gemini — Interactions API</div>
+    </div>
+    <h2 class="gemini-accent gradient-text" style="margin-bottom:6px;">Agents gérés</h2>
+    <p style="font-size:15px; margin-bottom:24px;">La <strong>Interactions API</strong> unifie modèles et agents en une seule interface — GA en 2026.</p>
+    <div class="concept-row">
+      <div class="concept-col">
+        <div class="card card-glow-gemini">
+          <div class="concept-badge" style="background:rgba(91,138,248,.12); color:var(--accent-gemini);">🔧 Function Calling</div>
+          <p style="font-size:13px; margin-bottom:12px;">Schéma JSON vers le modèle. Il retourne des appels structurés, votre code exécute, résultat renvoyé au modèle.</p>
+          <div class="code-block" style="font-size:11.5px;">
+<span class="kw">from</span> google <span class="kw">import</span> genai<br/><br/>
+interaction = client.interactions.create(<br/>
+&nbsp;&nbsp;<span class="attr">agent</span>=<span class="str">"my-agent-id"</span>,<br/>
+&nbsp;&nbsp;<span class="attr">input</span>=<span class="str">"Commande 3 cafés"</span>,<br/>
+&nbsp;&nbsp;<span class="attr">environment</span>=<span class="str">"remote"</span><br/>
+)
+          </div>
+        </div>
+        <div class="card card-glow-gemini">
+          <div class="concept-badge" style="background:rgba(91,138,248,.12); color:var(--accent-gemini);">🔀 Appels parallèles</div>
+          <p style="font-size:13px;">Le modèle peut demander plusieurs tools en même temps. Exécutez-les en async pour maximiser les performances.</p>
+        </div>
+      </div>
+      <div class="concept-col">
+        <div class="card card-glow-gemini">
+          <div class="concept-badge" style="background:rgba(91,138,248,.12); color:var(--accent-gemini);">🏖 Managed Agents &nbsp;<span class="tag" style="background:rgba(245,197,66,.15); color:var(--accent-gold); font-size:10px;">Nouveau</span></div>
+          <p style="font-size:13px;">Sandbox Linux sécurisé provisionné par Google. L'agent peut exécuter du code, gérer des fichiers, appeler des APIs — sans infra à maintenir.</p>
+        </div>
+        <div class="card card-glow-gemini">
+          <div class="concept-badge" style="background:rgba(91,138,248,.12); color:var(--accent-gemini);">🌍 Écosystème ouvert</div>
+          <p style="font-size:13px;">Compatible avec <strong>LangGraph</strong>, <strong>CrewAI</strong>, <strong>LlamaIndex</strong>, et supporte MCP. Google AI Studio pour prototyper rapidement.</p>
+        </div>
+        <div style="padding:16px 20px; background:rgba(91,138,248,.08); border:1px solid rgba(91,138,248,.2); border-radius:var(--radius-sm);">
+          <p style="font-size:12px; color:var(--accent-gemini); font-weight:700; margin-bottom:4px;">INTÉGRATION APPLE</p>
+          <p style="font-size:13px;">Gemini est désormais l'un des providers cloud disponibles pour <strong>Apple Intelligence</strong> (aux côtés de ChatGPT), pour les requêtes nécessitant le cloud.</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-num-badge">07 / 10</div>
+  </div>
+
+  <!-- SLIDE 8 COMPARAISON -->
+  <div class="slide" id="slide-8">
+    <div class="slide-header"><span class="slide-chip">Vue d'ensemble</span></div>
+    <h2 style="margin-bottom:24px;">Comparaison des approches</h2>
+    <div style="overflow:hidden; border-radius:var(--radius); border:1px solid var(--border); flex:1;">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Critère</th>
+            <th style="color:var(--accent-apple);">🍎 Apple</th>
+            <th style="color:var(--accent-openai);">⚡ OpenAI</th>
+            <th style="color:var(--accent-claude);">🧡 Claude</th>
+            <th style="color:var(--accent-gemini);">✦ Gemini</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Mécanisme principal</strong></td>
+            <td>App Intents + Entities</td>
+            <td>Tool Use (JSON Schema)</td>
+            <td>MCP Protocol</td>
+            <td>Function Calling</td>
+          </tr>
+          <tr>
+            <td><strong>Standard ouvert ?</strong></td>
+            <td><span class="cross">✗</span> Propriétaire Apple</td>
+            <td><span class="partial">◑</span> Semi-ouvert</td>
+            <td><span class="check">✓</span> Open Source</td>
+            <td><span class="partial">◑</span> + MCP support</td>
+          </tr>
+          <tr>
+            <td><strong>On-device / Cloud</strong></td>
+            <td><span class="check">✓</span> On-device first</td>
+            <td>Cloud (API)</td>
+            <td>Cloud + local</td>
+            <td>Cloud + local</td>
+          </tr>
+          <tr>
+            <td><strong>Multi-step agents</strong></td>
+            <td><span class="check">✓</span> Natif</td>
+            <td><span class="check">✓</span> Responses API</td>
+            <td><span class="check">✓</span> Via MCP</td>
+            <td><span class="check">✓</span> Managed Agents</td>
+          </tr>
+          <tr>
+            <td><strong>Conscience de l'écran</strong></td>
+            <td><span class="check">✓</span> View Annotations</td>
+            <td><span class="cross">✗</span></td>
+            <td><span class="cross">✗</span></td>
+            <td><span class="partial">◑</span> Vision multimodale</td>
+          </tr>
+          <tr>
+            <td><strong>Langage / Plateforme</strong></td>
+            <td>Swift / iOS, macOS</td>
+            <td>Toutes langues (REST)</td>
+            <td>Toutes langues (MCP)</td>
+            <td>Python, JS, REST</td>
+          </tr>
+          <tr>
+            <td><strong>Difficulté d'intégration</strong></td>
+            <td><span class="partial">◑</span> Apple-only</td>
+            <td><span class="check">✓</span> Facile</td>
+            <td><span class="check">✓</span> Facile (SDK dispo)</td>
+            <td><span class="check">✓</span> Facile</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="slide-num-badge">08 / 10</div>
+  </div>
+
+  <!-- SLIDE 9 DISCUSSION -->
+  <div class="slide" id="slide-9">
+    <div class="slide-header"><span class="slide-chip">Discussion</span></div>
+    <h2 style="margin-bottom:8px;">Questions pour le groupe ☕</h2>
+    <p style="font-size:15px; margin-bottom:28px;">À vous la parole — débattons !</p>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; flex:1; align-content:start;">
+      <div class="question-card">
+        <div class="q-num">01</div>
+        <div>
+          <div class="q-text">MCP va-t-il s'imposer comme standard universel ?</div>
+          <div class="q-sub">OpenAI, Google, Apple — tous convergent vers MCP. Est-ce vraiment "le USB-C de l'IA" ou juste une hype d'Anthropic ?</div>
+        </div>
+      </div>
+      <div class="question-card">
+        <div class="q-num">02</div>
+        <div>
+          <div class="q-text">App Intents Apple vs. approche cross-plateforme</div>
+          <div class="q-sub">Vaut-il mieux s'enfermer dans l'écosystème Apple (on-device, privé) ou viser une intégration universelle via MCP ?</div>
+        </div>
+      </div>
+      <div class="question-card">
+        <div class="q-num">03</div>
+        <div>
+          <div class="q-text">Quels risques à exposer son app à une IA ?</div>
+          <div class="q-sub">L'IA peut exécuter des actions dans votre app. Validation des paramètres, permissions, confirmations — quelles bonnes pratiques ?</div>
+        </div>
+      </div>
+      <div class="question-card">
+        <div class="q-num">04</div>
+        <div>
+          <div class="q-text">L'IA va-t-elle remplacer l'UI traditionnelle ?</div>
+          <div class="q-sub">Si Siri fait tout par voix et ChatGPT contrôle votre app via MCP — a-t-on encore besoin de boutons et menus ?</div>
+        </div>
+      </div>
+      <div class="question-card">
+        <div class="q-num">05</div>
+        <div>
+          <div class="q-text">Votre app devrait-elle exposer des intents ?</div>
+          <div class="q-sub">Pour quel type d'app ça fait sens ? E-commerce, productivité, jeux, fintech… par où commencer concrètement ?</div>
+        </div>
+      </div>
+      <div class="question-card">
+        <div class="q-num">06</div>
+        <div>
+          <div class="q-text">L'IA agentique change-t-elle le métier de dev ?</div>
+          <div class="q-sub">On code des outils pour des IA qui vont coder avec des outils… Xcode 27 avec l'IA agentique, c'est quoi le futur du développeur ?</div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-num-badge">09 / 10</div>
+  </div>
+
+  <!-- SLIDE 10 FIN -->
+  <div class="slide" id="slide-end">
+    <div class="hero-bg">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-orb orb-3"></div>
+    </div>
+    <div style="position:relative; z-index:1; text-align:center; display:flex; flex-direction:column; align-items:center; justify-content:center; height:100%;">
+      <div class="end-coffee">☕</div>
+      <h2 style="font-size:72px; letter-spacing:-3px; margin-bottom:20px;">Merci !</h2>
+      <p style="font-size:20px; max-width:560px; margin:0 auto 36px;">À la prochaine édition du <strong style="color:var(--text);">Café Coding</strong>.<br />Bonne discussion, et que vos apps parlent fluent IA ! 🤖</p>
+      <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
+        <span class="pill"><span class="dot" style="background:var(--accent-apple)"></span>developer.apple.com/app-intents</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-openai)"></span>platform.openai.com/docs/responses</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-claude)"></span>modelcontextprotocol.io</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-gemini)"></span>ai.google.dev</span>
+      </div>
+    </div>
+    <div class="slide-num-badge">10 / 10</div>
+  </div>
+
+</div>
+
+<div id="controls">
+  <button class="nav-btn" id="btn-prev" disabled>← Précédent</button>
+  <span id="slide-counter">1 / 10</span>
+  <button class="nav-btn" id="btn-next">Suivant →</button>
+  <button class="nav-btn" id="btn-pause" style="background:rgba(180,124,248,.15); border-color:rgba(180,124,248,.3); color:#b47cf8;">⏸ Pause</button>
+  <button class="nav-btn" id="btn-fullscreen" title="Plein écran (F)" style="padding:10px 16px; font-size:18px; line-height:1;">⛶</button>
+  <!-- Countdown ring -->
+  <div id="countdown-ring" title="Prochaine diapo dans 1 minute" style="display:flex; align-items:center; justify-content:center;">
+    <svg width="48" height="48" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="20" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="3"/>
+      <circle id="countdown-circle" cx="24" cy="24" r="20" fill="none"
+        stroke="url(#ringGrad)" stroke-width="3"
+        stroke-linecap="round"
+        transform="rotate(-90 24 24)"
+        style="transition: stroke-dashoffset 0.2s linear;"/>
+      <defs>
+        <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#b47cf8"/>
+          <stop offset="100%" stop-color="#5b8af8"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+</div>
+<div id="kbd-hint">Naviguer : <kbd>←</kbd> <kbd>→</kbd> ou <kbd>Espace</kbd> &nbsp;|&nbsp; <kbd>P</kbd> Pause &nbsp;|&nbsp; <kbd>F</kbd> Plein écran</div>
+
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const total = slides.length;
+  let current = 0;
+  const btnPrev = document.getElementById('btn-prev');
+  const btnNext = document.getElementById('btn-next');
+  const counter = document.getElementById('slide-counter');
+  const progressBar = document.getElementById('progress-bar');
+
+  function goTo(index) {
+    if (index < 0 || index >= total) return;
+    slides[current].classList.remove('active');
+    slides[current].classList.add('out');
+    setTimeout(() => slides[current].classList.remove('out'), 500);
+    current = index;
+    slides[current].classList.add('active');
+    counter.textContent = (current + 1) + ' / ' + total;
+    btnPrev.disabled = current === 0;
+    btnNext.disabled = current === total - 1;
+    progressBar.style.width = ((current + 1) / total * 100) + '%';
+  }
+
+  // ── Auto-advance ───────────────────────────────────────────────
+  const INTERVAL_MS = 60000;
+  let autoTimer = null;
+  let paused = false;
+  let elapsed = 0;
+  let tickTimer = null;
+
+  const ring = document.getElementById('countdown-ring');
+  const ringCircle = document.getElementById('countdown-circle');
+  const pauseBtn = document.getElementById('btn-pause');
+  const CIRCUMFERENCE = 2 * Math.PI * 20; // r=20
+  ringCircle.style.strokeDasharray = CIRCUMFERENCE;
+
+  function setRingProgress(fraction) {
+    // fraction 0=empty, 1=full
+    ringCircle.style.strokeDashoffset = CIRCUMFERENCE * (1 - fraction);
+  }
+
+  function startAuto() {
+    elapsed = 0;
+    setRingProgress(1);
+    clearInterval(tickTimer);
+    clearTimeout(autoTimer);
+    tickTimer = setInterval(() => {
+      elapsed += 100;
+      setRingProgress(1 - elapsed / INTERVAL_MS);
+    }, 100);
+    autoTimer = setTimeout(() => {
+      const next = (current + 1) % total;
+      goTo(next);
+      startAuto();
+    }, INTERVAL_MS);
+  }
+
+  function pauseAuto() {
+    paused = true;
+    clearTimeout(autoTimer);
+    clearInterval(tickTimer);
+    pauseBtn.textContent = '▶ Reprendre';
+    ring.style.opacity = '0.35';
+  }
+
+  function resumeAuto() {
+    paused = false;
+    pauseBtn.textContent = '⏸ Pause';
+    ring.style.opacity = '1';
+    // Restart with remaining time
+    const remaining = INTERVAL_MS - elapsed;
+    clearInterval(tickTimer);
+    tickTimer = setInterval(() => {
+      elapsed += 100;
+      setRingProgress(1 - elapsed / INTERVAL_MS);
+    }, 100);
+    autoTimer = setTimeout(() => {
+      const next = (current + 1) % total;
+      goTo(next);
+      startAuto();
+    }, remaining);
+  }
+
+  pauseBtn.addEventListener('click', () => {
+    if (paused) resumeAuto(); else pauseAuto();
+  });
+
+  // ── Fullscreen ─────────────────────────────────────────────────
+  const fsBtn = document.getElementById('btn-fullscreen');
+  function toggleFullscreen() {
+    if (!document.fullscreenElement) {
+      document.documentElement.requestFullscreen();
+    } else {
+      document.exitFullscreen();
+    }
+  }
+  fsBtn.addEventListener('click', toggleFullscreen);
+  document.addEventListener('fullscreenchange', () => {
+    fsBtn.textContent = document.fullscreenElement ? '✕' : '⛶';
+    fsBtn.title = document.fullscreenElement ? 'Quitter le plein écran (F)' : 'Plein écran (F)';
+  });
+
+  btnNext.addEventListener('click', () => { goTo(current + 1); startAuto(); });
+  btnPrev.addEventListener('click', () => { goTo(current - 1); startAuto(); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); goTo(current + 1); startAuto(); }
+    if (e.key === 'ArrowLeft') { goTo(current - 1); startAuto(); }
+    if (e.key === 'p' || e.key === 'P') { if (paused) resumeAuto(); else pauseAuto(); }
+    if (e.key === 'f' || e.key === 'F') toggleFullscreen();
+  });
+
+  goTo(0);
+  startAuto();
+</script>
+</body>
+</html>

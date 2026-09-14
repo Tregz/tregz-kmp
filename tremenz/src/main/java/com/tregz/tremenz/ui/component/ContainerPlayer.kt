@@ -26,6 +26,7 @@ import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.io.notify.NotifyService
 import com.tregz.tremenz.io.player.PlayerVideo
 import com.tregz.tremenz.ui.web.play
+import com.tregz.tremenz.ui.web.playYouTube
 
 @Composable
 fun ContainerPlayer(
@@ -41,7 +42,19 @@ fun ContainerPlayer(
         modifier = modifier
             .background(Color.Black)
     ) {
-        if (mediaItem is ModelData.Video) {
+        if (mediaItem is ModelData.Song) {
+            AndroidView(
+                factory = { ctx ->
+                    WebView(ctx).apply {
+                        playYouTube(mediaItem.id)
+                    }
+                },
+                update = { webView ->
+                    webView.playYouTube(mediaItem.id)
+                },
+                modifier = Modifier.fillMaxSize()
+            )
+        } else if (mediaItem is ModelData.Video) {
             AndroidView(
                 factory = { ctx ->
                     SurfaceView(ctx).apply {

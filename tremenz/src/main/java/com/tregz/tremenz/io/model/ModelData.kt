@@ -49,6 +49,28 @@ sealed class ModelData {
             }.size
     }
 
+    data class Song(
+        override val id: String,
+        val artist: String,
+        val featuring: String? = null,
+        val mixedBy: String? = null,
+        override val name: String,
+        override val genre: String? = null,
+        override val year: Long = 0L,
+        val releasedAt: Long? = null,
+        override val list: MutableList<Track> = mutableListOf()
+    ) : Media(id, name, "youtube", "youtube", year, list) {
+        init {
+            posterUrl = "https://img.youtube.com/vi/$id/hqdefault.jpg"
+        }
+
+        val author: String = "$artist${if (!featuring.isNullOrBlank()) " ft $featuring" else ""}"
+
+        override val mediaUrl: String = "https://www.youtube.com/watch?v=$id"
+
+        override fun toString(): String = "$author - $name"
+    }
+
     data class Track(
         val id: String,
         val artist: String,

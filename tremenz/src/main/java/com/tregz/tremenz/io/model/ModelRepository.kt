@@ -1,10 +1,15 @@
 package com.tregz.tremenz.io.model
 
+import android.content.Context
+import android.util.Log
 import androidx.lifecycle.MutableLiveData
 import com.google.firebase.Firebase
 import com.google.firebase.storage.storage
 import com.tregz.tremenz.R
 import com.tregz.tremenz.io.cloud.FirebaseCloud
+import org.json.JSONObject
+import java.util.Calendar
+import java.util.Locale
 
 object ModelRepository {
 
@@ -21,6 +26,55 @@ object ModelRepository {
     val ITEMS: MutableList<ModelData> = emptyList<ModelData>().toMutableList()
 
     val LIVE = MutableLiveData<List<ModelData>>()
+
+    val SONGS: MutableList<ModelData.Song> = mutableListOf()
+
+    val SONGS_LIVE = MutableLiveData<List<ModelData.Song>>()
+
+    fun loadSongs(context: Context) {
+        if (SONGS.isNotEmpty()) {
+            SONGS_LIVE.postValue(SONGS.toList())
+            return
+        }
+        try {
+            val jsonString = context.assets.open("miksing-export.json").bufferedReader().use { it.readText() }
+            val root = JSONObject(jsonString)
+            val songObject = root.optJSONObject("song") ?: return
+            val keys = songObject.keys()
+            val loadedSongs = mutableListOf<ModelData.Song>()
+            while (keys.hasNext()) {
+                val id = keys.next()
+                val obj = songObject.getJSONObject(id)
+                val artist = obj.optString("artist", "")
+                val name = obj.optString("name", "")
+                val featuring = if (obj.has("featuring")) obj.optString("featuring") else null
+                val mixedBy = if (obj.has("mixedBy")) obj.optString("mixedBy") else null
+                val genre = if (obj.has("genre")) obj.optString("genre") else null
+                val releasedAt = if (obj.has("releasedAt")) obj.optLong("releasedAt") else null
+                val year = if (releasedAt != null && releasedAt > 0) {
+                    Calendar.getInstance().apply { timeInMillis = releasedAt }.get(Calendar.YEAR).toLong()
+                } else 0L
+
+                val song = ModelData.Song(
+                    id = id,
+                    artist = artist,
+                    featuring = featuring,
+                    mixedBy = mixedBy,
+                    name = name,
+                    genre = genre ?: (mixedBy?.let { "Mix: $it" } ?: "YouTube"),
+                    year = year,
+                    releasedAt = releasedAt
+                )
+                loadedSongs.add(song)
+            }
+            loadedSongs.sortBy { it.artist.lowercase(Locale.getDefault()) }
+            SONGS.clear()
+            SONGS.addAll(loadedSongs)
+            SONGS_LIVE.postValue(SONGS.toList())
+        } catch (e: Exception) {
+            Log.e("ModelRepository", "Error loading miksing-export.json", e)
+        }
+    }
 
     fun clear() {
         ITEMS.clear()

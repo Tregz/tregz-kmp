@@ -16,18 +16,26 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.ExpandLess
+import androidx.compose.material.icons.filled.ExpandMore
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Tab
-import androidx.compose.material3.TabRow
+import androidx.compose.material3.Switch
+import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
@@ -38,7 +46,9 @@ import androidx.compose.runtime.livedata.observeAsState
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
@@ -56,6 +66,7 @@ import com.tregz.tremenz.io.audio.AudioHelper
 import com.tregz.tremenz.io.audio.output
 import com.tregz.tremenz.io.audio.outputs
 import com.tregz.tremenz.io.audio.typeName
+import com.tregz.tremenz.io.cloud.FirebaseCloud
 import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.io.model.ModelRepository
 import com.tregz.tremenz.io.notify.NotifyService
@@ -81,22 +92,18 @@ fun ScreenApp(
     val isLandscape = configuration.orientation == Configuration.ORIENTATION_LANDSCAPE
 
     val itemsList by ModelRepository.LIVE.observeAsState(initial = emptyList())
+    val songsList by ModelRepository.SONGS_LIVE.observeAsState(initial = emptyList())
 
     var showTermsDialog by remember { mutableStateOf(!prefs.getBoolean("terms", false)) }
     var showOutputDialog by remember { mutableStateOf(false) }
     var showTrackDetailsSheet by remember { mutableStateOf<ModelData.Media?>(null) }
 
-    var selectedTab by remember { mutableStateOf(0) } // 0 for Audio, 1 for Video
+    var selectedTab by remember { mutableStateOf(0) } // 0 for Playlists, 1 for Tracks
+    var isAudioOnly by remember { mutableStateOf(false) }
 
-    // Section filter selections
-    var isAperoFiltered by remember { mutableStateOf(false) }
-    var isBistroFiltered by remember { mutableStateOf(false) }
-    var isClubFiltered by remember { mutableStateOf(false) }
-
-    // Setup filter selection changes on sections
-    ModelRepository.APERO.isSelected = isAperoFiltered
-    ModelRepository.BISTRO.isSelected = isBistroFiltered
-    ModelRepository.CLUB.isSelected = isClubFiltered
+    var isAperoExpanded by remember { mutableStateOf(true) }
+    var isBistroExpanded by remember { mutableStateOf(true) }
+    var isClubExpanded by remember { mutableStateOf(true) }
 
     if (showTermsDialog) {
         AlertDialog(
@@ -161,13 +168,46 @@ fun ScreenApp(
                     modifier = Modifier.padding(bottom = 8.dp)
                 )
                 Text(
-                    text = "Release Year: ${selectedMedia.year}",
+                    text = "Release Year: ${if (selectedMedia.year > 0) selectedMedia.year else "N/A"}",
                     fontSize = 14.sp,
                     color = Color.Gray,
-                    modifier = Modifier.padding(bottom = 16.dp)
+                    modifier = Modifier.padding(bottom = 8.dp)
                 )
-                HorizontalDivider()
-                LazyColumn(
+                if (selectedMedia is ModelData.Song) {
+                    if (!selectedMedia.featuring.isNullOrBlank()) {
+                        Text(
+                            text = "Featuring: ${selectedMedia.featuring}",
+                            fontSize = 14.sp,
+                            color = Color.LightGray,
+                            modifier = Modifier.padding(bottom = 4.dp)
+                        )
+                    }
+                    if (!selectedMedia.mixedBy.isNullOrBlank()) {
+                        Text(
+                            text = "Mixed by: ${selectedMedia.mixedBy}",
+                            fontSize = 14.sp,
+                            color = Color.LightGray,
+                            modifier = Modifier.padding(bottom = 4.dp)
+                        )
+                    }
+                    if (!selectedMedia.genre.isNullOrBlank()) {
+                        Text(
+                            text = "Genre: ${selectedMedia.genre}",
+                            fontSize = 14.sp,
+                            color = Color.LightGray,
+                            modifier = Modifier.padding(bottom = 4.dp)
+                        )
+                    }
+                    Text(
+                        text = "YouTube ID: ${selectedMedia.id}",
+                        fontSize = 12.sp,
+                        color = Color.Gray,
+                        modifier = Modifier.padding(top = 4.dp, bottom = 8.dp)
+                    )
+                }
+                if (selectedMedia.list.isNotEmpty()) {
+                    HorizontalDivider()
+                    LazyColumn(
                     modifier = Modifier
                         .fillMaxWidth()
                         .heightIn(max = 400.dp)
@@ -191,6 +231,7 @@ fun ScreenApp(
                         }
                         HorizontalDivider()
                     }
+                }
                 }
             }
         }
@@ -252,6 +293,59 @@ fun ScreenApp(
                         }
                     }
                 )
+            },
+            bottomBar = {
+                NavigationBar(
+                    containerColor = Color(0xFF1E171B),
+                    contentColor = Color(0xFFBF0D00)
+                ) {
+                    NavigationBarItem(
+                        selected = selectedTab == 0,
+                        onClick = { selectedTab = 0 },
+                        icon = {
+                            Icon(
+                                painter = painterResource(R.drawable.ic_library_music),
+                                contentDescription = "Playlists"
+                            )
+                        },
+                        label = {
+                            Text(
+                                text = "Playlists",
+                                fontWeight = FontWeight.Bold
+                            )
+                        },
+                        colors = NavigationBarItemDefaults.colors(
+                            selectedIconColor = Color(0xFFBF0D00),
+                            selectedTextColor = Color(0xFFBF0D00),
+                            indicatorColor = Color(0xFFBF0D00).copy(alpha = 0.2f),
+                            unselectedIconColor = Color.LightGray,
+                            unselectedTextColor = Color.LightGray
+                        )
+                    )
+                    NavigationBarItem(
+                        selected = selectedTab == 1,
+                        onClick = { selectedTab = 1 },
+                        icon = {
+                            Icon(
+                                painter = painterResource(R.drawable.ic_library_video),
+                                contentDescription = "Tracks"
+                            )
+                        },
+                        label = {
+                            Text(
+                                text = "Tracks",
+                                fontWeight = FontWeight.Bold
+                            )
+                        },
+                        colors = NavigationBarItemDefaults.colors(
+                            selectedIconColor = Color(0xFFBF0D00),
+                            selectedTextColor = Color(0xFFBF0D00),
+                            indicatorColor = Color(0xFFBF0D00).copy(alpha = 0.2f),
+                            unselectedIconColor = Color.LightGray,
+                            unselectedTextColor = Color.LightGray
+                        )
+                    )
+                }
             }
         ) { innerPadding ->
             Column(
@@ -273,147 +367,170 @@ fun ScreenApp(
                         .aspectRatio(16f / 9f)
                 )
 
-                // Navigation Tabs: Audio & Video
-                TabRow(
-                    selectedTabIndex = selectedTab,
-                    containerColor = Color(0xFF1E171B),
-                    contentColor = Color(0xFFBF0D00)
-                ) {
-                    Tab(
-                        selected = selectedTab == 0,
-                        onClick = { selectedTab = 0 },
-                        text = {
-                            Text(
-                                "Audio",
-                                fontSize = 16.sp,
-                                fontWeight = FontWeight.Bold
-                            )
-                        },
-                        icon = {
-                            Icon(
-                                painterResource(R.drawable.ic_library_music),
-                                contentDescription = "Audio"
-                            )
+                if (selectedTab == 0) {
+                    // Filter playlists by audio only switch
+                    val currentPlaylists = remember(itemsList, isAudioOnly) {
+                        if (isAudioOnly) {
+                            itemsList.filterIsInstance<ModelData.Audio>()
+                        } else {
+                            itemsList.filterIsInstance<ModelData.Video>()
                         }
-                    )
-                    Tab(
-                        selected = selectedTab == 1,
-                        onClick = { selectedTab = 1 },
-                        text = {
-                            Text(
-                                "Video",
-                                fontSize = 16.sp,
-                                fontWeight = FontWeight.Bold
-                            )
-                        },
-                        icon = {
-                            Icon(
-                                painterResource(R.drawable.ic_library_video),
-                                contentDescription = "Video"
-                            )
-                        }
-                    )
-                }
-
-                // Section filter chips
-                Row(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(8.dp),
-                    horizontalArrangement = Arrangement.SpaceEvenly
-                ) {
-                    FilterChip(
-                        selected = !isAperoFiltered,
-                        onClick = { isAperoFiltered = !isAperoFiltered },
-                        label = { Text("Apero") },
-                        leadingIcon = {
-                            Icon(
-                                painterResource(R.drawable.ic_wine),
-                                contentDescription = "Apero"
-                            )
-                        }
-                    )
-                    FilterChip(
-                        selected = !isBistroFiltered,
-                        onClick = { isBistroFiltered = !isBistroFiltered },
-                        label = { Text("Bistro") },
-                        leadingIcon = {
-                            Icon(
-                                painterResource(R.drawable.ic_beer),
-                                contentDescription = "Bistro"
-                            )
-                        }
-                    )
-                    FilterChip(
-                        selected = !isClubFiltered,
-                        onClick = { isClubFiltered = !isClubFiltered },
-                        label = { Text("Club") },
-                        leadingIcon = {
-                            Icon(
-                                painterResource(R.drawable.ic_cocktail),
-                                contentDescription = "Club"
-                            )
-                        }
-                    )
-                }
-
-                // Filtered list of media files
-                val filteredItems = remember(
-                    itemsList,
-                    selectedTab,
-                    isAperoFiltered,
-                    isBistroFiltered,
-                    isClubFiltered
-                ) {
-                    var list = if (selectedTab == 0) {
-                        itemsList.filter { it is ModelData.Audio }
-                    } else {
-                        itemsList.filter { it is ModelData.Video }
                     }
 
-                    if (isAperoFiltered) {
-                        list =
-                            list.filter { it.genre?.lowercase() != ModelRepository.APERO.genre.lowercase() }
+                    val aperoPlaylists = remember(currentPlaylists) {
+                        currentPlaylists.filter {
+                            it.genre.equals(FirebaseCloud.Path.APERO.lowercase(), ignoreCase = true)
+                        }
                     }
-                    if (isBistroFiltered) {
-                        list =
-                            list.filter { it.genre?.lowercase() != ModelRepository.BISTRO.genre.lowercase() }
+                    val bistroPlaylists = remember(currentPlaylists) {
+                        currentPlaylists.filter {
+                            it.genre.equals(FirebaseCloud.Path.BISTRO.lowercase(), ignoreCase = true)
+                        }
                     }
-                    if (isClubFiltered) {
-                        list =
-                            list.filter { it.genre?.lowercase() != ModelRepository.CLUB.genre.lowercase() }
+                    val clubPlaylists = remember(currentPlaylists) {
+                        currentPlaylists.filter {
+                            it.genre.equals(FirebaseCloud.Path.CLUB.lowercase(), ignoreCase = true)
+                        }
                     }
 
-                    list.sortedWith(
-                        compareBy(
-                            { it.genre?.lowercase() },
-                            { it !is ModelData.Section },
-                            { it.name }
-                        )
-                    )
-                }
+                    LazyColumn(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .weight(1f)
+                    ) {
+                        // Header: Audio only switch
+                        item {
+                            Row(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(horizontal = 16.dp, vertical = 8.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.SpaceBetween
+                            ) {
+                                Text(
+                                    text = "Audio only",
+                                    color = Color.White,
+                                    fontSize = 16.sp,
+                                    fontWeight = FontWeight.SemiBold
+                                )
+                                Switch(
+                                    checked = isAudioOnly,
+                                    onCheckedChange = { isAudioOnly = it },
+                                    colors = SwitchDefaults.colors(
+                                        checkedThumbColor = Color.White,
+                                        checkedTrackColor = Color(0xFFBF0D00)
+                                    )
+                                )
+                            }
+                        }
 
-                Log.d("ScreenApp", "Filtered items: ${filteredItems.size}")
+                        // Section 1: Apero
+                        item {
+                            SectionHeaderRow(
+                                title = "Apero",
+                                iconRes = R.drawable.ic_wine,
+                                count = aperoPlaylists.size,
+                                isExpanded = isAperoExpanded,
+                                onClick = { isAperoExpanded = !isAperoExpanded }
+                            )
+                        }
+                        if (isAperoExpanded) {
+                            items(aperoPlaylists) { item ->
+                                CardMedia(
+                                    media = item,
+                                    isPlaying = currentMedia == item,
+                                    onPlayClick = {
+                                        if (currentMedia == item) {
+                                            onStopPlayback()
+                                        } else {
+                                            onPlayMedia(item)
+                                        }
+                                    },
+                                    onInfoClick = {
+                                        showTrackDetailsSheet = item
+                                    }
+                                )
+                            }
+                        }
 
-                LazyColumn(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .weight(1f)
-                ) {
-                    items(filteredItems) { item ->
-                        if (item is ModelData.Media) {
+                        // Section 2: Bistro
+                        item {
+                            SectionHeaderRow(
+                                title = "Bistro",
+                                iconRes = R.drawable.ic_beer,
+                                count = bistroPlaylists.size,
+                                isExpanded = isBistroExpanded,
+                                onClick = { isBistroExpanded = !isBistroExpanded }
+                            )
+                        }
+                        if (isBistroExpanded) {
+                            items(bistroPlaylists) { item ->
+                                CardMedia(
+                                    media = item,
+                                    isPlaying = currentMedia == item,
+                                    onPlayClick = {
+                                        if (currentMedia == item) {
+                                            onStopPlayback()
+                                        } else {
+                                            onPlayMedia(item)
+                                        }
+                                    },
+                                    onInfoClick = {
+                                        showTrackDetailsSheet = item
+                                    }
+                                )
+                            }
+                        }
+
+                        // Section 3: Club
+                        item {
+                            SectionHeaderRow(
+                                title = "Club",
+                                iconRes = R.drawable.ic_cocktail,
+                                count = clubPlaylists.size,
+                                isExpanded = isClubExpanded,
+                                onClick = { isClubExpanded = !isClubExpanded }
+                            )
+                        }
+                        if (isClubExpanded) {
+                            items(clubPlaylists) { item ->
+                                CardMedia(
+                                    media = item,
+                                    isPlaying = currentMedia == item,
+                                    onPlayClick = {
+                                        if (currentMedia == item) {
+                                            onStopPlayback()
+                                        } else {
+                                            onPlayMedia(item)
+                                        }
+                                    },
+                                    onInfoClick = {
+                                        showTrackDetailsSheet = item
+                                    }
+                                )
+                            }
+                        }
+                    }
+                } else {
+                    // Tracks Tab: miksing-export.json videos
+                    LazyColumn(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .weight(1f)
+                    ) {
+                        items(songsList) { song ->
                             CardMedia(
-                                media = item,
-                                isPlaying = currentMedia == item,
+                                media = song,
+                                isPlaying = currentMedia == song,
                                 onPlayClick = {
-                                    if (currentMedia == item) {
+                                    if (currentMedia == song) {
                                         onStopPlayback()
                                     } else {
-                                        onPlayMedia(item)
+                                        onPlayMedia(song)
                                     }
                                 },
                                 onInfoClick = {
-                                    showTrackDetailsSheet = item
+                                    showTrackDetailsSheet = song
                                 }
                             )
                         }
@@ -421,5 +538,55 @@ fun ScreenApp(
                 }
             }
         }
+    }
+}
+
+@Composable
+private fun SectionHeaderRow(
+    title: String,
+    iconRes: Int,
+    count: Int,
+    isExpanded: Boolean,
+    onClick: () -> Unit
+) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 12.dp, vertical = 4.dp)
+            .clip(RoundedCornerShape(8.dp))
+            .background(Color(0xFF231A20))
+            .clickable(onClick = onClick)
+            .padding(horizontal = 16.dp, vertical = 12.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.SpaceBetween
+    ) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Icon(
+                painter = painterResource(iconRes),
+                contentDescription = title,
+                tint = Color(0xFFBF0D00),
+                modifier = Modifier.size(24.dp)
+            )
+            Spacer(modifier = Modifier.width(12.dp))
+            Text(
+                text = title,
+                color = Color.White,
+                fontSize = 18.sp,
+                fontWeight = FontWeight.Bold
+            )
+            Spacer(modifier = Modifier.width(8.dp))
+            Text(
+                text = "($count)",
+                color = Color.Gray,
+                fontSize = 14.sp
+            )
+        }
+        Icon(
+            imageVector = if (isExpanded) Icons.Default.ExpandLess else Icons.Default.ExpandMore,
+            contentDescription = if (isExpanded) "Collapse" else "Expand",
+            tint = Color.LightGray
+        )
     }
 }
