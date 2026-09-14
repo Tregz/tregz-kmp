@@ -13,6 +13,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Text
@@ -34,6 +35,7 @@ import com.tregz.tremenz.io.model.ModelData
 fun CardMedia(
     media: ModelData.Media,
     isPlaying: Boolean,
+    isPreparing: Boolean = false,
     onPlayClick: () -> Unit,
     onInfoClick: () -> Unit
 ) {
@@ -93,14 +95,22 @@ fun CardMedia(
 
             // Play Button
             IconButton(onClick = onPlayClick) {
-                Icon(
-                    painter = painterResource(
-                        if (isPlaying) R.drawable.ic_pause else R.drawable.ic_play
-                    ),
-                    contentDescription = "Play",
-                    tint = Color(0xFFBF0D00),
-                    modifier = Modifier.size(32.dp)
-                )
+                if (isPreparing) {
+                    CircularProgressIndicator(
+                        color = Color(0xFFBF0D00),
+                        modifier = Modifier.size(24.dp),
+                        strokeWidth = 2.5.dp
+                    )
+                } else {
+                    Icon(
+                        painter = painterResource(
+                            if (isPlaying) R.drawable.ic_pause else R.drawable.ic_play
+                        ),
+                        contentDescription = if (isPlaying) "Pause" else "Play",
+                        tint = Color(0xFFBF0D00),
+                        modifier = Modifier.size(32.dp)
+                    )
+                }
             }
         }
     }

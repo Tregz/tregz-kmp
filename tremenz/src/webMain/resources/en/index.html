@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="HandheldFriendly" content="True">
+    <!--<meta name="MobileOptimized" content="320">-->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tremenz</title>
+    <meta name="description" content="Tremendous continuous music !">
+    <meta name="keywords" content="live set, free stream, music videos, vj tremenz" />
+    <meta name="author" content="Jerome Robbins" />
+    <meta name="google-site-verification" content="r-cEmbTfhA96_o4IjDz3gfeZM1BviKhfIcg9RybP32A" />
+    <meta property="fb:admins" content="740432666" />
+    <meta property="og:title" content="Tremendous continuous music !" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.tremenz.com/" />
+    <meta property="og:description"
+          content="All-times hits in continuous mix, with typical musical styles, exclusive song edits and epic remixes." />
+    <meta property="og:image" content="https://www.tremenz.com/assets/me_red_mix.jpg" />
+    <meta property="og:image:secure_url" content="https://www.tremenz.com/assets/me_red_mix.jpg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="720" />
+    <script defer src="/__/firebase/9.6.0/firebase-app-compat.js"></script>
+    <script defer src="/__/firebase/9.6.0/firebase-auth-compat.js"></script>
+    <script defer src="/__/firebase/9.6.0/firebase-firestore-compat.js"></script>
+    <script defer src="/__/firebase/9.6.0/firebase-storage-compat.js"></script>
+    <script defer src="/__/firebase/9.6.0/firebase-analytics-compat.js"></script>
+    <script defer src="/__/firebase/9.6.0/firebase-performance-compat.js"></script>
+    <script defer src="/__/firebase/init.js?useEmulator=true"></script>
+    <script type="module" defer src="../index.js?v=0.18"></script>
+    <link rel="stylesheet" href="../index.css?v=0.01">
+</head>
+<body>
+<input class="tab" id="page1" type="radio" name="pages">
+<input class="tab" id="page2" type="radio" name="pages" checked>
+<input type="checkbox" id="lang">
+<nav>
+    <ul class="sideline">
+        <li class="left">
+            <label for="page1" class="home page">
+                <img src="../../assets/ic_brand.svg" id="logo" alt="Logo">
+                <span>Tremenz</span>
+            </label>
+        </li>
+        <li class="menu">
+            <label for="page2" class="medium page"><span>TV</span></label>
+        </li>
+        <!--<a href="music.html" class="medium"><li class="menu">Radio</li></a>-->
+        <li class="side">
+            <a href="../fr/index.html" class="lang"><span>Français</span></a>
+            <label for="lang"><img src="../../assets/ic_language.svg" class="icon" alt="Language"></label>
+        </li>
+    </ul>
+</nav>
+<section id="root1" class="root">
+    <input class="tab" id="page1tab1" type="radio" name="page1tabs" checked>
+    <input class="tab" id="page1tab2" type="radio" name="page1tabs">
+    <input class="tab" id="page1tab3" type="radio" name="page1tabs">
+    <header class="sideline">
+        <div id="page1player">
+            <input type="checkbox" id="page1agree">
+            <div class="overlay">
+                <div class="popup">
+                    <h2 class="popup"><label for="page1agree" class="popup">Tremendous promo</label></h2>
+                    <p class="popup"><label for="page1agree" class="popup">Live at the restaurant, the pub, the nightclub, or at any kind of special event, each of my promotional recordings is a 1h continuous mix of all-times hits from typical musical styles, with exclusive song edits and epic remixes.
+                    </label></p>
+                    <label for="page1agree" class="popup">
+                        <img src="../../assets/ic_close.svg" width="72px" alt="Close icon">
+                    </label>
+                </div>
+            </div>
+            <div id="slider">
+                <figure>
+                    <img src="../../assets/me_red_cue.jpg" alt="Photo of Jerome Tremenz">
+                    <img src="../../assets/me_red_mix.jpg" alt="Photo of Jerome Tremenz">
+                    <img src="../../assets/me_orange.jpg" alt="Photo of Jerome Tremenz">
+                </figure>
+            </div>
+            <div class="footer credit">
+                <h2>Photos : <a href="https://www.foliomontreal.com/artists/alexandre-deslauriers">Alexandre Deslauriers Photographe</a>
+                </h2>
+            </div>
+        </div>
+        <ul id="page1tabs">
+            <li class="left page1content1"><label for="page1tab1" class="page1content1">News</label></li>
+            <li class="menu page1content2"><label for="page1tab2" class="page1content2">Photos</label></li>
+            <li class="menu page1content3"><label for="page1tab3" class="page1content3">Contact</label></li>
+            <li class="right">
+                <label for="page1about">
+                    <span>About</span>
+                    <img src="../../assets/ic_details.svg" class="icon" alt="Details icon"/>
+                </label>
+            </li>
+        </ul>
+        <input type="checkbox" class="expand" id="page1about" checked/>
+        <p class="expand">Turntablist at first then cd-players djing, I have since 2013 evolved to digital vjing, relying on cutting-edge technology such as Serato Video combined to Pioneer controller. Mixing in video intensify my dj set; by adding visuals and displaying transitions.</p>
+    </header>
+    <section id="page1content1" class="sideline tab">
+        <article><img class="small" src="../../assets/ic_app_logo.png" alt="Tremenz App Logo">
+            <aside class="hashtags"><span>#android #chromecast #2021</span></aside>
+            <h3>New Android app</h3>
+            <p>Video mixtapes are now available on
+                <a href="https://play.google.com/store/apps/details?id=com.tregz.tremenz" target="_blank">Android</a>.
+                With the app you may stream to your tv with Chromecast. If you liked the
+                <a href="https://www.facebook.com/djtremenz/" target="_blank">facebook fanpage</a>, you should get
+                notifications for updates.</p>
+            <p>Please let me know if you notice any bug or error. Your support is tremendously appreciated.</p>
+            <aside class="links"><a href="https://www.facebook.com/djtremenz/" target="_blank">
+                <img src="../../assets/ic_facebook.svg" class="icon" alt="Tremenz Facebook Page"></a>
+            </aside>
+        </article>
+        <article><img class="small" src="../../assets/sm_thunder.png" alt="Tremenz Logo - Black and white">
+            <aside class="hashtags"><span>#css #html5 #php #script #2017</span></aside>
+            <h3>New website design</h3>
+            <p>I'm looking forward to read your feedback for this faster and more user-friendly navigation. There is still so much more to be added. If you liked the
+                <a href="https://www.facebook.com/djtremenz/" target="_blank">facebook fanpage</a>, you should get notifications for updates.</p>
+            <p>Please let me know if you notice any bug or error. Your support is tremendously appreciated.</p>
+            <aside class="links"><a href="https://www.facebook.com/djtremenz/" target="_blank">
+                <img src="../../assets/ic_facebook.svg" class="icon" alt="Tremenz Facebook Page"></a>
+            </aside>
+        </article>
+        <article>
+            <a href="https://www.vocalteknix.com/" target="_blank">
+                <img class="small" src="../../assets/sm_vocalteknix.png" alt="Vocalteknix Logo"></a>
+            <aside class="hashtags"><span>#2016</span></aside>
+            <h3>As seen on Trace TV</h3>
+            <p>Thanks to Vocalteknix for selecting some of my video edits for his weekly video mix broadcasted on Trace Urban.</p>
+            <aside class="links"><a href="https://www.mixcloud.com/vocalteknix/" target="_blank">
+                <img src="../../assets/ic_mixcloud.svg" class="icon" alt="Mixcloud Page"></a></aside>
+            <input type="checkbox" class="expand" id="trace">
+            <label for="trace" class="expand"><img src="../../assets/ic_nav_down.svg" alt="Expand icon"></label>
+            <video width="100%" autoplay muted loop controls poster="../../assets/ps_vocalteknix.jpg"><!--poster-->
+                <source src="../../assets/video/2016_trace_urban.mp4" type="video/mp4">
+                <source src="../../assets/video/2016_trace_urban.webm" type="video/webm">
+                Your browser does not support HTML5 video.</video>
+        </article>
+    </section>
+    <section id="page1content2" class="sideline tab">
+        <article>
+            <a href="https://www.lecarlito.com/" target="_blank">
+                <img class="small" src="../../assets/sm_debauche.png" alt="La Maison de Débauche - Logo">
+            </a>
+            <aside class="hashtags"><span>#2016</span></aside>
+            <a href="https://www.lecarlito.com/" target="_blank"><h3>La Maison de Débauche</h3></a>
+            <h4>Debauchery!</h4>
+            <h2><span>Events : </span>Fridays, Saturdays</h2>
+            <h2><span>Reside : </span>Trois-Rivières (Canada)</h2>
+            <input type="radio" name="tab1box1" id="tab1box1img1" checked>
+            <input type="radio" name="tab1box1" id="tab1box1img2">
+            <input type="radio" name="tab1box1" id="tab1box1img3">
+            <input type="radio" name="tab1box1" id="tab1box1img4">
+            <input type="radio" name="tab1box1" id="tab1box1img5">
+            <input type="radio" name="tab1box1" id="tab1box1img6">
+            <ul class="slides">
+                <li>
+                    <label id="tab1box1lbl1" for="tab1box1img2" onmousedown="click()">
+                        <img src="../../assets/photo/md_2016_01.jpg" alt="La Maison de Débauche - Photo">
+                        <img src="../../assets/ic_nav_next.svg" class="icon" alt="Next photo">
+                    </label>
+                </li>
+                <li>
+                    <label id="tab1box1lbl2" for="tab1box1img3" onmousedown="click()">
+                        <img src="../../assets/photo/md_2016_02.jpg" alt="La Maison de Débauche - Photo">
+                        <img src="../../assets/ic_nav_next.svg" class="icon" alt="Next photo">
+                    </label>
+                </li>
+                <li>
+                    <label id="tab1box1lbl3" for="tab1box1img4" onmousedown="click()">
+                        <img src="../../assets/photo/md_2016_03.jpg" alt="La Maison de Débauche - Photo">
+                        <img src="../../assets/ic_nav_next.svg" class="icon" alt="Next photo">
+                    </label>
+                </li>
+                <li>
+                    <label id="tab1box1lbl4" for="tab1box1img5" onmousedown="click()">
+                        <img src="../../assets/photo/md_2016_04.jpg" alt="La Maison de Débauche - Photo">
+                        <img src="../../assets/ic_nav_next.svg" class="icon" alt="Next photo">
+                    </label>
+                </li>
+                <li>
+                    <label id="tab1box1lbl5" for="tab1box1img6" onmousedown="click()">
+                        <img src="../../assets/photo/md_2016_05.jpg" alt="La Maison de Débauche - Photo">
+                        <img src="../../assets/ic_nav_next.svg" class="icon" alt="Next photo">
+                    </label>
+                </li>
+                <li>
+                    <label id="tab1box1lbl6" for="tab1box1img1" onmousedown="click()">
+                        <img src="../../assets/photo/md_2016_06.jpg" alt="La Maison de Débauche - Photo">
+                        <img src="../../assets/ic_nav_next.svg" class="icon" alt="Next photo">
+                    </label>
+                </li>
+                <li class="gray"></li>
+                <li class="help"><p>Tap/Click to switch photo</p></li>
+                <li class="dots">
+                    <label for="tab1box1img1" class="dot1"></label>
+                    <label for="tab1box1img2" class="dot2"></label>
+                    <label for="tab1box1img3" class="dot3"></label>
+                    <label for="tab1box1img4" class="dot4"></label>
+                    <label for="tab1box1img5" class="dot5"></label>
+                    <label for="tab1box1img6" class="dot6"></label></li>
+            </ul>
+        </article>
+        <article>
+            <a href="https://www.facebook.com/barlagrange" target="_blank">
+                <img class="small" src="../../assets/sm_grange.png" alt="La Grange Taverne Festive - Logo"></a>
+            <aside class="hashtags"><span>#2015</span></aside>
+            <a href="https://www.facebook.com/barlagrange" target="_blank">
+                <h3>La Grange Taverne Festive</h3></a>
+            <h4>VJset plus live singer</h4>
+            <h2><span>Events : </span>Fridays, Saturdays</h2>
+            <h2><span>Reside : </span>Trois-Rivières (Canada)</h2>
+            <input type="radio" name="tab1box2" id="tab1box2img1" checked />
+            <input type="radio" name="tab1box2" id="tab1box2img2" />
+            <input type="radio" name="tab1box2" id="tab1box2img3" />
+            <input type="radio" name="tab1box2" id="tab1box2img4" />
+            <input type="radio" name="tab1box2" id="tab1box2img5" />
+            <input type="radio" name="tab1box2" id="tab1box2img6" />
+            <ul class="slides">
+                <li>
+                    <label id="tab1box2lbl1" for="tab1box2img2" onmousedown="click()">
+                        <img src="../../assets/ic_nav_next.svg" class="icon" alt="Next photo">
+                        <img src="../../assets/photo/gr_2015_01.jpg" alt="La Grange Taverne Festive - Photo">
+                    </label>
+                </li>
+                <li>
+                    <label id="tab1box2lbl2" for="tab1box2img3" onmousedown="click()">
+                        <img src="../../assets/photo/gr_2015_02.jpg" alt="La Grange Taverne Festive - Photo">
+                        <img src="../../assets/ic_nav_next.svg" class="icon" alt="Next photo">
+                    </label>
+                </li>
+                <li>
+                    <label id="tab1box2lbl3" for="tab1box2img4" onmousedown="click()">
+                        <img src="../../assets/photo/gr_2015_03.jpg" alt="La Grange Taverne Festive - Photo">
+                        <img src="../../assets/ic_nav_next.svg" class="icon" alt="Next photo">
+                    </label>
+                </li>
+                <li>
+                    <label id="tab1box2lbl4" for="tab1box2img5" onmousedown="click()">
+                        <img src="../../assets/photo/gr_2015_04.jpg" alt="La Grange Taverne Festive - Photo">
+                        <img src="../../assets/ic_nav_next.svg" class="icon" alt="Next photo">
+                    </label>
+                </li>
+                <li>
+                    <label id="tab1box2lbl5" for="tab1box2img6" onmousedown="click()">
+                        <img src="../../assets/photo/gr_2015_05.jpg" alt="La Grange Taverne Festive - Photo">
+                        <img src="../../assets/ic_nav_next.svg" class="icon" alt="Next photo">
+                    </label>
+                </li>
+                <li>
+                    <label id="tab1box2lbl6" for="tab1box2img1" onmousedown="click()">
+                        <img src="../../assets/photo/gr_2015_06.jpg" alt="La Grange Taverne Festive - Photo">
+                        <img src="../../assets/ic_nav_next.svg" class="icon" alt="Next photo">
+                    </label>
+                </li>
+                <li class="gray"></li>
+                <li class="help"><p>Tap/Click to switch photo</p></li>
+                <li class="dots">
+                    <label for="tab1box2img1" class="dot1"></label>
+                    <label for="tab1box2img2" class="dot2"></label>
+                    <label for="tab1box2img3" class="dot3"></label>
+                    <label for="tab1box2img4" class="dot4"></label>
+                    <label for="tab1box2img5" class="dot5"></label>
+                    <label for="tab1box2img6" class="dot6"></label></li>
+            </ul>
+        </article>
+    </section>
+    <section id="page1content3" class="sideline tab">
+        <article>
+            <form name="contactform" method="post" action="booking.php" id="contact_form">
+                <h2>For additional infos or booking</h2><table>
+                <tr><td><label><input type="text" name="name" maxlength="50" placeholder="Name *"></label></td></tr>
+                <tr><td><label><input type="text" name="mail" maxlength="80" placeholder="Email *"></label></td></tr>
+                <tr><td><label><input type="text" name="cell" maxlength="30" placeholder="Phone"></label></td></tr>
+                <tr><td><label><input type="text" name="area" maxlength="30" placeholder="Where"></label></td></tr>
+                <tr><td><label><input type="text" name="date" maxlength="30" placeholder="When"></label></td></tr>
+                <tr>
+                    <td>
+                        <label>
+                            <textarea name="body" maxlength="1000" rows="6" placeholder="Details..."></textarea>
+                        </label>
+                    </td>
+                </tr>
+                <tr><td><input type="submit" value="Send"></td></tr>
+            </table></form>
+        </article>
+    </section>
+</section>
+<section id="root2" class="root">
+    <input class="tab" id="page2tab1" type="radio" name="page2tabs" checked>
+    <input class="tab" id="page2tab2" type="radio" name="page2tabs">
+    <input class="tab" id="page2tab3" type="radio" name="page2tabs">
+    <header class="sideline">
+        <div id="page2player">
+            <div class="centered"><div id="loader" style="visibility: hidden"></div></div>
+            <input type="checkbox" id="page2agree">
+            <div class="overlay">
+                <div class="popup">
+                    <h2 class="popup"><label for="page2agree" class="popup">Terms and Conditions</label></h2>
+                    <p class="popup"><label for="page2agree" class="popup">You must first acknowledge and agree that these recordings are for promotional use only. They are not licenced for use in public locations. They are never intended for sale and may not be resold or passed off.</label></p>
+                    <label for="page2agree" class="popup">
+                        <img src="../../assets/ic_close.svg" width="72px" alt="Close icon">
+                    </label>
+                </div>
+            </div>
+            <video controls poster="../../assets/ps_ambiance.jpg" preload="auto" playsinline>
+                <source src="https://www.dropbox.com/s/jchmyqiit9k36lm/2017_ambiance.mp4?&raw=1" type="video/mp4">
+                Your browser does not support HTML5 video.
+            </video>
+            <div id="bt_play" class="centered" style="background-color: white; border-radius: 75px; width:150px; height:150px;">
+                <img src="../../assets/ic_play.svg" style="width:150px; height:150px;" onclick="start()" alt="Play icon"/>
+            </div>
+        </div>
+        <ul id="tabs">
+            <li class="left"><label for="page2tab1" class="page2content1">Apero</label></li>
+            <li class="menu"><label for="page2tab2" class="page2content2">Bistro</label></li>
+            <li class="menu"><label for="page2tab3" class="page2content3">Club</label></li>
+            <li class="right">
+                <label for="page2about">
+                    <span>About</span>
+                    <img src="../../assets/ic_details.svg" class="icon" alt="Details icon"/>
+                </label>
+            </li>
+        </ul>
+        <input type="checkbox" class="expand" id="page2about" checked/>
+        <p class="expand">For consistent quality, live recordings are encoded in variable bitrate over time. Video goes up to 720p (23,976 fps; 8-bit VP9; 48000 Hz Opus) while data storage is low.<!-- TODO If you're concern about your data usage, note that <a href="music.html">audio versions</a> are 5 times lighter.--></p>
+    </header>
+    <section id="page2content1" class="sideline tab"></section>
+    <section id="page2content2" class="sideline tab"></section>
+    <section id="page2content3" class="sideline tab"></section>
+</section>
+<footer>
+    <h2>Stay tune and freely stream in HD video from the TV tab <!--<a href="video.html">video</a> TODO,
+        in HQ <a href="music.html">audio</a> --> or from your favorite streaming network.</h2>
+    <a class="network" href="https://www.youtube.com/channel/UC0_OP2OcfYLxZrYFNt60yKA"
+       target="_blank"><img src="../../assets/sm_youtube.png" alt="Tremenz Youtube channel 1"><p>Channel 1</p></a>
+    <a class="network" href="https://www.youtube.com/user/jerometremenz"
+       target="_blank"><img src="../../assets/sm_youtube.png" alt="Tremenz Youtube channel 2"><p>Channel 2</p></a>
+    <a class="network" href="https://www.mixcloud.com/tremenz/"
+       target="_blank"><img src="../../assets/sm_mixcloud.png" alt="Tremenz Mixcloud channel"><p>Mixtapes</p></a>
+    <a class="network" href="https://soundcloud.com/tremenz/"
+       target="_blank"><img src="../../assets/sm_soundcloud.png" alt="Tremenz Soundcloud channel"><p>Shares</p></a>
+</footer>
+</body>
+</html>

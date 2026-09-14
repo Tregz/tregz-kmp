@@ -3,4 +3,11 @@
     <attr name="colorPrimary" format="color" />
     <attr name="colorPrimaryInverse" format="color" />
     <attr name="colorOnPrimary" format="color" />
+
+    <declare-styleable name="AnimLoading">
+        <attr name="android:text" format="string"/>
+        <attr name="android:textSize" format="dimension"/>
+        <attr name="android:textColor" format="color"/>
+        <attr name="light_color" format="color"/>
+    </declare-styleable>
 </resources>

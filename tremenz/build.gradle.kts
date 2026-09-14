@@ -15,7 +15,7 @@ kotlin {
             minSdk = 26
             targetSdk = 37
             versionCode = 1
-            versionName = "1.0"
+            versionName = "1.1.1"
 
             testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         }
@@ -38,6 +38,7 @@ kotlin {
     dependencies {
         implementation(platform(libs.androidx.compose.bom))
         implementation(libs.androidx.activity.compose)
+        implementation(libs.androidx.appcompat)
         implementation(libs.androidx.compose.material3)
         implementation(libs.androidx.compose.material3.adaptive.navigation.suite)
         implementation(libs.androidx.compose.material.icons.extended)
@@ -64,6 +65,7 @@ kotlin {
         implementation(libs.androidx.compose.material.icons.core)
 
         testImplementation(libs.junit)
+        testImplementation("org.json:json:20240303")
         androidTestImplementation(platform(libs.androidx.compose.bom))
         androidTestImplementation(libs.androidx.compose.ui.test.junit4)
         androidTestImplementation(libs.androidx.espresso.core)

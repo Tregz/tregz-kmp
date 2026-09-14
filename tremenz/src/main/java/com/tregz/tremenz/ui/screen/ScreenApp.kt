@@ -82,6 +82,15 @@ fun ScreenApp(
     isPreparingVideo: Boolean,
     isVideoPlaying: Boolean,
     onVideoPlayToggle: (Boolean) -> Unit,
+    isPreparingSong: Boolean = false,
+    isSongPlaying: Boolean = false,
+    onSongPlayToggle: (Boolean) -> Unit = {},
+    onSongStateChange: (Int) -> Unit = {},
+    onSongError: (Int) -> Unit = {},
+    onSongEnding: () -> Unit = {},
+    onSongAdDetected: () -> Unit = {},
+    isContinuousMix: Boolean = true,
+    onContinuousMixToggle: (Boolean) -> Unit = {},
     fsNotification: NotifyService?,
     prefs: SharedPreferences,
     context: Context,
@@ -250,6 +259,13 @@ fun ScreenApp(
                 isPreparingVideo = isPreparingVideo,
                 isVideoPlaying = isVideoPlaying,
                 onVideoPlayToggle = onVideoPlayToggle,
+                isPreparingSong = isPreparingSong,
+                isSongPlaying = isSongPlaying,
+                onSongPlayToggle = onSongPlayToggle,
+                onSongStateChange = onSongStateChange,
+                onSongError = onSongError,
+                onSongEnding = onSongEnding,
+                onSongAdDetected = onSongAdDetected,
                 fsNotification = fsNotification,
                 modifier = Modifier.fillMaxSize()
             )
@@ -361,6 +377,13 @@ fun ScreenApp(
                     isPreparingVideo = isPreparingVideo,
                     isVideoPlaying = isVideoPlaying,
                     onVideoPlayToggle = onVideoPlayToggle,
+                    isPreparingSong = isPreparingSong,
+                    isSongPlaying = isSongPlaying,
+                    onSongPlayToggle = onSongPlayToggle,
+                    onSongStateChange = onSongStateChange,
+                    onSongError = onSongError,
+                    onSongEnding = onSongEnding,
+                    onSongAdDetected = onSongAdDetected,
                     fsNotification = fsNotification,
                     modifier = Modifier
                         .fillMaxWidth()
@@ -438,13 +461,10 @@ fun ScreenApp(
                             items(aperoPlaylists) { item ->
                                 CardMedia(
                                     media = item,
-                                    isPlaying = currentMedia == item,
+                                    isPlaying = currentMedia == item && (if (item is ModelData.Video) isVideoPlaying else true),
+                                    isPreparing = currentMedia == item && item is ModelData.Video && isPreparingVideo,
                                     onPlayClick = {
-                                        if (currentMedia == item) {
-                                            onStopPlayback()
-                                        } else {
-                                            onPlayMedia(item)
-                                        }
+                                        onPlayMedia(item)
                                     },
                                     onInfoClick = {
                                         showTrackDetailsSheet = item
@@ -467,13 +487,10 @@ fun ScreenApp(
                             items(bistroPlaylists) { item ->
                                 CardMedia(
                                     media = item,
-                                    isPlaying = currentMedia == item,
+                                    isPlaying = currentMedia == item && (if (item is ModelData.Video) isVideoPlaying else true),
+                                    isPreparing = currentMedia == item && item is ModelData.Video && isPreparingVideo,
                                     onPlayClick = {
-                                        if (currentMedia == item) {
-                                            onStopPlayback()
-                                        } else {
-                                            onPlayMedia(item)
-                                        }
+                                        onPlayMedia(item)
                                     },
                                     onInfoClick = {
                                         showTrackDetailsSheet = item
@@ -496,13 +513,10 @@ fun ScreenApp(
                             items(clubPlaylists) { item ->
                                 CardMedia(
                                     media = item,
-                                    isPlaying = currentMedia == item,
+                                    isPlaying = currentMedia == item && (if (item is ModelData.Video) isVideoPlaying else true),
+                                    isPreparing = currentMedia == item && item is ModelData.Video && isPreparingVideo,
                                     onPlayClick = {
-                                        if (currentMedia == item) {
-                                            onStopPlayback()
-                                        } else {
-                                            onPlayMedia(item)
-                                        }
+                                        onPlayMedia(item)
                                     },
                                     onInfoClick = {
                                         showTrackDetailsSheet = item
@@ -518,16 +532,40 @@ fun ScreenApp(
                             .fillMaxWidth()
                             .weight(1f)
                     ) {
+                        // Header: Continuous mix switch
+                        item {
+                            Row(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(horizontal = 16.dp, vertical = 8.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.SpaceBetween
+                            ) {
+                                Text(
+                                    text = "Continuous mix",
+                                    color = Color.White,
+                                    fontSize = 16.sp,
+                                    fontWeight = FontWeight.SemiBold
+                                )
+                                Switch(
+                                    checked = isContinuousMix,
+                                    onCheckedChange = onContinuousMixToggle,
+                                    colors = SwitchDefaults.colors(
+                                        checkedThumbColor = Color.White,
+                                        checkedTrackColor = Color(0xFFBF0D00)
+                                    )
+                                )
+                            }
+                        }
+
                         items(songsList) { song ->
+                            val isCurrentSong = currentMedia == song
                             CardMedia(
                                 media = song,
-                                isPlaying = currentMedia == song,
+                                isPlaying = isCurrentSong && isSongPlaying,
+                                isPreparing = isCurrentSong && isPreparingSong,
                                 onPlayClick = {
-                                    if (currentMedia == song) {
-                                        onStopPlayback()
-                                    } else {
-                                        onPlayMedia(song)
-                                    }
+                                    onPlayMedia(song)
                                 },
                                 onInfoClick = {
                                     showTrackDetailsSheet = song

@@ -14,9 +14,10 @@ import android.net.Uri
 import android.os.Build
 import android.os.Bundle
 import android.os.IBinder
-import androidx.activity.ComponentActivity
+import android.util.Log
 import androidx.activity.OnBackPressedCallback
 import androidx.activity.compose.setContent
+import androidx.appcompat.app.AppCompatActivity
 import androidx.compose.runtime.mutableStateOf
 import com.google.android.gms.cast.MediaInfo
 import com.google.android.gms.cast.MediaLoadRequestData
@@ -46,7 +47,7 @@ import com.tregz.tremenz.io.receiver.ReceiverMain
 import com.tregz.tremenz.ui.screen.ScreenApp
 import com.tregz.tremenz.ui.theme.TregzTheme
 
-class MainActivity : ComponentActivity(), CastView {
+class MainActivity : AppCompatActivity(), CastView {
 
     private lateinit var avCastContext: CastContext
     private var avCastStateListener: CastStateListener? = null
@@ -60,6 +61,93 @@ class MainActivity : ComponentActivity(), CastView {
     private val currentMediaState = mutableStateOf<ModelData.Media?>(null)
     private val isVideoPlayingState = mutableStateOf(false)
     private val isPreparingVideoState = mutableStateOf(false)
+    private val isSongPlayingState = mutableStateOf(false)
+    private val isPreparingSongState = mutableStateOf(false)
+    private val isContinuousMixState = mutableStateOf(true)
+    private var lastAutoAdvancedSongId: String? = null
+
+    private fun playNextSong(reason: String) {
+        val currentSong = media as? ModelData.Song ?: return
+        if (lastAutoAdvancedSongId == currentSong.id) {
+            Log.d("TremenzPlayer", "playNextSong: already advanced for song ${currentSong.id} (reason: $reason), ignoring")
+            return
+        }
+        lastAutoAdvancedSongId = currentSong.id
+        val songs = ModelRepository.SONGS
+        if (songs.isEmpty()) return
+        val currentIndex = songs.indexOfFirst { it.id == currentSong.id }
+        val nextIndex = if (currentIndex in 0 until songs.size - 1) currentIndex + 1 else 0
+        val nextSong = songs[nextIndex]
+        Log.d("TremenzPlayer", "playNextSong: advancing to next song (${nextIndex + 1}/${songs.size}): ${nextSong.id} - ${nextSong.name} (reason: $reason)")
+        playMedia(nextSong)
+    }
+
+    private fun onSongEnding() {
+        Log.d("TremenzPlayer", "MainActivity onSongEnding received, continuousMix=${isContinuousMixState.value}")
+        runOnUiThread {
+            if (isContinuousMixState.value) {
+                playNextSong("ending")
+            }
+        }
+    }
+
+    private fun onSongAdDetected() {
+        Log.d("TremenzPlayer", "MainActivity onSongAdDetected received, continuousMix=${isContinuousMixState.value}")
+        runOnUiThread {
+            if (isContinuousMixState.value) {
+                playNextSong("ad_detected")
+            }
+        }
+    }
+
+    private fun onSongStateChange(state: Int) {
+        Log.d("TremenzPlayer", "MainActivity onSongStateChange received: state=$state")
+        runOnUiThread {
+            when (state) {
+                1 -> { // PLAYING
+                    Log.d("TremenzPlayer", "MainActivity: state=1 (PLAYING) -> clearing preparing overlay, isPlaying=true")
+                    isPreparingSongState.value = false
+                    isSongPlayingState.value = true
+                    fsNotification?.onPlayChanged(true)
+                }
+                2 -> { // PAUSED
+                    Log.d("TremenzPlayer", "MainActivity: state=2 (PAUSED), isPreparing=${isPreparingSongState.value}")
+                    if (!isPreparingSongState.value) {
+                        isSongPlayingState.value = false
+                        fsNotification?.onPlayChanged(false)
+                    }
+                }
+                3 -> { // BUFFERING
+                    Log.d("TremenzPlayer", "MainActivity: state=3 (BUFFERING) -> isPreparing=true")
+                    isPreparingSongState.value = true
+                }
+                0 -> { // ENDED
+                    Log.d("TremenzPlayer", "MainActivity: state=0 (ENDED) -> clearing preparing overlay, isPlaying=false")
+                    isSongPlayingState.value = false
+                    isPreparingSongState.value = false
+                    fsNotification?.onPlayChanged(false)
+                    if (isContinuousMixState.value) {
+                        playNextSong("ended")
+                    }
+                }
+                else -> {
+                    Log.d("TremenzPlayer", "MainActivity: unhandled YouTube state: $state")
+                }
+            }
+        }
+    }
+
+    private fun onSongError(error: Int) {
+        Log.e("TremenzPlayer", "MainActivity onSongError: YouTube player error: $error")
+        runOnUiThread {
+            isPreparingSongState.value = false
+            isSongPlayingState.value = false
+            fsNotification?.onPlayChanged(false)
+            if (isContinuousMixState.value) {
+                playNextSong("error_$error")
+            }
+        }
+    }
 
     private val prefs: SharedPreferences
         get() = getSharedPreferences("com.tregz.tremenz_prefs", MODE_PRIVATE)
@@ -96,6 +184,7 @@ class MainActivity : ComponentActivity(), CastView {
                 FirebaseCloud().sync(this)
             }
         }
+        isContinuousMixState.value = prefs.getBoolean("continuous_mix", true)
         ModelRepository.loadSongs(this)
 
         setContent {
@@ -106,6 +195,18 @@ class MainActivity : ComponentActivity(), CastView {
                     isPreparingVideo = isPreparingVideoState.value,
                     isVideoPlaying = isVideoPlayingState.value,
                     onVideoPlayToggle = { isPlaying -> isVideoPlayingState.value = isPlaying },
+                    isPreparingSong = isPreparingSongState.value,
+                    isSongPlaying = isSongPlayingState.value,
+                    onSongPlayToggle = { isPlaying -> isSongPlayingState.value = isPlaying },
+                    onSongStateChange = { state -> onSongStateChange(state) },
+                    onSongError = { error -> onSongError(error) },
+                    onSongEnding = { onSongEnding() },
+                    onSongAdDetected = { onSongAdDetected() },
+                    isContinuousMix = isContinuousMixState.value,
+                    onContinuousMixToggle = { enabled ->
+                        isContinuousMixState.value = enabled
+                        prefs.edit().putBoolean("continuous_mix", enabled).apply()
+                    },
                     fsNotification = fsNotification,
                     prefs = prefs,
                     context = this,
@@ -204,6 +305,22 @@ class MainActivity : ComponentActivity(), CastView {
         val uri = media?.mediaUrl?.let { Uri.parse(it) } ?: return
         isPreparingVideoState.value = true
         player.reset()
+        player.setOnPreparedListener { mp ->
+            isPreparingVideoState.value = false
+            isVideoPlayingState.value = true
+            fsNotification?.onPlayChanged(true)
+            mp.start()
+        }
+        player.setOnCompletionListener {
+            isVideoPlayingState.value = false
+            fsNotification?.onPlayChanged(false)
+        }
+        player.setOnErrorListener { _, what, extra ->
+            Log.e("MainActivity", "Player error: what=$what extra=$extra")
+            isPreparingVideoState.value = false
+            isVideoPlayingState.value = false
+            false
+        }
         player.setDataSource(this, uri)
         player.prepareAsync()
     }
@@ -215,12 +332,39 @@ class MainActivity : ComponentActivity(), CastView {
             fsNotification?.onPlayChanged(false)
         }
         AudioHelper.stop(this)
+        isSongPlayingState.value = false
+        isPreparingSongState.value = false
+        lastAutoAdvancedSongId = null
         media = null
         currentMediaState.value = null
     }
 
     private fun playMedia(item: ModelData.Media) {
-        if (media == item) return
+        Log.d("TremenzPlayer", "playMedia called: item=$item, type=${item::class.simpleName}, currentMedia=$media")
+        if (media == item) {
+            when (item) {
+                is ModelData.Video -> {
+                    if (player.isPlaying) {
+                        player.pause()
+                        isVideoPlayingState.value = false
+                        fsNotification?.onPlayChanged(false)
+                    } else {
+                        player.start()
+                        isVideoPlayingState.value = true
+                        fsNotification?.onPlayChanged(true)
+                    }
+                }
+                is ModelData.Audio -> {
+                    AudioHelper.toggle(this)
+                }
+                is ModelData.Song -> {
+                    val nextPlaying = !isSongPlayingState.value
+                    isSongPlayingState.value = nextPlaying
+                    fsNotification?.onPlayChanged(nextPlaying)
+                }
+            }
+            return
+        }
         media = item
         currentMediaState.value = item
 
@@ -231,6 +375,8 @@ class MainActivity : ComponentActivity(), CastView {
                     player.stop()
                 }
                 isVideoPlayingState.value = false
+                isSongPlayingState.value = false
+                isPreparingSongState.value = false
                 AudioHelper.request = null
                 fsNotification?.onPlayChanged(true)
             }
@@ -240,10 +386,14 @@ class MainActivity : ComponentActivity(), CastView {
                 }
                 isVideoPlayingState.value = false
                 AudioHelper.stop(this)
+                isPreparingSongState.value = true
+                isSongPlayingState.value = true
                 fsNotification?.onPlayChanged(true)
             }
             is ModelData.Video -> {
                 AudioHelper.stop(this)
+                isSongPlayingState.value = false
+                isPreparingSongState.value = false
                 if (onChromecast(item, 360000, 0, true)) {
                     return
                 }

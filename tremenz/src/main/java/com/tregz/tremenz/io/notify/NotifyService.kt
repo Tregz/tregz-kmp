@@ -85,6 +85,7 @@ class NotifyService : Service() {
     }
 
     fun onPlayChanged(isPlaying: Boolean) {
+        if (!::tiny.isInitialized || !::manager.isInitialized || !::notification.isInitialized) return
         val drw = if (isPlaying) R.drawable.ic_play
         else R.drawable.ic_pause
         tiny.setImageViewResource(R.id.play, drw)

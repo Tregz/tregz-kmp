@@ -3,6 +3,7 @@ agp = "9.4.0"
 android-compileSdk = "37"
 android-minSdk = "26"
 androidx-activity = "1.13.0"
+androidxAppcompat = "1.7.1"
 composeMultiplatform = "1.12.0"
 coil = "3.6.2"
 credentials = "1.6.0"
@@ -42,6 +43,7 @@ navigation3 = "1.0.1"
 
 [libraries]
 androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "androidx-activity" }
+androidx-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "androidxAppcompat" }
 androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
 androidx-compose-material-icons-core = { module = "androidx.compose.material:material-icons-core" }
 androidx-compose-material-icons-extended = { module = "androidx.compose.material:material-icons-extended" }
