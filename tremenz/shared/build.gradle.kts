@@ -1,0 +1,78 @@
+plugins {
+    alias(libs.plugins.androidMultiplatform)
+    alias(libs.plugins.composeMultiplatform)
+    alias(libs.plugins.composeCompiler)
+    alias(libs.plugins.kotlinMultiplatform)
+}
+
+kotlin {
+    jvmToolchain(17)
+
+    android {
+        namespace = "com.tregz.tremenz"
+        compileSdk = libs.versions.android.compileSdk.get().toInt()
+        minSdk = libs.versions.android.minSdk.get().toInt()
+        androidResources.enable = true
+
+        withHostTest {
+            isIncludeAndroidResources = true
+        }
+    }
+
+    js {
+        browser()
+        binaries.executable()
+    }
+
+    sourceSets {
+        commonMain.dependencies {
+            implementation(libs.compose.runtime)
+            implementation(libs.compose.foundation)
+            implementation(libs.compose.material3)
+            implementation(libs.compose.ui)
+            implementation(libs.compose.components.resources)
+            implementation(libs.kotlinx.coroutines.core)
+        }
+
+        androidMain.dependencies {
+            implementation(project.dependencies.platform(libs.androidx.compose.bom))
+            implementation(libs.androidx.activity.compose)
+            implementation(libs.androidx.appcompat)
+            implementation(libs.androidx.compose.material3)
+            implementation(libs.androidx.compose.material3.adaptive.navigation.suite)
+            implementation(libs.androidx.compose.material.icons.core)
+            implementation(libs.androidx.compose.material.icons.extended)
+            implementation(libs.androidx.compose.runtime.livedata)
+            implementation(libs.androidx.compose.ui)
+            implementation(libs.androidx.compose.ui.graphics)
+            implementation(libs.androidx.compose.ui.tooling.preview)
+            implementation(libs.androidx.core.ktx)
+            implementation(libs.androidx.lifecycle.runtime.ktx)
+
+            // Firebase
+            implementation(libs.google.firebase.analytics)
+            implementation(libs.google.firebase.auth)
+            implementation(libs.google.firebase.firestore)
+            implementation(libs.google.firebase.messaging)
+            implementation(libs.google.firebase.storage)
+
+            // Media
+            implementation(libs.coil.compose)
+            implementation(libs.coil.network)
+
+            // Cast
+            implementation(libs.google.play.services.cast.framework)
+            implementation(libs.androidx.mediarouter)
+        }
+
+        getByName("androidHostTest").dependencies {
+            implementation(libs.junit)
+            implementation("org.json:json:20240303")
+        }
+    }
+}
+
+compose.resources {
+    publicResClass = true
+    generateResClass = auto
+}

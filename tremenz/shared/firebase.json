@@ -1,0 +1,17 @@
+{
+  "hosting": {
+    "public": "build/kotlin-webpack/js/productionExecutable",
+    "ignore": [
+      "firebase.json",
+      "**/*.php",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

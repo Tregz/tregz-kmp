@@ -1,0 +1,229 @@
+package com.tregz.tremenz.ui.screen
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Switch
+import androidx.compose.material3.SwitchDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.tregz.tremenz.io.cloud.CloudPath
+import com.tregz.tremenz.io.model.ModelData
+import com.tregz.tremenz.io.model.ModelRepository
+import com.tregz.tremenz.ui.component.CardMedia
+import com.tregz.tremenz.ui.icon.IconKey
+import com.tregz.tremenz.ui.icon.iconPainter
+
+/**
+ * The Playlists destination: the Apero / Bistro / Club catalogue, filtered to either its audio or
+ * its video variant.
+ */
+@Composable
+fun ScreenLibrary(
+    currentMedia: ModelData.Media?,
+    isVideoPlaying: Boolean,
+    isPreparingVideo: Boolean,
+    onPlayMedia: (ModelData.Media) -> Unit,
+    onShowDetails: (ModelData.Media) -> Unit,
+    modifier: Modifier = Modifier
+) {
+    val scheme = MaterialTheme.colorScheme
+    val itemsList by ModelRepository.LIVE.collectAsState()
+
+    var isAudioOnly by remember { mutableStateOf(false) }
+    var isAperoExpanded by remember { mutableStateOf(true) }
+    var isBistroExpanded by remember { mutableStateOf(true) }
+    var isClubExpanded by remember { mutableStateOf(true) }
+
+    // Filter playlists by audio only switch
+    val currentPlaylists = remember(itemsList, isAudioOnly) {
+        if (isAudioOnly) {
+            itemsList.filterIsInstance<ModelData.Audio>()
+        } else {
+            itemsList.filterIsInstance<ModelData.Video>()
+        }
+    }
+
+    val aperoPlaylists = remember(currentPlaylists) {
+        currentPlaylists.filter {
+            it.genre.equals(CloudPath.APERO.lowercase(), ignoreCase = true)
+        }
+    }
+    val bistroPlaylists = remember(currentPlaylists) {
+        currentPlaylists.filter {
+            it.genre.equals(CloudPath.BISTRO.lowercase(), ignoreCase = true)
+        }
+    }
+    val clubPlaylists = remember(currentPlaylists) {
+        currentPlaylists.filter {
+            it.genre.equals(CloudPath.CLUB.lowercase(), ignoreCase = true)
+        }
+    }
+
+    LazyColumn(modifier = modifier.fillMaxWidth()) {
+        // Header: Audio only switch
+        item {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 16.dp, vertical = 8.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.SpaceBetween
+            ) {
+                Text(
+                    text = "Audio only",
+                    color = scheme.onBackground,
+                    fontSize = 16.sp,
+                    fontWeight = FontWeight.SemiBold
+                )
+                Switch(
+                    checked = isAudioOnly,
+                    onCheckedChange = { isAudioOnly = it },
+                    colors = SwitchDefaults.colors(
+                        checkedThumbColor = scheme.onPrimary,
+                        checkedTrackColor = scheme.primary
+                    )
+                )
+            }
+        }
+
+        // Section 1: Apero
+        item {
+            SectionHeaderRow(
+                title = "Apero",
+                icon = IconKey.WINE,
+                count = aperoPlaylists.size,
+                isExpanded = isAperoExpanded,
+                onClick = { isAperoExpanded = !isAperoExpanded }
+            )
+        }
+        if (isAperoExpanded) {
+            items(aperoPlaylists) { item ->
+                PlaylistCard(item, currentMedia, isVideoPlaying, isPreparingVideo, onPlayMedia, onShowDetails)
+            }
+        }
+
+        // Section 2: Bistro
+        item {
+            SectionHeaderRow(
+                title = "Bistro",
+                icon = IconKey.BEER,
+                count = bistroPlaylists.size,
+                isExpanded = isBistroExpanded,
+                onClick = { isBistroExpanded = !isBistroExpanded }
+            )
+        }
+        if (isBistroExpanded) {
+            items(bistroPlaylists) { item ->
+                PlaylistCard(item, currentMedia, isVideoPlaying, isPreparingVideo, onPlayMedia, onShowDetails)
+            }
+        }
+
+        // Section 3: Club
+        item {
+            SectionHeaderRow(
+                title = "Club",
+                icon = IconKey.COCKTAIL,
+                count = clubPlaylists.size,
+                isExpanded = isClubExpanded,
+                onClick = { isClubExpanded = !isClubExpanded }
+            )
+        }
+        if (isClubExpanded) {
+            items(clubPlaylists) { item ->
+                PlaylistCard(item, currentMedia, isVideoPlaying, isPreparingVideo, onPlayMedia, onShowDetails)
+            }
+        }
+    }
+}
+
+@Composable
+private fun PlaylistCard(
+    item: ModelData.Media,
+    currentMedia: ModelData.Media?,
+    isVideoPlaying: Boolean,
+    isPreparingVideo: Boolean,
+    onPlayMedia: (ModelData.Media) -> Unit,
+    onShowDetails: (ModelData.Media) -> Unit
+) {
+    CardMedia(
+        media = item,
+        isPlaying = currentMedia == item && (if (item is ModelData.Video) isVideoPlaying else true),
+        isPreparing = currentMedia == item && item is ModelData.Video && isPreparingVideo,
+        onPlayClick = { onPlayMedia(item) },
+        onInfoClick = { onShowDetails(item) }
+    )
+}
+
+@Composable
+private fun SectionHeaderRow(
+    title: String,
+    icon: IconKey,
+    count: Int,
+    isExpanded: Boolean,
+    onClick: () -> Unit
+) {
+    val scheme = MaterialTheme.colorScheme
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 12.dp, vertical = 4.dp)
+            .clip(RoundedCornerShape(8.dp))
+            .background(scheme.surfaceVariant)
+            .clickable(onClick = onClick)
+            .padding(horizontal = 16.dp, vertical = 12.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.SpaceBetween
+    ) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Icon(
+                painter = iconPainter(icon),
+                contentDescription = title,
+                tint = scheme.primary,
+                modifier = Modifier.size(24.dp)
+            )
+            Spacer(modifier = Modifier.width(12.dp))
+            Text(
+                text = title,
+                color = scheme.onSurface,
+                fontSize = 18.sp,
+                fontWeight = FontWeight.Bold
+            )
+            Spacer(modifier = Modifier.width(8.dp))
+            Text(
+                text = "($count)",
+                color = scheme.outline,
+                fontSize = 14.sp
+            )
+        }
+        Icon(
+            painter = iconPainter(if (isExpanded) IconKey.COLLAPSE else IconKey.EXPAND),
+            contentDescription = if (isExpanded) "Collapse" else "Expand",
+            tint = scheme.onSurfaceVariant
+        )
+    }
+}

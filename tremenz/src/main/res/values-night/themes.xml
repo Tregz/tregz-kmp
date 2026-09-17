@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <style name="Theme.Tregz" parent="android:Theme.Material.NoActionBar">
-        <item name="android:colorPrimary">@color/md_theme_dark_primary</item>
-        <item name="colorPrimary">@color/md_theme_dark_primary</item>
-        <item name="colorOnPrimary">@color/md_theme_dark_onPrimary</item>
-        <item name="colorPrimaryInverse">@color/md_theme_dark_primaryInverse</item>
-    </style>
-</resources>
