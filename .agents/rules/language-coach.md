@@ -1,0 +1,1 @@
+../../../../Intelligence/Global/.agents/rules/language-coach.md
