@@ -56,14 +56,23 @@ object ModelChannel {
         hour: Int,
         startFromBeginning: Boolean = false
     ): List<ModelData.Song> {
-        val buckets = channels[channel] ?: return emptyList()
+        val groupsToSearch = if (channel == CLUB) {
+            listOf(CLUB, "dope", "electro")
+        } else {
+            listOf(channel)
+        }
+
         if (startFromBeginning) {
-            return ('a'..'z').flatMap { buckets[it.toString()].orEmpty() }
+            return ('a'..'z').flatMap { letter ->
+                groupsToSearch.flatMap { g -> channels[g]?.get(letter.toString()).orEmpty() }
+            }
         }
         
         for (offset in 0 until 24) {
             val checkHour = (hour + offset) % 24
-            val songs = bucketsAt(checkHour).flatMap { buckets[it].orEmpty() }
+            val songs = bucketsAt(checkHour).flatMap { bucket ->
+                groupsToSearch.flatMap { g -> channels[g]?.get(bucket).orEmpty() }
+            }
             if (songs.isNotEmpty()) {
                 return songs
             }

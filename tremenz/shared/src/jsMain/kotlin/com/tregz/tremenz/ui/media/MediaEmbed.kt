@@ -30,9 +30,9 @@ private const val Z_STAGING = "3"
 /** The deck that just finished, parked at the back until it becomes the next stage. */
 private const val Z_IDLE = "2"
 
-/** 10 steps of 70ms: the volume crossfade that hides the hard visual cut. */
+/** 10 steps of 200ms (2 seconds) crossfade to match original youtube.js. */
 private const val FADE_STEPS = 10
-private const val FADE_STEP_MS = 70
+private const val FADE_STEP_MS = 200
 
 /** How often the decks are polled and re-handshaken. */
 private const val POLL_MS = 1000
@@ -58,6 +58,7 @@ actual fun MediaEmbedVideo(
     onError: (Int) -> Unit,
     onEnding: () -> Unit,
     onAdDetected: () -> Unit,
+    isContinuousMix: Boolean,
     modifier: Modifier
 ) {
     val instanceId = remember { (1000..9999).random() }

@@ -231,7 +231,7 @@ fun App(
             )
         },
         bottomBar = {
-            if (!isInfoOpen) {
+            if (!isInfoOpen && routes.size > 1) {
                 NavigationBar(
                     containerColor = scheme.surface,
                     contentColor = scheme.primary

@@ -13,33 +13,33 @@ import android.webkit.WebView
 import android.webkit.WebViewClient
 
 class YouTubeBridge(
-    private val onStateChange: (Int) -> Unit,
-    private val onError: (Int) -> Unit = {},
-    private val onEnding: () -> Unit = {},
-    private val onAdDetected: () -> Unit = {}
+    private val onStateChangeCallback: (Int) -> Unit,
+    private val onErrorCallback: (Int) -> Unit = {},
+    private val onEndingCallback: () -> Unit = {},
+    private val onAdDetectedCallback: () -> Unit = {}
 ) {
     @JavascriptInterface
     fun onPlayerStateChange(state: Int) {
         Log.d("TremenzYT", "YouTubeBridge onPlayerStateChange: state=$state")
-        onStateChange(state)
+        onStateChangeCallback(state)
     }
 
     @JavascriptInterface
     fun onPlayerError(error: Int) {
         Log.e("TremenzYT", "YouTubeBridge onPlayerError: error=$error")
-        onError(error)
+        onErrorCallback(error)
     }
 
     @JavascriptInterface
     fun onEnding() {
         Log.d("TremenzYT", "YouTubeBridge onEnding")
-        onEnding()
+        onEndingCallback()
     }
 
     @JavascriptInterface
     fun onAdDetected() {
         Log.d("TremenzYT", "YouTubeBridge onAdDetected")
-        onAdDetected()
+        onAdDetectedCallback()
     }
 
     @JavascriptInterface
@@ -182,7 +182,7 @@ fun buildYouTubeHtml(videoId: String): String = """
             var timeOut = null;
             var fade_In = 0;
             var fadeOut = 0;
-            var fadeVal = 10;
+            var fadeVal = 2.5; // 40 steps of 200ms = 8 seconds crossfade
             var isTransitioning = false;
             var hasTriggeredEnding = false;
             var hasSkippedAd = false;
@@ -286,17 +286,13 @@ fun buildYouTubeHtml(videoId: String): String = """
                     if (s && typeof s.stopVideo === 'function') {
                         s.stopVideo();
                     }
+                    var p = players[playing];
+                    if (p && typeof p.unMute === 'function') {
+                        p.unMute();
+                        p.setVolume(100);
+                    }
                     startCountdown();
                 }
-            }
-
-            function delayedFadeOut() {
-                var frameIn = document.getElementById('player_' + playing);
-                var frameOut = document.getElementById('player_' + stopped);
-                if (frameIn) frameIn.style.opacity = '1';
-                if (frameOut) frameOut.style.opacity = '0';
-                clearInterval(timeOut);
-                timeOut = setInterval(faderOut, 200);
             }
 
             function startCrossFade() {
@@ -304,8 +300,20 @@ fun buildYouTubeHtml(videoId: String): String = """
                 fadeOut = 0;
                 clearInterval(time_In);
                 clearInterval(timeOut);
+                
+                var frameIn = document.getElementById('player_' + playing);
+                var frameOut = document.getElementById('player_' + stopped);
+                if (frameIn) {
+                    frameIn.style.transition = 'opacity 4s ease';
+                    frameIn.style.opacity = '1';
+                }
+                if (frameOut) {
+                    frameOut.style.transition = 'opacity 4s ease';
+                    frameOut.style.opacity = '0';
+                }
+
                 time_In = setInterval(fader_In, 200);
-                setTimeout(delayedFadeOut, 500);
+                timeOut = setInterval(faderOut, 200);
             }
 
             function onDeckReady(idx) {
@@ -323,7 +331,7 @@ fun buildYouTubeHtml(videoId: String): String = """
 
             function onDeckStateChange(idx, state) {
                 console.log("YT Player " + idx + " onStateChange: " + state);
-                if (idx === playing) {
+                if (idx === playing && !isTransitioning) {
                     if (window.AndroidBridge && window.AndroidBridge.onPlayerStateChange) {
                         window.AndroidBridge.onPlayerStateChange(state);
                     }
@@ -332,6 +340,9 @@ fun buildYouTubeHtml(videoId: String): String = """
                     if (idx === playing) {
                         checkAdvertisement();
                         if (isTransitioning) {
+                            if (window.AndroidBridge && window.AndroidBridge.onPlayerStateChange) {
+                                window.AndroidBridge.onPlayerStateChange(state);
+                            }
                             startCrossFade();
                         } else {
                             startCountdown();
@@ -448,6 +459,7 @@ fun buildYouTubeHtml(videoId: String): String = """
 
                     var newDeck = players[playing];
                     if (newDeck && typeof newDeck.loadVideoById === 'function') {
+                        newDeck.mute(); // Mute the video to prevent Chromium from requesting Audio Focus
                         newDeck.setVolume(0);
                         newDeck.loadVideoById(id);
                     }

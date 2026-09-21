@@ -17,6 +17,7 @@ expect fun MediaEmbedVideo(
     onError: (Int) -> Unit,
     onEnding: () -> Unit,
     onAdDetected: () -> Unit,
+    isContinuousMix: Boolean = true,
     modifier: Modifier = Modifier
 )
 

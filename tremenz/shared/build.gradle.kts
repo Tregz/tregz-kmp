@@ -53,6 +53,7 @@ kotlin {
             implementation(libs.google.firebase.analytics)
             implementation(libs.google.firebase.auth)
             implementation(libs.google.firebase.firestore)
+            implementation(libs.google.firebase.functions)
             implementation(libs.google.firebase.messaging)
             implementation(libs.google.firebase.storage)
 

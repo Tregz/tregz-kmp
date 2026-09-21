@@ -15,6 +15,8 @@ import com.tregz.tremenz.ui.web.loadYouTubeVideo
 import com.tregz.tremenz.ui.web.pauseYouTubeVideo
 import com.tregz.tremenz.ui.web.play
 import com.tregz.tremenz.ui.web.playYouTubeVideo
+import com.tregz.tremenz.ui.web.setContinuousMix
+import kotlinx.coroutines.launch
 
 @Composable
 actual fun MediaEmbedVideo(
@@ -24,10 +26,12 @@ actual fun MediaEmbedVideo(
     onError: (Int) -> Unit,
     onEnding: () -> Unit,
     onAdDetected: () -> Unit,
+    isContinuousMix: Boolean,
     modifier: Modifier
 ) {
     var currentVideoId by remember { mutableStateOf(videoId) }
     var lastPlayingState by remember { mutableStateOf<Boolean?>(null) }
+    var lastContinuousMixState by remember { mutableStateOf<Boolean?>(null) }
     // The WebView is built once, so the callbacks it captures must stay current across recomposition
     val currentOnStateChange by rememberUpdatedState(onStateChange)
     val currentOnError by rememberUpdatedState(onError)
@@ -51,9 +55,20 @@ actual fun MediaEmbedVideo(
                 "TremenzPlayer",
                 "MediaEmbedVideo update: id=$videoId, isPlaying=$isPlaying, currentVideoId=$currentVideoId"
             )
+            if (lastContinuousMixState != isContinuousMix) {
+                lastContinuousMixState = isContinuousMix
+                webView.setContinuousMix(isContinuousMix)
+            }
             if (currentVideoId != videoId) {
                 currentVideoId = videoId
                 lastPlayingState = isPlaying
+                
+                if (isContinuousMix) {
+                    kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.Main).launch {
+                        com.tregz.tremenz.ui.media.AudioExtractor.extractAndPlayTransition(videoId)
+                    }
+                }
+                
                 webView.loadYouTubeVideo(videoId)
             } else if (lastPlayingState != isPlaying) {
                 lastPlayingState = isPlaying
