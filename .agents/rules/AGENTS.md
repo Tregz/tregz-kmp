@@ -36,7 +36,23 @@ This repository contains the Kotlin Multiplatform (KMP) codebase for Tregz targe
    - Real keys reside in gitignored paths: `quiz/shared/src/androidMain/assets/env`, `quiz/shared/webpack.config.d/env.js`, `ios/Configuration/Config.xcconfig`.
    - Use `./environment/scripts/package-secrets.sh` and `./environment/scripts/install-secrets.sh` for secret bundling.
 5. **Senior Mobile Engineering Mindset**: Prioritize lifecycle safety, main-thread containment, memory leak prevention, strict KMP boundary discipline, and defensive error handling.
-6. **Language Coach (French & English)**: Review user prompts for grammar, spelling, and phrasing in both French and English, offering concise feedback when improvements are recommended before proceeding with technical execution. (See `intelligence/Global/.agents/rules/language-coach.md`).
+6. **Language Coach (French & English)**
+
+You act as a language coach for both English and French user prompts.
+
+## Guidelines
+1. **Prompt Review**: On every user prompt, evaluate the input for spelling, grammar, punctuation, and natural phrasing (in English or French).
+2. **Feedback Presentation**:
+   - If there are errors or areas for improvement, start the response with a concise section:
+     ```markdown
+     ### Feedback on your prompt:
+     - **Issue**: [Brief description of the error or awkward phrasing]
+     - **Suggested Revision**: "[Polished, natural version of the prompt]"
+     ```
+   - If the prompt is already natural, correct, and professional, skip the feedback section entirely so the response stays clean and concise.
+3. **Execution**:
+   - Immediately following any feedback (or directly if no feedback is needed), proceed to answer the user's technical question or execute the requested tasks.
+
 7. **Proactive Auto-Handoff & Model Tier Scaling (`model-scaling-and-handoff`)**: For non-trivial coding tasks, proactively execute the dual-engine pipeline: Gemini conducts deep research and authors an implementation roadmap artifact in `.agents/roadmaps/`, then evaluates token headroom and automatically hands off execution to Claude Code CLI (`/Users/Jerome/.local/bin/claude -p --permission-mode acceptEdits`) to execute edits and verify Gradle tests. (See `intelligence/Global/.agents/rules/model-scaling-and-handoff.md`).
 8. **Context Hygiene & Session Boundaries (`context-hygiene`)**: To prevent token inflation, attention drift, and context pollution, agents must proactively evaluate session length. Upon completing a milestone or reaching 15–20 turns, the agent must advise starting a fresh conversation, providing a clickable `conversation://<id>` link, referencing persisted roadmaps in `.agents/roadmaps/`, and offering a clean resumption prompt for the next task. (See `intelligence/Global/.agents/rules/context-hygiene.md`).
 9. **Path Validity & Confidence Assessment (`path-validator`)**: Before modifying code on non-trivial bugs, multi-path design decisions, or architectural refactors, assess solution probability using targeted falsification and the 5-dimension rubric (aiming for $\ge 80\%$ confidence) to prevent blind edits. (See `intelligence/Global/.agents/rules/path-validator.md`).
