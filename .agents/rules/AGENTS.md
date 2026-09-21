@@ -15,6 +15,7 @@ This repository contains the Kotlin Multiplatform (KMP) codebase for Tregz targe
 | `robbins/` | `jerome-robbins` | Web / Compose / Firebase hosting web module |
 | `miksing/` | `com.tregz.miksing` | Audio playback and mixing library module |
 | `ios/` | — | Xcode host project (`ios/Tregz.xcodeproj` targeting `App`) |
+| `functions/` | — | Firebase Cloud Functions backend (e.g. yt-dlp extraction) |
 
 ---
 
