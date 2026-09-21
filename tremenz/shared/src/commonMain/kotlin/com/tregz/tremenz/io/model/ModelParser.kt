@@ -5,3 +5,9 @@ package com.tregz.tremenz.io.model
  * conversion are platform APIs, so the parse itself is an `actual` per target.
  */
 expect fun parseSongsJson(jsonString: String): List<ModelData.Song>
+
+/**
+ * Decodes the `music_videos.json` payload into the channel programming: channel name, then the a-z
+ * hour bucket [ModelChannel.bucketsAt] resolves, then the songs that bucket plays.
+ */
+expect fun parseMusicVideosJson(jsonString: String): Map<String, Map<String, List<ModelData.Song>>>

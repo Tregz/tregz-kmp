@@ -73,7 +73,9 @@ class MainActivity : AppCompatActivity(), CastView {
             return
         }
         lastAutoAdvancedSongId = currentSong.id
-        val songs = ModelRepository.SONGS
+        // The active queue, not the whole catalogue: it is one channel's hour while the Channels
+        // tab is driving playback, and every song otherwise.
+        val songs = ModelRepository.ACTIVE_SONGS
         if (songs.isEmpty()) return
         val currentIndex = songs.indexOfFirst { it.id == currentSong.id }
         val nextIndex = if (currentIndex in 0 until songs.size - 1) currentIndex + 1 else 0
@@ -416,6 +418,9 @@ class MainActivity : AppCompatActivity(), CastView {
                     isPreparingSongState.value = true
                 }
                 isSongPlayingState.value = true
+                // A song the user picked is a fresh start, so the guard against advancing twice
+                // off the same song must not carry over and swallow its first auto-advance.
+                lastAutoAdvancedSongId = null
                 fsNotification?.onPlayChanged(true)
             }
             is ModelData.Video -> {

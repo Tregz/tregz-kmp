@@ -9,6 +9,6 @@ enum class RouteKey(
     val hasPlayer: Boolean
 ) {
     MIXES(IconKey.INSTANT_MIX, LabelKey.ROUTE_MIXES, hasPlayer = true),
-    PLAYLISTS(IconKey.MUSIC, LabelKey.ROUTE_PLAYLISTS, hasPlayer = true),
-    RADIO(IconKey.RADIO, LabelKey.ROUTE_RADIO, hasPlayer = true)
+    PLAYLISTS(IconKey.MUSIC, LabelKey.ROUTE_EDITS, hasPlayer = true),
+    RADIO(IconKey.RADIO, LabelKey.ROUTE_CHANNELS, hasPlayer = true)
 }

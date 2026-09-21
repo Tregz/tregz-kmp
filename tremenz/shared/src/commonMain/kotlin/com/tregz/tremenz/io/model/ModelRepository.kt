@@ -22,18 +22,61 @@ object ModelRepository {
     private val songsLive = MutableStateFlow<List<ModelData.Song>>(emptyList())
     val SONGS_LIVE: StateFlow<List<ModelData.Song>> = songsLive.asStateFlow()
 
+    /** The hourly channel programming, keyed by channel name and then by its a-z hour bucket. */
+    val CHANNELS_DATA: MutableMap<String, Map<String, List<ModelData.Song>>> = mutableMapOf()
+
+    private val channelsLive =
+        MutableStateFlow<Map<String, Map<String, List<ModelData.Song>>>>(emptyMap())
+    val CHANNELS_LIVE: StateFlow<Map<String, Map<String, List<ModelData.Song>>>> =
+        channelsLive.asStateFlow()
+
+    /**
+     * The queue continuous playback walks. It is the whole [SONGS] catalogue by default and the
+     * current hour of one channel while that channel plays, so the hosts can advance through either
+     * without knowing which one the user started.
+     */
+    val ACTIVE_SONGS: MutableList<ModelData.Song> = mutableListOf()
+
+    private val activeChannel = MutableStateFlow<String?>(null)
+
+    /** The channel feeding [ACTIVE_SONGS], or null when the queue is the whole catalogue. */
+    val ACTIVE_CHANNEL: StateFlow<String?> = activeChannel.asStateFlow()
+
     fun parseSongs(jsonString: String): List<ModelData.Song> = parseSongsJson(jsonString)
+
+    fun parseChannels(jsonString: String): Map<String, Map<String, List<ModelData.Song>>> =
+        parseMusicVideosJson(jsonString)
 
     /** Replaces the cached songs and republishes them to observers. */
     fun setSongs(songs: List<ModelData.Song>) {
         SONGS.clear()
         SONGS.addAll(songs)
         songsLive.value = SONGS.toList()
+        setActiveSongs(SONGS)
     }
 
     /** Republishes the cached songs without re-reading them. */
     fun publishSongs() {
         songsLive.value = SONGS.toList()
+    }
+
+    /** Replaces the cached channel programming and republishes it to observers. */
+    fun setChannels(channels: Map<String, Map<String, List<ModelData.Song>>>) {
+        CHANNELS_DATA.clear()
+        CHANNELS_DATA.putAll(channels)
+        channelsLive.value = CHANNELS_DATA.toMap()
+    }
+
+    /**
+     * Points continuous playback at [songs]. [channel] names the channel they came from so the
+     * Channels tab can show which one is on air; null means the queue is the whole catalogue.
+     */
+    fun setActiveSongs(songs: List<ModelData.Song>, channel: String? = null) {
+        // Copied first: the caller is allowed to hand us ACTIVE_SONGS or SONGS itself.
+        val next = songs.toList()
+        ACTIVE_SONGS.clear()
+        ACTIVE_SONGS.addAll(next)
+        activeChannel.value = channel
     }
 
     fun clear() {

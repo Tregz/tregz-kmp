@@ -52,6 +52,7 @@ import com.tregz.tremenz.ui.label.labelText
 import com.tregz.tremenz.ui.media.MediaCast
 import com.tregz.tremenz.ui.route.RouteKey
 import com.tregz.tremenz.ui.route.routeSet
+import com.tregz.tremenz.ui.screen.ScreenChannels
 import com.tregz.tremenz.ui.screen.ScreenInfo
 import com.tregz.tremenz.ui.screen.ScreenLibrary
 import com.tregz.tremenz.ui.screen.ScreenTracks
@@ -354,7 +355,13 @@ fun App(
                             modifier = Modifier.fillMaxSize()
                         )
 
-                        RouteKey.RADIO -> Box(modifier = Modifier.fillMaxSize())
+                        RouteKey.RADIO -> ScreenChannels(
+                            currentMedia = currentMedia,
+                            isSongPlaying = isSongPlaying,
+                            isPreparingSong = isPreparingSong,
+                            onPlayMedia = onPlayMedia,
+                            modifier = Modifier.fillMaxSize()
+                        )
                     }
                 }
             }

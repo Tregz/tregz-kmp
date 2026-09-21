@@ -17,14 +17,17 @@
     <string name="menu_bistro" translatable="false">Bistro</string>
     <string name="menu_club" translatable="false">Club</string>
 
+    <!-- Shown on a channel whose current hour has no programming in music_videos.json. -->
+    <string name="channel_off_air">Nothing scheduled this hour</string>
+
     <string name="menu_audio" translatable="false">Audio</string>
     <string name="menu_video" translatable="false">Video</string>
 
     <!-- Navigation destinations. Kept untranslated so the tab titles read identically on Android
          and on the Web build, which is the same shell. -->
     <string name="route_mixes" translatable="false">Mixes</string>
-    <string name="route_playlists" translatable="false">Playlists</string>
-    <string name="route_radio" translatable="false">Radio</string>
+    <string name="route_edits" translatable="false">Edits</string>
+    <string name="route_channels" translatable="false">Chans</string>
     <string name="route_tracks" translatable="false">Tracks</string>
     <string name="route_news" translatable="false">News</string>
     <string name="route_photos" translatable="false">Photos</string>

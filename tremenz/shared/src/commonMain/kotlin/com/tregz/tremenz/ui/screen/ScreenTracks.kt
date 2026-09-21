@@ -70,7 +70,12 @@ fun ScreenTracks(
                 media = song,
                 isPlaying = isCurrentSong && isSongPlaying,
                 isPreparing = isCurrentSong && isPreparingSong,
-                onPlayClick = { onPlayMedia(song) },
+                onPlayClick = {
+                    // Starting here hands continuous playback back to the whole catalogue, in case
+                    // a channel from the Channels tab was the queue until now.
+                    ModelRepository.setActiveSongs(songsList)
+                    onPlayMedia(song)
+                },
                 onInfoClick = { onShowDetails(song) }
             )
         }
