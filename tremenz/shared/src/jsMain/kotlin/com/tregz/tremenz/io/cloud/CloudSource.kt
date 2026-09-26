@@ -85,7 +85,7 @@ actual class CloudSource actual constructor() {
                 val year = if (yearAny != null) yearAny.toString().toLong() else 0L
 
                 val sono = data.sono as? String
-                val audio = if (sono != null && sono.contains("mixcloud")) {
+                val audio = if (sono != null && (sono.contains("mixcloud") || sono.contains("soundcloud"))) {
                     ModelData.Audio(
                         id = id,
                         name = name,

@@ -23,11 +23,12 @@ interface PolyglotCache {
 class PolyglotFirestoreCache : PolyglotCache {
     private suspend fun ensureAuth() {
         try {
+            ensureFirebaseInitialized()
             if (Firebase.auth.currentUser == null) {
                 Firebase.auth.signInAnonymously()
             }
-        } catch (_: Throwable) {
-            // Auth might already be active or offline
+        } catch (ex: Throwable) {
+            println("[PolyglotCache] Auth warning: ${ex.message}")
         }
     }
 
@@ -41,15 +42,21 @@ class PolyglotFirestoreCache : PolyglotCache {
             val collection = Firebase.firestore.collection(collectionPath)
             val document = collection.document(languageCode)
             val snapshot = document.get()
-            if (!snapshot.exists) return null
+            if (!snapshot.exists) {
+                println("[PolyglotCache] Document '$collectionPath/$languageCode' does not exist")
+                return null
+            }
             val version = snapshot.get<Int?>("version")
             if (version != expectedVersion) {
+                println("[PolyglotCache] Outdated version $version (expected $expectedVersion), invalidating")
                 try { document.delete() } catch (_: Throwable) {}
                 return null
             }
             val bundle = snapshot.data<PolyglotBundle>()
+            println("[PolyglotCache] Retrieved ${bundle.strings.size} strings for '$languageCode'")
             bundle.strings
-        } catch (_: Throwable) {
+        } catch (ex: Throwable) {
+            println("[PolyglotCache] Error retrieving strings: ${ex.message}")
             null
         }
     }
@@ -64,8 +71,9 @@ class PolyglotFirestoreCache : PolyglotCache {
             val collection = Firebase.firestore.collection(collectionPath)
             val ref = collection.document(languageCode)
             ref.set(bundle)
-        } catch (_: Throwable) {
-            // Cloud save is best-effort
+            println("[PolyglotCache] Uploaded ${bundle.strings.size} strings to '$collectionPath/$languageCode'")
+        } catch (ex: Throwable) {
+            println("[PolyglotCache] Error uploading strings: ${ex.message}")
         }
     }
 }

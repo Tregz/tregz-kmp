@@ -50,10 +50,16 @@ class YouTubeBridge(
 
 @SuppressLint("SetJavaScriptEnabled")
 fun WebView.play(url: String?) {
-    val path = url?.removePrefix("https://www.mixcloud.com")
-    val feed = path?.replace("/", "%2F")
-    val widget = "https://player-widget.mixcloud.com/widget/iframe/"
-    val src = "src=\"$widget?light=1&autoplay=1&feed=$feed\""
+    if (url.isNullOrBlank()) return
+    val embedUrl = if (url.contains("soundcloud.com")) {
+        val encoded = java.net.URLEncoder.encode(url, "UTF-8")
+        "https://w.soundcloud.com/player/?url=$encoded&color=%23ff5500&auto_play=true&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"
+    } else {
+        val path = url.removePrefix("https://www.mixcloud.com").removePrefix("http://www.mixcloud.com")
+        val feed = path.replace("/", "%2F")
+        "https://player-widget.mixcloud.com/widget/iframe/?light=1&autoplay=1&feed=$feed"
+    }
+    val src = "src=\"$embedUrl\""
     val allow1 = "encrypted-media; fullscreen; autoplay;"
     val allow2 = "idle-detection; speaker-selection; web-share;"
     val options = "frameborder=\"0\" allow=\"$allow1$allow2\""
@@ -64,7 +70,7 @@ fun WebView.play(url: String?) {
     webViewClient = WebViewClient()
     loadDataWithBaseURL(
         null,
-        "<html><body style=\"background-color: #990000;\">$iframe</html></body>",
+        "<html><body style=\"background-color: #000000; margin: 0; padding: 0;\">$iframe</body></html>",
         "text/html",
         "UTF-8",
         null

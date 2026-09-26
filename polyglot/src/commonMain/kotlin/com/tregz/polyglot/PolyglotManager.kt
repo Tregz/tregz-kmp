@@ -13,7 +13,8 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 
 class PolyglotManager(
-    private val collectionPath: String,
+    private val collectionPath: String = "strings",
+    private val documentPrefix: String = "",
     private val version: Int,
     private val defaultStrings: Map<String, String>,
     private val translator: PolyglotTranslator = PolyglotTranslator.default,
@@ -25,6 +26,7 @@ class PolyglotManager(
 
     init {
         val lang = language.code
+        println("[Polyglot] Initializing for detected language: '$lang'")
         if (lang != "en" && lang.isNotBlank()) {
             scope.launch {
                 loadTranslations(lang)
@@ -33,18 +35,25 @@ class PolyglotManager(
     }
 
     suspend fun loadTranslations(langCode: String) {
-        val cached = cache.retrieve(collectionPath, langCode, version)
+        val docId = "$documentPrefix$langCode"
+        println("[Polyglot] Checking cache at '$collectionPath/$docId' (version $version)...")
+        val cached = cache.retrieve(collectionPath, docId, version)
         if (cached != null && cached.isNotEmpty()) {
+            println("[Polyglot] Cache hit for '$docId' with ${cached.size} strings")
             _strings.value = defaultStrings + cached
             return
         }
 
+        println("[Polyglot] Cache miss for '$docId'. Requesting translation via Gemini...")
         val translated = translator.translate(defaultStrings, langCode)
         if (translated != null && translated.isNotEmpty()) {
+            println("[Polyglot] Gemini translation succeeded for '$docId' (${translated.size} strings)")
             _strings.value = defaultStrings + translated
             scope.launch {
-                cache.upload(collectionPath, langCode, PolyglotBundle(version, translated))
+                cache.upload(collectionPath, docId, PolyglotBundle(version, translated))
             }
+        } else {
+            println("[Polyglot] Translation failed for '$docId'. Using default strings.")
         }
     }
 

@@ -62,7 +62,7 @@ class FirebaseCloud {
                 val sono = document.data["sono"] as? String
                 val type = document.data["type"] as? String ?: ""
                 val year = (document.data["year"] as? Long) ?: 0L
-                val audio = if (sono != null && sono.contains("mixcloud")) ModelData.Audio(
+                val audio = if (sono != null && (sono.contains("mixcloud") || sono.contains("soundcloud"))) ModelData.Audio(
                     id = document.id,
                     name = name,
                     path = path,
@@ -120,7 +120,7 @@ class FirebaseCloud {
                 val sono = document.data["sono"] as? String
                 val type = document.data["type"] as? String ?: ""
                 val year = (document.data["year"] as? Long) ?: 0L
-                val audio = if (sono != null && sono.contains("mixcloud")) ModelData.Audio(
+                val audio = if (sono != null && (sono.contains("mixcloud") || sono.contains("soundcloud"))) ModelData.Audio(
                     id = document.id,
                     name = name,
                     path = path,

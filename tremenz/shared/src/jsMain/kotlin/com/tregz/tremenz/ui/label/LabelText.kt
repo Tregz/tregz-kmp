@@ -7,7 +7,8 @@ import com.tregz.polyglot.PolyglotManager
 
 private val polyglot by lazy {
     PolyglotManager(
-        collectionPath = "tremenz_strings",
+        collectionPath = "strings",
+        documentPrefix = "tremenz-",
         version = LabelKey.VERSION,
         defaultStrings = LabelKey.defaults
     )
@@ -18,4 +19,3 @@ actual fun labelText(key: LabelKey): String {
     val strings by polyglot.strings.collectAsState()
     return strings[key.name] ?: LabelKey.defaults[key.name] ?: key.name
 }
-

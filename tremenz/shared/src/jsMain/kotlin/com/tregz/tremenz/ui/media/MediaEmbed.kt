@@ -465,7 +465,96 @@ actual fun MediaEmbedVideo(
     )
 }
 
+private fun audioEmbedUrl(url: String?): String? {
+    if (url.isNullOrBlank()) return null
+    return when {
+        url.contains("soundcloud.com") -> {
+            val encoded = js("encodeURIComponent(url)") as String
+            "https://w.soundcloud.com/player/?url=$encoded&color=%23ff5500&auto_play=true&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"
+        }
+        url.contains("mixcloud.com") -> {
+            val path = url.removePrefix("https://www.mixcloud.com").removePrefix("http://www.mixcloud.com")
+            val feed = js("encodeURIComponent(path)") as String
+            "https://player-widget.mixcloud.com/widget/iframe/?light=1&autoplay=1&feed=$feed"
+        }
+        else -> null
+    }
+}
+
 @Composable
 actual fun MediaEmbedAudio(url: String?, modifier: Modifier) {
-    Box(modifier = modifier.background(Color.Black))
+    var bounds by remember { mutableStateOf<Rect?>(null) }
+    val overlayTop = LocalPlayerOverlayTop.current
+
+    val iframe = remember {
+        (document.createElement("iframe") as HTMLIFrameElement).apply {
+            id = "audio_embed_player"
+            setAttribute("allow", "autoplay; encrypted-media")
+            setAttribute("allowfullscreen", "true")
+            style.position = "fixed"
+            style.border = "none"
+            style.zIndex = Z_ACTIVE
+            style.visibility = "hidden"
+        }
+    }
+
+    DisposableEffect(Unit) {
+        document.body?.appendChild(iframe)
+        onDispose {
+            iframe.remove()
+        }
+    }
+
+    val embed = remember(url) { audioEmbedUrl(url) }
+
+    LaunchedEffect(embed) {
+        if (embed != null) {
+            iframe.src = embed
+            iframe.style.visibility = "visible"
+        } else {
+            iframe.src = "about:blank"
+            iframe.style.visibility = "hidden"
+        }
+    }
+
+    LaunchedEffect(bounds, overlayTop) {
+        val b = bounds ?: return@LaunchedEffect
+        val dpr = window.devicePixelRatio.takeIf { it > 0 } ?: 1.0
+        val topPx = (b.top / dpr).toInt()
+        val heightPx = (b.height / dpr).toInt()
+
+        iframe.style.left = "${(b.left / dpr).toInt()}px"
+        iframe.style.top = "${topPx}px"
+        iframe.style.width = "${(b.width / dpr).toInt()}px"
+        iframe.style.height = "${heightPx}px"
+
+        if (overlayTop != null) {
+            val coveredPx = heightPx - overlayTop.value
+            if (coveredPx >= heightPx - 1) {
+                iframe.style.visibility = "hidden"
+                iframe.style.setProperty("pointer-events", "none")
+                iframe.style.setProperty("clip-path", "inset(0 0 100% 0)")
+            } else if (coveredPx > 0) {
+                iframe.style.visibility = "visible"
+                iframe.style.setProperty("pointer-events", "none")
+                iframe.style.setProperty("clip-path", "inset(0 0 ${coveredPx.toInt()}px 0)")
+            } else {
+                iframe.style.visibility = "visible"
+                iframe.style.setProperty("pointer-events", "auto")
+                iframe.style.setProperty("clip-path", "none")
+            }
+        } else {
+            iframe.style.visibility = "visible"
+            iframe.style.setProperty("pointer-events", "auto")
+            iframe.style.setProperty("clip-path", "none")
+        }
+    }
+
+    Box(
+        modifier = modifier
+            .background(Color.Black)
+            .onGloballyPositioned { coordinates ->
+                bounds = coordinates.boundsInWindow()
+            }
+    )
 }

@@ -154,7 +154,7 @@ actual fun parseMixesJson(jsonString: String): List<Pair<ModelData.Audio?, Model
             val host = if (obj.has("host")) obj.optString("host") else null
             val posterUrl = if (obj.has("posterUrl")) obj.optString("posterUrl") else null
 
-            val audio = if (sono != null && sono.contains("mixcloud")) {
+            val audio = if (sono != null && (sono.contains("mixcloud") || sono.contains("soundcloud"))) {
                 ModelData.Audio(
                     id = id,
                     name = name,

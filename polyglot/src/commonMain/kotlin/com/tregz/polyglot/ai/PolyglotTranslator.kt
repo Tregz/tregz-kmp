@@ -21,7 +21,10 @@ class PolyglotGeminiTranslator : PolyglotTranslator {
         targetLanguage: String
     ): Map<String, String>? {
         if (strings.isEmpty()) return emptyMap()
-        val flash = Gemini.flash ?: return null
+        val flash = Gemini.flash ?: run {
+            println("[Polyglot] Gemini.flash is null! Check Secrets.GEMINI_API_KEY")
+            return null
+        }
 
         val prompt = buildString {
             append("Translate the values of the following JSON key-value map into language code '$targetLanguage'. ")
@@ -38,7 +41,8 @@ class PolyglotGeminiTranslator : PolyglotTranslator {
             if (jsonStart == -1 || jsonEnd == -1 || jsonEnd <= jsonStart) return null
             val cleanJson = raw.substring(jsonStart, jsonEnd + 1)
             json.decodeFromString<Map<String, String>>(cleanJson)
-        } catch (_: Throwable) {
+        } catch (ex: Throwable) {
+            println("[Polyglot] Gemini generation error: ${ex.message}")
             null
         }
     }

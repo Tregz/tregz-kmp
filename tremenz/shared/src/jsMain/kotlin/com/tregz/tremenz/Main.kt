@@ -160,11 +160,12 @@ fun main() {
                     currentMedia = null
                     lastAutoAdvancedSongId = null
                 },
-                onOpenLink = { url -> window.location.href = url },
+                onOpenLink = { url -> window.open(url, "_blank") },
                 onPlayMedia = { media ->
                     if (currentMedia == media) {
                         when (media) {
                             is ModelData.Song -> isSongPlaying = !isSongPlaying
+                            is ModelData.Audio -> {}
                             else -> {
                                 if (player.isPlaying) {
                                     player.pause()
@@ -204,7 +205,15 @@ fun main() {
                                     isPreparingVideo = false
                                 }
                             }
-                            else -> {}
+                            is ModelData.Audio -> {
+                                player.stop()
+                                player.element.style.visibility = "hidden"
+                                isVideoPlaying = false
+                                isPreparingVideo = false
+                                isSongPlaying = false
+                                isPreparingSong = false
+                                lastAutoAdvancedSongId = null
+                            }
                         }
                     }
                 }

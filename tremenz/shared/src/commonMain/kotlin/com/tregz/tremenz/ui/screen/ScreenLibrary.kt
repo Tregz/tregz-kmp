@@ -46,6 +46,7 @@ fun ScreenLibrary(
     isVideoPlaying: Boolean,
     isPreparingVideo: Boolean,
     onPlayMedia: (ModelData.Media) -> Unit,
+    onOpenLink: (String) -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val scheme = MaterialTheme.colorScheme
@@ -120,7 +121,7 @@ fun ScreenLibrary(
         }
         if (isAperoExpanded) {
             items(aperoPlaylists) { item ->
-                PlaylistCard(item, currentMedia, isVideoPlaying, isPreparingVideo, onPlayMedia)
+                PlaylistCard(item, currentMedia, isVideoPlaying, isPreparingVideo, onPlayMedia, onOpenLink)
             }
         }
 
@@ -136,7 +137,7 @@ fun ScreenLibrary(
         }
         if (isBistroExpanded) {
             items(bistroPlaylists) { item ->
-                PlaylistCard(item, currentMedia, isVideoPlaying, isPreparingVideo, onPlayMedia)
+                PlaylistCard(item, currentMedia, isVideoPlaying, isPreparingVideo, onPlayMedia, onOpenLink)
             }
         }
 
@@ -152,7 +153,7 @@ fun ScreenLibrary(
         }
         if (isClubExpanded) {
             items(clubPlaylists) { item ->
-                PlaylistCard(item, currentMedia, isVideoPlaying, isPreparingVideo, onPlayMedia)
+                PlaylistCard(item, currentMedia, isVideoPlaying, isPreparingVideo, onPlayMedia, onOpenLink)
             }
         }
     }
@@ -164,13 +165,15 @@ private fun PlaylistCard(
     currentMedia: ModelData.Media?,
     isVideoPlaying: Boolean,
     isPreparingVideo: Boolean,
-    onPlayMedia: (ModelData.Media) -> Unit
+    onPlayMedia: (ModelData.Media) -> Unit,
+    onOpenLink: (String) -> Unit
 ) {
     CardMedia(
         media = item,
         isPlaying = currentMedia == item && (if (item is ModelData.Video) isVideoPlaying else true),
         isPreparing = currentMedia == item && item is ModelData.Video && isPreparingVideo,
-        onPlayClick = { onPlayMedia(item) }
+        onPlayClick = { onPlayMedia(item) },
+        onOpenLink = onOpenLink
     )
 }
 

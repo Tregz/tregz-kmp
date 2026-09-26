@@ -410,6 +410,7 @@ fun App(
                             isVideoPlaying = isVideoPlaying,
                             isPreparingVideo = isPreparingVideo,
                             onPlayMedia = playAndCollapse,
+                            onOpenLink = onOpenLink,
                             modifier = Modifier.fillMaxSize()
                         )
 

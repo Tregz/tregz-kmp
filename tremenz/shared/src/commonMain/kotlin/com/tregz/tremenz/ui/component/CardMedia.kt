@@ -45,7 +45,8 @@ fun CardMedia(
     modifier: Modifier = Modifier,
     isPreparing: Boolean = false,
     onPlayClick: () -> Unit,
-    onInfoClick: (() -> Unit)? = null
+    onInfoClick: (() -> Unit)? = null,
+    onOpenLink: ((String) -> Unit)? = null
 ) {
     var isExpanded by remember { mutableStateOf(false) }
     val scheme = MaterialTheme.colorScheme
@@ -212,6 +213,20 @@ fun CardMedia(
                             color = scheme.outline,
                             fontStyle = FontStyle.Italic,
                             modifier = Modifier.padding(vertical = 4.dp)
+                        )
+                    }
+
+                    val audioUrl = (media as? ModelData.Audio)?.sono
+                    if (!audioUrl.isNullOrBlank()) {
+                        val platform = if (audioUrl.contains("soundcloud")) "SoundCloud" else "Mixcloud"
+                        Text(
+                            text = "Open on $platform ↗",
+                            fontSize = 13.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = scheme.primary,
+                            modifier = Modifier
+                                .clickable { onOpenLink?.invoke(audioUrl) }
+                                .padding(vertical = 4.dp)
                         )
                     }
                 }
