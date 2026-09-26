@@ -1,14 +1,15 @@
 package com.tregz.tremenz.ui.page
 
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.HorizontalDivider
@@ -61,20 +62,23 @@ fun PageNews(
 ) {
     val scheme = MaterialTheme.colorScheme
 
-    Column(
-        modifier = modifier
-            .fillMaxSize()
-            .verticalScroll(rememberScrollState())
+    LazyColumn(
+        modifier = modifier.fillMaxSize(),
+        contentPadding = PaddingValues(bottom = 24.dp)
     ) {
-        PageHeading(
-            title = "News",
-            subtitle = "Releases, residencies and bookings."
-        )
+        item {
+            PageHeading(
+                title = "News",
+                subtitle = "Releases, residencies and bookings."
+            )
+        }
 
         if (entries.isEmpty()) {
-            PageEmptyState(message = "No announcements yet. Check back soon.")
+            item {
+                PageEmptyState(message = "No announcements yet. Check back soon.")
+            }
         } else {
-            entries.forEach { entry ->
+            items(entries) { entry ->
                 Card(
                     modifier = Modifier
                         .fillMaxWidth()

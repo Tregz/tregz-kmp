@@ -20,6 +20,7 @@ import kotlinx.browser.document
 @Composable
 actual fun MediaSurface(player: PlayerMedia, modifier: Modifier) {
     var bounds by remember { mutableStateOf<Rect?>(null) }
+    val overlayTop = LocalPlayerOverlayTop.current
 
     DisposableEffect(player) {
         val element = player.element
@@ -31,14 +32,44 @@ actual fun MediaSurface(player: PlayerMedia, modifier: Modifier) {
         }
     }
 
-    LaunchedEffect(bounds) {
+    LaunchedEffect(bounds, overlayTop) {
         val b = bounds ?: return@LaunchedEffect
         val dpr = kotlinx.browser.window.devicePixelRatio.takeIf { it > 0 } ?: 1.0
         val element = player.element
+        val topPx = (b.top / dpr).toInt()
+        val heightPx = (b.height / dpr).toInt()
+
         element.style.left = "${(b.left / dpr).toInt()}px"
-        element.style.top = "${(b.top / dpr).toInt()}px"
+        element.style.top = "${topPx}px"
         element.style.width = "${(b.width / dpr).toInt()}px"
-        element.style.height = "${(b.height / dpr).toInt()}px"
+        element.style.height = "${heightPx}px"
+
+        if (overlayTop != null) {
+            val coveredPx = heightPx - overlayTop.value
+            if (coveredPx >= heightPx - 1) {
+                element.style.visibility = "hidden"
+                element.style.setProperty("pointer-events", "none")
+                element.style.setProperty("clip-path", "inset(0 0 100% 0)")
+            } else if (coveredPx > 0) {
+                if (player.isPlaying) {
+                    element.style.visibility = "visible"
+                }
+                element.style.setProperty("pointer-events", "none")
+                element.style.setProperty("clip-path", "inset(0 0 ${coveredPx.toInt()}px 0)")
+            } else {
+                if (player.isPlaying) {
+                    element.style.visibility = "visible"
+                }
+                element.style.setProperty("pointer-events", "auto")
+                element.style.setProperty("clip-path", "none")
+            }
+        } else {
+            if (player.isPlaying) {
+                element.style.visibility = "visible"
+            }
+            element.style.setProperty("pointer-events", "auto")
+            element.style.setProperty("clip-path", "none")
+        }
     }
 
     Box(

@@ -85,6 +85,7 @@ kotlin {
 
     sourceSets {
         commonMain.dependencies {
+            implementation(projects.polyglot)
             implementation(projects.quiz.compose)
 
             // Compose

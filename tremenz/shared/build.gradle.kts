@@ -1,3 +1,7 @@
+import org.gradle.api.file.DuplicatesStrategy
+import org.gradle.api.tasks.AbstractCopyTask
+import org.gradle.api.tasks.Copy
+
 plugins {
     alias(libs.plugins.androidMultiplatform)
     alias(libs.plugins.composeMultiplatform)
@@ -26,6 +30,7 @@ kotlin {
 
     sourceSets {
         commonMain.dependencies {
+            implementation(projects.polyglot)
             implementation(libs.compose.runtime)
             implementation(libs.compose.foundation)
             implementation(libs.compose.material3)
@@ -76,4 +81,22 @@ kotlin {
 compose.resources {
     publicResClass = true
     generateResClass = auto
+}
+
+tasks.withType<AbstractCopyTask>().configureEach {
+    duplicatesStrategy = DuplicatesStrategy.INCLUDE
+}
+
+val copyWebpackResources = tasks.register<Copy>("copyWebpackResources") {
+    description = "Copy webpack resources"
+    from(layout.buildDirectory.dir("processedResources/js/main"))
+    into(layout.buildDirectory.dir("kotlin-webpack/js/productionExecutable"))
+}
+
+tasks.named("jsBrowserProductionWebpack") {
+    finalizedBy(copyWebpackResources)
+}
+
+tasks.named("jsBrowserDistribution") {
+    dependsOn(copyWebpackResources)
 }

@@ -3,7 +3,6 @@ package com.tregz.tremenz.ui.component
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
@@ -22,7 +21,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -41,7 +39,6 @@ private val SLIDES: List<DrawableResource> = listOf(
 )
 
 private const val CREDIT_LABEL = "Photos : Alexandre Deslauriers Photographe"
-private const val CREDIT_URL = "https://www.foliomontreal.com/artists/alexandre-deslauriers"
 private const val SLIDE_DURATION_MS = 4000L
 private const val TRANSITION_DURATION_MS = 800
 
@@ -50,7 +47,6 @@ fun CarouselPlayer(
     modifier: Modifier = Modifier
 ) {
     val pagerState = rememberPagerState(initialPage = 0, pageCount = { SLIDES.size })
-    val uriHandler = LocalUriHandler.current
 
     LaunchedEffect(pagerState) {
         while (true) {
@@ -108,10 +104,7 @@ fun CarouselPlayer(
                 text = CREDIT_LABEL,
                 color = Color.White.copy(alpha = 0.9f),
                 fontSize = 11.sp,
-                fontWeight = FontWeight.Medium,
-                modifier = Modifier.clickable {
-                    uriHandler.openUri(CREDIT_URL)
-                }
+                fontWeight = FontWeight.Medium
             )
         }
     }

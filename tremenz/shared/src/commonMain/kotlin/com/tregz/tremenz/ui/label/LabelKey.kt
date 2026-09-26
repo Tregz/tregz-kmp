@@ -18,5 +18,27 @@ enum class LabelKey {
     ROUTE_PHOTOS,
     ROUTE_TRACKS,
     TERMS_MESSAGE,
-    TERMS_TITLE
+    TERMS_TITLE;
+
+    companion object {
+        const val VERSION = 1
+
+        val defaults: Map<String, String> = mapOf(
+            CHANNEL_APERO.name to "Apero",
+            CHANNEL_BISTRO.name to "Bistro",
+            CHANNEL_CLUB.name to "Club",
+            CHANNEL_OFF_AIR.name to "Nothing scheduled this hour",
+            OUTPUT_TITLE.name to "Audio outputs",
+            ROUTE_CHANNELS.name to "Chans",
+            ROUTE_CONTACT.name to "Contact",
+            ROUTE_EDITS.name to "Edits",
+            ROUTE_MIXES.name to "Mixes",
+            ROUTE_NEWS.name to "News",
+            ROUTE_PHOTOS.name to "Photos",
+            ROUTE_TRACKS.name to "Tracks",
+            TERMS_MESSAGE.name to "You must first acknowledge and agree that these recordings are for private use only.",
+            TERMS_TITLE.name to "Terms and Conditions"
+        )
+    }
 }
+

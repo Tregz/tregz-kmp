@@ -57,7 +57,7 @@ You act as a language coach for both English and French user prompts.
 8. **Context Hygiene & Session Boundaries (`context-hygiene`)**: To prevent token inflation, attention drift, and context pollution, agents must proactively evaluate session length. Upon completing a milestone or reaching 15–20 turns, the agent must advise starting a fresh conversation, providing a clickable `conversation://<id>` link, referencing persisted roadmaps in `.agents/roadmaps/`, and offering a clean resumption prompt for the next task. (See `intelligence/Global/.agents/rules/context-hygiene.md`).
 9. **Path Validity & Confidence Assessment (`path-validator`)**: Before modifying code on non-trivial bugs, multi-path design decisions, or architectural refactors, assess solution probability using targeted falsification and the 5-dimension rubric (aiming for $\ge 80\%$ confidence) to prevent blind edits. (See `intelligence/Global/.agents/rules/path-validator.md`).
 10. **Agent Workflow & Custom Commands**: If the user types the word `commit`, or `commit <branch-name>` / `commit <message>`, this is the universal commit trigger. Follow the automated workflow to sync submodules, review changes, clean up, and generate a commit. (See `intelligence/Global/.agents/rules/agent-workflow-commands.md`).
-11. **Web Dev Server Verification**: Automatically run the JS development server (`./gradlew :quiz:shared:jsBrowserDevelopmentRun`) after completing a task that edited website project code. (See `intelligence/Global/.agents/rules/run-js-dev-server.md`).
+11. **Web Dev Server & Bundle Update**: Always update/run the JS development server after completing any task that edited website project code (run `./gradlew :<module>:jsDevelopmentExecutableCompileSync` if the server is already active to hot-reload, or `./gradlew :<module>:jsBrowserDevelopmentRun` to start it). (See `.agents/rules/run-js-dev-server.md`).
 
 ---
 
@@ -92,12 +92,17 @@ xcodebuild -project ios/Tregz.xcodeproj -target App -configuration Debug -showBu
 ```bash
 # Compile shared Kotlin/JS
 ./gradlew :quiz:shared:compileKotlinJs
+./gradlew :tremenz:shared:compileKotlinJs
 
-# Run Web development dev server (Wasm)
-./gradlew :quiz:shared:wasmJsBrowserDevelopmentRun
+# Sync development bundle (updates running webpack dev server)
+./gradlew :tremenz:shared:jsDevelopmentExecutableCompileSync
+./gradlew :quiz:shared:jsDevelopmentExecutableCompileSync
 
-# Run Web development dev server (JS)
+# Run Web development dev server
+./gradlew :tremenz:shared:jsBrowserDevelopmentRun
 ./gradlew :quiz:shared:jsBrowserDevelopmentRun
+./gradlew :quiz:shared:wasmJsBrowserDevelopmentRun
+./gradlew :robbins:jsBrowserDevelopmentRun
 ```
 
 ### Testing & Verification

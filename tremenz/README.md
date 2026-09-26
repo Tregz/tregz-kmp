@@ -39,6 +39,8 @@
 
 Run from the root workspace directory (`/Users/Jerome/Code/Kotlin/Tregz`):
 
+### Android Application Module
+
 ```bash
 # Compile debug APK
 ./gradlew :tremenz:assembleDebug
@@ -49,3 +51,17 @@ Run from the root workspace directory (`/Users/Jerome/Code/Kotlin/Tregz`):
 # Run instrumented tests on active emulator/device
 ./gradlew :tremenz:connectedDebugAndroidTest
 ```
+
+### Web Application Module (`:tremenz:shared`)
+
+```bash
+# Start development webpack dev server on localhost
+./gradlew :tremenz:shared:jsBrowserDevelopmentRun
+
+# Build production bundle
+./gradlew :tremenz:shared:jsBrowserProductionWebpack
+
+# Emulate production hosting locally with Firebase Emulator
+(cd tremenz/shared && firebase emulators:start --only hosting)
+```
+

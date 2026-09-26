@@ -31,7 +31,6 @@ fun ScreenTracks(
     isContinuousMix: Boolean,
     onContinuousMixToggle: (Boolean) -> Unit,
     onPlayMedia: (ModelData.Media) -> Unit,
-    onShowDetails: (ModelData.Media) -> Unit,
     modifier: Modifier = Modifier
 ) {
     val scheme = MaterialTheme.colorScheme
@@ -75,8 +74,7 @@ fun ScreenTracks(
                     // a channel from the Channels tab was the queue until now.
                     ModelRepository.setActiveSongs(songsList)
                     onPlayMedia(song)
-                },
-                onInfoClick = { onShowDetails(song) }
+                }
             )
         }
     }

@@ -2,9 +2,16 @@ package com.tregz.tremenz.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-/** Brand red — the single accent Android and Web share. */
-val TremenzRed = Color(0xFFBF0D00)
-val TremenzRedBright = Color(0xFFFF4433)
+/** Brand orange — high-contrast accent shared across Android and Web. */
+val TremenzOrange = Color(0xFFA23F00)
+val TremenzOrangeBright = Color(0xFFFF8A50)
+val TremenzOrangeContainerDark = Color(0xFF792F00)
+val TremenzOrangeContainerLight = Color(0xFFFFDBCF)
+
+@Deprecated("Replaced by TremenzOrange", ReplaceWith("TremenzOrange"))
+val TremenzRed = TremenzOrange
+@Deprecated("Replaced by TremenzOrangeBright", ReplaceWith("TremenzOrangeBright"))
+val TremenzRedBright = TremenzOrangeBright
 
 /** Darkest surface, sitting behind the scrolling content. */
 val TremenzBlack = Color(0xFF0B080A)

@@ -31,16 +31,22 @@ val MinTabHeight: Dp = 180.dp
 /**
  * Height the persistent player occupies at [viewportWidth], or zero when it is not mounted.
  *
- * It is pinned to 16:9 and to the full width, so its height is a function of width alone — it never
- * gives room back when the viewport is short, which is the whole reason tab content has to overlay
- * it rather than share the column with it.
+ * Constrained by [viewportHeight] so the player stays between the top and bottom toolbars.
  */
+fun playerHeight(
+    viewportWidth: Dp,
+    viewportHeight: Dp = Dp.Infinity,
+    hasPlayer: Boolean
+): Dp = if (hasPlayer) {
+    (viewportWidth / PLAYER_ASPECT).coerceAtMost(viewportHeight)
+} else 0.dp
+
 fun playerHeight(viewportWidth: Dp, hasPlayer: Boolean): Dp =
-    if (hasPlayer) viewportWidth / PLAYER_ASPECT else 0.dp
+    playerHeight(viewportWidth, Dp.Infinity, hasPlayer)
 
 /** Height left for tab content once the player has taken its slice of [viewportHeight]. */
 fun tabContentHeight(viewportWidth: Dp, viewportHeight: Dp, hasPlayer: Boolean): Dp =
-    (viewportHeight - playerHeight(viewportWidth, hasPlayer)).coerceAtLeast(0.dp)
+    (viewportHeight - playerHeight(viewportWidth, viewportHeight, hasPlayer)).coerceAtLeast(0.dp)
 
 /**
  * True when tab content is too short to browse in place and clicking a tab should expand it over
@@ -56,8 +62,8 @@ fun isTabConstrained(
  * Expansion state a tab click lands on.
  *
  * Re-clicking the tab that is already selected toggles expansion (collapsing or expanding the
- * overlay); selecting another tab preserves the current shared expansion state. Without an
- * expandable player state, tabs do not overlay.
+ * overlay); selecting another tab reveals it when collapsed and keeps it revealed when expanded.
+ * Without an expandable player state, tabs do not overlay.
  */
 fun nextTabExpanded(
     canExpand: Boolean,
@@ -66,16 +72,24 @@ fun nextTabExpanded(
 ): Boolean = when {
     !canExpand -> false
     isSameTab -> !isExpanded
-    else -> isExpanded
+    else -> true
 }
 
 /**
  * Top inset of the tab content overlay: flush with the top of the viewport when expanded, docked
- * below the player otherwise. The player itself is never measured against this — it keeps its own
- * 16:9 box either way.
+ * below the player when unconstrained, or retracted to [collapsedPadding] (viewport height) when
+ * constrained so the player / photo carousel is fully revealed.
  */
-fun tabTopPadding(playerHeight: Dp, isExpanded: Boolean): Dp =
-    if (isExpanded) 0.dp else playerHeight
+fun tabTopPadding(
+    playerHeight: Dp,
+    isExpanded: Boolean,
+    isConstrained: Boolean = false,
+    collapsedPadding: Dp = playerHeight
+): Dp = when {
+    isExpanded -> 0.dp
+    isConstrained -> collapsedPadding
+    else -> playerHeight
+}
 
 /**
  * The Web shell's News / Photos / Contact tabs.
@@ -121,7 +135,7 @@ fun ScreenInfo(
 
         when (selectedTabIndex) {
             0 -> PageNews(modifier = Modifier.weight(1f))
-            1 -> PagePhotos(modifier = Modifier.weight(1f))
+            1 -> PagePhotos(onOpenLink = onOpenLink, modifier = Modifier.weight(1f))
             2 -> PageContact(onOpenLink = onOpenLink, modifier = Modifier.weight(1f))
         }
     }

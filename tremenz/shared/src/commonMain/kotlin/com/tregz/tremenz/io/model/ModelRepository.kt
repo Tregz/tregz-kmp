@@ -47,6 +47,27 @@ object ModelRepository {
     fun parseChannels(jsonString: String): Map<String, Map<String, List<ModelData.Song>>> =
         parseMusicVideosJson(jsonString)
 
+    fun parseMixes(jsonString: String): List<Pair<ModelData.Audio?, ModelData.Video>> =
+        parseMixesJson(jsonString)
+
+    /** Replaces or populates the mixes catalogue and republishes to observers. */
+    fun setMixes(pairs: List<Pair<ModelData.Audio?, ModelData.Video>>) {
+        if (ITEMS.isEmpty()) {
+            ITEMS.addAll(listOf(APERO, BISTRO, CLUB))
+        }
+        for (pair in pairs) {
+            val audio = pair.first
+            val video = pair.second
+            if (audio != null) {
+                val idx = ITEMS.indexOfFirst { it is ModelData.Audio && it.id == audio.id }
+                if (idx >= 0) ITEMS[idx] = audio else ITEMS.add(audio)
+            }
+            val idx = ITEMS.indexOfFirst { it is ModelData.Video && it.id == video.id }
+            if (idx >= 0) ITEMS[idx] = video else ITEMS.add(video)
+        }
+        live.value = ITEMS.toList()
+    }
+
     /** Replaces the cached songs and republishes them to observers. */
     fun setSongs(songs: List<ModelData.Song>) {
         SONGS.clear()
@@ -85,7 +106,7 @@ object ModelRepository {
     }
 
     /**
-     * Adds a freshly fetched pair to the catalogue. Resolving [posterUrl] needs cloud storage, so
+     * Adds or updates a pair in the catalogue. Resolving [posterUrl] needs cloud storage, so
      * the caller — the platform [com.tregz.tremenz.io.cloud.CloudSource] — supplies it, or null
      * when the lookup failed.
      */
@@ -94,9 +115,11 @@ object ModelRepository {
         video.posterUrl = posterUrl
 
         if (audio != null) {
-            ITEMS.add(audio)
+            val idx = ITEMS.indexOfFirst { it is ModelData.Audio && it.id == audio.id }
+            if (idx >= 0) ITEMS[idx] = audio else ITEMS.add(audio)
         }
-        ITEMS.add(video)
+        val idx = ITEMS.indexOfFirst { it is ModelData.Video && it.id == video.id }
+        if (idx >= 0) ITEMS[idx] = video else ITEMS.add(video)
         live.value = ITEMS.toList()
     }
 }

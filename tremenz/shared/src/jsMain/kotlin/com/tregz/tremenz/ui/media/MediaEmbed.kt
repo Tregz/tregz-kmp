@@ -400,19 +400,52 @@ actual fun MediaEmbedVideo(
         }
     }
 
-    LaunchedEffect(bounds) {
+    val overlayTop = LocalPlayerOverlayTop.current
+
+    LaunchedEffect(bounds, overlayTop) {
         val b = bounds ?: return@LaunchedEffect
         val dpr = window.devicePixelRatio.takeIf { it > 0 } ?: 1.0
         val left = "${(b.left / dpr).toInt()}px"
-        val top = "${(b.top / dpr).toInt()}px"
+        val topPx = (b.top / dpr).toInt()
+        val heightPx = (b.height / dpr).toInt()
+        val top = "${topPx}px"
         val width = "${(b.width / dpr).toInt()}px"
-        val height = "${(b.height / dpr).toInt()}px"
+        val height = "${heightPx}px"
 
-        listOf(deck1, deck2, deck3).forEach { deck ->
+        val decks = listOf(deck1, deck2, deck3)
+        decks.forEach { deck ->
             deck.style.left = left
             deck.style.top = top
             deck.style.width = width
             deck.style.height = height
+        }
+
+        if (overlayTop != null) {
+            val coveredPx = heightPx - overlayTop.value
+            decks.forEach { deck ->
+                if (coveredPx >= heightPx - 1) {
+                    deck.style.visibility = "hidden"
+                    deck.style.setProperty("pointer-events", "none")
+                    deck.style.setProperty("clip-path", "inset(0 0 100% 0)")
+                } else if (coveredPx > 0) {
+                    if (deck == frameOf(activeDeck)) {
+                        deck.style.visibility = "visible"
+                    }
+                    deck.style.setProperty("pointer-events", "none")
+                    deck.style.setProperty("clip-path", "inset(0 0 ${coveredPx.toInt()}px 0)")
+                } else {
+                    if (deck == frameOf(activeDeck)) {
+                        deck.style.visibility = "visible"
+                    }
+                    deck.style.setProperty("pointer-events", "auto")
+                    deck.style.setProperty("clip-path", "none")
+                }
+            }
+        } else {
+            decks.forEach { deck ->
+                deck.style.setProperty("pointer-events", "auto")
+                deck.style.setProperty("clip-path", "none")
+            }
         }
     }
 

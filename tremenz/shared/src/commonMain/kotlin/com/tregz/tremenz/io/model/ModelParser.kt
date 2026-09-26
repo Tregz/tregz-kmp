@@ -11,3 +11,8 @@ expect fun parseSongsJson(jsonString: String): List<ModelData.Song>
  * hour bucket [ModelChannel.bucketsAt] resolves, then the songs that bucket plays.
  */
 expect fun parseMusicVideosJson(jsonString: String): Map<String, Map<String, List<ModelData.Song>>>
+
+/**
+ * Decodes the `mixes.json` payload into audio/video pairs for the Playlists catalogue.
+ */
+expect fun parseMixesJson(jsonString: String): List<Pair<ModelData.Audio?, ModelData.Video>>

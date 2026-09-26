@@ -1,22 +1,21 @@
 package com.tregz.tremenz.ui.label
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import com.tregz.polyglot.PolyglotManager
+
+private val polyglot by lazy {
+    PolyglotManager(
+        collectionPath = "tremenz_strings",
+        version = LabelKey.VERSION,
+        defaultStrings = LabelKey.defaults
+    )
+}
 
 @Composable
-actual fun labelText(key: LabelKey): String = when (key) {
-    LabelKey.CHANNEL_APERO -> "Apero"
-    LabelKey.CHANNEL_BISTRO -> "Bistro"
-    LabelKey.CHANNEL_CLUB -> "Club"
-    LabelKey.CHANNEL_OFF_AIR -> "Nothing scheduled this hour"
-    LabelKey.OUTPUT_TITLE -> "Audio outputs"
-    LabelKey.ROUTE_CHANNELS -> "Chans"
-    LabelKey.ROUTE_CONTACT -> "Contact"
-    LabelKey.ROUTE_EDITS -> "Edits"
-    LabelKey.ROUTE_MIXES -> "Mixes"
-    LabelKey.ROUTE_NEWS -> "News"
-    LabelKey.ROUTE_PHOTOS -> "Photos"
-    LabelKey.ROUTE_TRACKS -> "Tracks"
-    LabelKey.TERMS_MESSAGE -> "You must first acknowledge and agree that these recordings are for" +
-        " private use only."
-    LabelKey.TERMS_TITLE -> "Terms and Conditions"
+actual fun labelText(key: LabelKey): String {
+    val strings by polyglot.strings.collectAsState()
+    return strings[key.name] ?: LabelKey.defaults[key.name] ?: key.name
 }
+

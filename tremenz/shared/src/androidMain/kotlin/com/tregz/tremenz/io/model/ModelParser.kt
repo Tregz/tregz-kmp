@@ -134,3 +134,87 @@ fun ModelRepository.loadChannels(context: Context) {
         }
     }
 }
+
+actual fun parseMixesJson(jsonString: String): List<Pair<ModelData.Audio?, ModelData.Video>> {
+    val root = JSONObject(jsonString)
+    val pairs = mutableListOf<Pair<ModelData.Audio?, ModelData.Video>>()
+    val keys = root.keys()
+    while (keys.hasNext()) {
+        val category = keys.next()
+        val array = root.optJSONArray(category) ?: continue
+        for (i in 0 until array.length()) {
+            val obj = array.optJSONObject(i) ?: continue
+            val id = obj.optString("id", "")
+            if (id.isEmpty()) continue
+            val name = obj.optString("name", "")
+            val path = obj.optString("path", category)
+            val type = obj.optString("type", "")
+            val year = obj.optLong("year", 0L)
+            val sono = if (obj.has("sono")) obj.optString("sono") else null
+            val host = if (obj.has("host")) obj.optString("host") else null
+            val posterUrl = if (obj.has("posterUrl")) obj.optString("posterUrl") else null
+
+            val audio = if (sono != null && sono.contains("mixcloud")) {
+                ModelData.Audio(
+                    id = id,
+                    name = name,
+                    path = path,
+                    sono = sono,
+                    type = type,
+                    year = year
+                ).also { it.posterUrl = posterUrl }
+            } else null
+
+            val video = ModelData.Video(
+                id = id,
+                host = host,
+                name = name,
+                path = path,
+                type = type,
+                year = year
+            ).also { it.posterUrl = posterUrl }
+
+            val listArray = obj.optJSONArray("list")
+            if (listArray != null) {
+                for (j in 0 until listArray.length()) {
+                    val tObj = listArray.optJSONObject(j) ?: continue
+                    val track = ModelData.Track(
+                        id = tObj.optString("id", ""),
+                        artist = tObj.optString("artist", "Undefined artist"),
+                        cut = if (tObj.has("cut")) tObj.optString("cut") else null,
+                        edition = if (tObj.has("edition")) tObj.optString("edition") else null,
+                        featuring = if (tObj.has("featuring")) tObj.optString("featuring") else null,
+                        mix = if (tObj.has("mix")) tObj.optString("mix") else null,
+                        title = tObj.optString("title", "Undefined title")
+                    )
+                    audio?.list?.add(track)
+                    video.list.add(track)
+                }
+            }
+
+            pairs.add(Pair(audio, video))
+        }
+    }
+    return pairs
+}
+
+private var isLoadingMixes = false
+
+/** Reads the bundled `mixes.json` asset into the repository. */
+fun ModelRepository.loadMixes(context: Context) {
+    if (ITEMS.any { it is ModelData.Media } || isLoadingMixes) return
+    isLoadingMixes = true
+    val assets = context.applicationContext.assets
+    CoroutineScope(Dispatchers.IO).launch {
+        try {
+            val jsonString = assets.open("mixes.json")
+                .bufferedReader()
+                .use { it.readText() }
+            setMixes(parseMixesJson(jsonString))
+        } catch (e: Exception) {
+            Log.e(TAG, "Error loading mixes.json", e)
+        } finally {
+            isLoadingMixes = false
+        }
+    }
+}

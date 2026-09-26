@@ -8,6 +8,7 @@ import android.content.Intent
 import android.content.IntentFilter
 import android.content.ServiceConnection
 import android.content.SharedPreferences
+import android.media.MediaPlayer
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
@@ -16,7 +17,10 @@ import android.util.Log
 import androidx.activity.OnBackPressedCallback
 import androidx.activity.compose.setContent
 import androidx.appcompat.app.AppCompatActivity
+import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.core.content.edit
 import com.google.android.gms.cast.MediaInfo
 import com.google.android.gms.cast.MediaLoadRequestData
@@ -41,6 +45,7 @@ import com.tregz.tremenz.io.cast.CastView
 import com.tregz.tremenz.io.cloud.CloudSource
 import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.io.model.ModelRepository
+import com.tregz.tremenz.io.model.loadMixes
 import com.tregz.tremenz.io.model.loadSongs
 import com.tregz.tremenz.io.notify.NotifyService
 import com.tregz.tremenz.io.player.PlayerMedia
@@ -202,10 +207,14 @@ class MainActivity : AppCompatActivity(), CastView {
         }
 
         isContinuousMixState.value = prefs.getBoolean("continuous_mix", true)
+        ModelRepository.loadMixes(this)
         ModelRepository.loadSongs(this)
 
         setContent {
             TregzTheme {
+                var hasAcceptedTerms by remember {
+                    mutableStateOf(prefs.getBoolean("terms", false))
+                }
                 App(
                     currentMedia = currentMediaState.value,
                     player = player,
@@ -225,8 +234,11 @@ class MainActivity : AppCompatActivity(), CastView {
                         prefs.edit().putBoolean("continuous_mix", enabled).apply()
                     },
                     fsNotification = fsNotification,
-                    hasAcceptedTerms = prefs.getBoolean("terms", false),
-                    onAcceptTerms = { prefs.edit { putBoolean("terms", true) } },
+                    hasAcceptedTerms = hasAcceptedTerms,
+                    onAcceptTerms = {
+                        hasAcceptedTerms = true
+                        prefs.edit { putBoolean("terms", true) }
+                    },
                     onStopPlayback = { stopPlayback() },
                     onOpenLink = { url -> openLink(url) },
                     onPlayMedia = { mediaItem -> playMedia(mediaItem) }
@@ -336,6 +348,19 @@ class MainActivity : AppCompatActivity(), CastView {
             isPreparingVideoState.value = false
             isVideoPlayingState.value = false
             false
+        }
+        player.video.setOnInfoListener { _, what, _ ->
+            when (what) {
+                MediaPlayer.MEDIA_INFO_BUFFERING_START -> {
+                    isPreparingVideoState.value = true
+                    true
+                }
+                MediaPlayer.MEDIA_INFO_BUFFERING_END -> {
+                    isPreparingVideoState.value = false
+                    true
+                }
+                else -> false
+            }
         }
         player.video.setDataSource(this, uri)
         player.video.prepareAsync()

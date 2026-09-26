@@ -44,7 +44,7 @@ class WebExtensionTest {
         assertTrue("HTML should contain dual deck elements player_1 and player_2", html.contains("id=\"player_1\"") && html.contains("id=\"player_2\""))
         assertTrue("HTML should define fader_In function", html.contains("function fader_In()"))
         assertTrue("HTML should define faderOut function", html.contains("function faderOut()"))
-        assertTrue("HTML should define delayedFadeOut function", html.contains("function delayedFadeOut()"))
+        assertTrue("HTML should define startCrossFade function", html.contains("function startCrossFade()"))
         assertTrue("HTML should define setContinuousMix function", html.contains("function setContinuousMix(enabled)"))
     }
 }

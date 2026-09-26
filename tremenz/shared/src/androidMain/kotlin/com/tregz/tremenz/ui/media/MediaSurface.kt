@@ -1,3 +1,5 @@
+@file:JvmName("MediaSurfaceAndroid")
+
 package com.tregz.tremenz.ui.media
 
 import android.view.SurfaceView

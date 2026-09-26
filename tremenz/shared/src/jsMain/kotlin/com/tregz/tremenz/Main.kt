@@ -10,6 +10,7 @@ import androidx.compose.ui.window.ComposeViewport
 import com.tregz.tremenz.io.cloud.CloudSource
 import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.io.model.ModelRepository
+import com.tregz.tremenz.io.model.loadMixes
 import com.tregz.tremenz.io.model.loadSongs
 import com.tregz.tremenz.io.player.PlayerMedia
 import com.tregz.tremenz.ui.theme.TregzTheme
@@ -27,22 +28,20 @@ fun main() {
             var isSongPlaying by remember { mutableStateOf(false) }
             var isPreparingSong by remember { mutableStateOf(false) }
             var isContinuousMix by remember { mutableStateOf(true) }
-            var hasAcceptedTerms by remember { mutableStateOf(false) }
+            var hasAcceptedTerms by remember { mutableStateOf(isTermsAccepted()) }
 
             val player = remember { PlayerMedia() }
             val cloud = remember { CloudSource() }
 
             LaunchedEffect(cloud) {
-                cloud.sync()
+                ModelRepository.loadMixes()
                 ModelRepository.loadSongs()
+                cloud.sync()
             }
 
             LaunchedEffect(player) {
                 val element = player.element
                 element.addEventListener("canplay", EventListener {
-                    isPreparingVideo = false
-                    isVideoPlaying = true
-                    element.style.visibility = "visible"
                     player.start()
                 })
                 element.addEventListener("playing", EventListener {
@@ -50,8 +49,12 @@ fun main() {
                     isVideoPlaying = true
                     element.style.visibility = "visible"
                 })
+                element.addEventListener("waiting", EventListener {
+                    isPreparingVideo = true
+                    element.style.visibility = "hidden"
+                })
                 element.addEventListener("pause", EventListener {
-                    isVideoPlaying = false
+                    if (!isPreparingVideo) isVideoPlaying = false
                 })
                 element.addEventListener("ended", EventListener {
                     isVideoPlaying = false
@@ -144,7 +147,10 @@ fun main() {
                 onContinuousMixToggle = { isContinuousMix = it },
                 fsNotification = null,
                 hasAcceptedTerms = hasAcceptedTerms,
-                onAcceptTerms = { hasAcceptedTerms = true },
+                onAcceptTerms = {
+                    hasAcceptedTerms = true
+                    saveTermsAccepted()
+                },
                 onStopPlayback = {
                     player.stop()
                     isVideoPlaying = false
@@ -193,6 +199,7 @@ fun main() {
                                 val url = media.mediaUrl
                                 if (url != null) {
                                     player.load(url)
+                                    player.start()
                                 } else {
                                     isPreparingVideo = false
                                 }
@@ -203,5 +210,23 @@ fun main() {
                 }
             )
         }
+    }
+}
+
+private const val STORAGE_KEY_TERMS = "terms"
+
+private fun isTermsAccepted(): Boolean {
+    return try {
+        window.localStorage.getItem(STORAGE_KEY_TERMS) == "true"
+    } catch (_: Throwable) {
+        false
+    }
+}
+
+private fun saveTermsAccepted() {
+    try {
+        window.localStorage.setItem(STORAGE_KEY_TERMS, "true")
+    } catch (_: Throwable) {
+        // Storage access may be blocked in some browser settings
     }
 }

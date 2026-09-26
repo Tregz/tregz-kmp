@@ -135,4 +135,71 @@ class ModelRepositoryTest {
         assertEquals("bistro", ModelRepository.ITEMS[1].name.lowercase())
         assertEquals("club", ModelRepository.ITEMS[2].name.lowercase())
     }
+
+    @Test
+    fun testParseMixesJson() {
+        val sampleJson = """
+            {
+              "apero": [
+                {
+                  "id": "mix1",
+                  "name": "chillmix",
+                  "path": "apero",
+                  "type": "mp4",
+                  "year": 2024,
+                  "sono": "https://www.mixcloud.com/tremenz/chillmix/",
+                  "host": "https://dropbox.com/mix1.mp4",
+                  "posterUrl": "https://storage.googleapis.com/ps_chillmix.jpg",
+                  "list": [
+                    {
+                      "id": "01",
+                      "artist": "Artist A",
+                      "title": "Track 1",
+                      "cut": "Edit",
+                      "mix": "Remix"
+                    }
+                  ]
+                }
+              ]
+            }
+        """.trimIndent()
+
+        val pairs = ModelRepository.parseMixes(sampleJson)
+        assertEquals(1, pairs.size)
+        val (audio, video) = pairs[0]
+
+        assertNotNull(audio)
+        assertEquals("mix1", audio!!.id)
+        assertEquals("chillmix", audio.name)
+        assertEquals("apero", audio.path)
+        assertEquals("https://storage.googleapis.com/ps_chillmix.jpg", audio.posterUrl)
+        assertEquals(1, audio.list.size)
+        assertEquals("Artist A", audio.list[0].artist)
+
+        assertEquals("mix1", video.id)
+        assertEquals("https://dropbox.com/mix1.mp4?&raw=1", video.mediaUrl)
+        assertEquals("https://storage.googleapis.com/ps_chillmix.jpg", video.posterUrl)
+        assertEquals(1, video.list.size)
+    }
+
+    @Test
+    fun testSetMixesAndUpsertDeduplication() {
+        ModelRepository.clear()
+        assertEquals(3, ModelRepository.ITEMS.size) // 3 sections
+
+        val video1 = ModelData.Video("v1", "https://dropbox.com/v1", "vid1", "apero", "mp4", 2024)
+        val audio1 = ModelData.Audio("v1", "vid1", "apero", "https://mixcloud.com/v1", "mp4", 2024)
+
+        ModelRepository.setMixes(listOf(Pair(audio1, video1)))
+        assertEquals(5, ModelRepository.ITEMS.size) // 3 sections + 1 audio + 1 video
+
+        // Calling add() with the same ID (e.g. from live Firebase sync) should update in place, not duplicate
+        val updatedVideo = ModelData.Video("v1", "https://dropbox.com/v1_updated", "vid1", "apero", "mp4", 2024)
+        ModelRepository.add(audio1, updatedVideo, "https://storage.googleapis.com/ps_updated.jpg")
+
+        assertEquals(5, ModelRepository.ITEMS.size) // Still 5 items
+        val retrievedVideo = ModelRepository.ITEMS.filterIsInstance<ModelData.Video>().first { it.id == "v1" }
+        assertEquals("https://storage.googleapis.com/ps_updated.jpg", retrievedVideo.posterUrl)
+        assertEquals("https://dropbox.com/v1_updated?&raw=1", retrievedVideo.mediaUrl)
+    }
 }

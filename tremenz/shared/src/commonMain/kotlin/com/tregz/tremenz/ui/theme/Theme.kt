@@ -8,13 +8,13 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
 private val BrandDarkScheme = darkColorScheme(
-    primary = TremenzRed,
-    onPrimary = Color.White,
-    primaryContainer = TremenzPlum,
-    onPrimaryContainer = TremenzOnSurface,
-    secondary = TremenzRedBright,
-    onSecondary = Color.White,
-    tertiary = TremenzRedBright,
+    primary = TremenzOrangeBright,
+    onPrimary = Color(0xFF561E00),
+    primaryContainer = TremenzOrangeContainerDark,
+    onPrimaryContainer = Color(0xFFFFDBCF),
+    secondary = TremenzOrangeBright,
+    onSecondary = Color(0xFF561E00),
+    tertiary = TremenzOrangeBright,
     onTertiary = Color.White,
     background = TremenzBlack,
     onBackground = TremenzOnSurface,
@@ -26,9 +26,11 @@ private val BrandDarkScheme = darkColorScheme(
 )
 
 private val BrandLightScheme = lightColorScheme(
-    primary = TremenzRed,
+    primary = TremenzOrange,
     onPrimary = Color.White,
-    secondary = TremenzRedBright,
+    primaryContainer = TremenzOrangeContainerLight,
+    onPrimaryContainer = Color(0xFF380D00),
+    secondary = TremenzOrange,
     onSecondary = Color.White,
     tertiary = TremenzPlum,
     onTertiary = Color.White

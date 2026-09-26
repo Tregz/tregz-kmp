@@ -115,3 +115,84 @@ fun ModelRepository.loadChannels() {
         }
     }
 }
+
+actual fun parseMixesJson(jsonString: String): List<Pair<ModelData.Audio?, ModelData.Video>> {
+    val root = JSON.parse<Json>(jsonString)
+    val pairs = mutableListOf<Pair<ModelData.Audio?, ModelData.Video>>()
+    for (category in keysOf(root)) {
+        val listArray = root[category] as? Array<*> ?: continue
+        for (item in listArray) {
+            val obj = item as? Json ?: continue
+            val id = obj["id"] as? String ?: continue
+            val name = obj["name"] as? String ?: ""
+            val path = obj["path"] as? String ?: category
+            val type = obj["type"] as? String ?: ""
+            val year = (obj["year"] as? Number)?.toLong() ?: 0L
+            val sono = obj["sono"] as? String
+            val host = obj["host"] as? String
+            val posterUrl = obj["posterUrl"] as? String
+
+            val audio = if (sono != null && sono.contains("mixcloud")) {
+                ModelData.Audio(
+                    id = id,
+                    name = name,
+                    path = path,
+                    sono = sono,
+                    type = type,
+                    year = year
+                ).also { it.posterUrl = posterUrl }
+            } else null
+
+            val video = ModelData.Video(
+                id = id,
+                host = host,
+                name = name,
+                path = path,
+                type = type,
+                year = year
+            ).also { it.posterUrl = posterUrl }
+
+            val tracksArray = obj["list"] as? Array<*>
+            if (tracksArray != null) {
+                for (tEntry in tracksArray) {
+                    val tObj = tEntry as? Json ?: continue
+                    val track = ModelData.Track(
+                        id = tObj["id"] as? String ?: "",
+                        artist = tObj["artist"] as? String ?: "Undefined artist",
+                        cut = tObj["cut"] as? String,
+                        edition = tObj["edition"] as? String,
+                        featuring = tObj["featuring"] as? String,
+                        mix = tObj["mix"] as? String,
+                        title = tObj["title"] as? String ?: "Undefined title"
+                    )
+                    audio?.list?.add(track)
+                    video.list.add(track)
+                }
+            }
+
+            pairs.add(Pair(audio, video))
+        }
+    }
+    return pairs
+}
+
+private var isLoadingMixes = false
+
+/**
+ * Fetches `mixes.json` — the bundled mixes catalogue — for instant display on page load.
+ */
+fun ModelRepository.loadMixes() {
+    if (ITEMS.any { it is ModelData.Media } || isLoadingMixes) return
+    isLoadingMixes = true
+    MainScope().launch {
+        try {
+            val response = window.fetch("mixes.json", js("{}")).await()
+            val text = response.text().await()
+            setMixes(parseMixesJson(text))
+        } catch (e: Throwable) {
+            console.error("Error loading mixes.json: ", e)
+        } finally {
+            isLoadingMixes = false
+        }
+    }
+}

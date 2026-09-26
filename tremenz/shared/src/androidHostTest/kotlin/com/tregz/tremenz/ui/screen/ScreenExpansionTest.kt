@@ -27,6 +27,12 @@ class ScreenExpansionTest {
     }
 
     @Test
+    fun playerHeightIsConstrainedByViewportHeight() {
+        assertEquals(wideHeight.value, playerHeight(wideWidth, wideHeight, hasPlayer = true).value, 0.01f)
+        assertEquals(225f, playerHeight(tallWidth, tallHeight, hasPlayer = true).value, 0.01f)
+    }
+
+    @Test
     fun playerHeightIsZeroWhenPlayerIsNotMounted() {
         assertEquals(0f, playerHeight(wideWidth, hasPlayer = false).value, 0.01f)
     }
@@ -96,9 +102,9 @@ class ScreenExpansionTest {
     }
 
     @Test
-    fun clickingAnotherTabPreservesExpansionWhenExpandable() {
-        assertFalse(nextTabExpanded(canExpand = true, isExpanded = false, isSameTab = false))
-        assertTrue(nextTabExpanded(canExpand = true, isExpanded = true, isSameTab = false))
+    fun clickingAnotherTabRevealsWhenCollapsedAndPreservesExpansionWhenExpandable() {
+        assertTrue("Clicking another tab when collapsed reveals the tab", nextTabExpanded(canExpand = true, isExpanded = false, isSameTab = false))
+        assertTrue("Clicking another tab when expanded stays revealed", nextTabExpanded(canExpand = true, isExpanded = true, isSameTab = false))
     }
 
     @Test
@@ -117,10 +123,22 @@ class ScreenExpansionTest {
     }
 
     @Test
+    fun collapsedConstrainedContentRetractsToViewportHeight() {
+        val height = playerHeight(wideWidth, hasPlayer = true)
+
+        assertEquals(
+            wideHeight.value,
+            tabTopPadding(height, isExpanded = false, isConstrained = true, collapsedPadding = wideHeight).value,
+            0.01f
+        )
+    }
+
+    @Test
     fun expandedContentStartsAtTheTopOfTheViewport() {
         val height = playerHeight(wideWidth, hasPlayer = true)
 
         assertEquals(0f, tabTopPadding(height, isExpanded = true).value, 0.01f)
+        assertEquals(0f, tabTopPadding(height, isExpanded = true, isConstrained = true, collapsedPadding = wideHeight).value, 0.01f)
     }
 
     @Test

@@ -8,7 +8,7 @@ actual class PlayerMedia actual constructor() {
     val element: HTMLVideoElement =
         (document.createElement("video") as HTMLVideoElement).apply {
             autoplay = false
-            controls = false
+            controls = true
             setAttribute("playsinline", "true")
             setAttribute("webkit-playsinline", "true")
             style.position = "fixed"
@@ -42,5 +42,6 @@ actual class PlayerMedia actual constructor() {
         element.currentTime = 0.0
         element.removeAttribute("src")
         element.load()
+        element.style.visibility = "hidden"
     }
 }

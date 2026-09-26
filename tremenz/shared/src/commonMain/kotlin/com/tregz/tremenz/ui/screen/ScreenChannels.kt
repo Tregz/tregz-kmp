@@ -12,8 +12,8 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -120,6 +120,8 @@ private fun CardChannel(
     val isOffAir = count == 0
 
     Card(
+        onClick = onPlayClick,
+        enabled = !isOffAir,
         modifier = Modifier
             .fillMaxWidth()
             .padding(horizontal = 12.dp, vertical = 6.dp),
@@ -146,7 +148,7 @@ private fun CardChannel(
             Column(modifier = Modifier.weight(1f)) {
                 Text(
                     text = label,
-                    color = Color.White,
+                    color = if (isPlaying) scheme.primary else Color.White,
                     fontSize = 16.sp,
                     fontWeight = FontWeight.Bold
                 )
@@ -161,15 +163,11 @@ private fun CardChannel(
                 )
             }
 
-            IconButton(
-                onClick = onPlayClick,
-                enabled = !isOffAir
-            ) {
-                Icon(
-                    painter = iconPainter(if (isPlaying) IconKey.PAUSE else IconKey.PLAY),
-                    contentDescription = if (isPlaying) "Pause" else "Play",
-                    tint = if (isOffAir) Color.DarkGray else Color(0xFFBF0D00),
-                    modifier = Modifier.size(32.dp)
+            if (isPreparing) {
+                CircularProgressIndicator(
+                    color = scheme.primary,
+                    modifier = Modifier.size(24.dp),
+                    strokeWidth = 2.5.dp
                 )
             }
         }

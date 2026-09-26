@@ -7,34 +7,41 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Snackbar
+import androidx.compose.material3.SnackbarDuration
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
@@ -49,6 +56,7 @@ import com.tregz.tremenz.ui.icon.IconKey
 import com.tregz.tremenz.ui.icon.iconPainter
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
+import com.tregz.tremenz.ui.media.LocalPlayerOverlayTop
 import com.tregz.tremenz.ui.media.MediaCast
 import com.tregz.tremenz.ui.route.RouteKey
 import com.tregz.tremenz.ui.route.routeSet
@@ -103,31 +111,31 @@ fun App(
     val router = rememberAudioRouter()
 
     var route by remember(routes) { mutableStateOf(routes.first()) }
-    var showTermsDialog by remember { mutableStateOf(!hasAcceptedTerms) }
+    var termsAccepted by remember(hasAcceptedTerms) { mutableStateOf(hasAcceptedTerms) }
     var showOutputDialog by remember { mutableStateOf(false) }
-    var trackDetails by remember { mutableStateOf<ModelData.Media?>(null) }
     var isInfoOpen by remember { mutableStateOf(false) }
 
     // Whether the content area is too short for a tab to be readable under the player, and whether
     // the tab is currently lifted over it. Measured in the scaffold body, read here because the
     // navigation bar is the other place a tab click can toggle the overlay.
-    var canExpandTabs by remember { mutableStateOf(false) }
+    var canExpandTabs by remember { mutableStateOf(true) }
     var isTabExpanded by remember { mutableStateOf(false) }
 
-    if (showTermsDialog) {
-        AlertDialog(
-            onDismissRequest = { },
-            title = { Text(labelText(LabelKey.TERMS_TITLE)) },
-            text = { Text(labelText(LabelKey.TERMS_MESSAGE)) },
-            confirmButton = {
-                TextButton(onClick = {
-                    onAcceptTerms()
-                    showTermsDialog = false
-                }) {
-                    Text("Agree")
-                }
+    val snackbarHostState = remember { SnackbarHostState() }
+    val termsMessage = labelText(LabelKey.TERMS_MESSAGE)
+
+    LaunchedEffect(termsAccepted, termsMessage) {
+        if (!termsAccepted) {
+            val result = snackbarHostState.showSnackbar(
+                message = termsMessage,
+                actionLabel = "Agree",
+                duration = SnackbarDuration.Indefinite
+            )
+            if (result == SnackbarResult.ActionPerformed) {
+                termsAccepted = true
+                onAcceptTerms()
             }
-        )
+        }
     }
 
     if (showOutputDialog) {
@@ -160,12 +168,6 @@ fun App(
         )
     }
 
-    trackDetails?.let { selectedMedia ->
-        SheetMediaDetails(
-            media = selectedMedia,
-            onDismiss = { trackDetails = null }
-        )
-    }
 
     // Rotating a phone is a request for full screen playback. A browser window is landscape almost
     // always, so the Web shell keeps its navigation instead — see isImmersiveLandscape().
@@ -239,7 +241,7 @@ fun App(
                     routes.forEach { destination ->
                         val title = labelText(destination.label)
                         NavigationBarItem(
-                            selected = route == destination,
+                            selected = route == destination && (!canExpandTabs || isTabExpanded),
                             onClick = {
                                 isTabExpanded = nextTabExpanded(
                                     canExpand = canExpandTabs,
@@ -271,6 +273,16 @@ fun App(
                     }
                 }
             }
+        },
+        snackbarHost = {
+            SnackbarHost(hostState = snackbarHostState) { data ->
+                Snackbar(
+                    snackbarData = data,
+                    containerColor = scheme.surfaceVariant,
+                    contentColor = scheme.onSurface,
+                    actionColor = scheme.primary
+                )
+            }
         }
     ) { innerPadding ->
         BoxWithConstraints(
@@ -280,40 +292,98 @@ fun App(
                 .background(scheme.background)
         ) {
             val hasPlayer = !isInfoOpen && (route.hasPlayer || currentMedia != null)
+            val availableTabHeight = tabContentHeight(maxWidth, maxHeight, hasPlayer)
+            val isConstrained = isTabConstrained(availableTabHeight, hasPlayer)
 
-            // The player is pinned to 16:9 across the full width. On all viewport heights, the
-            // tab content can be expanded over the player or collapsed back to reveal it.
-            SideEffect { canExpandTabs = hasPlayer }
+            SideEffect {
+                if (canExpandTabs != isConstrained) {
+                    canExpandTabs = isConstrained
+                    if (!isConstrained) {
+                        isTabExpanded = false
+                    }
+                }
+            }
+
+            val actualPlayerHeight = playerHeight(maxWidth, maxHeight, hasPlayer)
 
             val topPadding by animateDpAsState(
                 targetValue = tabTopPadding(
-                    playerHeight = playerHeight(maxWidth, hasPlayer),
-                    isExpanded = hasPlayer && isTabExpanded
+                    playerHeight = actualPlayerHeight,
+                    isExpanded = hasPlayer && isTabExpanded,
+                    isConstrained = isConstrained,
+                    collapsedPadding = maxHeight
                 ),
                 label = "TabTopPadding"
             )
 
+            val playAndCollapse: (ModelData.Media) -> Unit = { media ->
+                isTabExpanded = false
+                onPlayMedia(media)
+            }
+
+            var lastMedia by remember { mutableStateOf(currentMedia) }
+            LaunchedEffect(currentMedia) {
+                if (currentMedia != null && currentMedia != lastMedia) {
+                    lastMedia = currentMedia
+                    isTabExpanded = false
+                }
+            }
+
+            LaunchedEffect(isVideoPlaying) {
+                if (isVideoPlaying && isTabExpanded) {
+                    isTabExpanded = false
+                }
+            }
+
+            LaunchedEffect(isSongPlaying) {
+                if (isSongPlaying && isTabExpanded) {
+                    isTabExpanded = false
+                }
+            }
+
             // 16:9 Video/Audio Player container. It stays mounted while browsing a page-only
             // destination so that navigating away does not tear down playback.
             if (hasPlayer) {
-                ContainerPlayer(
-                    mediaItem = currentMedia,
-                    player = player,
-                    isPreparingVideo = isPreparingVideo,
-                    isVideoPlaying = isVideoPlaying,
-                    onVideoPlayToggle = onVideoPlayToggle,
-                    isPreparingSong = isPreparingSong,
-                    isSongPlaying = isSongPlaying,
-                    onSongPlayToggle = onSongPlayToggle,
-                    onSongStateChange = onSongStateChange,
-                    onSongError = onSongError,
-                    onSongEnding = onSongEnding,
-                    onSongAdDetected = onSongAdDetected,
-                    fsNotification = fsNotification,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .aspectRatio(16f / 9f)
-                )
+                CompositionLocalProvider(
+                    LocalPlayerOverlayTop provides if (canExpandTabs) topPadding else null
+                ) {
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(actualPlayerHeight)
+                            .background(Color.Black),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        ContainerPlayer(
+                            mediaItem = currentMedia,
+                            player = player,
+                            isPreparingVideo = isPreparingVideo,
+                            isVideoPlaying = isVideoPlaying,
+                            onVideoPlayToggle = { play ->
+                                if (play) {
+                                    isTabExpanded = false
+                                }
+                                onVideoPlayToggle(play)
+                            },
+                            isPreparingSong = isPreparingSong,
+                            isSongPlaying = isSongPlaying,
+                            onSongPlayToggle = { play ->
+                                if (play) {
+                                    isTabExpanded = false
+                                }
+                                onSongPlayToggle(play)
+                            },
+                            onSongStateChange = onSongStateChange,
+                            onSongError = onSongError,
+                            onSongEnding = onSongEnding,
+                            onSongAdDetected = onSongAdDetected,
+                            fsNotification = fsNotification,
+                            modifier = Modifier
+                                .fillMaxHeight()
+                                .aspectRatio(16f / 9f)
+                        )
+                    }
+                }
             }
 
             // Drawn over the player, opaque, and inset from the top by everything the player takes
@@ -339,8 +409,7 @@ fun App(
                             currentMedia = currentMedia,
                             isVideoPlaying = isVideoPlaying,
                             isPreparingVideo = isPreparingVideo,
-                            onPlayMedia = onPlayMedia,
-                            onShowDetails = { trackDetails = it },
+                            onPlayMedia = playAndCollapse,
                             modifier = Modifier.fillMaxSize()
                         )
 
@@ -350,8 +419,7 @@ fun App(
                             isPreparingSong = isPreparingSong,
                             isContinuousMix = isContinuousMix,
                             onContinuousMixToggle = onContinuousMixToggle,
-                            onPlayMedia = onPlayMedia,
-                            onShowDetails = { trackDetails = it },
+                            onPlayMedia = playAndCollapse,
                             modifier = Modifier.fillMaxSize()
                         )
 
@@ -359,7 +427,7 @@ fun App(
                             currentMedia = currentMedia,
                             isSongPlaying = isSongPlaying,
                             isPreparingSong = isPreparingSong,
-                            onPlayMedia = onPlayMedia,
+                            onPlayMedia = playAndCollapse,
                             modifier = Modifier.fillMaxSize()
                         )
                     }
@@ -369,93 +437,3 @@ fun App(
     }
 }
 
-/** Track listing and credits for the media a card's info button points at. */
-@OptIn(ExperimentalMaterial3Api::class)
-@Composable
-private fun SheetMediaDetails(
-    media: ModelData.Media,
-    onDismiss: () -> Unit
-) {
-    val scheme = MaterialTheme.colorScheme
-
-    ModalBottomSheet(onDismissRequest = onDismiss) {
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(16.dp)
-        ) {
-            Text(
-                text = media.toString(),
-                fontSize = 20.sp,
-                fontWeight = FontWeight.Bold,
-                modifier = Modifier.padding(bottom = 8.dp)
-            )
-            Text(
-                text = "Release Year: ${if (media.year > 0) media.year else "N/A"}",
-                fontSize = 14.sp,
-                color = scheme.outline,
-                modifier = Modifier.padding(bottom = 8.dp)
-            )
-            if (media is ModelData.Song) {
-                if (!media.featuring.isNullOrBlank()) {
-                    Text(
-                        text = "Featuring: ${media.featuring}",
-                        fontSize = 14.sp,
-                        color = scheme.onSurfaceVariant,
-                        modifier = Modifier.padding(bottom = 4.dp)
-                    )
-                }
-                if (!media.mixedBy.isNullOrBlank()) {
-                    Text(
-                        text = "Mixed by: ${media.mixedBy}",
-                        fontSize = 14.sp,
-                        color = scheme.onSurfaceVariant,
-                        modifier = Modifier.padding(bottom = 4.dp)
-                    )
-                }
-                if (!media.genre.isNullOrBlank()) {
-                    Text(
-                        text = "Genre: ${media.genre}",
-                        fontSize = 14.sp,
-                        color = scheme.onSurfaceVariant,
-                        modifier = Modifier.padding(bottom = 4.dp)
-                    )
-                }
-                Text(
-                    text = "YouTube ID: ${media.id}",
-                    fontSize = 12.sp,
-                    color = scheme.outline,
-                    modifier = Modifier.padding(top = 4.dp, bottom = 8.dp)
-                )
-            }
-            if (media.list.isNotEmpty()) {
-                HorizontalDivider()
-                LazyColumn(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .heightIn(max = 400.dp)
-                ) {
-                    items(media.list) { track ->
-                        Column(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .padding(vertical = 8.dp)
-                        ) {
-                            Text(
-                                text = track.name,
-                                fontWeight = FontWeight.SemiBold,
-                                fontSize = 16.sp
-                            )
-                            Text(
-                                text = track.author,
-                                fontSize = 14.sp,
-                                color = scheme.outline
-                            )
-                        }
-                        HorizontalDivider()
-                    }
-                }
-            }
-        }
-    }
-}
