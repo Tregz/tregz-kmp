@@ -42,3 +42,5 @@ environment/.env.*
 tregz-secrets.zip
 environment/tregz-secrets.zip
 environment/*.zip
+**/webpack.config.d/env.js
+**/assets/env
