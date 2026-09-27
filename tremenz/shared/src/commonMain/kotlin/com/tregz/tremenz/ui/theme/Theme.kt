@@ -8,14 +8,14 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
 private val BrandDarkScheme = darkColorScheme(
-    primary = TremenzOrangeBright,
+    primary = TremenzCoralBright,
     onPrimary = TremenzMaroon,
-    primaryContainer = TremenzOrangeContainerDark,
-    onPrimaryContainer = Color(0xFFFFDBCF),
-    secondary = TremenzOrangeBright,
+    primaryContainer = TremenzCrimsonContainerDark,
+    onPrimaryContainer = TremenzCoralContainerLight,
+    secondary = TremenzCoralBright,
     onSecondary = TremenzMaroon,
-    tertiary = TremenzOrangeBright,
-    onTertiary = Color.White,
+    tertiary = TremenzStageGold,
+    onTertiary = TremenzStageGoldDark,
     background = TremenzBlack,
     onBackground = TremenzOnSurface,
     surface = TremenzCharcoal,

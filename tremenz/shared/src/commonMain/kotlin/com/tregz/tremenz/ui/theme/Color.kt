@@ -13,8 +13,22 @@ val TremenzRed = TremenzOrange
 @Deprecated("Replaced by TremenzOrangeBright", ReplaceWith("TremenzOrangeBright"))
 val TremenzRedBright = TremenzOrangeBright
 
-/** Deep maroon tone sampled from stage lighting and brand roots. */
-val TremenzMaroon = Color(0xFF540A16)
+/** Deep wine maroon sampled from photo shadows and shirt. */
+val TremenzMaroonWine = Color(0xFF540A16)
+
+/** Rich crimson maroon matching the original Android seed palette and stage light beams (Tone 20). */
+val TremenzMaroonCrimson = Color(0xFF680000)
+val TremenzCrimsonContainerDark = Color(0xFF930000) // Tone 30
+
+/** Material 3 Coral Rose (Tone 80) — harmonious foreground on crimson maroon. */
+val TremenzCoralBright = Color(0xFFFFB4A5)
+val TremenzCoralContainerLight = Color(0xFFFFDAD2) // Tone 90
+
+/** Stage light amber/gold accent sampled from the DJ photo highlights (Tone 80). */
+val TremenzStageGold = Color(0xFFDEC48C)
+val TremenzStageGoldDark = Color(0xFF3D2E04)
+
+val TremenzMaroon = TremenzMaroonCrimson
 
 /** Darkest surface, sitting behind the scrolling content. */
 val TremenzBlack = Color(0xFF0B080A)
