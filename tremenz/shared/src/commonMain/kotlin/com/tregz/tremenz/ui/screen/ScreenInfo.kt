@@ -14,6 +14,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import com.tregz.tremenz.ui.label.LabelKey
+import com.tregz.tremenz.ui.label.labelText
 import com.tregz.tremenz.ui.page.PageContact
 import com.tregz.tremenz.ui.page.PageNews
 import com.tregz.tremenz.ui.page.PagePhotos
@@ -107,7 +109,11 @@ fun ScreenInfo(
     modifier: Modifier = Modifier
 ) {
     var selectedTabIndex by remember { mutableIntStateOf(0) }
-    val tabs = listOf("News", "Photos", "Contact")
+    val tabs = listOf(
+        labelText(LabelKey.ROUTE_NEWS),
+        labelText(LabelKey.ROUTE_PHOTOS),
+        labelText(LabelKey.ROUTE_CONTACT)
+    )
 
     Column(modifier = modifier.fillMaxSize()) {
         PrimaryScrollableTabRow(

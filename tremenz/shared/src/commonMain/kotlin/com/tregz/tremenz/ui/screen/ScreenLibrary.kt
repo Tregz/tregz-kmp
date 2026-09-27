@@ -35,6 +35,8 @@ import com.tregz.tremenz.io.model.ModelRepository
 import com.tregz.tremenz.ui.component.CardMedia
 import com.tregz.tremenz.ui.icon.IconKey
 import com.tregz.tremenz.ui.icon.iconPainter
+import com.tregz.tremenz.ui.label.LabelKey
+import com.tregz.tremenz.ui.label.labelText
 
 /**
  * The Playlists destination: the Apero / Bistro / Club catalogue, filtered to either its audio or
@@ -93,7 +95,7 @@ fun ScreenLibrary(
                 horizontalArrangement = Arrangement.SpaceBetween
             ) {
                 Text(
-                    text = "Audio only",
+                    text = labelText(LabelKey.CONTROL_AUDIO_ONLY),
                     color = scheme.onBackground,
                     fontSize = 16.sp,
                     fontWeight = FontWeight.SemiBold
@@ -112,7 +114,7 @@ fun ScreenLibrary(
         // Section 1: Apero
         item {
             SectionHeaderRow(
-                title = "Apero",
+                title = labelText(LabelKey.CHANNEL_APERO),
                 icon = IconKey.WINE,
                 count = aperoPlaylists.size,
                 isExpanded = isAperoExpanded,
@@ -128,7 +130,7 @@ fun ScreenLibrary(
         // Section 2: Bistro
         item {
             SectionHeaderRow(
-                title = "Bistro",
+                title = labelText(LabelKey.CHANNEL_BISTRO),
                 icon = IconKey.BEER,
                 count = bistroPlaylists.size,
                 isExpanded = isBistroExpanded,
@@ -144,7 +146,7 @@ fun ScreenLibrary(
         // Section 3: Club
         item {
             SectionHeaderRow(
-                title = "Club",
+                title = labelText(LabelKey.CHANNEL_CLUB),
                 icon = IconKey.COCKTAIL,
                 count = clubPlaylists.size,
                 isExpanded = isClubExpanded,

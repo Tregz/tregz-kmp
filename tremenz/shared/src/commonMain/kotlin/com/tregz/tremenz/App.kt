@@ -123,12 +123,13 @@ fun App(
 
     val snackbarHostState = remember { SnackbarHostState() }
     val termsMessage = labelText(LabelKey.TERMS_MESSAGE)
+    val agreeLabel = labelText(LabelKey.ACTION_AGREE)
 
-    LaunchedEffect(termsAccepted, termsMessage) {
+    LaunchedEffect(termsAccepted, termsMessage, agreeLabel) {
         if (!termsAccepted) {
             val result = snackbarHostState.showSnackbar(
                 message = termsMessage,
-                actionLabel = "Agree",
+                actionLabel = agreeLabel,
                 duration = SnackbarDuration.Indefinite
             )
             if (result == SnackbarResult.ActionPerformed) {
@@ -162,7 +163,7 @@ fun App(
             },
             confirmButton = {
                 TextButton(onClick = { showOutputDialog = false }) {
-                    Text("Cancel")
+                    Text(labelText(LabelKey.ACTION_CANCEL))
                 }
             }
         )

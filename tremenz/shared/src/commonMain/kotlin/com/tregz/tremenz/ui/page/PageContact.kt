@@ -26,6 +26,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.tregz.tremenz.ui.label.LabelKey
+import com.tregz.tremenz.ui.label.labelText
 
 /** Where a booking request lands. The static site's `booking.php` mailed the same address. */
 const val CONTACT_ADDRESS = "jerome@tremenz.com"
@@ -63,8 +65,8 @@ fun PageContact(
             .verticalScroll(rememberScrollState())
     ) {
         PageHeading(
-            title = "Contact",
-            subtitle = "Book Tremenz for your venue, your party or your event."
+            title = labelText(LabelKey.ROUTE_CONTACT),
+            subtitle = labelText(LabelKey.HEADING_CONTACT_SUBTITLE)
         )
 
         Card(
@@ -78,7 +80,7 @@ fun PageContact(
                 OutlinedTextField(
                     value = name,
                     onValueChange = { name = it },
-                    label = { Text("Your name") },
+                    label = { Text(labelText(LabelKey.CONTACT_NAME_LABEL)) },
                     singleLine = true,
                     colors = fieldColors,
                     modifier = Modifier.fillMaxWidth()
@@ -87,7 +89,7 @@ fun PageContact(
                 OutlinedTextField(
                     value = email,
                     onValueChange = { email = it },
-                    label = { Text("Your email") },
+                    label = { Text(labelText(LabelKey.CONTACT_EMAIL_LABEL)) },
                     singleLine = true,
                     colors = fieldColors,
                     modifier = Modifier.fillMaxWidth()
@@ -96,7 +98,7 @@ fun PageContact(
                 OutlinedTextField(
                     value = message,
                     onValueChange = { message = it },
-                    label = { Text("Date, venue and anything else") },
+                    label = { Text(labelText(LabelKey.CONTACT_MESSAGE_LABEL)) },
                     colors = fieldColors,
                     modifier = Modifier
                         .fillMaxWidth()
@@ -112,11 +114,11 @@ fun PageContact(
                     ),
                     modifier = Modifier.fillMaxWidth()
                 ) {
-                    Text("Send booking request")
+                    Text(labelText(LabelKey.CONTACT_SUBMIT))
                 }
                 Spacer(modifier = Modifier.height(12.dp))
                 Text(
-                    text = "This opens your mail app addressed to $CONTACT_ADDRESS.",
+                    text = labelText(LabelKey.CONTACT_MAILTO_NOTE).replace("%s", CONTACT_ADDRESS),
                     color = scheme.onSurfaceVariant,
                     fontSize = 12.sp
                 )

@@ -36,6 +36,8 @@ import androidx.compose.ui.unit.sp
 import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.ui.icon.IconKey
 import com.tregz.tremenz.ui.icon.iconPainter
+import com.tregz.tremenz.ui.label.LabelKey
+import com.tregz.tremenz.ui.label.labelText
 import com.tregz.tremenz.ui.media.MediaImage
 
 @Composable
@@ -138,7 +140,7 @@ fun CardMedia(
                     if (media is ModelData.Song) {
                         if (!media.featuring.isNullOrBlank()) {
                             Text(
-                                text = "Featuring: ${media.featuring}",
+                                text = "${labelText(LabelKey.MEDIA_FEATURING)}: ${media.featuring}",
                                 fontSize = 13.sp,
                                 color = scheme.onSurfaceVariant,
                                 modifier = Modifier.padding(bottom = 2.dp)
@@ -146,7 +148,7 @@ fun CardMedia(
                         }
                         if (!media.mixedBy.isNullOrBlank()) {
                             Text(
-                                text = "Mixed by: ${media.mixedBy}",
+                                text = "${labelText(LabelKey.MEDIA_MIXED_BY)}: ${media.mixedBy}",
                                 fontSize = 13.sp,
                                 color = scheme.onSurfaceVariant,
                                 modifier = Modifier.padding(bottom = 2.dp)
@@ -154,7 +156,7 @@ fun CardMedia(
                         }
                         if (!media.genre.isNullOrBlank()) {
                             Text(
-                                text = "Genre: ${media.genre}",
+                                text = "${labelText(LabelKey.MEDIA_GENRE)}: ${media.genre}",
                                 fontSize = 13.sp,
                                 color = scheme.onSurfaceVariant,
                                 modifier = Modifier.padding(bottom = 2.dp)
@@ -170,7 +172,7 @@ fun CardMedia(
 
                     if (media.list.isNotEmpty()) {
                         Text(
-                            text = "Tracklist (${media.list.size})",
+                            text = "${labelText(LabelKey.MEDIA_TRACKLIST)} (${media.list.size})",
                             fontSize = 13.sp,
                             fontWeight = FontWeight.Bold,
                             color = scheme.primary,
@@ -208,7 +210,7 @@ fun CardMedia(
                         }
                     } else if (media !is ModelData.Song) {
                         Text(
-                            text = "No tracklist available",
+                            text = labelText(LabelKey.MEDIA_NO_TRACKLIST),
                             fontSize = 13.sp,
                             color = scheme.outline,
                             fontStyle = FontStyle.Italic,
@@ -220,7 +222,7 @@ fun CardMedia(
                     if (!audioUrl.isNullOrBlank()) {
                         val platform = if (audioUrl.contains("soundcloud")) "SoundCloud" else "Mixcloud"
                         Text(
-                            text = "Open on $platform ↗",
+                            text = "${labelText(LabelKey.MEDIA_OPEN_ON)} $platform ↗",
                             fontSize = 13.sp,
                             fontWeight = FontWeight.SemiBold,
                             color = scheme.primary,

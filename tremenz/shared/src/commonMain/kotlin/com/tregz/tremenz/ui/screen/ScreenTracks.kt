@@ -21,6 +21,8 @@ import androidx.compose.ui.unit.sp
 import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.io.model.ModelRepository
 import com.tregz.tremenz.ui.component.CardMedia
+import com.tregz.tremenz.ui.label.LabelKey
+import com.tregz.tremenz.ui.label.labelText
 
 /** The Tracks destination: the `miksing-export.json` songs, played back to back when mixed. */
 @Composable
@@ -47,7 +49,7 @@ fun ScreenTracks(
                 horizontalArrangement = Arrangement.SpaceBetween
             ) {
                 Text(
-                    text = "Continuous mix",
+                    text = labelText(LabelKey.CONTROL_CONTINUOUS_MIX),
                     color = scheme.onBackground,
                     fontSize = 16.sp,
                     fontWeight = FontWeight.SemiBold

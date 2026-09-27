@@ -20,6 +20,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.tregz.tremenz.ui.label.LabelKey
+import com.tregz.tremenz.ui.label.labelText
 
 /**
  * A dated announcement. Phase 5 backs [PageNews] with the Firestore collection that already feeds
@@ -54,10 +56,34 @@ val PAGE_NEWS_ENTRIES: List<PageNewsEntry> = listOf(
     )
 )
 
+@Composable
+fun pageNewsEntries(): List<PageNewsEntry> = listOf(
+    PageNewsEntry(
+        date = "2026",
+        title = labelText(LabelKey.NEWS_2026_TITLE),
+        body = labelText(LabelKey.NEWS_2026_BODY)
+    ),
+    PageNewsEntry(
+        date = "2021",
+        title = labelText(LabelKey.NEWS_2021_TITLE),
+        body = labelText(LabelKey.NEWS_2021_BODY)
+    ),
+    PageNewsEntry(
+        date = "2017",
+        title = labelText(LabelKey.NEWS_2017_TITLE),
+        body = labelText(LabelKey.NEWS_2017_BODY)
+    ),
+    PageNewsEntry(
+        date = "2016",
+        title = labelText(LabelKey.NEWS_2016_TITLE),
+        body = labelText(LabelKey.NEWS_2016_BODY)
+    )
+)
+
 /** Web exclusive destination carrying what the static site published under "News". */
 @Composable
 fun PageNews(
-    entries: List<PageNewsEntry> = PAGE_NEWS_ENTRIES,
+    entries: List<PageNewsEntry> = pageNewsEntries(),
     modifier: Modifier = Modifier
 ) {
     val scheme = MaterialTheme.colorScheme
@@ -68,14 +94,14 @@ fun PageNews(
     ) {
         item {
             PageHeading(
-                title = "News",
-                subtitle = "Releases, residencies and bookings."
+                title = labelText(LabelKey.ROUTE_NEWS),
+                subtitle = labelText(LabelKey.HEADING_NEWS_SUBTITLE)
             )
         }
 
         if (entries.isEmpty()) {
             item {
-                PageEmptyState(message = "No announcements yet. Check back soon.")
+                PageEmptyState(message = labelText(LabelKey.EMPTY_NEWS))
             }
         } else {
             items(entries) { entry ->

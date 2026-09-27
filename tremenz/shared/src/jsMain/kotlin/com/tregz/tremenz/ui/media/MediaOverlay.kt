@@ -18,6 +18,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
+import com.tregz.tremenz.ui.label.LabelKey
+import com.tregz.tremenz.ui.label.labelText
 import kotlin.math.PI
 import kotlin.math.pow
 import kotlin.math.sin
@@ -47,13 +49,15 @@ actual fun MediaOverlay(modifier: Modifier) {
     // Maps to angle in degrees, with light swinging across the text "Loading" centered at the 'i'
     val swingOffset = (sin((interpolated - 1.0) * PI) * 110.0).toFloat()
 
+    val loading = labelText(LabelKey.STATUS_LOADING)
+
     Box(
         modifier = modifier,
         contentAlignment = Alignment.Center
     ) {
         // Base dark text matching R.color.text_color (#484848) and text_size (56sp)
         Text(
-            text = "Loading",
+            text = loading,
             fontSize = 56.sp,
             fontWeight = FontWeight.Bold,
             color = Color(0xFF484848)
@@ -61,7 +65,7 @@ actual fun MediaOverlay(modifier: Modifier) {
 
         // Spotlight beam sweeping across the letters with white cone
         Text(
-            text = "Loading",
+            text = loading,
             fontSize = 56.sp,
             fontWeight = FontWeight.Bold,
             style = TextStyle(

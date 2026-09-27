@@ -36,6 +36,8 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.tregz.tremenz.ui.label.LabelKey
+import com.tregz.tremenz.ui.label.labelText
 import com.tregz.tremenz.ui.media.MediaImage
 
 data class PagePhotoVenue(
@@ -86,6 +88,44 @@ val PAGE_PHOTO_VENUES: List<PagePhotoVenue> = listOf(
     )
 )
 
+@Composable
+fun pagePhotoVenues(): List<PagePhotoVenue> = listOf(
+    PagePhotoVenue(
+        title = "La Maison de Débauche",
+        subtitle = labelText(LabelKey.PHOTO_VENUE_1_SUBTITLE),
+        year = "2016",
+        events = labelText(LabelKey.PHOTO_VENUE_EVENTS),
+        location = "Trois-Rivières (Canada)",
+        logoUrl = "assets/sm_debauche.png",
+        webUrl = "https://www.lecarlito.com/",
+        photos = listOf(
+            "assets/photo/md_2016_01.jpg",
+            "assets/photo/md_2016_02.jpg",
+            "assets/photo/md_2016_03.jpg",
+            "assets/photo/md_2016_04.jpg",
+            "assets/photo/md_2016_05.jpg",
+            "assets/photo/md_2016_06.jpg"
+        )
+    ),
+    PagePhotoVenue(
+        title = "La Grange Taverne Festive",
+        subtitle = labelText(LabelKey.PHOTO_VENUE_2_SUBTITLE),
+        year = "2015",
+        events = labelText(LabelKey.PHOTO_VENUE_EVENTS),
+        location = "Trois-Rivières (Canada)",
+        logoUrl = "assets/sm_grange.png",
+        webUrl = "https://www.facebook.com/BarInfidele",
+        photos = listOf(
+            "assets/photo/gr_2015_01.jpg",
+            "assets/photo/gr_2015_02.jpg",
+            "assets/photo/gr_2015_03.jpg",
+            "assets/photo/gr_2015_04.jpg",
+            "assets/photo/gr_2015_05.jpg",
+            "assets/photo/gr_2015_06.jpg"
+        )
+    )
+)
+
 /**
  * Web exclusive gallery.
  *
@@ -93,7 +133,7 @@ val PAGE_PHOTO_VENUES: List<PagePhotoVenue> = listOf(
  */
 @Composable
 fun PagePhotos(
-    venues: List<PagePhotoVenue> = PAGE_PHOTO_VENUES,
+    venues: List<PagePhotoVenue> = pagePhotoVenues(),
     onOpenLink: (String) -> Unit = {},
     modifier: Modifier = Modifier
 ) {
@@ -106,14 +146,14 @@ fun PagePhotos(
     ) {
         item {
             PageHeading(
-                title = "Photos",
-                subtitle = "Behind the decks, on the road and in the room."
+                title = labelText(LabelKey.ROUTE_PHOTOS),
+                subtitle = labelText(LabelKey.HEADING_PHOTOS_SUBTITLE)
             )
         }
 
         if (venues.isEmpty()) {
             item {
-                PageEmptyState(message = "The gallery is being put together. Check back soon.")
+                PageEmptyState(message = labelText(LabelKey.EMPTY_PHOTOS))
             }
         } else {
             items(venues) { venue ->
@@ -229,7 +269,7 @@ fun PagePhotos(
             onDismissRequest = { selectedPhoto = null },
             confirmButton = {
                 TextButton(onClick = { selectedPhoto = null }) {
-                    Text("Close", color = scheme.primary)
+                    Text(labelText(LabelKey.ACTION_CLOSE), color = scheme.primary)
                 }
             },
             text = {

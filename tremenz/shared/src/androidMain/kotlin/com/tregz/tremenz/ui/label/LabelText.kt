@@ -20,4 +20,5 @@ actual fun labelText(key: LabelKey): String = when (key) {
     LabelKey.ROUTE_TRACKS -> stringResource(R.string.route_tracks)
     LabelKey.TERMS_MESSAGE -> stringResource(R.string.terms_message)
     LabelKey.TERMS_TITLE -> stringResource(R.string.terms_title)
+    else -> LabelKey.defaults[key.name] ?: key.name
 }

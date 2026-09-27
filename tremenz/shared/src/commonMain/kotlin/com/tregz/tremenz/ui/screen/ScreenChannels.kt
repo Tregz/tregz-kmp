@@ -65,7 +65,7 @@ fun ScreenChannels(
                 horizontalArrangement = androidx.compose.foundation.layout.Arrangement.SpaceBetween
             ) {
                 Text(
-                    text = "Start from the beginning",
+                    text = labelText(LabelKey.CONTROL_START_FROM_BEGINNING),
                     color = MaterialTheme.colorScheme.onBackground,
                     fontSize = 16.sp,
                     fontWeight = FontWeight.SemiBold
@@ -155,8 +155,8 @@ private fun CardChannel(
                 Text(
                     text = when {
                         isOffAir -> labelText(LabelKey.CHANNEL_OFF_AIR)
-                        isPreparing -> "Tuning in…"
-                        else -> "$count on air this hour"
+                        isPreparing -> labelText(LabelKey.CHANNEL_TUNING_IN)
+                        else -> "$count ${labelText(LabelKey.CHANNEL_ON_AIR_SUFFIX)}"
                     },
                     color = Color.LightGray,
                     fontSize = 12.sp
