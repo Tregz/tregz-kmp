@@ -276,7 +276,7 @@ fun App(
                         Icon(
                             painter = iconPainter(IconKey.TREMENZ),
                             contentDescription = labelText(LabelKey.ACTION_SHARE),
-                            tint = scheme.onPrimary,
+                            tint = Color.White,
                             modifier = Modifier.size(28.dp)
                         )
                     }
@@ -285,7 +285,7 @@ fun App(
                     Icon(
                         painter = iconPainter(IconKey.WORDMARK),
                         contentDescription = "Tremenz",
-                        tint = scheme.onPrimary,
+                        tint = scheme.primary,
                         modifier = Modifier
                             .height(64.dp)
                             .padding(vertical = 4.dp)
@@ -293,7 +293,9 @@ fun App(
                     )
                 },
                 colors = TopAppBarDefaults.topAppBarColors(
-                    containerColor = scheme.primary
+                    containerColor = scheme.onPrimary,
+                    navigationIconContentColor = Color.White,
+                    actionIconContentColor = Color.White
                 ),
                 actions = {
                     MediaCast(
@@ -310,7 +312,7 @@ fun App(
                             Icon(
                                 painter = iconPainter(IconKey.OUTPUT),
                                 contentDescription = "Output",
-                                tint = scheme.onPrimary
+                                tint = Color.White
                             )
                         }
                     }

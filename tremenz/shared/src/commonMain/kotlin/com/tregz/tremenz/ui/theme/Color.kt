@@ -13,6 +13,9 @@ val TremenzRed = TremenzOrange
 @Deprecated("Replaced by TremenzOrangeBright", ReplaceWith("TremenzOrangeBright"))
 val TremenzRedBright = TremenzOrangeBright
 
+/** Deep maroon tone sampled from stage lighting and brand roots. */
+val TremenzMaroon = Color(0xFF540A16)
+
 /** Darkest surface, sitting behind the scrolling content. */
 val TremenzBlack = Color(0xFF0B080A)
 
