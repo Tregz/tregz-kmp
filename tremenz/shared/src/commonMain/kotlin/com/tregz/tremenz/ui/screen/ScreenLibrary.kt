@@ -29,6 +29,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.tregz.tremenz.ui.theme.OxaniumFamily
 import com.tregz.tremenz.io.cloud.CloudPath
 import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.io.model.ModelRepository
@@ -211,6 +212,7 @@ private fun SectionHeaderRow(
             Spacer(modifier = Modifier.width(12.dp))
             Text(
                 text = title,
+                fontFamily = OxaniumFamily,
                 color = scheme.onSurface,
                 fontSize = 18.sp,
                 fontWeight = FontWeight.Bold

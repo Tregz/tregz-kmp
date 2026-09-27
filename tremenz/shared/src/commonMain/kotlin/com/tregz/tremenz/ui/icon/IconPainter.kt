@@ -20,8 +20,10 @@ import tregz.tremenz.shared.generated.resources.ic_photos
 import tregz.tremenz.shared.generated.resources.ic_play
 import tregz.tremenz.shared.generated.resources.ic_queue_music
 import tregz.tremenz.shared.generated.resources.ic_radio
+import tregz.tremenz.shared.generated.resources.ic_tremenz
 import tregz.tremenz.shared.generated.resources.ic_tv
 import tregz.tremenz.shared.generated.resources.ic_wine
+import tregz.tremenz.shared.generated.resources.ic_wordmark
 
 @Composable
 fun iconPainter(key: IconKey): Painter = painterResource(
@@ -40,8 +42,10 @@ fun iconPainter(key: IconKey): Painter = painterResource(
         IconKey.PHOTOS -> Res.drawable.ic_photos
         IconKey.PLAY -> Res.drawable.ic_play
         IconKey.RADIO -> Res.drawable.ic_radio
+        IconKey.TREMENZ -> Res.drawable.ic_tremenz
         IconKey.TV -> Res.drawable.ic_tv
         IconKey.VIDEO -> Res.drawable.ic_library_video
         IconKey.WINE -> Res.drawable.ic_wine
+        IconKey.WORDMARK -> Res.drawable.ic_wordmark
     }
 )

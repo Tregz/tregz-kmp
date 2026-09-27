@@ -13,6 +13,8 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.AlertDialog
@@ -30,8 +32,8 @@ import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.Text
+import androidx.compose.material3.CenterAlignedTopAppBar
 import androidx.compose.material3.TextButton
-import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
@@ -40,13 +42,18 @@ import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalClipboardManager
+import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.tregz.tremenz.ui.theme.OxaniumFamily
+import kotlinx.coroutines.launch
 import com.tregz.tremenz.io.audio.rememberAudioRouter
 import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.io.notify.NotifyPlayback
@@ -113,7 +120,11 @@ fun App(
     var route by remember(routes) { mutableStateOf(routes.first()) }
     var termsAccepted by remember(hasAcceptedTerms) { mutableStateOf(hasAcceptedTerms) }
     var showOutputDialog by remember { mutableStateOf(false) }
+    var showShareDialog by remember { mutableStateOf(false) }
     var isInfoOpen by remember { mutableStateOf(false) }
+
+    val clipboardManager = LocalClipboardManager.current
+    val scope = rememberCoroutineScope()
 
     // Whether the content area is too short for a tab to be readable under the player, and whether
     // the tab is currently lifted over it. Measured in the scaffold body, read here because the
@@ -169,6 +180,63 @@ fun App(
         )
     }
 
+    if (showShareDialog) {
+        val shareUrl = "https://www.tremenz.com/"
+        val linkCopiedMsg = labelText(LabelKey.SHARE_COPIED)
+        AlertDialog(
+            onDismissRequest = { showShareDialog = false },
+            title = {
+                Text(
+                    text = labelText(LabelKey.SHARE_TITLE),
+                    fontFamily = OxaniumFamily,
+                    fontWeight = FontWeight.Bold
+                )
+            },
+            text = {
+                Column {
+                    Text(
+                        text = labelText(LabelKey.SHARE_MESSAGE),
+                        color = scheme.onSurfaceVariant,
+                        fontSize = 14.sp
+                    )
+                    Spacer(modifier = Modifier.height(12.dp))
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .background(scheme.surfaceVariant, RoundedCornerShape(8.dp))
+                            .padding(12.dp)
+                    ) {
+                        Text(
+                            text = shareUrl,
+                            color = scheme.primary,
+                            fontWeight = FontWeight.SemiBold,
+                            fontSize = 14.sp,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                    }
+                }
+            },
+            confirmButton = {
+                TextButton(
+                    onClick = {
+                        clipboardManager.setText(AnnotatedString(shareUrl))
+                        showShareDialog = false
+                        scope.launch {
+                            snackbarHostState.showSnackbar(linkCopiedMsg)
+                        }
+                    }
+                ) {
+                    Text(labelText(LabelKey.ACTION_COPY))
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showShareDialog = false }) {
+                    Text(labelText(LabelKey.ACTION_CLOSE))
+                }
+            }
+        )
+    }
+
 
     // Rotating a phone is a request for full screen playback. A browser window is landscape almost
     // always, so the Web shell keeps its navigation instead — see isImmersiveLandscape().
@@ -200,12 +268,28 @@ fun App(
 
     Scaffold(
         topBar = {
-            TopAppBar(
+            CenterAlignedTopAppBar(
+                navigationIcon = {
+                    IconButton(
+                        onClick = { showShareDialog = true }
+                    ) {
+                        Icon(
+                            painter = iconPainter(IconKey.TREMENZ),
+                            contentDescription = labelText(LabelKey.ACTION_SHARE),
+                            tint = scheme.onPrimary,
+                            modifier = Modifier.size(28.dp)
+                        )
+                    }
+                },
                 title = {
-                    Text(
-                        text = "Tremenz",
-                        color = scheme.onPrimary,
-                        fontWeight = FontWeight.Bold
+                    Icon(
+                        painter = iconPainter(IconKey.WORDMARK),
+                        contentDescription = "Tremenz",
+                        tint = scheme.onPrimary,
+                        modifier = Modifier
+                            .height(64.dp)
+                            .padding(vertical = 4.dp)
+                            .aspectRatio(712.8f / 126.44f, matchHeightConstraintsFirst = true)
                     )
                 },
                 colors = TopAppBarDefaults.topAppBarColors(

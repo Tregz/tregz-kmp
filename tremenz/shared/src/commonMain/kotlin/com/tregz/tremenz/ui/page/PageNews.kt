@@ -22,6 +22,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
+import com.tregz.tremenz.ui.theme.OxaniumFamily
 
 /**
  * A dated announcement. Phase 5 backs [PageNews] with the Firestore collection that already feeds
@@ -122,6 +123,7 @@ fun PageNews(
                         Spacer(modifier = Modifier.height(4.dp))
                         Text(
                             text = entry.title,
+                            fontFamily = OxaniumFamily,
                             color = scheme.onSurface,
                             fontSize = 18.sp,
                             fontWeight = FontWeight.Bold

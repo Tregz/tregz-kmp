@@ -58,7 +58,7 @@ fun TregzTheme(
 
     MaterialTheme(
         colorScheme = colorScheme,
-        typography = Typography,
+        typography = tremenzTypography(),
         content = content
     )
 }

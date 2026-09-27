@@ -39,6 +39,7 @@ import androidx.compose.ui.unit.sp
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
 import com.tregz.tremenz.ui.media.MediaImage
+import com.tregz.tremenz.ui.theme.OxaniumFamily
 
 data class PagePhotoVenue(
     val title: String,
@@ -190,6 +191,7 @@ fun PagePhotos(
                                 Column {
                                     Text(
                                         text = venue.title,
+                                        fontFamily = OxaniumFamily,
                                         color = scheme.onSurface,
                                         fontSize = 17.sp,
                                         fontWeight = FontWeight.Bold

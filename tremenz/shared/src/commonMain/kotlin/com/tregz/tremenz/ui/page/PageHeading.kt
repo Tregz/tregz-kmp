@@ -12,6 +12,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.tregz.tremenz.ui.theme.OxaniumFamily
 
 /** Title block every Web exclusive page opens with, so the three read as one site. */
 @Composable
@@ -28,8 +29,9 @@ fun PageHeading(
     ) {
         Text(
             text = title,
+            style = MaterialTheme.typography.headlineMedium,
+            fontFamily = OxaniumFamily,
             color = scheme.onBackground,
-            fontSize = 28.sp,
             fontWeight = FontWeight.Bold
         )
         Spacer(modifier = Modifier.height(6.dp))

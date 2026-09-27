@@ -12,10 +12,12 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
+import com.tregz.tremenz.ui.theme.OxaniumFamily
 import com.tregz.tremenz.ui.page.PageContact
 import com.tregz.tremenz.ui.page.PageNews
 import com.tregz.tremenz.ui.page.PagePhotos
@@ -134,7 +136,13 @@ fun ScreenInfo(
                         )
                         selectedTabIndex = index
                     },
-                    text = { Text(title) }
+                    text = {
+                        Text(
+                            text = title,
+                            fontFamily = OxaniumFamily,
+                            fontWeight = if (selectedTabIndex == index) FontWeight.Bold else FontWeight.Medium
+                        )
+                    }
                 )
             }
         }

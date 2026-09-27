@@ -19,7 +19,9 @@ enum class IconKey {
     PHOTOS,
     PLAY,
     RADIO,
+    TREMENZ,
     TV,
     VIDEO,
-    WINE
+    WINE,
+    WORDMARK
 }
