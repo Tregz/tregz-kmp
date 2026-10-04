@@ -260,7 +260,7 @@ fun Terrence(onBack: () -> Unit) {
             } else {
                 Image(
                     painter = painterResource(Res.drawable.ic_logo_red),
-                    contentDescription = "Logo",
+                    contentDescription = "Robbins logo",
                     modifier = Modifier.width(200.dp).clickable {
                         onBack()
                     },

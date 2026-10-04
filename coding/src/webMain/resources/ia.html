@@ -3,30 +3,59 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Café Coding – Intégration Apps &amp; IA</title>
+  <title>Café Coding – Quand les apps parlent aux IA</title>
   <meta name="description" content="Présentation Café Coding : comment nos applications parlent (enfin) aux IA – Apple Intelligence, ChatGPT, Claude, Gemini." />
-  <link rel="canonical" href="https://tregz-web.web.app/coding/ia.html">
+  <link rel="canonical" href="https://tregz.com/coding/ia.html">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Café Coding">
-  <meta property="og:url" content="https://tregz-web.web.app/coding/ia.html">
+  <meta property="og:url" content="https://tregz.com/coding/ia.html">
   <meta property="og:title" content="Café Coding – Quand les apps parlent aux IA">
   <meta property="og:description" content="Apple Intelligence, ChatGPT, Claude, Gemini, MCP : comment nos applications s'intègrent avec l'intelligence artificielle.">
-  <meta property="og:image" content="https://tregz-web.web.app/coding/og-image.jpg">
+  <meta property="og:image" content="https://tregz.com/coding/og-image.jpg">
   <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image:height" content="669">
+  <meta property="og:image:alt" content="Café Coding Trois-Rivières – Meetup Développeurs &amp; Tech">
   <meta property="og:locale" content="fr_CA">
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Café Coding – Quand les apps parlent aux IA">
   <meta name="twitter:description" content="Apple Intelligence, ChatGPT, Claude, Gemini, MCP : comment nos applications s'intègrent avec l'intelligence artificielle.">
-  <meta name="twitter:image" content="https://tregz-web.web.app/coding/og-image.jpg">
+  <meta name="twitter:image" content="https://tregz.com/coding/og-image.jpg">
+  <meta name="twitter:image:alt" content="Café Coding Trois-Rivières – Meetup Développeurs &amp; Tech">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0a0f">
+  <link rel="icon" type="image/png" href="/favicon.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "Quand les apps parlent aux IA",
+        "description": "Apple Intelligence, ChatGPT, Claude, Gemini, MCP : comment nos applications s'intègrent avec l'intelligence artificielle.",
+        "inLanguage": "fr-CA",
+        "image": "https://tregz.com/coding/og-image.jpg",
+        "datePublished": "2026-08",
+        "author": { "@type": "Person", "name": "Jérôme", "url": "https://tregz.com" },
+        "mainEntityOfPage": "https://tregz.com/coding/ia.html"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Café Coding", "item": "https://tregz.com/coding/" },
+          { "@type": "ListItem", "position": 2, "name": "Présentation IA", "item": "https://tregz.com/coding/ia.html" }
+        ]
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #0a0a0f;
@@ -63,8 +92,9 @@
       align-items: center;
       justify-content: center;
       height: 100vh;
-      user-select: none;
+      height: 100dvh;
     }
+    .nav-btn, #controls, #kbd-hint { user-select: none; }
     #stage {
       position: relative;
       width: var(--slide-w);
@@ -152,6 +182,8 @@
       font-weight: 600;
       border: 1px solid var(--border);
     }
+    a.pill { color: inherit; text-decoration: none; }
+    a.pill:hover, a.pill:focus-visible { border-color: var(--text); }
     .dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
     .tag {
       display: inline-flex;
@@ -329,7 +361,20 @@
       color: var(--muted);
       background: var(--surface2);
     }
-    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table tbody th {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0;
+      text-transform: none;
+      color: var(--text);
+    }
+    .compare-table caption {
+      text-align: left;
+      padding: 0 20px 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .compare-table tr:last-child td, .compare-table tr:last-child th { border-bottom: none; }
     .compare-table tr:hover td { background: rgba(255,255,255,0.02); }
     .check { color: #19c37d; font-size: 16px; }
     .cross { color: #fc6c8f; font-size: 16px; }
@@ -407,14 +452,19 @@
     .stat-num { font-size: 42px; font-weight: 900; line-height: 1; }
     .stat-lbl { font-size: 12px; color: var(--muted); letter-spacing: .5px; }
     .slide-header { display: flex; align-items: center; gap: 14px; margin-bottom: 36px; }
+      @media (prefers-reduced-motion: reduce) {
+      .hero-orb, .end-coffee { animation: none !important; }
+      .slide { transition: none !important; }
+      #countdown-circle { transition: none !important; }
+    }
   </style>
 </head>
 <body>
 
-<a href="index.html" class="presentation-home-btn" title="Retour au portail Café Coding">← Café Coding</a>
+<a href="./" class="presentation-home-btn" title="Retour au portail Café Coding">← Café Coding</a>
 <div id="progress-bar"></div>
 
-<div id="stage">
+<div id="stage" role="main">
 
   <!-- SLIDE 1 HERO -->
   <div class="slide active" id="slide-1">
@@ -428,10 +478,10 @@
         <span class="pill"><span class="dot" style="background:#fc6c8f"></span>Café Coding</span>
         <span style="font-size:13px; color:var(--muted); letter-spacing:1px;">Août 2026</span>
       </div>
-      <div class="hero-title">
+      <h1 class="hero-title">
         Quand les apps<br />
         <span style="--grad: var(--grad-gemini); background:var(--grad-gemini); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">parlent aux IA</span>
-      </div>
+      </h1>
       <p class="hero-sub">
         Apple Intelligence, ChatGPT, Claude, Gemini —<br />
         comment nos applications s'intègrent (vraiment) avec l'intelligence artificielle.
@@ -635,7 +685,7 @@
         </div>
         <div style="padding:16px 20px; background:rgba(252,140,79,.07); border:1px solid rgba(252,140,79,.25); border-radius:var(--radius-sm);">
           <p style="font-size:12px; color:#fc9e4f; font-weight:700; margin-bottom:4px;">⚠️ MIGRATION URGENTE</p>
-          <p style="font-size:13px;">L'Assistants API est supprimée le <strong>26 août 2026</strong>. Si vous avez des intégrations, migrez vers la Responses API maintenant.</p>
+          <p style="font-size:13px;">OpenAI avait annoncé la fin de l'Assistants API pour le <strong>26 août 2026</strong>. Si vous avez des intégrations, vérifiez leur statut et migrez vers la Responses API.</p>
         </div>
       </div>
     </div>
@@ -762,60 +812,61 @@ interaction = client.interactions.create(<br/>
     <h2 style="margin-bottom:24px;">Comparaison des approches</h2>
     <div style="overflow:hidden; border-radius:var(--radius); border:1px solid var(--border); flex:1;">
       <table class="compare-table">
+        <caption>Comparaison des approches d'intégration IA : Apple, OpenAI, Claude et Gemini</caption>
         <thead>
           <tr>
-            <th>Critère</th>
-            <th style="color:var(--accent-apple);">🍎 Apple</th>
-            <th style="color:var(--accent-openai);">⚡ OpenAI</th>
-            <th style="color:var(--accent-claude);">🧡 Claude</th>
-            <th style="color:var(--accent-gemini);">✦ Gemini</th>
+            <th scope="col">Critère</th>
+            <th style="color:var(--accent-apple);" scope="col">🍎 Apple</th>
+            <th style="color:var(--accent-openai);" scope="col">⚡ OpenAI</th>
+            <th style="color:var(--accent-claude);" scope="col">🧡 Claude</th>
+            <th style="color:var(--accent-gemini);" scope="col">✦ Gemini</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td><strong>Mécanisme principal</strong></td>
+            <th scope="row">Mécanisme principal</th>
             <td>App Intents + Entities</td>
             <td>Tool Use (JSON Schema)</td>
             <td>MCP Protocol</td>
             <td>Function Calling</td>
           </tr>
           <tr>
-            <td><strong>Standard ouvert ?</strong></td>
+            <th scope="row">Standard ouvert ?</th>
             <td><span class="cross">✗</span> Propriétaire Apple</td>
             <td><span class="partial">◑</span> Semi-ouvert</td>
             <td><span class="check">✓</span> Open Source</td>
             <td><span class="partial">◑</span> + MCP support</td>
           </tr>
           <tr>
-            <td><strong>On-device / Cloud</strong></td>
+            <th scope="row">On-device / Cloud</th>
             <td><span class="check">✓</span> On-device first</td>
             <td>Cloud (API)</td>
             <td>Cloud + local</td>
             <td>Cloud + local</td>
           </tr>
           <tr>
-            <td><strong>Multi-step agents</strong></td>
+            <th scope="row">Multi-step agents</th>
             <td><span class="check">✓</span> Natif</td>
             <td><span class="check">✓</span> Responses API</td>
             <td><span class="check">✓</span> Via MCP</td>
             <td><span class="check">✓</span> Managed Agents</td>
           </tr>
           <tr>
-            <td><strong>Conscience de l'écran</strong></td>
+            <th scope="row">Conscience de l'écran</th>
             <td><span class="check">✓</span> View Annotations</td>
             <td><span class="cross">✗</span></td>
             <td><span class="cross">✗</span></td>
             <td><span class="partial">◑</span> Vision multimodale</td>
           </tr>
           <tr>
-            <td><strong>Langage / Plateforme</strong></td>
+            <th scope="row">Langage / Plateforme</th>
             <td>Swift / iOS, macOS</td>
             <td>Toutes langues (REST)</td>
             <td>Toutes langues (MCP)</td>
             <td>Python, JS, REST</td>
           </tr>
           <tr>
-            <td><strong>Difficulté d'intégration</strong></td>
+            <th scope="row">Difficulté d'intégration</th>
             <td><span class="partial">◑</span> Apple-only</td>
             <td><span class="check">✓</span> Facile</td>
             <td><span class="check">✓</span> Facile (SDK dispo)</td>
@@ -891,10 +942,10 @@ interaction = client.interactions.create(<br/>
       <h2 style="font-size:72px; letter-spacing:-3px; margin-bottom:20px;">Merci !</h2>
       <p style="font-size:20px; max-width:560px; margin:0 auto 36px;">À la prochaine édition du <strong style="color:var(--text);">Café Coding</strong>.<br />Bonne discussion, et que vos apps parlent fluent IA ! 🤖</p>
       <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
-        <span class="pill"><span class="dot" style="background:var(--accent-apple)"></span>developer.apple.com/app-intents</span>
-        <span class="pill"><span class="dot" style="background:var(--accent-openai)"></span>platform.openai.com/docs/responses</span>
-        <span class="pill"><span class="dot" style="background:var(--accent-claude)"></span>modelcontextprotocol.io</span>
-        <span class="pill"><span class="dot" style="background:var(--accent-gemini)"></span>ai.google.dev</span>
+        <a class="pill" href="https://developer.apple.com/app-intents/" target="_blank" rel="noopener noreferrer"><span class="dot" style="background:var(--accent-apple)"></span>developer.apple.com/app-intents</a>
+        <a class="pill" href="https://platform.openai.com/docs/api-reference/responses" target="_blank" rel="noopener noreferrer"><span class="dot" style="background:var(--accent-openai)"></span>platform.openai.com/docs/responses</a>
+        <a class="pill" href="https://modelcontextprotocol.io/" target="_blank" rel="noopener noreferrer"><span class="dot" style="background:var(--accent-claude)"></span>modelcontextprotocol.io</a>
+        <a class="pill" href="https://ai.google.dev/" target="_blank" rel="noopener noreferrer"><span class="dot" style="background:var(--accent-gemini)"></span>ai.google.dev</a>
       </div>
     </div>
     <div class="slide-num-badge">10 / 10</div>
@@ -907,7 +958,7 @@ interaction = client.interactions.create(<br/>
   <span id="slide-counter">1 / 10</span>
   <button class="nav-btn" id="btn-next">Suivant →</button>
   <button class="nav-btn" id="btn-pause" style="background:rgba(180,124,248,.15); border-color:rgba(180,124,248,.3); color:#b47cf8;">⏸ Pause</button>
-  <button class="nav-btn" id="btn-fullscreen" title="Plein écran (F)" style="padding:10px 16px; font-size:18px; line-height:1;">⛶</button>
+  <button class="nav-btn" id="btn-fullscreen" title="Plein écran (F)" aria-label="Plein écran" style="padding:10px 16px; font-size:18px; line-height:1;">⛶</button>
   <!-- Countdown ring -->
   <div id="countdown-ring" title="Prochaine diapo dans 1 minute" style="display:flex; align-items:center; justify-content:center;">
     <svg width="48" height="48" viewBox="0 0 48 48">
@@ -1049,11 +1100,27 @@ interaction = client.interactions.create(<br/>
     stage.style.transform = `scale(${scale})`;
     stage.style.transformOrigin = 'center center';
   }
-  window.addEventListener('resize', updateScale);
+  let resizeFrame = 0;
+  window.addEventListener('resize', () => {
+    cancelAnimationFrame(resizeFrame);
+    resizeFrame = requestAnimationFrame(updateScale);
+  });
   updateScale();
 
   goTo(0);
   startAuto();
+
+  // ── Pause the auto-advance ticker while the tab is hidden ───────
+  let pausedByVisibility = false;
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden && !paused) {
+      pausedByVisibility = true;
+      pauseAuto();
+    } else if (!document.hidden && pausedByVisibility) {
+      pausedByVisibility = false;
+      resumeAuto();
+    }
+  });
 </script>
 </body>
 </html>

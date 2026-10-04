@@ -58,6 +58,15 @@ You act as a language coach for both English and French user prompts.
 9. **Path Validity & Confidence Assessment (`path-validator`)**: Before modifying code on non-trivial bugs, multi-path design decisions, or architectural refactors, assess solution probability using targeted falsification and the 5-dimension rubric (aiming for $\ge 80\%$ confidence) to prevent blind edits. (See `intelligence/Global/.agents/rules/path-validator.md`).
 10. **Agent Workflow & Custom Commands**: If the user types the word `commit`, or `commit <branch-name>` / `commit <message>`, this is the universal commit trigger. Follow the automated workflow to sync submodules, review changes, clean up, and generate a commit. (See `intelligence/Global/.agents/rules/agent-workflow-commands.md`).
 11. **Web Dev Server & Bundle Update**: Always update/run the JS development server after completing any task that edited website project code (run `./gradlew :<module>:jsDevelopmentExecutableCompileSync` if the server is already active to hot-reload, or `./gradlew :<module>:jsBrowserDevelopmentRun` to start it). (See `.agents/rules/run-js-dev-server.md`).
+12. **Deep Mode (`deep` keyword)**: If a prompt starts with the word `deep` used as a standalone modifier (e.g. `deep audit the quiz site`), apply this method to the rest of the prompt.
+    - **Trigger guard**: treat `deep` as the trigger only when it is a leading directive. If it is part of a technical phrase (`deep link`, `deep copy`, `deep nesting`, `deep clone`, `deep merge`, `deep sleep`), it is **not** the trigger: handle the prompt normally. If still ambiguous, do not trigger and ask in one short line.
+    - Method:
+        - **Inventory first**: list every file/page/module in scope before analysing; never sample.
+        - **One pass per check**: run each audit, skill, or guide separately (use parallel subagents when available) instead of one blended pass.
+        - **Evidence only**: verify every finding with a quoted `file:line`; drop anything unconfirmed.
+        - **Report everything confirmed**: no top-N cut-off, include low-severity findings, grouped in a table (finding, severity, file:line, fix, source check).
+        - **Coverage section**: state which files and checks were covered, and which were skipped and why. Finish only when every inventoried item is checked.
+        - **Report only** for audits and reviews: do not edit code until the user approves the fixes.
 
 ---
 

@@ -19,12 +19,17 @@ enum class Screen {
 @Composable
 fun App(initialScreen: Screen = Screen.Main) {
     var currentScreen by remember { mutableStateOf(initialScreen) }
+    App(screen = currentScreen, onNavigate = { currentScreen = it })
+}
 
+/** Controlled variant: the host owns the current screen, e.g. to keep the browser URL in sync. */
+@Composable
+fun App(screen: Screen, onNavigate: (Screen) -> Unit) {
     Theme {
-        when (currentScreen) {
-            Screen.Main -> Main(onNavigate = { currentScreen = it })
-            Screen.Terrence -> Terrence(onBack = { currentScreen = Screen.Main })
-            Screen.Jerome -> Jerome(onBack = { currentScreen = Screen.Main })
+        when (screen) {
+            Screen.Main -> Main(onNavigate = onNavigate)
+            Screen.Terrence -> Terrence(onBack = { onNavigate(Screen.Main) })
+            Screen.Jerome -> Jerome(onBack = { onNavigate(Screen.Main) })
         }
     }
 }

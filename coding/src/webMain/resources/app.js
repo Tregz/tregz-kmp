@@ -332,8 +332,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
     } catch (err) {
       console.error('[discussion] Firestore fetch error:', err);
-      container.innerHTML = `<p class="disc-error">${t.discussionError} <span class="disc-err-detail">${err.message}</span></p>`;
+      container.innerHTML = `<p class="disc-error">${t.discussionError} <span class="disc-err-detail">${escapeHtml(err.message)}</span></p>`;
     }
+  }
+
+  // Escape anything that came from Firestore or an Error before it reaches innerHTML.
+  function escapeHtml(value) {
+    return String(value)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
   }
 
   function renderDiscussion(container, solutions, users, t) {
@@ -345,18 +355,16 @@ document.addEventListener('DOMContentLoaded', () => {
       </div>`;
 
     solutions.forEach((code, i) => {
-      const userName = (users[i] && users[i].trim()) ? users[i].trim() : t.discussionAnon;
-      // Escape HTML entities so code renders safely as text
-      const safeCode = code
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;');
+      const rawName = (users[i] && String(users[i]).trim()) ? String(users[i]).trim() : t.discussionAnon;
+      // Escape HTML entities so code and names render safely as text
+      const userName = escapeHtml(rawName);
+      const safeCode = escapeHtml(code);
 
       html += `
         <div class="disc-card">
           <pre class="disc-code">${safeCode}</pre>
           <div class="disc-footer">
-            <span class="disc-avatar">${userName.charAt(0).toUpperCase()}</span>
+            <span class="disc-avatar">${escapeHtml(rawName.charAt(0).toUpperCase())}</span>
             <span class="disc-byline">${t.discussionBy} <strong>${userName}</strong></span>
           </div>
         </div>`;
@@ -403,6 +411,11 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('editorLabel').innerText = t.editorLabel;
     document.getElementById('consoleTitle').innerText = t.consoleTitle;
     document.getElementById('instructionsBody').innerHTML = t.instructionsHtml;
+    codeEditor.setAttribute('aria-label', t.editorLabel);
+    document.documentElement.lang = lang;
+    document.title = 'Café Coding – ' + t.titleMeta;
+    btnLangFR.setAttribute('aria-pressed', String(lang === 'fr'));
+    btnLangEN.setAttribute('aria-pressed', String(lang === 'en'));
 
     if (!codeEditor.value || codeEditor.value.trim() === translations[lang === 'fr' ? 'en' : 'fr'].defaultCode.trim()) {
       codeEditor.value = t.defaultCode;
@@ -653,8 +666,8 @@ document.addEventListener('DOMContentLoaded', () => {
       testSummaryText.innerText = t.runtimeError;
       testSummaryText.style.color = 'var(--accent-red)';
       consoleOutput.innerHTML = `<div class="status-badge status-fail">${t.runtimeError}</div>
-        <p style="color: var(--accent-red);">${err.message}</p>
-        <pre style="color: var(--text-muted); font-size: 0.8rem; margin-top: 8px;">${err.stack || ''}</pre>`;
+        <p style="color: var(--accent-red);">${escapeHtml(err.message)}</p>
+        <pre style="color: var(--text-muted); font-size: 0.8rem; margin-top: 8px;">${escapeHtml(err.stack || '')}</pre>`;
     }
   }
 

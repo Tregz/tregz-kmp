@@ -5,34 +5,64 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Café Coding – Défi Q-Learning Bandit Manchot</title>
   <meta name="description" content="Défi d'apprentissage par renforcement Q-Learning (Multi-Armed Bandit) dans le navigateur. Écrivez votre agent, testez sa convergence et soumettez votre solution.">
-  <link rel="canonical" href="https://tregz-web.web.app/coding/kata.html">
+  <link rel="canonical" href="https://tregz.com/coding/kata.html">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Café Coding">
-  <meta property="og:url" content="https://tregz-web.web.app/coding/kata.html">
+  <meta property="og:url" content="https://tregz.com/coding/kata.html">
   <meta property="og:title" content="Café Coding – Défi Q-Learning Bandit Manchot">
   <meta property="og:description" content="Banc d'essai interactif d'apprentissage par renforcement. Écrivez votre agent Q-Learning et observez sa convergence en direct.">
-  <meta property="og:image" content="https://tregz-web.web.app/coding/og-image.jpg">
+  <meta property="og:image" content="https://tregz.com/coding/og-image.jpg">
   <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image:height" content="669">
+  <meta property="og:image:alt" content="Café Coding Trois-Rivières – Meetup Développeurs &amp; Tech">
   <meta property="og:locale" content="fr_CA">
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Café Coding – Défi Q-Learning Bandit Manchot">
   <meta name="twitter:description" content="Banc d'essai interactif d'apprentissage par renforcement. Écrivez votre agent Q-Learning et observez sa convergence en direct.">
-  <meta name="twitter:image" content="https://tregz-web.web.app/coding/og-image.jpg">
+  <meta name="twitter:image" content="https://tregz.com/coding/og-image.jpg">
+  <meta name="twitter:image:alt" content="Café Coding Trois-Rivières – Meetup Développeurs &amp; Tech">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0d16">
+  <link rel="icon" type="image/png" href="/favicon.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400..600&family=Inter:wght@400..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="index.css">
 
   <!-- Firebase JS SDK (compat mode) -->
-  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LearningResource",
+        "name": "Défi Q-Learning Bandit Manchot",
+        "description": "Défi d'apprentissage par renforcement Q-Learning (Multi-Armed Bandit) dans le navigateur.",
+        "inLanguage": "fr-CA",
+        "learningResourceType": "exercise",
+        "teaches": "Q-Learning, apprentissage par renforcement, bandit manchot",
+        "isAccessibleForFree": true,
+        "url": "https://tregz.com/coding/kata.html"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Café Coding", "item": "https://tregz.com/coding/" },
+          { "@type": "ListItem", "position": 2, "name": "Défi Kata RL", "item": "https://tregz.com/coding/kata.html" }
+        ]
+      }
+    ]
+  }
+  </script>
   <style>
     .nav-back-link {
       display: inline-flex;
@@ -62,11 +92,11 @@
   <header class="navbar">
     <div class="navbar-row navbar-row-top">
       <div class="brand">
-        <a href="index.html" title="Retour à l'accueil Café Coding">
-          <img src="logo.png" alt="Café Coding Logo" class="brand-logo-img">
+        <a href="./" title="Retour à l'accueil Café Coding">
+          <img src="logo.png" alt="Café Coding" class="brand-logo-img" width="140" height="24">
         </a>
-        <a href="index.html" class="nav-back-link">← Accueil</a>
-        <a href="ia.html" class="nav-back-link">Slides IA 🤖</a>
+        <a href="./" class="nav-back-link">← Accueil</a>
+        <a href="ia.html" class="nav-back-link">Slides IA <span aria-hidden="true">🤖</span></a>
         <div class="kata-meta">
           <span class="kyu-badge">3 kyu</span>
           <span id="titleMeta" class="title-meta">Agent Q-Learning Bandit Manchot</span>
@@ -74,8 +104,8 @@
       </div>
       <!-- Language Switcher -->
       <div class="lang-switcher">
-        <button class="btn-lang active-lang" id="btnLangFR">FR 🇫🇷</button>
-        <button class="btn-lang" id="btnLangEN">EN 🇬🇧</button>
+        <button type="button" class="btn-lang active-lang" id="btnLangFR" lang="fr" aria-label="Français" aria-pressed="true">FR <span aria-hidden="true">🇫🇷</span></button>
+        <button type="button" class="btn-lang" id="btnLangEN" lang="en" aria-label="English" aria-pressed="false">EN <span aria-hidden="true">🇬🇧</span></button>
       </div>
     </div>
     <div class="navbar-row navbar-row-bottom actions">
@@ -87,17 +117,40 @@
 
   <!-- Main Split Workbench -->
   <main class="main-container">
-    <nav class="tab-bar" id="mainTabBar">
-      <div class="tab active" id="tabInstructions">Instructions</div>
-      <div class="tab mobile-only-tab" id="tabSolution">Solution</div>
-      <div class="tab" id="tabDiscussion">Discussion</div>
+    <nav class="tab-bar" id="mainTabBar" aria-label="Sections">
+      <button type="button" class="tab active" id="tabInstructions">Instructions</button>
+      <button type="button" class="tab mobile-only-tab" id="tabSolution">Solution</button>
+      <button type="button" class="tab" id="tabDiscussion">Discussion</button>
     </nav>
 
     <div class="workbench-split">
       <!-- Left Column: Instructions & Details -->
       <section class="panel-left" id="panelLeft">
         <div class="content-body" id="instructionsBody">
-          <!-- Content will be injected dynamically via i18n in app.js -->
+      <h1>Agent Q-Learning Bandit Manchot</h1>
+      <p>En apprentissage par renforcement (Reinforcement Learning), le problème du <strong>Bandit Manchot (Multi-Armed Bandit)</strong> est le défi fondamental testant le compromis entre <strong>Exploration</strong> et <strong>Exploitation</strong>.</p>
+
+      <h2>Objectif</h2>
+      <p>Implémentez la classe <code>MultiArmedBanditAgent</code>. L'environnement est composé de <code>K</code> bras (machines à sous). Chaque bras fournit des récompenses stochastiques (aléatoires) tirées d'une distribution de probabilité cachée avec une vraie moyenne de rendement unique.</p>
+      <p>Votre agent doit apprendre quel bras possède l'espérance de gain la plus élevée sur 200 étapes de simulation en utilisant une <strong>politique &epsilon;-Greedy</strong> et des <strong>mises à jour incrementales de la Valeur Q (Q-Value)</strong>.</p>
+
+      <h2>Interface Requise</h2>
+      <ul>
+        <li><code>constructor(numK, epsilon, alpha)</code>: Initialise l'agent avec <code>numK</code> bras, un taux d'exploration <code>epsilon</code> (par défaut 0.15), et un taux d'apprentissage <code>alpha</code> (par défaut 0.10).</li>
+        <li><code>selectArm()</code>: Retourne l'index du bras choisi (0 à K-1). Explore un bras aléatoire avec la probabilité &epsilon;, ou exploite le bras ayant la plus grande valeur Q estimée.</li>
+        <li><code>update(arm, reward)</code>: Met à jour la valeur Q du bras choisi en utilisant la règle :</li>
+      </ul>
+
+      <div class="formula-card">
+        Q(a) &larr; Q(a) + &alpha; &middot; (Récompense - Q(a))
+      </div>
+
+      <ul>
+        <li><code>getBestArm()</code>: Retourne l'index du bras avec la valeur Q estimée la plus élevée à l'instant présent.</li>
+      </ul>
+
+      <h2>Critères de Validation des Tests</h2>
+      <p>Le validateur de solution exécute <strong>200 tirages de simulation</strong> dans plusieurs environnements de test (par exemple 5 bras avec pour moyennes réelles <code>[0.2, 0.8, 0.5, 0.1, 0.3]</code>). Le test est réussi si la méthode <code>getBestArm()</code> de votre agent identifie correctement le bras ayant la moyenne réelle de récompense la plus élevée !</p>
         </div>
         <div class="content-body" id="discussionBody" hidden>
           <!-- Populated dynamically from Firestore when Discussion tab is opened -->
@@ -112,7 +165,7 @@
         </div>
 
         <div class="editor-area">
-          <textarea id="codeEditor" spellcheck="false"></textarea>
+          <textarea id="codeEditor" spellcheck="false" aria-label="Éditeur de code JavaScript"></textarea>
         </div>
 
         <!-- Test Output Console & Visualizer -->
@@ -154,6 +207,6 @@
     </div>
   </div>
 
-  <script src="app.js"></script>
+  <script defer src="app.js"></script>
 </body>
 </html>

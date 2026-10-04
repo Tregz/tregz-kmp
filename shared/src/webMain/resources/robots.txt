@@ -1,0 +1,5 @@
+# Everything on tregz.com is public. AI and search crawlers are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://tregz.com/sitemap.xml

@@ -3,27 +3,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Robbins</title>
+    <meta name="color-scheme" content="light dark">
+    <title>Robbins – Jerome Robbins, mobile developer, and Terrence Robbins, leather carver</title>
+    <meta name="description" content="Robbins: Jerome Robbins, mobile developer, and Terrence Robbins, leather carver.">
+    <link rel="canonical" href="https://robbins.ca/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Robbins">
+    <meta property="og:url" content="https://robbins.ca/">
+    <meta property="og:title" content="Robbins – Jerome Robbins, mobile developer, and Terrence Robbins, leather carver">
+    <meta property="og:description" content="Robbins: Jerome Robbins, mobile developer, and Terrence Robbins, leather carver.">
+    <meta name="twitter:card" content="summary">
     <base href="/">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <style>
-        html, body {
-            height: 100%;
-            margin: 0;
-            padding: 0;
-            overflow: hidden;
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="preload" href="/robbins.js" as="script">
+    <link rel="stylesheet" href="/shell.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://robbins.ca/#website",
+          "url": "https://robbins.ca/",
+          "name": "Robbins",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://robbins.ca/#jerome",
+          "name": "Jerome Robbins",
+          "jobTitle": "Mobile Developer",
+          "url": "https://robbins.ca/jerome",
+          "mainEntityOfPage": "https://robbins.ca/jerome"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://robbins.ca/#terrence",
+          "name": "Terrence Y Robbins",
+          "jobTitle": "Leather carver",
+          "url": "https://robbins.ca/terrence",
+          "mainEntityOfPage": "https://robbins.ca/terrence"
         }
-    </style>
+      ]
+    }
+    </script>
 </head>
-<body style="text-align: center; align-content: center">
-<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 50 50" role="presentation">
-    <circle cx="25" cy="25" r="20" stroke="#ccc" stroke-width="4" fill="none"/>
-    <circle cx="25" cy="25" r="20" stroke="#333" stroke-width="4" fill="none" stroke-linecap="round"
-            stroke-dasharray="90 125">
-        <animateTransform attributeName="transform" type="rotate" from="0 25 25" to="360 25 25" dur="1s"
-                          repeatCount="indefinite"/>
-    </circle>
+<body>
+<div class="visually-hidden">
+    <h1>Robbins</h1>
+    <p>Robbins brings together Jerome Robbins, a mobile developer, and Terrence Robbins, a leather carver. Choose a website to learn more about their work.</p>
+    <nav aria-label="Robbins">
+        <a href="/">Robbins</a>
+        <a href="/jerome">Jerome Robbins, mobile developer</a>
+        <a href="/terrence">Terrence Robbins, leather carver</a>
+        <a href="/privacy.html">Privacy policy</a>
+    </nav>
+</div>
+<noscript><p class="no-script">This site needs JavaScript. Please enable it and reload the page.</p></noscript>
+<svg class="spinner" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 50 50" role="status" aria-label="Loading">
+    <circle class="spinner-track" cx="25" cy="25" r="20" stroke-width="4" fill="none"/>
+    <circle class="spinner-arc" cx="25" cy="25" r="20" stroke-width="4" fill="none" stroke-linecap="round"
+            stroke-dasharray="90 125"/>
 </svg>
-<script type="application/javascript" src="/robbins.js"></script>
+<script src="/robbins.js" defer></script>
 </body>
 </html>

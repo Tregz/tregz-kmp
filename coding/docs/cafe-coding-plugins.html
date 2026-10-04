@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Coding – Plugins & Extensions : Gemini & Claude</title>
+  <meta name="description" content="Présentation Café Coding : Les meilleurs plugins et extensions pour Gemini et Claude – Ponytail, MCP, Chrome DevTools, Modern Web Guidance, Antigravity et optimisation des tokens." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0a0a10;
+      --surface: #131320;
+      --surface2: #1c1c2e;
+      --border: rgba(255,255,255,0.12);
+      --text: #f8f8fc;
+      --muted: #a6a6c4;
+      --accent-claude:   #f59e0b;
+      --accent-google:   #4285f4;
+      --accent-mcp:      #c084fc;
+      --accent-ponytail: #10b981;
+      --accent-devtools: #38bdf8;
+      --accent-rose:     #fb7185;
+      --accent-gold:     #fbbf24;
+      --grad-claude:   linear-gradient(135deg, #f59e0b, #fb923c);
+      --grad-google:   linear-gradient(135deg, #4285f4, #818cf8);
+      --grad-mcp:      linear-gradient(135deg, #c084fc, #6366f1);
+      --grad-ponytail: linear-gradient(135deg, #10b981, #06b6d4);
+      --grad-devtools: linear-gradient(135deg, #38bdf8, #818cf8);
+      --grad-hero:     linear-gradient(135deg, #131b2e 0%, #0a0a10 50%, #1e102e 100%);
+      --radius: 20px;
+      --radius-sm: 12px;
+      --slide-w: 1280px;
+      --slide-h: 720px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #000;
+      font-family: 'Inter', system-ui, sans-serif;
+      color: var(--text);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      user-select: none;
+    }
+    #stage {
+      position: relative;
+      width: var(--slide-w);
+      height: var(--slide-h);
+      overflow: hidden;
+    }
+    .slide {
+      position: absolute;
+      inset: 0;
+      width: var(--slide-w);
+      height: var(--slide-h);
+      padding: 48px 72px;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateX(60px);
+      transition: opacity .45s cubic-bezier(0.16, 1, 0.3, 1), transform .45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .slide.active {
+      opacity: 1;
+      pointer-events: all;
+      transform: translateX(0);
+    }
+    .slide.out {
+      opacity: 0;
+      transform: translateX(-60px);
+    }
+    #controls {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-top: 14px;
+      z-index: 100;
+    }
+    .nav-btn {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 50px;
+      padding: 10px 26px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all .2s;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-btn:hover { background: var(--surface); border-color: rgba(255,255,255,0.3); }
+    .nav-btn:active { transform: scale(.97); }
+    .nav-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+    #slide-counter {
+      font-size: 15px;
+      color: var(--muted);
+      min-width: 80px;
+      text-align: center;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+    .slide-chip {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      padding: 6px 18px;
+      border-radius: 50px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      background: rgba(255,255,255,0.03);
+    }
+    h2 { font-size: 46px; font-weight: 900; line-height: 1.1; letter-spacing: -1.8px; }
+    h3 { font-size: 24px; font-weight: 800; letter-spacing: -0.5px; }
+    p  { font-size: 20px; line-height: 1.55; color: var(--muted); }
+    
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 7px 16px;
+      border-radius: 50px;
+      font-size: 14px;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.05);
+    }
+    .dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+    .tag {
+      display: inline-flex;
+      padding: 5px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .4px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 30px;
+      position: relative;
+      overflow: hidden;
+    }
+    .card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      opacity: 0;
+      transition: opacity .3s;
+    }
+    .card-glow-claude::before   { background: radial-gradient(ellipse at 0% 0%, rgba(245,158,11,.18) 0%, transparent 65%); opacity: 1; }
+    .card-glow-google::before   { background: radial-gradient(ellipse at 0% 0%, rgba(66,133,244,.18) 0%, transparent 65%); opacity: 1; }
+    .card-glow-mcp::before      { background: radial-gradient(ellipse at 0% 0%, rgba(192,132,252,.18) 0%, transparent 65%); opacity: 1; }
+    .card-glow-ponytail::before { background: radial-gradient(ellipse at 0% 0%, rgba(16,185,129,.18) 0%, transparent 65%); opacity: 1; }
+    .card-glow-devtools::before { background: radial-gradient(ellipse at 0% 0%, rgba(56,189,248,.18) 0%, transparent 65%); opacity: 1; }
+    .card-glow-rose::before     { background: radial-gradient(ellipse at 0% 0%, rgba(251,113,133,.18) 0%, transparent 65%); opacity: 1; }
+    
+    .code-block {
+      background: #06060e;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--radius-sm);
+      padding: 18px 22px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+      line-height: 1.65;
+      overflow: hidden;
+    }
+    .code-block .kw   { color: #fb7185; }
+    .code-block .fn   { color: #38bdf8; }
+    .code-block .str  { color: #34d399; }
+    .code-block .cm   { color: #71719a; }
+    .code-block .attr { color: #fbbf24; }
+    .code-block .val  { color: #c084fc; }
+
+    #progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #10b981, #38bdf8, #c084fc, #f59e0b, #fb7185);
+      transition: width .4s ease;
+      z-index: 1000;
+      border-radius: 0 2px 2px 0;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .hero-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(95px);
+      opacity: .32;
+    }
+    .orb-1 { width: 520px; height: 520px; background: #10b981; top: -140px; right: -80px; animation: float 8s ease-in-out infinite; }
+    .orb-2 { width: 420px; height: 420px; background: #c084fc; bottom: -120px; left: -90px; animation: float 10s ease-in-out infinite reverse; }
+    .orb-3 { width: 300px; height: 300px; background: #f59e0b; top: 30%; left: 40%; animation: float 7s ease-in-out infinite 2s; }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px) scale(1); }
+      50%       { transform: translateY(-20px) scale(1.05); }
+    }
+    .hero-title {
+      font-size: 70px;
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -3px;
+      margin-bottom: 20px;
+    }
+    .hero-sub {
+      font-size: 23px;
+      color: var(--muted);
+      max-width: 900px;
+      line-height: 1.5;
+      margin-bottom: 34px;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      flex: 1;
+      align-items: stretch;
+    }
+    .three-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 20px;
+      flex: 1;
+      align-items: stretch;
+    }
+    .slide-num-badge {
+      position: absolute;
+      bottom: 22px;
+      right: 40px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.25);
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    #kbd-hint { font-size: 13px; color: rgba(255,255,255,0.35); margin-top: 8px; }
+    kbd {
+      display: inline-block;
+      padding: 3px 8px;
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .slide-header { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+
+    /* Matrix Table Styling */
+    .matrix-table {
+      width: 100%;
+      border-collapse: collapse;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      font-size: 15px;
+    }
+    .matrix-table th, .matrix-table td {
+      padding: 12px 14px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+    .matrix-table th {
+      background: var(--surface2);
+      font-size: 13px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      font-weight: 800;
+      color: #fff;
+    }
+    .matrix-table th:first-child, .matrix-table td:first-child {
+      text-align: left;
+      font-weight: 700;
+      color: var(--text);
+      padding-left: 18px;
+    }
+    .matrix-table tr:hover td {
+      background: rgba(255,255,255,0.03);
+    }
+    .chk { color: #34d399; font-size: 18px; font-weight: 900; }
+    .crs { color: #fb7185; font-size: 18px; font-weight: 900; }
+    .par { color: #fbbf24; font-size: 16px; font-weight: 900; }
+    .badge-tradeoff {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 700;
+      background: rgba(251,113,133,0.15);
+      color: #fb7185;
+      border: 1px solid rgba(251,113,133,0.3);
+    }
+    .badge-win {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 700;
+      background: rgba(16,185,129,0.15);
+      color: #34d399;
+      border: 1px solid rgba(16,185,129,0.3);
+    }
+  </style>
+</head>
+<body>
+
+<div id="progress-bar"></div>
+
+<div id="stage">
+
+  <!-- SLIDE 1 : HERO -->
+  <div class="slide active" id="slide-1">
+    <div class="hero-bg">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-orb orb-3"></div>
+    </div>
+    <div style="position:relative; z-index:1; display:flex; flex-direction:column; justify-content:center; height:100%;">
+      <div style="display:flex; align-items:center; gap:16px; margin-bottom:20px;">
+        <span class="pill"><span class="dot" style="background:#10b981"></span>Café Coding</span>
+        <span style="font-size:16px; color:var(--muted); font-weight:600; letter-spacing:1px;">Spécial Plugins &amp; Extensions IA</span>
+      </div>
+      <div class="hero-title">
+        Plugins pour Gemini &amp; Claude<br />
+        <span style="background:var(--grad-mcp); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">Supercharger les agents de dev</span>
+      </div>
+      <p class="hero-sub">
+        Du prompt naïf à l'ingénierie d'outils de pointe : Ponytail (anti-bloat YAGNI), Model Context Protocol (MCP), Chrome DevTools, Modern Web Guidance, RTK et orchestration cloud.
+      </p>
+      <div style="display:flex; flex-wrap:wrap; gap:12px;">
+        <span class="pill"><span class="dot" style="background:var(--accent-ponytail)"></span>Ponytail (Simplicity Ladder)</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-mcp)"></span>Model Context Protocol (MCP)</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-devtools)"></span>Chrome DevTools Plugin</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-claude)"></span>Modern Web Guidance</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-google)"></span>Google Antigravity SDK</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-rose)"></span>RTK (Rust Token Killer)</span>
+      </div>
+    </div>
+    <div class="slide-num-badge">01 / 16</div>
+  </div>
+
+  <!-- SLIDE 2 : DU MODÈLE NU À L'AGENT OUTILLÉ -->
+  <div class="slide" id="slide-2">
+    <div class="slide-header"><span class="slide-chip">Le Problème</span></div>
+    <h2 style="margin-bottom:12px;">Pourquoi les modèles bruts échouent</h2>
+    <p style="margin-bottom:28px;">Un LLM sans plugins génère du code plausible... mais toxique pour une codebase de production.</p>
+    <div class="three-col">
+      <div class="card card-glow-rose">
+        <div style="font-size:38px; margin-bottom:12px;">🧱</div>
+        <h3 style="color:var(--accent-rose); margin-bottom:10px;">L'Over-engineering (Slop)</h3>
+        <p style="font-size:16px;">Les LLMs maximisent les tokens en inventant des abstractions inutiles : interfaces à 1 implémentation, factories pour des singletons, scaffolding "pour plus tard".</p>
+        <div style="margin-top:16px;" class="badge-tradeoff">Résultat : Dette technique instantanée</div>
+      </div>
+      <div class="card card-glow-claude">
+        <div style="font-size:38px; margin-bottom:12px;">🙈</div>
+        <h3 style="color:var(--accent-claude); margin-bottom:10px;">Cécité Runtime &amp; DOM</h3>
+        <p style="font-size:16px;">L'IA écrit du CSS ou du DOM sans pouvoir inspecter la console, tester les contrastes, mesurer le LCP ou vérifier l'accessibilité dans le navigateur réel.</p>
+        <div style="margin-top:16px;" class="badge-tradeoff">Résultat : Ping-pong de copier-coller</div>
+      </div>
+      <div class="card card-glow-mcp">
+        <div style="font-size:38px; margin-bottom:12px;">⏳</div>
+        <h3 style="color:var(--accent-mcp); margin-bottom:10px;">Poids d'entraînement obsolète</h3>
+        <p style="font-size:16px;">Par réflexe statistique, les modèles suggèrent des patterns 2018 : de lourdes dépendances npm (ex: modals JS) alors que les plateformes modernes ont des APIs natives.</p>
+        <div style="margin-top:16px;" class="badge-tradeoff">Résultat : Bloat applicatif évitable</div>
+      </div>
+    </div>
+    <div class="slide-num-badge">02 / 16</div>
+  </div>
+
+  <!-- SLIDE 3 : TAXONOMIE DES PLUGINS -->
+  <div class="slide" id="slide-3">
+    <div class="slide-header"><span class="slide-chip">Architecture</span></div>
+    <h2 style="margin-bottom:12px;">Deux écosystèmes, une même vision</h2>
+    <p style="margin-bottom:28px;">Comment Gemini et Claude chargent, équipent et contraignent leurs agents.</p>
+    <div class="two-col">
+      <div class="card card-glow-google">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+          <h3 style="color:var(--accent-google);">Gemini / Antigravity</h3>
+          <span class="tag" style="background:rgba(66,133,244,0.15); color:var(--accent-google);">Skills &amp; MCP</span>
+        </div>
+        <p style="font-size:16px; margin-bottom:14px;"><strong>Architecture :</strong> Un système dynamique de <em>Skills</em> (dossiers avec <code>SKILL.md</code>, scripts et assets) couplé à des serveurs MCP eager/lazy.</p>
+        <ul style="font-size:15px; color:var(--muted); line-height:1.7; padding-left:20px;">
+          <li>Activation contextuelle conditionnelle (chargement selon la requête).</li>
+          <li>Contrôle strict des règles locales (<code>user_rules</code>, <code>AGENTS.md</code>).</li>
+          <li>Intégration directe avec l'environnement OS, Android CLI et Firebase.</li>
+        </ul>
+      </div>
+      <div class="card card-glow-claude">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+          <h3 style="color:var(--accent-claude);">Claude / Claude Code</h3>
+          <span class="tag" style="background:rgba(245,158,11,0.15); color:var(--accent-claude);">MCP &amp; Agent Rules</span>
+        </div>
+        <p style="font-size:16px; margin-bottom:14px;"><strong>Architecture :</strong> Standard ouvert <strong>MCP (Model Context Protocol)</strong> + fichiers <code>CLAUDE.md</code> pour le conditionnement de l'ingénieur.</p>
+        <ul style="font-size:15px; color:var(--muted); line-height:1.7; padding-left:20px;">
+          <li>Serveurs JSON-RPC standardisés (stdio / SSE / HTTP).</li>
+          <li>Claude Code CLI avec permissions interactives (<code>acceptEdits</code>).</li>
+          <li>Écosystème unifié : Desktop, Web et Terminal partagent les mêmes outils.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="slide-num-badge">03 / 16</div>
+  </div>
+
+  <!-- SLIDE 4 : ZOOM PONYTAIL -->
+  <div class="slide" id="slide-4">
+    <div class="slide-header"><span class="slide-chip">Vedette #1 — Philosophie &amp; Efficacité</span></div>
+    <h2 style="margin-bottom:8px;">Ponytail : L'art du minimalisme absolu</h2>
+    <p style="margin-bottom:20px;">Le plugin / skill qui force l'IA à coder comme un tech lead senior fatigué des réunions de 3h.</p>
+    <div class="two-col">
+      <div class="card card-glow-ponytail">
+        <h3 style="color:var(--accent-ponytail); margin-bottom:12px;">L'échelle de simplicité (7 rungs)</h3>
+        <ol style="font-size:14px; line-height:1.7; color:var(--text); padding-left:20px;">
+          <li><strong>YAGNI :</strong> Est-ce que ce besoin existe vraiment ? Sinon, saute-le.</li>
+          <li><strong>Déjà dans la codebase :</strong> Réutilise l'utilitaire d'à côté avant d'écrire.</li>
+          <li><strong>Standard Library :</strong> Privilégie toujours l'API native (zéro dépendance).</li>
+          <li><strong>Feature plateforme :</strong> <code>&lt;dialog&gt;</code> &gt; lib modale, CSS &gt; JS.</li>
+          <li><strong>Dépendance déjà installée :</strong> Utilise ce qui est là, rien de neuf.</li>
+          <li><strong>Une seule ligne ? :</strong> Fais-le en une ligne.</li>
+          <li><strong>Seulement ensuite :</strong> Écris le code minimal fonctionnel.</li>
+        </ol>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:16px;">
+        <div class="card" style="flex:1;">
+          <div class="badge-win" style="margin-bottom:8px;">Superpouvoir maximal</div>
+          <h4 style="font-size:18px; color:#fff; margin-bottom:6px;">Suppression massive du bruit</h4>
+          <p style="font-size:15px;">Éradique 60 à 80% des tokens gaspillés en explications oiseuses et abstractions prématurées. Diffs chirurgicaux, révision instantanée.</p>
+        </div>
+        <div class="card" style="flex:1;">
+          <div class="badge-tradeoff" style="margin-bottom:8px;">Principaux Tradeoffs</div>
+          <h4 style="font-size:18px; color:#fff; margin-bottom:6px;">Réticence au scaffolding</h4>
+          <p style="font-size:15px;">Refuse de poser des structures "au cas où". Si vous voulez vraiment préparer un framework ou une architecture extensible, il faut forcer le mode (<code>ultra</code> vs <code>lite</code>).</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-num-badge">04 / 16</div>
+  </div>
+
+  <!-- SLIDE 5 : PONYTAIL AVANT / APRÈS -->
+  <div class="slide" id="slide-5">
+    <div class="slide-header"><span class="slide-chip">Ponytail en Action</span></div>
+    <h2 style="margin-bottom:12px;">Comparatif : "Ajoute un cache sur cette API"</h2>
+    <p style="margin-bottom:20px;">La différence entre un modèle bavard et un modèle discipliné par Ponytail.</p>
+    <div class="two-col">
+      <div class="card card-glow-rose">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+          <h3 style="color:var(--accent-rose); font-size:19px;">Sans Ponytail (LLM Slop)</h3>
+          <span class="tag" style="background:rgba(251,113,133,0.15); color:var(--accent-rose);">550 tokens brûlés</span>
+        </div>
+        <div class="code-block" style="font-size:12px;">
+<span class="kw">interface</span> <span class="fn">CacheProvider</span>&lt;T&gt; { ... }
+<span class="kw">class</span> <span class="fn">InMemoryLRUCache</span> <span class="kw">implements</span> <span class="fn">CacheProvider</span> {
+  <span class="kw">private</span> map = <span class="kw">new</span> Map();
+  <span class="kw">constructor</span>(<span class="kw">private</span> ttl: number, <span class="kw">private</span> max: number) {}
+  <span class="cm">/* 45 lignes d'implémentation manuelle avec bugs de purge */</span>
+}
+<span class="kw">class</span> <span class="fn">CacheFactory</span> { ... }
+        </div>
+        <p style="font-size:13px; margin-top:10px; color:#ff99aa;">+ 3 paragraphes de cours théorique sur les avantages du pattern Factory.</p>
+      </div>
+      <div class="card card-glow-ponytail">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+          <h3 style="color:var(--accent-ponytail); font-size:19px;">Avec Ponytail (Rung 3 &amp; 6)</h3>
+          <span class="tag" style="background:rgba(16,185,129,0.15); color:var(--accent-ponytail);">45 tokens chrono</span>
+        </div>
+        <div class="code-block" style="font-size:13px;">
+<span class="kw">from</span> functools <span class="kw">import</span> lru_cache
+
+<span class="attr">@lru_cache</span>(maxsize=<span class="val">1000</span>)
+<span class="kw">def</span> <span class="fn">fetch_resource</span>(resource_id: str):
+    <span class="kw">return</span> client.get(resource_id)
+        </div>
+        <p style="font-size:13px; margin-top:12px; color:#88ffcc;"><strong>Output Ponytail :</strong><br/><em>"Utilisé @lru_cache de la stdlib. Skippé classe de cache custom ; à ajouter si profilage montre un besoin de TTL précis."</em></p>
+      </div>
+    </div>
+    <div class="slide-num-badge">05 / 16</div>
+  </div>
+
+  <!-- SLIDE 6 : ZOOM MCP ECOSYSTEM -->
+  <div class="slide" id="slide-6">
+    <div class="slide-header"><span class="slide-chip">Vedette #2 — Standard Ouvert</span></div>
+    <h2 style="margin-bottom:8px;">Model Context Protocol (MCP)</h2>
+    <p style="margin-bottom:20px;">L'USB-C de l'IA : standardisé par Anthropic, adopté par l'ensemble des IDE et agents.</p>
+    <div class="two-col">
+      <div class="card card-glow-mcp">
+        <h3 style="color:var(--accent-mcp); margin-bottom:12px;">Top Serveurs MCP Populaires</h3>
+        <ul style="font-size:15px; line-height:1.7; color:var(--text); padding-left:20px;">
+          <li><strong>Filesystem &amp; Git :</strong> Lecture, édition chirurgicale, diffs locaux.</li>
+          <li><strong>PostgreSQL / SQLite :</strong> Requêtes read-only, inspection de schéma.</li>
+          <li><strong>Puppeteer / Playwright :</strong> Navigation headless, captures d'écran.</li>
+          <li><strong>Figma MCP :</strong> Extraction de tokens de design et composants vectoriels.</li>
+          <li><strong>Zoho / Jira / GitHub :</strong> Tri des tickets et traçabilité des bugs.</li>
+        </ul>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:16px;">
+        <div class="card" style="flex:1;">
+          <div class="badge-win" style="margin-bottom:8px;">Ce qui s'améliore le plus</div>
+          <h4 style="font-size:18px; color:#fff; margin-bottom:6px;">Fin des silos d'informations</h4>
+          <p style="font-size:15px;">Le modèle consulte directement les données fraîches de votre DB locale ou de votre repo sans synchronisation manuelle ni API wrapper sur mesure.</p>
+        </div>
+        <div class="card" style="flex:1;">
+          <div class="badge-tradeoff" style="margin-bottom:8px;">Principaux Tradeoffs</div>
+          <h4 style="font-size:18px; color:#fff; margin-bottom:6px;">Gonflement du contexte &amp; latence</h4>
+          <p style="font-size:15px;">Chaque outil MCP injecte son schéma JSON dans le prompt système (jusqu'à 15 000 tokens invisibles dès le démarrage). Risque accru d'injections de prompt indirectes.</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-num-badge">06 / 16</div>
+  </div>
+
+  <!-- SLIDE 7 : ZOOM CHROME DEVTOOLS PLUGIN -->
+  <div class="slide" id="slide-7">
+    <div class="slide-header"><span class="slide-chip">Vedette #3 — Frontend &amp; Runtime</span></div>
+    <h2 style="margin-bottom:8px;">Chrome DevTools Plugin (MCP)</h2>
+    <p style="margin-bottom:20px;">Connecte Gemini et Claude directement aux entrailles d'une session Chrome réelle.</p>
+    <div class="two-col">
+      <div class="card card-glow-devtools">
+        <h3 style="color:var(--accent-devtools); margin-bottom:12px;">Capacités d'inspection runtime</h3>
+        <ul style="font-size:15px; line-height:1.7; color:var(--text); padding-left:20px;">
+          <li><strong>Accessibilité (a11y) :</strong> Arbre d'accessibilité réel, contrastes, tap targets.</li>
+          <li><strong>Performance &amp; Core Web Vitals :</strong> Diagnostic précis LCP, INP, CLS.</li>
+          <li><strong>Console &amp; Network :</strong> Capture des erreurs JS réelles et requêtes 4xx/5xx.</li>
+          <li><strong>Memory Leak Profiling :</strong> Analyse des snapshots de mémoire et heap.</li>
+        </ul>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:16px;">
+        <div class="card" style="flex:1;">
+          <div class="badge-win" style="margin-bottom:8px;">Ce qui s'améliore le plus</div>
+          <h4 style="font-size:18px; color:#fff; margin-bottom:6px;">Boucle de feedback visuelle autonome</h4>
+          <p style="font-size:15px;">L'IA ne devine plus si le bouton est cliquable ou masqué par un z-index : elle déclenche l'événement, lit l'état réel et corrige le CSS.</p>
+        </div>
+        <div class="card" style="flex:1;">
+          <div class="badge-tradeoff" style="margin-bottom:8px;">Principaux Tradeoffs</div>
+          <h4 style="font-size:18px; color:#fff; margin-bottom:6px;">Lourdeur d'exécution &amp; permissions</h4>
+          <p style="font-size:15px;">Nécessite une instance Chrome avec port de debugging actif. Les dumps de DOM complets peuvent consommer énormément de tokens de réponse.</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-num-badge">07 / 16</div>
+  </div>
+
+  <!-- SLIDE 8 : MODERN WEB GUIDANCE PLUGIN -->
+  <div class="slide" id="slide-8">
+    <div class="slide-header"><span class="slide-chip">Vedette #4 — Garde-fou Moderne</span></div>
+    <h2 style="margin-bottom:8px;">Modern Web Guidance Plugin</h2>
+    <p style="margin-bottom:20px;">L'antidote aux réflexes web obsolètes des modèles entraînés sur du vieux code.</p>
+    <div class="two-col">
+      <div class="card card-glow-claude">
+        <h3 style="color:var(--accent-claude); margin-bottom:12px;">Standards imposés à l'IA</h3>
+        <ul style="font-size:15px; line-height:1.7; color:var(--text); padding-left:20px;">
+          <li><strong>UI &amp; Layout :</strong> <code>&lt;dialog&gt;</code>, Popover API, CSS <code>:has()</code>, Container Queries.</li>
+          <li><strong>Scroll &amp; Mouvement :</strong> View Transitions natives au lieu de lourds scripts GSAP.</li>
+          <li><strong>Performance Web :</strong> <code>content-visibility: auto</code>, Fetch Priority, AVIF/WebP.</li>
+          <li><strong>Zéro dépendance triviale :</strong> Interdit les librairies tierces pour des sélecteurs ou menus.</li>
+        </ul>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:16px;">
+        <div class="card" style="flex:1;">
+          <div class="badge-win" style="margin-bottom:8px;">Ce qui s'améliore le plus</div>
+          <h4 style="font-size:18px; color:#fff; margin-bottom:6px;">Performance native &amp; code pérenne</h4>
+          <p style="font-size:15px;">Évite 50 à 150 ko de bundles JS inutiles. Le code généré respecte les standards W3C récents et reste lisible sans frameworks tiers.</p>
+        </div>
+        <div class="card" style="flex:1;">
+          <div class="badge-tradeoff" style="margin-bottom:8px;">Principaux Tradeoffs</div>
+          <h4 style="font-size:18px; color:#fff; margin-bottom:6px;">Compatibilité navigateurs anciens</h4>
+          <p style="font-size:15px;">Si votre produit doit supporter de vieux Safari (iOS &lt; 16.4) ou des environnements webview figés, ces APIs modernes peuvent nécessiter des polyfills.</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-num-badge">08 / 16</div>
+  </div>
+
+  <!-- SLIDE 9 : GOOGLE ANTIGRAVITY & CLOUD PLUGINS -->
+  <div class="slide" id="slide-9">
+    <div class="slide-header"><span class="slide-chip">Vedette #5 — Stack Complète</span></div>
+    <h2 style="margin-bottom:8px;">Antigravity &amp; Cloud Plugins (Gemini)</h2>
+    <p style="margin-bottom:20px;">L'orchestration native du cloud et du mobile par Gemini.</p>
+    <div class="two-col">
+      <div class="card card-glow-google">
+        <h3 style="color:var(--accent-google); margin-bottom:12px;">Outils d'infrastructure embarqués</h3>
+        <ul style="font-size:15px; line-height:1.7; color:var(--text); padding-left:20px;">
+          <li><strong>Firebase Plugin :</strong> Déploiement Hosting, audits de Firestore Rules, émulateurs.</li>
+          <li><strong>Android CLI Plugin :</strong> Gestion des AVDs virtuels, compilation Gradle, screenshots.</li>
+          <li><strong>BigQuery / SQL Connect :</strong> Validation de schémas et exécution sécurisée read-only.</li>
+          <li><strong>Subagents Spécialisés :</strong> Délégation à des agents d'audit dédiés (ex: sécurité rules).</li>
+        </ul>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:16px;">
+        <div class="card" style="flex:1;">
+          <div class="badge-win" style="margin-bottom:8px;">Ce qui s'améliore le plus</div>
+          <h4 style="font-size:18px; color:#fff; margin-bottom:6px;">Déploiement et tests sans quitter l'IDE</h4>
+          <p style="font-size:15px;">L'agent peut écrire un composant, exécuter la suite de tests Gradle en tâche de fond, et déployer la règle Firebase sans friction humaine.</p>
+        </div>
+        <div class="card" style="flex:1;">
+          <div class="badge-tradeoff" style="margin-bottom:8px;">Principaux Tradeoffs</div>
+          <h4 style="font-size:18px; color:#fff; margin-bottom:6px;">Risque opérationnel élevé (Blast Radius)</h4>
+          <p style="font-size:15px;">Une commande cloud destructrice ou un mauvais paramètre de règle de sécurité peut avoir un impact direct sur la production sans validation humaine stricte.</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-num-badge">09 / 16</div>
+  </div>
+
+  <!-- SLIDE 10 : RTK (RUST TOKEN KILLER) -->
+  <div class="slide" id="slide-10">
+    <div class="slide-header"><span class="slide-chip">Vedette #6 — Économie de Contexte</span></div>
+    <h2 style="margin-bottom:8px;">RTK : Rust Token Killer</h2>
+    <p style="margin-bottom:20px;">Le plugin invisible qui divise votre facture de tokens par trois en ligne de commande.</p>
+    <div class="two-col">
+      <div class="card card-glow-ponytail">
+        <h3 style="color:var(--accent-ponytail); margin-bottom:12px;">Compression intelligente de CLI</h3>
+        <p style="font-size:15px; margin-bottom:12px;">Intercepte les commandes verbeuses pour ne renvoyer à l'agent que la substantifique moelle :</p>
+        <div class="code-block" style="font-size:13px; margin-bottom:12px;">
+<span class="cm"># Sans RTK : git status liste 80 fichiers ignorés = 1500 tokens</span>
+$ rtk git status
+<span class="str">Clean working tree (3 modified in src/)</span>
+
+$ rtk cargo test / rtk ./gradlew test
+<span class="str">Passed: 42, Failed: 0 (compressed from 400 lines)</span>
+        </div>
+        <p style="font-size:14px; color:var(--muted);">Possibilité de rappel complet si besoin via <code>rtk recall &lt;id&gt;</code>.</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:16px;">
+        <div class="card" style="flex:1;">
+          <div class="badge-win" style="margin-bottom:8px;">Ce qui s'améliore le plus</div>
+          <h4 style="font-size:18px; color:#fff; margin-bottom:6px;">Préservation de la mémoire active</h4>
+          <p style="font-size:15px;">Empêche les logs de compilation gigantesques d'éjecter les instructions de départ de la fenêtre de contexte de l'IA (Context Drift).</p>
+        </div>
+        <div class="card" style="flex:1;">
+          <div class="badge-tradeoff" style="margin-bottom:8px;">Principaux Tradeoffs</div>
+          <h4 style="font-size:18px; color:#fff; margin-bottom:6px;">Perte occasionnelle de stack traces subtiles</h4>
+          <p style="font-size:15px;">Certaines erreurs exotiques tronquées nécessitent de repasser la commande en mode proxy pour avoir la totalité de la sortie standard.</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-num-badge">10 / 16</div>
+  </div>
+
+  <!-- SLIDE 11 : MATRICE COMPARATIVE -->
+  <div class="slide" id="slide-11">
+    <div class="slide-header"><span class="slide-chip">Comparatif Global</span></div>
+    <h2 style="margin-bottom:8px;">Matrice des plugins essentiels</h2>
+    <p style="margin-bottom:18px;">Panorama synthétique : superpouvoirs, impact token et principaux compromis.</p>
+    <div class="card" style="padding:16px 20px; flex:1; overflow:hidden;">
+      <table class="matrix-table">
+        <thead>
+          <tr>
+            <th>Plugin / Extension</th>
+            <th>Hôte principal</th>
+            <th>Superpouvoir majeur</th>
+            <th>Impact Tokens</th>
+            <th>Principal Tradeoff</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Ponytail</strong></td>
+            <td>Gemini &amp; Claude</td>
+            <td>Échelle de simplicité &amp; YAGNI strict</td>
+            <td><span class="badge-win">-60% à -80%</span></td>
+            <td>Résiste à l'anticipation d'architecture</td>
+          </tr>
+          <tr>
+            <td><strong>MCP Standard Servers</strong></td>
+            <td>Claude &amp; Gemini</td>
+            <td>Accès natif DB, fichiers, GitHub</td>
+            <td><span class="badge-tradeoff">+5k à 15k upfront</span></td>
+            <td>Latence IPC &amp; sécurité des accès</td>
+          </tr>
+          <tr>
+            <td><strong>Chrome DevTools MCP</strong></td>
+            <td>Gemini &amp; Claude</td>
+            <td>Inspection DOM/CSS &amp; tests a11y réels</td>
+            <td><span class="badge-tradeoff">Élevé par snapshot</span></td>
+            <td>Nécessite navigateur headless local</td>
+          </tr>
+          <tr>
+            <td><strong>Modern Web Guidance</strong></td>
+            <td>Gemini &amp; Claude</td>
+            <td>APIs HTML/CSS 2026 sans npm bloat</td>
+            <td><span class="badge-win">Modéré (règles)</span></td>
+            <td>Attention aux vieux navigateurs</td>
+          </tr>
+          <tr>
+            <td><strong>Antigravity Cloud / Firebase</strong></td>
+            <td>Gemini</td>
+            <td>Compilation Gradle &amp; déploiement cloud</td>
+            <td><span class="badge-win">Neutre</span></td>
+            <td>Blast radius sur erreurs de prod</td>
+          </tr>
+          <tr>
+            <td><strong>RTK CLI Killer</strong></td>
+            <td>Terminal / Agent</td>
+            <td>Compression des logs de compilation</td>
+            <td><span class="badge-win">-70% logs CLI</span></td>
+            <td>Stack traces tronquées parfois masquées</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="slide-num-badge">11 / 16</div>
+  </div>
+
+  <!-- SLIDE 12 : SÉCURITÉ & SANDBOXING -->
+  <div class="slide" id="slide-12">
+    <div class="slide-header"><span class="slide-chip">Sécurité &amp; Risques</span></div>
+    <h2 style="margin-bottom:12px;">Le côté obscur de la plugification</h2>
+    <p style="margin-bottom:28px;">Donner des mains et des yeux à un LLM ouvre de nouvelles surfaces d'attaque.</p>
+    <div class="three-col">
+      <div class="card card-glow-rose">
+        <div style="font-size:36px; margin-bottom:12px;">💉</div>
+        <h3 style="color:var(--accent-rose); margin-bottom:10px;">Injection de Prompt Indirecte</h3>
+        <p style="font-size:15px;">Une page web visitée par le plugin DevTools ou un fichier lu par MCP contient une instruction malveillante masquée qui détourne l'agent pour voler un token d'API.</p>
+      </div>
+      <div class="card card-glow-claude">
+        <div style="font-size:36px; margin-bottom:12px;">💥</div>
+        <h3 style="color:var(--accent-claude); margin-bottom:10px;">Éditions destructrices non isolées</h3>
+        <p style="font-size:15px;">Un outil CLI exécutant <code>git checkout</code> dans votre workspace actif peut écraser des heures de code non commité. D'où la règle d'isolation stricte par <strong>Git Worktree</strong>.</p>
+      </div>
+      <div class="card card-glow-mcp">
+        <div style="font-size:36px; margin-bottom:12px;">🛡️</div>
+        <h3 style="color:var(--accent-mcp); margin-bottom:10px;">Human-in-the-Loop obligatoire</h3>
+        <p style="font-size:15px;">Pour les outils à effets secondaires (suppression de fichiers, drop de tables, push cloud), l'agent doit toujours exiger une confirmation explicite.</p>
+      </div>
+    </div>
+    <div class="slide-num-badge">12 / 16</div>
+  </div>
+
+  <!-- SLIDE 13 : HYGIÈNE DE CONTEXTE -->
+  <div class="slide" id="slide-13">
+    <div class="slide-header"><span class="slide-chip">Bonnes Pratiques</span></div>
+    <h2 style="margin-bottom:12px;">L'hygiène de contexte : éviter la saturation</h2>
+    <p style="margin-bottom:28px;">Plus un agent a de plugins, plus il devient lent, confus et coûteux s'il n'est pas cadré.</p>
+    <div class="two-col">
+      <div class="card card-glow-google">
+        <h3 style="color:var(--accent-google); margin-bottom:12px;">La règle des 15-20 tours (Context Hygiene)</h3>
+        <p style="font-size:16px; margin-bottom:12px;">À mesure que la session avance, l'historique accumule des résidus d'outils, des logs et des essais infructueux.</p>
+        <ul style="font-size:15px; color:var(--muted); line-height:1.7; padding-left:20px;">
+          <li>Documenter les jalons dans des roadmaps (<code>.agents/roadmaps/</code>).</li>
+          <li>Ouvrir une nouvelle conversation propre dès qu'une tâche est finie.</li>
+          <li>Ne jamais laisser 40 outils actifs : utiliser le chargement <em>lazy</em>.</li>
+        </ul>
+      </div>
+      <div class="card card-glow-ponytail">
+        <h3 style="color:var(--accent-ponytail); margin-bottom:12px;">Délégation par Subagents Spécialisés</h3>
+        <p style="font-size:16px; margin-bottom:12px;">Plutôt qu'un agent omniscient surchargé de 30 plugins, créer des subagents éphémères :</p>
+        <ul style="font-size:15px; color:var(--muted); line-height:1.7; padding-left:20px;">
+          <li><strong>Agent Recherche :</strong> Accès Web et documentation uniquement.</li>
+          <li><strong>Agent Audit Sécurité :</strong> Règles Firestore et analyse statique.</li>
+          <li><strong>Agent Exécution :</strong> Diffs chirurgicaux pilotés par Ponytail.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="slide-num-badge">13 / 16</div>
+  </div>
+
+  <!-- SLIDE 14 : LE WORKFLOW RECOMMANDÉ -->
+  <div class="slide" id="slide-14">
+    <div class="slide-header"><span class="slide-chip">En Pratique</span></div>
+    <h2 style="margin-bottom:12px;">Le workflow de développement idéal en 2026</h2>
+    <p style="margin-bottom:24px;">Comment orchestrer ces plugins du premier prompt jusqu'au déploiement.</p>
+    <div style="display:flex; flex-direction:column; gap:14px; flex:1;">
+      <div class="card" style="padding:18px 24px; display:flex; align-items:center; gap:20px;">
+        <span class="pill" style="background:#1c1c2e; font-size:16px;"><span class="dot" style="background:var(--accent-claude)"></span>Étape 1</span>
+        <div>
+          <h4 style="font-size:18px; color:#fff;">Spécification &amp; Standards (Modern Web Guidance)</h4>
+          <p style="font-size:15px; color:var(--muted);">Cadrer le problème avec les standards natifs récents. Refuser toute dépendance non justifiée.</p>
+        </div>
+      </div>
+      <div class="card" style="padding:18px 24px; display:flex; align-items:center; gap:20px;">
+        <span class="pill" style="background:#1c1c2e; font-size:16px;"><span class="dot" style="background:var(--accent-ponytail)"></span>Étape 2</span>
+        <div>
+          <h4 style="font-size:18px; color:#fff;">Édition minimale chirurgicale (Ponytail en mode Full)</h4>
+          <p style="font-size:15px; color:var(--muted);">Grimper l'échelle de simplicité. Réutiliser le code existant ou la stdlib. Bloquer le slop.</p>
+        </div>
+      </div>
+      <div class="card" style="padding:18px 24px; display:flex; align-items:center; gap:20px;">
+        <span class="pill" style="background:#1c1c2e; font-size:16px;"><span class="dot" style="background:var(--accent-devtools)"></span>Étape 3</span>
+        <div>
+          <h4 style="font-size:18px; color:#fff;">Vérification runtime (Chrome DevTools MCP &amp; RTK)</h4>
+          <p style="font-size:15px; color:var(--muted);">L'IA exécute les tests via RTK, inspecte la console et l'arbre a11y dans Chrome, puis valide le résultat.</p>
+        </div>
+      </div>
+      <div class="card" style="padding:18px 24px; display:flex; align-items:center; gap:20px;">
+        <span class="pill" style="background:#1c1c2e; font-size:16px;"><span class="dot" style="background:var(--accent-google)"></span>Étape 4</span>
+        <div>
+          <h4 style="font-size:18px; color:#fff;">Audit &amp; Commit Isolé (Git Worktree &amp; Secrets Audit)</h4>
+          <p style="font-size:15px; color:var(--muted);">Vérification de zéro fuite de clé API, isolation du worktree, commit automatisé propre.</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-num-badge">14 / 16</div>
+  </div>
+
+  <!-- SLIDE 15 : DÉBATS CAFÉ CODING -->
+  <div class="slide" id="slide-15">
+    <div class="slide-header"><span class="slide-chip">Discussion Ouverte</span></div>
+    <h2 style="margin-bottom:12px;">Débats &amp; Questions pour l'équipe</h2>
+    <p style="margin-bottom:28px;">Deux visions du futur des développeurs outillés par l'IA.</p>
+    <div class="two-col">
+      <div class="card card-glow-claude">
+        <h3 style="color:var(--accent-claude); margin-bottom:12px;">Débat 1 : Les plugins rendent-ils paresseux ?</h3>
+        <p style="font-size:16px; margin-bottom:14px;">Quand un plugin comme DevTools ou Ponytail résout tout automatiquement :</p>
+        <ul style="font-size:15px; color:var(--muted); line-height:1.7; padding-left:20px;">
+          <li>Perd-on la compréhension fine des APIs sous-jacentes ?</li>
+          <li>Ou bien se concentre-t-on enfin sur la vraie valeur métier et l'architecture ?</li>
+        </ul>
+      </div>
+      <div class="card card-glow-mcp">
+        <h3 style="color:var(--accent-mcp); margin-bottom:12px;">Débat 2 : Standard MCP vs Plugins Propriétaires ?</h3>
+        <p style="font-size:16px; margin-bottom:14px;">Doit-on tout standardiser sur MCP ou privilégier les intégrations natives des éditeurs :</p>
+        <ul style="font-size:15px; color:var(--muted); line-height:1.7; padding-left:20px;">
+          <li>MCP garantit l'interopérabilité (Claude, Gemini, Cursor).</li>
+          <li>Mais les plugins natifs (Google Antigravity SDK) offrent une latence et une intégration cloud inégalées.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="slide-num-badge">15 / 16</div>
+  </div>
+
+  <!-- SLIDE 16 : CONCLUSION -->
+  <div class="slide" id="slide-16">
+    <div class="hero-bg">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+    </div>
+    <div style="position:relative; z-index:1; display:flex; flex-direction:column; justify-content:center; height:100%;">
+      <div style="display:flex; align-items:center; gap:16px; margin-bottom:20px;">
+        <span class="pill"><span class="dot" style="background:#10b981"></span>Conclusion</span>
+        <span style="font-size:16px; color:var(--muted); font-weight:600; letter-spacing:1px;">Les 4 Règles d'Or</span>
+      </div>
+      <div class="hero-title" style="font-size:58px;">
+        Moins d'abstractions,<br />
+        <span style="background:var(--grad-ponytail); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">plus de pragmatisme</span>
+      </div>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; max-width:1050px; margin-bottom:30px;">
+        <div style="background:rgba(255,255,255,0.04); border:1px solid var(--border); padding:16px 20px; border-radius:12px;">
+          <strong style="color:var(--accent-ponytail);">1. Appliquer Ponytail d'abord :</strong> La meilleure ligne de code est celle qu'on n'a pas écrite.
+        </div>
+        <div style="background:rgba(255,255,255,0.04); border:1px solid var(--border); padding:16px 20px; border-radius:12px;">
+          <strong style="color:var(--accent-mcp);">2. Choisir MCP pour la portabilité :</strong> Branchez vos bases et outils via des protocoles ouverts.
+        </div>
+        <div style="background:rgba(255,255,255,0.04); border:1px solid var(--border); padding:16px 20px; border-radius:12px;">
+          <strong style="color:var(--accent-devtools);">3. Valider au runtime :</strong> Ne croyez pas le code de l'IA tant qu'un outil n'a pas testé le rendu.
+        </div>
+        <div style="background:rgba(255,255,255,0.04); border:1px solid var(--border); padding:16px 20px; border-radius:12px;">
+          <strong style="color:var(--accent-rose);">4. Surveiller le budget tokens :</strong> Compresser les logs CLI avec RTK et couper les outils inutiles.
+        </div>
+      </div>
+      <div style="display:flex; gap:12px;">
+        <span class="pill"><span class="dot" style="background:var(--accent-ponytail)"></span>#YAGNI</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-mcp)"></span>#MCP</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-devtools)"></span>#ChromeDevTools</span>
+        <span class="pill"><span class="dot" style="background:var(--accent-google)"></span>#Antigravity</span>
+      </div>
+    </div>
+    <div class="slide-num-badge">16 / 16</div>
+  </div>
+
+</div>
+
+<!-- CONTROLS BAR -->
+<div id="controls">
+  <button class="nav-btn" id="btn-prev" disabled>← Précédent</button>
+  <span id="slide-counter">1 / 16</span>
+  <button class="nav-btn" id="btn-next">Suivant →</button>
+  <button class="nav-btn" id="btn-pause" style="background:rgba(16,185,129,.15); border-color:rgba(16,185,129,.35); color:#10b981;">⏸ Pause</button>
+  <button class="nav-btn" id="btn-fullscreen" title="Plein écran (F)" style="padding:10px 16px; font-size:18px; line-height:1;">⛶</button>
+  
+  <!-- Countdown ring -->
+  <div id="countdown-ring" title="Prochaine diapo dans 1 minute" style="display:flex; align-items:center; justify-content:center;">
+    <svg width="46" height="46" viewBox="0 0 46 46">
+      <circle cx="23" cy="23" r="19" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="3.5"/>
+      <circle id="countdown-circle" cx="23" cy="23" r="19" fill="none"
+        stroke="url(#ringGrad)" stroke-width="3.5"
+        stroke-linecap="round"
+        transform="rotate(-90 23 23)"
+        style="transition: stroke-dashoffset 0.2s linear;"/>
+      <defs>
+        <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#10b981"/>
+          <stop offset="100%" stop-color="#38bdf8"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+</div>
+<div id="kbd-hint">Naviguer : <kbd>←</kbd> <kbd>→</kbd> ou <kbd>Espace</kbd> &nbsp;|&nbsp; <kbd>P</kbd> Pause &nbsp;|&nbsp; <kbd>F</kbd> Plein écran</div>
+
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const total = slides.length;
+  let current = 0;
+  const btnPrev = document.getElementById('btn-prev');
+  const btnNext = document.getElementById('btn-next');
+  const counter = document.getElementById('slide-counter');
+  const progressBar = document.getElementById('progress-bar');
+
+  function goTo(index) {
+    if (index < 0 || index >= total) return;
+    slides[current].classList.remove('active');
+    slides[current].classList.add('out');
+    setTimeout(() => slides[current].classList.remove('out'), 500);
+    current = index;
+    slides[current].classList.add('active');
+    counter.textContent = (current + 1) + ' / ' + total;
+    btnPrev.disabled = current === 0;
+    btnNext.disabled = current === total - 1;
+    progressBar.style.width = ((current + 1) / total * 100) + '%';
+  }
+
+  // Auto-advance & Loop (1 minute)
+  const INTERVAL_MS = 60000;
+  let autoTimer = null;
+  let paused = false;
+  let elapsed = 0;
+  let tickTimer = null;
+
+  const ring = document.getElementById('countdown-ring');
+  const ringCircle = document.getElementById('countdown-circle');
+  const pauseBtn = document.getElementById('btn-pause');
+  const CIRCUMFERENCE = 2 * Math.PI * 19;
+  ringCircle.style.strokeDasharray = CIRCUMFERENCE;
+
+  function setRingProgress(fraction) {
+    ringCircle.style.strokeDashoffset = CIRCUMFERENCE * (1 - fraction);
+  }
+
+  function startAuto() {
+    elapsed = 0;
+    setRingProgress(1);
+    clearInterval(tickTimer);
+    clearTimeout(autoTimer);
+    tickTimer = setInterval(() => {
+      elapsed += 100;
+      setRingProgress(1 - elapsed / INTERVAL_MS);
+    }, 100);
+    autoTimer = setTimeout(() => {
+      const next = (current + 1) % total;
+      goTo(next);
+      startAuto();
+    }, INTERVAL_MS);
+  }
+
+  function pauseAuto() {
+    paused = true;
+    clearTimeout(autoTimer);
+    clearInterval(tickTimer);
+    pauseBtn.textContent = '▶ Reprendre';
+    ring.style.opacity = '0.35';
+  }
+
+  function resumeAuto() {
+    paused = false;
+    pauseBtn.textContent = '⏸ Pause';
+    ring.style.opacity = '1';
+    const remaining = INTERVAL_MS - elapsed;
+    clearInterval(tickTimer);
+    tickTimer = setInterval(() => {
+      elapsed += 100;
+      setRingProgress(1 - elapsed / INTERVAL_MS);
+    }, 100);
+    autoTimer = setTimeout(() => {
+      const next = (current + 1) % total;
+      goTo(next);
+      startAuto();
+    }, remaining);
+  }
+
+  pauseBtn.addEventListener('click', () => {
+    if (paused) resumeAuto(); else pauseAuto();
+  });
+
+  // Fullscreen
+  const fsBtn = document.getElementById('btn-fullscreen');
+  function toggleFullscreen() {
+    if (!document.fullscreenElement) {
+      document.documentElement.requestFullscreen().catch(err => console.log(err));
+    } else {
+      document.exitFullscreen().catch(err => console.log(err));
+    }
+  }
+  fsBtn.addEventListener('click', toggleFullscreen);
+  document.addEventListener('fullscreenchange', () => {
+    fsBtn.textContent = document.fullscreenElement ? '✕' : '⛶';
+    fsBtn.title = document.fullscreenElement ? 'Quitter le plein écran (F)' : 'Plein écran (F)';
+  });
+
+  // Keyboard navigation
+  btnNext.addEventListener('click', () => { goTo((current + 1) % total); startAuto(); });
+  btnPrev.addEventListener('click', () => { goTo((current - 1 + total) % total); startAuto(); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); goTo((current + 1) % total); startAuto(); }
+    if (e.key === 'ArrowLeft') { goTo((current - 1 + total) % total); startAuto(); }
+    if (e.key === 'p' || e.key === 'P') { if (paused) resumeAuto(); else pauseAuto(); }
+    if (e.key === 'f' || e.key === 'F') toggleFullscreen();
+  });
+
+  goTo(0);
+  startAuto();
+</script>
+</body>
+</html>

@@ -740,7 +740,7 @@ private fun JeromeAbout(
         }, geist)
 
         listOf(
-            "Depuis 2021, je dirige le dévelopment des applications mobiles de Simaudio. Ces applications communiquent avec les produits Simaudio, pour les configurer, synchroniser leur états et leurs envoyer des commandes.",
+            "Depuis 2021, je dirige le développement des applications mobiles de Simaudio. Ces applications communiquent avec les produits Simaudio, pour les configurer, synchroniser leur états et leurs envoyer des commandes.",
             "Auparavant, j'ai été travailleur autonome, chargé de cours au collégial en développement d'applications mobiles et chargé du développement d'une application mobile pour une entreprise en démarrage",
             "Je suis également actif dans la communauté. Localement, je participe aux rencontres de programmeurs en informatique."
         ).forEach { para ->
@@ -866,7 +866,7 @@ private fun JeromeExpertise(
 
         Text("Pour les téléphones et tablettes, je code des applications en langage natif : Kotlin pour Android et Swift pour iOS.",
             fontFamily = geist, color = Ink2, fontSize = 17.sp, lineHeight = 28.sp, modifier = Modifier.padding(bottom = 14.dp))
-        Text("Je suis également spécialisé en dévelopment multiplateforme, en Compose.",
+        Text("Je suis également spécialisé en développement multiplateforme, en Compose.",
             fontFamily = geist, color = Ink2, fontSize = 17.sp, lineHeight = 28.sp, modifier = Modifier.padding(bottom = 32.dp))
 
         Box(modifier = Modifier.fillMaxWidth().height(0.5.dp).background(Rule))

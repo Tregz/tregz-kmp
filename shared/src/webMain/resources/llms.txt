@@ -1,0 +1,17 @@
+# Tregz
+
+> Tregz Quiz is a free app (web, Android, iOS) that generates quiz questions with AI on any subject you pick. Reveal the answer, then load another question.
+
+## Pages
+
+- [Tregz Quiz](https://tregz.com/): the web app. A subject can be preselected with `?quiz=<subject>`. The app is drawn on a canvas by JavaScript, so this file and the pages below are the crawlable description.
+- [Privacy policy](https://tregz.com/privacy.html)
+- [Delete your account and data](https://tregz.com/delete-account.html)
+
+## Café Coding
+
+> Café Coding is a free in-person developer meetup in Trois-Rivières, Québec (in French), organised by Jérôme of Tregz.
+
+- [Café Coding](https://tregz.com/coding/): meetup information, Facebook group and ticket link.
+- [Quand les apps parlent aux IA](https://tregz.com/coding/ia.html): slide deck on how apps integrate with AI (Apple App Intents, OpenAI, Anthropic MCP, Google Gemini).
+- [Q-Learning kata](https://tregz.com/coding/kata.html): in-browser multi-armed bandit coding challenge.

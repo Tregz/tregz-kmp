@@ -1,0 +1,50 @@
+:root {
+    color-scheme: light dark;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+body {
+    text-align: center;
+    align-content: center;
+}
+
+.spinner-track { stroke: #ccc; }
+.spinner-arc {
+    stroke: #333;
+    transform-origin: 25px 25px;
+    animation: spin 1s linear infinite;
+}
+
+@media (prefers-color-scheme: dark) {
+    .spinner-track { stroke: #444; }
+    .spinner-arc { stroke: #ddd; }
+}
+
+/* Slow the spinner instead of stopping it so the user still sees that work is in progress. */
+@media (prefers-reduced-motion: reduce) {
+    .spinner-arc { animation-duration: 6s; }
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Text for assistive tech and crawlers: the app itself is drawn on a canvas. */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.no-script { margin: 0; padding: 1rem; text-align: center; }

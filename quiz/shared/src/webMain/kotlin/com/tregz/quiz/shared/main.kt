@@ -16,6 +16,8 @@ import com.tregz.quiz.compose.io.Initializer
 import kotlinx.browser.window
 import org.w3c.dom.url.URLSearchParams
 
+private const val MAX_SUBJECT_LENGTH = 64
+
 @JsModule("firebase/app")
 @JsNonModule
 external object FirebaseApp {
@@ -36,7 +38,11 @@ fun main() {
 
     var subject: String = Initializer.DEFAULT
     URLSearchParams(window.location.search).get("quiz")?.let {
-        if (it.isNotEmpty()) subject = it
+        // The subject reaches Firestore keys and the AI prompt, so cap it and reject control characters.
+        val candidate = it.trim()
+        if (candidate.isNotEmpty() && candidate.length <= MAX_SUBJECT_LENGTH && candidate.none { ch -> ch.isISOControl() }) {
+            subject = candidate
+        }
     }
     
     ComposeViewport {

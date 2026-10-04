@@ -11,7 +11,7 @@
   
   --text-main: #f8fafc;
   --text-secondary: #94a3b8;
-  --text-muted: #64748b;
+  --text-muted: #7b8aa0;
   
   /* Coffee & Tech Palette */
   --coffee-accent: #f59e0b;
@@ -51,8 +51,13 @@
 }
 
 html {
-  scroll-behavior: smooth;
   color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 body {
@@ -61,7 +66,9 @@ body {
   font-family: var(--font-sans);
   line-height: 1.6;
   min-height: 100vh;
+  min-height: 100dvh;
   overflow-x: hidden;
+  overflow-x: clip;
   position: relative;
   -webkit-font-smoothing: antialiased;
 }
@@ -80,7 +87,6 @@ body {
   border-radius: 50%;
   filter: blur(100px);
   opacity: 0.25;
-  will-change: transform;
 }
 
 .orb-1 {
@@ -315,6 +321,16 @@ body {
 
 section {
   padding: 60px 0;
+}
+
+/* Skip rendering work for sections far below the fold until they scroll into view. */
+#ateliers,
+#faq,
+#apropos,
+#contact,
+.site-footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
 }
 
 .section-header {
@@ -891,12 +907,20 @@ section {
     gap: 18px;
     border-bottom: 1px solid var(--border-subtle);
     transform: translateY(-120%);
-    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    visibility: hidden;
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), visibility 0s linear 0.3s;
     z-index: 99;
   }
   
   .nav-menu.open {
     transform: translateY(0);
+    visibility: visible;
+    transition-delay: 0s;
+  }
+
+  /* One ambient orb is enough on phones and saves a large blurred layer. */
+  .orb-3 {
+    display: none;
   }
   
   .mobile-toggle {
@@ -927,5 +951,63 @@ section {
   .footer-top {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+
+/* ─── FAQ ───────────────────────────────────────────────────────────── */
+.faq-list {
+  display: grid;
+  gap: 12px;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  background: var(--bg-card, rgba(255, 255, 255, 0.04));
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 16px 20px;
+}
+
+.faq-item summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.faq-item summary:focus-visible {
+  outline: 2px solid var(--coffee-gold, #f5c542);
+  outline-offset: 4px;
+}
+
+.faq-item p {
+  margin: 12px 0 0;
+  color: var(--text-muted);
+}
+
+.faq-item a {
+  color: var(--coffee-gold, #f5c542);
+}
+
+/* ─── Reduced motion ────────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .orb,
+  .hero-pill-dot {
+    animation: none !important;
+  }
+
+  .btn,
+  .feature-card,
+  .toast,
+  .site-header,
+  .nav-link,
+  .nav-menu {
+    transition: none !important;
+  }
+
+  .feature-card:hover,
+  .btn:hover {
+    transform: none;
   }
 }

@@ -12,6 +12,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -30,7 +32,7 @@ fun Main(onNavigate: (Screen) -> Unit) {
 
         Image(
             painter = painterResource(Res.drawable.ic_branding),
-            contentDescription = "Logo",
+            contentDescription = "Robbins logo",
             modifier = Modifier.width(200.dp)
         )
         Spacer(modifier = Modifier.height(8.dp))
@@ -48,6 +50,7 @@ fun Main(onNavigate: (Screen) -> Unit) {
             onClick = {
                 onNavigate(Screen.Jerome)
             },
+            modifier = Modifier.semantics { contentDescription = "Jerome Robbins' website" },
             content = { Text("Website") })
 
         Spacer(modifier = Modifier.height(32.dp))
@@ -64,6 +67,7 @@ fun Main(onNavigate: (Screen) -> Unit) {
             onClick = {
                 onNavigate(Screen.Terrence)
             },
+            modifier = Modifier.semantics { contentDescription = "Terrence Robbins' website" },
             content = { Text("Website") })
 
         Spacer(modifier = Modifier.weight(3f))

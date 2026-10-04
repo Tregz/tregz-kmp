@@ -3,8 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
     <title>Delete Account – Tregz</title>
-    <link rel="icon" type="image/png" href="favicon.png">
+    <meta name="description" content="Request deletion of your Tregz account and personal data. Send the request by email and we process it within 30 days.">
+    <link rel="canonical" href="https://tregz.com/delete-account.html">
+    <link rel="icon" type="image/png" href="/favicon.png">
     <style>
         *, *::before, *::after { box-sizing: border-box; }
         body {
@@ -23,6 +26,7 @@
         p, li { font-size: 0.95rem; color: #444; }
         ul { padding-left: 1.4rem; }
         a { color: #333; }
+        .back { font-size: 0.9rem; margin: 0 0 1rem; }
 
         form { margin-top: 2rem; }
         label {
@@ -42,23 +46,23 @@
             color: #222;
             border: 1px solid #ccc;
             border-radius: 6px;
-            outline: none;
             transition: border-color 0.15s;
             margin-bottom: 1.25rem;
         }
-        input[type="email"]:focus,
-        textarea:focus,
-        select:focus { border-color: #555; }
+        input[type="email"]:focus-visible,
+        textarea:focus-visible,
+        select:focus-visible { border-color: #555; outline: 2px solid #1a73e8; outline-offset: 1px; }
         textarea { resize: vertical; min-height: 100px; }
         .note {
             font-size: 0.82rem;
-            color: #888;
+            color: #666;
             margin-top: -1rem;
             margin-bottom: 1.25rem;
         }
         button[type="submit"] {
             display: inline-block;
             padding: 0.65rem 1.5rem;
+            min-height: 44px;
             font-size: 0.95rem;
             font-family: inherit;
             font-weight: 600;
@@ -88,17 +92,39 @@
             color: #c0392b;
             font-size: 0.9rem;
         }
+        button[type="submit"]:focus-visible { outline: 2px solid #1a73e8; outline-offset: 2px; }
+
+        @media (prefers-reduced-motion: reduce) {
+            input[type="email"], textarea, select, button[type="submit"] { transition: none; }
+        }
+        @media (prefers-color-scheme: dark) {
+            body { color: #e6e6e6; background: #121212; }
+            p, li, .note { color: #c8c8c8; }
+            label { color: #e6e6e6; }
+            a { color: #e6e6e6; }
+            input[type="email"], textarea, select { color: #e6e6e6; background: #1e1e1e; border-color: #555; }
+            #confirmation { background: #14281d; border-color: #2d6a4f; color: #b7e4c7; }
+            #error-msg { color: #ff8a7a; }
+        }
     </style>
 </head>
 <body>
 <main>
+    <p class="back"><a href="/">← Tregz Quiz</a> · <a href="/privacy.html">Privacy policy</a></p>
     <h1>Delete Account &amp; Data</h1>
 
     <p>
         You can use this form to request the deletion of your Tregz account and all associated
-        personal data. Once submitted, we will process your request within <strong>30 days</strong>
-        and send a confirmation to your email address.
+        personal data. The form prepares an email to us; once we receive it, we will process your
+        request within <strong>30 days</strong> and confirm by email. See our
+        <a href="/privacy.html">privacy policy</a> for what we store.
     </p>
+    <h2>How do I delete my account?</h2>
+    <ol>
+        <li>Enter the email address associated with your account below.</li>
+        <li>Optionally choose a reason and add details.</li>
+        <li>Press <em>Prepare deletion email</em>, then press Send in your email app.</li>
+    </ol>
     <p>Please note:</p>
     <ul>
         <li>Deletion is permanent and cannot be undone.</li>
@@ -109,7 +135,7 @@
 
     <form id="deletion-form" novalidate>
         <label for="email">Email address associated with your account</label>
-        <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+        <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" aria-describedby="error-msg">
 
         <label for="reason">Reason for deletion (optional)</label>
         <select id="reason" name="reason">
@@ -125,16 +151,18 @@
         <textarea id="details" name="details" placeholder="Anything else you'd like us to know…"></textarea>
         <p class="note">Do not include passwords or payment information here.</p>
 
-        <button type="submit">Submit deletion request</button>
-        <p id="error-msg">Please enter a valid email address.</p>
+        <button type="submit">Prepare deletion email</button>
+        <p id="error-msg" role="alert">Please enter a valid email address.</p>
     </form>
 
-    <div id="confirmation" role="alert">
-        Your deletion request has been received. We will email <strong id="confirmed-email"></strong>
-        once the process is complete (within 30 days).
+    <div id="confirmation" role="status">
+        Your email app should now show a pre-filled deletion request about <strong id="confirmed-email"></strong>.
+        <strong>Nothing is recorded until you press Send.</strong> If no email app opened, write to
+        <a href="mailto:privacy@tregz.com">privacy@tregz.com</a> from the address on your account.
+        Once we receive it, we will process it within 30 days.
     </div>
 
-    <p style="margin-top:2.5rem; font-size:0.85rem; color:#888;">
+    <p style="margin-top:2.5rem; font-size:0.85rem; color:#666;">
         Questions? Contact us at <a href="mailto:privacy@tregz.com">privacy@tregz.com</a>.
     </p>
 </main>
@@ -148,11 +176,13 @@
 
         if (!emailInput.validity.valid || emailInput.value.trim() === '') {
             errorMsg.style.display = 'block';
+            emailInput.setAttribute('aria-invalid', 'true');
             emailInput.focus();
             return;
         }
 
         errorMsg.style.display = 'none';
+        emailInput.removeAttribute('aria-invalid');
 
         var form = document.getElementById('deletion-form');
         var confirmation = document.getElementById('confirmation');
@@ -160,7 +190,7 @@
         var submitBtn = form.querySelector('button[type="submit"]');
 
         submitBtn.disabled = true;
-        submitBtn.textContent = 'Sending…';
+        submitBtn.textContent = 'Opening email…';
 
         var subject = encodeURIComponent('Account Deletion Request');
         var reason = document.getElementById('reason').value;

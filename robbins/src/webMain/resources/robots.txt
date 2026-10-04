@@ -1,0 +1,5 @@
+# Everything on robbins.ca is public. AI and search crawlers are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://robbins.ca/sitemap.xml

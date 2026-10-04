@@ -84,6 +84,10 @@ kotlin {
     }
 
     sourceSets {
+        // The web shell and static pages (index.html, privacy, delete-account, /coding/)
+        // live in the repo-level shared/ folder, which is not a Gradle project.
+        jsMain.get().resources.srcDir(rootProject.file("shared/src/webMain/resources"))
+
         commonMain.dependencies {
             implementation(projects.polyglot)
             implementation(projects.quiz.compose)
