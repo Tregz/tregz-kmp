@@ -65,7 +65,7 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		02AFA9542F951301000BEA84 /* Exceptions for "App" folder in "App" target */ = {
+		02AFA9542F951301000BEA84 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
@@ -78,23 +78,39 @@
 		02AFA6032F951077000BEA84 /* App */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				02AFA9542F951301000BEA84 /* Exceptions for "App" folder in "App" target */,
+				02AFA9542F951301000BEA84 /* PBXFileSystemSynchronizedBuildFileExceptionSet */,
+			);
+			explicitFileTypes = {
+			};
+			explicitFolders = (
 			);
 			path = App;
 			sourceTree = "<group>";
 		};
 		02AFA6112F951078000BEA84 /* AppTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
 			path = AppTests;
 			sourceTree = "<group>";
 		};
 		02AFA61B2F951078000BEA84 /* AppUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
 			path = AppUITests;
 			sourceTree = "<group>";
 		};
 		02AFA9802F9562A5000BEA84 /* AppLight */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
 			path = AppLight;
 			sourceTree = "<group>";
 		};
@@ -152,15 +168,6 @@
 			);
 			sourceTree = "<group>";
 		};
-		02AFAA022F9600A0000BEA84 /* Configuration */ = {
-			isa = PBXGroup;
-			children = (
-				02AFAA012F9600A0000BEA84 /* Config.xcconfig */,
-				02AFAA032F9600A0000BEA84 /* Config.example.xcconfig */,
-			);
-			path = Configuration;
-			sourceTree = "<group>";
-		};
 		02AFA6022F951077000BEA84 /* Products */ = {
 			isa = PBXGroup;
 			children = (
@@ -177,6 +184,15 @@
 			children = (
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		02AFAA022F9600A0000BEA84 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				02AFAA012F9600A0000BEA84 /* Config.xcconfig */,
+				02AFAA032F9600A0000BEA84 /* Config.example.xcconfig */,
+			);
+			path = Configuration;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */

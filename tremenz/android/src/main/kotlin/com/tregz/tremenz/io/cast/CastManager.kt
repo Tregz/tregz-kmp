@@ -25,11 +25,4 @@ abstract class CastManager : SessionManagerListener<CastSession> {
     override fun onSessionSuspended(p0: CastSession, p1: Int) {
         Log.d(CastManager::class.simpleName, ::onSessionSuspended.name)
     }
-
-    interface CastListener {
-        fun onCastSessionStarted()
-        fun onCastSessionEnding(position: Int)
-        fun onNotificationPlayPressed() : Boolean
-        fun onStopPlaying()
-    }
 }

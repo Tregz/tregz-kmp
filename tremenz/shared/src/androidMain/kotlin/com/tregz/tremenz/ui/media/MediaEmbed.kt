@@ -63,12 +63,6 @@ actual fun MediaEmbedVideo(
                 currentVideoId = videoId
                 lastPlayingState = isPlaying
                 
-                if (isContinuousMix) {
-                    kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.Main).launch {
-                        com.tregz.tremenz.ui.media.AudioExtractor.extractAndPlayTransition(videoId)
-                    }
-                }
-                
                 webView.loadYouTubeVideo(videoId)
             } else if (lastPlayingState != isPlaying) {
                 lastPlayingState = isPlaying

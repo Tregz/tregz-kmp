@@ -54,8 +54,6 @@ kotlin {
     sourceSets {
         commonMain {
             dependencies {
-                implementation(libs.kotlin.stdlib)
-
                 // Compose
                 implementation(libs.compose.components.resources)
                 implementation(libs.compose.foundation)

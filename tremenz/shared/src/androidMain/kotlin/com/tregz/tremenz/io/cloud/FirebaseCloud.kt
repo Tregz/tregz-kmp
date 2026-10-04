@@ -164,38 +164,7 @@ class FirebaseCloud {
         }
     }
 
-    // Edit firestore utility
-    @Suppress("unused")
-    private fun copy(
-        path: String,
-        newId: String,
-        listId: String,
-        artist: String,
-        cut: String?,
-        edition: String?,
-        ft: String?,
-        mix: String?,
-        title: String
-    ) {
-        val copy = hashMapOf("artist" to artist, "title" to title)
-        if (cut != null) copy["cut"] = cut
-        if (edition != null) copy["edition"] = edition
-        if (ft != null) copy["featuring"] = ft
-        if (mix != null) copy["mix"] = mix
-        val list = list(path, newId)
-        with(list.document(listId).set(copy)) {
-            addOnSuccessListener { Log.d(TAG, "DocumentSnapshot successfully written!") }
-            addOnFailureListener { e -> Log.w(TAG, "Error writing document", e) }
-        }
-    }
-
-    private fun list(collectionPath: String, documentPath: String) : CollectionReference {
-        val document = db.collection(collectionPath).document(documentPath)
-        return document.collection("list")
-    }
-
     companion object {
         val TAG: String = FirebaseCloud::class.java.simpleName
-        private const val ERROR_GETTING_DOCUMENT = "Error getting documents."
     }
 }

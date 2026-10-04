@@ -43,7 +43,7 @@ class Interrogate : CloudExam {
     override suspend fun insert(id: String, data: Ask) {
         val document = collection.first().document(id)
         val questions = document.get().get<List<Ask>>("questions")
-        val updated = questions.toMutableList().apply { add(data) }.toList()
+        val updated = questions + data
         document.updateFields { "questions" to updated }
         if (language.code != "en")
             data.localize(id)
@@ -53,7 +53,7 @@ class Interrogate : CloudExam {
         val document = collection.first().document(id)
         val path = FieldPath("strings", language.code)
         val strings = document.get().get<List<Localized>?>(path) ?: emptyList()
-        val updated = strings.toMutableList().apply { add(data) }.toList()
+        val updated = strings + data
         document.update(path to updated)
     }
 

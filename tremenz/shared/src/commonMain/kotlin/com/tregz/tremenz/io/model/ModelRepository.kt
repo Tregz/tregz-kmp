@@ -12,7 +12,7 @@ object ModelRepository {
     val BISTRO = ModelData.Section(CloudPath.BISTRO.toString(), IconKey.BEER)
     val CLUB = ModelData.Section(CloudPath.CLUB.toString(), IconKey.COCKTAIL)
 
-    val ITEMS: MutableList<ModelData> = emptyList<ModelData>().toMutableList()
+    val ITEMS: MutableList<ModelData> = mutableListOf()
 
     private val live = MutableStateFlow<List<ModelData>>(emptyList())
     val LIVE: StateFlow<List<ModelData>> = live.asStateFlow()

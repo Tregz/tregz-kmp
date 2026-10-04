@@ -299,7 +299,6 @@ class MainActivity : AppCompatActivity(), CastView {
                             putString(MediaMetadata.KEY_SUBTITLE, data.year.toString())
                             data.posterUrl?.let {
                                 addImage(WebImage(Uri.parse(it)))
-                                addImage(WebImage(Uri.parse(it)))
                             }
                         })
                         setStreamDuration(duration)

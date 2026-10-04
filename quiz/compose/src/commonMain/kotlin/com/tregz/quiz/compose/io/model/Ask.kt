@@ -10,13 +10,9 @@ data class Ask(val inquiry: String, val options: List<String>) {
     var total: Int = 0
 
     @Transient
-    lateinit var answers: List<Pair<String, Boolean>>
-
-    init {
-        val list = mutableListOf<Pair<String, Boolean>>()
-        options.forEach { list.add(Pair(it, list.isEmpty())) }
-        answers = list.shuffled()
-    }
+    var answers: List<Pair<String, Boolean>> = options.mapIndexed { index, option ->
+        option to (index == 0)
+    }.shuffled()
 
     val difficulty: Difficulty
         // TODO total should be > 5 else Difficulty.Unknown

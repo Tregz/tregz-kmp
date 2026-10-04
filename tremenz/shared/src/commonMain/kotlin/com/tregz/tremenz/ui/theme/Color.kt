@@ -8,11 +8,6 @@ val TremenzOrangeBright = Color(0xFFFF8A50)
 val TremenzOrangeContainerDark = Color(0xFF792F00)
 val TremenzOrangeContainerLight = Color(0xFFFFDBCF)
 
-@Deprecated("Replaced by TremenzOrange", ReplaceWith("TremenzOrange"))
-val TremenzRed = TremenzOrange
-@Deprecated("Replaced by TremenzOrangeBright", ReplaceWith("TremenzOrangeBright"))
-val TremenzRedBright = TremenzOrangeBright
-
 /** Deep wine maroon sampled from photo shadows and shirt. */
 val TremenzMaroonWine = Color(0xFF540A16)
 

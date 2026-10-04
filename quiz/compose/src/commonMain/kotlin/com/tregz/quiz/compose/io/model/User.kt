@@ -10,9 +10,6 @@ data class User(
     var uid: String?,  // Auth identifier (updated)
     val quizzes: MutableMap<String, Int> = mutableMapOf()) {
 
-    private val file = User::class.simpleName
-
-
     @Transient
     var id: String? = null // Firebase document id
 

@@ -13,7 +13,7 @@ data class Trivia(
     val file = this::class.simpleName
 
     val difficults: Int
-        get() { return questions.filter { it.difficulty == Difficulty.Expert }.size }
+        get() = questions.count { it.difficulty == Difficulty.Expert }
 
     @Transient
     var id: String? = null
@@ -41,7 +41,7 @@ data class Trivia(
 
     fun mix() {
         val level = user().board(id).level
-        val base = questions.mapIndexed { index, ask -> IndexedValue(index, ask) }.shuffled()
+        val base = questions.withIndex().shuffled()
         indexed = if (level > 0) {
             val order = when (level) {
                 Difficulty.Expert.ordinal -> listOf(
@@ -63,6 +63,4 @@ data class Trivia(
             base.sortedBy { order.indexOf(it.value.difficulty) }
         } else base
     }
-
-    companion object
 }

@@ -903,25 +903,6 @@ private fun JeromeContact(
             Text("BESOIN D'AIDE AVEC UN PROJET ?", fontFamily = mono, color = Cream.copy(alpha = 0.5f), fontSize = 11.sp, letterSpacing = 1.4.sp)
         }
 
-//        Text(
-//            buildAnnotatedString {
-//                withStyle(SpanStyle(fontFamily = geist, color = Cream)) { append("Travaillons ") }
-//                withStyle(SpanStyle(fontFamily = serif, color = Accent, fontStyle = FontStyle.Italic, fontWeight = FontWeight.Normal)) { append("ensemble") }
-//                withStyle(SpanStyle(fontFamily = geist, color = Cream)) { append(".") }
-//            },
-//            fontSize = 48.sp, fontWeight = FontWeight.Normal, lineHeight = 48.sp, letterSpacing = (-1.5).sp,
-//            modifier = Modifier.padding(bottom = 40.dp)
-//        )
-
-//        Row(horizontalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.padding(bottom = 56.dp)) {
-//            Button(onClick = {}, shape = CircleShape,
-//                colors = ButtonDefaults.buttonColors(containerColor = Cream, contentColor = Ink),
-//                contentPadding = PaddingValues(horizontal = 22.dp, vertical = 14.dp)) {
-//                Text("Écrivez-moi →", fontFamily = geist, fontSize = 15.sp, fontWeight = FontWeight.Medium, letterSpacing = (-0.2).sp)
-//            }
-//            GhostButton("Voir mon GitHub", geist, darkBg = true)
-//        }
-
         Box(modifier = Modifier.fillMaxWidth().height(0.5.dp).background(Cream.copy(alpha = 0.15f)))
         Spacer(Modifier.height(32.dp))
 

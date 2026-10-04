@@ -5,7 +5,7 @@ import kotlinx.serialization.Serializable
 @Serializable
 data class Board(
     val id: String,
-    val scores: MutableMap<String, Boolean> = mutableMapOf<String, Boolean>()) {
+    val scores: MutableMap<String, Boolean> = mutableMapOf()) {
 
     val answered: Int
         get() = scores.size
@@ -13,7 +13,6 @@ data class Board(
     var level: Int = 0
 
     val points: Int
-        get() = scores.filter { it.value }.size
-
+        get() = scores.values.count { it }
 }
 

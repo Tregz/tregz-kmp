@@ -84,14 +84,8 @@ object ModelChannel {
 /**
  * The YouTube video id inside a `watch?v=…` url, or null when there is no `v=` parameter to read.
  */
-fun youtubeVideoId(url: String): String? {
-    val marker = url.indexOf("v=")
-    if (marker < 0) return null
-    val from = marker + 2
-    val end = url.indexOf('&', from)
-    val id = if (end < 0) url.substring(from) else url.substring(from, end)
-    return id.ifBlank { null }
-}
+fun youtubeVideoId(url: String): String? =
+    url.substringAfter("v=", "").substringBefore('&').ifBlank { null }
 
 /**
  * The release year in a `release_date` field, which the catalogue writes either as a bare year or
