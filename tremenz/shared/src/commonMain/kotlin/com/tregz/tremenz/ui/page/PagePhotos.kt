@@ -59,15 +59,15 @@ val PAGE_PHOTO_VENUES: List<PagePhotoVenue> = listOf(
         year = "2016",
         events = "Fridays, Saturdays",
         location = "Trois-Rivières (Canada)",
-        logoUrl = "assets/sm_debauche.png",
+        logoUrl = "assets/sm_debauche.webp",
         webUrl = "https://www.lecarlito.com/",
         photos = listOf(
-            "assets/photo/md_2016_01.jpg",
-            "assets/photo/md_2016_02.jpg",
-            "assets/photo/md_2016_03.jpg",
-            "assets/photo/md_2016_04.jpg",
-            "assets/photo/md_2016_05.jpg",
-            "assets/photo/md_2016_06.jpg"
+            "assets/photo/md_2016_01.webp",
+            "assets/photo/md_2016_02.webp",
+            "assets/photo/md_2016_03.webp",
+            "assets/photo/md_2016_04.webp",
+            "assets/photo/md_2016_05.webp",
+            "assets/photo/md_2016_06.webp"
         )
     ),
     PagePhotoVenue(
@@ -76,15 +76,15 @@ val PAGE_PHOTO_VENUES: List<PagePhotoVenue> = listOf(
         year = "2015",
         events = "Fridays, Saturdays",
         location = "Trois-Rivières (Canada)",
-        logoUrl = "assets/sm_grange.png",
+        logoUrl = "assets/sm_grange.webp",
         webUrl = "https://www.facebook.com/BarInfidele",
         photos = listOf(
-            "assets/photo/gr_2015_01.jpg",
-            "assets/photo/gr_2015_02.jpg",
-            "assets/photo/gr_2015_03.jpg",
-            "assets/photo/gr_2015_04.jpg",
-            "assets/photo/gr_2015_05.jpg",
-            "assets/photo/gr_2015_06.jpg"
+            "assets/photo/gr_2015_01.webp",
+            "assets/photo/gr_2015_02.webp",
+            "assets/photo/gr_2015_03.webp",
+            "assets/photo/gr_2015_04.webp",
+            "assets/photo/gr_2015_05.webp",
+            "assets/photo/gr_2015_06.webp"
         )
     )
 )
@@ -97,15 +97,15 @@ fun pagePhotoVenues(): List<PagePhotoVenue> = listOf(
         year = "2016",
         events = labelText(LabelKey.PHOTO_VENUE_EVENTS),
         location = "Trois-Rivières (Canada)",
-        logoUrl = "assets/sm_debauche.png",
+        logoUrl = "assets/sm_debauche.webp",
         webUrl = "https://www.lecarlito.com/",
         photos = listOf(
-            "assets/photo/md_2016_01.jpg",
-            "assets/photo/md_2016_02.jpg",
-            "assets/photo/md_2016_03.jpg",
-            "assets/photo/md_2016_04.jpg",
-            "assets/photo/md_2016_05.jpg",
-            "assets/photo/md_2016_06.jpg"
+            "assets/photo/md_2016_01.webp",
+            "assets/photo/md_2016_02.webp",
+            "assets/photo/md_2016_03.webp",
+            "assets/photo/md_2016_04.webp",
+            "assets/photo/md_2016_05.webp",
+            "assets/photo/md_2016_06.webp"
         )
     ),
     PagePhotoVenue(
@@ -114,15 +114,15 @@ fun pagePhotoVenues(): List<PagePhotoVenue> = listOf(
         year = "2015",
         events = labelText(LabelKey.PHOTO_VENUE_EVENTS),
         location = "Trois-Rivières (Canada)",
-        logoUrl = "assets/sm_grange.png",
+        logoUrl = "assets/sm_grange.webp",
         webUrl = "https://www.facebook.com/BarInfidele",
         photos = listOf(
-            "assets/photo/gr_2015_01.jpg",
-            "assets/photo/gr_2015_02.jpg",
-            "assets/photo/gr_2015_03.jpg",
-            "assets/photo/gr_2015_04.jpg",
-            "assets/photo/gr_2015_05.jpg",
-            "assets/photo/gr_2015_06.jpg"
+            "assets/photo/gr_2015_01.webp",
+            "assets/photo/gr_2015_02.webp",
+            "assets/photo/gr_2015_03.webp",
+            "assets/photo/gr_2015_04.webp",
+            "assets/photo/gr_2015_05.webp",
+            "assets/photo/gr_2015_06.webp"
         )
     )
 )

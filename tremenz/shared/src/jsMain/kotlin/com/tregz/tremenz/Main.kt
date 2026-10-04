@@ -16,11 +16,13 @@ import com.tregz.tremenz.io.player.PlayerMedia
 import com.tregz.tremenz.ui.theme.TregzTheme
 import kotlinx.browser.document
 import kotlinx.browser.window
+import org.w3c.dom.HTMLElement
 import org.w3c.dom.events.EventListener
 
 @OptIn(ExperimentalComposeUiApi::class)
 fun main() {
-    ComposeViewport(document.body!!) {
+    val container = (document.getElementById("root") as? HTMLElement) ?: document.body!!
+    ComposeViewport(container) {
         TregzTheme {
             var currentMedia by remember { mutableStateOf<ModelData.Media?>(null) }
             var isVideoPlaying by remember { mutableStateOf(false) }

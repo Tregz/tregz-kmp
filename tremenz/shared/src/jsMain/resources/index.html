@@ -2,13 +2,16 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="HandheldFriendly" content="True">
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Tremenz</title>
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#0B080A">
+    <title>Tremenz | Continuous DJ Mixes and Music Videos</title>
+    <link rel="canonical" href="https://www.tremenz.com/" />
+    <link rel="alternate" hreflang="x-default" href="https://www.tremenz.com/" />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="favicon.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
-    <meta name="description" content="Tremendous continuous music !">
+    <meta name="description" content="Tremendous continuous music! Free-streaming DJ live sets of all-time hits, exclusive song edits, epic remixes and VJ music videos by DJ/VJ Tremenz.">
     <meta name="keywords" content="live set, free stream, music videos, vj tremenz" />
     <meta name="author" content="Jerome Robbins" />
     <meta name="google-site-verification" content="r-cEmbTfhA96_o4IjDz3gfeZM1BviKhfIcg9RybP32A" />
@@ -19,29 +22,63 @@
     <meta property="og:description"
           content="All-times hits in continuous mix, with typical musical styles, exclusive song edits and epic remixes." />
     <meta property="og:image" content="https://www.tremenz.com/assets/me_red_mix.jpg" />
-    <meta property="og:image:secure_url" content="https://www.tremenz.com/assets/me_red_mix.jpg" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="720" />
-
-    <script src="https://www.gstatic.com/firebasejs/11.3.0/firebase-app-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/11.3.0/firebase-auth-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/11.3.0/firebase-firestore-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/11.3.0/firebase-storage-compat.js"></script>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="index.css?v=20260927_1030">
-    <style>
-        html, body {
-            height: 100%;
-            margin: 0;
-            padding: 0;
-            overflow: hidden;
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Tremenz | Continuous DJ Mixes and Music Videos" />
+    <meta name="twitter:description" content="All-times hits in continuous mix, with typical musical styles, exclusive song edits and epic remixes." />
+    <meta name="twitter:image" content="https://www.tremenz.com/assets/me_red_mix.jpg" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://www.tremenz.com/#website",
+          "url": "https://www.tremenz.com/",
+          "name": "Tremenz",
+          "description": "Free-streaming continuous DJ mixes and music videos by DJ/VJ Tremenz.",
+          "inLanguage": ["en", "fr"],
+          "publisher": { "@id": "https://www.tremenz.com/#artist" }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://www.tremenz.com/#artist",
+          "name": "Jerome Robbins",
+          "alternateName": "DJ/VJ Tremenz",
+          "jobTitle": "DJ and VJ",
+          "url": "https://www.tremenz.com/",
+          "image": "https://www.tremenz.com/assets/me_red_mix.jpg"
         }
-    </style>
+      ]
+    }
+    </script>
+
+    <script defer src="https://www.gstatic.com/firebasejs/11.3.0/firebase-app-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/11.3.0/firebase-auth-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/11.3.0/firebase-firestore-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/11.3.0/firebase-storage-compat.js"></script>
+
+    <link rel="preload" href="/fonts/oxanium-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="index.css?v=20260927_1030">
 </head>
-<body style="text-align: center; align-content: center">
-<script type="application/javascript" src="/shared.js?v=20260927_1030"></script>
+<body class="shell">
+<main id="root" role="main" aria-label="Tremenz">
+    <noscript>
+        <h1>Tremenz: tremendous continuous music</h1>
+        <p>Tremenz is a free-streaming collection of continuous DJ mixes and music videos by DJ/VJ Tremenz (Jerome Robbins).
+           It features all-times hits in continuous mix, typical musical styles, exclusive song edits and epic remixes.</p>
+        <nav aria-label="Tremenz">
+            <ul>
+                <li><a href="/mixes.json">Live set mixes</a></li>
+                <li><a href="/music_videos.json">Music videos</a></li>
+                <li><a href="/privacy.html">Privacy policy</a></li>
+            </ul>
+        </nav>
+        <p>Please enable JavaScript to play the mixes.</p>
+    </noscript>
+</main>
+<script defer src="/shared.js?v=20260927_1030"></script>
 </body>
 </html>
