@@ -113,6 +113,13 @@ tasks.named("jsBrowserProductionWebpack") {
     finalizedBy(copyWebpackResources)
 }
 
+// jsBrowserDistribution reads the same folder, so it has to wait for the resource copy.
+tasks.named<Sync>("jsBrowserDistribution") {
+    dependsOn(copyWebpackResources)
+    // composeResources arrive from both the webpack output and the resource copy; they are identical.
+    duplicatesStrategy = DuplicatesStrategy.INCLUDE
+}
+
 compose.resources {
     publicResClass = true
     generateResClass = auto
