@@ -22,6 +22,7 @@ import org.w3c.dom.events.EventListener
 @OptIn(ExperimentalComposeUiApi::class)
 fun main() {
     val container = (document.getElementById("root") as? HTMLElement) ?: document.body!!
+    document.getElementById("intro")?.remove()
     ComposeViewport(container) {
         TregzTheme {
             var currentMedia by remember { mutableStateOf<ModelData.Media?>(null) }

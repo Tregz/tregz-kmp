@@ -1,13 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.tremenz.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://tremenz.com/</loc>
+    <lastmod>2026-10-04</lastmod>
   </url>
   <url>
-    <loc>https://www.tremenz.com/privacy.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
+    <loc>https://tremenz.com/about.html</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tremenz.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tremenz.com/fr/about.html"/>
+  </url>
+  <url>
+    <loc>https://tremenz.com/fr/about.html</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tremenz.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tremenz.com/fr/about.html"/>
+  </url>
+  <url>
+    <loc>https://tremenz.com/privacy.html</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tremenz.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tremenz.com/fr/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://tremenz.com/fr/privacy.html</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tremenz.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tremenz.com/fr/privacy.html"/>
   </url>
 </urlset>

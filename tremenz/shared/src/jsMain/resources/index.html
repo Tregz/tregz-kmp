@@ -6,28 +6,29 @@
     <meta name="color-scheme" content="dark">
     <meta name="theme-color" content="#0B080A">
     <title>Tremenz | Continuous DJ Mixes and Music Videos</title>
-    <link rel="canonical" href="https://www.tremenz.com/" />
-    <link rel="alternate" hreflang="x-default" href="https://www.tremenz.com/" />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="canonical" href="https://tremenz.com/" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta property="og:site_name" content="Tremenz" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <meta name="description" content="Tremendous continuous music! Free-streaming DJ live sets of all-time hits, exclusive song edits, epic remixes and VJ music videos by DJ/VJ Tremenz.">
-    <meta name="keywords" content="live set, free stream, music videos, vj tremenz" />
     <meta name="author" content="Jerome Robbins" />
     <meta name="google-site-verification" content="r-cEmbTfhA96_o4IjDz3gfeZM1BviKhfIcg9RybP32A" />
-    <meta property="fb:admins" content="740432666" />
     <meta property="og:title" content="Tremendous continuous music !" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://www.tremenz.com/" />
+    <meta property="og:url" content="https://tremenz.com/" />
     <meta property="og:description"
           content="All-times hits in continuous mix, with typical musical styles, exclusive song edits and epic remixes." />
-    <meta property="og:image" content="https://www.tremenz.com/assets/me_red_mix.jpg" />
-    <meta property="og:image:width" content="1280" />
-    <meta property="og:image:height" content="720" />
+    <meta property="og:image" content="https://tremenz.com/assets/og-tremenz.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="DJ/VJ Tremenz behind the decks under red light" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Tremenz | Continuous DJ Mixes and Music Videos" />
     <meta name="twitter:description" content="All-times hits in continuous mix, with typical musical styles, exclusive song edits and epic remixes." />
-    <meta name="twitter:image" content="https://www.tremenz.com/assets/me_red_mix.jpg" />
+    <meta name="twitter:image" content="https://tremenz.com/assets/og-tremenz.jpg" />
+    <meta name="twitter:image:alt" content="DJ/VJ Tremenz behind the decks under red light" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <script type="application/ld+json">
     {
@@ -35,50 +36,141 @@
       "@graph": [
         {
           "@type": "WebSite",
-          "@id": "https://www.tremenz.com/#website",
-          "url": "https://www.tremenz.com/",
+          "@id": "https://tremenz.com/#website",
+          "url": "https://tremenz.com/",
           "name": "Tremenz",
           "description": "Free-streaming continuous DJ mixes and music videos by DJ/VJ Tremenz.",
-          "inLanguage": ["en", "fr"],
-          "publisher": { "@id": "https://www.tremenz.com/#artist" }
+          "inLanguage": "en",
+          "publisher": {
+            "@id": "https://tremenz.com/#artist"
+          }
         },
         {
-          "@type": "Person",
-          "@id": "https://www.tremenz.com/#artist",
-          "name": "Jerome Robbins",
-          "alternateName": "DJ/VJ Tremenz",
+          "@type": [
+            "Person",
+            "MusicGroup"
+          ],
+          "@id": "https://tremenz.com/#artist",
+          "name": "Tremenz",
+          "alternateName": [
+            "DJ/VJ Tremenz",
+            "Jerome Robbins"
+          ],
           "jobTitle": "DJ and VJ",
-          "url": "https://www.tremenz.com/",
-          "image": "https://www.tremenz.com/assets/me_red_mix.jpg"
+          "genre": [
+            "House",
+            "Disco",
+            "Funk",
+            "Electro swing",
+            "Reggae",
+            "Chill"
+          ],
+          "url": "https://tremenz.com/",
+          "image": "https://tremenz.com/assets/og-tremenz.jpg",
+          "sameAs": [
+            "https://www.mixcloud.com/Trmnz/",
+            "https://www.mixcloud.com/tremenz/",
+            "https://soundcloud.com/tremenz"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://tremenz.com/#webpage",
+          "url": "https://tremenz.com/",
+          "name": "Tremenz | Continuous DJ Mixes and Music Videos",
+          "isPartOf": {
+            "@id": "https://tremenz.com/#website"
+          },
+          "about": {
+            "@id": "https://tremenz.com/#artist"
+          },
+          "dateModified": "2026-10-04",
+          "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Tremenz",
+                "item": "https://tremenz.com/"
+              }
+            ]
+          },
+          "hasPart": {
+            "@id": "https://tremenz.com/about.html#webpage"
+          }
         }
       ]
     }
     </script>
 
-    <script defer src="https://www.gstatic.com/firebasejs/11.3.0/firebase-app-compat.js"></script>
-    <script defer src="https://www.gstatic.com/firebasejs/11.3.0/firebase-auth-compat.js"></script>
-    <script defer src="https://www.gstatic.com/firebasejs/11.3.0/firebase-firestore-compat.js"></script>
-    <script defer src="https://www.gstatic.com/firebasejs/11.3.0/firebase-storage-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/11.3.0/firebase-app-compat.js"
+            integrity="sha384-Ay9ZTVDrpjOtrgLgSsj5Tqwqr0wEVVGushoqNUeUmeqEtHXwu/dRy+sVV/H9DyNP" crossorigin="anonymous"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/11.3.0/firebase-auth-compat.js"
+            integrity="sha384-tDHPDlJ4lFYG38vFG+rvCFNegq18uBfkhyQu5lL79e+msUhLAMYtrK7bES3y4wII" crossorigin="anonymous"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/11.3.0/firebase-firestore-compat.js"
+            integrity="sha384-kBMwZnhrk8DSfcElzCzKmRqbiWDkRdu4Sgo6bfiaQbX4vGUhcDSQrIRjODgA1BfC" crossorigin="anonymous"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/11.3.0/firebase-storage-compat.js"
+            integrity="sha384-2ZxjLA9eLQlqFeTZekTVHylZg4NYd3Hmcb+X1edDgyYwhYRJG2k6Kt843aOZjeZn" crossorigin="anonymous"></script>
 
     <link rel="preload" href="/fonts/oxanium-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="index.css?v=20261004_1500">
+    <noscript><style>#intro{position:static!important;width:auto!important;height:100%!important;margin:0 auto!important;padding:2rem 1.25rem 3rem!important;overflow:auto!important;clip:auto!important;clip-path:none!important;white-space:normal!important}</style></noscript>
+    <link rel="stylesheet" href="index.css?v=20261004_2100">
 </head>
 <body class="shell">
-<main id="root" role="main" aria-label="Tremenz">
-    <noscript>
-        <h1>Tremenz: tremendous continuous music</h1>
-        <p>Tremenz is a free-streaming collection of continuous DJ mixes and music videos by DJ/VJ Tremenz (Jerome Robbins).
-           It features all-times hits in continuous mix, typical musical styles, exclusive song edits and epic remixes.</p>
+<main id="root" aria-label="Tremenz">
+    <section id="intro" style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0">
+        <header>
+            <h1>Tremenz: tremendous continuous music</h1>
+            <p>Tremenz is a free-streaming collection of continuous DJ mixes and music videos by DJ/VJ Tremenz (Jerome Robbins).
+               It features all-times hits in continuous mix, typical musical styles, exclusive song edits and epic remixes.</p>
+        </header>
         <nav aria-label="Tremenz">
             <ul>
-                <li><a href="/mixes.json">Live set mixes</a></li>
-                <li><a href="/music_videos.json">Music videos</a></li>
+                <li><a href="/mixes.json">Live set mixes (JSON)</a></li>
+                <li><a href="/music_videos.json">Music videos (JSON)</a></li>
+                <li><a href="https://www.mixcloud.com/Trmnz/" rel="noopener">Tremenz on Mixcloud</a></li>
+                <li><a href="/about.html">About</a></li>
                 <li><a href="/privacy.html">Privacy policy</a></li>
             </ul>
         </nav>
-        <p>Please enable JavaScript to play the mixes.</p>
-    </noscript>
+        <section aria-labelledby="mixes">
+            <h2 id="mixes">Continuous DJ mixes by Tremenz</h2>
+            <h3>Apéro mixes (lounge, funk, disco, reggae, chill)</h3>
+            <ul>
+                <li><a href="https://www.mixcloud.com/Trmnz/valentin-mixtape-2026/" rel="noopener">Valentin</a> (2026)</li>
+                <li><a href="https://www.mixcloud.com/Trmnz/disthang-funky-disco-mixtape-2025/" rel="noopener">Disthang</a> (2025)</li>
+                <li><a href="https://www.mixcloud.com/Trmnz/kompagne/" rel="noopener">Kompagne</a> (2025)</li>
+                <li><a href="https://www.mixcloud.com/Trmnz/myrtille/" rel="noopener">Myrtille</a> (2025)</li>
+                <li><a href="https://soundcloud.com/tremenz/apereaux" rel="noopener">Apereaux</a> (2024)</li>
+                <li><a href="https://www.mixcloud.com/Trmnz/tremenz-deepests-mixtape-2024/" rel="noopener">Deepests</a> (2024)</li>
+                <li><a href="https://www.mixcloud.com/Trmnz/reggae-mixtape-2024/" rel="noopener">Reggamix</a> (2024)</li>
+                <li><a href="https://www.mixcloud.com/tremenz/year1980/" rel="noopener">Year1980</a> (2022)</li>
+                <li><a href="https://www.mixcloud.com/tremenz/ambiance-mixtape-2017/" rel="noopener">Ambience</a> (2017)</li>
+                <li><a href="https://www.mixcloud.com/tremenz/chillmix-part-ii-chill-mix-2016/" rel="noopener">Chillmii</a> (2016)</li>
+                <li><a href="https://www.mixcloud.com/tremenz/chillmix-part-i-chill-mix-2016/" rel="noopener">Chillmix</a> (2016)</li>
+                <li><a href="https://www.mixcloud.com/tremenz/sunswing-jazz-electro-swing/" rel="noopener">Sunswing</a> (2016)</li>
+            </ul>
+            <h3>Bistro mixes (mashups and alternative rock)</h3>
+            <ul>
+                <li><a href="https://www.mixcloud.com/tremenz/smashing-mashup-mix/" rel="noopener">Smashing</a> (2016)</li>
+                <li><a href="https://www.mixcloud.com/tremenz/brighter-alternative-rock-mixtape/" rel="noopener">Brighter</a> (2014)</li>
+            </ul>
+            <h3>Club mixes (house, tropical, moombahton)</h3>
+            <ul>
+                <li><a href="https://www.mixcloud.com/tremenz/club2020-mixtape/" rel="noopener">Clubhour</a> (2020)</li>
+                <li><a href="https://www.mixcloud.com/tremenz/moombash-audio-mix/" rel="noopener">Moombash</a> (2017)</li>
+                <li><a href="https://www.mixcloud.com/tremenz/clubbing-part-i-club-house-mix-2016/" rel="noopener">Clubbing</a> (2016)</li>
+                <li>Swanging (2016)</li>
+                <li><a href="https://www.mixcloud.com/tremenz/slurring-part-ii/" rel="noopener">Slurriin</a> (2015)</li>
+                <li><a href="https://www.mixcloud.com/tremenz/tropical-mix/" rel="noopener">Twopimix</a> (2015)</li>
+            </ul>
+        </section>
+        <p><a href="/about.html">About Tremenz</a>: what it is, the styles it plays and how to listen.</p>
+        <footer><p><a href="/privacy.html">Privacy policy</a> · <a href="https://www.mixcloud.com/Trmnz/" rel="noopener">Mixcloud</a></p></footer>
+        <noscript><p>Please enable JavaScript to play the mixes.</p></noscript>
+    </section>
 </main>
-<script defer src="/shared.js?v=20261004_1500"></script>
+<script defer src="/shared.js?v=20261004_2100"></script>
 </body>
 </html>

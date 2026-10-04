@@ -18,6 +18,7 @@ import androidx.compose.ui.unit.dp
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
 import com.tregz.tremenz.ui.theme.OxaniumFamily
+import com.tregz.tremenz.ui.page.PageAbout
 import com.tregz.tremenz.ui.page.PageContact
 import com.tregz.tremenz.ui.page.PageNews
 import com.tregz.tremenz.ui.page.PagePhotos
@@ -96,7 +97,7 @@ fun tabTopPadding(
 }
 
 /**
- * The Web shell's News / Photos / Contact tabs.
+ * The Web shell's News / Photos / Contact / About tabs.
  *
  * On a viewport too short for the tab to be readable under the player, [isConstrained] is true and
  * a tab click reports through [onExpandedChange] so the shell can lift the whole pane over the
@@ -114,7 +115,8 @@ fun ScreenInfo(
     val tabs = listOf(
         labelText(LabelKey.ROUTE_NEWS),
         labelText(LabelKey.ROUTE_PHOTOS),
-        labelText(LabelKey.ROUTE_CONTACT)
+        labelText(LabelKey.ROUTE_CONTACT),
+        labelText(LabelKey.ROUTE_ABOUT)
     )
 
     Column(modifier = modifier.fillMaxSize()) {
@@ -151,6 +153,7 @@ fun ScreenInfo(
             0 -> PageNews(modifier = Modifier.weight(1f))
             1 -> PagePhotos(onOpenLink = onOpenLink, modifier = Modifier.weight(1f))
             2 -> PageContact(onOpenLink = onOpenLink, modifier = Modifier.weight(1f))
+            3 -> PageAbout(onOpenLink = onOpenLink, modifier = Modifier.weight(1f))
         }
     }
 }

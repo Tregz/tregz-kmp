@@ -5,6 +5,15 @@ package com.tregz.tremenz.ui.label
  * common code never touches `R.string`.
  */
 enum class LabelKey {
+    ABOUT_LISTEN_BODY,
+    ABOUT_LISTEN_TITLE,
+    ABOUT_MORE,
+    ABOUT_STYLES_BODY,
+    ABOUT_STYLES_TITLE,
+    ABOUT_WHAT_BODY,
+    ABOUT_WHAT_TITLE,
+    ABOUT_WHO_BODY,
+    ABOUT_WHO_TITLE,
     ACTION_AGREE,
     ACTION_CANCEL,
     ACTION_CLOSE,
@@ -26,6 +35,7 @@ enum class LabelKey {
     CONTROL_START_FROM_BEGINNING,
     EMPTY_NEWS,
     EMPTY_PHOTOS,
+    HEADING_ABOUT_SUBTITLE,
     HEADING_CONTACT_SUBTITLE,
     HEADING_NEWS_SUBTITLE,
     HEADING_PHOTOS_SUBTITLE,
@@ -47,6 +57,7 @@ enum class LabelKey {
     PHOTO_VENUE_1_SUBTITLE,
     PHOTO_VENUE_2_SUBTITLE,
     PHOTO_VENUE_EVENTS,
+    ROUTE_ABOUT,
     ROUTE_CHANNELS,
     ROUTE_CONTACT,
     ROUTE_EDITS,
@@ -62,9 +73,18 @@ enum class LabelKey {
     TERMS_TITLE;
 
     companion object {
-        const val VERSION = 2
+        const val VERSION = 3
 
         val defaults: Map<String, String> = mapOf(
+            ABOUT_LISTEN_BODY.name to "Open the Tremenz web app to stream any live set for free, with a full track list for each mix. Recordings are also hosted on Mixcloud under the Trmnz and tremenz profiles.",
+            ABOUT_LISTEN_TITLE.name to "How do I listen to the mixes?",
+            ABOUT_MORE.name to "Read more on the web",
+            ABOUT_STYLES_BODY.name to "Tremenz plays all-time hits across funk and disco grooves, electro swing, reggae, chill and lounge, house, tropical and moombahton, plus mashups and alternative rock. Each set is a continuous mix, so one style flows into the next without a break.",
+            ABOUT_STYLES_TITLE.name to "Which musical styles does Tremenz play?",
+            ABOUT_WHAT_BODY.name to "Tremenz is the free-streaming home of DJ/VJ Tremenz, the stage name of Jerome Robbins. Each live set is a continuous mix of about twenty tracks, blended without gaps so the music never stops.",
+            ABOUT_WHAT_TITLE.name to "What is Tremenz?",
+            ABOUT_WHO_BODY.name to "DJ/VJ Tremenz is Jerome Robbins, a DJ and VJ who has published mixtapes since 2014. He also builds the Tremenz apps for the web, Android and iOS, so the same mixes are available on every device.",
+            ABOUT_WHO_TITLE.name to "Who is DJ/VJ Tremenz?",
             ACTION_AGREE.name to "Agree",
             ACTION_CANCEL.name to "Cancel",
             ACTION_CLOSE.name to "Close",
@@ -86,6 +106,7 @@ enum class LabelKey {
             CONTROL_START_FROM_BEGINNING.name to "Start from the beginning",
             EMPTY_NEWS.name to "No announcements yet. Check back soon.",
             EMPTY_PHOTOS.name to "The gallery is being put together. Check back soon.",
+            HEADING_ABOUT_SUBTITLE.name to "Free continuous DJ mixes and music videos",
             HEADING_CONTACT_SUBTITLE.name to "Book Tremenz for your venue, your party or your event.",
             HEADING_NEWS_SUBTITLE.name to "Releases, residencies and bookings.",
             HEADING_PHOTOS_SUBTITLE.name to "Behind the decks, on the road and in the room.",
@@ -107,6 +128,7 @@ enum class LabelKey {
             PHOTO_VENUE_1_SUBTITLE.name to "Debauchery!",
             PHOTO_VENUE_2_SUBTITLE.name to "VJset plus live singer",
             PHOTO_VENUE_EVENTS.name to "Fridays, Saturdays",
+            ROUTE_ABOUT.name to "About",
             ROUTE_CHANNELS.name to "Chans",
             ROUTE_CONTACT.name to "Contact",
             ROUTE_EDITS.name to "Edits",
