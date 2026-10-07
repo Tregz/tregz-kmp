@@ -35,6 +35,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.CenterAlignedTopAppBar
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.material3.minimumInteractiveComponentSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
@@ -162,12 +163,13 @@ fun App(
                             text = "${device.name} - ${device.type}",
                             modifier = Modifier
                                 .fillMaxWidth()
+                                .minimumInteractiveComponentSize()
                                 .clickable {
                                     router.select(device)
                                     showOutputDialog = false
                                 }
                                 .padding(vertical = 12.dp, horizontal = 8.dp),
-                            fontSize = 16.sp
+                            style = MaterialTheme.typography.bodyLarge
                         )
                     }
                 }
@@ -276,7 +278,7 @@ fun App(
                         Icon(
                             painter = iconPainter(IconKey.TREMENZ),
                             contentDescription = labelText(LabelKey.ACTION_SHARE),
-                            tint = Color.White,
+                            tint = scheme.onSurface,
                             modifier = Modifier.size(28.dp)
                         )
                     }
@@ -293,9 +295,9 @@ fun App(
                     )
                 },
                 colors = TopAppBarDefaults.topAppBarColors(
-                    containerColor = scheme.onPrimary,
-                    navigationIconContentColor = Color.White,
-                    actionIconContentColor = Color.White
+                    containerColor = scheme.surface,
+                    navigationIconContentColor = scheme.onSurface,
+                    actionIconContentColor = scheme.onSurface
                 ),
                 actions = {
                     MediaCast(
@@ -312,7 +314,7 @@ fun App(
                             Icon(
                                 painter = iconPainter(IconKey.OUTPUT),
                                 contentDescription = "Output",
-                                tint = Color.White
+                                tint = scheme.onSurface
                             )
                         }
                     }

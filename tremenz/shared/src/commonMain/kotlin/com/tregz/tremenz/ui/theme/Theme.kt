@@ -18,11 +18,17 @@ private val BrandDarkScheme = darkColorScheme(
     onTertiary = TremenzStageGoldDark,
     background = TremenzBlack,
     onBackground = TremenzOnSurface,
-    surface = TremenzCharcoal,
+    surface = TremenzBlack,
     onSurface = TremenzOnSurface,
     surfaceVariant = TremenzPlum,
     onSurfaceVariant = TremenzOnSurfaceVariant,
-    outline = TremenzOutline
+    surfaceContainerLowest = TremenzBlack,
+    surfaceContainerLow = TremenzCard,
+    surfaceContainer = TremenzCard,
+    surfaceContainerHigh = TremenzCharcoal,
+    surfaceContainerHighest = TremenzPlum,
+    outline = TremenzOutline,
+    outlineVariant = Color(0xFF484848)
 )
 
 private val BrandLightScheme = lightColorScheme(

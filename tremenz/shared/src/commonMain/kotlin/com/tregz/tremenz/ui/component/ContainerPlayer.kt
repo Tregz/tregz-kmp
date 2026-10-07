@@ -151,7 +151,7 @@ fun ContainerPlayer(
                             painter = iconPainter(
                                 if (isVideoPlaying) IconKey.PAUSE else IconKey.PLAY
                             ),
-                            contentDescription = "Play/Pause",
+                            contentDescription = if (isVideoPlaying) "Pause" else "Play",
                             tint = Color.White,
                             modifier = Modifier.size(36.dp)
                         )

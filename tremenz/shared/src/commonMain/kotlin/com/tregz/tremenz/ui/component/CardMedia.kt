@@ -19,6 +19,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.material3.minimumInteractiveComponentSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -27,7 +28,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
@@ -59,7 +59,7 @@ fun CardMedia(
             .padding(horizontal = 12.dp, vertical = 6.dp)
             .animateContentSize(),
         colors = CardDefaults.cardColors(
-            containerColor = Color(0xFF191418)
+            containerColor = scheme.surfaceContainer
         ),
         shape = RoundedCornerShape(8.dp)
     ) {
@@ -78,7 +78,7 @@ fun CardMedia(
                     modifier = Modifier
                         .size(64.dp)
                         .clip(RoundedCornerShape(4.dp))
-                        .background(Color.DarkGray),
+                        .background(scheme.surfaceVariant),
                     contentScale = ContentScale.Crop
                 )
 
@@ -90,15 +90,14 @@ fun CardMedia(
                 ) {
                     Text(
                         text = media.toString(),
-                        color = if (isPlaying) scheme.primary else Color.White,
-                        fontSize = 16.sp,
-                        fontWeight = FontWeight.Bold
+                        color = if (isPlaying) scheme.primary else scheme.onSurface,
+                        style = MaterialTheme.typography.titleMedium
                     )
                     if (media.year > 0) {
                         Text(
                             text = "${media.year}",
-                            color = Color.LightGray,
-                            fontSize = 12.sp
+                            color = scheme.onSurfaceVariant,
+                            style = MaterialTheme.typography.bodySmall
                         )
                     }
                 }
@@ -121,14 +120,14 @@ fun CardMedia(
                     Icon(
                         painter = iconPainter(if (isExpanded) IconKey.COLLAPSE else IconKey.INFO),
                         contentDescription = if (isExpanded) "Collapse" else "Details",
-                        tint = if (isExpanded) scheme.primary else Color.LightGray
+                        tint = if (isExpanded) scheme.primary else scheme.onSurfaceVariant
                     )
                 }
             }
 
             if (isExpanded) {
                 HorizontalDivider(
-                    color = Color.DarkGray,
+                    color = scheme.outlineVariant,
                     thickness = 0.5.dp,
                     modifier = Modifier.padding(horizontal = 8.dp)
                 )
@@ -141,7 +140,7 @@ fun CardMedia(
                         if (!media.featuring.isNullOrBlank()) {
                             Text(
                                 text = "${labelText(LabelKey.MEDIA_FEATURING)}: ${media.featuring}",
-                                fontSize = 13.sp,
+                                style = MaterialTheme.typography.bodyMedium,
                                 color = scheme.onSurfaceVariant,
                                 modifier = Modifier.padding(bottom = 2.dp)
                             )
@@ -149,7 +148,7 @@ fun CardMedia(
                         if (!media.mixedBy.isNullOrBlank()) {
                             Text(
                                 text = "${labelText(LabelKey.MEDIA_MIXED_BY)}: ${media.mixedBy}",
-                                fontSize = 13.sp,
+                                style = MaterialTheme.typography.bodyMedium,
                                 color = scheme.onSurfaceVariant,
                                 modifier = Modifier.padding(bottom = 2.dp)
                             )
@@ -157,14 +156,14 @@ fun CardMedia(
                         if (!media.genre.isNullOrBlank()) {
                             Text(
                                 text = "${labelText(LabelKey.MEDIA_GENRE)}: ${media.genre}",
-                                fontSize = 13.sp,
+                                style = MaterialTheme.typography.bodyMedium,
                                 color = scheme.onSurfaceVariant,
                                 modifier = Modifier.padding(bottom = 2.dp)
                             )
                         }
                         Text(
                             text = "YouTube ID: ${media.id}",
-                            fontSize = 12.sp,
+                            style = MaterialTheme.typography.bodySmall,
                             color = scheme.outline,
                             modifier = Modifier.padding(top = 2.dp, bottom = 4.dp)
                         )
@@ -173,7 +172,7 @@ fun CardMedia(
                     if (media.list.isNotEmpty()) {
                         Text(
                             text = "${labelText(LabelKey.MEDIA_TRACKLIST)} (${media.list.size})",
-                            fontSize = 13.sp,
+                            style = MaterialTheme.typography.titleSmall,
                             fontWeight = FontWeight.Bold,
                             color = scheme.primary,
                             modifier = Modifier.padding(bottom = 6.dp)
@@ -187,22 +186,22 @@ fun CardMedia(
                             ) {
                                 Text(
                                     text = if (track.id.endsWith(".")) track.id else "${track.id}. ",
-                                    fontSize = 13.sp,
+                                    style = MaterialTheme.typography.bodyMedium,
                                     fontWeight = FontWeight.SemiBold,
                                     color = scheme.outline
                                 )
                                 Column(modifier = Modifier.weight(1f)) {
                                     Text(
                                         text = track.name,
-                                        fontSize = 13.sp,
+                                        style = MaterialTheme.typography.bodyMedium,
                                         fontWeight = FontWeight.Medium,
-                                        color = Color.White
+                                        color = scheme.onSurface
                                     )
                                     if (track.author.isNotBlank()) {
                                         Text(
                                             text = track.author,
-                                            fontSize = 12.sp,
-                                            color = Color.LightGray
+                                            style = MaterialTheme.typography.bodySmall,
+                                            color = scheme.onSurfaceVariant
                                         )
                                     }
                                 }
@@ -211,7 +210,7 @@ fun CardMedia(
                     } else if (media !is ModelData.Song) {
                         Text(
                             text = labelText(LabelKey.MEDIA_NO_TRACKLIST),
-                            fontSize = 13.sp,
+                            style = MaterialTheme.typography.bodyMedium,
                             color = scheme.outline,
                             fontStyle = FontStyle.Italic,
                             modifier = Modifier.padding(vertical = 4.dp)
@@ -223,10 +222,11 @@ fun CardMedia(
                         val platform = if (audioUrl.contains("soundcloud")) "SoundCloud" else "Mixcloud"
                         Text(
                             text = "${labelText(LabelKey.MEDIA_OPEN_ON)} $platform ↗",
-                            fontSize = 13.sp,
+                            style = MaterialTheme.typography.labelLarge,
                             fontWeight = FontWeight.SemiBold,
                             color = scheme.primary,
                             modifier = Modifier
+                                .minimumInteractiveComponentSize()
                                 .clickable { onOpenLink?.invoke(audioUrl) }
                                 .padding(vertical = 4.dp)
                         )

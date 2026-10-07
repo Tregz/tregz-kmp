@@ -22,7 +22,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -67,7 +66,7 @@ fun ScreenChannels(
                 Text(
                     text = labelText(LabelKey.CONTROL_START_FROM_BEGINNING),
                     color = MaterialTheme.colorScheme.onBackground,
-                    fontSize = 16.sp,
+                    style = MaterialTheme.typography.titleMedium,
                     fontWeight = FontWeight.SemiBold
                 )
                 androidx.compose.material3.Switch(
@@ -126,7 +125,7 @@ private fun CardChannel(
             .fillMaxWidth()
             .padding(horizontal = 12.dp, vertical = 6.dp),
         colors = CardDefaults.cardColors(
-            containerColor = Color(0xFF191418)
+            containerColor = scheme.surfaceContainer
         ),
         shape = RoundedCornerShape(8.dp)
     ) {
@@ -148,9 +147,8 @@ private fun CardChannel(
             Column(modifier = Modifier.weight(1f)) {
                 Text(
                     text = label,
-                    color = if (isPlaying) scheme.primary else Color.White,
-                    fontSize = 16.sp,
-                    fontWeight = FontWeight.Bold
+                    color = if (isPlaying) scheme.primary else scheme.onSurface,
+                    style = MaterialTheme.typography.titleMedium
                 )
                 Text(
                     text = when {
@@ -158,8 +156,8 @@ private fun CardChannel(
                         isPreparing -> labelText(LabelKey.CHANNEL_TUNING_IN)
                         else -> "$count ${labelText(LabelKey.CHANNEL_ON_AIR_SUFFIX)}"
                     },
-                    color = Color.LightGray,
-                    fontSize = 12.sp
+                    color = scheme.onSurfaceVariant,
+                    style = MaterialTheme.typography.bodySmall
                 )
             }
 

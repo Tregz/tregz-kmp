@@ -30,7 +30,7 @@ This repository contains the Kotlin Multiplatform (KMP) codebase for Tregz targe
    - **Root exceptions**: Root structural folders `ai`, `di`, `io`, `ui` and special folders `model`, `component`, `theme` do not need folder name inclusion.
    - (See `intelligence/Global/.agents/rules/project-structure.md`).
 3. **Imports**: Always use clean, top-of-file imports. Never use fully qualified inline types.
-4. **Secrets & Credentials Safety** (from `environment/SECRETS.md` and `intelligence/Global/.agents/skills/secrets-audit/`):
+4. **Secrets & Credentials Safety** (from `environment/SECRETS.md` and `.agents/skills/secrets-audit/`):
    - Never commit real secrets (`GEMINI_API_KEY`, private tokens).
    - Public identifiers (Firebase project ID, `google-services.json`, `GoogleService-Info.plist`) are public by design; protect endpoints via Firestore rules and App Check.
    - Real keys reside in gitignored paths: `quiz/shared/src/androidMain/assets/env`, `quiz/shared/webpack.config.d/env.js`, `ios/Configuration/Config.xcconfig`.
@@ -56,17 +56,9 @@ You act as a language coach for both English and French user prompts.
 7. **Proactive Auto-Handoff & Model Tier Scaling (`model-scaling-and-handoff`)**: For non-trivial coding tasks, proactively execute the dual-engine pipeline: Gemini conducts deep research and authors an implementation roadmap artifact in `.agents/roadmaps/`, then evaluates token headroom and automatically hands off execution to Claude Code CLI (`/Users/Jerome/.local/bin/claude -p --permission-mode acceptEdits`) to execute edits and verify Gradle tests. (See `intelligence/Global/.agents/rules/model-scaling-and-handoff.md`).
 8. **Context Hygiene & Session Boundaries (`context-hygiene`)**: To prevent token inflation, attention drift, and context pollution, agents must proactively evaluate session length. Upon completing a milestone or reaching 15–20 turns, the agent must advise starting a fresh conversation, providing a clickable `conversation://<id>` link, referencing persisted roadmaps in `.agents/roadmaps/`, and offering a clean resumption prompt for the next task. (See `intelligence/Global/.agents/rules/context-hygiene.md`).
 9. **Path Validity & Confidence Assessment (`path-validator`)**: Before modifying code on non-trivial bugs, multi-path design decisions, or architectural refactors, assess solution probability using targeted falsification and the 5-dimension rubric (aiming for $\ge 80\%$ confidence) to prevent blind edits. (See `intelligence/Global/.agents/rules/path-validator.md`).
-10. **Agent Workflow & Custom Commands**: If the user types the word `commit`, or `commit <branch-name>` / `commit <message>`, this is the universal commit trigger. Follow the automated workflow to sync submodules, review changes, clean up, and generate a commit. (See `intelligence/Global/.agents/rules/agent-workflow-commands.md`).
+10. **Agent Workflow & Custom Commands**: The `commit` workflow is defined only in `.agents/rules/agent-workflow-commands.md`; follow it exactly when the user types `commit`.
 11. **Web Dev Server & Bundle Update**: Always update/run the JS development server after completing any task that edited website project code (run `./gradlew :<module>:jsDevelopmentExecutableCompileSync` if the server is already active to hot-reload, or `./gradlew :<module>:jsBrowserDevelopmentRun` to start it). (See `.agents/rules/run-js-dev-server.md`).
-12. **Deep Mode (`deep` keyword)**: If a prompt starts with the word `deep` used as a standalone modifier (e.g. `deep audit the quiz site`), apply this method to the rest of the prompt.
-    - **Trigger guard**: treat `deep` as the trigger only when it is a leading directive. If it is part of a technical phrase (`deep link`, `deep copy`, `deep nesting`, `deep clone`, `deep merge`, `deep sleep`), it is **not** the trigger: handle the prompt normally. If still ambiguous, do not trigger and ask in one short line.
-    - Method:
-        - **Inventory first**: list every file/page/module in scope before analysing; never sample.
-        - **One pass per check**: run each audit, skill, or guide separately (use parallel subagents when available) instead of one blended pass.
-        - **Evidence only**: verify every finding with a quoted `file:line`; drop anything unconfirmed.
-        - **Report everything confirmed**: no top-N cut-off, include low-severity findings, grouped in a table (finding, severity, file:line, fix, source check).
-        - **Coverage section**: state which files and checks were covered, and which were skipped and why. Finish only when every inventoried item is checked.
-        - **Report only** for audits and reviews: do not edit code until the user approves the fixes.
+12. **Universal Custom Commands (`commit`, `godlike`, `deep`)**: The keywords are defined only in `.agents/rules/agent-workflow-commands.md` (single source of truth): follow it exactly and do not restate it here.
 
 ---
 
@@ -129,6 +121,6 @@ xcodebuild -project ios/Tregz.xcodeproj -target App -configuration Debug -showBu
 
 ## 4. Discovered Skills in `intelligence/Global/.agents/skills/`
 
-- **[`project-structure`](intelligence/Global/.agents/skills/project-structure/SKILL.md)**: Enforces feature-based grouping, folder sizing, unique initial characters, and class naming conventions.
-- **[`repo-maintainer`](intelligence/Global/.agents/skills/repo-maintainer/SKILL.md)**: Hygiene audits, git status invariants, build/test verification, and dependency management.
-- **[`secrets-audit`](intelligence/Global/.agents/skills/secrets-audit/SKILL.md)**: Auditing gitignored keys, ensuring zero secret leakage, and validating `tregz-secrets.zip` workflows.
+- **[`project-structure`](intelligence/Global/.agents/rules/project-structure.md)**: Enforces feature-based grouping, folder sizing, unique initial characters, and class naming conventions.
+- **[`repo-maintainer`](.agents/skills/repo-maintainer/SKILL.md)**: Hygiene audits, git status invariants, build/test verification, and dependency management.
+- **[`secrets-audit`](.agents/skills/secrets-audit/SKILL.md)**: Auditing gitignored keys, ensuring zero secret leakage, and validating `tregz-secrets.zip` workflows.

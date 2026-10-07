@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.wrapContentWidth
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.material3.minimumInteractiveComponentSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
@@ -20,7 +21,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import com.tregz.quiz.compose.ai.Strings
 import com.tregz.quiz.compose.io.model.User
 import kotlinx.coroutines.launch
@@ -64,11 +64,10 @@ fun Toolbar(
 
         Image(
             painter = painterResource(resource = Res.drawable.ic_launcher_blue),
-            contentDescription = null,
-            modifier = Modifier.clickable(
-                interactionSource = null,
-                indication = null,
-                onClick = { scope.launch { toQuiz() } })
+            contentDescription = strings().txTitle,
+            modifier = Modifier
+                .minimumInteractiveComponentSize()
+                .clickable { scope.launch { toQuiz() } }
         )
 
         Column(
@@ -79,40 +78,44 @@ fun Toolbar(
                 Text(
                     strings().txTitle,
                     textAlign = TextAlign.Start,
-                    fontSize = 13.sp,
-                    modifier = Modifier.width(120.dp).clickable(
-                        interactionSource = null,
-                        indication = null,
-                        onClick = { scope.launch { toSettings() } }))
+                    style = MaterialTheme.typography.labelMedium,
+                    modifier = Modifier
+                        .width(120.dp)
+                        .minimumInteractiveComponentSize()
+                        .clickable { scope.launch { toSettings() } }
+                )
                 Spacer(modifier = Modifier.width(40.dp))
                 Text(
                     user().username ?: strings().txAnonymous,
                     textAlign = TextAlign.End,
-                    fontSize = 13.sp,
-                    modifier = Modifier.width(120.dp).clickable(
-                        interactionSource = null,
-                        indication = null,
-                        onClick = { scope.launch { toLogin() } }))
+                    style = MaterialTheme.typography.labelMedium,
+                    modifier = Modifier
+                        .width(120.dp)
+                        .minimumInteractiveComponentSize()
+                        .clickable { scope.launch { toLogin() } }
+                )
             }
             Row(modifier = Modifier.width(280.dp)) {
                 Text(
                     subject(),
                     textAlign = TextAlign.Start,
-                    fontSize = 13.sp,
-                    modifier = Modifier.width(120.dp).clickable(
-                        interactionSource = null,
-                        indication = null,
-                        onClick = { scope.launch { toSettings() } }))
+                    style = MaterialTheme.typography.labelMedium,
+                    modifier = Modifier
+                        .width(120.dp)
+                        .minimumInteractiveComponentSize()
+                        .clickable { scope.launch { toSettings() } }
+                )
                 Spacer(modifier = Modifier.width(40.dp))
                 Text(
                     if (user().username?.isEmpty() == false)
                         strings().btLogoutText else strings().btLoginText,
                     textAlign = TextAlign.End,
-                    fontSize = 13.sp,
-                    modifier = Modifier.width(120.dp).clickable(
-                        interactionSource = null,
-                        indication = null,
-                        onClick = { scope.launch { toLogin() } }))
+                    style = MaterialTheme.typography.labelMedium,
+                    modifier = Modifier
+                        .width(120.dp)
+                        .minimumInteractiveComponentSize()
+                        .clickable { scope.launch { toLogin() } }
+                )
             }
         }
     }
