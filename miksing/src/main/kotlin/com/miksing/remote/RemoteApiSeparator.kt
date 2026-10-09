@@ -11,8 +11,7 @@ import io.ktor.client.request.*
 import io.ktor.client.request.forms.*
 import io.ktor.client.statement.*
 import io.ktor.http.*
-import kotlinx.coroutines.DelicateCoroutinesApi
-import kotlinx.coroutines.GlobalScope
+import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flow
@@ -36,6 +35,8 @@ class RemoteApiSeparator(
         val instrumentalUrl: String? = null,
         val error: String? = null
     )
+
+    private val json = Json { ignoreUnknownKeys = true }
 
     override suspend fun separate(
         audioData: ByteArray,
@@ -85,7 +86,7 @@ class RemoteApiSeparator(
         audioData: ByteArray,
         mode: SeparationMode,
         onUploadProgress: (suspend (Float) -> Unit)? = null
-    ): ByteArray {
+    ): ByteArray = coroutineScope {
         val httpResponse: HttpResponse = client.post(apiUrl) {
             if (apiKey != null) {
                 header("Authorization", "Bearer $apiKey")
@@ -96,8 +97,7 @@ class RemoteApiSeparator(
                     val total = totalBytes
                     if (total != null && total > 0) {
                         val progress = bytesSent.toFloat() / total
-                        @OptIn(DelicateCoroutinesApi::class)
-                        GlobalScope.launch {
+                        launch {
                             onUploadProgress(progress)
                         }
                     }
@@ -120,9 +120,9 @@ class RemoteApiSeparator(
         }
 
         val contentType = httpResponse.contentType()
-        return if (contentType?.match(ContentType.Application.Json) == true) {
+        if (contentType?.match(ContentType.Application.Json) == true) {
             val jsonText = httpResponse.bodyAsText()
-            val result = Json { ignoreUnknownKeys = true }.decodeFromString<SeparationResponse>(jsonText)
+            val result = json.decodeFromString<SeparationResponse>(jsonText)
             
             if (!result.success || result.error != null) {
                 throw IllegalStateException("API error: ${result.error ?: "Unknown error"}")

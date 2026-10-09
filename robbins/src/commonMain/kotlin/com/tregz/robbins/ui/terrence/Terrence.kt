@@ -155,9 +155,12 @@ fun Terrence(onBack: () -> Unit) {
                             text = "Phone: 1 (778) 641-4500 | E-mail: canleather@hotmail.com",
                             color = Color.White,
                             fontSize = 12.sp,
-                            modifier = Modifier.padding(4.dp).clickable {
-                                uriHandler.openUri("mailto:canleather@hotmail.com")
-                            },
+                            modifier = Modifier
+                                .minimumInteractiveComponentSize()
+                                .padding(4.dp)
+                                .clickable {
+                                    uriHandler.openUri("mailto:canleather@hotmail.com")
+                                },
                             textAlign = TextAlign.Center
                         )
                     }
@@ -207,17 +210,23 @@ fun Terrence(onBack: () -> Unit) {
                             repeat(slides.size) { iteration ->
                                 val color = if (listState.firstVisibleItemIndex == iteration) Color.White else Color.White.copy(alpha = 0.5f)
                                 Box(
+                                    contentAlignment = Alignment.Center,
                                     modifier = Modifier
-                                        .padding(horizontal = 16.dp)
-                                        .size(10.dp)
-                                        .clip(CircleShape)
-                                        .background(color)
+                                        .minimumInteractiveComponentSize()
                                         .clickable {
                                             scope.launch {
                                                 listState.animateScrollToItem(iteration)
                                             }
                                         }
-                                )
+                                        .padding(horizontal = 8.dp)
+                                ) {
+                                    Box(
+                                        modifier = Modifier
+                                            .size(10.dp)
+                                            .clip(CircleShape)
+                                            .background(color)
+                                    )
+                                }
                             }
                         }
                     }

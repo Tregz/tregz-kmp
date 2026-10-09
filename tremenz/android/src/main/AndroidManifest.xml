@@ -16,7 +16,6 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:usesCleartextTraffic="true"
         android:fullBackupContent="@xml/backup_descriptor"
         android:dataExtractionRules="@xml/extraction_rules"
         android:theme="@style/Theme.Tregz">
@@ -24,7 +23,6 @@
             android:name="com.tregz.tremenz.ui.MainActivity"
             android:exported="true"
             android:hardwareAccelerated="true"
-            android:label="@string/app_name"
             android:theme="@style/Theme.Tregz"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
@@ -36,7 +34,7 @@
 
         <receiver
             android:name="com.tregz.tremenz.io.receiver.ReceiverMain"
-            android:exported="true" />
+            android:exported="false" />
 
         <service
             android:name="com.tregz.tremenz.io.notify.NotifyService"

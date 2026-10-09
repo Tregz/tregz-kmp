@@ -47,3 +47,6 @@ environment/*.zip
 
 # iOS Secrets
 Config.xcconfig
+
+# Stray local assets / binary drops
+/private

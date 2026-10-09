@@ -53,7 +53,6 @@ import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.tregz.tremenz.ui.theme.OxaniumFamily
 import kotlinx.coroutines.launch
 import com.tregz.tremenz.io.audio.rememberAudioRouter
 import com.tregz.tremenz.io.model.ModelData
@@ -190,8 +189,7 @@ fun App(
             title = {
                 Text(
                     text = labelText(LabelKey.SHARE_TITLE),
-                    fontFamily = OxaniumFamily,
-                    fontWeight = FontWeight.Bold
+                    style = MaterialTheme.typography.headlineSmall
                 )
             },
             text = {
@@ -199,20 +197,20 @@ fun App(
                     Text(
                         text = labelText(LabelKey.SHARE_MESSAGE),
                         color = scheme.onSurfaceVariant,
-                        fontSize = 14.sp
+                        style = MaterialTheme.typography.bodyMedium
                     )
                     Spacer(modifier = Modifier.height(12.dp))
                     Box(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .background(scheme.surfaceVariant, RoundedCornerShape(8.dp))
+                            .background(scheme.surfaceVariant, MaterialTheme.shapes.small)
                             .padding(12.dp)
                     ) {
                         Text(
                             text = shareUrl,
                             color = scheme.primary,
+                            style = MaterialTheme.typography.bodyMedium,
                             fontWeight = FontWeight.SemiBold,
-                            fontSize = 14.sp,
                             modifier = Modifier.fillMaxWidth()
                         )
                     }

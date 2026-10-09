@@ -47,12 +47,7 @@ kotlin {
         iosTarget.binaries.framework {
             baseName = xcName
             isStatic = true
-            // When dynamic:
-            // Linker options to satisfy the compiler when frameworks are missing at build time
-            // These will be resolved at runtime by the main iOS app (managed by SPM)
-//            linkerOpts("-F${project.rootDir}/ios/Frameworks")
-//            linkerOpts("-undefined", "dynamic_lookup")
-//            binaryOption("bundleId", "com.simaudio.$xcName")
+            binaryOption("bundleId", "com.tregz.$xcName")
 
             xcFramework.add(this)
         }

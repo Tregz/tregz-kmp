@@ -163,7 +163,7 @@ fun PagePhotos(
                         .fillMaxWidth()
                         .padding(horizontal = 16.dp, vertical = 8.dp),
                     colors = CardDefaults.cardColors(containerColor = scheme.surface),
-                    shape = RoundedCornerShape(12.dp)
+                    shape = MaterialTheme.shapes.medium
                 ) {
                     Column(modifier = Modifier.padding(16.dp)) {
                         Row(
@@ -191,15 +191,13 @@ fun PagePhotos(
                                 Column {
                                     Text(
                                         text = venue.title,
-                                        fontFamily = OxaniumFamily,
                                         color = scheme.onSurface,
-                                        fontSize = 17.sp,
-                                        fontWeight = FontWeight.Bold
+                                        style = MaterialTheme.typography.titleMedium
                                     )
                                     Text(
                                         text = venue.subtitle,
                                         color = scheme.primary,
-                                        fontSize = 13.sp,
+                                        style = MaterialTheme.typography.bodySmall,
                                         fontWeight = FontWeight.Medium
                                     )
                                 }
@@ -207,7 +205,7 @@ fun PagePhotos(
                             Text(
                                 text = "#${venue.year}",
                                 color = scheme.primary,
-                                fontSize = 12.sp,
+                                style = MaterialTheme.typography.labelSmall,
                                 fontWeight = FontWeight.SemiBold,
                                 modifier = Modifier.padding(start = 8.dp)
                             )
@@ -221,12 +219,12 @@ fun PagePhotos(
                             Text(
                                 text = venue.events,
                                 color = scheme.onSurfaceVariant,
-                                fontSize = 12.sp
+                                style = MaterialTheme.typography.bodySmall
                             )
                             Text(
                                 text = venue.location,
                                 color = scheme.onSurfaceVariant,
-                                fontSize = 12.sp
+                                style = MaterialTheme.typography.bodySmall
                             )
                         }
 

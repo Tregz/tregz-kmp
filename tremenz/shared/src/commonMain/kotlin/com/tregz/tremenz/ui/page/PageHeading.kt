@@ -9,10 +9,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
-import com.tregz.tremenz.ui.theme.OxaniumFamily
 
 /** Title block every Web exclusive page opens with, so the three read as one site. */
 @Composable
@@ -30,15 +27,13 @@ fun PageHeading(
         Text(
             text = title,
             style = MaterialTheme.typography.headlineMedium,
-            fontFamily = OxaniumFamily,
-            color = scheme.onBackground,
-            fontWeight = FontWeight.Bold
+            color = scheme.onBackground
         )
         Spacer(modifier = Modifier.height(6.dp))
         Text(
             text = subtitle,
             color = scheme.onSurfaceVariant,
-            fontSize = 14.sp
+            style = MaterialTheme.typography.bodyMedium
         )
     }
 }

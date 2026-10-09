@@ -362,7 +362,7 @@ actual fun MediaEmbedVideo(
 
         onDispose {
             fadeTimer?.let { window.clearInterval(it) }
-            pollTimer?.let { window.clearInterval(it) }
+            window.clearInterval(pollTimer)
             deck1.removeEventListener("load", loadListener1)
             deck2.removeEventListener("load", loadListener2)
             deck3.removeEventListener("load", loadListener3)

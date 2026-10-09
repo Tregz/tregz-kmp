@@ -2,9 +2,9 @@ const functions = require('firebase-functions/v2');
 const youtubedl = require('youtube-dl-exec');
 
 exports.extractAudioUrl = functions.https.onCall(async (request) => {
-    const videoId = request.data.videoId;
-    if (!videoId) {
-        throw new functions.https.HttpsError('invalid-argument', 'The function must be called with one argument "videoId"');
+    const videoId = request.data?.videoId;
+    if (!videoId || typeof videoId !== 'string' || !/^[a-zA-Z0-9_-]{11}$/.test(videoId)) {
+        throw new functions.https.HttpsError('invalid-argument', 'The function must be called with a valid 11-character YouTube videoId');
     }
 
     try {

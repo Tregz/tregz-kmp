@@ -11,9 +11,12 @@ This repository contains the Kotlin Multiplatform (KMP) codebase for Tregz targe
 | `quiz/android/` | `com.tregz.quiz.android` | Quiz Android application host (`applicationId: com.tregz.app`) |
 | `quiz/compose/` | `com.tregz.quiz.compose` | Quiz Compose Multiplatform UI components (`QuizComposeKit`) |
 | `quiz/shared/` | `com.tregz.quiz.shared` | Quiz KMP shared logic & UI (`QuizSharedKit`) |
-| `tremenz/` | `com.tregz.tremenz.android` | Migrated Jetpack Compose Android app module (Firebase App Check, Auth, Storage) |
+| `tremenz/android/` | `com.tregz.tremenz.android` | Migrated Jetpack Compose Android app host module |
+| `tremenz/shared/` | `com.tregz.tremenz` | Tremenz KMP shared logic & Compose UI (Android & Web targets) |
 | `robbins/` | `jerome-robbins` | Web / Compose / Firebase hosting web module |
-| `miksing/` | `com.tregz.miksing` | Audio playback and mixing library module |
+| `miksing/` | `com.tregz.miksing` | Audio playback, DSP separation, and mixing library module |
+| `polyglot/` | `com.tregz.polyglot` | Multi-language translation & localization library module |
+| `learning/` | `com.tregz.learning` | AI / ML and educational kata Android and web module |
 | `ios/` | — | Xcode host project (`ios/Tregz.xcodeproj` targeting `App`) |
 | `functions/` | — | Firebase Cloud Functions backend (e.g. yt-dlp extraction) |
 

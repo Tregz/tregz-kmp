@@ -61,18 +61,18 @@ class Presenter(
     init {
         scope.launch {
             try {
-                console.log(file, ::launch.name, "Should get cloud quiz")
+                console.log(file, "launch", "Should get cloud quiz")
                 if (_subject.value != Initializer.DEFAULT &&
                     !(backend.exam?.exists(_subject.value) ?: false)
                 ) {
-                    console.log(file, ::launch.name, "Validate subject")
+                    console.log(file, "launch", "Validate subject")
                     intelligence.creator?.submit(_subject.value)?.result?.let {
                         _subject.value = it
                     }
                 }
                 quiz()
             } catch (ex: Throwable) {
-                console.log(file, ::launch.name, ex.message)
+                console.log(file, "launch", ex.message)
             }
         }
     }

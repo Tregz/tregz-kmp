@@ -16,6 +16,7 @@ import android.os.IBinder
 import android.util.Log
 import androidx.activity.OnBackPressedCallback
 import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -160,6 +161,7 @@ class MainActivity : AppCompatActivity(), CastView {
         get() = getSharedPreferences("com.tregz.tremenz_prefs", MODE_PRIVATE)
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        enableEdgeToEdge()
         super.onCreate(savedInstanceState)
         if (BuildConfig.DEBUG) {
             try {

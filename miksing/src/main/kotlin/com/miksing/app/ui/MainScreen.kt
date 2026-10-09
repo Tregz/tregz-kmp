@@ -596,7 +596,7 @@ fun StemPlayRow(
                     containerColor = if (isActive) NeonCyan else Color(0xFF0F172A),
                     contentColor = if (isActive) Color(0xFF0B0F19) else Color.White
                 ),
-                modifier = Modifier.size(36.dp)
+                modifier = Modifier.size(40.dp)
             ) {
                 Icon(
                     imageVector = if (isPlaying) Icons.Rounded.Pause else Icons.Rounded.PlayArrow,

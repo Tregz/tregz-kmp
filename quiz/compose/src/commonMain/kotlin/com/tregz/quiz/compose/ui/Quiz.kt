@@ -1,7 +1,8 @@
 package com.tregz.quiz.compose.ui
 
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.ui.semantics.Role
 import androidx.compose.foundation.layout.FlowColumn
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.IntrinsicSize
@@ -63,20 +64,25 @@ fun Quiz(
         }, {
             FlowColumn(modifier = Modifier.wrapContentWidth()) {
                 question().value.answers.forEach { option ->
+                    val isSelected = selected.value == option
                     FlowRow(
-                        modifier = Modifier.width(IntrinsicSize.Max),
+                        modifier = Modifier
+                            .width(IntrinsicSize.Max)
+                            .selectable(
+                                selected = isSelected,
+                                onClick = { selected.value = option },
+                                role = Role.RadioButton
+                            ),
                         itemVerticalAlignment = Alignment.CenterVertically
                     ) {
                         RadioButton(
-                            modifier = Modifier.height(36.dp),
-                            selected = selected.value == option,
-                            onClick = { selected.value = option })
+                            selected = isSelected,
+                            onClick = null
+                        )
 
                         Text(
-                            option.first, modifier = Modifier.weight(1f).clickable(
-                                interactionSource = null,
-                                indication = null,
-                                onClick = { selected.value = option  }),
+                            option.first,
+                            modifier = Modifier.weight(1f),
                             fontWeight = if (isAnswerRevealed &&
                                 question().value.answers.first { it.second }.first == option.first
                             )

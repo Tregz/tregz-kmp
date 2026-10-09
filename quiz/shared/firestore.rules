@@ -24,8 +24,11 @@ service cloud.firestore {
     // that carries the caller's own uid, so one player cannot edit another's score.
     match /users/{userId} {
       allow read: if signedIn();
-      allow create: if signedIn() && request.resource.data.uid == request.auth.uid;
+      allow create: if signedIn()
+                    && userId == request.auth.uid
+                    && request.resource.data.uid == request.auth.uid;
       allow update: if signedIn()
+                    && userId == request.auth.uid
                     && resource.data.uid == request.auth.uid
                     && request.resource.data.uid == request.auth.uid;
       allow delete: if false;

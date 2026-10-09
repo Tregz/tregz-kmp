@@ -26,7 +26,7 @@ class Resources(
                 if (language.code != "en") {
                     backend.interpret?.retrieve()?.let {
                         _strings.value = it
-                        console.log(file, ::launch.name, "Cloud strings")
+                        console.log(file, "launch", "Cloud strings")
                     } ?: run {
                         intelligence.translator?.generate()?.let {
                             _strings.value = it
@@ -34,14 +34,14 @@ class Resources(
                                 try {
                                     backend.interpret?.upload(it)
                                 } catch (ex: Throwable) {
-                                    console.log(file, ::launch.name, ex.message)
+                                    console.log(file, "launch", ex.message)
                                 }
                             }
                         }
                     }
                 }
             } catch (ex: Throwable) {
-                console.log(file, ::launch.name, ex.message)
+                console.log(file, "launch", ex.message)
             }
         }
     }

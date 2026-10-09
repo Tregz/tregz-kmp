@@ -98,8 +98,7 @@ fun ScreenLibrary(
                 Text(
                     text = labelText(LabelKey.CONTROL_AUDIO_ONLY),
                     color = scheme.onBackground,
-                    fontSize = 16.sp,
-                    fontWeight = FontWeight.SemiBold
+                    style = MaterialTheme.typography.titleMedium
                 )
                 Switch(
                     checked = isAudioOnly,
@@ -212,16 +211,14 @@ private fun SectionHeaderRow(
             Spacer(modifier = Modifier.width(12.dp))
             Text(
                 text = title,
-                fontFamily = OxaniumFamily,
                 color = scheme.onSurface,
-                fontSize = 18.sp,
-                fontWeight = FontWeight.Bold
+                style = MaterialTheme.typography.titleMedium
             )
             Spacer(modifier = Modifier.width(8.dp))
             Text(
                 text = "($count)",
                 color = scheme.outline,
-                fontSize = 14.sp
+                style = MaterialTheme.typography.bodyMedium
             )
         }
         Icon(

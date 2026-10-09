@@ -51,8 +51,7 @@ fun ScreenTracks(
                 Text(
                     text = labelText(LabelKey.CONTROL_CONTINUOUS_MIX),
                     color = scheme.onBackground,
-                    fontSize = 16.sp,
-                    fontWeight = FontWeight.SemiBold
+                    style = MaterialTheme.typography.titleMedium
                 )
                 Switch(
                     checked = isContinuousMix,
