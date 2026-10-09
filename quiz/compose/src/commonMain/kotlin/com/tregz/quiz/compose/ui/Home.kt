@@ -25,15 +25,15 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.tregz.quiz.compose.ai.Intelligence
 import com.tregz.quiz.compose.ai.IntelligencePreview
-import com.tregz.quiz.compose.di.runtime
-import com.tregz.quiz.compose.io.Presenter
 import com.tregz.quiz.compose.ai.Resources
-import com.tregz.quiz.compose.ui.component.Toolbar
-import com.tregz.quiz.compose.ui.popup.PopupFailure
+import com.tregz.quiz.compose.di.console
+import com.tregz.quiz.compose.di.runtime
+import com.tregz.quiz.compose.io.Initializer
+import com.tregz.quiz.compose.io.Presenter
 import com.tregz.quiz.compose.io.cloud.CloudBackend
 import com.tregz.quiz.compose.io.cloud.CloudBackendPreview
-import com.tregz.quiz.compose.di.console
-import com.tregz.quiz.compose.io.Initializer
+import com.tregz.quiz.compose.ui.component.Toolbar
+import com.tregz.quiz.compose.ui.popup.PopupFailure
 
 @Composable
 fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intelligence) {
@@ -68,7 +68,7 @@ fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intellig
         ) {
             Spacer(modifier = Modifier.height(24.dp))
 
-            val state = rememberPagerState(pageCount = { 3 }, initialPage = 1)
+            val state = rememberPagerState(pageCount = { Route.entries.size }, initialPage = Route.Quiz.page)
             val toLogin = suspend {
                 if (state.currentPage != Route.Profile.page) {
                     state.animateScrollToPage(Route.Profile.page)

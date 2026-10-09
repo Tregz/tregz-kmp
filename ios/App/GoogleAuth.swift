@@ -1,5 +1,5 @@
 //
-//  Authentication.swift
+//  GoogleAuth.swift
 //  App
 //
 //  Created by Jerome Robbins on 2026-04-11.

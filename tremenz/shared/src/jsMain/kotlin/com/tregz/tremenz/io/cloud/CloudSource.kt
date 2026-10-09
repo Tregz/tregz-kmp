@@ -2,6 +2,7 @@ package com.tregz.tremenz.io.cloud
 
 import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.io.model.ModelRepository
+import kotlin.js.Promise
 import kotlinx.coroutines.MainScope
 import kotlinx.coroutines.await
 import kotlinx.coroutines.delay
@@ -45,7 +46,7 @@ actual class CloudSource actual constructor() {
                 try {
                     console.log("Firebase signing in anonymously...")
                     val auth = firebase.auth()
-                    (auth.signInAnonymously().unsafeCast<kotlin.js.Promise<dynamic>>()).await()
+                    (auth.signInAnonymously().unsafeCast<Promise<dynamic>>()).await()
                     console.log("Firebase signed in anonymously successfully.")
                 } catch (e: Throwable) {
                     console.error("Firebase anonymous sign-in failed", e)
@@ -70,7 +71,7 @@ actual class CloudSource actual constructor() {
     private suspend fun addVideos(db: dynamic, storage: dynamic, path: String) {
         try {
             console.log("Fetching collection '$path'...")
-            val snapshot = (db.collection(path).get().unsafeCast<kotlin.js.Promise<dynamic>>()).await()
+            val snapshot = (db.collection(path).get().unsafeCast<Promise<dynamic>>()).await()
             val docs = snapshot.docs
             val length = docs.length as Int
             console.log("Collection '$path' returned $length documents.")
@@ -106,7 +107,7 @@ actual class CloudSource actual constructor() {
                 )
 
                 try {
-                    val subSnapshot = (doc.ref.collection("list").get().unsafeCast<kotlin.js.Promise<dynamic>>()).await()
+                    val subSnapshot = (doc.ref.collection("list").get().unsafeCast<Promise<dynamic>>()).await()
                     val listDocs = subSnapshot.docs
                     val listLength = listDocs.length as Int
                     for (j in 0 until listLength) {
@@ -134,7 +135,7 @@ actual class CloudSource actual constructor() {
                     try {
                         val posterPath = "$path/ps_$name.jpg"
                         val ref = storage.ref(posterPath)
-                        val urlPromise = ref.getDownloadURL().unsafeCast<kotlin.js.Promise<String>>()
+                        val urlPromise = ref.getDownloadURL().unsafeCast<Promise<String>>()
                         posterUrl = urlPromise.await()
                         console.log("Resolved poster URL for $posterPath: $posterUrl")
                     } catch (e: Throwable) {

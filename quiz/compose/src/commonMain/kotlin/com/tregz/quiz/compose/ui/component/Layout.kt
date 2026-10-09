@@ -3,7 +3,7 @@ package com.tregz.quiz.compose.ui.component
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.wrapContentHeight
@@ -29,10 +29,10 @@ fun Layout(
         verticalArrangement = Arrangement.Center,
         modifier = Modifier.wrapContentHeight()
     ) {
-        Box(modifier = Modifier.height(82.dp), contentAlignment = Alignment.Center) { header() }
-        Box(modifier = Modifier.height(148.dp), contentAlignment = Alignment.Center) { content() }
-        Box(modifier = Modifier.height(82.dp), contentAlignment = Alignment.Center) { action() }
-        Box(modifier = Modifier.height(24.dp), contentAlignment = Alignment.Center) { footer() }
+        Box(modifier = Modifier.heightIn(min = 82.dp), contentAlignment = Alignment.Center) { header() }
+        Box(modifier = Modifier.heightIn(min = 148.dp), contentAlignment = Alignment.Center) { content() }
+        Box(modifier = Modifier.heightIn(min = 82.dp), contentAlignment = Alignment.Center) { action() }
+        Box(modifier = Modifier.heightIn(min = 24.dp), contentAlignment = Alignment.Center) { footer() }
     }
 }
 

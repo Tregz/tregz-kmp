@@ -1,15 +1,15 @@
 package com.tregz.quiz.compose.ui
 
 import androidx.compose.foundation.layout.BoxWithConstraints
-import androidx.compose.foundation.selection.selectable
-import androidx.compose.ui.semantics.Role
 import androidx.compose.foundation.layout.FlowColumn
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.IntrinsicSize
-import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.wrapContentWidth
+import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.material3.Button
 import androidx.compose.material3.RadioButton
@@ -21,6 +21,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -28,12 +29,12 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
-import com.tregz.quiz.compose.ui.component.Container
-import com.tregz.quiz.compose.ui.component.Layout
-import com.tregz.quiz.compose.io.model.Ask
 import com.tregz.quiz.compose.ai.Strings
+import com.tregz.quiz.compose.io.model.Ask
 import com.tregz.quiz.compose.io.model.Trivia
 import com.tregz.quiz.compose.io.model.User
+import com.tregz.quiz.compose.ui.component.Container
+import com.tregz.quiz.compose.ui.component.Layout
 
 @Composable
 fun Quiz(
@@ -68,6 +69,7 @@ fun Quiz(
                     FlowRow(
                         modifier = Modifier
                             .width(IntrinsicSize.Max)
+                            .heightIn(min = 48.dp)
                             .selectable(
                                 selected = isSelected,
                                 onClick = { selected.value = option },
@@ -82,7 +84,7 @@ fun Quiz(
 
                         Text(
                             option.first,
-                            modifier = Modifier.weight(1f),
+                            modifier = Modifier.weight(1f).padding(start = 8.dp),
                             fontWeight = if (isAnswerRevealed &&
                                 question().value.answers.first { it.second }.first == option.first
                             )

@@ -2,6 +2,7 @@ package com.tregz.tremenz.ui.web
 
 import android.annotation.SuppressLint
 import android.graphics.Bitmap
+import android.graphics.Color
 import android.util.Log
 import android.webkit.ConsoleMessage
 import android.webkit.JavascriptInterface
@@ -11,6 +12,7 @@ import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
 import android.webkit.WebView
 import android.webkit.WebViewClient
+import java.net.URLEncoder
 
 class YouTubeBridge(
     private val onStateChangeCallback: (Int) -> Unit,
@@ -52,18 +54,15 @@ class YouTubeBridge(
 fun WebView.play(url: String?) {
     if (url.isNullOrBlank()) return
     val embedUrl = if (url.contains("soundcloud.com")) {
-        val encoded = java.net.URLEncoder.encode(url, "UTF-8")
+        val encoded = URLEncoder.encode(url, "UTF-8")
         "https://w.soundcloud.com/player/?url=$encoded&color=%23ff5500&auto_play=true&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"
     } else {
         val path = url.removePrefix("https://www.mixcloud.com").removePrefix("http://www.mixcloud.com")
         val feed = path.replace("/", "%2F")
         "https://player-widget.mixcloud.com/widget/iframe/?light=1&autoplay=1&feed=$feed"
     }
-    val src = "src=\"$embedUrl\""
-    val allow1 = "encrypted-media; fullscreen; autoplay;"
-    val allow2 = "idle-detection; speaker-selection; web-share;"
-    val options = "frameborder=\"0\" allow=\"$allow1$allow2\""
-    val iframe = "<iframe id=\"player\" width=\"100%\" height=\"400\" $src $options></iframe>"
+    val allow = "encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;"
+    val iframe = "<iframe id=\"player\" width=\"100%\" height=\"400\" src=\"$embedUrl\" frameborder=\"0\" allow=\"$allow\"></iframe>"
     settings.javaScriptEnabled = true
     settings.mediaPlaybackRequiresUserGesture = false
     settings.setUserAgentString("1")
@@ -86,7 +85,7 @@ fun WebView.initYouTube(
     onAdDetected: () -> Unit = {}
 ) {
     Log.d("TremenzYT", "initYouTube starting for videoId=$videoId")
-    setBackgroundColor(android.graphics.Color.BLACK)
+    setBackgroundColor(Color.BLACK)
     settings.apply {
         javaScriptEnabled = true
         domStorageEnabled = true

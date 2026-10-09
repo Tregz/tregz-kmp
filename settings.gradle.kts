@@ -31,6 +31,7 @@ dependencyResolutionManagement {
     }
 }
 
+include(":design")
 include(":quiz:android")
 include(":quiz:compose")
 include(":quiz:shared")

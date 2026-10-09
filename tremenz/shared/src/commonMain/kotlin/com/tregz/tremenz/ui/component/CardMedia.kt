@@ -32,7 +32,6 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.ui.icon.IconKey
 import com.tregz.tremenz.ui.icon.iconPainter

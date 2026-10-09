@@ -10,6 +10,7 @@ import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.window.ComposeViewport
 import kotlinx.browser.document
 import kotlinx.browser.window
+import org.w3c.dom.events.Event
 
 @JsModule("firebase/app")
 @JsNonModule
@@ -35,7 +36,7 @@ fun main() {
 
         // Browser back/forward changes the path without reloading the page.
         DisposableEffect(Unit) {
-            val onPopState: (org.w3c.dom.events.Event) -> Unit = {
+            val onPopState: (Event) -> Unit = {
                 screen = screenFor(window.location.pathname)
             }
             window.addEventListener("popstate", onPopState)

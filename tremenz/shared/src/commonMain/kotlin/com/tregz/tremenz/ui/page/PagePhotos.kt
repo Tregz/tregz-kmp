@@ -35,11 +35,11 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
+import com.tregz.tremenz.ui.component.Title
+import com.tregz.tremenz.ui.component.EmptyState
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
 import com.tregz.tremenz.ui.media.MediaImage
-import com.tregz.tremenz.ui.theme.OxaniumFamily
 
 data class PagePhotoVenue(
     val title: String,
@@ -50,43 +50,6 @@ data class PagePhotoVenue(
     val logoUrl: String,
     val webUrl: String,
     val photos: List<String>
-)
-
-val PAGE_PHOTO_VENUES: List<PagePhotoVenue> = listOf(
-    PagePhotoVenue(
-        title = "La Maison de Débauche",
-        subtitle = "Debauchery!",
-        year = "2016",
-        events = "Fridays, Saturdays",
-        location = "Trois-Rivières (Canada)",
-        logoUrl = "assets/sm_debauche.webp",
-        webUrl = "https://www.lecarlito.com/",
-        photos = listOf(
-            "assets/photo/md_2016_01.webp",
-            "assets/photo/md_2016_02.webp",
-            "assets/photo/md_2016_03.webp",
-            "assets/photo/md_2016_04.webp",
-            "assets/photo/md_2016_05.webp",
-            "assets/photo/md_2016_06.webp"
-        )
-    ),
-    PagePhotoVenue(
-        title = "La Grange Taverne Festive",
-        subtitle = "VJset plus live singer",
-        year = "2015",
-        events = "Fridays, Saturdays",
-        location = "Trois-Rivières (Canada)",
-        logoUrl = "assets/sm_grange.webp",
-        webUrl = "https://www.facebook.com/BarInfidele",
-        photos = listOf(
-            "assets/photo/gr_2015_01.webp",
-            "assets/photo/gr_2015_02.webp",
-            "assets/photo/gr_2015_03.webp",
-            "assets/photo/gr_2015_04.webp",
-            "assets/photo/gr_2015_05.webp",
-            "assets/photo/gr_2015_06.webp"
-        )
-    )
 )
 
 @Composable
@@ -146,7 +109,7 @@ fun PagePhotos(
         contentPadding = PaddingValues(bottom = 24.dp)
     ) {
         item {
-            PageHeading(
+            Title(
                 title = labelText(LabelKey.ROUTE_PHOTOS),
                 subtitle = labelText(LabelKey.HEADING_PHOTOS_SUBTITLE)
             )
@@ -154,7 +117,7 @@ fun PagePhotos(
 
         if (venues.isEmpty()) {
             item {
-                PageEmptyState(message = labelText(LabelKey.EMPTY_PHOTOS))
+                EmptyState(message = labelText(LabelKey.EMPTY_PHOTOS))
             }
         } else {
             items(venues) { venue ->

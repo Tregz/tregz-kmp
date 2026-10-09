@@ -15,13 +15,8 @@ data class User(
 
     val scoreboard: MutableList<Board> = mutableListOf()
 
-    fun board(id: String?) : Board {
-        return scoreboard.firstOrNull { it.id == id } ?: run {
-            Board(id ?: "Undefined").apply {
-                scoreboard.add(this)
-            }
-        }
-    }
+    fun board(id: String?): Board =
+        scoreboard.firstOrNull { it.id == id } ?: Board(id ?: "Undefined").also { scoreboard.add(it) }
 
     val username: String?
         get() = name?.substringBefore(" ")?.takeIf { it.isNotEmpty() }

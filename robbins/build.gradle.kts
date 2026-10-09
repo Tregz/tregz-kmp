@@ -17,14 +17,6 @@ kotlin {
         }
         minSdk = 26
 
-        withHostTestBuilder {
-        }
-
-        withDeviceTestBuilder {
-            sourceSetTreeName = "test"
-        }.configure {
-            instrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-        }
     }
 
     val xcfName = "RobbinsKit"
@@ -62,42 +54,15 @@ kotlin {
                 implementation(libs.compose.ui)
                 implementation(libs.compose.uiToolingPreview)
 
+                // Design
+                implementation(projects.design)
+
                 // Firebase
                 implementation(libs.firebase.analytics)
             }
         }
 
-        commonTest {
-            dependencies {
-                implementation(libs.kotlin.test)
-            }
-        }
 
-        androidMain {
-            resources.srcDirs("src/commonMain/composeResources")
-            dependencies {
-                implementation(libs.compose.uiTooling)
-                implementation(libs.google.firebase.analytics)
-            }
-        }
-
-        getByName("androidDeviceTest") {
-            dependencies {
-                implementation(libs.androidx.core)
-                implementation(libs.androidx.junit)
-                implementation(libs.androidx.test.runner)
-            }
-        }
-
-        iosMain {
-            dependencies {
-                // Add iOS-specific dependencies here. This a source set created by Kotlin Gradle
-                // Plugin (KGP) that each specific iOS target (e.g., iosX64) depends on as
-                // part of KMP’s default source set hierarchy. Note that this source set depends
-                // on common by default and will correctly pull the iOS artifacts of any
-                // KMP dependencies declared in commonMain.
-            }
-        }
     }
 }
 

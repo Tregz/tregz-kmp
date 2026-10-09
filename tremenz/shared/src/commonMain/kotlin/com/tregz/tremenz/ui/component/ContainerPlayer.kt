@@ -41,7 +41,6 @@ fun ContainerPlayer(
     onVideoPlayToggle: (Boolean) -> Unit,
     isPreparingSong: Boolean = false,
     isSongPlaying: Boolean = false,
-    onSongPlayToggle: (Boolean) -> Unit = {},
     onSongStateChange: (Int) -> Unit = {},
     onSongError: (Int) -> Unit = {},
     onSongEnding: () -> Unit = {},
@@ -164,7 +163,7 @@ fun ContainerPlayer(
                 modifier = Modifier.fillMaxSize()
             )
         } else {
-            CarouselPlayer(modifier = Modifier.fillMaxSize())
+            CarouselHero(modifier = Modifier.fillMaxSize())
         }
     }
 }

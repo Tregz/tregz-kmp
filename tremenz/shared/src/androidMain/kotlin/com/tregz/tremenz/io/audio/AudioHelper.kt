@@ -8,7 +8,6 @@ import android.os.Build
 import android.os.Handler
 import android.os.Looper
 import android.util.Log
-import com.tregz.tremenz.io.build.BuildUtil
 
 object AudioHelper {
     private val tag = AudioHelper::class.simpleName
@@ -16,7 +15,7 @@ object AudioHelper {
     private val listener = ChangeListener()
     var request: AudioFocusRequest? = null
 
-    val isPaused: Boolean get() = if (BuildUtil.getSdkVersion() >= Build.VERSION_CODES.S) {
+    val isPaused: Boolean get() = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
         request?.focusGain?.let {
         it == AudioManager.AUDIOFOCUS_GAIN ||
                 it == AudioManager.AUDIOFOCUS_GAIN_TRANSIENT
@@ -27,7 +26,7 @@ object AudioHelper {
 
     private fun pause(manager: AudioManager) {
         val focusGain = AudioManager.AUDIOFOCUS_GAIN_TRANSIENT
-        if (BuildUtil.getSdkVersion() >= Build.VERSION_CODES.O) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             request = AudioFocusRequest.Builder(focusGain).run {
                 setAudioAttributes(AudioAttributes.Builder().run {
                     setUsage(AudioAttributes.USAGE_MEDIA)
@@ -50,7 +49,7 @@ object AudioHelper {
     }
 
     private fun play(manager: AudioManager) {
-        if (BuildUtil.getSdkVersion() >= Build.VERSION_CODES.O) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             request?.let { manager.abandonAudioFocusRequest(it) }
         } else {
             @Suppress("DEPRECATION")
@@ -67,7 +66,6 @@ object AudioHelper {
     }
 
     fun stop(context: Context?) {
-//        if (!isPaused)
         getAudioManager(context)?.let {
             pause(it)
         }

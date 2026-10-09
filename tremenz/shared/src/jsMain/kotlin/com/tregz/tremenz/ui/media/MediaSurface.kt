@@ -16,6 +16,7 @@ import androidx.compose.ui.layout.boundsInWindow
 import androidx.compose.ui.layout.onGloballyPositioned
 import com.tregz.tremenz.io.player.PlayerMedia
 import kotlinx.browser.document
+import kotlinx.browser.window
 
 @Composable
 actual fun MediaSurface(player: PlayerMedia, modifier: Modifier) {
@@ -34,7 +35,7 @@ actual fun MediaSurface(player: PlayerMedia, modifier: Modifier) {
 
     LaunchedEffect(bounds, overlayTop) {
         val b = bounds ?: return@LaunchedEffect
-        val dpr = kotlinx.browser.window.devicePixelRatio.takeIf { it > 0 } ?: 1.0
+        val dpr = window.devicePixelRatio.takeIf { it > 0 } ?: 1.0
         val element = player.element
         val topPx = (b.top / dpr).toInt()
         val heightPx = (b.height / dpr).toInt()

@@ -1,7 +1,6 @@
 package com.tregz.quiz.shared
 
 import com.tregz.quiz.compose.di.language
-import com.tregz.quiz.compose.ai.Strings
 import io.mockk.every
 import io.mockk.mockkObject
 import io.mockk.unmockkObject

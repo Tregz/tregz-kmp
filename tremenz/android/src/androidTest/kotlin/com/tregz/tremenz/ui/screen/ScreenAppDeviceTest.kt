@@ -1,11 +1,8 @@
 package com.tregz.tremenz.ui.screen
 
 import androidx.compose.ui.test.assertIsDisplayed
-import androidx.compose.ui.test.assertIsOff
-import androidx.compose.ui.test.assertIsOn
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
-import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -34,17 +31,14 @@ class ScreenAppDeviceTest {
     }
 
     @Test
-    fun testBottomNavigationBarRendersBothTabs() {
-        composeTestRule.onNodeWithText("Playlists").assertIsDisplayed()
-        composeTestRule.onNodeWithText("Tracks").assertIsDisplayed()
+    fun testNavigationIsHiddenWithASingleRoute() {
+        // Android offers Mixes only, so there is nothing to switch between.
+        composeTestRule.onNodeWithText("Edits").assertDoesNotExist()
+        composeTestRule.onNodeWithText("Chans").assertDoesNotExist()
     }
 
     @Test
-    fun testPlaylistsTabElements() {
-        // Ensure Playlists tab is selected
-        composeTestRule.onNodeWithText("Playlists").performClick()
-        composeTestRule.waitForIdle()
-
+    fun testMixesScreenElements() {
         // Verify Audio Only toggle and section headers exist
         composeTestRule.onNodeWithText("Audio only").assertIsDisplayed()
         composeTestRule.onNodeWithText("Apero").assertIsDisplayed()
@@ -53,27 +47,7 @@ class ScreenAppDeviceTest {
     }
 
     @Test
-    fun testTabSwitchingBetweenPlaylistsAndTracks() {
-        // Switch to Tracks tab
-        composeTestRule.onNodeWithText("Tracks").performClick()
-        composeTestRule.waitForIdle()
-
-        // Audio-only toggle belongs only to Playlists tab, should not exist on Tracks tab
-        composeTestRule.onNodeWithText("Audio only").assertDoesNotExist()
-
-        // Switch back to Playlists tab
-        composeTestRule.onNodeWithText("Playlists").performClick()
-        composeTestRule.waitForIdle()
-
-        // Audio-only toggle is back
-        composeTestRule.onNodeWithText("Audio only").assertIsDisplayed()
-    }
-
-    @Test
     fun testCollapsibleCategorySection() {
-        composeTestRule.onNodeWithText("Playlists").performClick()
-        composeTestRule.waitForIdle()
-
         // Initially Apero section header is displayed
         composeTestRule.onNodeWithText("Apero").assertIsDisplayed()
 

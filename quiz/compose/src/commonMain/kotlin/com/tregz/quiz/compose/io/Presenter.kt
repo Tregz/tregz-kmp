@@ -12,9 +12,6 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
-import kotlin.collections.set
-import kotlin.text.append
-import kotlin.text.insert
 
 class Presenter(
     initializer: Initializer,
@@ -95,10 +92,6 @@ class Presenter(
         _user.value.board(_trivia.value.id).level = level
         _trivia.value.mix()
         _question.value = _trivia.value.first(default)
-//        console.log(file, ::first.name, "Trivia: ${_trivia.value.id}")
-//        console.log(file, ::first.name, "Experts: ${_trivia.value.difficults}")
-//        console.log(file, ::first.name, "level: $level. Level: ${_user.value.board(_trivia.value.id).level}")
-//        console.log(file, ::first.name, "Question difficulty: ${_question.value.value.difficulty}")
         // TODO update cloud level
     }
 
@@ -124,7 +117,7 @@ class Presenter(
     }
 
     fun next() {
-        val answered = _user.value.board(_trivia.value.id).scores.map { it.key }
+        val answered = _user.value.board(_trivia.value.id).scores.keys
         var question: IndexedValue<Ask>? = null
         while (question == null && _trivia.value.questions.size > i) {
             if (answered.contains(_trivia.value.shuffled[i].index.toString())) {
@@ -142,7 +135,7 @@ class Presenter(
         backend.exam?.retrieve(_subject.value, { data ->
             console.log(file, ::quiz.name, "Should append new data")
             intelligence.creator?.append(data)?.let { ask ->
-                data.questions = data.questions.toMutableList().apply { add(ask) }.toList()
+                data.questions = data.questions + ask
                 data.id?.let { backend.exam?.insert(it, ask) }
                 console.log(file, ::quiz.name, "New answer generated")
             }

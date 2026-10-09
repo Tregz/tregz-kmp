@@ -1,8 +1,5 @@
 package com.tregz.quiz.compose.ai
 
-import com.tregz.quiz.compose.ai.Creator
-import com.tregz.quiz.compose.ai.Translator
-
 interface Intelligence {
     val creator: Creator?
     val translator: Translator?

@@ -99,12 +99,8 @@ class LocalDspSeparatorTest {
         return wav
     }
 
-    private fun readAsciiString(bytes: ByteArray, offset: Int, length: Int): String {
-        val chars = CharArray(length) { i ->
-            bytes[offset + i].toInt().toChar()
-        }
-        return chars.concatToString()
-    }
+    private fun readAsciiString(bytes: ByteArray, offset: Int, length: Int): String =
+        bytes.decodeToString(offset, offset + length)
 
     private fun writeAsciiString(bytes: ByteArray, offset: Int, value: String) {
         for (i in value.indices) {

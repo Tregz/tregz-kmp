@@ -30,6 +30,7 @@ kotlin {
 
     sourceSets {
         commonMain.dependencies {
+            implementation(projects.design)
             implementation(projects.polyglot)
             implementation(libs.compose.runtime)
             implementation(libs.compose.foundation)

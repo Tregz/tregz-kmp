@@ -7,6 +7,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.ui.semantics.Role
 import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Text
@@ -15,9 +17,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.io.model.ModelRepository
 import com.tregz.tremenz.ui.component.CardMedia
@@ -44,6 +44,11 @@ fun ScreenTracks(
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
+                    .toggleable(
+                        value = isContinuousMix,
+                        role = Role.Switch,
+                        onValueChange = onContinuousMixToggle
+                    )
                     .padding(horizontal = 16.dp, vertical = 8.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.SpaceBetween
@@ -55,7 +60,7 @@ fun ScreenTracks(
                 )
                 Switch(
                     checked = isContinuousMix,
-                    onCheckedChange = onContinuousMixToggle,
+                    onCheckedChange = null,
                     colors = SwitchDefaults.colors(
                         checkedThumbColor = scheme.onPrimary,
                         checkedTrackColor = scheme.primary

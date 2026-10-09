@@ -17,6 +17,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import com.tregz.tremenz.ui.component.Title
+import com.tregz.tremenz.ui.component.EmptyState
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
 
@@ -90,7 +92,7 @@ fun PageNews(
         contentPadding = PaddingValues(bottom = 24.dp)
     ) {
         item {
-            PageHeading(
+            Title(
                 title = labelText(LabelKey.ROUTE_NEWS),
                 subtitle = labelText(LabelKey.HEADING_NEWS_SUBTITLE)
             )
@@ -98,7 +100,7 @@ fun PageNews(
 
         if (entries.isEmpty()) {
             item {
-                PageEmptyState(message = labelText(LabelKey.EMPTY_NEWS))
+                EmptyState(message = labelText(LabelKey.EMPTY_NEWS))
             }
         } else {
             items(entries) { entry ->

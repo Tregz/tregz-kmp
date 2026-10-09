@@ -15,6 +15,7 @@ This repository contains the Kotlin Multiplatform (KMP) codebase for Tregz targe
 | `tremenz/shared/` | `com.tregz.tremenz` | Tremenz KMP shared logic & Compose UI (Android & Web targets) |
 | `robbins/` | `jerome-robbins` | Web / Compose / Firebase hosting web module |
 | `miksing/` | `com.tregz.miksing` | Audio playback, DSP separation, and mixing library module |
+| `design/` | `com.tregz.design` | Shared design module: window size classes, reduced-motion signal, Material 3 Expressive springs |
 | `polyglot/` | `com.tregz.polyglot` | Multi-language translation & localization library module |
 | `learning/` | `com.tregz.learning` | AI / ML and educational kata Android and web module |
 | `ios/` | — | Xcode host project (`ios/Tregz.xcodeproj` targeting `App`) |

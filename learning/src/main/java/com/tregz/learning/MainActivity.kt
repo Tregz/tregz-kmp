@@ -22,8 +22,8 @@ import androidx.navigation3.ui.NavDisplay
 import androidx.compose.material3.adaptive.ExperimentalMaterial3AdaptiveApi
 import androidx.compose.material3.adaptive.navigation3.rememberListDetailSceneStrategy
 import androidx.compose.material3.adaptive.navigation3.ListDetailSceneStrategy
-import androidx.compose.material3.adaptive.layout.ThreePaneScaffoldScope
 import com.tregz.learning.data.ChallengeRepository
+import com.tregz.learning.ui.BanditChallengeScreen
 import com.tregz.learning.ui.ChallengeDetailScreen
 import com.tregz.learning.ui.ChallengeListScreen
 import com.tregz.learning.ui.theme.LearningTheme
@@ -67,7 +67,7 @@ class MainActivity : ComponentActivity() {
                                 val challenge = ChallengeRepository.getChallenge(key.challengeId)
                                 if (challenge != null) {
                                     if (challenge.id == "4") {
-                                        com.tregz.learning.ui.BanditChallengeScreen(challenge = challenge)
+                                        BanditChallengeScreen(challenge = challenge)
                                     } else {
                                         ChallengeDetailScreen(challenge = challenge)
                                     }
@@ -107,7 +107,7 @@ fun ChallengeDetailPlaceholder() {
 @Preview(name = "Tablet", device = Devices.TABLET, showBackground = true)
 @OptIn(ExperimentalMaterial3AdaptiveApi::class)
 @Composable
-fun AppPreview() {
+private fun AppPreview() {
     LearningTheme {
         val backStack = rememberNavBackStack(Dest.ChallengeList)
         val listDetailStrategy = rememberListDetailSceneStrategy<NavKey>()

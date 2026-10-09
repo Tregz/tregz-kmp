@@ -32,7 +32,7 @@ class ModelRepositoryTest {
             }
         """.trimIndent()
 
-        val songs = ModelRepository.parseSongs(sampleJson)
+        val songs = parseSongsJson(sampleJson)
 
         assertEquals(2, songs.size)
         // Check sorting: "Armin van Buuren" before "ZHU"
@@ -64,7 +64,7 @@ class ModelRepositoryTest {
             }
         """.trimIndent()
 
-        val songsWithMixedBy = ModelRepository.parseSongs(jsonWithMixedBy)
+        val songsWithMixedBy = parseSongsJson(jsonWithMixedBy)
         assertEquals(1, songsWithMixedBy.size)
         assertEquals("Mix: Master Mixer", songsWithMixedBy[0].genre)
 
@@ -79,7 +79,7 @@ class ModelRepositoryTest {
             }
         """.trimIndent()
 
-        val songsWithoutMix = ModelRepository.parseSongs(jsonWithoutMixOrGenre)
+        val songsWithoutMix = parseSongsJson(jsonWithoutMixOrGenre)
         assertEquals(1, songsWithoutMix.size)
         assertEquals("YouTube", songsWithoutMix[0].genre)
         assertEquals(0L, songsWithoutMix[0].year)
@@ -88,11 +88,11 @@ class ModelRepositoryTest {
     @Test
     fun testParseSongsEmptyAndMalformedJson() {
         val emptyJson = "{}"
-        val emptyResult = ModelRepository.parseSongs(emptyJson)
+        val emptyResult = parseSongsJson(emptyJson)
         assertTrue(emptyResult.isEmpty())
 
         val emptySongObject = """{"song": {}}"""
-        val emptySongResult = ModelRepository.parseSongs(emptySongObject)
+        val emptySongResult = parseSongsJson(emptySongObject)
         assertTrue(emptySongResult.isEmpty())
     }
 
@@ -106,7 +106,7 @@ class ModelRepositoryTest {
         assertNotNull("miksing-export.json file should exist in project", assetFile)
 
         val jsonString = assetFile!!.readText()
-        val songs = ModelRepository.parseSongs(jsonString)
+        val songs = parseSongsJson(jsonString)
 
         assertEquals("miksing-export.json should contain 31 songs", 31, songs.size)
 
@@ -164,7 +164,7 @@ class ModelRepositoryTest {
             }
         """.trimIndent()
 
-        val pairs = ModelRepository.parseMixes(sampleJson)
+        val pairs = parseMixesJson(sampleJson)
         assertEquals(1, pairs.size)
         val (audio, video) = pairs[0]
 

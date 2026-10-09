@@ -84,16 +84,9 @@ fun Profile(
     }, {
         Button(
             onClick = toAuth,
-//                                    if (username.isEmpty())
-//                                        isUsernameError = true
-//                                    else if (email.isEmpty())
-//                                        isEmailError = true
-//                                    else {
-//
-//                                    }
             content = {
                 Text(
-                    if (user().username?.isEmpty() == false)
+                    if (!user().username.isNullOrEmpty())
                         strings().btLogoutText
                     else strings().btLoginText
                 )

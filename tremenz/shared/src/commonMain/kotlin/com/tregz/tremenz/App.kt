@@ -14,7 +14,6 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.AlertDialog
@@ -36,6 +35,13 @@ import androidx.compose.material3.CenterAlignedTopAppBar
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.minimumInteractiveComponentSize
+import androidx.compose.foundation.layout.Row
+import androidx.compose.material3.NavigationRail
+import androidx.compose.material3.NavigationRailItem
+import androidx.compose.material3.NavigationRailItemDefaults
+import com.tregz.design.motion.MotionSpring
+import com.tregz.design.motion.isReducedMotion
+import com.tregz.design.window.WindowProvider
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
@@ -52,7 +58,6 @@ import androidx.compose.ui.platform.LocalClipboardManager
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.launch
 import com.tregz.tremenz.io.audio.rememberAudioRouter
 import com.tregz.tremenz.io.model.ModelData
@@ -68,24 +73,27 @@ import com.tregz.tremenz.ui.media.MediaCast
 import com.tregz.tremenz.ui.route.RouteKey
 import com.tregz.tremenz.ui.route.routeSet
 import com.tregz.tremenz.ui.screen.ScreenChannels
-import com.tregz.tremenz.ui.screen.ScreenInfo
+import com.tregz.tremenz.ui.screen.ScreenSite
 import com.tregz.tremenz.ui.screen.ScreenLibrary
 import com.tregz.tremenz.ui.screen.ScreenTracks
-import com.tregz.tremenz.ui.screen.isImmersiveLandscape
-import com.tregz.tremenz.ui.screen.isLandscape
-import com.tregz.tremenz.ui.screen.isTabConstrained
-import com.tregz.tremenz.ui.screen.nextTabExpanded
-import com.tregz.tremenz.ui.screen.playerHeight
-import com.tregz.tremenz.ui.screen.tabContentHeight
-import com.tregz.tremenz.ui.screen.tabTopPadding
+import com.tregz.tremenz.ui.display.isImmersiveLandscape
+import com.tregz.tremenz.ui.display.isLandscape
+import com.tregz.tremenz.ui.area.isTabConstrained
+import com.tregz.tremenz.ui.area.nextTabExpanded
+import com.tregz.tremenz.ui.area.playerHeight
+import com.tregz.tremenz.ui.area.tabContentHeight
+import com.tregz.tremenz.ui.area.tabTopPadding
+
+/** Share of a two-pane window the player takes, the browsing pane getting the rest. */
+private const val PLAYER_PANE_WEIGHT = 1.3f
 
 /**
  * The app shell, shared by every target: the scaffold, the navigation bar, the persistent player
  * and the app wide dialogs.
  *
  * Which destinations appear is the one thing that differs per platform, and that lives behind
- * [routeSet] rather than in here — Android gets Playlists and Tracks, Web adds News, Photos and
- * Contact. The host supplies playback state and [onOpenLink]; nothing platform specific leaks in.
+ * [routeSet] rather than in here — Web offers Mixes, Edits and Channels, Android Mixes only. The
+ * host supplies playback state and [onOpenLink]; nothing platform specific leaks in.
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -150,8 +158,8 @@ fun App(
         }
     }
 
+    val outputs = remember { router.outputs() }
     if (showOutputDialog) {
-        val outputs = remember { router.outputs() }
         AlertDialog(
             onDismissRequest = { showOutputDialog = false },
             title = { Text(labelText(LabelKey.OUTPUT_TITLE)) },
@@ -182,7 +190,7 @@ fun App(
     }
 
     if (showShareDialog) {
-        val shareUrl = "https://www.tremenz.com/"
+        val shareUrl = "https://tremenz.com/"
         val linkCopiedMsg = labelText(LabelKey.SHARE_COPIED)
         AlertDialog(
             onDismissRequest = { showShareDialog = false },
@@ -254,7 +262,6 @@ fun App(
                 onVideoPlayToggle = onVideoPlayToggle,
                 isPreparingSong = isPreparingSong,
                 isSongPlaying = isSongPlaying,
-                onSongPlayToggle = onSongPlayToggle,
                 onSongStateChange = onSongStateChange,
                 onSongError = onSongError,
                 onSongEnding = onSongEnding,
@@ -266,77 +273,28 @@ fun App(
         return
     }
 
-    Scaffold(
-        topBar = {
-            CenterAlignedTopAppBar(
-                navigationIcon = {
-                    IconButton(
-                        onClick = { showShareDialog = true }
-                    ) {
-                        Icon(
-                            painter = iconPainter(IconKey.TREMENZ),
-                            contentDescription = labelText(LabelKey.ACTION_SHARE),
-                            tint = scheme.onSurface,
-                            modifier = Modifier.size(28.dp)
-                        )
-                    }
-                },
-                title = {
-                    Icon(
-                        painter = iconPainter(IconKey.WORDMARK),
-                        contentDescription = "Tremenz",
-                        tint = scheme.primary,
-                        modifier = Modifier
-                            .height(64.dp)
-                            .padding(vertical = 4.dp)
-                            .aspectRatio(712.8f / 126.44f, matchHeightConstraintsFirst = true)
-                    )
-                },
-                colors = TopAppBarDefaults.topAppBarColors(
-                    containerColor = scheme.surface,
-                    navigationIconContentColor = scheme.onSurface,
-                    actionIconContentColor = scheme.onSurface
-                ),
-                actions = {
-                    MediaCast(
-                        isInfoOpen = isInfoOpen,
-                        onInfoToggle = { isInfoOpen = !isInfoOpen },
-                        modifier = Modifier
-                            .padding(horizontal = 8.dp)
-                            .size(24.dp)
-                    )
+    val onDestinationClick: (RouteKey) -> Unit = { destination ->
+        isTabExpanded = nextTabExpanded(
+            canExpand = canExpandTabs,
+            isExpanded = isTabExpanded,
+            isSameTab = route == destination
+        )
+        route = destination
+    }
 
-                    // Audio Output Selection Menu
-                    if (currentMedia is ModelData.Audio) {
-                        IconButton(onClick = { showOutputDialog = true }) {
-                            Icon(
-                                painter = iconPainter(IconKey.OUTPUT),
-                                contentDescription = "Output",
-                                tint = scheme.onSurface
-                            )
-                        }
-                    }
-                }
-            )
-        },
-        bottomBar = {
-            if (!isInfoOpen && routes.size > 1) {
-                NavigationBar(
+    WindowProvider { windowClass ->
+        Row(modifier = Modifier.fillMaxSize()) {
+            if (!isInfoOpen && routes.size > 1 && windowClass.hasRail) {
+                NavigationRail(
                     containerColor = scheme.surface,
                     contentColor = scheme.primary
                 ) {
+                    Spacer(modifier = Modifier.weight(1f))
                     routes.forEach { destination ->
                         val title = labelText(destination.label)
-                        NavigationBarItem(
-                            selected = route == destination && (!canExpandTabs || isTabExpanded),
-                            onClick = {
-                                isTabExpanded = nextTabExpanded(
-                                    canExpand = canExpandTabs,
-                                    isExpanded = isTabExpanded,
-                                    isSameTab = route == destination
-                                )
-                                route = destination
-                            },
+                        NavigationRailItem(
+                            selected = route == destination,
+                            onClick = { onDestinationClick(destination) },
                             icon = {
                                 Icon(
                                     painter = iconPainter(destination.icon),
@@ -349,7 +307,7 @@ fun App(
                                     fontWeight = FontWeight.Bold
                                 )
                             },
-                            colors = NavigationBarItemDefaults.colors(
+                            colors = NavigationRailItemDefaults.colors(
                                 selectedIconColor = scheme.primary,
                                 selectedTextColor = scheme.primary,
                                 indicatorColor = scheme.primary.copy(alpha = 0.2f),
@@ -358,89 +316,170 @@ fun App(
                             )
                         )
                     }
+                    Spacer(modifier = Modifier.weight(1f))
                 }
             }
-        },
-        snackbarHost = {
-            SnackbarHost(hostState = snackbarHostState) { data ->
-                Snackbar(
-                    snackbarData = data,
-                    containerColor = scheme.surfaceVariant,
-                    contentColor = scheme.onSurface,
-                    actionColor = scheme.primary
-                )
-            }
-        }
-    ) { innerPadding ->
-        BoxWithConstraints(
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(innerPadding)
-                .background(scheme.background)
-        ) {
-            val hasPlayer = !isInfoOpen && (route.hasPlayer || currentMedia != null)
-            val availableTabHeight = tabContentHeight(maxWidth, maxHeight, hasPlayer)
-            val isConstrained = isTabConstrained(availableTabHeight, hasPlayer)
+            Scaffold(
+                modifier = Modifier.weight(1f),
+                topBar = {
+                    CenterAlignedTopAppBar(
+                        navigationIcon = {
+                            IconButton(
+                                onClick = { showShareDialog = true }
+                            ) {
+                                Icon(
+                                    painter = iconPainter(IconKey.TREMENZ),
+                                    contentDescription = labelText(LabelKey.ACTION_SHARE),
+                                    tint = scheme.onSurface,
+                                    modifier = Modifier.size(28.dp)
+                                )
+                            }
+                        },
+                        title = {
+                            Icon(
+                                painter = iconPainter(IconKey.WORDMARK),
+                                contentDescription = "Tremenz",
+                                tint = scheme.primary,
+                                modifier = Modifier
+                                    .height(64.dp)
+                                    .padding(vertical = 4.dp)
+                                    .aspectRatio(712.8f / 126.44f, matchHeightConstraintsFirst = true)
+                            )
+                        },
+                        colors = TopAppBarDefaults.topAppBarColors(
+                            containerColor = scheme.surface,
+                            navigationIconContentColor = scheme.onSurface,
+                            actionIconContentColor = scheme.onSurface
+                        ),
+                        actions = {
+                            MediaCast(
+                                isInfoOpen = isInfoOpen,
+                                onInfoToggle = { isInfoOpen = !isInfoOpen },
+                                modifier = Modifier
+                                    .padding(horizontal = 8.dp)
+                                    .size(24.dp)
+                            )
 
-            SideEffect {
-                if (canExpandTabs != isConstrained) {
-                    canExpandTabs = isConstrained
-                    if (!isConstrained) {
-                        isTabExpanded = false
+                            // Audio Output Selection Menu
+                            if (currentMedia is ModelData.Audio && outputs.isNotEmpty()) {
+                                IconButton(onClick = { showOutputDialog = true }) {
+                                    Icon(
+                                        painter = iconPainter(IconKey.OUTPUT),
+                                        contentDescription = "Output",
+                                        tint = scheme.onSurface
+                                    )
+                                }
+                            }
+                        }
+                    )
+                },
+                bottomBar = {
+                    if (!isInfoOpen && routes.size > 1 && !windowClass.hasRail) {
+                        NavigationBar(
+                            containerColor = scheme.surface,
+                            contentColor = scheme.primary
+                        ) {
+                            routes.forEach { destination ->
+                                val title = labelText(destination.label)
+                                NavigationBarItem(
+                                    selected = route == destination,
+                                    onClick = { onDestinationClick(destination) },
+                                    icon = {
+                                        Icon(
+                                            painter = iconPainter(destination.icon),
+                                            contentDescription = title
+                                        )
+                                    },
+                                    label = {
+                                        Text(
+                                            text = title,
+                                            fontWeight = FontWeight.Bold
+                                        )
+                                    },
+                                    colors = NavigationBarItemDefaults.colors(
+                                        selectedIconColor = scheme.primary,
+                                        selectedTextColor = scheme.primary,
+                                        indicatorColor = scheme.primary.copy(alpha = 0.2f),
+                                        unselectedIconColor = scheme.onSurfaceVariant,
+                                        unselectedTextColor = scheme.onSurfaceVariant
+                                    )
+                                )
+                            }
+                        }
+                    }
+                },
+                snackbarHost = {
+                    SnackbarHost(hostState = snackbarHostState) { data ->
+                        Snackbar(
+                            snackbarData = data,
+                            containerColor = scheme.surfaceVariant,
+                            contentColor = scheme.onSurface,
+                            actionColor = scheme.primary
+                        )
                     }
                 }
-            }
-
-            val actualPlayerHeight = playerHeight(maxWidth, maxHeight, hasPlayer)
-
-            val topPadding by animateDpAsState(
-                targetValue = tabTopPadding(
-                    playerHeight = actualPlayerHeight,
-                    isExpanded = hasPlayer && isTabExpanded,
-                    isConstrained = isConstrained,
-                    collapsedPadding = maxHeight
-                ),
-                label = "TabTopPadding"
-            )
-
-            val playAndCollapse: (ModelData.Media) -> Unit = { media ->
-                isTabExpanded = false
-                onPlayMedia(media)
-            }
-
-            var lastMedia by remember { mutableStateOf(currentMedia) }
-            LaunchedEffect(currentMedia) {
-                if (currentMedia != null && currentMedia != lastMedia) {
-                    lastMedia = currentMedia
-                    isTabExpanded = false
-                }
-            }
-
-            LaunchedEffect(isVideoPlaying) {
-                if (isVideoPlaying && isTabExpanded) {
-                    isTabExpanded = false
-                }
-            }
-
-            LaunchedEffect(isSongPlaying) {
-                if (isSongPlaying && isTabExpanded) {
-                    isTabExpanded = false
-                }
-            }
-
-            // 16:9 Video/Audio Player container. It stays mounted while browsing a page-only
-            // destination so that navigating away does not tear down playback.
-            if (hasPlayer) {
-                CompositionLocalProvider(
-                    LocalPlayerOverlayTop provides if (canExpandTabs) topPadding else null
+            ) { innerPadding ->
+                BoxWithConstraints(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .padding(innerPadding)
+                        .background(scheme.background)
                 ) {
-                    Box(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .height(actualPlayerHeight)
-                            .background(Color.Black),
-                        contentAlignment = Alignment.Center
-                    ) {
+                    val hasPlayer = !isInfoOpen && (route.hasPlayer || currentMedia != null)
+                    // Wide windows put the player and the browsing pane side by side, so nothing is ever
+                    // lifted over the player there.
+                    val isTwoPane = hasPlayer && windowClass.hasTwoPanes
+                    val availableTabHeight = tabContentHeight(maxWidth, maxHeight, hasPlayer)
+                    val isConstrained = !isTwoPane && isTabConstrained(availableTabHeight, hasPlayer)
+
+                    SideEffect {
+                        if (canExpandTabs != isConstrained) {
+                            canExpandTabs = isConstrained
+                            if (!isConstrained) {
+                                isTabExpanded = false
+                            }
+                        }
+                    }
+
+                    val actualPlayerHeight = playerHeight(maxWidth, hasPlayer, maxHeight)
+
+                    val topPadding by animateDpAsState(
+                        targetValue = tabTopPadding(
+                            playerHeight = actualPlayerHeight,
+                            isExpanded = hasPlayer && isTabExpanded,
+                            isConstrained = isConstrained,
+                            collapsedPadding = maxHeight
+                        ),
+                        animationSpec = MotionSpring.spatial(isReducedMotion()),
+                        label = "TabTopPadding"
+                    )
+
+                    val playAndCollapse: (ModelData.Media) -> Unit = { media ->
+                        isTabExpanded = false
+                        onPlayMedia(media)
+                    }
+
+                    var lastMedia by remember { mutableStateOf(currentMedia) }
+                    LaunchedEffect(currentMedia) {
+                        if (currentMedia != null && currentMedia != lastMedia) {
+                            lastMedia = currentMedia
+                            isTabExpanded = false
+                        }
+                    }
+
+                    LaunchedEffect(isVideoPlaying) {
+                        if (isVideoPlaying && isTabExpanded) {
+                            isTabExpanded = false
+                        }
+                    }
+
+                    LaunchedEffect(isSongPlaying) {
+                        if (isSongPlaying && isTabExpanded) {
+                            isTabExpanded = false
+                        }
+                    }
+
+                    val player: @Composable (Modifier) -> Unit = { playerModifier ->
                         ContainerPlayer(
                             mediaItem = currentMedia,
                             player = player,
@@ -454,70 +493,106 @@ fun App(
                             },
                             isPreparingSong = isPreparingSong,
                             isSongPlaying = isSongPlaying,
-                            onSongPlayToggle = { play ->
-                                if (play) {
-                                    isTabExpanded = false
-                                }
-                                onSongPlayToggle(play)
-                            },
                             onSongStateChange = onSongStateChange,
                             onSongError = onSongError,
                             onSongEnding = onSongEnding,
                             onSongAdDetected = onSongAdDetected,
                             fsNotification = fsNotification,
-                            modifier = Modifier
-                                .fillMaxHeight()
-                                .aspectRatio(16f / 9f)
+                            modifier = playerModifier
                         )
                     }
-                }
-            }
 
-            // Drawn over the player, opaque, and inset from the top by everything the player takes
-            // until a tab click asks for the whole box. The player underneath is untouched either
-            // way: same constraints, same composition, no remount.
-            Box(
-                modifier = Modifier
-                    .fillMaxSize()
-                    .padding(top = topPadding)
-                    .background(scheme.background)
-            ) {
-                if (isInfoOpen) {
-                    ScreenInfo(
-                        onOpenLink = onOpenLink,
-                        isConstrained = false,
-                        isExpanded = isTabExpanded,
-                        onExpandedChange = { isTabExpanded = it },
-                        modifier = Modifier.fillMaxSize()
-                    )
-                } else {
-                    when (route) {
-                        RouteKey.MIXES -> ScreenLibrary(
-                            currentMedia = currentMedia,
-                            isVideoPlaying = isVideoPlaying,
-                            isPreparingVideo = isPreparingVideo,
-                            onPlayMedia = playAndCollapse,
-                            onOpenLink = onOpenLink,
-                            modifier = Modifier.fillMaxSize()
-                        )
+                    val screens: @Composable () -> Unit = {
+                        if (isInfoOpen) {
+                            ScreenSite(
+                                onOpenLink = onOpenLink,
+                                isConstrained = false,
+                                isExpanded = isTabExpanded,
+                                onExpandedChange = { isTabExpanded = it },
+                                modifier = Modifier.fillMaxSize()
+                            )
+                        } else {
+                            when (route) {
+                                RouteKey.MIXES -> ScreenLibrary(
+                                    currentMedia = currentMedia,
+                                    isVideoPlaying = isVideoPlaying,
+                                    isPreparingVideo = isPreparingVideo,
+                                    onPlayMedia = playAndCollapse,
+                                    onOpenLink = onOpenLink,
+                                    modifier = Modifier.fillMaxSize()
+                                )
 
-                        RouteKey.PLAYLISTS -> ScreenTracks(
-                            currentMedia = currentMedia,
-                            isSongPlaying = isSongPlaying,
-                            isPreparingSong = isPreparingSong,
-                            isContinuousMix = isContinuousMix,
-                            onContinuousMixToggle = onContinuousMixToggle,
-                            onPlayMedia = playAndCollapse,
-                            modifier = Modifier.fillMaxSize()
-                        )
+                                RouteKey.PLAYLISTS -> ScreenTracks(
+                                    currentMedia = currentMedia,
+                                    isSongPlaying = isSongPlaying,
+                                    isPreparingSong = isPreparingSong,
+                                    isContinuousMix = isContinuousMix,
+                                    onContinuousMixToggle = onContinuousMixToggle,
+                                    onPlayMedia = playAndCollapse,
+                                    modifier = Modifier.fillMaxSize()
+                                )
 
-                        RouteKey.RADIO -> ScreenChannels(
-                            currentMedia = currentMedia,
-                            isSongPlaying = isSongPlaying,
-                            isPreparingSong = isPreparingSong,
-                            onPlayMedia = playAndCollapse,
-                            modifier = Modifier.fillMaxSize()
-                        )
+                                RouteKey.RADIO -> ScreenChannels(
+                                    currentMedia = currentMedia,
+                                    isSongPlaying = isSongPlaying,
+                                    isPreparingSong = isPreparingSong,
+                                    onPlayMedia = playAndCollapse,
+                                    modifier = Modifier.fillMaxSize()
+                                )
+                            }
+                        }
+                    }
+
+                    if (isTwoPane) {
+                        Row(modifier = Modifier.fillMaxSize()) {
+                            Box(
+                                modifier = Modifier
+                                    .weight(PLAYER_PANE_WEIGHT)
+                                    .fillMaxHeight()
+                                    .background(Color.Black),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                player(Modifier.fillMaxWidth().aspectRatio(16f / 9f))
+                            }
+                            Box(
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .fillMaxHeight()
+                                    .background(scheme.background)
+                            ) {
+                                screens()
+                            }
+                        }
+                    } else {
+                        // 16:9 Video/Audio Player container. It stays mounted while browsing a page-only
+                        // destination so that navigating away does not tear down playback.
+                        if (hasPlayer) {
+                            CompositionLocalProvider(
+                                LocalPlayerOverlayTop provides if (canExpandTabs) topPadding else null
+                            ) {
+                                Box(
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .height(actualPlayerHeight)
+                                        .background(Color.Black),
+                                    contentAlignment = Alignment.Center
+                                ) {
+                                    player(Modifier.fillMaxHeight().aspectRatio(16f / 9f))
+                                }
+                            }
+                        }
+
+                        // Drawn over the player, opaque, and inset from the top by everything the player
+                        // takes until a tab click asks for the whole box. The player underneath is
+                        // untouched either way: same constraints, same composition, no remount.
+                        Box(
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .padding(top = topPadding)
+                                .background(scheme.background)
+                        ) {
+                            screens()
+                        }
                     }
                 }
             }

@@ -68,6 +68,9 @@ kotlin {
                 implementation(libs.compose.ui)
                 implementation(libs.compose.uiToolingPreview)
 
+                // Design
+                implementation(projects.design)
+
                 // Kotlin
                 implementation(libs.kotlinx.coroutines.core)
                 implementation(libs.kotlinx.serialization.json)

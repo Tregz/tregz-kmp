@@ -115,7 +115,7 @@ fun MainScreen(viewModel: MainViewModel) {
 }
 
 @Composable
-fun HeaderSection() {
+private fun HeaderSection() {
     Column(
         horizontalAlignment = Alignment.CenterHorizontally,
         modifier = Modifier.fillMaxWidth()
@@ -166,7 +166,7 @@ fun HeaderSection() {
 }
 
 @Composable
-fun SourceSelectorCard(
+private fun SourceSelectorCard(
     uiState: UiState,
     onSelectDemo: () -> Unit,
     onPickFile: () -> Unit
@@ -297,7 +297,7 @@ fun SourceSelectorCard(
 }
 
 @Composable
-fun SeparationTriggerSection(
+private fun SeparationTriggerSection(
     uiState: UiState,
     onSeparate: () -> Unit
 ) {
@@ -352,9 +352,12 @@ fun SeparationTriggerSection(
             onClick = onSeparate,
             modifier = Modifier
                 .fillMaxWidth()
-                .height(56.dp)
+                .heightIn(min = 56.dp)
                 .clip(RoundedCornerShape(16.dp)),
-            colors = ButtonDefaults.buttonColors(containerColor = NeonIndigo),
+            colors = ButtonDefaults.buttonColors(
+                containerColor = Color(0xFF4F46E5),
+                contentColor = Color.White
+            ),
             shape = RoundedCornerShape(16.dp)
         ) {
             Row(
@@ -376,7 +379,7 @@ fun SeparationTriggerSection(
 }
 
 @Composable
-fun PlaybackDashboardSection(
+private fun PlaybackDashboardSection(
     uiState: UiState,
     onPlayStem: (PlaybackStem) -> Unit,
     onSeek: (Float) -> Unit
@@ -504,7 +507,7 @@ fun PlaybackDashboardSection(
 }
 
 @Composable
-fun StemPlayRow(
+private fun StemPlayRow(
     title: String,
     subtitle: String,
     stem: PlaybackStem,
@@ -623,7 +626,7 @@ fun StemPlayRow(
 }
 
 @Composable
-fun ErrorBanner(error: String) {
+private fun ErrorBanner(error: String) {
     Card(
         modifier = Modifier
             .fillMaxWidth()

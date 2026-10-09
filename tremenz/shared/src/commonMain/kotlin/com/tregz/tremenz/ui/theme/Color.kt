@@ -8,9 +8,6 @@ val TremenzOrangeBright = Color(0xFFFF8A50)
 val TremenzOrangeContainerDark = Color(0xFF792F00)
 val TremenzOrangeContainerLight = Color(0xFFFFDBCF)
 
-/** Deep wine maroon sampled from photo shadows and shirt. */
-val TremenzMaroonWine = Color(0xFF540A16)
-
 /** Rich crimson maroon matching the original Android seed palette and stage light beams (Tone 20). */
 val TremenzMaroonCrimson = Color(0xFF680000)
 val TremenzCrimsonContainerDark = Color(0xFF930000) // Tone 30
@@ -22,8 +19,6 @@ val TremenzCoralContainerLight = Color(0xFFFFDAD2) // Tone 90
 /** Stage light amber/gold accent sampled from the DJ photo highlights (Tone 80). */
 val TremenzStageGold = Color(0xFFDEC48C)
 val TremenzStageGoldDark = Color(0xFF3D2E04)
-
-val TremenzMaroon = TremenzMaroonCrimson
 
 /** Darkest surface, sitting behind the scrolling content. */
 val TremenzBlack = Color(0xFF0B080A)

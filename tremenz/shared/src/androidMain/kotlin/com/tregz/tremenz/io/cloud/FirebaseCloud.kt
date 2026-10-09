@@ -2,7 +2,6 @@ package com.tregz.tremenz.io.cloud
 
 import android.util.Log
 import com.google.firebase.Firebase
-import com.google.firebase.firestore.CollectionReference
 import com.google.firebase.firestore.Source
 import com.google.firebase.firestore.firestore
 import com.google.firebase.storage.storage

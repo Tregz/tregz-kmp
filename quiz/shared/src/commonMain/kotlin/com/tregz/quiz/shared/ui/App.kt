@@ -1,6 +1,6 @@
 package com.tregz.quiz.shared.ui
 
-import androidx.compose.runtime.*
+import androidx.compose.runtime.Composable
 import com.tregz.quiz.shared.di.IntelligenceShared
 import com.tregz.quiz.shared.di.logging
 import com.tregz.quiz.compose.ui.Home

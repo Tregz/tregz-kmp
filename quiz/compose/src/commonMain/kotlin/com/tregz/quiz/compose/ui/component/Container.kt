@@ -13,19 +13,14 @@ import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.paint
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.unit.dp
-import org.jetbrains.compose.resources.painterResource
-import tregz.quiz.compose.generated.resources.Res
-import tregz.quiz.compose.generated.resources.bg_launcher_gold
 
 @Composable
 fun Container(content: @Composable () -> Unit) {
     MaterialTheme(colorScheme = MaterialTheme.colorScheme.copy(
         primaryContainer = Color(0xFFECECEC),
-        onSurfaceVariant = Color(0xFF916A17),
+        onSurfaceVariant = Color(0xFF7A5710),
         onPrimaryContainer = Color(0xFF492D0B),
         primary = Color(0xFF214463)
     )) {
@@ -33,21 +28,21 @@ fun Container(content: @Composable () -> Unit) {
             color = MaterialTheme.colorScheme.primaryContainer,
             modifier = Modifier.fillMaxSize()
         ) {
-            Column(
-                modifier = Modifier
-                    .paint(
-                        painter = painterResource(resource = Res.drawable.bg_launcher_gold),
-                        contentScale = ContentScale.Crop
-                    )
-                    .safeContentPadding()
-                    .verticalScroll(rememberScrollState()),
-                horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.Center
-            ) {
-                Spacer(modifier = Modifier.height(24.dp))
-                Toolbar()
-                Spacer(modifier = Modifier.height(4.dp))
-                content()
+            Scale {
+                val progress = rememberGoldProgress()
+                Column(
+                    modifier = Modifier
+                        .goldBackdrop { progress.value }
+                        .safeContentPadding()
+                        .verticalScroll(rememberScrollState()),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.Center
+                ) {
+                    Spacer(modifier = Modifier.height(24.dp))
+                    Toolbar()
+                    Spacer(modifier = Modifier.height(4.dp))
+                    content()
+                }
             }
         }
     }

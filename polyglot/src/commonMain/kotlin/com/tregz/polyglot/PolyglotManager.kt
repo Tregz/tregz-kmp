@@ -38,7 +38,7 @@ class PolyglotManager(
         val docId = "$documentPrefix$langCode"
         println("[Polyglot] Checking cache at '$collectionPath/$docId' (version $version)...")
         val cached = cache.retrieve(collectionPath, docId, version)
-        if (cached != null && cached.isNotEmpty()) {
+        if (!cached.isNullOrEmpty()) {
             println("[Polyglot] Cache hit for '$docId' with ${cached.size} strings")
             _strings.value = defaultStrings + cached
             return
@@ -46,7 +46,7 @@ class PolyglotManager(
 
         println("[Polyglot] Cache miss for '$docId'. Requesting translation via Gemini...")
         val translated = translator.translate(defaultStrings, langCode)
-        if (translated != null && translated.isNotEmpty()) {
+        if (!translated.isNullOrEmpty()) {
             println("[Polyglot] Gemini translation succeeded for '$docId' (${translated.size} strings)")
             _strings.value = defaultStrings + translated
             scope.launch {
@@ -57,7 +57,5 @@ class PolyglotManager(
         }
     }
 
-    fun get(key: String): String {
-        return _strings.value[key] ?: defaultStrings[key] ?: key
-    }
+    fun get(key: String): String = _strings.value[key] ?: defaultStrings[key] ?: key
 }

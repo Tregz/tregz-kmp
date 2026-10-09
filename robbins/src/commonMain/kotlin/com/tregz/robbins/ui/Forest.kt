@@ -3,11 +3,21 @@ package com.tregz.robbins.ui
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.runtime.*
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.withFrameMillis
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.*
+import androidx.compose.ui.graphics.Canvas
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.Paint
+import androidx.compose.ui.graphics.PaintingStyle
+import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.IntSize
+import com.tregz.design.motion.isReducedMotion
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
@@ -27,7 +37,8 @@ private data class Node(
 @Composable
 fun Forest(modifier: Modifier = Modifier) {
     val density = LocalDensity.current
-    
+    val reducedMotion = isReducedMotion()
+
     BoxWithConstraints(modifier = modifier.fillMaxSize()) {
         val width = maxWidth.value
         val height = maxHeight.value
@@ -50,11 +61,13 @@ fun Forest(modifier: Modifier = Modifier) {
                 drawImage(bitmap, dstSize = IntSize(size.width.toInt(), size.height.toInt()))
             }
 
-            LaunchedEffect(bitmap) {
-                // Heartbeat loop: update UI 60 times per second
-                launch {
-                    while (isActive) {
-                        withFrameMillis { frameTrigger.value = it }
+            LaunchedEffect(bitmap, reducedMotion) {
+                // Heartbeat loop: update UI 60 times per second (skipped when motion is reduced)
+                if (!reducedMotion) {
+                    launch {
+                        while (isActive) {
+                            withFrameMillis { frameTrigger.value = it }
+                        }
                     }
                 }
 
@@ -86,6 +99,8 @@ fun Forest(modifier: Modifier = Modifier) {
                 
                 delay(count * 50L + 2000L)
                 foliage(foliageNodes) { c, w, b -> drawPersistent(c, w, b) }
+                // Reduced motion: show the finished forest in a single frame instead of growing it live
+                if (reducedMotion) frameTrigger.value = withFrameMillis { it }
             }
         }
     }

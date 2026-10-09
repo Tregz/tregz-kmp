@@ -24,6 +24,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import com.tregz.tremenz.ui.component.Title
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
 
@@ -62,7 +63,7 @@ fun PageContact(
             .fillMaxSize()
             .verticalScroll(rememberScrollState())
     ) {
-        PageHeading(
+        Title(
             title = labelText(LabelKey.ROUTE_CONTACT),
             subtitle = labelText(LabelKey.HEADING_CONTACT_SUBTITLE)
         )

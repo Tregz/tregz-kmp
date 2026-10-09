@@ -17,6 +17,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.tregz.polyglot.di.language
+import com.tregz.tremenz.ui.component.Title
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
 
@@ -53,7 +54,7 @@ fun PageAbout(
             .fillMaxSize()
             .verticalScroll(rememberScrollState())
     ) {
-        PageHeading(
+        Title(
             title = labelText(LabelKey.ROUTE_ABOUT),
             subtitle = labelText(LabelKey.HEADING_ABOUT_SUBTITLE)
         )

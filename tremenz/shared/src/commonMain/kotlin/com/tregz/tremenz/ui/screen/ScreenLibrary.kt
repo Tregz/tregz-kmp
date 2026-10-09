@@ -14,6 +14,8 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.ui.semantics.Role
 import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Text
@@ -26,10 +28,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
-import com.tregz.tremenz.ui.theme.OxaniumFamily
 import com.tregz.tremenz.io.cloud.CloudPath
 import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.io.model.ModelRepository
@@ -71,17 +70,17 @@ fun ScreenLibrary(
 
     val aperoPlaylists = remember(currentPlaylists) {
         currentPlaylists.filter {
-            it.genre.equals(CloudPath.APERO.lowercase(), ignoreCase = true)
+            it.genre.equals(CloudPath.APERO.name, ignoreCase = true)
         }
     }
     val bistroPlaylists = remember(currentPlaylists) {
         currentPlaylists.filter {
-            it.genre.equals(CloudPath.BISTRO.lowercase(), ignoreCase = true)
+            it.genre.equals(CloudPath.BISTRO.name, ignoreCase = true)
         }
     }
     val clubPlaylists = remember(currentPlaylists) {
         currentPlaylists.filter {
-            it.genre.equals(CloudPath.CLUB.lowercase(), ignoreCase = true)
+            it.genre.equals(CloudPath.CLUB.name, ignoreCase = true)
         }
     }
 
@@ -91,6 +90,11 @@ fun ScreenLibrary(
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
+                    .toggleable(
+                        value = isAudioOnly,
+                        role = Role.Switch,
+                        onValueChange = { isAudioOnly = it }
+                    )
                     .padding(horizontal = 16.dp, vertical = 8.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.SpaceBetween
@@ -102,7 +106,7 @@ fun ScreenLibrary(
                 )
                 Switch(
                     checked = isAudioOnly,
-                    onCheckedChange = { isAudioOnly = it },
+                    onCheckedChange = null,
                     colors = SwitchDefaults.colors(
                         checkedThumbColor = scheme.onPrimary,
                         checkedTrackColor = scheme.primary

@@ -42,14 +42,6 @@ object ModelRepository {
     /** The channel feeding [ACTIVE_SONGS], or null when the queue is the whole catalogue. */
     val ACTIVE_CHANNEL: StateFlow<String?> = activeChannel.asStateFlow()
 
-    fun parseSongs(jsonString: String): List<ModelData.Song> = parseSongsJson(jsonString)
-
-    fun parseChannels(jsonString: String): Map<String, Map<String, List<ModelData.Song>>> =
-        parseMusicVideosJson(jsonString)
-
-    fun parseMixes(jsonString: String): List<Pair<ModelData.Audio?, ModelData.Video>> =
-        parseMixesJson(jsonString)
-
     /** Replaces or populates the mixes catalogue and republishes to observers. */
     fun setMixes(pairs: List<Pair<ModelData.Audio?, ModelData.Video>>) {
         if (ITEMS.isEmpty()) {

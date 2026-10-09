@@ -171,12 +171,8 @@ class LocalDspSeparator : AudioSeparator {
         return resultBytes
     }
 
-    private fun readAsciiString(bytes: ByteArray, offset: Int, length: Int): String {
-        val chars = CharArray(length) { i ->
-            bytes[offset + i].toInt().toChar()
-        }
-        return chars.concatToString()
-    }
+    private fun readAsciiString(bytes: ByteArray, offset: Int, length: Int): String =
+        bytes.decodeToString(offset, offset + length)
 
     private fun readShortLE(bytes: ByteArray, index: Int): Short {
         val low = bytes[index].toInt() and 0xFF

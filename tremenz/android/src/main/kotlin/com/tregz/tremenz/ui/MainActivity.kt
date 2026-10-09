@@ -8,6 +8,7 @@ import android.content.Intent
 import android.content.IntentFilter
 import android.content.ServiceConnection
 import android.content.SharedPreferences
+import android.graphics.Color
 import android.media.MediaPlayer
 import android.net.Uri
 import android.os.Build
@@ -15,6 +16,7 @@ import android.os.Bundle
 import android.os.IBinder
 import android.util.Log
 import androidx.activity.OnBackPressedCallback
+import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
@@ -31,6 +33,7 @@ import com.google.android.gms.cast.framework.CastSession
 import com.google.android.gms.cast.framework.CastStateListener
 import com.google.android.gms.cast.framework.media.RemoteMediaClient
 import com.google.android.gms.common.images.WebImage
+import com.google.android.gms.cast.framework.SessionManagerListener
 import com.google.firebase.Firebase
 import com.google.firebase.appcheck.FirebaseAppCheck
 import com.google.firebase.appcheck.debug.DebugAppCheckProviderFactory
@@ -39,10 +42,7 @@ import com.google.firebase.auth.auth
 import com.tregz.tremenz.App
 import com.tregz.tremenz.android.BuildConfig
 import com.tregz.tremenz.io.audio.AudioHelper
-import com.tregz.tremenz.io.build.BuildUtil
 import com.tregz.tremenz.io.cast.CastListener
-import com.tregz.tremenz.io.cast.CastManager
-import com.tregz.tremenz.io.cast.CastView
 import com.tregz.tremenz.io.cloud.CloudSource
 import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.io.model.ModelRepository
@@ -53,7 +53,7 @@ import com.tregz.tremenz.io.player.PlayerMedia
 import com.tregz.tremenz.io.receiver.ReceiverMain
 import com.tregz.tremenz.ui.theme.TregzTheme
 
-class MainActivity : AppCompatActivity(), CastView {
+class MainActivity : AppCompatActivity() {
 
     private var avCastContext: CastContext? = null
     private var avCastStateListener: CastStateListener? = null
@@ -161,7 +161,11 @@ class MainActivity : AppCompatActivity(), CastView {
         get() = getSharedPreferences("com.tregz.tremenz_prefs", MODE_PRIVATE)
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        enableEdgeToEdge()
+        // The app is always dark, so keep light system bar icons whatever the device theme is.
+        enableEdgeToEdge(
+            statusBarStyle = SystemBarStyle.dark(Color.TRANSPARENT),
+            navigationBarStyle = SystemBarStyle.dark(Color.TRANSPARENT)
+        )
         super.onCreate(savedInstanceState)
         if (BuildConfig.DEBUG) {
             try {
@@ -196,11 +200,11 @@ class MainActivity : AppCompatActivity(), CastView {
         }
 
         // Setup notification receivers
-        if (BuildUtil.getSdkVersion() >= Build.VERSION_CODES.O) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             @SuppressLint("InlinedApi")
             registerReceiver(receiver, IntentFilter(ReceiverMain.ON_PLAY).apply {
                 addAction(ReceiverMain.ON_EXIT)
-            }, if (BuildUtil.getSdkVersion() >= Build.VERSION_CODES.TIRAMISU) RECEIVER_EXPORTED else 0)
+            }, if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) RECEIVER_EXPORTED else 0)
         } else {
             @SuppressLint("UnspecifiedRegisterReceiverFlag")
             registerReceiver(receiver, IntentFilter(ReceiverMain.ON_PLAY).apply {
@@ -289,7 +293,7 @@ class MainActivity : AppCompatActivity(), CastView {
         super.onDestroy()
     }
 
-    override fun onChromecast(data: ModelData.Media, duration: Long, time: Long, auto: Boolean): Boolean {
+    private fun onChromecast(data: ModelData.Media, duration: Long, time: Long, auto: Boolean): Boolean {
         if (avCastContext == null) return false
         if (data is ModelData.Video) {
             avRemoteMediaClient?.load(
@@ -319,7 +323,7 @@ class MainActivity : AppCompatActivity(), CastView {
     private fun onNotificationPermissionGranted() {
         val intent = Intent(this, NotifyService::class.java)
         try {
-            if (BuildUtil.getSdkVersion() >= Build.VERSION_CODES.O) {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
                 startForegroundService(intent)
             } else {
                 startService(intent)
@@ -462,7 +466,9 @@ class MainActivity : AppCompatActivity(), CastView {
     }
 
     // Session status listener for Google Cast
-    private val listener = object : CastManager() {
+    private val listener = object : SessionManagerListener<CastSession> {
+
+        override fun onSessionStarting(session: CastSession) {}
 
         override fun onSessionStarted(p0: CastSession, p1: String) {
             media?.let {
@@ -476,9 +482,15 @@ class MainActivity : AppCompatActivity(), CastView {
             }
         }
 
+        override fun onSessionStartFailed(session: CastSession, error: Int) {}
+
+        override fun onSessionResuming(session: CastSession, sessionId: String) {}
+
         override fun onSessionResumed(p0: CastSession, p1: Boolean) {}
 
-        override fun onSessionEnded(p0: CastSession, p1: Int) {}
+        override fun onSessionResumeFailed(session: CastSession, error: Int) {}
+
+        override fun onSessionSuspended(session: CastSession, reason: Int) {}
 
         override fun onSessionEnding(p0: CastSession) {
             p0.remoteMediaClient?.approximateStreamPosition?.toInt()?.let {
@@ -488,6 +500,8 @@ class MainActivity : AppCompatActivity(), CastView {
                 }
             }
         }
+
+        override fun onSessionEnded(p0: CastSession, p1: Int) {}
     }
 
     private val connection = object : ServiceConnection {

@@ -38,7 +38,7 @@ class PolyglotGeminiTranslator : PolyglotTranslator {
             val raw = response.text ?: return null
             val jsonStart = raw.indexOf('{')
             val jsonEnd = raw.lastIndexOf('}')
-            if (jsonStart == -1 || jsonEnd == -1 || jsonEnd <= jsonStart) return null
+            if (jsonStart !in 0 until jsonEnd) return null
             val cleanJson = raw.substring(jsonStart, jsonEnd + 1)
             json.decodeFromString<Map<String, String>>(cleanJson)
         } catch (ex: Throwable) {

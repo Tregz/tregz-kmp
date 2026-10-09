@@ -4,7 +4,6 @@ import android.media.AudioDeviceInfo
 import android.media.AudioManager
 import android.os.Build
 import androidx.annotation.RequiresApi
-import com.tregz.tremenz.io.build.BuildUtil
 
 val AudioDeviceInfo.typeName: String
     get() = when (type) {
@@ -21,7 +20,7 @@ val AudioDeviceInfo.typeName: String
 
 val AudioManager.outputs: List<AudioDeviceInfo>
     @RequiresApi(Build.VERSION_CODES.S)
-    get() = if (BuildUtil.getSdkVersion() >= Build.VERSION_CODES.S) {
+    get() = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
         //mode = AudioManager.MODE_IN_COMMUNICATION
         availableCommunicationDevices.sortedBy { it != communicationDevice }
     } else {
@@ -30,7 +29,7 @@ val AudioManager.outputs: List<AudioDeviceInfo>
 
 var AudioManager.output: AudioDeviceInfo?
     @RequiresApi(Build.VERSION_CODES.S)
-    get() = if (BuildUtil.getSdkVersion() >= Build.VERSION_CODES.S) {
+    get() = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
         communicationDevice
     } else {
         null
@@ -38,7 +37,7 @@ var AudioManager.output: AudioDeviceInfo?
     @RequiresApi(Build.VERSION_CODES.S)
     set(value) {
         value?.let {
-            if (BuildUtil.getSdkVersion() >= Build.VERSION_CODES.S) {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
                 // mode = AudioManager.MODE_IN_COMMUNICATION
                 setCommunicationDevice(it)
             }

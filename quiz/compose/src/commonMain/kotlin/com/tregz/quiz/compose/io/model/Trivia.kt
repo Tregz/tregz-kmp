@@ -9,9 +9,6 @@ data class Trivia(
     var questions: List<Ask>,
     @Transient var user: () -> User = { User(null, null, null) }) {
 
-    @Transient
-    val file = this::class.simpleName
-
     val difficults: Int
         get() = questions.count { it.difficulty == Difficulty.Expert }
 
@@ -30,14 +27,8 @@ data class Trivia(
     @Transient
     var translated: Boolean = false
 
-    fun first(default: Ask): IndexedValue<Ask> {
-        return if (shuffled.isEmpty()) {
-            IndexedValue(0, default)
-        } else {
-            //console.log(file, ::first.name, "Question: ${shuffled[0].index}")
-            shuffled[0]
-        }
-    }
+    fun first(default: Ask): IndexedValue<Ask> =
+        shuffled.firstOrNull() ?: IndexedValue(0, default)
 
     fun mix() {
         val level = user().board(id).level

@@ -9,11 +9,11 @@ import androidx.compose.ui.graphics.Color
 
 private val BrandDarkScheme = darkColorScheme(
     primary = TremenzCoralBright,
-    onPrimary = TremenzMaroon,
+    onPrimary = TremenzMaroonCrimson,
     primaryContainer = TremenzCrimsonContainerDark,
     onPrimaryContainer = TremenzCoralContainerLight,
     secondary = TremenzCoralBright,
-    onSecondary = TremenzMaroon,
+    onSecondary = TremenzMaroonCrimson,
     tertiary = TremenzStageGold,
     onTertiary = TremenzStageGoldDark,
     background = TremenzBlack,

@@ -7,7 +7,6 @@ import android.os.Build
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.platform.LocalContext
-import com.tregz.tremenz.io.build.BuildUtil
 
 @Composable
 actual fun rememberAudioRouter(): AudioRouter {
@@ -26,13 +25,13 @@ private class AudioRouterDevice(private val context: Context) : AudioRouter {
     private var devices: List<AudioDeviceInfo> = emptyList()
 
     override fun outputs(): List<AudioOutput> {
-        if (BuildUtil.getSdkVersion() < Build.VERSION_CODES.S) return emptyList()
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) return emptyList()
         devices = AudioHelper.getAudioManager(context)?.outputs.orEmpty()
         return devices.map { AudioOutput(it.id, it.productName.toString(), it.typeName) }
     }
 
     override fun select(output: AudioOutput) {
-        if (BuildUtil.getSdkVersion() < Build.VERSION_CODES.S) return
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) return
         val device = devices.firstOrNull { it.id == output.id } ?: return
         AudioHelper.getAudioManager(context)?.output = device
     }

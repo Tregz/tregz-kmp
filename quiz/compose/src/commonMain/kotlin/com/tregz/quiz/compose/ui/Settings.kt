@@ -40,18 +40,18 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.tregz.quiz.compose.ai.Strings
 import com.tregz.quiz.compose.ai.Translator
+import com.tregz.quiz.compose.di.console
+import com.tregz.quiz.compose.di.language
+import com.tregz.quiz.compose.io.Initializer
+import com.tregz.quiz.compose.io.Response
+import com.tregz.quiz.compose.io.model.Trivia
+import com.tregz.quiz.compose.io.model.User
 import com.tregz.quiz.compose.ui.component.Container
 import com.tregz.quiz.compose.ui.component.Icon
 import com.tregz.quiz.compose.ui.component.Layout
 import com.tregz.quiz.compose.ui.popup.PopupClipboard
-import com.tregz.quiz.compose.io.Response
-import com.tregz.quiz.compose.ai.Strings
-import com.tregz.quiz.compose.di.console
-import com.tregz.quiz.compose.io.model.Trivia
-import com.tregz.quiz.compose.io.model.User
-import com.tregz.quiz.compose.di.language
-import com.tregz.quiz.compose.io.Initializer
 import kotlinx.coroutines.launch
 import tregz.quiz.compose.generated.resources.Res
 import tregz.quiz.compose.generated.resources.ic_done
@@ -102,14 +102,7 @@ fun Settings(
             Column {
                 if (isSelectable) {
                     Box {
-                        Text(
-                            subject,
-                            color = Color.White,
-                            modifier = Modifier.width(240.dp).height(56.dp)
-                                .background(Color(0xFFCE9720), RoundedCornerShape(10))
-                                .padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 8.dp)
-                                .wrapContentHeight(align = Alignment.CenterVertically)
-                        )
+                        SubjectChip(subject)
                         DropdownMenu(
                             expanded = isSelectable,
                             onDismissRequest = { isSelectable = false },
@@ -152,25 +145,17 @@ fun Settings(
                         singleLine = true
                     )
                 } else {
-                    Text(
-                        subject,
-                        color = Color.White,
-                        modifier = Modifier.width(240.dp).height(56.dp)
-                            .background(Color(0xFFCE9720), RoundedCornerShape(10))
-                            .padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 8.dp)
-                            .wrapContentHeight(align = Alignment.CenterVertically)
-                    )
+                    SubjectChip(subject)
                     Spacer(modifier = Modifier.height(8.dp))
                 }
             }
 
             var resource by remember { mutableStateOf(Res.drawable.ic_edit) }
-            var description by remember { mutableStateOf(strings().btEdit) }
+            val description = if (isEditing) strings().btDone else strings().btEdit
 
             fun onEditingEnd() {
                 isEditing = !isEditing
                 resource = if (isEditing) Res.drawable.ic_done else Res.drawable.ic_edit
-                description = if (isEditing) strings().btDone else strings().btEdit
             }
 
             AnimatedVisibility(
@@ -223,14 +208,15 @@ fun Settings(
                 strings().txThird,
                 strings().txFourth
             )
-            for (i in 0 until rows.size) {
-                Text(
-                    "${rows[i]}: " +
-                            (if (players().size > i) players()[i].name else strings().txNoScoreYet) +
-                            (if (players().size > i) ". ${strings().txScore}: " else "") +
-                            (if (players().size > i) players()[i].board(trivia().id).points else ""),
-                    modifier = Modifier.height(36.dp)
-                )
+            val currentPlayers = players()
+            for (i in rows.indices) {
+                val player = currentPlayers.getOrNull(i)
+                val text = if (player != null) {
+                    "${rows[i]}: ${player.name}. ${strings().txScore}: ${player.board(trivia().id).points}"
+                } else {
+                    "${rows[i]}: ${strings().txNoScoreYet}"
+                }
+                Text(text, modifier = Modifier.height(36.dp))
             }
         }
     }, {
@@ -254,20 +240,24 @@ fun Settings(
                 Text(strings().tvLoadingText)
             }
 
-            if (!Translator.isTranslating) buildAnnotatedString {
-                withStyle(SpanStyle(Color.DarkGray, 14.sp, FontWeight.Light)) {
-                    if (language.code != "en" && !trivia().translated)
-                        append(strings().txNoTranslationYet + " ")
-                    withLink(
-                        LinkAnnotation.Clickable(
-                            tag = "translations",
-                            linkInteractionListener = {
-                                onReloadTranslations()
-                            })
-                    ) {
-                        append(strings().txRequest)
+            if (!Translator.isTranslating) {
+                Text(
+                    text = buildAnnotatedString {
+                        withStyle(SpanStyle(Color.DarkGray, 14.sp, FontWeight.Light)) {
+                            if (language.code != "en" && !trivia().translated)
+                                append(strings().txNoTranslationYet + " ")
+                            withLink(
+                                LinkAnnotation.Clickable(
+                                    tag = "translations",
+                                    linkInteractionListener = {
+                                        onReloadTranslations()
+                                    })
+                            ) {
+                                append(strings().txRequest)
+                            }
+                        }
                     }
-                }
+                )
             }
         } else {
             Text(
@@ -277,6 +267,18 @@ fun Settings(
                 modifier = Modifier.padding(end = 72.dp, start = 72.dp))
         }
     })
+}
+
+@Composable
+private fun SubjectChip(subject: String) {
+    Text(
+        subject,
+        color = Color(0xFF2B1A05),
+        modifier = Modifier.width(240.dp).height(56.dp)
+            .background(Color(0xFFCE9720), RoundedCornerShape(10))
+            .padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 8.dp)
+            .wrapContentHeight(align = Alignment.CenterVertically)
+    )
 }
 
 @Composable

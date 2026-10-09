@@ -2,13 +2,7 @@ package com.tregz.tremenz.io.player
 
 import android.media.MediaPlayer
 import android.view.SurfaceHolder
-import android.widget.MediaController
-
-class PlayerVideo : MediaPlayer(), MediaController.MediaPlayerControl, SurfaceHolder.Callback {
-    override fun getBufferPercentage(): Int = 0
-    override fun canPause(): Boolean = true
-    override fun canSeekBackward(): Boolean = true
-    override fun canSeekForward(): Boolean = true
+class PlayerVideo : MediaPlayer(), SurfaceHolder.Callback {
 
     override fun surfaceCreated(p0: SurfaceHolder) {
         setDisplay(p0)

@@ -15,7 +15,6 @@ import androidx.mediarouter.R as MediaRouterR
 import com.google.android.gms.cast.framework.CastContext
 import com.tregz.tremenz.R
 import com.tregz.tremenz.io.receiver.ReceiverMain
-import com.tregz.tremenz.io.build.BuildUtil
 
 class NotifyService : Service(), NotifyPlayback {
 
@@ -24,12 +23,10 @@ class NotifyService : Service(), NotifyPlayback {
     private lateinit var notification: NotificationCompat.Builder
     private lateinit var tiny: RemoteViews
 
-    override fun onBind(p0: Intent?): IBinder {
-        return binder
-    }
+    override fun onBind(p0: Intent?): IBinder = binder
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
-        if (BuildUtil.getSdkVersion() >= Build.VERSION_CODES.O)
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O)
             NotifyChannel(this)
         manager = getSystemService(NOTIFICATION_SERVICE) as NotificationManager
         notification = NotificationCompat.Builder(applicationContext, CHANNEL_ID).also {
@@ -44,9 +41,6 @@ class NotifyService : Service(), NotifyPlayback {
                 setTextViewText(R.id.title, getString(R.string.app_name))
             }
 
-            // Expanded remote view
-            //it.setCustomBigContentView(RemoteViews(applicationContext.packageName, id))
-
             // Button clicks
             val intent = Intent(this, ReceiverMain::class.java)
             val flags = PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
@@ -59,14 +53,13 @@ class NotifyService : Service(), NotifyPlayback {
             it.setCustomContentView(tiny)
 
             it.setOngoing(true) // no close button and not affected by the "Clear all" button
-            //it.setPriority(Priority.Low)
             it.setSmallIcon(R.drawable.ic_launcher_foreground)
-            if (BuildUtil.getSdkVersion() >= Build.VERSION_CODES.N)
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N)
                 it.setStyle(NotificationCompat.DecoratedCustomViewStyle())
             it.setTicker(getString(R.string.service_notification_title))
         }
         // TODO will crash on app closing
-        if (BuildUtil.getSdkVersion() >= Build.VERSION_CODES.S) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
             notification.setForegroundServiceBehavior(Notification.FOREGROUND_SERVICE_IMMEDIATE)
         }
         try {
@@ -75,10 +68,6 @@ class NotifyService : Service(), NotifyPlayback {
             Log.e(this::class.simpleName, "", ex)
         }
         return super.onStartCommand(intent, flags, startId)
-    }
-
-    override fun onLowMemory() {
-        // do nothing
     }
 
     fun onExitPressed() {
@@ -107,7 +96,7 @@ class NotifyService : Service(), NotifyPlayback {
     }
 
     private fun onStopForeground() {
-        if (BuildUtil.getSdkVersion() >= Build.VERSION_CODES.N)
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N)
             stopForeground(STOP_FOREGROUND_REMOVE)
     }
 
@@ -115,7 +104,7 @@ class NotifyService : Service(), NotifyPlayback {
         val service: NotifyService get() = this@NotifyService
     }
 
-    companion object Companion {
+    companion object {
         private const val SERVICE_ID = 1
         const val CHANNEL_ID = "com.tregz.tremenz.notification_channel"
         const val BUTTON_ID = 123

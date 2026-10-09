@@ -18,6 +18,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
+import com.tregz.design.motion.isReducedMotion
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
 import kotlin.math.PI
@@ -27,16 +28,22 @@ import kotlin.math.sin
 /** The spotlight "loading" animation shown while a track is being prepared. */
 @Composable
 fun MediaOverlay(modifier: Modifier = Modifier) {
-    val transition = rememberInfiniteTransition(label = "SpotlightTransition")
-    val progress by transition.animateFloat(
-        initialValue = 0f,
-        targetValue = 1f,
-        animationSpec = infiniteRepeatable(
-            animation = tween(durationMillis = 1800, easing = LinearEasing),
-            repeatMode = RepeatMode.Restart
-        ),
-        label = "SpotlightProgress"
-    )
+    // A still beam centered on the label stands in for the sweep when reduced motion is requested.
+    val progress = if (isReducedMotion()) {
+        0f
+    } else {
+        val transition = rememberInfiniteTransition(label = "SpotlightTransition")
+        val sweep by transition.animateFloat(
+            initialValue = 0f,
+            targetValue = 1f,
+            animationSpec = infiniteRepeatable(
+                animation = tween(durationMillis = 1800, easing = LinearEasing),
+                repeatMode = RepeatMode.Restart
+            ),
+            label = "SpotlightProgress"
+        )
+        sweep
+    }
 
     val f = 0.6
     val t = progress.toDouble()
@@ -54,7 +61,7 @@ fun MediaOverlay(modifier: Modifier = Modifier) {
             text = loading,
             fontSize = 56.sp,
             fontWeight = FontWeight.Bold,
-            color = Color(0xFF484848)
+            color = Color(0xFF808080)
         )
 
         // Spotlight beam sweeping across the letters with white cone

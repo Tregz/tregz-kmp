@@ -55,7 +55,7 @@ fun Toolbar(
                 strings().btSettingText,
                 { scope.launch { toSettings() } })
             Spacer(modifier = Modifier.weight(1f))
-            Icon(if (user().username?.isEmpty() == false)
+            Icon(if (!user().username.isNullOrEmpty())
                     Res.drawable.ic_account_on
                 else Res.drawable.ic_account_off,
                 strings().btLoginText,
