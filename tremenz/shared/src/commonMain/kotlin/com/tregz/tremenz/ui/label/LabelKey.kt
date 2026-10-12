@@ -39,6 +39,9 @@ enum class LabelKey {
     HEADING_CONTACT_SUBTITLE,
     HEADING_NEWS_SUBTITLE,
     HEADING_PHOTOS_SUBTITLE,
+    HERO_PHOTO,
+    INFO_HIDE,
+    INFO_SHOW,
     MEDIA_FEATURING,
     MEDIA_GENRE,
     MEDIA_MIXED_BY,
@@ -73,7 +76,7 @@ enum class LabelKey {
     TERMS_TITLE;
 
     companion object {
-        const val VERSION = 3
+        const val VERSION = 4
 
         val defaults: Map<String, String> = mapOf(
             ABOUT_LISTEN_BODY.name to "Open the Tremenz web app to stream any live set for free, with a full track list for each mix. Recordings are also hosted on Mixcloud under the Trmnz and tremenz profiles.",
@@ -110,6 +113,9 @@ enum class LabelKey {
             HEADING_CONTACT_SUBTITLE.name to "Book Tremenz for your venue, your party or your event.",
             HEADING_NEWS_SUBTITLE.name to "Releases, residencies and bookings.",
             HEADING_PHOTOS_SUBTITLE.name to "Behind the decks, on the road and in the room.",
+            HERO_PHOTO.name to "Photo of Jerome Tremenz",
+            INFO_HIDE.name to "Hide information",
+            INFO_SHOW.name to "Show information",
             MEDIA_FEATURING.name to "Featuring",
             MEDIA_GENRE.name to "Genre",
             MEDIA_MIXED_BY.name to "Mixed by",

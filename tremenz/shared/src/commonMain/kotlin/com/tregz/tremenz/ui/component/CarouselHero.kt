@@ -32,6 +32,8 @@ import tregz.tremenz.shared.generated.resources.Res
 import tregz.tremenz.shared.generated.resources.me_orange
 import tregz.tremenz.shared.generated.resources.me_red_cue
 import tregz.tremenz.shared.generated.resources.me_red_mix
+import com.tregz.tremenz.ui.label.LabelKey
+import com.tregz.tremenz.ui.label.labelText
 
 private val SLIDES: List<DrawableResource> = listOf(
     Res.drawable.me_red_cue,
@@ -71,7 +73,7 @@ fun CarouselHero(
         ) { page ->
             Image(
                 painter = painterResource(SLIDES[page]),
-                contentDescription = "Photo of Jerome Tremenz",
+                contentDescription = labelText(LabelKey.HERO_PHOTO),
                 modifier = Modifier.fillMaxSize(),
                 contentScale = ContentScale.Crop
             )

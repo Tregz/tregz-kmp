@@ -7,6 +7,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import com.tregz.tremenz.ui.icon.IconKey
 import com.tregz.tremenz.ui.icon.iconPainter
+import com.tregz.tremenz.ui.label.LabelKey
+import com.tregz.tremenz.ui.label.labelText
 
 @Composable
 actual fun MediaCast(
@@ -17,7 +19,7 @@ actual fun MediaCast(
     IconButton(onClick = onInfoToggle) {
         Icon(
             painter = iconPainter(if (isInfoOpen) IconKey.TV else IconKey.INFO),
-            contentDescription = "Info",
+            contentDescription = labelText(if (isInfoOpen) LabelKey.INFO_HIDE else LabelKey.INFO_SHOW),
             tint = MaterialTheme.colorScheme.onSurface,
             modifier = modifier
         )

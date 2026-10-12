@@ -357,3 +357,9 @@ Done: Terrence cards 480 dp, 640 dp from 840 dp windows; the enlarged photo dial
 Checked and rejected: Learning `MaterialExpressiveTheme`. The BOM resolves androidx `material3:1.4.0`, but Learning compiles against the JetBrains artifact where `MaterialExpressiveTheme`, `MotionScheme` and `ExperimentalMaterial3ExpressiveApi` are internal ("Cannot access ... it is internal"). Use hand-copied springs from `design/` instead, or exclude the JB artifact from `:learning`.
 
 Still open: Quiz navigation bar/rail; remaining English descriptions (venue logo/photo labels, hero photo, JS Info toggle); on-device checks.
+
+### Update (2026-10-12, fifth pass, uncommitted)
+
+Done: Tremenz hero photo and web Info toggle descriptions localized (`HERO_PHOTO`, `INFO_SHOW`, `INFO_HIDE`; Android `values` and `values-fr`; `LabelKey.VERSION` 4 so Polyglot refetches). Remaining English descriptions are venue logo/photo labels, which double as link labels and need per-venue wording.
+
+Still open: Quiz navigation bar/rail (needs visual verification, so not done blind); on-device checks.
