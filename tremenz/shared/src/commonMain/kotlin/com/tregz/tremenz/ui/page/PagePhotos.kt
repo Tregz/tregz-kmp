@@ -246,7 +246,7 @@ fun PagePhotos(
             text = {
                 MediaImage(
                     url = selectedPhoto,
-                    contentDescription = "Enlarged photo",
+                    contentDescription = null,
                     modifier = Modifier
                         .fillMaxWidth()
                         .aspectRatio(4f / 3f)

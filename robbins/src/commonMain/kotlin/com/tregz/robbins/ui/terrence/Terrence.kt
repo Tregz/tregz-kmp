@@ -104,7 +104,7 @@ fun Terrence(onBack: () -> Unit) {
         }
     }
 
-    Box(
+    BoxWithConstraints(
         modifier = Modifier.fillMaxSize().drawBehind {
             scale(2f, pivot = Offset.Zero) {
                 drawRect(brush, size = size / 2f)
@@ -112,6 +112,8 @@ fun Terrence(onBack: () -> Unit) {
         },
         contentAlignment = Alignment.Center
     ) {
+        // The cards grow with the window instead of staying a phone-width strip.
+        val pageMax = if (maxWidth >= 840.dp) 640.dp else 480.dp
         Column(
             modifier = Modifier.wrapContentWidth().verticalScroll(rememberScrollState()),
             horizontalAlignment = Alignment.CenterHorizontally,
@@ -119,7 +121,7 @@ fun Terrence(onBack: () -> Unit) {
         ) {
 
             Row(modifier = Modifier
-                .widthIn(max = 480.dp)) {
+                .widthIn(max = pageMax)) {
                 Box(modifier = Modifier.weight(1f).height(100.dp), contentAlignment = Alignment.BottomStart) {
                     Button(
                         onClick = onBack,
@@ -157,7 +159,7 @@ fun Terrence(onBack: () -> Unit) {
 
             Column(
                 modifier = Modifier
-                    .widthIn(max = 480.dp)
+                    .widthIn(max = pageMax)
                     .clip(RoundedCornerShape(8.dp))
                     .background(ashRose)
                     .padding(horizontal = 5.dp),

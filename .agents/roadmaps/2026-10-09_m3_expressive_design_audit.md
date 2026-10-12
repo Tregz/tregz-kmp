@@ -349,3 +349,11 @@ Still open: Quiz navigation bar/rail; Tremenz `BackHandler` (needs a common back
 Done: Tremenz `BackHandler` (new `compose-uiBackhandler` catalog entry) closes Info or collapses the tab before leaving; Miksing two-column layout from 840 dp (inputs left, playback right, 1200 dp cap); Robbins Jerome column 1280 dp from 1600 dp windows.
 
 Still open: Quiz navigation bar/rail; remaining English descriptions in Tremenz; Terrence 480 dp cap and type scale; Learning `MaterialExpressiveTheme`; on-device checks.
+
+### Update (2026-10-12, fourth pass)
+
+Done: Terrence cards 480 dp, 640 dp from 840 dp windows; the enlarged photo dialog image is decorative.
+
+Checked and rejected: Learning `MaterialExpressiveTheme`. The BOM resolves androidx `material3:1.4.0`, but Learning compiles against the JetBrains artifact where `MaterialExpressiveTheme`, `MotionScheme` and `ExperimentalMaterial3ExpressiveApi` are internal ("Cannot access ... it is internal"). Use hand-copied springs from `design/` instead, or exclude the JB artifact from `:learning`.
+
+Still open: Quiz navigation bar/rail; remaining English descriptions (venue logo/photo labels, hero photo, JS Info toggle); on-device checks.
