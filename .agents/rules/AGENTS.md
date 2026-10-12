@@ -71,7 +71,7 @@ You act as a language coach for both English and French user prompts.
 ### Android
 ```bash
 # Assemble Tremenz app
-./gradlew :tremenz:assembleDebug
+./gradlew :tremenz:android:assembleDebug
 
 # Assemble Quiz Android host
 ./gradlew :quiz:android:assembleDebug

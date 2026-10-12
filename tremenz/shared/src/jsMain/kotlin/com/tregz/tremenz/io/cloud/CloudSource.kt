@@ -1,7 +1,7 @@
 package com.tregz.tremenz.io.cloud
 
-import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.io.model.ModelRepository
+import com.tregz.tremenz.io.model.parseMixDocument
 import kotlin.js.Promise
 import kotlinx.coroutines.MainScope
 import kotlinx.coroutines.await
@@ -78,56 +78,21 @@ actual class CloudSource actual constructor() {
 
             for (i in 0 until length) {
                 val doc = docs[i]
-                val data = doc.data()
                 val id = doc.id as String
-                val name = (data.name as? String) ?: ""
-                val type = (data.type as? String) ?: ""
-                val yearAny = data.year
-                val year = if (yearAny != null) yearAny.toString().toLong() else 0L
-
-                val sono = data.sono as? String
-                val audio = if (sono != null && (sono.contains("mixcloud") || sono.contains("soundcloud"))) {
-                    ModelData.Audio(
-                        id = id,
-                        name = name,
-                        path = path,
-                        sono = sono,
-                        type = type,
-                        year = year
-                    )
-                } else null
-
-                val video = ModelData.Video(
-                    id = id,
-                    host = data.host as? String,
-                    name = name,
-                    path = path,
-                    type = type,
-                    year = year
-                )
-
+                val tracks = mutableListOf<String>()
                 try {
                     val subSnapshot = (doc.ref.collection("list").get().unsafeCast<Promise<dynamic>>()).await()
                     val listDocs = subSnapshot.docs
                     val listLength = listDocs.length as Int
                     for (j in 0 until listLength) {
                         val item = listDocs[j]
-                        val itemData = item.data()
-                        val track = ModelData.Track(
-                            id = item.id as String,
-                            artist = (itemData.artist as? String) ?: "Undefined artist",
-                            cut = itemData.cut as? String,
-                            edition = itemData.edition as? String,
-                            featuring = itemData.featuring as? String,
-                            mix = itemData.mix as? String,
-                            title = (itemData.title as? String) ?: "Undefined title"
-                        )
-                        audio?.list?.add(track)
-                        video.list.add(track)
+                        tracks.add(trackJson(item.id as String, item.data()))
                     }
                 } catch (e: Throwable) {
                     console.error("Error fetching tracks subcollection for doc $id", e)
                 }
+                val (audio, video) = parseMixDocument(id, path, JSON.stringify(doc.data()), tracks)
+                val name = video.name
 
                 // Resolve poster URL from Firebase Storage
                 var posterUrl: String? = null
@@ -149,5 +114,12 @@ actual class CloudSource actual constructor() {
         } catch (e: Throwable) {
             console.error("Error fetching collection $path", e)
         }
+    }
+
+    /** A track document as the JSON the shared mapper reads, with the document id as its `id`. */
+    private fun trackJson(id: String, data: dynamic): String {
+        val json: dynamic = JSON.parse(JSON.stringify(data))
+        json.id = id
+        return JSON.stringify(json)
     }
 }

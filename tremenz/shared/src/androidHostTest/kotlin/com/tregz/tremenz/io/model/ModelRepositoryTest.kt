@@ -202,4 +202,54 @@ class ModelRepositoryTest {
         assertEquals("https://storage.googleapis.com/ps_updated.jpg", retrievedVideo.posterUrl)
         assertEquals("https://dropbox.com/v1_updated?&raw=1", retrievedVideo.mediaUrl)
     }
+
+    @Test
+    fun testUtcYearAcrossBoundaries() {
+        assertEquals(1970L, utcYear(0L))
+        assertEquals(1969L, utcYear(-1L))
+        assertEquals(1999L, utcYear(946_684_799_999L))
+        assertEquals(2000L, utcYear(946_684_800_000L))
+        assertEquals(2024L, utcYear(1_709_164_800_000L)) // 2024-02-29
+        assertEquals(2024L, utcYear(1_735_689_599_999L)) // 2024-12-31T23:59:59.999Z
+        assertEquals(2025L, utcYear(1_735_689_600_000L))
+    }
+
+    @Test
+    fun testParseMixesToleratesBadEntriesAndFloatYear() {
+        val pairs = parseMixesJson("""{"club":[1,{"id":""},{"id":"ok","year":2024.0,"list":[{"id":"t"}]}]}""")
+        assertEquals(1, pairs.size)
+        val video = pairs[0].second
+        assertEquals("club", video.path)
+        assertEquals(2024L, video.year)
+        assertEquals("Undefined artist", video.list[0].artist)
+        assertEquals("Undefined title", video.list[0].title.also { assertNull(pairs[0].first) })
+    }
+
+    @Test
+    fun testParseMusicVideosDropsUnplayableClips() {
+        val json = """{"ch":{"a":[{"youtube_url":"https://youtube.com/watch?v=abc&t=1","artist":"A","title":"T","genre":" ","release_date":"2019-05-01","artwork":"http://x/y.jpg"},{"youtube_url":"nope"},"junk"]}}"""
+        val songs = parseMusicVideosJson(json).getValue("ch").getValue("a")
+        assertEquals(1, songs.size)
+        assertEquals("abc", songs[0].id)
+        assertEquals("YouTube", songs[0].genre)
+        assertEquals(2019L, songs[0].year)
+        assertEquals("http://x/y.jpg", songs[0].posterUrl)
+    }
+
+    @Test
+    fun testParseMixDocumentFromFirestoreShape() {
+        val (audio, video) = parseMixDocument(
+            id = "doc1",
+            path = "club",
+            mixJson = """{"name":"night","type":"mp4","year":"2023","sono":"https://soundcloud.com/x","host":null,"createdAt":{"seconds":1}}""",
+            trackJsons = listOf("""{"id":"t1","title":"One"}""", "not json")
+        )
+        assertEquals("doc1", video.id)
+        assertEquals("club", video.path)
+        assertEquals(2023L, video.year)
+        assertEquals("night", video.name)
+        assertEquals(1, video.list.size)
+        assertEquals("Undefined artist", video.list[0].artist)
+        assertEquals(video.list, audio!!.list)
+    }
 }

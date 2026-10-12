@@ -1,0 +1,70 @@
+package com.tregz.quiz.compose.io.model
+
+import com.tregz.quiz.compose.ai.Strings
+import kotlinx.serialization.encodeToString
+import kotlinx.serialization.json.Json
+import kotlin.test.Test
+import kotlin.test.assertEquals
+
+/**
+ * Pins the Firestore document shape of the quiz models. Firestore stores whatever these classes
+ * serialize, so a renamed or newly (non-)transient property silently changes stored data. When one
+ * of these fails on purpose, migrate the stored documents before updating the expectation.
+ */
+class ModelWireTest {
+    private val json = Json { encodeDefaults = true }
+
+    @Test
+    fun askStoresInquiryOptionsAndCounters() {
+        val ask = Ask("Q?", listOf("a", "b")).apply { score = 1; total = 2 }
+        assertEquals("""{"inquiry":"Q?","options":["a","b"],"score":1,"total":2}""", json.encodeToString(ask))
+    }
+
+    @Test
+    fun boardStoresScoresAndLevel() {
+        val board = Board("b1", mutableMapOf("q" to true)).apply { level = 2 }
+        assertEquals("""{"id":"b1","scores":{"q":true},"level":2}""", json.encodeToString(board))
+    }
+
+    @Test
+    fun userStoresIdentityQuizzesAndScoreboard() {
+        val user = User("e@x.com", "Ann Lee", "uid1", mutableMapOf("t" to 3))
+        user.board("b1")
+        assertEquals(
+            """{"email":"e@x.com","name":"Ann Lee","uid":"uid1","quizzes":{"t":3},"scoreboard":[{"id":"b1","scores":{},"level":0}]}""",
+            json.encodeToString(user)
+        )
+    }
+
+    @Test
+    fun triviaStoresNameAndQuestionsOnly() {
+        val trivia = Trivia("T", listOf(Ask("Q?", listOf("a"))))
+        assertEquals(
+            """{"name":"T","questions":[{"inquiry":"Q?","options":["a"],"score":0,"total":0}]}""",
+            json.encodeToString(trivia)
+        )
+    }
+
+    @Test
+    fun stringsKeysAreStableUnlessVersionIsBumped() {
+        // Translated bundles are cached per key set under VERSION_INT: change one, bump the other.
+        val checksum = Strings.en.keys.sorted().joinToString("|").fold(7) { h, c -> h * 31 + c.code }
+        assertEquals(PINNED_VERSION to PINNED_KEYS, Strings.VERSION_INT to checksum)
+    }
+
+    @Test
+    fun stringsRoundTripThroughTheTranslatorShape() {
+        val tolerant = Json { ignoreUnknownKeys = true }
+        val element = kotlinx.serialization.json.JsonObject(
+            Strings.en.mapValues { kotlinx.serialization.json.JsonPrimitive(it.value) }
+        )
+        val decoded = tolerant.decodeFromJsonElement(Strings.serializer(), element)
+        assertEquals(Strings.instance.btCancel, decoded.btCancel)
+        assertEquals(Strings.en.size, Strings.en.keys.count { it.isNotBlank() })
+    }
+
+    private companion object {
+        const val PINNED_VERSION = 11
+        const val PINNED_KEYS = 298105472
+    }
+}
