@@ -343,3 +343,9 @@ Open: Quiz two-pane layout and navigation component; Tremenz adaptive grids/phot
 Done: Quiz two-pane layout at >= 840 dp measured inside the density scale (`Home.kt`; pager kept below); Robbins About and Skills side by side from 760 dp (`WIDE_SECTION`); Tremenz photo grid 3-6 adaptive columns, photo tiles with button role, site pages capped at 840 dp (`ScreenSite.kt`).
 
 Still open: Quiz navigation bar/rail; Tremenz `BackHandler` (needs a common back API or a MainActivity hook), remaining English descriptions; Robbins `LocalTypeScale`; Miksing wide layout; Learning `MaterialExpressiveTheme`; on-device checks.
+
+### Update (2026-10-12, third pass, uncommitted)
+
+Done: Tremenz `BackHandler` (new `compose-uiBackhandler` catalog entry) closes Info or collapses the tab before leaving; Miksing two-column layout from 840 dp (inputs left, playback right, 1200 dp cap); Robbins Jerome column 1280 dp from 1600 dp windows.
+
+Still open: Quiz navigation bar/rail; remaining English descriptions in Tremenz; Terrence 480 dp cap and type scale; Learning `MaterialExpressiveTheme`; on-device checks.

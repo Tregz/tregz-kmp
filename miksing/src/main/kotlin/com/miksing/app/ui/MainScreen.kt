@@ -80,29 +80,46 @@ fun MainScreen(viewModel: MainViewModel) {
 
             Spacer(modifier = Modifier.height(24.dp))
 
-            // Audio Source Selector Card
-            SourceSelectorCard(
-                uiState = uiState,
-                onSelectDemo = { viewModel.selectDemo() },
-                onPickFile = { filePickerLauncher.launch("audio/*") }
-            )
+            val source: @Composable () -> Unit = {
+                // Audio Source Selector Card
+                SourceSelectorCard(
+                    uiState = uiState,
+                    onSelectDemo = { viewModel.selectDemo() },
+                    onPickFile = { filePickerLauncher.launch("audio/*") }
+                )
 
-            Spacer(modifier = Modifier.height(20.dp))
+                Spacer(modifier = Modifier.height(20.dp))
 
-            // Run Separation Trigger Section
-            SeparationTriggerSection(
-                uiState = uiState,
-                onSeparate = { viewModel.runSourceSeparation() }
-            )
+                // Run Separation Trigger Section
+                SeparationTriggerSection(
+                    uiState = uiState,
+                    onSeparate = { viewModel.runSourceSeparation() }
+                )
+            }
+            val playback: @Composable () -> Unit = {
+                // Playback Dashboard
+                PlaybackDashboardSection(
+                    uiState = uiState,
+                    onPlayStem = { viewModel.playStem(it) },
+                    onSeek = { viewModel.seekTo(it) }
+                )
+            }
 
-            Spacer(modifier = Modifier.height(20.dp))
-
-            // Playback Dashboard
-            PlaybackDashboardSection(
-                uiState = uiState,
-                onPlayStem = { viewModel.playStem(it) },
-                onSeek = { viewModel.seekTo(it) }
-            )
+            BoxWithConstraints(modifier = Modifier.widthIn(max = 1200.dp)) {
+                if (maxWidth >= 840.dp) {
+                    // Wide windows: inputs on the left, the playback dashboard beside them.
+                    Row(horizontalArrangement = Arrangement.spacedBy(24.dp), verticalAlignment = Alignment.Top) {
+                        Column(modifier = Modifier.weight(1f)) { source() }
+                        Column(modifier = Modifier.weight(1.3f)) { playback() }
+                    }
+                } else {
+                    Column {
+                        source()
+                        Spacer(modifier = Modifier.height(20.dp))
+                        playback()
+                    }
+                }
+            }
 
             Spacer(modifier = Modifier.height(30.dp))
 

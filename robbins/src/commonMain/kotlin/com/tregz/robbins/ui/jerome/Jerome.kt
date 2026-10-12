@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -59,10 +60,12 @@ fun Jerome(onBack: () -> Unit) {
 
     Box(modifier = Modifier.fillMaxSize().background(Cream)) {
         // Max-width centering wrapper — matches HTML max-width container behaviour
-        Box(modifier = Modifier.fillMaxWidth(), contentAlignment = Alignment.TopCenter) {
+        BoxWithConstraints(modifier = Modifier.fillMaxWidth(), contentAlignment = Alignment.TopCenter) {
+            // Wider windows get a wider column so the page does not sit as a narrow strip.
+            val contentMax = if (maxWidth >= 1600.dp) 1280.dp else 1100.dp
             Column(
                 modifier = Modifier
-                    .widthIn(max = 1100.dp)
+                    .widthIn(max = contentMax)
                     .fillMaxWidth()
                     .verticalScroll(scrollState)
                     .padding(top = 65.dp)

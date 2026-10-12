@@ -53,6 +53,8 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.ExperimentalComposeUiApi
+import androidx.compose.ui.backhandler.BackHandler
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalClipboardManager
 import androidx.compose.ui.text.AnnotatedString
@@ -95,7 +97,7 @@ private const val PLAYER_PANE_WEIGHT = 1.3f
  * [routeSet] rather than in here — Web offers Mixes, Edits and Channels, Android Mixes only. The
  * host supplies playback state and [onOpenLink]; nothing platform specific leaks in.
  */
-@OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalComposeUiApi::class)
 @Composable
 fun App(
     currentMedia: ModelData.Media?,
@@ -139,6 +141,11 @@ fun App(
     // navigation bar is the other place a tab click can toggle the overlay.
     var canExpandTabs by remember { mutableStateOf(true) }
     var isTabExpanded by remember { mutableStateOf(false) }
+
+    // Back closes the Info panel or collapses the expanded tab before it leaves the app.
+    BackHandler(enabled = isInfoOpen || isTabExpanded) {
+        if (isInfoOpen) isInfoOpen = false else isTabExpanded = false
+    }
 
     val snackbarHostState = remember { SnackbarHostState() }
     val termsMessage = labelText(LabelKey.TERMS_MESSAGE)
