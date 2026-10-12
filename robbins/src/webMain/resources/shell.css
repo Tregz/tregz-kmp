@@ -1,5 +1,6 @@
 :root {
-    color-scheme: light dark;
+    /* The Compose canvas is light-only; a dark shell would flash before it paints. */
+    color-scheme: light;
 }
 
 html, body {
@@ -19,11 +20,6 @@ body {
     stroke: #333;
     transform-origin: 25px 25px;
     animation: spin 1s linear infinite;
-}
-
-@media (prefers-color-scheme: dark) {
-    .spinner-track { stroke: #444; }
-    .spinner-arc { stroke: #ddd; }
 }
 
 /* Slow the spinner instead of stopping it so the user still sees that work is in progress. */

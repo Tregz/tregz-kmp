@@ -31,6 +31,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.miksing.app.MainViewModel
@@ -67,8 +70,7 @@ fun MainScreen(viewModel: MainViewModel) {
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .statusBarsPadding()
-                .navigationBarsPadding()
+                .safeDrawingPadding()
                 .verticalScroll(scrollState)
                 .padding(20.dp),
             horizontalAlignment = Alignment.CenterHorizontally
@@ -139,7 +141,7 @@ private fun HeaderSection() {
                 Text(
                     text = "DSP STEM SEPARATION",
                     color = NeonCyan,
-                    fontSize = 11.sp,
+                    fontSize = 12.sp,
                     fontWeight = FontWeight.Bold,
                     letterSpacing = 1.5.sp
                 )
@@ -279,7 +281,7 @@ private fun SourceSelectorCard(
                     Column {
                         Text(
                             text = "Active Track:",
-                            fontSize = 10.sp,
+                            fontSize = 12.sp,
                             color = MutedSlate,
                             fontWeight = FontWeight.SemiBold
                         )
@@ -466,7 +468,7 @@ private fun PlaybackDashboardSection(
                         Spacer(modifier = Modifier.width(6.dp))
                         Text(
                             text = "Playing: $activeStemLabel",
-                            fontSize = 11.sp,
+                            fontSize = 12.sp,
                             fontWeight = FontWeight.Bold,
                             color = NeonCyan
                         )
@@ -491,12 +493,12 @@ private fun PlaybackDashboardSection(
                     ) {
                         Text(
                             text = uiState.playbackCurrentTimeText,
-                            fontSize = 11.sp,
+                            fontSize = 12.sp,
                             color = MutedSlate
                         )
                         Text(
                             text = uiState.playbackDurationText,
-                            fontSize = 11.sp,
+                            fontSize = 12.sp,
                             color = MutedSlate
                         )
                     }
@@ -584,7 +586,7 @@ private fun StemPlayRow(
             )
             Text(
                 text = subtitle,
-                fontSize = 11.sp,
+                fontSize = 12.sp,
                 color = if (isEnabled) MutedSlate else MutedSlate.copy(alpha = 0.4f)
             )
         }
@@ -616,7 +618,7 @@ private fun StemPlayRow(
             ) {
                 Text(
                     text = "Locked",
-                    fontSize = 10.sp,
+                    fontSize = 12.sp,
                     color = MutedSlate.copy(alpha = 0.5f),
                     fontWeight = FontWeight.Bold
                 )
@@ -630,6 +632,7 @@ private fun ErrorBanner(error: String) {
     Card(
         modifier = Modifier
             .fillMaxWidth()
+            .semantics { liveRegion = LiveRegionMode.Assertive }
             .border(1.dp, SoftRed.copy(alpha = 0.5f), RoundedCornerShape(12.dp)),
         colors = CardDefaults.cardColors(containerColor = SoftRed.copy(alpha = 0.15f)),
         shape = RoundedCornerShape(12.dp)
@@ -641,7 +644,7 @@ private fun ErrorBanner(error: String) {
         ) {
             Icon(
                 imageVector = Icons.Rounded.Error,
-                contentDescription = "Error",
+                contentDescription = null,
                 tint = SoftRed,
                 modifier = Modifier.size(22.dp)
             )

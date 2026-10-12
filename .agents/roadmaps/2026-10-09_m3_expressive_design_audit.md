@@ -331,3 +331,15 @@ Fix in two layers. Cheap stopgap: a `BoxWithConstraints` at the top of `Theme()`
   - Binary assets were checked only for size. Data JSON, non-UI logic, and the `privacy`/`delete-account` pages beside the Quiz `index.html` were not audited.
   - The Quiz and Robbins/Learning/Miksing/iOS agents reported different visibility for the `*Increased` shape tokens (see section 0).
   - Only the Quiz headline claims were independently re-read by me. Everything else is agent-verified, with quoted lines.
+
+## 10. Remediation status (2026-10-12, uncommitted)
+
+Done: `design/theme` (`TregzShapes`, `ThemeGap`, `ThemeColor` light/dark builder, `ThemeExtra`); Quiz/Robbins/Tremenz/Miksing themes on shared shapes and complete schemes; Quiz dark scheme and surface roles; Robbins `color-scheme: light` (no dark flash); Quiz correct-answer check mark, 14 sp minimum, link color; Tremenz list width cap (840 dp), 48 dp cast target, decorative image descriptions, localized Output label; Miksing full scheme, `safeDrawingPadding`, dark `SystemBarStyle`, live-region error banner; Learning detail width cap and live-region results; text below 12 sp raised in Robbins, Miksing, Tremenz.
+
+Open: Quiz two-pane layout and navigation component; Tremenz adaptive grids/photos, hard-coded English descriptions beyond the ones above, `BackHandler`; Robbins multi-column About/Skills and `LocalTypeScale`; Miksing wide layout; Learning `MaterialExpressiveTheme` (needs BOM check); `ThemeExtra` is not yet provided by any module; device checks listed in Coverage.
+
+### Update (2026-10-12, second pass, uncommitted)
+
+Done: Quiz two-pane layout at >= 840 dp measured inside the density scale (`Home.kt`; pager kept below); Robbins About and Skills side by side from 760 dp (`WIDE_SECTION`); Tremenz photo grid 3-6 adaptive columns, photo tiles with button role, site pages capped at 840 dp (`ScreenSite.kt`).
+
+Still open: Quiz navigation bar/rail; Tremenz `BackHandler` (needs a common back API or a MainActivity hook), remaining English descriptions; Robbins `LocalTypeScale`; Miksing wide layout; Learning `MaterialExpressiveTheme`; on-device checks.

@@ -7,19 +7,32 @@ import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import com.tregz.design.theme.ThemeBrand
+import com.tregz.design.theme.ThemeColor
+import com.tregz.design.theme.TregzShapes
+
+// The canvas is light-only: the pages draw their own dark sections with private palettes.
+private val RobbinsScheme = ThemeColor.light(
+    ThemeBrand(
+        primary = Color(0xFF216344),
+        onPrimary = Color.White,
+        primaryContainer = Color(0xFFD6EDDD),
+        onPrimaryContainer = Color(0xFF2D490B),
+        tertiary = Color(0xFF4F6E12),
+        onTertiary = Color.White,
+        tertiaryContainer = Color(0xFFD4EC9A),
+        onTertiaryContainer = Color(0xFF1B2900),
+        surface = Color.White,
+        onSurface = Color(0xFF1B1C18),
+        onSurfaceVariant = Color(0xFF4F6E12)
+    )
+)
 
 @Composable
 fun Theme(content: @Composable () -> Unit) {
-    MaterialTheme(
-        colorScheme = MaterialTheme.colorScheme.copy(
-            primaryContainer = Color.White,
-            onSurfaceVariant = Color(0xFF6A9117),
-            onPrimaryContainer = Color(0xFF2D490B),
-            primary = Color(0xFF216344)
-        )
-    ) {
+    MaterialTheme(colorScheme = RobbinsScheme, shapes = TregzShapes) {
         Surface(
-            color = MaterialTheme.colorScheme.primaryContainer,
+            color = MaterialTheme.colorScheme.surface,
             modifier = Modifier.fillMaxSize()
         ) {
             Box(

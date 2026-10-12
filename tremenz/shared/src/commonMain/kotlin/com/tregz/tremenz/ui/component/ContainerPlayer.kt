@@ -67,7 +67,7 @@ fun ContainerPlayer(
             if (isPreparingSong) {
                 MediaImage(
                     url = mediaItem.posterUrl,
-                    contentDescription = "Song Poster Artwork",
+                    contentDescription = null,
                     modifier = Modifier.fillMaxSize(),
                     contentScale = ContentScale.Crop
                 )
@@ -96,7 +96,7 @@ fun ContainerPlayer(
             if (isPreparingVideo || !hasPreparedThisVideo) {
                 MediaImage(
                     url = mediaItem.posterUrl,
-                    contentDescription = "Video Poster Artwork",
+                    contentDescription = null,
                     modifier = Modifier.fillMaxSize(),
                     contentScale = ContentScale.Crop
                 )

@@ -6,6 +6,8 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.ui.semantics.Role
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
@@ -195,28 +197,34 @@ fun PagePhotos(
                         HorizontalDivider(color = scheme.outline)
                         Spacer(modifier = Modifier.height(12.dp))
 
-                        val photoRows = remember(venue.photos) { venue.photos.chunked(3) }
-                        photoRows.forEachIndexed { index, row ->
-                            if (index > 0) Spacer(modifier = Modifier.height(8.dp))
-                            Row(
-                                modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.spacedBy(8.dp)
-                            ) {
-                                row.forEach { photoUrl ->
-                                    MediaImage(
-                                        url = photoUrl,
-                                        contentDescription = "${venue.title} photo",
-                                        modifier = Modifier
-                                            .weight(1f)
-                                            .aspectRatio(1f)
-                                            .clip(RoundedCornerShape(8.dp))
-                                            .background(scheme.surfaceVariant)
-                                            .clickable { selectedPhoto = photoUrl },
-                                        contentScale = ContentScale.Crop
-                                    )
-                                }
-                                repeat(3 - row.size) {
-                                    Row(modifier = Modifier.weight(1f)) {}
+                        BoxWithConstraints {
+                            // Squares stay around 140 dp however wide the page is: 3 columns on a phone, up to 6.
+                            val columns = (maxWidth / 140.dp).toInt().coerceIn(3, 6)
+                            val photoRows = remember(venue.photos, columns) { venue.photos.chunked(columns) }
+                            Column {
+                                photoRows.forEachIndexed { index, row ->
+                                    if (index > 0) Spacer(modifier = Modifier.height(8.dp))
+                                    Row(
+                                        modifier = Modifier.fillMaxWidth(),
+                                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                                    ) {
+                                        row.forEach { photoUrl ->
+                                            MediaImage(
+                                                url = photoUrl,
+                                                contentDescription = "${venue.title} photo",
+                                                modifier = Modifier
+                                                    .weight(1f)
+                                                    .aspectRatio(1f)
+                                                    .clip(RoundedCornerShape(8.dp))
+                                                    .background(scheme.surfaceVariant)
+                                                    .clickable(role = Role.Button) { selectedPhoto = photoUrl },
+                                                contentScale = ContentScale.Crop
+                                            )
+                                        }
+                                        repeat(columns - row.size) {
+                                            Row(modifier = Modifier.weight(1f)) {}
+                                        }
+                                    }
                                 }
                             }
                         }

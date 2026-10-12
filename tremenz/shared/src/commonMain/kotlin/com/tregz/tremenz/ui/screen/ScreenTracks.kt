@@ -3,6 +3,8 @@ package com.tregz.tremenz.ui.screen
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.wrapContentWidth
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -38,7 +40,12 @@ fun ScreenTracks(
     val scheme = MaterialTheme.colorScheme
     val songsList by ModelRepository.SONGS_LIVE.collectAsState()
 
-    LazyColumn(modifier = modifier.fillMaxWidth()) {
+    LazyColumn(
+        modifier = modifier
+            .fillMaxWidth()
+            .wrapContentWidth(Alignment.CenterHorizontally)
+            .widthIn(max = 840.dp)
+    ) {
         // Header: Continuous mix switch
         item {
             Row(

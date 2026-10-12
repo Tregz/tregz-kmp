@@ -241,9 +241,10 @@ fun Settings(
             }
 
             if (!Translator.isTranslating) {
+                val muted = MaterialTheme.colorScheme.onSurfaceVariant
                 Text(
                     text = buildAnnotatedString {
-                        withStyle(SpanStyle(Color.DarkGray, 14.sp, FontWeight.Light)) {
+                        withStyle(SpanStyle(muted, 14.sp, FontWeight.Light)) {
                             if (language.code != "en" && !trivia().translated)
                                 append(strings().txNoTranslationYet + " ")
                             withLink(

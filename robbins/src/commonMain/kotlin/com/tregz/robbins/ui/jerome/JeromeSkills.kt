@@ -4,6 +4,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
@@ -53,17 +54,28 @@ internal fun JeromeSkills(
             withStyle(SpanStyle(fontFamily = geist, color = Ink)) { append(" artisan.") }
         }, geist)
 
-        SkillCard("SK · 01", "Développement web",
-            "Sites Internet adaptatifs, propres et performants, pensés pour le mobile.",
-            listOf("HTML", "CSS", "JavaScript", "Python", "Firebase"), "w", geist, mono, serif)
-        Spacer(Modifier.height(16.dp))
-        SkillCard("SK · 02", "Développement natif",
-            "Applications mobiles en langage natif, pour la performance et perceptibilité.",
-            listOf("Kotlin", "Swift"), "n", geist, mono, serif)
-        Spacer(Modifier.height(16.dp))
-        SkillCard("SK · 03", "Révision de code",
-            "Mise à jour, optimisation et débogage, pour des bases de code qui vieillissent bien.",
-            listOf("Code review", "Refactor", "Tests"), "r", geist, mono, serif)
+        BoxWithConstraints {
+            val cards: List<@Composable (Modifier) -> Unit> = listOf(
+                { m -> SkillCard("SK · 01", "Développement web",
+                    "Sites Internet adaptatifs, propres et performants, pensés pour le mobile.",
+                    listOf("HTML", "CSS", "JavaScript", "Python", "Firebase"), "w", geist, mono, serif, m) },
+                { m -> SkillCard("SK · 02", "Développement natif",
+                    "Applications mobiles en langage natif, pour la performance et perceptibilité.",
+                    listOf("Kotlin", "Swift"), "n", geist, mono, serif, m) },
+                { m -> SkillCard("SK · 03", "Révision de code",
+                    "Mise à jour, optimisation et débogage, pour des bases de code qui vieillissent bien.",
+                    listOf("Code review", "Refactor", "Tests"), "r", geist, mono, serif, m) }
+            )
+            if (maxWidth >= WIDE_SECTION) {
+                Row(horizontalArrangement = Arrangement.spacedBy(16.dp), verticalAlignment = Alignment.Top) {
+                    cards.forEach { card -> card(Modifier.weight(1f)) }
+                }
+            } else {
+                Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
+                    cards.forEach { card -> card(Modifier) }
+                }
+            }
+        }
     }
 }
 
@@ -74,8 +86,9 @@ private fun SkillCard(
     geist: FontFamily,
     mono: FontFamily,
     serif: FontFamily,
+    modifier: Modifier = Modifier,
 ) {
-    Box(modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(22.dp)).border(0.5.dp, Rule, RoundedCornerShape(22.dp)).background(Paper)) {
+    Box(modifier = modifier.fillMaxWidth().clip(RoundedCornerShape(22.dp)).border(0.5.dp, Rule, RoundedCornerShape(22.dp)).background(Paper)) {
         Text(
             bg,
             fontFamily = serif, color = Ink.copy(alpha = 0.04f), fontSize = 200.sp,
@@ -84,7 +97,7 @@ private fun SkillCard(
         )
         Column(modifier = Modifier.padding(28.dp)) {
             Row(modifier = Modifier.fillMaxWidth().padding(bottom = 48.dp), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
-                Text(number, fontFamily = mono, color = Ink3, fontSize = 11.sp, letterSpacing = 1.2.sp)
+                Text(number, fontFamily = mono, color = Ink3, fontSize = 12.sp, letterSpacing = 1.2.sp)
                 Box(modifier = Modifier.size(8.dp).clip(CircleShape).background(Accent.copy(alpha = 0.85f)))
             }
             Text(title, fontFamily = geist, color = Ink, fontSize = 20.sp, fontWeight = FontWeight.Medium, letterSpacing = (-0.3).sp, lineHeight = 24.sp, modifier = Modifier.padding(bottom = 12.dp))
@@ -151,7 +164,7 @@ private fun TechRow(tech: Tech, geist: FontFamily, mono: FontFamily) {
             Text(tech.ico, fontFamily = mono, color = if (tech.color.luminance() > 0.4f) Ink else Color.White, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
         }
         Text(tech.name, fontFamily = geist, color = Ink, fontSize = 16.sp, fontWeight = FontWeight.Medium, letterSpacing = (-0.1).sp, modifier = Modifier.weight(1f))
-        Text(tech.cat.uppercase(), fontFamily = mono, color = Ink3, fontSize = 10.sp, letterSpacing = 0.6.sp)
+        Text(tech.cat.uppercase(), fontFamily = mono, color = Ink3, fontSize = 12.sp, letterSpacing = 0.6.sp)
         Text(tech.years, fontFamily = mono, color = Ink2, fontSize = 12.sp)
     }
 }

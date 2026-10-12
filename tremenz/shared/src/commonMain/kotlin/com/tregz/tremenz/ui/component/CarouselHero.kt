@@ -106,7 +106,7 @@ fun CarouselHero(
             Text(
                 text = CREDIT_LABEL,
                 color = Color.White.copy(alpha = 0.9f),
-                fontSize = 11.sp,
+                fontSize = 12.sp,
                 fontWeight = FontWeight.Medium
             )
         }

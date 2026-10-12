@@ -83,7 +83,7 @@ internal fun JeromeNavBar(
                     if (isWide) {
                         Column {
                             Text("Jérôme Robbins", fontFamily = geist, color = Ink, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, letterSpacing = (-0.2).sp, lineHeight = 17.sp)
-                            Text("DÉVELOPPEUR MOBILE", fontFamily = mono, color = Ink3, fontSize = 9.sp, letterSpacing = 1.2.sp, lineHeight = 13.sp)
+                            Text("DÉVELOPPEUR MOBILE", fontFamily = mono, color = Ink3, fontSize = 12.sp, letterSpacing = 1.2.sp, lineHeight = 13.sp)
                         }
                     }
                 }

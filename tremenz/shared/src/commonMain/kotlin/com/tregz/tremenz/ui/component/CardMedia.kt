@@ -73,7 +73,7 @@ fun CardMedia(
                 // Cover Image
                 MediaImage(
                     url = media.posterUrl,
-                    contentDescription = "Cover Image",
+                    contentDescription = null,
                     modifier = Modifier
                         .size(64.dp)
                         .clip(RoundedCornerShape(4.dp))

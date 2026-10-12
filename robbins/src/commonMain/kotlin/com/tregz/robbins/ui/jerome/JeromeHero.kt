@@ -124,7 +124,7 @@ private fun HeroEyebrow(pulse: Float, mono: FontFamily) {
             Box(modifier = Modifier.size((7f + pulse * 14f).dp).clip(CircleShape).background(Accent.copy(alpha = (1f - pulse) * 0.5f)))
             Box(modifier = Modifier.size(7.dp).clip(CircleShape).background(Accent))
         }
-        Text("Indisponible pour projets", fontFamily = mono, color = Ink3, fontSize = 11.sp, letterSpacing = 0.5.sp)
+        Text("Indisponible pour projets", fontFamily = mono, color = Ink3, fontSize = 12.sp, letterSpacing = 0.5.sp)
         Box(modifier = Modifier.width(32.dp).height(1.dp).background(Rule2))
     }
 }
@@ -205,7 +205,7 @@ private fun StatCell(
     modifier: Modifier = Modifier,
 ) {
     Column(modifier = modifier.padding(end = 12.dp, top = 20.dp, bottom = 20.dp)) {
-        Text(label, fontFamily = mono, color = Ink3, fontSize = 10.5.sp, letterSpacing = 1.2.sp, lineHeight = 14.sp)
+        Text(label, fontFamily = mono, color = Ink3, fontSize = 12.sp, letterSpacing = 1.2.sp, lineHeight = 14.sp)
         Spacer(Modifier.height(14.dp))
         Text(value, lineHeight = 30.sp, letterSpacing = (-0.5).sp)
         Spacer(Modifier.height(8.dp))

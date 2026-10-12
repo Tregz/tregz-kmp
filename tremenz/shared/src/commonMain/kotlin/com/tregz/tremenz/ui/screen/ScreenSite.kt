@@ -3,6 +3,8 @@ package com.tregz.tremenz.ui.screen
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.ui.Alignment
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.material3.PrimaryScrollableTabRow
 import androidx.compose.material3.Tab
 import androidx.compose.material3.Text
@@ -76,11 +78,13 @@ fun ScreenSite(
             }
         }
 
+        // Capped and centered so web paragraphs keep a readable line length on wide windows.
+        val pageModifier = Modifier.weight(1f).widthIn(max = 840.dp).align(Alignment.CenterHorizontally)
         when (selectedTabIndex) {
-            0 -> PageNews(modifier = Modifier.weight(1f))
-            1 -> PagePhotos(onOpenLink = onOpenLink, modifier = Modifier.weight(1f))
-            2 -> PageContact(onOpenLink = onOpenLink, modifier = Modifier.weight(1f))
-            3 -> PageAbout(onOpenLink = onOpenLink, modifier = Modifier.weight(1f))
+            0 -> PageNews(modifier = pageModifier)
+            1 -> PagePhotos(onOpenLink = onOpenLink, modifier = pageModifier)
+            2 -> PageContact(onOpenLink = onOpenLink, modifier = pageModifier)
+            3 -> PageAbout(onOpenLink = onOpenLink, modifier = pageModifier)
         }
     }
 }

@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.wrapContentWidth
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -58,7 +59,7 @@ fun Quiz(
                     textAlign = TextAlign.Center,
                     fontWeight = FontWeight.Bold,
                     modifier = Modifier.padding(horizontal = padding),
-                    autoSize = TextAutoSize.StepBased(minFontSize = 8.sp, maxFontSize = 16.sp),
+                    autoSize = TextAutoSize.StepBased(minFontSize = 14.sp, maxFontSize = 16.sp),
                     style = TextStyle(lineHeight = 1.5.em)
                 )
             }
@@ -82,13 +83,15 @@ fun Quiz(
                             onClick = null
                         )
 
+                        val isCorrect = isAnswerRevealed &&
+                            question().value.answers.first { it.second }.first == option.first
+                        // The check mark backs up the bold weight so the answer is not shown by weight alone.
                         Text(
-                            option.first,
+                            if (isCorrect) "\u2713 ${option.first}" else option.first,
                             modifier = Modifier.weight(1f).padding(start = 8.dp),
-                            fontWeight = if (isAnswerRevealed &&
-                                question().value.answers.first { it.second }.first == option.first
-                            )
-                                FontWeight.Bold else FontWeight.Normal
+                            fontWeight = if (isCorrect) FontWeight.Bold else FontWeight.Normal,
+                            color = if (isCorrect) MaterialTheme.colorScheme.primary
+                            else MaterialTheme.colorScheme.onSurface
                         )
                     }
                 }

@@ -365,7 +365,7 @@ fun App(
                                 IconButton(onClick = { showOutputDialog = true }) {
                                     Icon(
                                         painter = iconPainter(IconKey.OUTPUT),
-                                        contentDescription = "Output",
+                                        contentDescription = labelText(LabelKey.OUTPUT_TITLE),
                                         tint = scheme.onSurface
                                     )
                                 }

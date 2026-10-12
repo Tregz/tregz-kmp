@@ -13,19 +13,15 @@ import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
+import com.tregz.design.theme.TregzShapes
+import com.tregz.quiz.compose.ui.quizColorScheme
 
 @Composable
 fun Container(content: @Composable () -> Unit) {
-    MaterialTheme(colorScheme = MaterialTheme.colorScheme.copy(
-        primaryContainer = Color(0xFFECECEC),
-        onSurfaceVariant = Color(0xFF7A5710),
-        onPrimaryContainer = Color(0xFF492D0B),
-        primary = Color(0xFF214463)
-    )) {
+    MaterialTheme(colorScheme = quizColorScheme(), shapes = TregzShapes) {
         Surface(
-            color = MaterialTheme.colorScheme.primaryContainer,
+            color = MaterialTheme.colorScheme.surfaceContainerLow,
             modifier = Modifier.fillMaxSize()
         ) {
             Scale {
