@@ -1,5 +1,8 @@
 package com.tregz.quiz.compose.ai
 
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import com.tregz.quiz.compose.io.model.Trivia
 
 interface Translator {
@@ -7,6 +10,6 @@ interface Translator {
     suspend fun localize(trivia: Trivia)
 
     companion object {
-        var isTranslating = false
+        var isTranslating by mutableStateOf(false)
     }
 }

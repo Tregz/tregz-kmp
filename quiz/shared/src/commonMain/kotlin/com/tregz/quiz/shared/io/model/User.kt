@@ -14,12 +14,12 @@ suspend fun User.retrieve(
 
     if (uid != data.uid) {
         logging.debug(User::class.simpleName, ::retrieve.name, "Update uid: $uid")
-        collection.document(document.id).updateFields { "uid" to uid }
+        collection.document(document.id).updateFields { User.UID to uid }
         data.uid = uid
     }
 
     if (name != data.name) {
-        collection.document(document.id).updateFields { "name" to name }
+        collection.document(document.id).updateFields { User.NAME to name }
         data = data.copy(name = name)
     }
     return data

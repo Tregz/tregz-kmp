@@ -16,8 +16,8 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flow
 
-class Interrogate : CloudExam {
-    private val file = Interrogate::class.simpleName
+class CloudInterrogate : CloudExam {
+    private val file = CloudInterrogate::class.simpleName
 
     private val collection: Flow<CollectionReference>
         get() = flow {
@@ -27,12 +27,12 @@ class Interrogate : CloudExam {
         }
 
     override suspend fun all() : List<String> {
-        return collection.first().get().documents.map { it.get<String>("name") }
+        return collection.first().get().documents.map { it.get<String>(Trivia.NAME) }
     }
 
     override suspend fun exists(subject: String) : Boolean {
         return collection.first().where {
-            "name".equalTo(subject)
+            Trivia.NAME.equalTo(subject)
         }.get().documents.isNotEmpty()
     }
 
@@ -42,9 +42,9 @@ class Interrogate : CloudExam {
 
     override suspend fun insert(id: String, data: Ask) {
         val document = collection.first().document(id)
-        val questions = document.get().get<List<Ask>>("questions")
+        val questions = document.get().get<List<Ask>>(Trivia.QUESTIONS)
         val updated = questions + data
-        document.updateFields { "questions" to updated }
+        document.updateFields { Trivia.QUESTIONS to updated }
         if (language.code != "en")
             data.localize(id)
     }
@@ -67,7 +67,7 @@ class Interrogate : CloudExam {
         onAppend: suspend (Trivia) -> Unit,
         onLocalize: suspend (Trivia) -> Unit) : Trivia? {
         val snapshots = collection.first().where {
-            "name".equalTo(subject)
+            Trivia.NAME.equalTo(subject)
         }.get().documents
         try {
             val snapshot = snapshots.firstOrNull()
@@ -98,6 +98,7 @@ class Interrogate : CloudExam {
                     data.questions = questions.zip(list) { question, translation ->
                         question.copy(inquiry = translation.inquiry, options = translation.options)
                     }
+                    data.translated = it.isNotEmpty()
                 } ?: run {
                     logging.debug(file, ::retrieve.name, "Will be localized")
                     onLocalize(data)
@@ -115,7 +116,7 @@ class Interrogate : CloudExam {
         logging.debug(file, ::update.name, "Id: $id at position: $position")
         if (id == null) return
         val document = collection.first().document(id)
-        val questions = document.get().get<List<Ask>>("questions")
+        val questions = document.get().get<List<Ask>>(Trivia.QUESTIONS)
         try {
             if (success)
                 questions[position].score += 1
@@ -123,6 +124,6 @@ class Interrogate : CloudExam {
         } catch (ex: Exception) {
             logging.debug(file, "upload", ex.message)
         }
-        document.updateFields { "questions" to questions }
+        document.updateFields { Trivia.QUESTIONS to questions }
     }
 }

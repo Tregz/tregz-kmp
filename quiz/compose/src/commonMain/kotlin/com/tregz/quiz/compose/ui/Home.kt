@@ -2,15 +2,11 @@ package com.tregz.quiz.compose.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.rememberScrollState
@@ -38,7 +34,7 @@ import com.tregz.quiz.compose.io.cloud.CloudBackendPreview
 import com.tregz.quiz.compose.ui.component.Toolbar
 import com.tregz.quiz.compose.ui.popup.PopupFailure
 
-private val TWO_PANE_WIDTH = 840.dp
+private val PAGER_HEIGHT = 420.dp
 
 @Composable
 fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intelligence) {
@@ -66,132 +62,101 @@ fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intellig
     console.log("Home", "Create", "isPreview $isPreview")
 
     Theme {
-        BoxWithConstraints(Modifier.fillMaxSize()) {
-            // Width is measured inside the density scale, so a phone stays single-pane and a tablet
-            // or desktop window shows Quiz next to Settings and Profile.
-            val isTwoPane = maxWidth >= TWO_PANE_WIDTH
-            val settingsPane: @Composable () -> Unit = {
-                Settings(
-                    { subject },
-                    { presenter.all() },
-                    { players },
+        val settingsPane: @Composable () -> Unit = {
+            Settings(
+                { subject },
+                { presenter.all() },
+                { players },
+                { strings },
+                { trivia },
+                { subject, isValid ->
+                    presenter.submit(subject, isValid)
+                }, {
+                    presenter.translate(trivia)
+                })
+        }
+        val quizPane: @Composable () -> Unit = {
+            Quiz(
+                { trivia },
+                { user },
+                { question },
+                { strings },
+                { success, onUpdated -> presenter.record(success, { onUpdated() }) },
+                { presenter.next() })
+        }
+        val profilePane: @Composable () -> Unit = {
+            val context = runtime.getContext()
+            var failure by remember { mutableStateOf(strings.txErrorTitle) }
+            var showDialog by remember { mutableStateOf(false) }
+            if (showDialog) {
+                PopupFailure(
+                    failure,
                     { strings },
-                    { trivia },
-                    { subject, isValid ->
-                        presenter.submit(subject, isValid)
-                    }, {
-                        presenter.translate(trivia)
-                    })
-            }
-            val quizPane: @Composable () -> Unit = {
-                Quiz(
-                    { trivia },
-                    { user },
-                    { question },
-                    { strings },
-                    { success, onUpdated -> presenter.record(success, { onUpdated() }) },
-                    { presenter.next() })
-            }
-            val profilePane: @Composable () -> Unit = {
-                val context = runtime.getContext()
-                var failure by remember { mutableStateOf(strings.txErrorTitle) }
-                var showDialog by remember { mutableStateOf(false) }
-                if (showDialog) {
-                    PopupFailure(
-                        failure,
-                        { strings },
-                        { showDialog = false }
-                    )
-                }
-                Profile(
-                    { user },
-                    { strings },
-                    { trivia },
-                    {
-                        presenter.login(context) { error ->
-                            failure = error
-                            showDialog = true
-                        }
-                    },
-                    {
-                        presenter.first(it)
-                    })
-            }
-
-            Column(
-                modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()),
-                horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.Center
-            ) {
-                Spacer(modifier = Modifier.height(24.dp))
-
-                val state = rememberPagerState(pageCount = { Route.entries.size }, initialPage = Route.Quiz.page)
-                val toLogin = suspend {
-                    if (!isTwoPane) {
-                        if (state.currentPage != Route.Profile.page) {
-                            state.animateScrollToPage(Route.Profile.page)
-                        } else {
-                            state.animateScrollToPage(Route.Quiz.page)
-                        }
-                    }
-                }
-                val toQuiz = suspend {
-                    if (!isTwoPane && state.currentPage != Route.Quiz.page) {
-                        state.animateScrollToPage(Route.Quiz.page)
-                    }
-                }
-                val toSettings = suspend {
-                    if (isTwoPane) {
-                        presenter.update()
-                    } else if (state.currentPage != Route.Settings.page) {
-                        state.animateScrollToPage(Route.Settings.page)
-                        presenter.update()
-                    } else {
-                        state.animateScrollToPage(Route.Quiz.page)
-                    }
-                }
-                Toolbar(
-                    { subject },
-                    { user },
-                    { strings },
-                    toLogin,
-                    toQuiz,
-                    toSettings
+                    { showDialog = false }
                 )
-
-                Spacer(modifier = Modifier.height(4.dp))
-
-                if (isTwoPane) {
-                    Row(
-                        modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp),
-                        horizontalArrangement = Arrangement.spacedBy(24.dp),
-                        verticalAlignment = Alignment.Top
-                    ) {
-                        Box(modifier = Modifier.weight(1.4f), contentAlignment = Alignment.TopCenter) {
-                            quizPane()
-                        }
-                        Column(
-                            modifier = Modifier.weight(1f),
-                            horizontalAlignment = Alignment.CenterHorizontally,
-                            verticalArrangement = Arrangement.spacedBy(24.dp)
-                        ) {
-                            settingsPane()
-                            profilePane()
-                        }
+            }
+            Profile(
+                { user },
+                { strings },
+                { trivia },
+                {
+                    presenter.login(context) { error ->
+                        failure = error
+                        showDialog = true
                     }
+                },
+                {
+                    presenter.first(it)
+                })
+        }
+
+        Column(
+            modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()),
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.Center
+        ) {
+            Spacer(modifier = Modifier.height(24.dp))
+
+            val state = rememberPagerState(pageCount = { Route.entries.size }, initialPage = Route.Quiz.page)
+            val toLogin = suspend {
+                if (state.currentPage != Route.Profile.page) {
+                    state.animateScrollToPage(Route.Profile.page)
                 } else {
-                    HorizontalPager(
-                        state = state,
-                        modifier = Modifier.heightIn(300.dp),
-                        verticalAlignment = Alignment.CenterVertically
-                    ) { page ->
-                        Box(contentAlignment = Alignment.Center, modifier = Modifier.fillMaxWidth()) {
-                            when (page) {
-                                Route.Settings.page -> settingsPane()
-                                Route.Quiz.page -> quizPane()
-                                Route.Profile.page -> profilePane()
-                            }
-                        }
+                    state.animateScrollToPage(Route.Quiz.page)
+                }
+            }
+            val toQuiz = suspend {
+                if (state.currentPage != Route.Quiz.page) {
+                    state.animateScrollToPage(Route.Quiz.page)
+                }
+            }
+            val toSettings = suspend {
+                if (state.currentPage != Route.Settings.page) {
+                    state.animateScrollToPage(Route.Settings.page)
+                    presenter.update()
+                } else {
+                    state.animateScrollToPage(Route.Quiz.page)
+                }
+            }
+            Toolbar(
+                { subject },
+                { user },
+                { strings },
+                toLogin,
+                toQuiz,
+                toSettings
+            )
+
+            HorizontalPager(
+                state = state,
+                modifier = Modifier.height(PAGER_HEIGHT),
+                verticalAlignment = Alignment.Top
+            ) { page ->
+                Box(contentAlignment = Alignment.TopCenter, modifier = Modifier.fillMaxWidth()) {
+                    when (page) {
+                        Route.Settings.page -> settingsPane()
+                        Route.Quiz.page -> quizPane()
+                        Route.Profile.page -> profilePane()
                     }
                 }
             }

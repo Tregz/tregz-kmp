@@ -3,7 +3,7 @@ rules_version = '2';
 // Security Rules for the tregz-web project (web, Android and iOS all share it).
 //
 // These mirror what the client actually does today: every read/write path calls
-// signInAnonymously() first (see CloudMember, Interrogate, Localize), so requiring
+// signInAnonymously() first (see CloudMember, CloudInterrogate, CloudLocalize), so requiring
 // auth costs nothing and closes the door on unauthenticated traffic.
 //
 // Known limits, deliberate rather than overlooked:

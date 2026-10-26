@@ -52,6 +52,16 @@
           { "key": "Cache-Control", "value": "public, max-age=86400" }
         ]
       }
+    ],
+    "rewrites": [
+      {
+        "source": "/quiz/**",
+        "function": "renderQuiz"
+      },
+      {
+        "source": "/sitemap-quizzes.xml",
+        "function": "renderQuizSitemap"
+      }
     ]
   }
 }

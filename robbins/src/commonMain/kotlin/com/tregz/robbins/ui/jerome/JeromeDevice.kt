@@ -39,7 +39,7 @@ import androidx.compose.ui.unit.sp
 // ── Device section — phone mockup + floating chips ────────────────────────────
 
 @Composable
-internal fun DeviceSection(
+internal fun JeromeDevice(
     geist: FontFamily,
     mono: FontFamily,
     serif: FontFamily,

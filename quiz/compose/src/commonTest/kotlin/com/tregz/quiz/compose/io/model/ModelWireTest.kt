@@ -46,6 +46,14 @@ class ModelWireTest {
     }
 
     @Test
+    fun fieldNameConstantsMatchTheSerializedKeys() {
+        val trivia = Trivia.serializer().descriptor
+        assertEquals(listOf(Trivia.NAME, Trivia.QUESTIONS), List(trivia.elementsCount) { trivia.getElementName(it) })
+        val user = User.serializer().descriptor.let { d -> List(d.elementsCount) { d.getElementName(it) } }
+        assertEquals(true, User.NAME in user && User.UID in user)
+    }
+
+    @Test
     fun stringsKeysAreStableUnlessVersionIsBumped() {
         // Translated bundles are cached per key set under VERSION_INT: change one, bump the other.
         val checksum = Strings.en.keys.sorted().joinToString("|").fold(7) { h, c -> h * 31 + c.code }

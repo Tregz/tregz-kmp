@@ -8,6 +8,30 @@
     <meta name="description" content="Request deletion of your Tregz account and personal data. Send the request by email and we process it within 30 days.">
     <link rel="canonical" href="https://tregz.com/delete-account.html">
     <link rel="icon" type="image/png" href="/favicon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Tregz">
+    <meta property="og:url" content="https://tregz.com/delete-account.html">
+    <meta property="og:title" content="Delete Account – Tregz">
+    <meta property="og:description" content="Request deletion of your Tregz account and personal data. Send the request by email and we process it within 30 days.">
+    <meta property="og:image" content="https://tregz.com/og-image.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Delete Account – Tregz">
+    <meta name="twitter:description" content="Request deletion of your Tregz account and personal data. Send the request by email and we process it within 30 days.">
+    <meta name="twitter:image" content="https://tregz.com/og-image.jpg">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Delete Account – Tregz",
+      "url": "https://tregz.com/delete-account.html",
+      "description": "Request deletion of your Tregz account and personal data.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Tregz",
+        "url": "https://tregz.com/"
+      }
+    }
+    </script>
     <style>
         *, *::before, *::after { box-sizing: border-box; }
         body {
@@ -127,11 +151,17 @@
     </ol>
     <p>Please note:</p>
     <ul>
-        <li>Deletion is permanent and cannot be undone.</li>
-        <li>Any active subscriptions should be cancelled before requesting deletion.</li>
-        <li>We may retain certain data where required by law or for legitimate business purposes
-            (e.g., fraud prevention, legal obligations).</li>
+        <li><strong>Irreversible action</strong>: Account deletion is permanent and cannot be undone. All saved scores, trivia progress, and player configurations will be permanently cleared from our servers.</li>
+        <li><strong>Data removed</strong>: When processed, we delete your email address, authentication credentials, user document in Cloud Firestore, and any recorded question histories.</li>
+        <li><strong>Leaderboard records</strong>: Your high scores and historical rankings will be anonymized or detached from your personal identity.</li>
+        <li><strong>Subscription cancellation</strong>: If you have active app store subscriptions through Google Play or Apple App Store, please ensure you cancel them through your device's subscription settings before requesting deletion.</li>
+        <li><strong>Legal requirements</strong>: We may retain minimal transactional logs only where required by applicable laws or for legitimate compliance purposes (such as fraud prevention and audit trails).</li>
     </ul>
+
+    <h2>GDPR and CCPA Data Subject Rights</h2>
+    <p>
+        Under data protection legislation including the General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA), you maintain the fundamental right to erasure ("right to be forgotten"). If you prefer to submit your request without using the web form below, you can email our privacy officer directly at <a href="mailto:privacy@tregz.com">privacy@tregz.com</a> with the subject line <em>"Data Erasure Request"</em> from your registered account address. We respond to all formal verified inquiries within 30 days.
+    </p>
 
     <form id="deletion-form" novalidate>
         <label for="email">Email address associated with your account</label>
@@ -165,6 +195,9 @@
     <p style="margin-top:2.5rem; font-size:0.85rem; color:#666;">
         Questions? Contact us at <a href="mailto:privacy@tregz.com">privacy@tregz.com</a>.
     </p>
+    <footer>
+        <p style="margin-top: 3rem; font-size: 0.85rem; color: #888;">&copy; Tregz. All rights reserved. <a href="/">Home</a> &bull; <a href="/privacy.html">Privacy Policy</a></p>
+    </footer>
 </main>
 
 <script>

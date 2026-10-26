@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.Spacer
@@ -36,9 +37,6 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.minimumInteractiveComponentSize
 import androidx.compose.foundation.layout.Row
-import androidx.compose.material3.NavigationRail
-import androidx.compose.material3.NavigationRailItem
-import androidx.compose.material3.NavigationRailItemDefaults
 import com.tregz.design.motion.MotionSpring
 import com.tregz.design.motion.isReducedMotion
 import com.tregz.design.window.WindowProvider
@@ -85,9 +83,6 @@ import com.tregz.tremenz.ui.area.nextTabExpanded
 import com.tregz.tremenz.ui.area.playerHeight
 import com.tregz.tremenz.ui.area.tabContentHeight
 import com.tregz.tremenz.ui.area.tabTopPadding
-
-/** Share of a two-pane window the player takes, the browsing pane getting the rest. */
-private const val PLAYER_PANE_WEIGHT = 1.3f
 
 /**
  * The app shell, shared by every target: the scaffold, the navigation bar, the persistent player
@@ -291,41 +286,6 @@ fun App(
 
     WindowProvider { windowClass ->
         Row(modifier = Modifier.fillMaxSize()) {
-            if (!isInfoOpen && routes.size > 1 && windowClass.hasRail) {
-                NavigationRail(
-                    containerColor = scheme.surface,
-                    contentColor = scheme.primary
-                ) {
-                    Spacer(modifier = Modifier.weight(1f))
-                    routes.forEach { destination ->
-                        val title = labelText(destination.label)
-                        NavigationRailItem(
-                            selected = route == destination,
-                            onClick = { onDestinationClick(destination) },
-                            icon = {
-                                Icon(
-                                    painter = iconPainter(destination.icon),
-                                    contentDescription = title
-                                )
-                            },
-                            label = {
-                                Text(
-                                    text = title,
-                                    fontWeight = FontWeight.Bold
-                                )
-                            },
-                            colors = NavigationRailItemDefaults.colors(
-                                selectedIconColor = scheme.primary,
-                                selectedTextColor = scheme.primary,
-                                indicatorColor = scheme.primary.copy(alpha = 0.2f),
-                                unselectedIconColor = scheme.onSurfaceVariant,
-                                unselectedTextColor = scheme.onSurfaceVariant
-                            )
-                        )
-                    }
-                    Spacer(modifier = Modifier.weight(1f))
-                }
-            }
             Scaffold(
                 modifier = Modifier.weight(1f),
                 topBar = {
@@ -337,7 +297,7 @@ fun App(
                                 Icon(
                                     painter = iconPainter(IconKey.TREMENZ),
                                     contentDescription = labelText(LabelKey.ACTION_SHARE),
-                                    tint = scheme.onSurface,
+                                    tint = Color.White,
                                     modifier = Modifier.size(28.dp)
                                 )
                             }
@@ -347,16 +307,18 @@ fun App(
                                 painter = iconPainter(IconKey.WORDMARK),
                                 contentDescription = "Tremenz",
                                 tint = scheme.primary,
+                                // Horizontal padding keeps the wordmark off the leading and trailing buttons;
+                                // the height cap lets it shrink to the slot width on small screens.
                                 modifier = Modifier
-                                    .height(64.dp)
-                                    .padding(vertical = 4.dp)
-                                    .aspectRatio(712.8f / 126.44f, matchHeightConstraintsFirst = true)
+                                    .padding(horizontal = 12.dp, vertical = 4.dp)
+                                    .heightIn(max = 56.dp)
+                                    .aspectRatio(712.8f / 126.44f)
                             )
                         },
                         colors = TopAppBarDefaults.topAppBarColors(
-                            containerColor = scheme.surface,
-                            navigationIconContentColor = scheme.onSurface,
-                            actionIconContentColor = scheme.onSurface
+                            containerColor = scheme.onPrimary,
+                            navigationIconContentColor = Color.White,
+                            actionIconContentColor = Color.White
                         ),
                         actions = {
                             MediaCast(
@@ -373,7 +335,7 @@ fun App(
                                     Icon(
                                         painter = iconPainter(IconKey.OUTPUT),
                                         contentDescription = labelText(LabelKey.OUTPUT_TITLE),
-                                        tint = scheme.onSurface
+                                        tint = Color.White
                                     )
                                 }
                             }
@@ -381,9 +343,9 @@ fun App(
                     )
                 },
                 bottomBar = {
-                    if (!isInfoOpen && routes.size > 1 && !windowClass.hasRail) {
+                    if (!isInfoOpen && routes.size > 1) {
                         NavigationBar(
-                            containerColor = scheme.surface,
+                            containerColor = scheme.surfaceContainerHigh,
                             contentColor = scheme.primary
                         ) {
                             routes.forEach { destination ->
@@ -433,11 +395,8 @@ fun App(
                         .background(scheme.background)
                 ) {
                     val hasPlayer = !isInfoOpen && (route.hasPlayer || currentMedia != null)
-                    // Wide windows put the player and the browsing pane side by side, so nothing is ever
-                    // lifted over the player there.
-                    val isTwoPane = hasPlayer && windowClass.hasTwoPanes
                     val availableTabHeight = tabContentHeight(maxWidth, maxHeight, hasPlayer)
-                    val isConstrained = !isTwoPane && isTabConstrained(availableTabHeight, hasPlayer)
+                    val isConstrained = isTabConstrained(availableTabHeight, hasPlayer)
 
                     SideEffect {
                         if (canExpandTabs != isConstrained) {
@@ -450,7 +409,9 @@ fun App(
 
                     val actualPlayerHeight = playerHeight(maxWidth, hasPlayer, maxHeight)
 
-                    val topPadding by animateDpAsState(
+                    // The expressive spring overshoots its target, which dips below zero when the overlay
+                    // settles flush with the top, and padding rejects negative values.
+                    val animatedTopPadding by animateDpAsState(
                         targetValue = tabTopPadding(
                             playerHeight = actualPlayerHeight,
                             isExpanded = hasPlayer && isTabExpanded,
@@ -460,6 +421,7 @@ fun App(
                         animationSpec = MotionSpring.spatial(isReducedMotion()),
                         label = "TabTopPadding"
                     )
+                    val topPadding = animatedTopPadding.coerceAtLeast(0.dp)
 
                     val playAndCollapse: (ModelData.Media) -> Unit = { media ->
                         isTabExpanded = false
@@ -550,56 +512,34 @@ fun App(
                         }
                     }
 
-                    if (isTwoPane) {
-                        Row(modifier = Modifier.fillMaxSize()) {
+                    // 16:9 Video/Audio Player container. It stays mounted while browsing a page-only
+                    // destination so that navigating away does not tear down playback.
+                    if (hasPlayer) {
+                        CompositionLocalProvider(
+                            LocalPlayerOverlayTop provides if (canExpandTabs) topPadding else null
+                        ) {
                             Box(
                                 modifier = Modifier
-                                    .weight(PLAYER_PANE_WEIGHT)
-                                    .fillMaxHeight()
+                                    .fillMaxWidth()
+                                    .height(actualPlayerHeight)
                                     .background(Color.Black),
                                 contentAlignment = Alignment.Center
                             ) {
-                                player(Modifier.fillMaxWidth().aspectRatio(16f / 9f))
-                            }
-                            Box(
-                                modifier = Modifier
-                                    .weight(1f)
-                                    .fillMaxHeight()
-                                    .background(scheme.background)
-                            ) {
-                                screens()
+                                player(Modifier.fillMaxHeight().aspectRatio(16f / 9f))
                             }
                         }
-                    } else {
-                        // 16:9 Video/Audio Player container. It stays mounted while browsing a page-only
-                        // destination so that navigating away does not tear down playback.
-                        if (hasPlayer) {
-                            CompositionLocalProvider(
-                                LocalPlayerOverlayTop provides if (canExpandTabs) topPadding else null
-                            ) {
-                                Box(
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .height(actualPlayerHeight)
-                                        .background(Color.Black),
-                                    contentAlignment = Alignment.Center
-                                ) {
-                                    player(Modifier.fillMaxHeight().aspectRatio(16f / 9f))
-                                }
-                            }
-                        }
+                    }
 
-                        // Drawn over the player, opaque, and inset from the top by everything the player
-                        // takes until a tab click asks for the whole box. The player underneath is
-                        // untouched either way: same constraints, same composition, no remount.
-                        Box(
-                            modifier = Modifier
-                                .fillMaxSize()
-                                .padding(top = topPadding)
-                                .background(scheme.background)
-                        ) {
-                            screens()
-                        }
+                    // Drawn over the player, opaque, and inset from the top by everything the player
+                    // takes until a tab click asks for the whole box. The player underneath is
+                    // untouched either way: same constraints, same composition, no remount.
+                    Box(
+                        modifier = Modifier
+                            .fillMaxSize()
+                            .padding(top = topPadding)
+                            .background(scheme.background)
+                    ) {
+                        screens()
                     }
                 }
             }

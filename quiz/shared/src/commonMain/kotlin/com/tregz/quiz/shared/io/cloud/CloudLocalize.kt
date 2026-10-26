@@ -8,8 +8,8 @@ import dev.gitlive.firebase.Firebase
 import dev.gitlive.firebase.auth.auth
 import dev.gitlive.firebase.firestore.firestore
 
-class Localize : CloudInterpret {
-    private val file = Localize::class.simpleName
+class CloudLocalize : CloudInterpret {
+    private val file = CloudLocalize::class.simpleName
 
     override suspend fun retrieve() : Strings? {
         if (Firebase.auth.currentUser == null) Firebase.auth.signInAnonymously()

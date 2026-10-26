@@ -37,7 +37,7 @@ import org.jetbrains.compose.resources.painterResource
 // ── Section helpers ───────────────────────────────────────────────────────────
 
 @Composable
-internal fun SectionTag(n: String, label: String, mono: FontFamily) {
+internal fun JeromeTitle(n: String, label: String, mono: FontFamily) {
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         Box(modifier = Modifier.size(24.dp).clip(CircleShape).border(0.5.dp, Rule2, CircleShape), contentAlignment = Alignment.Center) {
             Text(n, fontFamily = mono, color = Ink2, fontSize = 12.sp)

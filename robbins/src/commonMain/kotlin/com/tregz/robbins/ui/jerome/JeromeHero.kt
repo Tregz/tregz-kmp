@@ -87,7 +87,7 @@ internal fun JeromeHero(
                         Spacer(Modifier.height(40.dp))
                     }
                     Box(modifier = Modifier.weight(0.85f), contentAlignment = Alignment.BottomEnd) {
-                        DeviceSection(geist, mono, serif)
+                        JeromeDevice(geist, mono, serif)
                     }
                 }
                 HeroStats(geist, mono, serif)
@@ -103,7 +103,7 @@ internal fun JeromeHero(
                     HeroActions(geist, onNavigate)
                     Spacer(Modifier.height(32.dp))
                 }
-                DeviceSection(geist, mono, serif)
+                JeromeDevice(geist, mono, serif)
                 Column(modifier = Modifier.padding(horizontal = 24.dp)) {
                     HeroStats(geist, mono, serif)
                     Spacer(Modifier.height(40.dp))

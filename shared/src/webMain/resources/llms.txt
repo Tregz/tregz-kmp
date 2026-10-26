@@ -4,9 +4,21 @@
 
 ## Pages
 
-- [Tregz Quiz](https://tregz.com/): the web app. A subject can be preselected with `?quiz=<subject>`. The app is drawn on a canvas by JavaScript, so this file and the pages below are the crawlable description.
+- [Tregz Quiz](https://tregz.com/): the web app. A subject can be preselected with `?quiz=<subject>`. The app is drawn on a canvas by JavaScript, and the pages below provide crawlable, semantic content for AI assistants and search bots.
 - [Privacy policy](https://tregz.com/privacy.html)
 - [Delete your account and data](https://tregz.com/delete-account.html)
+- [Dynamic Quizzes Sitemap](https://tregz.com/sitemap-quizzes.xml): automatically lists all user-created and community quiz subjects.
+
+## Curated Quizzes
+
+- [Quiz Directory](https://tregz.com/quiz/): complete index of trivia and knowledge quizzes.
+- [Artificial Intelligence Quiz](https://tregz.com/quiz/ai.html): 99 questions on machine learning, neural networks, and AI history.
+- [The Beatles Trivia Quiz](https://tregz.com/quiz/the-beatles.html): 100 questions on Fab Four history, band members, and albums.
+- [Rock Alternatif & Grunge Quiz](https://tregz.com/quiz/rock-alternatif.html): 100 questions on Nirvana, Pearl Jam, post-punk, and 90s alt-rock.
+- [Musique Country Quiz](https://tregz.com/quiz/musique-country.html): 100 questions on Nashville legends, Johnny Cash, and country hits.
+- [Côte d'Ivoire Quiz](https://tregz.com/quiz/cote-divoire.html): 100 questions on Ivorian geography, culture, and history.
+- [Simaudio MOON Audio Quiz](https://tregz.com/quiz/simaudio.html): 100 audiophile questions on high-end sound engineering, amplifiers, and DACs.
+- [Joe Dwët Filé Quiz](https://tregz.com/quiz/joe-dwet-file.html): 99 questions on contemporary zouk, urban music, and artist discography.
 
 ## Café Coding
 

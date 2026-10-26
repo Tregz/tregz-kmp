@@ -89,7 +89,7 @@ fun Jerome(onBack: () -> Unit) {
                 JeromeFooter(mono)
             }
         }
-        JeromeNavBar(
+        JeromeNav(
             onBack    = onBack,
             geist     = geist, mono = mono, serif = serif,
             onNavigate = navigate

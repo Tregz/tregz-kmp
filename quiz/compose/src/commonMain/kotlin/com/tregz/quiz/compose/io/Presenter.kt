@@ -203,7 +203,7 @@ class Presenter(
         scope.launch {
             if (language.code != "en") {
                 intelligence.translator?.localize(trivia)
-                _trivia.value = trivia
+                _trivia.value = trivia.copy(translated = trivia.translated)
                 first()
             }
         }

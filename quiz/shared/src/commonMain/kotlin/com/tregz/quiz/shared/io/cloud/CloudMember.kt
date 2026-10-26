@@ -11,8 +11,8 @@ import dev.gitlive.firebase.auth.auth
 import dev.gitlive.firebase.firestore.Direction
 import dev.gitlive.firebase.firestore.firestore
 
-class Member : CloudAccount {
-    private val file = Member::class.simpleName
+class CloudMember : CloudAccount {
+    private val file = CloudMember::class.simpleName
 
     override fun current() : User {
         return try {

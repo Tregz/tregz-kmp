@@ -1,13 +1,18 @@
 package com.tregz.quiz.compose.io.model
 
+import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.Transient
 
 @Serializable
 data class Trivia(
-    val name: String,
-    var questions: List<Ask>,
-    @Transient var user: () -> User = { User(null, null, null) }) {
+    @SerialName(NAME) val name: String,
+    @SerialName(QUESTIONS) var questions: List<Ask>,
+    @Transient var translated: Boolean = false,
+    @Transient var user: () -> User = { User(null, null, null) }
+) {
+    constructor(name: String, questions: List<Ask>, user: () -> User) :
+        this(name, questions, false, user)
 
     val difficults: Int
         get() = questions.count { it.difficulty == Difficulty.Expert }
@@ -24,8 +29,11 @@ data class Trivia(
             return indexed ?: emptyList()
         }
 
-    @Transient
-    var translated: Boolean = false
+    companion object {
+        /** Firestore field names, shared with the queries and partial updates that address them. */
+        const val NAME = "name"
+        const val QUESTIONS = "questions"
+    }
 
     fun first(default: Ask): IndexedValue<Ask> =
         shuffled.firstOrNull() ?: IndexedValue(0, default)

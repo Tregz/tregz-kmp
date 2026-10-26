@@ -15,8 +15,6 @@ import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flow
-import kotlinx.serialization.Serializable
-import kotlinx.serialization.json.Json
 
 /**
  * Remote API implementation of [AudioSeparator] that uploads audio data
@@ -27,16 +25,6 @@ class RemoteApiSeparator(
     private val apiUrl: String,
     private val apiKey: String? = null
 ) : AudioSeparator {
-
-    @Serializable
-    private data class SeparationResponse(
-        val success: Boolean,
-        val vocalUrl: String? = null,
-        val instrumentalUrl: String? = null,
-        val error: String? = null
-    )
-
-    private val json = Json { ignoreUnknownKeys = true }
 
     override suspend fun separate(
         audioData: ByteArray,
@@ -122,7 +110,7 @@ class RemoteApiSeparator(
         val contentType = httpResponse.contentType()
         if (contentType?.match(ContentType.Application.Json) == true) {
             val jsonText = httpResponse.bodyAsText()
-            val result = json.decodeFromString<SeparationResponse>(jsonText)
+            val result = RemoteResponse.parse(jsonText)
             
             if (!result.success || result.error != null) {
                 throw IllegalStateException("API error: ${result.error ?: "Unknown error"}")

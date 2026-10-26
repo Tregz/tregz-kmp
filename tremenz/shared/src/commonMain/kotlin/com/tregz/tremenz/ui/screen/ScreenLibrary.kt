@@ -11,8 +11,10 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.GridItemSpan
+import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
+import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -86,14 +88,16 @@ fun ScreenLibrary(
         }
     }
 
-    LazyColumn(
+    // Cards stay one per row until the pane can hold two of them side by side.
+    LazyVerticalGrid(
+        columns = GridCells.Adaptive(minSize = 400.dp),
         modifier = modifier
             .fillMaxWidth()
             .wrapContentWidth(Alignment.CenterHorizontally)
-            .widthIn(max = 840.dp)
+            .widthIn(max = 1200.dp)
     ) {
         // Header: Audio only switch
-        item {
+        item(span = { GridItemSpan(maxLineSpan) }) {
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -123,7 +127,7 @@ fun ScreenLibrary(
         }
 
         // Section 1: Apero
-        item {
+        item(span = { GridItemSpan(maxLineSpan) }) {
             SectionHeaderRow(
                 title = labelText(LabelKey.CHANNEL_APERO),
                 icon = IconKey.WINE,
@@ -139,7 +143,7 @@ fun ScreenLibrary(
         }
 
         // Section 2: Bistro
-        item {
+        item(span = { GridItemSpan(maxLineSpan) }) {
             SectionHeaderRow(
                 title = labelText(LabelKey.CHANNEL_BISTRO),
                 icon = IconKey.BEER,
@@ -155,7 +159,7 @@ fun ScreenLibrary(
         }
 
         // Section 3: Club
-        item {
+        item(span = { GridItemSpan(maxLineSpan) }) {
             SectionHeaderRow(
                 title = labelText(LabelKey.CHANNEL_CLUB),
                 icon = IconKey.COCKTAIL,

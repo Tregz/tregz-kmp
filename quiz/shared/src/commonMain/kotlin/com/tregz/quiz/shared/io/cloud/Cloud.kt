@@ -5,22 +5,17 @@ import com.tregz.quiz.compose.io.cloud.CloudBackend
 import com.tregz.quiz.compose.io.cloud.CloudExam
 import com.tregz.quiz.compose.io.cloud.CloudInterpret
 import com.tregz.quiz.compose.di.language
-import com.tregz.quiz.compose.ai.Localized
 import com.tregz.quiz.compose.di.console
-import com.tregz.quiz.compose.io.model.Ask
 import dev.gitlive.firebase.Firebase
 import dev.gitlive.firebase.analytics.analytics
-import dev.gitlive.firebase.auth.auth
-import dev.gitlive.firebase.firestore.FieldPath
-import dev.gitlive.firebase.firestore.firestore
 
 object Cloud : CloudBackend {
 
     private val file = Cloud::class.simpleName
 
-    override val account: CloudAccount by lazy { Member() }
-    override val exam: CloudExam by lazy { Interrogate() }
-    override val interpret: CloudInterpret by lazy { Localize() }
+    override val account: CloudAccount by lazy { CloudMember() }
+    override val exam: CloudExam by lazy { CloudInterrogate() }
+    override val interpret: CloudInterpret by lazy { CloudLocalize() }
 
     override fun initialize(platform: String) {
         try {

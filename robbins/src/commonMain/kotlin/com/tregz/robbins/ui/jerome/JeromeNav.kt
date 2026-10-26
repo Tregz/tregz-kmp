@@ -35,7 +35,7 @@ import androidx.compose.ui.unit.sp
 // ── Nav bar ───────────────────────────────────────────────────────────────────
 
 @Composable
-internal fun JeromeNavBar(
+internal fun JeromeNav(
     onBack: () -> Unit,
     geist: FontFamily,
     mono: FontFamily,

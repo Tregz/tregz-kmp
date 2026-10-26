@@ -1,5 +1,29 @@
-# Everything on tregz.com is public. AI and search crawlers are welcome.
+# Tregz Quiz & Coding Robots Policy
+# AI crawlers and search engine bots are welcome.
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
 User-agent: *
 Allow: /
 
 Sitemap: https://tregz.com/sitemap.xml
+Sitemap: https://tregz.com/sitemap-quizzes.xml

@@ -47,7 +47,7 @@ internal fun JeromeSkills(
 ) {
     Box(modifier = Modifier.fillMaxWidth().height(0.5.dp).background(Rule))
     Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 56.dp)) {
-        SectionTag("02", "Compétences", mono)
+        JeromeTitle("02", "Compétences", mono)
         SectionTitle(buildAnnotatedString {
             withStyle(SpanStyle(fontFamily = geist, color = Ink)) { append("Trois pratiques, ") }
             withStyle(SpanStyle(fontFamily = serif, color = Accent, fontStyle = FontStyle.Italic, fontWeight = FontWeight.Normal)) { append("un seul") }
@@ -135,7 +135,7 @@ internal fun JeromeExpertise(
 ) {
     Box(modifier = Modifier.fillMaxWidth().height(0.5.dp).background(Rule))
     Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 56.dp)) {
-        SectionTag("03", "Expérience & expertise", mono)
+        JeromeTitle("03", "Expérience & expertise", mono)
         SectionTitle(buildAnnotatedString {
             withStyle(SpanStyle(fontFamily = geist, color = Ink)) { append("Une ") }
             withStyle(SpanStyle(fontFamily = serif, color = Accent, fontStyle = FontStyle.Italic, fontWeight = FontWeight.Normal)) { append("pile") }

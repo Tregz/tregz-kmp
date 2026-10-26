@@ -67,7 +67,7 @@ fun Toolbar(
             contentDescription = strings().txTitle,
             modifier = Modifier
                 .minimumInteractiveComponentSize()
-                .clickable { scope.launch { toQuiz() } }
+                .clickable(interactionSource = null, indication = null) { scope.launch { toQuiz() } }
         )
 
         Column(
@@ -82,7 +82,7 @@ fun Toolbar(
                     modifier = Modifier
                         .width(120.dp)
                         .minimumInteractiveComponentSize()
-                        .clickable { scope.launch { toSettings() } }
+                        .clickable(interactionSource = null, indication = null) { scope.launch { toSettings() } }
                 )
                 Spacer(modifier = Modifier.width(40.dp))
                 Text(
@@ -92,7 +92,7 @@ fun Toolbar(
                     modifier = Modifier
                         .width(120.dp)
                         .minimumInteractiveComponentSize()
-                        .clickable { scope.launch { toLogin() } }
+                        .clickable(interactionSource = null, indication = null) { scope.launch { toLogin() } }
                 )
             }
             Row(modifier = Modifier.width(280.dp)) {
@@ -103,7 +103,7 @@ fun Toolbar(
                     modifier = Modifier
                         .width(120.dp)
                         .minimumInteractiveComponentSize()
-                        .clickable { scope.launch { toSettings() } }
+                        .clickable(interactionSource = null, indication = null) { scope.launch { toSettings() } }
                 )
                 Spacer(modifier = Modifier.width(40.dp))
                 Text(
@@ -114,7 +114,7 @@ fun Toolbar(
                     modifier = Modifier
                         .width(120.dp)
                         .minimumInteractiveComponentSize()
-                        .clickable { scope.launch { toLogin() } }
+                        .clickable(interactionSource = null, indication = null) { scope.launch { toLogin() } }
                 )
             }
         }

@@ -12,9 +12,9 @@ Scan of shared Kotlin serialization (no Room/SQLDelight in repo; "entities" are 
 
 ## Remaining
 1. Split quiz wire docs from session state (`TriviaSession`: shuffle, level ordering, answers). Keep `@SerialName`s; `ModelWireTest` is the safety net.
-2. `User.retrieve()` / `CloudInterrogate` use string field names in `updateFields` (`uid`, `name`, `questions`); derive from the serializer descriptor when the wire docs are split.
-3. Miksing `RemoteApiSeparator.SeparationResponse` is private; promote to a public DTO with a contract test.
-4. Polyglot `PolyglotCache.retrieve` reads `version` then decodes the bundle (two reads).
+2. ~~String field names in `updateFields`~~ done: `Trivia.NAME/QUESTIONS` and `User.NAME/UID` are `@SerialName` constants used by the queries and partial updates; `ModelWireTest` checks them against the serializer descriptors.
+3. ~~Miksing `SeparationResponse` private~~ done: `RemoteResponse` (internal, `remote/RemoteResponse.kt`) with unknown-key, API-error and missing-URL contract tests.
+4. Polyglot `PolyglotCache.retrieve` reads `version` then decodes the bundle: left as is on purpose. Both read the same local snapshot (no extra network), and `PolyglotBundle.version` defaults to 1, so decoding once would treat a document missing `version` as v1 instead of invalidating it.
 
 ## Verify
 `./gradlew :tremenz:shared:testAndroidHostTest :tremenz:shared:compileKotlinJs :tremenz:android:assembleDebug :quiz:compose:testAndroidHostTest :quiz:compose:jsNodeTest :quiz:shared:testAndroidHostTest :quiz:shared:jsNodeTest`

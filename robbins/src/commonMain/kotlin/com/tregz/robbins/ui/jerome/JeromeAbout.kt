@@ -38,7 +38,7 @@ internal fun JeromeAbout(
     serif: FontFamily,
 ) {
     Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 56.dp)) {
-        SectionTag("01", "Profil", mono)
+        JeromeTitle("01", "Profil", mono)
         SectionTitle(buildAnnotatedString {
             withStyle(SpanStyle(fontFamily = geist, color = Ink)) { append("À ") }
             withStyle(SpanStyle(fontFamily = serif, color = Accent, fontStyle = FontStyle.Italic, fontWeight = FontWeight.Normal)) { append("propos") }

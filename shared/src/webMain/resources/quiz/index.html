@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Tregz Quiz Directory – Trivia & Knowledge Quizzes</title>
+  <meta name="description" content="Explore curated trivia quizzes on Artificial Intelligence, The Beatles, Alternative Rock, Country Music, Côte d'Ivoire, and High-End Audio. Free online quiz library.">
+  <link rel="canonical" href="https://tregz.com/quiz/">
+  <link rel="icon" type="image/png" href="/favicon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tregz Quiz">
+  <meta property="og:url" content="https://tregz.com/quiz/">
+  <meta property="og:title" content="Tregz Quiz Directory – Trivia & Knowledge Quizzes">
+  <meta property="og:description" content="Explore curated quizzes on Artificial Intelligence, The Beatles, Alternative Rock, Country Music, Côte d'Ivoire, and High-End Audio.">
+  <meta property="og:image" content="https://tregz.com/og-image.jpg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tregz Quiz Directory – Trivia & Knowledge Quizzes">
+  <meta name="twitter:description" content="Explore curated quizzes on Artificial Intelligence, The Beatles, Alternative Rock, Country Music, Côte d'Ivoire, and High-End Audio.">
+  <meta name="twitter:image" content="https://tregz.com/og-image.jpg">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Tregz Quiz Directory – Trivia & Knowledge Quizzes",
+  "description": "Explore curated AI and expert-crafted trivia quizzes across science, music, history, and engineering.",
+  "url": "https://tregz.com/quiz/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Tregz",
+    "url": "https://tregz.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Tregz Quiz",
+      "item": "https://tregz.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Quizzes",
+      "item": "https://tregz.com/quiz/"
+    }
+  ]
+}
+  </script>
+
+  <style>
+
+  :root {
+    --bg: #0f1117;
+    --surface: #181b24;
+    --surface-hover: #222634;
+    --border: rgba(255, 255, 255, 0.12);
+    --text: #f0f3fa;
+    --muted: #9aa4b8;
+    --primary: #4f8bf9;
+    --primary-hover: #3d79e8;
+    --accent: #10b981;
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-hover: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #64748b;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --accent: #059669;
+    }
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font);
+    line-height: 1.6;
+    padding: 1.5rem 1rem;
+  }
+  .container {
+    max-width: 820px;
+    margin: 0 auto;
+  }
+  header {
+    margin-bottom: 2rem;
+  }
+  .breadcrumb {
+    font-size: 0.875rem;
+    color: var(--muted);
+    margin-bottom: 1rem;
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+  }
+  .breadcrumb a {
+    color: var(--primary);
+    text-decoration: none;
+  }
+  .breadcrumb a:hover {
+    text-decoration: underline;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.25rem 0.65rem;
+    background: rgba(79, 139, 249, 0.15);
+    color: var(--primary);
+    border-radius: 9999px;
+    margin-bottom: 0.75rem;
+  }
+  h1 {
+    font-size: 2.1rem;
+    font-weight: 800;
+    line-height: 1.25;
+    margin-bottom: 1rem;
+  }
+  .intro-text {
+    font-size: 1.05rem;
+    color: var(--muted);
+    margin-bottom: 1.5rem;
+  }
+  .cta-banner {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 2.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+  }
+  .cta-banner-text h2 {
+    font-size: 1.15rem;
+    margin-bottom: 0.25rem;
+  }
+  .cta-banner-text p {
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  .play-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--primary);
+    color: #ffffff !important;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.75rem 1.25rem;
+    border-radius: 8px;
+    transition: background 0.15s ease;
+  }
+  .play-btn:hover {
+    background: var(--primary-hover);
+  }
+  .quiz-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-bottom: 3rem;
+  }
+  .quiz-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem 1.5rem;
+    transition: border-color 0.15s;
+  }
+  .quiz-card:hover {
+    border-color: rgba(79, 139, 249, 0.4);
+  }
+  .question-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.85rem;
+  }
+  .options-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 0.5rem;
+    margin-bottom: 0.85rem;
+    list-style: none;
+  }
+  .option-item {
+    font-size: 0.92rem;
+    padding: 0.5rem 0.75rem;
+    background: var(--surface-hover);
+    border-radius: 6px;
+    color: var(--text);
+  }
+  details {
+    margin-top: 0.5rem;
+  }
+  summary {
+    cursor: pointer;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--primary);
+    user-select: none;
+  }
+  summary:hover {
+    text-decoration: underline;
+  }
+  .answer-box {
+    margin-top: 0.5rem;
+    padding: 0.65rem 0.85rem;
+    background: rgba(16, 185, 129, 0.1);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 6px 6px 0;
+    font-size: 0.92rem;
+  }
+  .other-quizzes {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 3rem;
+  }
+  .other-quizzes h2 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+  }
+  .other-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 0.75rem;
+    list-style: none;
+  }
+  .other-grid a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .other-grid a:hover {
+    text-decoration: underline;
+  }
+  footer {
+    border-top: 1px solid var(--border);
+    padding-top: 1.5rem;
+    font-size: 0.875rem;
+    color: var(--muted);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  footer a {
+    color: var(--muted);
+    text-decoration: none;
+  }
+  footer a:hover {
+    color: var(--text);
+    text-decoration: underline;
+  }
+  nav.footer-nav {
+    display: flex;
+    gap: 1rem;
+  }
+
+    .directory-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+      list-style: none;
+      margin-bottom: 3rem;
+    }
+    .directory-guide {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 3rem;
+    }
+    .directory-guide h2 {
+      font-size: 1.3rem;
+      margin-bottom: 0.75rem;
+    }
+    .directory-guide p {
+      color: var(--muted);
+      margin-bottom: 1rem;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span>/</span>
+      <span aria-current="page">Quizzes</span>
+    </nav>
+    <h1>Tregz Quiz Directory</h1>
+    <p class="intro-text">Browse our complete collection of curated trivia and knowledge quizzes. Each topic features dozens of verified multiple choice questions with hidden answers for self-paced study, alongside one-click live play in the Tregz Quiz app.</p>
+  </header>
+
+  <main>
+    <ul class="directory-grid">
+      
+    <li class="quiz-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+      <div>
+        <span class="badge">Technology &amp; Computing</span>
+        <h2 style="font-size:1.3rem; margin-bottom:0.5rem;"><a href="ai.html" style="color:inherit; text-decoration:none;">Artificial Intelligence Quiz</a></h2>
+        <p style="font-size:0.92rem; color:var(--muted); margin-bottom:1rem;">Test your knowledge on artificial intelligence, neural networks, machine learning history, and pioneers with 99 quiz questions and answers.</p>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--border); padding-top:0.75rem;">
+        <span style="font-size:0.85rem; font-weight:600; color:var(--muted);">99 Questions</span>
+        <a href="ai.html" style="color:var(--primary); font-weight:600; font-size:0.9rem; text-decoration:none;">Explore Questions &rarr;</a>
+      </div>
+    </li>
+    <li class="quiz-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+      <div>
+        <span class="badge">Music &amp; Pop Culture</span>
+        <h2 style="font-size:1.3rem; margin-bottom:0.5rem;"><a href="the-beatles.html" style="color:inherit; text-decoration:none;">The Beatles Trivia Quiz</a></h2>
+        <p style="font-size:0.92rem; color:var(--muted); margin-bottom:1rem;">Challenge yourself with 100 trivia questions about The Beatles. Explore band history, members, studio albums, and classic tracks.</p>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--border); padding-top:0.75rem;">
+        <span style="font-size:0.85rem; font-weight:600; color:var(--muted);">100 Questions</span>
+        <a href="the-beatles.html" style="color:var(--primary); font-weight:600; font-size:0.9rem; text-decoration:none;">Explore Questions &rarr;</a>
+      </div>
+    </li>
+    <li class="quiz-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+      <div>
+        <span class="badge">Musique Rock</span>
+        <h2 style="font-size:1.3rem; margin-bottom:0.5rem;"><a href="rock-alternatif.html" style="color:inherit; text-decoration:none;">Rock Alternatif &amp; Grunge Quiz</a></h2>
+        <p style="font-size:0.92rem; color:var(--muted); margin-bottom:1rem;">Test your alternative rock knowledge with 100 trivia questions on grunge, post-punk, indie bands, iconic albums, and musicians.</p>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--border); padding-top:0.75rem;">
+        <span style="font-size:0.85rem; font-weight:600; color:var(--muted);">100 Questions</span>
+        <a href="rock-alternatif.html" style="color:var(--primary); font-weight:600; font-size:0.9rem; text-decoration:none;">Explore Questions &rarr;</a>
+      </div>
+    </li>
+    <li class="quiz-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+      <div>
+        <span class="badge">Musique Country</span>
+        <h2 style="font-size:1.3rem; margin-bottom:0.5rem;"><a href="musique-country.html" style="color:inherit; text-decoration:none;">Musique Country Quiz</a></h2>
+        <p style="font-size:0.92rem; color:var(--muted); margin-bottom:1rem;">Découvrez votre niveau en musique country avec 100 questions sur les légendes de Nashville, les tubes classiques et l&#x27;histoire du genre.</p>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--border); padding-top:0.75rem;">
+        <span style="font-size:0.85rem; font-weight:600; color:var(--muted);">100 Questions</span>
+        <a href="musique-country.html" style="color:var(--primary); font-weight:600; font-size:0.9rem; text-decoration:none;">Explore Questions &rarr;</a>
+      </div>
+    </li>
+    <li class="quiz-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+      <div>
+        <span class="badge">Géographie &amp; Culture</span>
+        <h2 style="font-size:1.3rem; margin-bottom:0.5rem;"><a href="cote-divoire.html" style="color:inherit; text-decoration:none;">Côte d&#x27;Ivoire Quiz</a></h2>
+        <p style="font-size:0.92rem; color:var(--muted); margin-bottom:1rem;">Testez vos connaissances sur la Côte d&#x27;Ivoire avec 100 questions portant sur la géographie, les capitales, l&#x27;histoire et la culture ivoirienne.</p>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--border); padding-top:0.75rem;">
+        <span style="font-size:0.85rem; font-weight:600; color:var(--muted);">100 Questions</span>
+        <a href="cote-divoire.html" style="color:var(--primary); font-weight:600; font-size:0.9rem; text-decoration:none;">Explore Questions &rarr;</a>
+      </div>
+    </li>
+    <li class="quiz-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+      <div>
+        <span class="badge">Audiophile &amp; Engineering</span>
+        <h2 style="font-size:1.3rem; margin-bottom:0.5rem;"><a href="simaudio.html" style="color:inherit; text-decoration:none;">Simaudio &amp; High-End Audio Quiz</a></h2>
+        <p style="font-size:0.92rem; color:var(--muted); margin-bottom:1rem;">Explore high-fidelity audio engineering with 100 trivia questions on Simaudio MOON amplifiers, DACs, acoustic science, and design.</p>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--border); padding-top:0.75rem;">
+        <span style="font-size:0.85rem; font-weight:600; color:var(--muted);">100 Questions</span>
+        <a href="simaudio.html" style="color:var(--primary); font-weight:600; font-size:0.9rem; text-decoration:none;">Explore Questions &rarr;</a>
+      </div>
+    </li>
+    <li class="quiz-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+      <div>
+        <span class="badge">Musique Urbaine &amp; Zouk</span>
+        <h2 style="font-size:1.3rem; margin-bottom:0.5rem;"><a href="joe-dwet-file.html" style="color:inherit; text-decoration:none;">Joe Dwët Filé Quiz</a></h2>
+        <p style="font-size:0.92rem; color:var(--muted); margin-bottom:1rem;">Testez vos connaissances sur l&#x27;auteur-compositeur-interprète Joe Dwët Filé avec 99 questions sur sa discographie et son parcours.</p>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--border); padding-top:0.75rem;">
+        <span style="font-size:0.85rem; font-weight:600; color:var(--muted);">99 Questions</span>
+        <a href="joe-dwet-file.html" style="color:var(--primary); font-weight:600; font-size:0.9rem; text-decoration:none;">Explore Questions &rarr;</a>
+      </div>
+    </li>
+    </ul>
+
+    <article class="directory-guide">
+      <h2>How Tregz Knowledge Quizzes Are Crafted</h2>
+      <p>Every quiz in the Tregz library is structured around factual accuracy, historical significance, and cognitive challenge. Whether exploring computing pioneers, iconic rock anthems, or geographic landmarks, our question sets test fundamental concepts as well as nuanced trivia.</p>
+      
+      <h2>Interactive Play and Custom Subjects</h2>
+      <p>In addition to our pre-compiled libraries, the Tregz Quiz application allows learners to generate instant, custom quizzes on any topic in the world powered by Google Gemini AI. Every question is dynamically scored with multi-level difficulty progression from Easy to Expert.</p>
+
+      <h2>Educational Study and Self-Assessment</h2>
+      <p>Use these study guides to review answers, prepare for competitive trivia nights, or deepen your general knowledge across science, art, technology, and culture. Click into any topic to review the full question list or launch the live countdown timer.</p>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Tregz Quiz. All rights reserved.</p>
+    <nav class="footer-nav" aria-label="Footer Navigation">
+      <a href="/">Tregz Quiz App</a>
+      <a href="/coding/">Café Coding</a>
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/delete-account.html">Delete Account</a>
+    </nav>
+  </footer>
+</div>
+</body>
+</html>

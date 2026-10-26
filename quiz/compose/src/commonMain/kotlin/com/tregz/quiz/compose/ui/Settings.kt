@@ -274,7 +274,7 @@ fun Settings(
 private fun SubjectChip(subject: String) {
     Text(
         subject,
-        color = Color(0xFF2B1A05),
+        color = Color.White, //Color(0xFF2B1A05),
         modifier = Modifier.width(240.dp).height(56.dp)
             .background(Color(0xFFCE9720), RoundedCornerShape(10))
             .padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 8.dp)

@@ -84,4 +84,39 @@ class RemoteApiSeparatorTest {
         assertTrue(vocalsBytes != null)
         assertTrue("Failed to follow JSON download link and retrieve correct audio bytes", mockVocalBytes.contentEquals(vocalsBytes))
     }
+
+    private fun jsonClient(body: String, status: HttpStatusCode = HttpStatusCode.OK) = HttpClient(
+        MockEngine {
+            respond(body, status, headersOf(HttpHeaders.ContentType, "application/json"))
+        }
+    )
+
+    @Test
+    fun testResponseIgnoresUnknownKeys() {
+        val response = RemoteResponse.parse(
+            """{"success":true,"vocalUrl":"https://x/v.wav","jobId":"abc","progress":{"pct":100}}"""
+        )
+        assertTrue(response.success)
+        assertEquals("https://x/v.wav", response.vocalUrl)
+        assertEquals(null, response.instrumentalUrl)
+    }
+
+    @Test
+    fun testApiErrorBecomesFailure() = runTest {
+        val separator = RemoteApiSeparator(
+            jsonClient("""{"success":false,"error":"quota exceeded"}"""), "https://api.miksing.com/separate"
+        )
+        val result = separator.separate(byteArrayOf(1), SeparationMode.VOCALS)
+        assertTrue(result is SeparationResult.Failure)
+        assertTrue((result as SeparationResult.Failure).error.message!!.contains("quota exceeded"))
+    }
+
+    @Test
+    fun testMissingUrlForRequestedModeBecomesFailure() = runTest {
+        val separator = RemoteApiSeparator(
+            jsonClient("""{"success":true,"vocalUrl":"https://x/v.wav"}"""), "https://api.miksing.com/separate"
+        )
+        val result = separator.separate(byteArrayOf(1), SeparationMode.INSTRUMENTAL)
+        assertTrue(result is SeparationResult.Failure)
+    }
 }
