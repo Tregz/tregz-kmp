@@ -4,6 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "push:popular": "node scripts/push-popular.js",
+    "seed:popular": "node scripts/seed-popular.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

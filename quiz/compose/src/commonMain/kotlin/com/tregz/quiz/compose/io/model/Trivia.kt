@@ -9,19 +9,16 @@ data class Trivia(
     @SerialName(NAME) val name: String,
     @SerialName(QUESTIONS) var questions: List<Ask>,
     @Transient var translated: Boolean = false,
-    @Transient var user: () -> User = { User(null, null, null) }
+    @Transient var user: () -> User = { User(null, null, null) },
+    // Part of the constructor so that copy() keeps them: dropping the id loses every saved score.
+    @Transient var id: String? = null, // Firebase document id
+    @Transient var indexed: List<IndexedValue<Ask>>? = null
 ) {
     constructor(name: String, questions: List<Ask>, user: () -> User) :
         this(name, questions, false, user)
 
     val difficults: Int
         get() = questions.count { it.difficulty == Difficulty.Expert }
-
-    @Transient
-    var id: String? = null
-
-    @Transient
-    var indexed: List<IndexedValue<Ask>>? = null
 
     val shuffled: List<IndexedValue<Ask>>
         get() {
@@ -37,6 +34,14 @@ data class Trivia(
 
     fun first(default: Ask): IndexedValue<Ask> =
         shuffled.firstOrNull() ?: IndexedValue(0, default)
+
+    /** Re-points the shuffled order at [questions] (e.g. after translation) without reshuffling. */
+    fun refresh() {
+        val order = indexed ?: return
+        indexed = if (order.all { it.index in questions.indices })
+            order.map { IndexedValue(it.index, questions[it.index]) }
+        else null
+    }
 
     fun mix() {
         val level = user().board(id).level

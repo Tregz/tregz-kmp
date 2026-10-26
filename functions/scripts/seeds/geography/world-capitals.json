@@ -1,0 +1,2013 @@
+{
+  "name": "World Capitals",
+  "slug": "world-capitals",
+  "category": "geography",
+  "popular": true,
+  "created_at": "2026-10-26T17:40:00Z",
+  "questions": [
+    {
+      "inquiry": "What is the capital city of Australia?",
+      "options": [
+        "Canberra",
+        "Sydney",
+        "Melbourne",
+        "Brisbane"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Canada?",
+      "options": [
+        "Ottawa",
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Brazil?",
+      "options": [
+        "Brasília",
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Japan?",
+      "options": [
+        "Tokyo",
+        "Kyoto",
+        "Osaka",
+        "Yokohama"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Egypt?",
+      "options": [
+        "Cairo",
+        "Alexandria",
+        "Giza",
+        "Luxor"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Germany?",
+      "options": [
+        "Berlin",
+        "Munich",
+        "Frankfurt",
+        "Hamburg"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Argentina?",
+      "options": [
+        "Buenos Aires",
+        "Córdoba",
+        "Rosario",
+        "Mendoza"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of South Korea?",
+      "options": [
+        "Seoul",
+        "Busan",
+        "Incheon",
+        "Daegu"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Kenya?",
+      "options": [
+        "Nairobi",
+        "Mombasa",
+        "Kisumu",
+        "Nakuru"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Norway?",
+      "options": [
+        "Oslo",
+        "Bergen",
+        "Trondheim",
+        "Stavanger"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Turkey?",
+      "options": [
+        "Ankara",
+        "Istanbul",
+        "Izmir",
+        "Antalya"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Thailand?",
+      "options": [
+        "Bangkok",
+        "Chiang Mai",
+        "Phuket",
+        "Pattaya"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Morocco?",
+      "options": [
+        "Rabat",
+        "Casablanca",
+        "Marrakech",
+        "Fez"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Switzerland?",
+      "options": [
+        "Bern",
+        "Zurich",
+        "Geneva",
+        "Basel"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of New Zealand?",
+      "options": [
+        "Wellington",
+        "Auckland",
+        "Christchurch",
+        "Hamilton"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Chile?",
+      "options": [
+        "Santiago",
+        "Valparaíso",
+        "Concepción",
+        "La Serena"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of India?",
+      "options": [
+        "New Delhi",
+        "Mumbai",
+        "Kolkata",
+        "Bengaluru"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Portugal?",
+      "options": [
+        "Lisbon",
+        "Porto",
+        "Coimbra",
+        "Braga"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Poland?",
+      "options": [
+        "Warsaw",
+        "Kraków",
+        "Gdańsk",
+        "Wrocław"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Vietnam?",
+      "options": [
+        "Hanoi",
+        "Ho Chi Minh City",
+        "Da Nang",
+        "Hue"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Greece?",
+      "options": [
+        "Athens",
+        "Thessaloniki",
+        "Patras",
+        "Heraklion"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Sweden?",
+      "options": [
+        "Stockholm",
+        "Gothenburg",
+        "Malmö",
+        "Uppsala"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Austria?",
+      "options": [
+        "Vienna",
+        "Salzburg",
+        "Innsbruck",
+        "Graz"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Belgium?",
+      "options": [
+        "Brussels",
+        "Antwerp",
+        "Ghent",
+        "Bruges"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Netherlands?",
+      "options": [
+        "Amsterdam",
+        "Rotterdam",
+        "The Hague",
+        "Utrecht"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Spain?",
+      "options": [
+        "Madrid",
+        "Barcelona",
+        "Seville",
+        "Valencia"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Italy?",
+      "options": [
+        "Rome",
+        "Milan",
+        "Florence",
+        "Naples"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of United Kingdom?",
+      "options": [
+        "London",
+        "Edinburgh",
+        "Manchester",
+        "Birmingham"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Ireland?",
+      "options": [
+        "Dublin",
+        "Cork",
+        "Galway",
+        "Limerick"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Denmark?",
+      "options": [
+        "Copenhagen",
+        "Aarhus",
+        "Odense",
+        "Aalborg"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Finland?",
+      "options": [
+        "Helsinki",
+        "Espoo",
+        "Tampere",
+        "Turku"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Iceland?",
+      "options": [
+        "Reykjavik",
+        "Akureyri",
+        "Keflavik",
+        "Hafnarfjordur"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Mexico?",
+      "options": [
+        "Mexico City",
+        "Guadalajara",
+        "Monterrey",
+        "Puebla"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Colombia?",
+      "options": [
+        "Bogotá",
+        "Medellín",
+        "Cali",
+        "Barranquilla"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Peru?",
+      "options": [
+        "Lima",
+        "Cusco",
+        "Arequipa",
+        "Trujillo"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Venezuela?",
+      "options": [
+        "Caracas",
+        "Maracaibo",
+        "Valencia",
+        "Barquisimeto"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Uruguay?",
+      "options": [
+        "Montevideo",
+        "Punta del Este",
+        "Salto",
+        "Paysandú"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Cuba?",
+      "options": [
+        "Havana",
+        "Santiago de Cuba",
+        "Camagüey",
+        "Holguín"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Jamaica?",
+      "options": [
+        "Kingston",
+        "Montego Bay",
+        "Spanish Town",
+        "Portmore"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of China?",
+      "options": [
+        "Beijing",
+        "Shanghai",
+        "Guangzhou",
+        "Shenzhen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Indonesia?",
+      "options": [
+        "Jakarta",
+        "Surabaya",
+        "Bandung",
+        "Medan"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Philippines?",
+      "options": [
+        "Manila",
+        "Cebu City",
+        "Davao City",
+        "Quezon City"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Malaysia?",
+      "options": [
+        "Kuala Lumpur",
+        "Penang",
+        "Johor Bahru",
+        "Kuching"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Singapore?",
+      "options": [
+        "Singapore",
+        "Jurong",
+        "Woodlands",
+        "Tampines"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Pakistan?",
+      "options": [
+        "Islamabad",
+        "Karachi",
+        "Lahore",
+        "Faisalabad"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Bangladesh?",
+      "options": [
+        "Dhaka",
+        "Chittagong",
+        "Khulna",
+        "Rajshahi"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Nigeria?",
+      "options": [
+        "Abuja",
+        "Lagos",
+        "Kano",
+        "Ibadan"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of South Africa?",
+      "options": [
+        "Pretoria",
+        "Cape Town",
+        "Johannesburg",
+        "Durban"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Ghana?",
+      "options": [
+        "Accra",
+        "Kumasi",
+        "Tamale",
+        "Takoradi"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Senegal?",
+      "options": [
+        "Dakar",
+        "Saint-Louis",
+        "Touba",
+        "Thiès"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Ivory Coast?",
+      "options": [
+        "Yamoussoukro",
+        "Abidjan",
+        "Bouaké",
+        "San-Pédro"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Tanzania?",
+      "options": [
+        "Dodoma",
+        "Dar es Salaam",
+        "Arusha",
+        "Mwanza"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Ethiopia?",
+      "options": [
+        "Addis Ababa",
+        "Dire Dawa",
+        "Gondar",
+        "Mekelle"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Algeria?",
+      "options": [
+        "Algiers",
+        "Oran",
+        "Constantine",
+        "Annaba"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Tunisia?",
+      "options": [
+        "Tunis",
+        "Sfax",
+        "Sousse",
+        "Bizerte"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Saudi Arabia?",
+      "options": [
+        "Riyadh",
+        "Jeddah",
+        "Mecca",
+        "Medina"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of United Arab Emirates?",
+      "options": [
+        "Abu Dhabi",
+        "Dubai",
+        "Sharjah",
+        "Ajman"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Qatar?",
+      "options": [
+        "Doha",
+        "Al Rayyan",
+        "Al Wakrah",
+        "Al Khor"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Jordan?",
+      "options": [
+        "Amman",
+        "Zarqa",
+        "Irbid",
+        "Aqaba"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Lebanon?",
+      "options": [
+        "Beirut",
+        "Tripoli",
+        "Sidon",
+        "Byblos"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Czech Republic?",
+      "options": [
+        "Prague",
+        "Brno",
+        "Ostrava",
+        "Plzeň"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Hungary?",
+      "options": [
+        "Budapest",
+        "Debrecen",
+        "Szeged",
+        "Miskolc"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Romania?",
+      "options": [
+        "Bucharest",
+        "Cluj-Napoca",
+        "Timișoara",
+        "Iași"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Bulgaria?",
+      "options": [
+        "Sofia",
+        "Plovdiv",
+        "Varna",
+        "Burgas"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Croatia?",
+      "options": [
+        "Zagreb",
+        "Split",
+        "Dubrovnik",
+        "Rijeka"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Serbia?",
+      "options": [
+        "Belgrade",
+        "Novi Sad",
+        "Niš",
+        "Kragujevac"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Ukraine?",
+      "options": [
+        "Kyiv",
+        "Kharkiv",
+        "Odesa",
+        "Lviv"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Slovakia?",
+      "options": [
+        "Bratislava",
+        "Košice",
+        "Prešov",
+        "Žilina"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Slovenia?",
+      "options": [
+        "Ljubljana",
+        "Maribor",
+        "Celje",
+        "Kranj"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Estonia?",
+      "options": [
+        "Tallinn",
+        "Tartu",
+        "Narva",
+        "Pärnu"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Latvia?",
+      "options": [
+        "Riga",
+        "Daugavpils",
+        "Liepāja",
+        "Jelgava"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Lithuania?",
+      "options": [
+        "Vilnius",
+        "Kaunas",
+        "Klaipėda",
+        "Šiauliai"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Cyprus?",
+      "options": [
+        "Nicosia",
+        "Limassol",
+        "Larnaca",
+        "Paphos"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Malta?",
+      "options": [
+        "Valletta",
+        "Sliema",
+        "St. Julian's",
+        "Birkirkara"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Luxembourg?",
+      "options": [
+        "Luxembourg City",
+        "Esch-sur-Alzette",
+        "Differdange",
+        "Dudelange"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Mongolia?",
+      "options": [
+        "Ulaanbaatar",
+        "Erdenet",
+        "Darkhan",
+        "Choibalsan"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Kazakhstan?",
+      "options": [
+        "Astana",
+        "Almaty",
+        "Shymkent",
+        "Karaganda"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Uzbekistan?",
+      "options": [
+        "Tashkent",
+        "Samarkand",
+        "Bukhara",
+        "Namangan"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Azerbaijan?",
+      "options": [
+        "Baku",
+        "Ganja",
+        "Sumqayit",
+        "Mingachevir"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Georgia?",
+      "options": [
+        "Tbilisi",
+        "Batumi",
+        "Kutaisi",
+        "Rustavi"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Armenia?",
+      "options": [
+        "Yerevan",
+        "Gyumri",
+        "Vanadzor",
+        "Vagharshapat"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Nepal?",
+      "options": [
+        "Kathmandu",
+        "Pokhara",
+        "Lalitpur",
+        "Biratnagar"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Sri Lanka?",
+      "options": [
+        "Sri Jayawardenepura Kotte",
+        "Colombo",
+        "Kandy",
+        "Galle"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Cambodia?",
+      "options": [
+        "Phnom Penh",
+        "Siem Reap",
+        "Battambang",
+        "Sihanoukville"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Laos?",
+      "options": [
+        "Vientiane",
+        "Luang Prabang",
+        "Pakse",
+        "Savannakhet"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Myanmar?",
+      "options": [
+        "Naypyidaw",
+        "Yangon",
+        "Mandalay",
+        "Bago"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Bolivia?",
+      "options": [
+        "Sucre",
+        "La Paz",
+        "Santa Cruz",
+        "Cochabamba"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Paraguay?",
+      "options": [
+        "Asunción",
+        "Ciudad del Este",
+        "San Lorenzo",
+        "Luque"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Ecuador?",
+      "options": [
+        "Quito",
+        "Guayaquil",
+        "Cuenca",
+        "Santo Domingo"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Panama?",
+      "options": [
+        "Panama City",
+        "Colón",
+        "David",
+        "Santiago"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Costa Rica?",
+      "options": [
+        "San José",
+        "Alajuela",
+        "Cartago",
+        "Heredia"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Guatemala?",
+      "options": [
+        "Guatemala City",
+        "Antigua",
+        "Quetzaltenango",
+        "Escuintla"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Honduras?",
+      "options": [
+        "Tegucigalpa",
+        "San Pedro Sula",
+        "Choloma",
+        "La Ceiba"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Fiji?",
+      "options": [
+        "Suva",
+        "Nadi",
+        "Lautoka",
+        "Labasa"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Papua New Guinea?",
+      "options": [
+        "Port Moresby",
+        "Lae",
+        "Mount Hagen",
+        "Madang"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Madagascar?",
+      "options": [
+        "Antananarivo",
+        "Toamasina",
+        "Antsirabe",
+        "Mahajanga"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Cameroon?",
+      "options": [
+        "Yaoundé",
+        "Douala",
+        "Garoua",
+        "Bamenda"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Uganda?",
+      "options": [
+        "Kampala",
+        "Entebbe",
+        "Jinja",
+        "Gulu"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Rwanda?",
+      "options": [
+        "Kigali",
+        "Butare",
+        "Gisenyi",
+        "Ruhengeri"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Monaco?",
+      "options": [
+        "Monaco",
+        "Monte Carlo",
+        "La Condamine",
+        "Fontvieille"
+      ],
+      "score": 0,
+      "total": 0
+    }
+  ],
+  "strings": {
+    "fr": [
+      {
+        "inquiry": "Quelle est la capitale de l'Australie ?",
+        "options": [
+          "Canberra",
+          "Sydney",
+          "Melbourne",
+          "Brisbane"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Canada ?",
+        "options": [
+          "Ottawa",
+          "Toronto",
+          "Montréal",
+          "Vancouver"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Brésil ?",
+        "options": [
+          "Brasília",
+          "Rio de Janeiro",
+          "São Paulo",
+          "Salvador"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Japon ?",
+        "options": [
+          "Tokyo",
+          "Kyoto",
+          "Osaka",
+          "Yokohama"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Égypte ?",
+        "options": [
+          "Le Caire",
+          "Alexandrie",
+          "Gizeh",
+          "Louxor"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Allemagne ?",
+        "options": [
+          "Berlin",
+          "Munich",
+          "Francfort",
+          "Hambourg"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Argentine ?",
+        "options": [
+          "Buenos Aires",
+          "Córdoba",
+          "Rosario",
+          "Mendoza"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Corée du Sud ?",
+        "options": [
+          "Séoul",
+          "Busan",
+          "Incheon",
+          "Daegu"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Kenya ?",
+        "options": [
+          "Nairobi",
+          "Mombasa",
+          "Kisumu",
+          "Nakuru"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Norvège ?",
+        "options": [
+          "Oslo",
+          "Bergen",
+          "Trondheim",
+          "Stavanger"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Turquie ?",
+        "options": [
+          "Ankara",
+          "Istanbul",
+          "Izmir",
+          "Antalya"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Thaïlande ?",
+        "options": [
+          "Bangkok",
+          "Chiang Mai",
+          "Phuket",
+          "Pattaya"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Maroc ?",
+        "options": [
+          "Rabat",
+          "Casablanca",
+          "Marrakech",
+          "Fès"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Suisse ?",
+        "options": [
+          "Berne",
+          "Zurich",
+          "Genève",
+          "Bâle"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Nouvelle-Zélande ?",
+        "options": [
+          "Wellington",
+          "Auckland",
+          "Christchurch",
+          "Hamilton"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Chili ?",
+        "options": [
+          "Santiago",
+          "Valparaíso",
+          "Concepción",
+          "La Serena"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Inde ?",
+        "options": [
+          "New Delhi",
+          "Mumbai",
+          "Calcutta",
+          "Bangalore"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Portugal ?",
+        "options": [
+          "Lisbonne",
+          "Porto",
+          "Coimbra",
+          "Braga"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Pologne ?",
+        "options": [
+          "Varsovie",
+          "Cracovie",
+          "Gdańsk",
+          "Wrocław"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Viêt Nam ?",
+        "options": [
+          "Hanoï",
+          "Hô Chi Minh-Ville",
+          "Da Nang",
+          "Hué"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Grèce ?",
+        "options": [
+          "Athènes",
+          "Thessalonique",
+          "Patras",
+          "Héraklion"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Suède ?",
+        "options": [
+          "Stockholm",
+          "Göteborg",
+          "Malmö",
+          "Uppsala"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Autriche ?",
+        "options": [
+          "Vienne",
+          "Salzbourg",
+          "Innsbruck",
+          "Graz"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Belgique ?",
+        "options": [
+          "Bruxelles",
+          "Anvers",
+          "Gand",
+          "Bruges"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de les Pays-Bas ?",
+        "options": [
+          "Amsterdam",
+          "Rotterdam",
+          "La Haye",
+          "Utrecht"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Espagne ?",
+        "options": [
+          "Madrid",
+          "Barcelone",
+          "Séville",
+          "Valence"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Italie ?",
+        "options": [
+          "Rome",
+          "Milan",
+          "Florence",
+          "Naples"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Royaume-Uni ?",
+        "options": [
+          "Londres",
+          "Édimbourg",
+          "Manchester",
+          "Birmingham"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Irlande ?",
+        "options": [
+          "Dublin",
+          "Cork",
+          "Galway",
+          "Limerick"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Danemark ?",
+        "options": [
+          "Copenhague",
+          "Aarhus",
+          "Odense",
+          "Aalborg"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Finlande ?",
+        "options": [
+          "Helsinki",
+          "Espoo",
+          "Tampere",
+          "Turku"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Islande ?",
+        "options": [
+          "Reykjavik",
+          "Akureyri",
+          "Keflavik",
+          "Hafnarfjörður"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Mexique ?",
+        "options": [
+          "Mexico",
+          "Guadalajara",
+          "Monterrey",
+          "Puebla"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Colombie ?",
+        "options": [
+          "Bogota",
+          "Medellín",
+          "Cali",
+          "Barranquilla"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Pérou ?",
+        "options": [
+          "Lima",
+          "Cusco",
+          "Arequipa",
+          "Trujillo"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Venezuela ?",
+        "options": [
+          "Caracas",
+          "Maracaibo",
+          "Valencia",
+          "Barquisimeto"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Uruguay ?",
+        "options": [
+          "Montevideo",
+          "Punta del Este",
+          "Salto",
+          "Paysandú"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de Cuba ?",
+        "options": [
+          "La Havane",
+          "Santiago de Cuba",
+          "Camagüey",
+          "Holguín"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Jamaïque ?",
+        "options": [
+          "Kingston",
+          "Montego Bay",
+          "Spanish Town",
+          "Portmore"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Chine ?",
+        "options": [
+          "Pékin",
+          "Shanghai",
+          "Canton",
+          "Shenzhen"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Indonésie ?",
+        "options": [
+          "Jakarta",
+          "Surabaya",
+          "Bandung",
+          "Medan"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de les Philippines ?",
+        "options": [
+          "Manille",
+          "Cebu",
+          "Davao",
+          "Quezon City"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Malaisie ?",
+        "options": [
+          "Kuala Lumpur",
+          "Penang",
+          "Johor Bahru",
+          "Kuching"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de Singapour ?",
+        "options": [
+          "Singapour",
+          "Jurong",
+          "Woodlands",
+          "Tampines"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Pakistan ?",
+        "options": [
+          "Islamabad",
+          "Karachi",
+          "Lahore",
+          "Faisalabad"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Bangladesh ?",
+        "options": [
+          "Dacca",
+          "Chittagong",
+          "Khulna",
+          "Rajshahi"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Nigéria ?",
+        "options": [
+          "Abuja",
+          "Lagos",
+          "Kano",
+          "Ibadan"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Afrique du Sud ?",
+        "options": [
+          "Pretoria",
+          "Le Cap",
+          "Johannesburg",
+          "Durban"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Ghana ?",
+        "options": [
+          "Accra",
+          "Kumasi",
+          "Tamale",
+          "Takoradi"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Sénégal ?",
+        "options": [
+          "Dakar",
+          "Saint-Louis",
+          "Touba",
+          "Thiès"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Côte d'Ivoire ?",
+        "options": [
+          "Yamoussoukro",
+          "Abidjan",
+          "Bouaké",
+          "San-Pédro"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Tanzanie ?",
+        "options": [
+          "Dodoma",
+          "Dar es Salaam",
+          "Arusha",
+          "Mwanza"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Éthiopie ?",
+        "options": [
+          "Addis-Abeba",
+          "Dire Dawa",
+          "Gondar",
+          "Mekelle"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Algérie ?",
+        "options": [
+          "Alger",
+          "Oran",
+          "Constantine",
+          "Annaba"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Tunisie ?",
+        "options": [
+          "Tunis",
+          "Sfax",
+          "Sousse",
+          "Bizerte"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Arabie saoudite ?",
+        "options": [
+          "Riyad",
+          "Djeddah",
+          "La Mecque",
+          "Médine"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de les Émirats arabes unis ?",
+        "options": [
+          "Abou Dabi",
+          "Dubaï",
+          "Charjah",
+          "Ajman"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Qatar ?",
+        "options": [
+          "Doha",
+          "Al Rayyan",
+          "Al Wakrah",
+          "Al Khor"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Jordanie ?",
+        "options": [
+          "Amman",
+          "Zarqa",
+          "Irbid",
+          "Aqaba"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Liban ?",
+        "options": [
+          "Beyrouth",
+          "Tripoli",
+          "Saïda",
+          "Byblos"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la République tchèque ?",
+        "options": [
+          "Prague",
+          "Brno",
+          "Ostrava",
+          "Plzeň"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Hongrie ?",
+        "options": [
+          "Budapest",
+          "Debrecen",
+          "Szeged",
+          "Miskolc"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Roumanie ?",
+        "options": [
+          "Bucarest",
+          "Cluj-Napoca",
+          "Timișoara",
+          "Iași"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Bulgarie ?",
+        "options": [
+          "Sofia",
+          "Plovdiv",
+          "Varna",
+          "Bourgas"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Croatie ?",
+        "options": [
+          "Zagreb",
+          "Split",
+          "Dubrovnik",
+          "Rijeka"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Serbie ?",
+        "options": [
+          "Belgrade",
+          "Novi Sad",
+          "Niš",
+          "Kragujevac"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Ukraine ?",
+        "options": [
+          "Kiev",
+          "Kharkiv",
+          "Odessa",
+          "Lviv"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Slovaquie ?",
+        "options": [
+          "Bratislava",
+          "Košice",
+          "Prešov",
+          "Žilina"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Slovénie ?",
+        "options": [
+          "Ljubljana",
+          "Maribor",
+          "Celje",
+          "Kranj"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Estonie ?",
+        "options": [
+          "Tallinn",
+          "Tartu",
+          "Narva",
+          "Pärnu"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Lettonie ?",
+        "options": [
+          "Riga",
+          "Daugavpils",
+          "Liepāja",
+          "Jelgava"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Lituanie ?",
+        "options": [
+          "Vilnius",
+          "Kaunas",
+          "Klaipėda",
+          "Šiauliai"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de Chypre ?",
+        "options": [
+          "Nicosie",
+          "Limassol",
+          "Larnaca",
+          "Paphos"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de Malte ?",
+        "options": [
+          "La Valette",
+          "Sliema",
+          "San Ġiljan",
+          "Birkirkara"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Luxembourg ?",
+        "options": [
+          "Luxembourg",
+          "Esch-sur-Alzette",
+          "Differdange",
+          "Dudelange"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Mongolie ?",
+        "options": [
+          "Oulan-Bator",
+          "Erdenet",
+          "Darkhan",
+          "Tchoibalsan"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Kazakhstan ?",
+        "options": [
+          "Astana",
+          "Almaty",
+          "Chymkent",
+          "Karaganda"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Ouzbékistan ?",
+        "options": [
+          "Tachkent",
+          "Samarcande",
+          "Boukhara",
+          "Namangan"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Azerbaïdjan ?",
+        "options": [
+          "Bakou",
+          "Ganja",
+          "Sumqayit",
+          "Mingachevir"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Géorgie ?",
+        "options": [
+          "Tbilissi",
+          "Batoumi",
+          "Koutaïssi",
+          "Roustavi"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Arménie ?",
+        "options": [
+          "Erevan",
+          "Gyumri",
+          "Vanadzor",
+          "Vagharchapat"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Népal ?",
+        "options": [
+          "Katmandou",
+          "Pokhara",
+          "Patan",
+          "Biratnagar"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Sri Lanka ?",
+        "options": [
+          "Sri Jayawardenepura Kotte",
+          "Colombo",
+          "Kandy",
+          "Galle"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Cambodge ?",
+        "options": [
+          "Phnom Penh",
+          "Siem Reap",
+          "Battambang",
+          "Sihanoukville"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Laos ?",
+        "options": [
+          "Vientiane",
+          "Luang Prabang",
+          "Paksé",
+          "Savannakhet"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Myanmar (Birmanie) ?",
+        "options": [
+          "Naypyidaw",
+          "Rangoun",
+          "Mandalay",
+          "Bago"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Bolivie ?",
+        "options": [
+          "Sucre",
+          "La Paz",
+          "Santa Cruz",
+          "Cochabamba"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Paraguay ?",
+        "options": [
+          "Asuncion",
+          "Ciudad del Este",
+          "San Lorenzo",
+          "Luque"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Équateur ?",
+        "options": [
+          "Quito",
+          "Guayaquil",
+          "Cuenca",
+          "Santo Domingo"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Panama ?",
+        "options": [
+          "Panama",
+          "Colón",
+          "David",
+          "Santiago"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Costa Rica ?",
+        "options": [
+          "San José",
+          "Alajuela",
+          "Cartago",
+          "Heredia"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Guatemala ?",
+        "options": [
+          "Guatemala",
+          "Antigua",
+          "Quetzaltenango",
+          "Escuintla"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Honduras ?",
+        "options": [
+          "Tegucigalpa",
+          "San Pedro Sula",
+          "Choloma",
+          "La Ceiba"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de les Fidji ?",
+        "options": [
+          "Suva",
+          "Nadi",
+          "Lautoka",
+          "Labasa"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Papouasie-Nouvelle-Guinée ?",
+        "options": [
+          "Port Moresby",
+          "Lae",
+          "Mount Hagen",
+          "Madang"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de Madagascar ?",
+        "options": [
+          "Antananarivo",
+          "Toamasina",
+          "Antsirabe",
+          "Mahajanga"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Cameroun ?",
+        "options": [
+          "Yaoundé",
+          "Douala",
+          "Garoua",
+          "Bamenda"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'Ouganda ?",
+        "options": [
+          "Kampala",
+          "Entebbe",
+          "Jinja",
+          "Gulu"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de le Rwanda ?",
+        "options": [
+          "Kigali",
+          "Butare",
+          "Gisenyi",
+          "Ruhengeri"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de Monaco ?",
+        "options": [
+          "Monaco",
+          "Monte-Carlo",
+          "La Condamine",
+          "Fontvieille"
+        ]
+      }
+    ]
+  }
+}

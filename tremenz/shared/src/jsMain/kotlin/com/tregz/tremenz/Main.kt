@@ -1,10 +1,12 @@
 package com.tregz.tremenz
 
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.window.ComposeViewport
 import com.tregz.tremenz.io.cloud.CloudSource
@@ -21,10 +23,14 @@ import org.w3c.dom.events.EventListener
 
 @OptIn(ExperimentalComposeUiApi::class)
 fun main() {
-    val container = (document.getElementById("root") as? HTMLElement) ?: document.body!!
-    document.getElementById("intro")?.remove()
+    val container = (document.getElementById("root") as? HTMLElement) ?: document.body ?: return
     ComposeViewport(container) {
         TregzTheme {
+            // The intro covers the page until Compose has drawn once, so a failed start is not blank.
+            LaunchedEffect(Unit) {
+                withFrameNanos { }
+                document.getElementById("intro")?.remove()
+            }
             var currentMedia by remember { mutableStateOf<ModelData.Media?>(null) }
             var isVideoPlaying by remember { mutableStateOf(false) }
             var isPreparingVideo by remember { mutableStateOf(false) }
@@ -42,45 +48,71 @@ fun main() {
                 cloud.sync()
             }
 
-            LaunchedEffect(player) {
+            // `canplay` also fires after every seek and buffer refill, so only a freshly loaded
+            // video may auto-start; later pauses must stay paused.
+            var autoStartVideo by remember { mutableStateOf(false) }
+
+            DisposableEffect(player) {
                 val element = player.element
-                element.addEventListener("canplay", EventListener {
-                    player.start()
-                })
-                element.addEventListener("playing", EventListener {
+                val onCanPlay = EventListener {
+                    if (autoStartVideo) {
+                        autoStartVideo = false
+                        player.start()
+                    }
+                }
+                val onPlaying = EventListener {
                     isPreparingVideo = false
                     isVideoPlaying = true
                     element.style.visibility = "visible"
-                })
-                element.addEventListener("waiting", EventListener {
+                }
+                val onWaiting = EventListener {
                     isPreparingVideo = true
                     element.style.visibility = "hidden"
-                })
-                element.addEventListener("pause", EventListener {
+                }
+                val onPause = EventListener {
                     if (!isPreparingVideo) isVideoPlaying = false
-                })
-                element.addEventListener("ended", EventListener {
+                }
+                val onEnded = EventListener {
                     isVideoPlaying = false
                     isPreparingVideo = false
                     element.style.visibility = "hidden"
-                })
-                element.addEventListener("error", EventListener {
+                }
+                val onError = EventListener {
                     console.error("Video error on element", element.error)
+                    autoStartVideo = false
                     isPreparingVideo = false
                     isVideoPlaying = false
                     element.style.visibility = "hidden"
-                })
+                }
+                element.addEventListener("canplay", onCanPlay)
+                element.addEventListener("playing", onPlaying)
+                element.addEventListener("waiting", onWaiting)
+                element.addEventListener("pause", onPause)
+                element.addEventListener("ended", onEnded)
+                element.addEventListener("error", onError)
+                onDispose {
+                    element.removeEventListener("canplay", onCanPlay)
+                    element.removeEventListener("playing", onPlaying)
+                    element.removeEventListener("waiting", onWaiting)
+                    element.removeEventListener("pause", onPause)
+                    element.removeEventListener("ended", onEnded)
+                    element.removeEventListener("error", onError)
+                }
             }
 
-            var lastAutoAdvancedSongId by remember { mutableStateOf<String?>(null) }
+            // True from an automatic advance until the new song reports PLAYING: the ended, ending
+            // and ad signals of one song can all fire, and only the first may move the queue.
+            var isAdvancePending by remember { mutableStateOf(false) }
 
-            fun playNextSong(reason: String) {
+            // Songs that failed back to back without one playing in between, capped at a queue lap.
+            var consecutiveErrors by remember { mutableStateOf(0) }
+
+            fun playNextSong(reason: String, force: Boolean = false) {
                 val currentSong = currentMedia as? ModelData.Song ?: return
-                if (lastAutoAdvancedSongId == currentSong.id) {
-                    console.log("playNextSong (web): already advanced for song ${currentSong.id} (reason: $reason), ignoring")
+                if (isAdvancePending && !force) {
+                    console.log("playNextSong (web): advance already pending (reason: $reason), ignoring")
                     return
                 }
-                lastAutoAdvancedSongId = currentSong.id
                 // The active queue, not the whole catalogue: it is one channel's hour while the
                 // Channels tab is driving playback, and every song otherwise.
                 val songs = ModelRepository.ACTIVE_SONGS
@@ -88,6 +120,8 @@ fun main() {
                 val currentIndex = songs.indexOfFirst { it.id == currentSong.id }
                 val nextIndex = if (currentIndex in 0 until songs.size - 1) currentIndex + 1 else 0
                 val nextSong = songs[nextIndex]
+                if (nextSong.id == currentSong.id) return
+                isAdvancePending = true
                 console.log("playNextSong (web): advancing to (${nextIndex + 1}/${songs.size}): ${nextSong.id} - ${nextSong.name} (reason: $reason)")
                 currentMedia = nextSong
                 isSongPlaying = true
@@ -100,6 +134,7 @@ fun main() {
                 isVideoPlaying = isVideoPlaying,
                 onVideoPlayToggle = { play ->
                     if (play) {
+                        autoStartVideo = false
                         player.start()
                         isVideoPlaying = true
                     } else {
@@ -113,6 +148,8 @@ fun main() {
                 onSongStateChange = { state ->
                     when (state) {
                         1 -> {
+                            isAdvancePending = false
+                            consecutiveErrors = 0
                             isPreparingSong = false
                             isSongPlaying = true
                         }
@@ -133,7 +170,12 @@ fun main() {
                     isPreparingSong = false
                     isSongPlaying = false
                     if (isContinuousMix) {
-                        playNextSong("error_$it")
+                        consecutiveErrors += 1
+                        if (consecutiveErrors > ModelRepository.ACTIVE_SONGS.size) {
+                            console.warn("A full queue lap failed (web), giving up")
+                        } else {
+                            playNextSong("error_$it", force = true)
+                        }
                     }
                 },
                 onSongEnding = {
@@ -161,9 +203,11 @@ fun main() {
                     isSongPlaying = false
                     isPreparingSong = false
                     currentMedia = null
-                    lastAutoAdvancedSongId = null
+                    autoStartVideo = false
+                    isAdvancePending = false
+                    consecutiveErrors = 0
                 },
-                onOpenLink = { url -> window.open(url, "_blank") },
+                onOpenLink = { url -> window.open(url, "_blank", "noopener,noreferrer") },
                 onPlayMedia = { media ->
                     if (currentMedia == media) {
                         when (media) {
@@ -182,6 +226,10 @@ fun main() {
                     } else {
                         val wasSongPlaying = isSongPlaying && currentMedia is ModelData.Song
                         currentMedia = media
+                        autoStartVideo = false
+                        // A pick of the user's own is a fresh start for the advance bookkeeping.
+                        isAdvancePending = false
+                        consecutiveErrors = 0
                         when (media) {
                             is ModelData.Song -> {
                                 player.stop()
@@ -192,7 +240,6 @@ fun main() {
                                     isPreparingSong = true
                                 }
                                 isSongPlaying = true
-                                lastAutoAdvancedSongId = null
                             }
                             is ModelData.Video -> {
                                 isSongPlaying = false
@@ -202,6 +249,7 @@ fun main() {
                                 player.element.style.visibility = "hidden"
                                 val url = media.mediaUrl
                                 if (url != null) {
+                                    autoStartVideo = true
                                     player.load(url)
                                     player.start()
                                 } else {
@@ -215,7 +263,6 @@ fun main() {
                                 isPreparingVideo = false
                                 isSongPlaying = false
                                 isPreparingSong = false
-                                lastAutoAdvancedSongId = null
                             }
                         }
                     }

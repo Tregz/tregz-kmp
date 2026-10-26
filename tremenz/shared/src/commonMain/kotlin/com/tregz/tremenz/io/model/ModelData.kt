@@ -13,7 +13,10 @@ sealed class ModelData {
         val sono: String?,
         override val type: String,
         override val year: Long,
-        override val list: MutableList<Track> = mutableListOf()
+        override val list: List<Track> = emptyList(),
+        // A constructor property, so a poster that arrives later is a different value and the
+        // repository's StateFlow emits it; a body property would be ignored by data class equality.
+        override val posterUrl: String? = null
     ) : Media(id, name, path, type, year, list) {
         override val genre: String = path
 
@@ -30,9 +33,9 @@ sealed class ModelData {
         open val path: String,
         open val type: String,
         open val year: Long,
-        open val list: MutableList<Track> = mutableListOf()
+        open val list: List<Track> = emptyList()
     ) : ModelData() {
-        var posterUrl: String? = null
+        abstract val posterUrl: String?
         abstract val mediaUrl: String?
     }
 
@@ -44,9 +47,9 @@ sealed class ModelData {
         var count: Int = 0
 
         val total: Int
-            get() = ModelRepository.ITEMS.filter {
+            get() = ModelRepository.ITEMS.count {
                 it is Video && it.genre.equals(genre, ignoreCase = true)
-            }.size
+            }
     }
 
     data class Song(
@@ -58,11 +61,11 @@ sealed class ModelData {
         override val genre: String? = null,
         override val year: Long = 0L,
         val releasedAt: Long? = null,
-        override val list: MutableList<Track> = mutableListOf()
+        override val list: List<Track> = emptyList(),
+        /** The catalogue's own artwork; the YouTube thumbnail stands in when there is none. */
+        val artwork: String? = null
     ) : Media(id, name, "youtube", "youtube", year, list) {
-        init {
-            posterUrl = "https://img.youtube.com/vi/$id/hqdefault.jpg"
-        }
+        override val posterUrl: String = artwork ?: "https://img.youtube.com/vi/$id/hqdefault.jpg"
 
         val author: String = "$artist${if (!featuring.isNullOrBlank()) " ft $featuring" else ""}"
 
@@ -103,12 +106,19 @@ sealed class ModelData {
         override val path: String,
         override val type: String,
         override val year: Long,
-        override val list: MutableList<Track> = mutableListOf()
+        override val list: List<Track> = emptyList(),
+        override val posterUrl: String? = null
     ) : Media(id, name, path, type, year, list) {
         override val genre: String = path
         val file: String = "${year}_$name"
 
-        override val mediaUrl: String? = if (host != null) "$host?&raw=1" else url(id, type)
+        // A mix with neither a host nor a file type has no playable address: null rather than a
+        // malformed Dropbox link.
+        override val mediaUrl: String? = when {
+            !host.isNullOrBlank() -> "$host?&raw=1"
+            type.isNotBlank() -> url(id, type)
+            else -> null
+        }
 
         private fun url(id: String, type: String): String =
             "https://www.dropbox.com/s/$id/$file.$type?&raw=1"

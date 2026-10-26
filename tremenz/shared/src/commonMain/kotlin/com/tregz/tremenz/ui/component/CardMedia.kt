@@ -23,7 +23,7 @@ import androidx.compose.material3.minimumInteractiveComponentSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -49,7 +49,7 @@ fun CardMedia(
     onInfoClick: (() -> Unit)? = null,
     onOpenLink: ((String) -> Unit)? = null
 ) {
-    var isExpanded by remember { mutableStateOf(false) }
+    var isExpanded by rememberSaveable { mutableStateOf(false) }
     val scheme = MaterialTheme.colorScheme
 
     Card(
@@ -118,7 +118,7 @@ fun CardMedia(
                 ) {
                     Icon(
                         painter = iconPainter(if (isExpanded) IconKey.COLLAPSE else IconKey.INFO),
-                        contentDescription = if (isExpanded) "Collapse" else "Details",
+                        contentDescription = labelText(if (isExpanded) LabelKey.MEDIA_COLLAPSE else LabelKey.MEDIA_DETAILS),
                         tint = if (isExpanded) scheme.primary else scheme.onSurfaceVariant
                     )
                 }

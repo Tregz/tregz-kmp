@@ -22,10 +22,12 @@ data class WindowClass(val width: WindowWidth, val height: WindowHeight) {
     val hasRail: Boolean get() = width >= WindowWidth.Medium && height != WindowHeight.Compact
 
     /** Room to show two panes side by side. */
-    val hasTwoPanes: Boolean get() = width >= WindowWidth.Expanded
+    val hasTwoPanes: Boolean get() = width >= WindowWidth.Expanded && height != WindowHeight.Compact
 }
 
+/** NaN or unbounded (infinite) measurements are not a real window: they fall back to the smallest bucket. */
 fun windowWidthOf(width: Dp): WindowWidth = when {
+    !width.value.isFinite() -> WindowWidth.Compact
     width < MediumWidth -> WindowWidth.Compact
     width < ExpandedWidth -> WindowWidth.Medium
     width < LargeWidth -> WindowWidth.Expanded
@@ -33,6 +35,7 @@ fun windowWidthOf(width: Dp): WindowWidth = when {
 }
 
 fun windowHeightOf(height: Dp): WindowHeight = when {
+    !height.value.isFinite() -> WindowHeight.Compact
     height < MediumHeight -> WindowHeight.Compact
     height < ExpandedHeight -> WindowHeight.Medium
     else -> WindowHeight.Expanded

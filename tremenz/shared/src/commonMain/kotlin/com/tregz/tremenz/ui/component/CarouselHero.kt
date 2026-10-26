@@ -34,6 +34,7 @@ import tregz.tremenz.shared.generated.resources.me_red_cue
 import tregz.tremenz.shared.generated.resources.me_red_mix
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
+import com.tregz.tremenz.ui.media.LocalPlayerOverlayTop
 
 private val SLIDES: List<DrawableResource> = listOf(
     Res.drawable.me_red_cue,
@@ -51,10 +52,12 @@ fun CarouselHero(
 ) {
     val pagerState = rememberPagerState(initialPage = 0, pageCount = { SLIDES.size })
 
-    // Auto-advancing slides are decorative motion, so they stop when the user asked for less of it.
+    // Auto-advancing slides are decorative motion, so they stop when the user asked for less of it,
+    // and while an expanded tab covers the whole player.
     val reducedMotion = isReducedMotion()
-    LaunchedEffect(pagerState, reducedMotion) {
-        while (!reducedMotion) {
+    val isCovered = LocalPlayerOverlayTop.current?.let { it <= 0.dp } == true
+    LaunchedEffect(pagerState, reducedMotion, isCovered) {
+        while (!reducedMotion && !isCovered) {
             delay(SLIDE_DURATION_MS)
             if (!pagerState.isScrollInProgress) {
                 val nextPage = (pagerState.currentPage + 1) % SLIDES.size

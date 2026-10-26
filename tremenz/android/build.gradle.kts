@@ -51,7 +51,6 @@ kotlin {
         // Firebase
         implementation(libs.google.firebase.analytics)
         implementation(libs.google.firebase.auth)
-        implementation(libs.firebase.appcheck.debug)
 
         // Cast
         implementation(libs.google.play.services.cast.framework)
@@ -62,6 +61,7 @@ kotlin {
         androidTestImplementation(libs.androidx.compose.ui.test.junit4)
         androidTestImplementation(libs.androidx.espresso.core)
         androidTestImplementation(libs.androidx.junit)
+        debugImplementation(libs.firebase.appcheck.debug)
         debugImplementation(libs.androidx.compose.ui.test.manifest)
         debugImplementation(libs.androidx.compose.ui.tooling)
     }

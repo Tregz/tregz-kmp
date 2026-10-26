@@ -24,6 +24,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.text.SpanStyle
@@ -89,12 +90,15 @@ private fun SkillCard(
     modifier: Modifier = Modifier,
 ) {
     Box(modifier = modifier.fillMaxWidth().clip(RoundedCornerShape(22.dp)).border(0.5.dp, Rule, RoundedCornerShape(22.dp)).background(Paper)) {
-        Text(
-            bg,
-            fontFamily = serif, color = Ink.copy(alpha = 0.04f), fontSize = 200.sp,
-            fontStyle = FontStyle.Italic, lineHeight = 180.sp,
-            modifier = Modifier.align(Alignment.BottomEnd).offset(x = 12.dp, y = 28.dp)
-        )
+        // Decorative glyph: matchParentSize keeps it from inflating the card at large font scales.
+        Box(modifier = Modifier.matchParentSize().clipToBounds()) {
+            Text(
+                bg,
+                fontFamily = serif, color = Ink.copy(alpha = 0.04f), fontSize = 200.sp,
+                fontStyle = FontStyle.Italic, lineHeight = 180.sp,
+                modifier = Modifier.align(Alignment.BottomEnd).offset(x = 12.dp, y = 28.dp)
+            )
+        }
         Column(modifier = Modifier.padding(28.dp)) {
             Row(modifier = Modifier.fillMaxWidth().padding(bottom = 48.dp), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
                 Text(number, fontFamily = mono, color = Ink3, fontSize = 12.sp, letterSpacing = 1.2.sp)

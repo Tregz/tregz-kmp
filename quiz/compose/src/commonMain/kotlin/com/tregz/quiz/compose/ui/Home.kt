@@ -7,15 +7,18 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.retain.retain
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -25,16 +28,18 @@ import androidx.compose.ui.unit.dp
 import com.tregz.quiz.compose.ai.Intelligence
 import com.tregz.quiz.compose.ai.IntelligencePreview
 import com.tregz.quiz.compose.ai.Resources
-import com.tregz.quiz.compose.di.console
 import com.tregz.quiz.compose.di.runtime
 import com.tregz.quiz.compose.io.Initializer
 import com.tregz.quiz.compose.io.Presenter
 import com.tregz.quiz.compose.io.cloud.CloudBackend
 import com.tregz.quiz.compose.io.cloud.CloudBackendPreview
+import com.tregz.quiz.compose.io.model.Status
 import com.tregz.quiz.compose.ui.component.Toolbar
 import com.tregz.quiz.compose.ui.popup.PopupFailure
+import kotlinx.coroutines.launch
 
-private val PAGER_HEIGHT = 420.dp
+// A floor, not a fixed height: long questions or large fonts grow the pager instead of clipping.
+private val PAGER_MIN_HEIGHT = 420.dp
 
 @Composable
 fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intelligence) {
@@ -56,16 +61,44 @@ fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intellig
     val subject by presenter.subject.collectAsState()
     val trivia by presenter.trivia.collectAsState()
     val user by presenter.user.collectAsState()
-    presenter.member(runtime.getContext())
-
-    val isPreview = runtime.isPreview()
-    console.log("Home", "Create", "isPreview $isPreview")
+    val score by presenter.score.collectAsState()
+    val selected by presenter.selected.collectAsState()
+    val revealed by presenter.revealed.collectAsState()
+    val status by presenter.status.collectAsState()
+    val context = runtime.getContext()
+    // Out of the composition body: observed once per Activity, and cancelled with it.
+    LaunchedEffect(context) { presenter.member(context) }
+    // Hoisted from the Profile page, which the pager may dispose before a login failure arrives.
+    var failure by remember { mutableStateOf("") }
+    var showDialog by remember { mutableStateOf(false) }
 
     Theme {
+        val scope = rememberCoroutineScope()
+        var toSubjectAction: () -> Unit = {}
+        var toSettingsAction: () -> Unit = {}
+        var toQuizAction: () -> Unit = {}
+
+        val subjectPane: @Composable () -> Unit = {
+            Subject(
+                { subject },
+                { presenter.all() },
+                catalog = { presenter.catalog() },
+                strings = { strings },
+                onSelect = { selection ->
+                    scope.launch {
+                        toQuizAction()
+                        presenter.submit(selection, true)
+                    }
+                },
+                onCancel = {
+                    toSettingsAction()
+                }
+            )
+        }
         val settingsPane: @Composable () -> Unit = {
             Settings(
                 { subject },
-                { presenter.all() },
+                onOpenSubject = { toSubjectAction() },
                 { players },
                 { strings },
                 { trivia },
@@ -73,28 +106,26 @@ fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intellig
                     presenter.submit(subject, isValid)
                 }, {
                     presenter.translate(trivia)
-                })
+                }
+            )
         }
         val quizPane: @Composable () -> Unit = {
             Quiz(
-                { trivia },
-                { user },
                 { question },
                 { strings },
-                { success, onUpdated -> presenter.record(success, { onUpdated() }) },
-                { presenter.next() })
+                { status },
+                { score },
+                { selected },
+                { revealed },
+                { presenter.select(it) },
+                { presenter.reveal() },
+                { presenter.next() },
+                {
+                    resources.retry()
+                    presenter.retry()
+                })
         }
         val profilePane: @Composable () -> Unit = {
-            val context = runtime.getContext()
-            var failure by remember { mutableStateOf(strings.txErrorTitle) }
-            var showDialog by remember { mutableStateOf(false) }
-            if (showDialog) {
-                PopupFailure(
-                    failure,
-                    { strings },
-                    { showDialog = false }
-                )
-            }
             Profile(
                 { user },
                 { strings },
@@ -110,6 +141,14 @@ fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intellig
                 })
         }
 
+        if (showDialog) {
+            PopupFailure(
+                failure.ifEmpty { strings.txErrorTitle },
+                { strings },
+                { showDialog = false }
+            )
+        }
+
         Column(
             modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()),
             horizontalAlignment = Alignment.CenterHorizontally,
@@ -118,42 +157,58 @@ fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intellig
             Spacer(modifier = Modifier.height(24.dp))
 
             val state = rememberPagerState(pageCount = { Route.entries.size }, initialPage = Route.Quiz.page)
+            // targetPage, not currentPage: a tap mid-animation must not flip the direction.
             val toLogin = suspend {
-                if (state.currentPage != Route.Profile.page) {
+                if (state.targetPage != Route.Profile.page) {
                     state.animateScrollToPage(Route.Profile.page)
                 } else {
                     state.animateScrollToPage(Route.Quiz.page)
                 }
             }
             val toQuiz = suspend {
-                if (state.currentPage != Route.Quiz.page) {
+                if (state.targetPage != Route.Quiz.page) {
                     state.animateScrollToPage(Route.Quiz.page)
                 }
             }
             val toSettings = suspend {
-                if (state.currentPage != Route.Settings.page) {
+                if (state.targetPage != Route.Settings.page) {
                     state.animateScrollToPage(Route.Settings.page)
                     presenter.update()
                 } else {
                     state.animateScrollToPage(Route.Quiz.page)
                 }
             }
+            val toSubject = suspend {
+                if (state.targetPage != Route.Subject.page) {
+                    state.animateScrollToPage(Route.Subject.page)
+                } else {
+                    state.animateScrollToPage(Route.Settings.page)
+                }
+            }
+
+            toSubjectAction = { scope.launch { toSubject() } }
+            toSettingsAction = { scope.launch { toSettings() } }
+            toQuizAction = { scope.launch { toQuiz() } }
+
             Toolbar(
                 { subject },
                 { user },
                 { strings },
                 toLogin,
                 toQuiz,
-                toSettings
+                toSettings,
+                toSubject,
+                isLoading = { status == Status.Loading }
             )
 
             HorizontalPager(
                 state = state,
-                modifier = Modifier.height(PAGER_HEIGHT),
+                modifier = Modifier.fillMaxWidth().heightIn(min = PAGER_MIN_HEIGHT),
                 verticalAlignment = Alignment.Top
             ) { page ->
                 Box(contentAlignment = Alignment.TopCenter, modifier = Modifier.fillMaxWidth()) {
                     when (page) {
+                        Route.Subject.page -> subjectPane()
                         Route.Settings.page -> settingsPane()
                         Route.Quiz.page -> quizPane()
                         Route.Profile.page -> profilePane()

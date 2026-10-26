@@ -10,7 +10,12 @@ class SecretsJs : Secrets {
     }
 
     private fun getGeminiApiKey(): String {
-        return js("process.env['${Secrets.GEMINI_API_KEY}']") as? String ?: ""
+        // webpack DefinePlugin inlines process.env.GEMINI_API_KEY; it is absent when env.js is missing.
+        return try {
+            js("process.env['${Secrets.GEMINI_API_KEY}']") as? String ?: ""
+        } catch (ex: Throwable) {
+            ""
+        }
     }
 }
 

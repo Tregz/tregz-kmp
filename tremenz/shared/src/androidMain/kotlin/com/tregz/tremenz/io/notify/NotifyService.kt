@@ -23,17 +23,34 @@ class NotifyService : Service(), NotifyPlayback {
     private lateinit var notification: NotificationCompat.Builder
     private lateinit var tiny: RemoteViews
 
+    /** True while the notification is pinned as this service's foreground notification. */
+    @Volatile
+    var isForeground = false
+        private set
+
     override fun onBind(p0: Intent?): IBinder = binder
 
-    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+    // The notification and its remote views are built once so later state changes only swap the
+    // icon instead of resetting every other field.
+    override fun onCreate() {
+        super.onCreate()
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O)
             NotifyChannel(this)
         manager = getSystemService(NOTIFICATION_SERVICE) as NotificationManager
         notification = NotificationCompat.Builder(applicationContext, CHANNEL_ID).also {
-            it.setAutoCancel(true) // automatically canceled when the user clicks it
+            it.setAutoCancel(false)
             it.setCategory(Notification.CATEGORY_SERVICE)
             it.setContentText(getString(R.string.service_notification_message)) // TODO: remove?
             it.setContentTitle(getString(R.string.service_notification_title))
+            it.setOnlyAlertOnce(true) // updates swap the icon, they never re-alert
+
+            // Tapping the body brings the app back
+            packageManager.getLaunchIntentForPackage(packageName)?.let { launch ->
+                launch.flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_RESET_TASK_IF_NEEDED
+                it.setContentIntent(PendingIntent.getActivity(
+                    this, OPEN_ID, launch, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+                ))
+            }
 
             // Collapsed remote view
             val id: Int = R.layout.notification_main
@@ -41,14 +58,15 @@ class NotifyService : Service(), NotifyPlayback {
                 setTextViewText(R.id.title, getString(R.string.app_name))
             }
 
-            // Button clicks
-            val intent = Intent(this, ReceiverMain::class.java)
+            // Button clicks, one explicit broadcast per action
             val flags = PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
-            intent.action = ReceiverMain.ON_PLAY
-            val play = PendingIntent.getBroadcast(this, BUTTON_ID, intent, flags)
+            val play = PendingIntent.getBroadcast(
+                this, BUTTON_ID, Intent(this, ReceiverMain::class.java).setAction(ReceiverMain.ON_PLAY), flags
+            )
             tiny.setOnClickPendingIntent(R.id.play, play)
-            intent.action = ReceiverMain.ON_EXIT
-            val exit = PendingIntent.getBroadcast(this, BUTTON_ID, intent, flags)
+            val exit = PendingIntent.getBroadcast(
+                this, BUTTON_ID + 1, Intent(this, ReceiverMain::class.java).setAction(ReceiverMain.ON_EXIT), flags
+            )
             tiny.setOnClickPendingIntent(R.id.exit, exit)
             it.setCustomContentView(tiny)
 
@@ -57,21 +75,30 @@ class NotifyService : Service(), NotifyPlayback {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N)
                 it.setStyle(NotificationCompat.DecoratedCustomViewStyle())
             it.setTicker(getString(R.string.service_notification_title))
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+                it.setForegroundServiceBehavior(Notification.FOREGROUND_SERVICE_IMMEDIATE)
+            }
         }
-        // TODO will crash on app closing
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-            notification.setForegroundServiceBehavior(Notification.FOREGROUND_SERVICE_IMMEDIATE)
-        }
-        try {
-            startForeground(SERVICE_ID, notification.build())
-        } catch (ex: Exception) {
-            Log.e(this::class.simpleName, "", ex)
-        }
-        return super.onStartCommand(intent, flags, startId)
     }
 
+    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        try {
+            startForeground(SERVICE_ID, notification.build())
+            isForeground = true
+        } catch (ex: Exception) {
+            // Without a foreground notification the system kills the process with an
+            // uncatchable timeout exception, so give up cleanly instead.
+            Log.e(this::class.simpleName, "startForeground refused", ex)
+            stopSelf()
+        }
+        // Nothing to restore after a kill: the player and its receiver live in the Activity.
+        return START_NOT_STICKY
+    }
+
+    /** Exit pressed: take the notification down and end the service. Playback is stopped by the host. */
     fun onExitPressed() {
         onStopForeground()
+        stopSelf()
     }
 
     override fun onPlayChanged(isPlaying: Boolean) {
@@ -79,7 +106,8 @@ class NotifyService : Service(), NotifyPlayback {
         val drw = if (isPlaying) MediaRouterR.drawable.ic_media_play_light
         else MediaRouterR.drawable.ic_media_pause_light
         tiny.setImageViewResource(R.id.play, drw)
-        manager.notify(SERVICE_ID, notification.build())
+        // A notification re-posted after Exit would linger with no service behind it.
+        if (isForeground) manager.notify(SERVICE_ID, notification.build())
     }
 
     override fun onTaskRemoved(rootIntent: Intent?) {
@@ -92,12 +120,18 @@ class NotifyService : Service(), NotifyPlayback {
         }
 
         onStopForeground()
+        stopSelf()
         super.onTaskRemoved(rootIntent)
     }
 
+    override fun onDestroy() {
+        onStopForeground()
+        super.onDestroy()
+    }
+
     private fun onStopForeground() {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N)
-            stopForeground(STOP_FOREGROUND_REMOVE)
+        isForeground = false
+        stopForeground(STOP_FOREGROUND_REMOVE)
     }
 
     inner class MainBinder : Binder() {
@@ -106,7 +140,9 @@ class NotifyService : Service(), NotifyPlayback {
 
     companion object {
         private const val SERVICE_ID = 1
-        const val CHANNEL_ID = "com.tregz.tremenz.notification_channel"
+        // A new id: an existing channel keeps its old importance and vibration forever.
+        const val CHANNEL_ID = "com.tregz.tremenz.notification_channel.silent"
         const val BUTTON_ID = 123
+        private const val OPEN_ID = 125
     }
 }

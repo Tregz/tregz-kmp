@@ -4,3 +4,5 @@
 // The value is substituted into App/Info.plist as $(GEMINI_API_KEY) and read at
 // runtime by SecretsIOS. It ships inside the app bundle and is readable from the IPA.
 GEMINI_API_KEY=your-gemini-api-key-here
+// Without Config.xcconfig the plist keeps the literal $(GEMINI_API_KEY); SecretsIOS treats that as
+// blank. The Xcode pre-build phase fails Release builds that lack this file.

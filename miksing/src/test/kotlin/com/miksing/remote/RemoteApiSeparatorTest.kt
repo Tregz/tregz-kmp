@@ -7,16 +7,21 @@ import io.ktor.client.engine.mock.*
 import io.ktor.client.plugins.contentnegotiation.*
 import io.ktor.http.*
 import io.ktor.serialization.kotlinx.json.*
-import kotlinx.coroutines.test.runTest
+import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
+import org.junit.Assert.fail
 import org.junit.Test
 
 class RemoteApiSeparatorTest {
 
+    /** Smallest byte array the separator accepts as audio: a RIFF/WAVE signature plus payload. */
+    private fun fakeWav(vararg payload: Byte): ByteArray =
+        "RIFF".encodeToByteArray() + byteArrayOf(0, 0, 0, 0) + "WAVE".encodeToByteArray() + payload
+
     @Test
-    fun testDirectAudioBinaryResponse() = runTest {
-        val mockAudioBytes = byteArrayOf(1, 2, 3, 4, 5)
+    fun testDirectAudioBinaryResponse() = runBlocking {
+        val mockAudioBytes = fakeWav(1, 2, 3, 4, 5)
         
         // Setup Ktor MockEngine to respond with the audio bytes directly
         val mockEngine = MockEngine { request ->
@@ -42,8 +47,8 @@ class RemoteApiSeparatorTest {
     }
 
     @Test
-    fun testJsonResponseWithUrlDownloads() = runTest {
-        val mockVocalBytes = byteArrayOf(9, 8, 7, 6)
+    fun testJsonResponseWithUrlDownloads() = runBlocking {
+        val mockVocalBytes = fakeWav(9, 8, 7, 6)
         
         // Setup Ktor MockEngine to handle the multipart post (returning JSON)
         // and the subsequent GET request (downloading the file)
@@ -60,6 +65,8 @@ class RemoteApiSeparatorTest {
                     headers = headersOf(HttpHeaders.ContentType, "application/json")
                 )
             } else if (request.method == HttpMethod.Get && request.url.toString() == "https://downloads.miksing.com/vocals.wav") {
+                // The key belongs to api.miksing.com only; a different origin must be fetched anonymously.
+                assertEquals(null, request.headers[HttpHeaders.Authorization])
                 respond(
                     content = mockVocalBytes,
                     status = HttpStatusCode.OK,
@@ -102,7 +109,7 @@ class RemoteApiSeparatorTest {
     }
 
     @Test
-    fun testApiErrorBecomesFailure() = runTest {
+    fun testApiErrorBecomesFailure() = runBlocking {
         val separator = RemoteApiSeparator(
             jsonClient("""{"success":false,"error":"quota exceeded"}"""), "https://api.miksing.com/separate"
         )
@@ -112,11 +119,78 @@ class RemoteApiSeparatorTest {
     }
 
     @Test
-    fun testMissingUrlForRequestedModeBecomesFailure() = runTest {
+    fun testMissingUrlForRequestedModeBecomesFailure() = runBlocking {
         val separator = RemoteApiSeparator(
             jsonClient("""{"success":true,"vocalUrl":"https://x/v.wav"}"""), "https://api.miksing.com/separate"
         )
         val result = separator.separate(byteArrayOf(1), SeparationMode.INSTRUMENTAL)
         assertTrue(result is SeparationResult.Failure)
+    }
+
+    @Test
+    fun testBearerKeyIsSentToSameOriginDownload() = runBlocking {
+        val wav = fakeWav(1, 2)
+        var downloadAuth: String? = "unset"
+        val engine = MockEngine { request ->
+            if (request.method == HttpMethod.Post) {
+                assertEquals("Bearer my-api-key", request.headers[HttpHeaders.Authorization])
+                respond(
+                    """{"success":true,"vocalUrl":"https://api.miksing.com/files/vocals.wav"}""",
+                    HttpStatusCode.OK,
+                    headersOf(HttpHeaders.ContentType, "application/json")
+                )
+            } else {
+                downloadAuth = request.headers[HttpHeaders.Authorization]
+                respond(wav, HttpStatusCode.OK, headersOf(HttpHeaders.ContentType, "audio/wav"))
+            }
+        }
+        val separator = RemoteApiSeparator(HttpClient(engine), "https://api.miksing.com/separate", "my-api-key")
+        val result = separator.separate(byteArrayOf(1), SeparationMode.VOCALS)
+        assertTrue(result is SeparationResult.Success)
+        assertEquals("Bearer my-api-key", downloadAuth)
+    }
+
+    @Test
+    fun testNonHttpsDownloadLinkIsRefused() = runBlocking {
+        val separator = RemoteApiSeparator(
+            jsonClient("""{"success":true,"vocalUrl":"http://evil.example/v.wav"}"""), "https://api.miksing.com/separate", "k"
+        )
+        val result = separator.separate(byteArrayOf(1), SeparationMode.VOCALS)
+        assertTrue(result is SeparationResult.Failure)
+    }
+
+    @Test
+    fun testHtmlOrNonWavBodyIsRejected() = runBlocking {
+        val html = HttpClient(MockEngine {
+            respond("<html>oops</html>", HttpStatusCode.OK, headersOf(HttpHeaders.ContentType, "text/html"))
+        })
+        val garbage = HttpClient(MockEngine {
+            respond(byteArrayOf(1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13), HttpStatusCode.OK, headersOf(HttpHeaders.ContentType, "audio/wav"))
+        })
+        for (client in listOf(html, garbage)) {
+            val result = RemoteApiSeparator(client, "https://api.miksing.com/separate").separate(byteArrayOf(1), SeparationMode.VOCALS)
+            assertTrue(result is SeparationResult.Failure)
+        }
+    }
+
+    @Test
+    fun testErrorBodyIsTruncatedAndStatusIncluded() = runBlocking {
+        val client = HttpClient(MockEngine {
+            respond("x".repeat(5000), HttpStatusCode.TooManyRequests, headersOf(HttpHeaders.ContentType, "text/plain"))
+        })
+        val result = RemoteApiSeparator(client, "https://api.miksing.com/separate").separate(byteArrayOf(1), SeparationMode.VOCALS)
+        val message = (result as SeparationResult.Failure).error.message!!
+        assertTrue(message.contains("429"))
+        assertTrue("Error body must be truncated", message.length < 400)
+    }
+
+    @Test
+    fun testPlainHttpApiUrlIsRejected() {
+        try {
+            RemoteApiSeparator(HttpClient(MockEngine { respondOk() }), "http://api.miksing.com/separate", "k")
+            fail("http apiUrl should be rejected")
+        } catch (e: IllegalArgumentException) {
+            assertTrue(e.message!!.contains("https"))
+        }
     }
 }

@@ -75,7 +75,9 @@ class MainActivity : ComponentActivity() {
                                     Text("Challenge not found")
                                 }
                             }
-                            else -> error("Unknown key: $key")
+                            else -> NavEntry(key = key) {
+                                Text("Unknown destination")
+                            }
                         }
                     }
                 }
@@ -135,7 +137,9 @@ private fun AppPreview() {
                 ) {
                     ChallengeDetailScreen(challenge = ChallengeRepository.challenges.first())
                 }
-                else -> error("Unknown key: $key")
+                else -> NavEntry(key = key) {
+                                Text("Unknown destination")
+                            }
             }
         }
     }

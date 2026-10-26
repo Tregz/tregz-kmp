@@ -21,7 +21,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.onGloballyPositioned
-import androidx.compose.ui.layout.positionInRoot
+import androidx.compose.ui.layout.positionInParent
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
@@ -42,7 +42,6 @@ fun Jerome(onBack: () -> Unit) {
     val density     = LocalDensity.current
     val navPx       = remember(density) { with(density) { 65.dp.toPx().toInt() } }
 
-    // Stable section scroll offsets: positionInRoot().y (layout coords, unaffected by scroll)
     // minus nav bar height gives the exact animateScrollTo target for each section.
     var aboutY  by remember { mutableStateOf(0) }
     var skillsY by remember { mutableStateOf(0) }
@@ -73,18 +72,18 @@ fun Jerome(onBack: () -> Unit) {
                 JeromeHero(geist, mono, serif, navigate)
                 JeromeMarquee(serif)
                 Box(modifier = Modifier.onGloballyPositioned { coords ->
-                    aboutY = (coords.positionInRoot().y - navPx).toInt().coerceAtLeast(0)
+                    aboutY = (coords.positionInParent().y - navPx).toInt().coerceAtLeast(0)
                 }) { JeromeAbout(geist, mono, serif) }
 
 
                 Box(modifier = Modifier.onGloballyPositioned { coords ->
-                    skillsY = (coords.positionInRoot().y - navPx).toInt().coerceAtLeast(0)
+                    skillsY = (coords.positionInParent().y - navPx).toInt().coerceAtLeast(0)
                 }) { JeromeSkills(geist, mono, serif) }
 
                 JeromeExpertise(geist, mono, serif)
 
                 Box(modifier = Modifier.onGloballyPositioned { coords ->
-                    contactY = (coords.positionInRoot().y - navPx).toInt().coerceAtLeast(0)
+                    contactY = (coords.positionInParent().y - navPx).toInt().coerceAtLeast(0)
                 }) { JeromeContact(geist, mono, serif) }
                 JeromeFooter(mono)
             }

@@ -45,9 +45,12 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.movableContentOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -112,8 +115,7 @@ fun App(
     fsNotification: NotifyPlayback?,
     hasAcceptedTerms: Boolean,
     onAcceptTerms: () -> Unit,
-    // Carried over from ScreenApp, where it was already unused. Kept so the host contract does not
-    // change in this phase; it wants a stop affordance in the shell, which Phase 5 can place.
+    // Cancels playback; the player offers it while a prepare is still running.
     onStopPlayback: () -> Unit = {},
     onPlayMedia: (ModelData.Media) -> Unit,
     onOpenLink: (String) -> Unit = {},
@@ -122,11 +124,16 @@ fun App(
     val scheme = MaterialTheme.colorScheme
     val router = rememberAudioRouter()
 
-    var route by remember(routes) { mutableStateOf(routes.first()) }
+    // The route is saved by name: an enum is not something every target's saved state can hold.
+    // An empty route set falls back to the first key rather than crashing.
+    var routeName by rememberSaveable(routes) {
+        mutableStateOf((routes.firstOrNull() ?: RouteKey.entries.first()).name)
+    }
+    val route = routes.firstOrNull { it.name == routeName } ?: routes.firstOrNull() ?: RouteKey.entries.first()
     var termsAccepted by remember(hasAcceptedTerms) { mutableStateOf(hasAcceptedTerms) }
-    var showOutputDialog by remember { mutableStateOf(false) }
-    var showShareDialog by remember { mutableStateOf(false) }
-    var isInfoOpen by remember { mutableStateOf(false) }
+    var showOutputDialog by rememberSaveable { mutableStateOf(false) }
+    var showShareDialog by rememberSaveable { mutableStateOf(false) }
+    var isInfoOpen by rememberSaveable { mutableStateOf(false) }
 
     val clipboardManager = LocalClipboardManager.current
     val scope = rememberCoroutineScope()
@@ -135,7 +142,7 @@ fun App(
     // the tab is currently lifted over it. Measured in the scaffold body, read here because the
     // navigation bar is the other place a tab click can toggle the overlay.
     var canExpandTabs by remember { mutableStateOf(true) }
-    var isTabExpanded by remember { mutableStateOf(false) }
+    var isTabExpanded by rememberSaveable { mutableStateOf(false) }
 
     // Back closes the Info panel or collapses the expanded tab before it leaves the app.
     BackHandler(enabled = isInfoOpen || isTabExpanded) {
@@ -143,11 +150,13 @@ fun App(
     }
 
     val snackbarHostState = remember { SnackbarHostState() }
-    val termsMessage = labelText(LabelKey.TERMS_MESSAGE)
-    val agreeLabel = labelText(LabelKey.ACTION_AGREE)
+    // Read through State so a language change updates the text without restarting the snackbar.
+    val termsMessage by rememberUpdatedState(labelText(LabelKey.TERMS_MESSAGE))
+    val agreeLabel by rememberUpdatedState(labelText(LabelKey.ACTION_AGREE))
 
-    LaunchedEffect(termsAccepted, termsMessage, agreeLabel) {
-        if (!termsAccepted) {
+    LaunchedEffect(termsAccepted) {
+        // Loops because showTransient dismisses whatever is on screen, the terms included.
+        while (!termsAccepted) {
             val result = snackbarHostState.showSnackbar(
                 message = termsMessage,
                 actionLabel = agreeLabel,
@@ -160,7 +169,24 @@ fun App(
         }
     }
 
-    val outputs = remember { router.outputs() }
+    // A short notice replaces the current snackbar instead of queueing behind the Indefinite one.
+    val showTransient: (String) -> Unit = { message ->
+        scope.launch {
+            snackbarHostState.currentSnackbarData?.dismiss()
+            snackbarHostState.showSnackbar(message)
+        }
+    }
+
+    val unavailableMessage = labelText(LabelKey.PLAYER_UNAVAILABLE)
+    val onSongErrorShown: (Int) -> Unit = { code ->
+        showTransient(unavailableMessage)
+        onSongError(code)
+    }
+
+    // Asked again when the dialog opens or the media changes, so a device connected since is listed.
+    val outputs = remember(router, currentMedia, showOutputDialog) {
+        runCatching { router.outputs() }.getOrDefault(emptyList())
+    }
     if (showOutputDialog) {
         AlertDialog(
             onDismissRequest = { showOutputDialog = false },
@@ -174,7 +200,7 @@ fun App(
                                 .fillMaxWidth()
                                 .minimumInteractiveComponentSize()
                                 .clickable {
-                                    router.select(device)
+                                    runCatching { router.select(device) }
                                     showOutputDialog = false
                                 }
                                 .padding(vertical = 12.dp, horizontal = 8.dp),
@@ -231,9 +257,7 @@ fun App(
                     onClick = {
                         clipboardManager.setText(AnnotatedString(shareUrl))
                         showShareDialog = false
-                        scope.launch {
-                            snackbarHostState.showSnackbar(linkCopiedMsg)
-                        }
+                        showTransient(linkCopiedMsg)
                     }
                 ) {
                     Text(labelText(LabelKey.ACTION_COPY))
@@ -248,6 +272,35 @@ fun App(
     }
 
 
+    // The latest arguments, read by the movable player below so it never draws stale captures.
+    val latestPlayer = rememberUpdatedState<@Composable (Modifier) -> Unit> { playerModifier ->
+        ContainerPlayer(
+            mediaItem = currentMedia,
+            player = player,
+            isPreparingVideo = isPreparingVideo,
+            isVideoPlaying = isVideoPlaying,
+            onVideoPlayToggle = { play ->
+                if (play) {
+                    isTabExpanded = false
+                }
+                onVideoPlayToggle(play)
+            },
+            isPreparingSong = isPreparingSong,
+            isSongPlaying = isSongPlaying,
+            onSongStateChange = onSongStateChange,
+            onSongError = onSongErrorShown,
+            onSongEnding = onSongEnding,
+            onSongAdDetected = onSongAdDetected,
+            onStop = onStopPlayback,
+            fsNotification = fsNotification,
+            modifier = playerModifier
+        )
+    }
+    // One player for both layouts: rotating moves the embed and its state instead of remounting them.
+    val playerContent = remember {
+        movableContentOf { playerModifier: Modifier -> latestPlayer.value(playerModifier) }
+    }
+
     // Rotating a phone is a request for full screen playback. A browser window is landscape almost
     // always, so the Web shell keeps its navigation instead — see isImmersiveLandscape().
     if (isLandscape() && isImmersiveLandscape()) {
@@ -256,21 +309,7 @@ fun App(
                 .fillMaxSize()
                 .background(Color.Black)
         ) {
-            ContainerPlayer(
-                mediaItem = currentMedia,
-                player = player,
-                isPreparingVideo = isPreparingVideo,
-                isVideoPlaying = isVideoPlaying,
-                onVideoPlayToggle = onVideoPlayToggle,
-                isPreparingSong = isPreparingSong,
-                isSongPlaying = isSongPlaying,
-                onSongStateChange = onSongStateChange,
-                onSongError = onSongError,
-                onSongEnding = onSongEnding,
-                onSongAdDetected = onSongAdDetected,
-                fsNotification = fsNotification,
-                modifier = Modifier.fillMaxSize()
-            )
+            playerContent(Modifier.fillMaxSize())
         }
         return
     }
@@ -281,7 +320,7 @@ fun App(
             isExpanded = isTabExpanded,
             isSameTab = route == destination
         )
-        route = destination
+        routeName = destination.name
     }
 
     WindowProvider { windowClass ->
@@ -398,6 +437,8 @@ fun App(
                     val availableTabHeight = tabContentHeight(maxWidth, maxHeight, hasPlayer)
                     val isConstrained = isTabConstrained(availableTabHeight, hasPlayer)
 
+                    // Synced for the navigation bar, which is outside this measure; drawing below
+                    // reads isConstrained directly.
                     SideEffect {
                         if (canExpandTabs != isConstrained) {
                             canExpandTabs = isConstrained
@@ -414,7 +455,9 @@ fun App(
                     val animatedTopPadding by animateDpAsState(
                         targetValue = tabTopPadding(
                             playerHeight = actualPlayerHeight,
-                            isExpanded = hasPlayer && isTabExpanded,
+                            // Read from this frame's measure, not the synced flags, so crossing the
+                            // threshold never draws one frame with the previous state.
+                            isExpanded = hasPlayer && isTabExpanded && isConstrained,
                             isConstrained = isConstrained,
                             collapsedPadding = maxHeight
                         ),
@@ -446,29 +489,6 @@ fun App(
                         if (isSongPlaying && isTabExpanded) {
                             isTabExpanded = false
                         }
-                    }
-
-                    val player: @Composable (Modifier) -> Unit = { playerModifier ->
-                        ContainerPlayer(
-                            mediaItem = currentMedia,
-                            player = player,
-                            isPreparingVideo = isPreparingVideo,
-                            isVideoPlaying = isVideoPlaying,
-                            onVideoPlayToggle = { play ->
-                                if (play) {
-                                    isTabExpanded = false
-                                }
-                                onVideoPlayToggle(play)
-                            },
-                            isPreparingSong = isPreparingSong,
-                            isSongPlaying = isSongPlaying,
-                            onSongStateChange = onSongStateChange,
-                            onSongError = onSongError,
-                            onSongEnding = onSongEnding,
-                            onSongAdDetected = onSongAdDetected,
-                            fsNotification = fsNotification,
-                            modifier = playerModifier
-                        )
                     }
 
                     val screens: @Composable () -> Unit = {
@@ -516,7 +536,7 @@ fun App(
                     // destination so that navigating away does not tear down playback.
                     if (hasPlayer) {
                         CompositionLocalProvider(
-                            LocalPlayerOverlayTop provides if (canExpandTabs) topPadding else null
+                            LocalPlayerOverlayTop provides if (isConstrained) topPadding else null
                         ) {
                             Box(
                                 modifier = Modifier
@@ -525,7 +545,7 @@ fun App(
                                     .background(Color.Black),
                                 contentAlignment = Alignment.Center
                             ) {
-                                player(Modifier.fillMaxHeight().aspectRatio(16f / 9f))
+                                playerContent(Modifier.fillMaxHeight().aspectRatio(16f / 9f))
                             }
                         }
                     }

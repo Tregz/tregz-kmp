@@ -1,26 +1,30 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <title>Musique Country Quiz – 100 Questions et Réponses</title>
-  <meta name="description" content="Découvrez votre niveau en musique country avec 100 questions sur les légendes de Nashville, les tubes classiques et l&#x27;histoire du genre.">
+  <title>Country Music Trivia Quiz – 100 Questions &amp; Answers</title>
+  <meta name="description" content="Discover how well you know country music with 100 questions on Nashville legends, classic hits, and honky-tonk history.">
   <link rel="canonical" href="https://tregz.com/quiz/musique-country.html">
+  <link rel="alternate" hreflang="en" href="https://tregz.com/quiz/musique-country.html">
+  <link rel="alternate" hreflang="fr" href="https://tregz.com/fr/quiz/musique-country.html">
+  <link rel="alternate" hreflang="x-default" href="https://tregz.com/quiz/musique-country.html">
   <link rel="icon" type="image/png" href="/favicon.png">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tregz Quiz">
   <meta property="og:url" content="https://tregz.com/quiz/musique-country.html">
-  <meta property="og:title" content="Musique Country Quiz – 100 Questions et Réponses">
-  <meta property="og:description" content="Découvrez votre niveau en musique country avec 100 questions sur les légendes de Nashville, les tubes classiques et l&#x27;histoire du genre.">
+  <meta property="og:title" content="Country Music Trivia Quiz – 100 Questions &amp; Answers">
+  <meta property="og:description" content="Discover how well you know country music with 100 questions on Nashville legends, classic hits, and honky-tonk history.">
   <meta property="og:image" content="https://tregz.com/og-image.jpg">
+  <meta property="og:locale" content="en_US">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Musique Country Quiz – 100 Questions et Réponses">
-  <meta name="twitter:description" content="Découvrez votre niveau en musique country avec 100 questions sur les légendes de Nashville, les tubes classiques et l&#x27;histoire du genre.">
+  <meta name="twitter:title" content="Country Music Trivia Quiz – 100 Questions &amp; Answers">
+  <meta name="twitter:description" content="Discover how well you know country music with 100 questions on Nashville legends, classic hits, and honky-tonk history.">
   <meta name="twitter:image" content="https://tregz.com/og-image.jpg">
 
   <!-- JSON-LD -->
@@ -28,8 +32,9 @@
 {
   "@context": "https://schema.org",
   "@type": "Quiz",
-  "name": "Musique Country Quiz",
-  "description": "Découvrez votre niveau en musique country avec 100 questions sur les légendes de Nashville, les tubes classiques et l'histoire du genre.",
+  "name": "Country Music Trivia Quiz",
+  "description": "Discover how well you know country music with 100 questions on Nashville legends, classic hits, and honky-tonk history.",
+  "inLanguage": "en-US",
   "learningResourceType": "Quiz",
   "hasPart": [
     {
@@ -495,7 +500,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Musique Country Quiz",
+      "name": "Country Music Trivia Quiz",
       "item": "https://tregz.com/quiz/musique-country.html"
     }
   ]
@@ -544,10 +549,15 @@
   header {
     margin-bottom: 2rem;
   }
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
   .breadcrumb {
     font-size: 0.875rem;
     color: var(--muted);
-    margin-bottom: 1rem;
     display: flex;
     gap: 0.5rem;
     align-items: center;
@@ -558,6 +568,20 @@
   }
   .breadcrumb a:hover {
     text-decoration: underline;
+  }
+  .lang-toggle {
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 0.25rem 0.65rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text);
+    text-decoration: none;
+    transition: background 0.15s;
+  }
+  .lang-toggle:hover {
+    background: var(--surface-hover);
   }
   .badge {
     display: inline-block;
@@ -728,27 +752,34 @@
 <body>
 <div class="container">
   <header>
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="/">Accueil</a>
-      <span>/</span>
-      <a href="/quiz/">Quiz</a>
-      <span>/</span>
-      <span aria-current="page">Musique Country Quiz</span>
-    </nav>
-    <span class="badge">Musique Country</span>
-    <h1>Musique Country Quiz</h1>
-    <p class="intro-text">Explorez les racines et les grands succès de la musique country avec 100 questions de quiz. Du son de Nashville aux hors-la-loi comme Johnny Cash et Waylon Jennings, en passant par le bluegrass et la country contemporaine, défiez votre culture musicale.</p>
+    <div class="header-top">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span>/</span>
+        <a href="/quiz/">Quizzes</a>
+        <span>/</span>
+        <span aria-current="page">Country Music Trivia Quiz</span>
+      </nav>
+      <a href="https://tregz.com/fr/quiz/musique-country.html" class="lang-toggle" hreflang="fr">Passer au français (FR)</a>
+    </div>
+    <span class="badge">Country Music</span>
+    <h1>Country Music Trivia Quiz</h1>
+    <p class="intro-text">Explore the deep roots and greatest hits of country music with 100 quiz questions. From Nashville icons like Johnny Cash and Waylon Jennings to modern bluegrass and outlaw country, challenge your musical recall.</p>
 
     <div class="cta-banner">
       <div class="cta-banner-text">
-        <h2>Pratiquez ce quiz avec minuteur et score</h2>
-        <p>Jouez en direct dans l'application web Tregz Quiz propulsée par Gemini AI.</p>
+        <h2>Practice this quiz with instant scoring & leaderboard</h2>
+        <p>Play live in the interactive Tregz Quiz web app powered by Gemini AI.</p>
       </div>
-      <a href="https://tregz.com/?quiz=Musique%20country" class="play-btn">Lancer le quiz en direct &rarr;</a>
+      <a href="https://tregz.com/?quiz=Musique%20country" class="play-btn">Play Live Quiz in App &rarr;</a>
     </div>
   </header>
 
-  <main>
+    <main>
+    <section class="other-quizzes" style="margin-bottom:2rem;">
+      <h2 style="font-size:1.25rem;margin-bottom:0.75rem;">About this Knowledge Quiz</h2>
+      <p style="font-size:0.95rem;color:var(--muted);line-height:1.65;">Country music originated in the southern rural communities of the United States in the 1920s, merging American folk ballads, Celtic fiddle tunes, gospel harmonies, and southern blues. From the Grand Ole Opry to Nashville legends Johnny Cash and Dolly Parton, explore the classic anthems of the genre.</p>
+    </section>
     <ol class="quiz-list">
       
       <li class="quiz-card">
@@ -757,9 +788,9 @@
           <li class="option-item">Johnny Cash</li><li class="option-item">Waylon Jennings</li><li class="option-item">Merle Haggard</li><li class="option-item">George Jones</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Johnny Cash
+            <strong>Correct Answer:</strong> Johnny Cash
           </div>
         </details>
       </li>
@@ -769,9 +800,9 @@
           <li class="option-item">Dolly Parton</li><li class="option-item">Loretta Lynn</li><li class="option-item">Tammy Wynette</li><li class="option-item">Patsy Cline</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Dolly Parton
+            <strong>Correct Answer:</strong> Dolly Parton
           </div>
         </details>
       </li>
@@ -781,9 +812,9 @@
           <li class="option-item">Grand Ole Opry</li><li class="option-item">The Ryman Auditorium</li><li class="option-item">Bluebird Cafe</li><li class="option-item">Tootsie&#x27;s Orchid Lounge</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Grand Ole Opry
+            <strong>Correct Answer:</strong> Grand Ole Opry
           </div>
         </details>
       </li>
@@ -793,9 +824,9 @@
           <li class="option-item">Johnny Cash</li><li class="option-item">Hank Williams</li><li class="option-item">George Strait</li><li class="option-item">Willie Nelson</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Johnny Cash
+            <strong>Correct Answer:</strong> Johnny Cash
           </div>
         </details>
       </li>
@@ -805,9 +836,9 @@
           <li class="option-item">John Denver</li><li class="option-item">Kenny Rogers</li><li class="option-item">Glen Campbell</li><li class="option-item">Merle Haggard</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> John Denver
+            <strong>Correct Answer:</strong> John Denver
           </div>
         </details>
       </li>
@@ -817,9 +848,9 @@
           <li class="option-item">Hank Williams</li><li class="option-item">Ernest Tubb</li><li class="option-item">Lefty Frizzell</li><li class="option-item">Ray Price</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Hank Williams
+            <strong>Correct Answer:</strong> Hank Williams
           </div>
         </details>
       </li>
@@ -829,9 +860,9 @@
           <li class="option-item">Kitty Wells</li><li class="option-item">Patsy Cline</li><li class="option-item">Tammy Wynette</li><li class="option-item">Dolly Parton</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Kitty Wells
+            <strong>Correct Answer:</strong> Kitty Wells
           </div>
         </details>
       </li>
@@ -841,9 +872,9 @@
           <li class="option-item">Friends in Low Places</li><li class="option-item">The Dance</li><li class="option-item">Thunder Rolls</li><li class="option-item">Callin&#x27; Baton Rouge</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Friends in Low Places
+            <strong>Correct Answer:</strong> Friends in Low Places
           </div>
         </details>
       </li>
@@ -853,9 +884,9 @@
           <li class="option-item">Steel guitar</li><li class="option-item">Saxophone</li><li class="option-item">Trumpet</li><li class="option-item">Clarinet</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Steel guitar
+            <strong>Correct Answer:</strong> Steel guitar
           </div>
         </details>
       </li>
@@ -865,9 +896,9 @@
           <li class="option-item">Loretta Lynn</li><li class="option-item">Kitty Wells</li><li class="option-item">Dolly Parton</li><li class="option-item">June Carter</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Loretta Lynn
+            <strong>Correct Answer:</strong> Loretta Lynn
           </div>
         </details>
       </li>
@@ -877,9 +908,9 @@
           <li class="option-item">Roy Acuff</li><li class="option-item">George Strait</li><li class="option-item">Alan Jackson</li><li class="option-item">Hank Williams</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Roy Acuff
+            <strong>Correct Answer:</strong> Roy Acuff
           </div>
         </details>
       </li>
@@ -889,9 +920,9 @@
           <li class="option-item">George Jones</li><li class="option-item">Merle Haggard</li><li class="option-item">Waylon Jennings</li><li class="option-item">Johnny Paycheck</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> George Jones
+            <strong>Correct Answer:</strong> George Jones
           </div>
         </details>
       </li>
@@ -901,9 +932,9 @@
           <li class="option-item">Nashville</li><li class="option-item">Austin</li><li class="option-item">Memphis</li><li class="option-item">Branson</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Nashville
+            <strong>Correct Answer:</strong> Nashville
           </div>
         </details>
       </li>
@@ -913,9 +944,9 @@
           <li class="option-item">Patsy Cline</li><li class="option-item">Tammy Wynette</li><li class="option-item">Dolly Parton</li><li class="option-item">Linda Ronstadt</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Patsy Cline
+            <strong>Correct Answer:</strong> Patsy Cline
           </div>
         </details>
       </li>
@@ -925,9 +956,9 @@
           <li class="option-item">Willie Nelson</li><li class="option-item">Waylon Jennings</li><li class="option-item">Kris Kristofferson</li><li class="option-item">Johnny Cash</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Willie Nelson
+            <strong>Correct Answer:</strong> Willie Nelson
           </div>
         </details>
       </li>
@@ -937,9 +968,9 @@
           <li class="option-item">Nashville Sound</li><li class="option-item">Outlaw Country</li><li class="option-item">Bakersfield Sound</li><li class="option-item">Bluegrass</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Nashville Sound
+            <strong>Correct Answer:</strong> Nashville Sound
           </div>
         </details>
       </li>
@@ -949,9 +980,9 @@
           <li class="option-item">Kenny Rogers</li><li class="option-item">Willie Nelson</li><li class="option-item">Ray Charles</li><li class="option-item">Glen Campbell</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Kenny Rogers
+            <strong>Correct Answer:</strong> Kenny Rogers
           </div>
         </details>
       </li>
@@ -961,9 +992,9 @@
           <li class="option-item">George Jones</li><li class="option-item">Hank Williams</li><li class="option-item">Keith Whitley</li><li class="option-item">Gary Stewart</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> George Jones
+            <strong>Correct Answer:</strong> George Jones
           </div>
         </details>
       </li>
@@ -973,9 +1004,9 @@
           <li class="option-item">Bakersfield Sound</li><li class="option-item">Nashville Sound</li><li class="option-item">Americana</li><li class="option-item">Western Swing</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Bakersfield Sound
+            <strong>Correct Answer:</strong> Bakersfield Sound
           </div>
         </details>
       </li>
@@ -985,9 +1016,9 @@
           <li class="option-item">Willie Nelson</li><li class="option-item">Johnny Cash</li><li class="option-item">Waylon Jennings</li><li class="option-item">Kris Kristofferson</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Willie Nelson
+            <strong>Correct Answer:</strong> Willie Nelson
           </div>
         </details>
       </li>
@@ -997,9 +1028,9 @@
           <li class="option-item">Tammy Wynette</li><li class="option-item">Patsy Cline</li><li class="option-item">Loretta Lynn</li><li class="option-item">Kitty Wells</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Tammy Wynette
+            <strong>Correct Answer:</strong> Tammy Wynette
           </div>
         </details>
       </li>
@@ -1009,9 +1040,9 @@
           <li class="option-item">Waylon Jennings</li><li class="option-item">George Jones</li><li class="option-item">Alan Jackson</li><li class="option-item">Brad Paisley</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Waylon Jennings
+            <strong>Correct Answer:</strong> Waylon Jennings
           </div>
         </details>
       </li>
@@ -1021,9 +1052,9 @@
           <li class="option-item">California</li><li class="option-item">Texas</li><li class="option-item">Tennessee</li><li class="option-item">Oklahoma</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> California
+            <strong>Correct Answer:</strong> California
           </div>
         </details>
       </li>
@@ -1033,9 +1064,9 @@
           <li class="option-item">Kris Kristofferson</li><li class="option-item">Willie Nelson</li><li class="option-item">John Denver</li><li class="option-item">Tom T. Hall</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Kris Kristofferson
+            <strong>Correct Answer:</strong> Kris Kristofferson
           </div>
         </details>
       </li>
@@ -1045,9 +1076,9 @@
           <li class="option-item">George Strait</li><li class="option-item">Alan Jackson</li><li class="option-item">Kenny Chesney</li><li class="option-item">Tim McGraw</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> George Strait
+            <strong>Correct Answer:</strong> George Strait
           </div>
         </details>
       </li>
@@ -1057,9 +1088,9 @@
           <li class="option-item">Taylor Swift</li><li class="option-item">Carrie Underwood</li><li class="option-item">Miranda Lambert</li><li class="option-item">Kacey Musgraves</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Taylor Swift
+            <strong>Correct Answer:</strong> Taylor Swift
           </div>
         </details>
       </li>
@@ -1069,9 +1100,9 @@
           <li class="option-item">Johnny Cash</li><li class="option-item">George Jones</li><li class="option-item">Hank Williams</li><li class="option-item">Buck Owens</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Johnny Cash
+            <strong>Correct Answer:</strong> Johnny Cash
           </div>
         </details>
       </li>
@@ -1081,9 +1112,9 @@
           <li class="option-item">Glen Campbell</li><li class="option-item">Kenny Rogers</li><li class="option-item">John Denver</li><li class="option-item">Roy Rogers</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Glen Campbell
+            <strong>Correct Answer:</strong> Glen Campbell
           </div>
         </details>
       </li>
@@ -1093,9 +1124,9 @@
           <li class="option-item">Telecaster guitar</li><li class="option-item">Cello</li><li class="option-item">Oboe</li><li class="option-item">Flute</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Telecaster guitar
+            <strong>Correct Answer:</strong> Telecaster guitar
           </div>
         </details>
       </li>
@@ -1105,9 +1136,9 @@
           <li class="option-item">Country Music Hall of Fame</li><li class="option-item">Grand Ole Opry Museum</li><li class="option-item">Music Row Museum</li><li class="option-item">The Nashville Archives</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Country Music Hall of Fame
+            <strong>Correct Answer:</strong> Country Music Hall of Fame
           </div>
         </details>
       </li>
@@ -1117,9 +1148,9 @@
           <li class="option-item">Alan Jackson</li><li class="option-item">George Strait</li><li class="option-item">Trace Adkins</li><li class="option-item">Toby Keith</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Alan Jackson
+            <strong>Correct Answer:</strong> Alan Jackson
           </div>
         </details>
       </li>
@@ -1129,9 +1160,9 @@
           <li class="option-item">Willie Nelson</li><li class="option-item">Hank Williams</li><li class="option-item">George Jones</li><li class="option-item">Merle Haggard</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Willie Nelson
+            <strong>Correct Answer:</strong> Willie Nelson
           </div>
         </details>
       </li>
@@ -1141,9 +1172,9 @@
           <li class="option-item">Merle Haggard</li><li class="option-item">Waylon Jennings</li><li class="option-item">Johnny Cash</li><li class="option-item">Buck Owens</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Merle Haggard
+            <strong>Correct Answer:</strong> Merle Haggard
           </div>
         </details>
       </li>
@@ -1153,9 +1184,9 @@
           <li class="option-item">Carrie Underwood</li><li class="option-item">Miranda Lambert</li><li class="option-item">Martina McBride</li><li class="option-item">Faith Hill</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Carrie Underwood
+            <strong>Correct Answer:</strong> Carrie Underwood
           </div>
         </details>
       </li>
@@ -1165,9 +1196,9 @@
           <li class="option-item">Kenny Rogers</li><li class="option-item">Willie Nelson</li><li class="option-item">Johnny Cash</li><li class="option-item">Glen Campbell</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Kenny Rogers
+            <strong>Correct Answer:</strong> Kenny Rogers
           </div>
         </details>
       </li>
@@ -1177,9 +1208,9 @@
           <li class="option-item">Music Row</li><li class="option-item">Country Lane</li><li class="option-item">Nashville Boulevard</li><li class="option-item">Grand Avenue</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Music Row
+            <strong>Correct Answer:</strong> Music Row
           </div>
         </details>
       </li>
@@ -1189,9 +1220,9 @@
           <li class="option-item">Toby Keith</li><li class="option-item">Alan Jackson</li><li class="option-item">George Strait</li><li class="option-item">Tim McGraw</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Toby Keith
+            <strong>Correct Answer:</strong> Toby Keith
           </div>
         </details>
       </li>
@@ -1201,9 +1232,9 @@
           <li class="option-item">Glen Campbell</li><li class="option-item">Kenny Rogers</li><li class="option-item">John Denver</li><li class="option-item">Merle Haggard</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Glen Campbell
+            <strong>Correct Answer:</strong> Glen Campbell
           </div>
         </details>
       </li>
@@ -1213,9 +1244,9 @@
           <li class="option-item">Kenny Rogers</li><li class="option-item">Waylon Jennings</li><li class="option-item">Willie Nelson</li><li class="option-item">Kris Kristofferson</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Kenny Rogers
+            <strong>Correct Answer:</strong> Kenny Rogers
           </div>
         </details>
       </li>
@@ -1225,9 +1256,9 @@
           <li class="option-item">Patti Page</li><li class="option-item">Kitty Wells</li><li class="option-item">Patsy Cline</li><li class="option-item">Tammy Wynette</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Patti Page
+            <strong>Correct Answer:</strong> Patti Page
           </div>
         </details>
       </li>
@@ -1237,9 +1268,9 @@
           <li class="option-item">Hey Good Lookin&#x27;</li><li class="option-item">Your Cheatin&#x27; Heart</li><li class="option-item">Kaw-Liga</li><li class="option-item">Jambalaya</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Hey Good Lookin&#x27;
+            <strong>Correct Answer:</strong> Hey Good Lookin&#x27;
           </div>
         </details>
       </li>
@@ -1249,9 +1280,9 @@
           <li class="option-item">Jimmie Rodgers</li><li class="option-item">Hank Williams</li><li class="option-item">Johnny Cash</li><li class="option-item">Roy Acuff</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Jimmie Rodgers
+            <strong>Correct Answer:</strong> Jimmie Rodgers
           </div>
         </details>
       </li>
@@ -1261,9 +1292,9 @@
           <li class="option-item">Dave Dudley</li><li class="option-item">Merle Haggard</li><li class="option-item">George Jones</li><li class="option-item">Red Sovine</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Dave Dudley
+            <strong>Correct Answer:</strong> Dave Dudley
           </div>
         </details>
       </li>
@@ -1273,9 +1304,9 @@
           <li class="option-item">Alan Jackson</li><li class="option-item">George Strait</li><li class="option-item">Brad Paisley</li><li class="option-item">Kenny Chesney</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Alan Jackson
+            <strong>Correct Answer:</strong> Alan Jackson
           </div>
         </details>
       </li>
@@ -1285,9 +1316,9 @@
           <li class="option-item">Shania Twain</li><li class="option-item">Faith Hill</li><li class="option-item">Martina McBride</li><li class="option-item">Trisha Yearwood</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Shania Twain
+            <strong>Correct Answer:</strong> Shania Twain
           </div>
         </details>
       </li>
@@ -1297,9 +1328,9 @@
           <li class="option-item">Lee Ann Womack</li><li class="option-item">Faith Hill</li><li class="option-item">Martina McBride</li><li class="option-item">Jo Dee Messina</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Lee Ann Womack
+            <strong>Correct Answer:</strong> Lee Ann Womack
           </div>
         </details>
       </li>
@@ -1309,9 +1340,9 @@
           <li class="option-item">George Strait</li><li class="option-item">Alan Jackson</li><li class="option-item">Brad Paisley</li><li class="option-item">Garth Brooks</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> George Strait
+            <strong>Correct Answer:</strong> George Strait
           </div>
         </details>
       </li>
@@ -1321,9 +1352,9 @@
           <li class="option-item">Miranda Lambert</li><li class="option-item">Carrie Underwood</li><li class="option-item">Kacey Musgraves</li><li class="option-item">Lee Ann Womack</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Miranda Lambert
+            <strong>Correct Answer:</strong> Miranda Lambert
           </div>
         </details>
       </li>
@@ -1333,9 +1364,9 @@
           <li class="option-item">CMA Awards</li><li class="option-item">ACM Awards</li><li class="option-item">CMT Awards</li><li class="option-item">Grammy Awards</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> CMA Awards
+            <strong>Correct Answer:</strong> CMA Awards
           </div>
         </details>
       </li>
@@ -1345,9 +1376,9 @@
           <li class="option-item">Lee Greenwood</li><li class="option-item">Toby Keith</li><li class="option-item">Alan Jackson</li><li class="option-item">Brad Paisley</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Lee Greenwood
+            <strong>Correct Answer:</strong> Lee Greenwood
           </div>
         </details>
       </li>
@@ -1357,9 +1388,9 @@
           <li class="option-item">Johnny Cash</li><li class="option-item">Waylon Jennings</li><li class="option-item">Merle Haggard</li><li class="option-item">Kris Kristofferson</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Johnny Cash
+            <strong>Correct Answer:</strong> Johnny Cash
           </div>
         </details>
       </li>
@@ -1369,9 +1400,9 @@
           <li class="option-item">Ernest Tubb</li><li class="option-item">Willie Nelson</li><li class="option-item">George Strait</li><li class="option-item">Waylon Jennings</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Ernest Tubb
+            <strong>Correct Answer:</strong> Ernest Tubb
           </div>
         </details>
       </li>
@@ -1381,9 +1412,9 @@
           <li class="option-item">Marty Robbins</li><li class="option-item">Johnny Cash</li><li class="option-item">Buck Owens</li><li class="option-item">George Jones</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Marty Robbins
+            <strong>Correct Answer:</strong> Marty Robbins
           </div>
         </details>
       </li>
@@ -1393,9 +1424,9 @@
           <li class="option-item">LeAnn Rimes</li><li class="option-item">Carrie Underwood</li><li class="option-item">Taylor Swift</li><li class="option-item">Miranda Lambert</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> LeAnn Rimes
+            <strong>Correct Answer:</strong> LeAnn Rimes
           </div>
         </details>
       </li>
@@ -1405,9 +1436,9 @@
           <li class="option-item">John Michael Montgomery</li><li class="option-item">George Strait</li><li class="option-item">Alan Jackson</li><li class="option-item">Tim McGraw</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> John Michael Montgomery
+            <strong>Correct Answer:</strong> John Michael Montgomery
           </div>
         </details>
       </li>
@@ -1417,9 +1448,9 @@
           <li class="option-item">Rascal Flatts</li><li class="option-item">Brooks &amp; Dunn</li><li class="option-item">Little Big Town</li><li class="option-item">Lady A</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Rascal Flatts
+            <strong>Correct Answer:</strong> Rascal Flatts
           </div>
         </details>
       </li>
@@ -1429,9 +1460,9 @@
           <li class="option-item">Martina McBride</li><li class="option-item">Carrie Underwood</li><li class="option-item">Miranda Lambert</li><li class="option-item">Faith Hill</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Martina McBride
+            <strong>Correct Answer:</strong> Martina McBride
           </div>
         </details>
       </li>
@@ -1441,9 +1472,9 @@
           <li class="option-item">Wreck of the Old 97</li><li class="option-item">I&#x27;ll Fly Away</li><li class="option-item">Buffalo Gals</li><li class="option-item">Turkey in the Straw</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Wreck of the Old 97
+            <strong>Correct Answer:</strong> Wreck of the Old 97
           </div>
         </details>
       </li>
@@ -1453,9 +1484,9 @@
           <li class="option-item">Charley Pride</li><li class="option-item">George Jones</li><li class="option-item">Merle Haggard</li><li class="option-item">Waylon Jennings</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Charley Pride
+            <strong>Correct Answer:</strong> Charley Pride
           </div>
         </details>
       </li>
@@ -1465,9 +1496,9 @@
           <li class="option-item">Brooks &amp; Dunn</li><li class="option-item">The Judds</li><li class="option-item">Montgomery Gentry</li><li class="option-item">Big &amp; Rich</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Brooks &amp; Dunn
+            <strong>Correct Answer:</strong> Brooks &amp; Dunn
           </div>
         </details>
       </li>
@@ -1477,9 +1508,9 @@
           <li class="option-item">Johnny Cash</li><li class="option-item">June Carter</li><li class="option-item">Hank Williams</li><li class="option-item">George Jones</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Johnny Cash
+            <strong>Correct Answer:</strong> Johnny Cash
           </div>
         </details>
       </li>
@@ -1489,9 +1520,9 @@
           <li class="option-item">Hank Williams Jr.</li><li class="option-item">Hank Williams</li><li class="option-item">George Jones</li><li class="option-item">Waylon Jennings</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Hank Williams Jr.
+            <strong>Correct Answer:</strong> Hank Williams Jr.
           </div>
         </details>
       </li>
@@ -1501,9 +1532,9 @@
           <li class="option-item">Lonestar</li><li class="option-item">Rascal Flatts</li><li class="option-item">Diamond Rio</li><li class="option-item">Blackhawk</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Lonestar
+            <strong>Correct Answer:</strong> Lonestar
           </div>
         </details>
       </li>
@@ -1513,9 +1544,9 @@
           <li class="option-item">Brooks &amp; Dunn</li><li class="option-item">Alan Jackson</li><li class="option-item">George Strait</li><li class="option-item">Kenny Chesney</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Brooks &amp; Dunn
+            <strong>Correct Answer:</strong> Brooks &amp; Dunn
           </div>
         </details>
       </li>
@@ -1525,9 +1556,9 @@
           <li class="option-item">The Chicks</li><li class="option-item">Miranda Lambert</li><li class="option-item">Faith Hill</li><li class="option-item">Martina McBride</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> The Chicks
+            <strong>Correct Answer:</strong> The Chicks
           </div>
         </details>
       </li>
@@ -1537,9 +1568,9 @@
           <li class="option-item">Trisha Yearwood</li><li class="option-item">LeAnn Rimes</li><li class="option-item">Faith Hill</li><li class="option-item">Carrie Underwood</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Trisha Yearwood
+            <strong>Correct Answer:</strong> Trisha Yearwood
           </div>
         </details>
       </li>
@@ -1549,9 +1580,9 @@
           <li class="option-item">Keith Whitley</li><li class="option-item">George Strait</li><li class="option-item">Alan Jackson</li><li class="option-item">Randy Travis</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Keith Whitley
+            <strong>Correct Answer:</strong> Keith Whitley
           </div>
         </details>
       </li>
@@ -1561,9 +1592,9 @@
           <li class="option-item">Randy Travis</li><li class="option-item">George Strait</li><li class="option-item">Alan Jackson</li><li class="option-item">Dwight Yoakam</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Randy Travis
+            <strong>Correct Answer:</strong> Randy Travis
           </div>
         </details>
       </li>
@@ -1573,9 +1604,9 @@
           <li class="option-item">Alabama</li><li class="option-item">The Statler Brothers</li><li class="option-item">The Oak Ridge Boys</li><li class="option-item">Rascal Flatts</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Alabama
+            <strong>Correct Answer:</strong> Alabama
           </div>
         </details>
       </li>
@@ -1585,9 +1616,9 @@
           <li class="option-item">Hank Williams Jr.</li><li class="option-item">Hank Williams</li><li class="option-item">Waylon Jennings</li><li class="option-item">Merle Haggard</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Hank Williams Jr.
+            <strong>Correct Answer:</strong> Hank Williams Jr.
           </div>
         </details>
       </li>
@@ -1597,9 +1628,9 @@
           <li class="option-item">Shania Twain</li><li class="option-item">Faith Hill</li><li class="option-item">Trisha Yearwood</li><li class="option-item">LeAnn Rimes</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Shania Twain
+            <strong>Correct Answer:</strong> Shania Twain
           </div>
         </details>
       </li>
@@ -1609,9 +1640,9 @@
           <li class="option-item">George Jones</li><li class="option-item">Merle Haggard</li><li class="option-item">Johnny Cash</li><li class="option-item">Waylon Jennings</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> George Jones
+            <strong>Correct Answer:</strong> George Jones
           </div>
         </details>
       </li>
@@ -1621,9 +1652,9 @@
           <li class="option-item">Brooks &amp; Dunn</li><li class="option-item">Alan Jackson</li><li class="option-item">George Strait</li><li class="option-item">Toby Keith</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Brooks &amp; Dunn
+            <strong>Correct Answer:</strong> Brooks &amp; Dunn
           </div>
         </details>
       </li>
@@ -1633,9 +1664,9 @@
           <li class="option-item">Take Me Home, Country Roads</li><li class="option-item">Mountain Music</li><li class="option-item">Coal Miner&#x27;s Daughter</li><li class="option-item">Blue Ridge Mountain Home</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Take Me Home, Country Roads
+            <strong>Correct Answer:</strong> Take Me Home, Country Roads
           </div>
         </details>
       </li>
@@ -1645,9 +1676,9 @@
           <li class="option-item">George Strait</li><li class="option-item">Alan Jackson</li><li class="option-item">Tim McGraw</li><li class="option-item">Kenny Chesney</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> George Strait
+            <strong>Correct Answer:</strong> George Strait
           </div>
         </details>
       </li>
@@ -1657,9 +1688,9 @@
           <li class="option-item">Brad Paisley</li><li class="option-item">Kenny Chesney</li><li class="option-item">Trace Adkins</li><li class="option-item">Toby Keith</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Brad Paisley
+            <strong>Correct Answer:</strong> Brad Paisley
           </div>
         </details>
       </li>
@@ -1669,9 +1700,9 @@
           <li class="option-item">Garth Brooks</li><li class="option-item">George Strait</li><li class="option-item">Alan Jackson</li><li class="option-item">Tim McGraw</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Garth Brooks
+            <strong>Correct Answer:</strong> Garth Brooks
           </div>
         </details>
       </li>
@@ -1681,9 +1712,9 @@
           <li class="option-item">Lady A</li><li class="option-item">Little Big Town</li><li class="option-item">Rascal Flatts</li><li class="option-item">The Chicks</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Lady A
+            <strong>Correct Answer:</strong> Lady A
           </div>
         </details>
       </li>
@@ -1693,9 +1724,9 @@
           <li class="option-item">David Allan Coe</li><li class="option-item">Waylon Jennings</li><li class="option-item">Willie Nelson</li><li class="option-item">Johnny Cash</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> David Allan Coe
+            <strong>Correct Answer:</strong> David Allan Coe
           </div>
         </details>
       </li>
@@ -1705,9 +1736,9 @@
           <li class="option-item">Reba McEntire</li><li class="option-item">Dolly Parton</li><li class="option-item">Loretta Lynn</li><li class="option-item">Tammy Wynette</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Reba McEntire
+            <strong>Correct Answer:</strong> Reba McEntire
           </div>
         </details>
       </li>
@@ -1717,9 +1748,9 @@
           <li class="option-item">Don Williams</li><li class="option-item">Waylon Jennings</li><li class="option-item">Merle Haggard</li><li class="option-item">George Strait</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Don Williams
+            <strong>Correct Answer:</strong> Don Williams
           </div>
         </details>
       </li>
@@ -1729,9 +1760,9 @@
           <li class="option-item">The Chicks</li><li class="option-item">Faith Hill</li><li class="option-item">Shania Twain</li><li class="option-item">Martina McBride</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> The Chicks
+            <strong>Correct Answer:</strong> The Chicks
           </div>
         </details>
       </li>
@@ -1741,9 +1772,9 @@
           <li class="option-item">Garth Brooks</li><li class="option-item">George Strait</li><li class="option-item">Alan Jackson</li><li class="option-item">Tim McGraw</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Garth Brooks
+            <strong>Correct Answer:</strong> Garth Brooks
           </div>
         </details>
       </li>
@@ -1753,9 +1784,9 @@
           <li class="option-item">Toby Keith</li><li class="option-item">Alan Jackson</li><li class="option-item">George Strait</li><li class="option-item">Trace Adkins</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Toby Keith
+            <strong>Correct Answer:</strong> Toby Keith
           </div>
         </details>
       </li>
@@ -1765,9 +1796,9 @@
           <li class="option-item">Keith Whitley</li><li class="option-item">Alison Krauss</li><li class="option-item">Randy Travis</li><li class="option-item">George Strait</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Keith Whitley
+            <strong>Correct Answer:</strong> Keith Whitley
           </div>
         </details>
       </li>
@@ -1777,9 +1808,9 @@
           <li class="option-item">Townes Van Zandt</li><li class="option-item">Willie Nelson</li><li class="option-item">Kris Kristofferson</li><li class="option-item">Guy Clark</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Townes Van Zandt
+            <strong>Correct Answer:</strong> Townes Van Zandt
           </div>
         </details>
       </li>
@@ -1789,9 +1820,9 @@
           <li class="option-item">Kenny Chesney</li><li class="option-item">Toby Keith</li><li class="option-item">Alan Jackson</li><li class="option-item">George Strait</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Kenny Chesney
+            <strong>Correct Answer:</strong> Kenny Chesney
           </div>
         </details>
       </li>
@@ -1801,9 +1832,9 @@
           <li class="option-item">Keith Urban</li><li class="option-item">Kenny Chesney</li><li class="option-item">Tim McGraw</li><li class="option-item">Brad Paisley</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Keith Urban
+            <strong>Correct Answer:</strong> Keith Urban
           </div>
         </details>
       </li>
@@ -1813,9 +1844,9 @@
           <li class="option-item">Faith Hill</li><li class="option-item">Shania Twain</li><li class="option-item">Martina McBride</li><li class="option-item">Trisha Yearwood</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Faith Hill
+            <strong>Correct Answer:</strong> Faith Hill
           </div>
         </details>
       </li>
@@ -1825,9 +1856,9 @@
           <li class="option-item">Clint Black</li><li class="option-item">Alan Jackson</li><li class="option-item">George Strait</li><li class="option-item">Brooks &amp; Dunn</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Clint Black
+            <strong>Correct Answer:</strong> Clint Black
           </div>
         </details>
       </li>
@@ -1837,9 +1868,9 @@
           <li class="option-item">Bill Monroe</li><li class="option-item">Hank Williams</li><li class="option-item">Johnny Cash</li><li class="option-item">George Jones</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Bill Monroe
+            <strong>Correct Answer:</strong> Bill Monroe
           </div>
         </details>
       </li>
@@ -1849,9 +1880,9 @@
           <li class="option-item">Blake Shelton</li><li class="option-item">Tim McGraw</li><li class="option-item">Kenny Chesney</li><li class="option-item">Brad Paisley</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Blake Shelton
+            <strong>Correct Answer:</strong> Blake Shelton
           </div>
         </details>
       </li>
@@ -1861,9 +1892,9 @@
           <li class="option-item">Tim McGraw</li><li class="option-item">Kenny Chesney</li><li class="option-item">Alan Jackson</li><li class="option-item">George Strait</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Tim McGraw
+            <strong>Correct Answer:</strong> Tim McGraw
           </div>
         </details>
       </li>
@@ -1873,9 +1904,9 @@
           <li class="option-item">George Strait</li><li class="option-item">Alan Jackson</li><li class="option-item">Tim McGraw</li><li class="option-item">Brad Paisley</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> George Strait
+            <strong>Correct Answer:</strong> George Strait
           </div>
         </details>
       </li>
@@ -1885,9 +1916,9 @@
           <li class="option-item">Jason Aldean</li><li class="option-item">Kenny Chesney</li><li class="option-item">Toby Keith</li><li class="option-item">Tim McGraw</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Jason Aldean
+            <strong>Correct Answer:</strong> Jason Aldean
           </div>
         </details>
       </li>
@@ -1897,9 +1928,9 @@
           <li class="option-item">Alan Jackson</li><li class="option-item">Toby Keith</li><li class="option-item">Kenny Chesney</li><li class="option-item">Tim McGraw</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Alan Jackson
+            <strong>Correct Answer:</strong> Alan Jackson
           </div>
         </details>
       </li>
@@ -1909,9 +1940,9 @@
           <li class="option-item">Deana Carter</li><li class="option-item">Faith Hill</li><li class="option-item">Martina McBride</li><li class="option-item">Trisha Yearwood</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Deana Carter
+            <strong>Correct Answer:</strong> Deana Carter
           </div>
         </details>
       </li>
@@ -1921,9 +1952,9 @@
           <li class="option-item">John Michael Montgomery</li><li class="option-item">Alan Jackson</li><li class="option-item">George Strait</li><li class="option-item">Brooks &amp; Dunn</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> John Michael Montgomery
+            <strong>Correct Answer:</strong> John Michael Montgomery
           </div>
         </details>
       </li>
@@ -1933,9 +1964,9 @@
           <li class="option-item">The Judds</li><li class="option-item">The Chicks</li><li class="option-item">Lady A</li><li class="option-item">Little Big Town</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> The Judds
+            <strong>Correct Answer:</strong> The Judds
           </div>
         </details>
       </li>
@@ -1945,23 +1976,23 @@
           <li class="option-item">Zac Brown Band</li><li class="option-item">Rascal Flatts</li><li class="option-item">Little Big Town</li><li class="option-item">Brooks &amp; Dunn</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Zac Brown Band
+            <strong>Correct Answer:</strong> Zac Brown Band
           </div>
         </details>
       </li>
     </ol>
 
-    <section class="other-quizzes" aria-label="Explorer d'autres thèmes de quiz">
-      <h2>Explorer d'autres thèmes de quiz</h2>
+    <section class="other-quizzes" aria-label="Explore More Quiz Topics">
+      <h2>Explore More Quiz Topics</h2>
       <ul class="other-grid">
-        <li><a href="ai.html">Artificial Intelligence Quiz (99 questions)</a></li>
-<li><a href="the-beatles.html">The Beatles Trivia Quiz (100 questions)</a></li>
-<li><a href="rock-alternatif.html">Rock Alternatif &amp; Grunge Quiz (100 questions)</a></li>
-<li><a href="cote-divoire.html">Côte d&#x27;Ivoire Quiz (100 questions)</a></li>
-<li><a href="simaudio.html">Simaudio &amp; High-End Audio Quiz (100 questions)</a></li>
-<li><a href="joe-dwet-file.html">Joe Dwët Filé Quiz (99 questions)</a></li>
+        <li><a href="ai.html">Artificial Intelligence Quiz</a></li>
+<li><a href="the-beatles.html">The Beatles Trivia Quiz</a></li>
+<li><a href="rock-alternatif.html">Alternative Rock &amp; Grunge Quiz</a></li>
+<li><a href="cote-divoire.html">Côte d&#x27;Ivoire Geography &amp; History Quiz</a></li>
+<li><a href="simaudio.html">Simaudio &amp; High-End Audio Quiz</a></li>
+<li><a href="joe-dwet-file.html">Joe Dwët Filé Music Quiz</a></li>
 
       </ul>
     </section>

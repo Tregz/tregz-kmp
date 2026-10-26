@@ -28,4 +28,12 @@ class MainActivity : ComponentActivity() {
             }
         }
     }
+
+    override fun onStop() {
+        // Do not keep playing in the background; a rotation restarts the activity and keeps playing.
+        if (!isChangingConfigurations) {
+            viewModel.pausePlayback()
+        }
+        super.onStop()
+    }
 }

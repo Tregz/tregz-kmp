@@ -28,6 +28,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -37,6 +38,7 @@ import com.tregz.tremenz.io.cloud.CloudPath
 import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.io.model.ModelRepository
 import com.tregz.tremenz.ui.component.CardMedia
+import com.tregz.tremenz.ui.component.StatusNotice
 import com.tregz.tremenz.ui.icon.IconKey
 import com.tregz.tremenz.ui.icon.iconPainter
 import com.tregz.tremenz.ui.label.LabelKey
@@ -57,11 +59,13 @@ fun ScreenLibrary(
 ) {
     val scheme = MaterialTheme.colorScheme
     val itemsList by ModelRepository.LIVE.collectAsState()
+    val status by ModelRepository.MIXES_STATUS.collectAsState()
 
-    var isAudioOnly by remember { mutableStateOf(false) }
-    var isAperoExpanded by remember { mutableStateOf(true) }
-    var isBistroExpanded by remember { mutableStateOf(true) }
-    var isClubExpanded by remember { mutableStateOf(true) }
+    var isAudioOnly by rememberSaveable { mutableStateOf(false) }
+    var isAperoExpanded by rememberSaveable { mutableStateOf(true) }
+    var isBistroExpanded by rememberSaveable { mutableStateOf(true) }
+    var isClubExpanded by rememberSaveable { mutableStateOf(true) }
+    var isOtherExpanded by rememberSaveable { mutableStateOf(true) }
 
     // Filter playlists by audio only switch
     val currentPlaylists = remember(itemsList, isAudioOnly) {
@@ -87,6 +91,13 @@ fun ScreenLibrary(
             it.genre.equals(CloudPath.CLUB.name, ignoreCase = true)
         }
     }
+    // A collection the sections do not know would otherwise vanish without a trace.
+    val otherPlaylists = remember(currentPlaylists) {
+        currentPlaylists.filter { media ->
+            CloudPath.entries.none { media.genre.equals(it.name, ignoreCase = true) }
+        }
+    }
+    val hasMedia = remember(itemsList) { itemsList.any { it is ModelData.Media } }
 
     // Cards stay one per row until the pane can hold two of them side by side.
     LazyVerticalGrid(
@@ -126,6 +137,13 @@ fun ScreenLibrary(
             }
         }
 
+        // Nothing to list yet: say whether it is still loading, failed or simply empty.
+        if (!hasMedia) {
+            item(span = { GridItemSpan(maxLineSpan) }) {
+                StatusNotice(status = status, onRetry = ModelRepository::retry)
+            }
+        }
+
         // Section 1: Apero
         item(span = { GridItemSpan(maxLineSpan) }) {
             SectionHeaderRow(
@@ -137,7 +155,7 @@ fun ScreenLibrary(
             )
         }
         if (isAperoExpanded) {
-            items(aperoPlaylists) { item ->
+            items(aperoPlaylists, key = { playlistKey(it) }) { item ->
                 PlaylistCard(item, currentMedia, isVideoPlaying, isPreparingVideo, onPlayMedia, onOpenLink)
             }
         }
@@ -153,7 +171,7 @@ fun ScreenLibrary(
             )
         }
         if (isBistroExpanded) {
-            items(bistroPlaylists) { item ->
+            items(bistroPlaylists, key = { playlistKey(it) }) { item ->
                 PlaylistCard(item, currentMedia, isVideoPlaying, isPreparingVideo, onPlayMedia, onOpenLink)
             }
         }
@@ -169,12 +187,34 @@ fun ScreenLibrary(
             )
         }
         if (isClubExpanded) {
-            items(clubPlaylists) { item ->
+            items(clubPlaylists, key = { playlistKey(it) }) { item ->
                 PlaylistCard(item, currentMedia, isVideoPlaying, isPreparingVideo, onPlayMedia, onOpenLink)
+            }
+        }
+
+        // Section 4: whatever the three above do not claim
+        if (otherPlaylists.isNotEmpty()) {
+            item(span = { GridItemSpan(maxLineSpan) }) {
+                SectionHeaderRow(
+                    title = labelText(LabelKey.CHANNEL_OTHER),
+                    icon = IconKey.MUSIC,
+                    count = otherPlaylists.size,
+                    isExpanded = isOtherExpanded,
+                    onClick = { isOtherExpanded = !isOtherExpanded }
+                )
+            }
+            if (isOtherExpanded) {
+                items(otherPlaylists, key = { playlistKey(it) }) { item ->
+                    PlaylistCard(item, currentMedia, isVideoPlaying, isPreparingVideo, onPlayMedia, onOpenLink)
+                }
             }
         }
     }
 }
+
+/** Stable across reorders; the collection is part of it because document ids repeat between collections. */
+private fun playlistKey(media: ModelData.Media): String =
+    "${if (media is ModelData.Audio) "audio" else "video"}/${media.path.lowercase()}/${media.id}"
 
 @Composable
 private fun PlaylistCard(
@@ -238,7 +278,7 @@ private fun SectionHeaderRow(
         }
         Icon(
             painter = iconPainter(if (isExpanded) IconKey.COLLAPSE else IconKey.EXPAND),
-            contentDescription = if (isExpanded) "Collapse" else "Expand",
+            contentDescription = labelText(if (isExpanded) LabelKey.MEDIA_COLLAPSE else LabelKey.MEDIA_EXPAND),
             tint = scheme.onSurfaceVariant
         )
     }

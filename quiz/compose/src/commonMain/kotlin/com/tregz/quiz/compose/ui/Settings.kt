@@ -4,11 +4,13 @@ import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.EnterTransition
 import androidx.compose.animation.ExitTransition
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -16,8 +18,6 @@ import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
@@ -35,6 +35,7 @@ import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withLink
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.tooling.preview.Preview
@@ -44,7 +45,6 @@ import com.tregz.quiz.compose.ai.Strings
 import com.tregz.quiz.compose.ai.Translator
 import com.tregz.quiz.compose.di.console
 import com.tregz.quiz.compose.di.language
-import com.tregz.quiz.compose.io.Initializer
 import com.tregz.quiz.compose.io.Response
 import com.tregz.quiz.compose.io.model.Trivia
 import com.tregz.quiz.compose.io.model.User
@@ -52,6 +52,7 @@ import com.tregz.quiz.compose.ui.component.Container
 import com.tregz.quiz.compose.ui.component.Icon
 import com.tregz.quiz.compose.ui.component.Layout
 import com.tregz.quiz.compose.ui.popup.PopupClipboard
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 import tregz.quiz.compose.generated.resources.Res
 import tregz.quiz.compose.generated.resources.ic_done
@@ -59,22 +60,22 @@ import tregz.quiz.compose.generated.resources.ic_edit
 import tregz.quiz.compose.generated.resources.ic_quiz
 import tregz.quiz.compose.generated.resources.ic_undo
 
+private const val MAX_SUBJECT_LENGTH = 80
+
 @Composable
 fun Settings(
     subject: () -> String,
-    subjects: suspend () -> List<String>,
+    onOpenSubject: () -> Unit = {},
     players: () -> List<User>,
     strings: () -> Strings,
     trivia: () -> Trivia,
     onSubjectChanged: suspend (String, Boolean) -> Response<String>,
-    onReloadTranslations: () -> Unit
+    onReloadTranslations: () -> Unit,
 ) {
     Layout({
         Row(verticalAlignment = Alignment.CenterVertically) {
             val scope = rememberCoroutineScope()
-            var subject by remember { mutableStateOf(subject()) }
-            var subjects by remember { mutableStateOf( listOf(Initializer.DEFAULT)) }
-            var isSelectable by remember { mutableStateOf(false) }
+            var subject by remember(subject()) { mutableStateOf(subject()) }
             var isEditing by remember { mutableStateOf(false) }
             var isProgressShown by remember { mutableStateOf(false) }
             var isSubjectError by remember { mutableStateOf(false) }
@@ -86,54 +87,17 @@ fun Settings(
                 }
             } else {
                 Icon(Res.drawable.ic_quiz, strings().tfSubjectLabel) {
-                    if (!isProgressShown) {
-                        console.log("Settings", "Icon", "size ${subjects.size}")
-                        if (!isSelectable && subjects.size == 1)
-                            scope.launch {
-                                isProgressShown = true
-                                subjects = subjects()
-                                isProgressShown = false
-                            }
-                        isSelectable = !isSelectable
-                    }
+                    onOpenSubject()
                 }
             }
 
             Column {
-                if (isSelectable) {
-                    Box {
-                        SubjectChip(subject)
-                        DropdownMenu(
-                            expanded = isSelectable,
-                            onDismissRequest = { isSelectable = false },
-                            modifier = Modifier.width(240.dp)
-                        ) {
-                            subjects.forEach { selection ->
-                                DropdownMenuItem(
-                                    text = { Text(selection) },
-                                    onClick = {
-                                        if (subject != selection) {
-                                            isProgressShown = true
-                                            scope.launch {
-                                                val response = onSubjectChanged(selection, true)
-                                                if (response.error == null)
-                                                    subject = selection
-                                                isProgressShown = false
-                                            }
-                                        }
-                                        isSelectable = false
-                                    }
-                                )
-                            }
-                        }
-                    }
-                    Spacer(modifier = Modifier.height(8.dp))
-                } else if (isEditing) {
+                if (isEditing) {
                     OutlinedTextField(
                         modifier = Modifier.width(240.dp),
                         value = subject,
                         onValueChange = { text ->
-                            subject = text
+                            subject = text.take(MAX_SUBJECT_LENGTH)
                             isSubjectError = false
                         },
                         label = { Text(strings().tfSubjectLabel) },
@@ -145,7 +109,7 @@ fun Settings(
                         singleLine = true
                     )
                 } else {
-                    SubjectChip(subject)
+                    SubjectChip(subject, onClick = onOpenSubject)
                     Spacer(modifier = Modifier.height(8.dp))
                 }
             }
@@ -178,18 +142,28 @@ fun Settings(
             if (!isProgressShown) {
                 Icon(resource, description) {
                     if (isEditing) {
-                        if (subject() != subject) {
+                        val candidate = subject.trim().take(MAX_SUBJECT_LENGTH)
+                        if (candidate.isEmpty()) {
+                            isSubjectError = true
+                        } else if (subject() != candidate) {
                             isProgressShown = true
                             scope.launch {
-                                val response = onSubjectChanged(subject, false)
-                                if (response.error != null) {
+                                try {
+                                    val response = onSubjectChanged(candidate, false)
+                                    if (response.isFailure) {
+                                        isSubjectError = true
+                                    } else {
+                                        response.result?.let { subject = it }
+                                        onEditingEnd()
+                                    }
+                                } catch (ex: CancellationException) {
+                                    throw ex
+                                } catch (ex: Throwable) {
+                                    console.log("Settings", "Done", ex.message)
                                     isSubjectError = true
-                                    return@launch
-                                } else response.result?.let {
-                                    subject = it
+                                } finally {
+                                    isProgressShown = false
                                 }
-                                isProgressShown = false
-                                onEditingEnd()
                             }
                         } else {
                             onEditingEnd()
@@ -212,7 +186,7 @@ fun Settings(
             for (i in rows.indices) {
                 val player = currentPlayers.getOrNull(i)
                 val text = if (player != null) {
-                    "${rows[i]}: ${player.name}. ${strings().txScore}: ${player.board(trivia().id).points}"
+                    "${rows[i]}: ${player.name ?: strings().txAnonymous}. ${strings().txScore}: ${player.points(trivia().id)}"
                 } else {
                     "${rows[i]}: ${strings().txNoScoreYet}"
                 }
@@ -222,7 +196,7 @@ fun Settings(
     }, {
         var showDialog by remember { mutableStateOf(false) }
         if (showDialog) {
-            PopupClipboard("https://tregz.com/?quiz=${trivia().name}", strings) {
+            PopupClipboard("https://tregz.com/?quiz=${trivia().name.encodeUrlComponent()}", strings) {
                 showDialog = false
             }
         }
@@ -271,12 +245,15 @@ fun Settings(
 }
 
 @Composable
-private fun SubjectChip(subject: String) {
+private fun SubjectChip(subject: String, onClick: () -> Unit = {}) {
     Text(
         subject,
-        color = Color.White, //Color(0xFF2B1A05),
-        modifier = Modifier.width(240.dp).height(56.dp)
+        maxLines = 2,
+        overflow = TextOverflow.Ellipsis,
+        color = Color.White,
+        modifier = Modifier.width(240.dp).heightIn(min = 56.dp)
             .background(Color(0xFFCE9720), RoundedCornerShape(10))
+            .clickable(onClick = onClick)
             .padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 8.dp)
             .wrapContentHeight(align = Alignment.CenterVertically)
     )
@@ -289,7 +266,7 @@ fun Settings() {
         val user = User(null, null, null)
         Settings(
             { "The Beatles" },
-            { listOf("The Beatles", "The Rolling Stones") },
+            {},
             { emptyList() },
             { Strings.instance },
             { Trivia("The Beatles", emptyList()) { user } },

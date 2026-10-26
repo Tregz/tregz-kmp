@@ -11,6 +11,9 @@ data class Board(
         get() = scores.size
 
     var level: Int = 0
+        set(value) {
+            field = value.coerceIn(0, Difficulty.entries.lastIndex)
+        }
 
     val points: Int
         get() = scores.values.count { it }

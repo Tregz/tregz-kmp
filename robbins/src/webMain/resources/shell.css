@@ -11,8 +11,10 @@ html, body {
 }
 
 body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     text-align: center;
-    align-content: center;
 }
 
 .spinner-track { stroke: #ccc; }
@@ -44,3 +46,6 @@ body {
 }
 
 .no-script { margin: 0; padding: 1rem; text-align: center; }
+
+.load-error { margin: 0; padding: 1rem; font-family: sans-serif; color: #333; }
+.load-error a { color: #216344; }

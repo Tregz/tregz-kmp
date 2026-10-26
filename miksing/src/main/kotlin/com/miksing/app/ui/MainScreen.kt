@@ -31,6 +31,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
@@ -43,7 +45,7 @@ import com.miksing.app.ui.theme.*
 
 @Composable
 fun MainScreen(viewModel: MainViewModel) {
-    val uiState by viewModel.uiState.collectAsState()
+    val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     val context = LocalContext.current
     val scrollState = rememberScrollState()
 
@@ -190,6 +192,8 @@ private fun SourceSelectorCard(
     onSelectDemo: () -> Unit,
     onPickFile: () -> Unit
 ) {
+    // The source is locked while a file is being imported or separated.
+    val isBusy = uiState.isSeparating || uiState.isImporting
     Card(
         modifier = Modifier
             .fillMaxWidth()
@@ -223,7 +227,7 @@ private fun SourceSelectorCard(
                             if (uiState.isDemoSelected) NeonIndigo else Color.Transparent,
                             RoundedCornerShape(12.dp)
                         )
-                        .clickable { onSelectDemo() }
+                        .clickable(enabled = !isBusy) { onSelectDemo() }
                         .padding(12.dp),
                     contentAlignment = Alignment.Center
                 ) {
@@ -254,7 +258,7 @@ private fun SourceSelectorCard(
                             if (!uiState.isDemoSelected) NeonIndigo else Color.Transparent,
                             RoundedCornerShape(12.dp)
                         )
-                        .clickable { onPickFile() }
+                        .clickable(enabled = !isBusy) { onPickFile() }
                         .padding(12.dp),
                     contentAlignment = Alignment.Center
                 ) {
@@ -295,7 +299,7 @@ private fun SourceSelectorCard(
                         tint = NeonCyan,
                         modifier = Modifier.size(20.dp)
                     )
-                    Column {
+                    Column(modifier = Modifier.weight(1f)) {
                         Text(
                             text = "Active Track:",
                             fontSize = 12.sp,
@@ -304,6 +308,8 @@ private fun SourceSelectorCard(
                         )
                         Text(
                             text = uiState.inputFileName,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
                             fontSize = 13.sp,
                             color = LightSlate,
                             fontWeight = FontWeight.Bold
@@ -369,6 +375,7 @@ private fun SeparationTriggerSection(
     } else {
         Button(
             onClick = onSeparate,
+            enabled = !uiState.isImporting,
             modifier = Modifier
                 .fillMaxWidth()
                 .heightIn(min = 56.dp)

@@ -27,6 +27,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -38,14 +39,17 @@ import com.tregz.learning.data.Challenge
 import com.tregz.learning.data.Result
 import com.tregz.learning.engine.ChallengeEngine
 import com.tregz.learning.samples.SolutionRegistry
+import kotlinx.coroutines.launch
 
 @Composable
 fun BanditChallengeScreen(
     challenge: Challenge,
     modifier: Modifier = Modifier
 ) {
-    var results by remember { mutableStateOf<List<Result>>(emptyList()) }
+    var results by remember(challenge.id) { mutableStateOf<List<Result>>(emptyList()) }
+    var isRunning by remember(challenge.id) { mutableStateOf(false) }
     val engine = remember { ChallengeEngine() }
+    val scope = rememberCoroutineScope()
 
     Column(
         modifier = modifier
@@ -147,18 +151,32 @@ fun BanditChallengeScreen(
         Button(
             onClick = {
                 val solutionPair = SolutionRegistry.solutions["Multi-Armed Bandit RL"]
-                if (solutionPair != null) {
-                    val className = solutionPair.first
-                    val methodName = solutionPair.second
-                    results = engine.execute(challenge, className, methodName)
+                if (solutionPair == null) {
+                    results = listOf(
+                        Result(
+                            challengeId = challenge.id,
+                            isSuccess = false,
+                            error = "No bandit solution is registered"
+                        )
+                    )
+                } else if (!isRunning) {
+                    isRunning = true
+                    scope.launch {
+                        try {
+                            results = engine.executeSafely(challenge, solutionPair.first, solutionPair.second)
+                        } finally {
+                            isRunning = false
+                        }
+                    }
                 }
             },
+            enabled = !isRunning,
             modifier = Modifier.fillMaxWidth(),
             shape = MaterialTheme.shapes.medium
         ) {
             Icon(Icons.Rounded.PlayArrow, contentDescription = null)
             Spacer(Modifier.width(8.dp))
-            Text("Simulate Bandit Agent")
+            Text(if (isRunning) "Simulating..." else "Simulate Bandit Agent")
         }
 
         Spacer(modifier = Modifier.height(20.dp))
@@ -204,6 +222,13 @@ fun BanditChallengeScreen(
                                 style = MaterialTheme.typography.bodySmall,
                                 fontFamily = FontFamily.Monospace,
                                 color = Color(0xFF1B5E20)
+                            )
+                        }
+                        result.error?.let { error ->
+                            Text(
+                                text = error,
+                                style = MaterialTheme.typography.bodySmall,
+                                color = Color(0xFFC62828)
                             )
                         }
                     }

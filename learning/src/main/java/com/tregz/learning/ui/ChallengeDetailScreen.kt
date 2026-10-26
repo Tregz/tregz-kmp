@@ -31,6 +31,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
@@ -40,6 +41,7 @@ import com.tregz.learning.data.Challenge
 import com.tregz.learning.data.Result
 import com.tregz.learning.engine.ChallengeEngine
 import com.tregz.learning.samples.SolutionRegistry
+import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -47,8 +49,10 @@ fun ChallengeDetailScreen(
     challenge: Challenge,
     modifier: Modifier = Modifier
 ) {
-    var results by remember { mutableStateOf<List<Result>>(emptyList()) }
+    var results by remember(challenge.id) { mutableStateOf<List<Result>>(emptyList()) }
+    var isRunning by remember(challenge.id) { mutableStateOf(false) }
     val engine = remember { ChallengeEngine() }
+    val scope = rememberCoroutineScope()
     
     val solutions = SolutionRegistry.solutions.keys.toList()
     var selectedSolutionKey by remember { mutableStateOf(solutions.firstOrNull()) }
@@ -143,19 +147,34 @@ fun ChallengeDetailScreen(
         
         Button(
             onClick = {
-                selectedSolutionKey?.let { key ->
-                    val pair = SolutionRegistry.solutions[key]
-                    if (pair != null) {
-                        results = engine.execute(challenge, pair.first, pair.second)
+                val key = selectedSolutionKey
+                val pair = key?.let { SolutionRegistry.solutions[it] }
+                if (pair == null) {
+                    results = listOf(
+                        Result(
+                            challengeId = challenge.id,
+                            isSuccess = false,
+                            error = "No solution registered for ${key ?: "the current selection"}"
+                        )
+                    )
+                } else if (!isRunning) {
+                    isRunning = true
+                    scope.launch {
+                        try {
+                            results = engine.executeSafely(challenge, pair.first, pair.second)
+                        } finally {
+                            isRunning = false
+                        }
                     }
                 }
             },
+            enabled = !isRunning,
             modifier = Modifier.fillMaxWidth(),
             shape = MaterialTheme.shapes.extraLarge
         ) {
             Icon(Icons.Rounded.PlayArrow, contentDescription = null)
             Spacer(Modifier.padding(horizontal = 4.dp))
-            Text("Run Solution")
+            Text(if (isRunning) "Running..." else "Run Solution")
         }
 
         Spacer(modifier = Modifier.height(24.dp))

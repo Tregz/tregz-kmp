@@ -7,7 +7,10 @@ external object FirebaseApp {
     val getApps: () -> Array<dynamic>
 }
 
+private var initialized = false
+
 internal actual fun ensureFirebaseInitialized() {
+    if (initialized) return
     try {
         if (FirebaseApp.getApps().isEmpty()) {
             val config = js("{}")
@@ -21,6 +24,7 @@ internal actual fun ensureFirebaseInitialized() {
             FirebaseApp.initializeApp(config)
             println("[Polyglot] Initialized Firebase web app successfully")
         }
+        initialized = true
     } catch (ex: Throwable) {
         println("[Polyglot] Firebase web init error: ${ex.message}")
     }

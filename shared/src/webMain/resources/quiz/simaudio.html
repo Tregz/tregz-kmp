@@ -7,6 +7,9 @@
   <title>Simaudio MOON Audio Quiz – 100 Audiophile Questions</title>
   <meta name="description" content="Explore high-fidelity audio engineering with 100 trivia questions on Simaudio MOON amplifiers, DACs, acoustic science, and design.">
   <link rel="canonical" href="https://tregz.com/quiz/simaudio.html">
+  <link rel="alternate" hreflang="en" href="https://tregz.com/quiz/simaudio.html">
+  <link rel="alternate" hreflang="fr" href="https://tregz.com/fr/quiz/simaudio.html">
+  <link rel="alternate" hreflang="x-default" href="https://tregz.com/quiz/simaudio.html">
   <link rel="icon" type="image/png" href="/favicon.png">
 
   <!-- Open Graph -->
@@ -16,6 +19,7 @@
   <meta property="og:title" content="Simaudio MOON Audio Quiz – 100 Audiophile Questions">
   <meta property="og:description" content="Explore high-fidelity audio engineering with 100 trivia questions on Simaudio MOON amplifiers, DACs, acoustic science, and design.">
   <meta property="og:image" content="https://tregz.com/og-image.jpg">
+  <meta property="og:locale" content="en_US">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
@@ -30,6 +34,7 @@
   "@type": "Quiz",
   "name": "Simaudio & High-End Audio Quiz",
   "description": "Explore high-fidelity audio engineering with 100 trivia questions on Simaudio MOON amplifiers, DACs, acoustic science, and design.",
+  "inLanguage": "en-US",
   "learningResourceType": "Quiz",
   "hasPart": [
     {
@@ -544,10 +549,15 @@
   header {
     margin-bottom: 2rem;
   }
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
   .breadcrumb {
     font-size: 0.875rem;
     color: var(--muted);
-    margin-bottom: 1rem;
     display: flex;
     gap: 0.5rem;
     align-items: center;
@@ -558,6 +568,20 @@
   }
   .breadcrumb a:hover {
     text-decoration: underline;
+  }
+  .lang-toggle {
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 0.25rem 0.65rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text);
+    text-decoration: none;
+    transition: background 0.15s;
+  }
+  .lang-toggle:hover {
+    background: var(--surface-hover);
   }
   .badge {
     display: inline-block;
@@ -728,13 +752,16 @@
 <body>
 <div class="container">
   <header>
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="/">Home</a>
-      <span>/</span>
-      <a href="/quiz/">Quizzes</a>
-      <span>/</span>
-      <span aria-current="page">Simaudio &amp; High-End Audio Quiz</span>
-    </nav>
+    <div class="header-top">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span>/</span>
+        <a href="/quiz/">Quizzes</a>
+        <span>/</span>
+        <span aria-current="page">Simaudio &amp; High-End Audio Quiz</span>
+      </nav>
+      <a href="https://tregz.com/fr/quiz/simaudio.html" class="lang-toggle" hreflang="fr">Passer au français (FR)</a>
+    </div>
     <span class="badge">Audiophile &amp; Engineering</span>
     <h1>Simaudio &amp; High-End Audio Quiz</h1>
     <p class="intro-text">Dive into audiophile engineering and high-fidelity sound with 100 questions focused on Simaudio MOON electronics, amplification topologies, digital-to-analog converters, and precision acoustic design. Perfect for hi-fi enthusiasts and sound engineering fans.</p>
@@ -748,7 +775,11 @@
     </div>
   </header>
 
-  <main>
+    <main>
+    <section class="other-quizzes" style="margin-bottom:2rem;">
+      <h2 style="font-size:1.25rem;margin-bottom:0.75rem;">About this Knowledge Quiz</h2>
+      <p style="font-size:0.95rem;color:var(--muted);line-height:1.65;">Founded in Canada, Simaudio is internationally acclaimed for engineering high-end MOON audiophile equipment. Renowned for zero-compromise mechanical isolation, dual-mono amplifier architectures, custom power supplies, and state-of-the-art digital-to-analog converters, test your audiophile engineering knowledge.</p>
+    </section>
     <ol class="quiz-list">
       
       <li class="quiz-card">
@@ -1956,12 +1987,12 @@
     <section class="other-quizzes" aria-label="Explore More Quiz Topics">
       <h2>Explore More Quiz Topics</h2>
       <ul class="other-grid">
-        <li><a href="ai.html">Artificial Intelligence Quiz (99 questions)</a></li>
-<li><a href="the-beatles.html">The Beatles Trivia Quiz (100 questions)</a></li>
-<li><a href="rock-alternatif.html">Rock Alternatif &amp; Grunge Quiz (100 questions)</a></li>
-<li><a href="musique-country.html">Musique Country Quiz (100 questions)</a></li>
-<li><a href="cote-divoire.html">Côte d&#x27;Ivoire Quiz (100 questions)</a></li>
-<li><a href="joe-dwet-file.html">Joe Dwët Filé Quiz (99 questions)</a></li>
+        <li><a href="ai.html">Artificial Intelligence Quiz</a></li>
+<li><a href="the-beatles.html">The Beatles Trivia Quiz</a></li>
+<li><a href="rock-alternatif.html">Alternative Rock &amp; Grunge Quiz</a></li>
+<li><a href="musique-country.html">Country Music Trivia Quiz</a></li>
+<li><a href="cote-divoire.html">Côte d&#x27;Ivoire Geography &amp; History Quiz</a></li>
+<li><a href="joe-dwet-file.html">Joe Dwët Filé Music Quiz</a></li>
 
       </ul>
     </section>

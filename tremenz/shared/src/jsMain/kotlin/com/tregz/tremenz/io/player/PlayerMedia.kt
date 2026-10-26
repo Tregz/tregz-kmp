@@ -27,9 +27,12 @@ actual class PlayerMedia actual constructor() {
     }
 
     actual fun start() {
-        val promise = element.play()
-        promise.catch { e ->
-            console.error("Error starting video playback:", e)
+        // Older engines return undefined instead of a Promise.
+        val promise: dynamic = element.play()
+        if (promise != null && jsTypeOf(promise.then) == "function") {
+            promise.catch { e: dynamic ->
+                console.error("Error starting video playback:", e)
+            }
         }
     }
 

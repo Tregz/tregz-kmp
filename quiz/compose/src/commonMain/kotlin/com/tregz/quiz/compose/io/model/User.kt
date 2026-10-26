@@ -25,6 +25,9 @@ data class User(
     fun board(id: String?): Board =
         scoreboard.firstOrNull { it.id == id } ?: Board(id ?: "Undefined").also { scoreboard.add(it) }
 
+    /** Read-only score lookup: unlike [board] it never adds a board to this user. */
+    fun points(id: String?): Int = scoreboard.firstOrNull { it.id == id }?.points ?: 0
+
     val username: String?
         get() = name?.substringBefore(" ")?.takeIf { it.isNotEmpty() }
 

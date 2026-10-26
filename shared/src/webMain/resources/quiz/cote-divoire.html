@@ -1,26 +1,30 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <title>Côte d&#x27;Ivoire Quiz – 100 Questions d&#x27;Histoire et Géo</title>
-  <meta name="description" content="Testez vos connaissances sur la Côte d&#x27;Ivoire avec 100 questions portant sur la géographie, les capitales, l&#x27;histoire et la culture ivoirienne.">
+  <title>Côte d&#x27;Ivoire Geography &amp; History Quiz – 100 Questions</title>
+  <meta name="description" content="Test your knowledge on Côte d&#x27;Ivoire with 100 questions covering geography, capitals, historical milestones, and Ivorian culture.">
   <link rel="canonical" href="https://tregz.com/quiz/cote-divoire.html">
+  <link rel="alternate" hreflang="en" href="https://tregz.com/quiz/cote-divoire.html">
+  <link rel="alternate" hreflang="fr" href="https://tregz.com/fr/quiz/cote-divoire.html">
+  <link rel="alternate" hreflang="x-default" href="https://tregz.com/quiz/cote-divoire.html">
   <link rel="icon" type="image/png" href="/favicon.png">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tregz Quiz">
   <meta property="og:url" content="https://tregz.com/quiz/cote-divoire.html">
-  <meta property="og:title" content="Côte d&#x27;Ivoire Quiz – 100 Questions d&#x27;Histoire et Géo">
-  <meta property="og:description" content="Testez vos connaissances sur la Côte d&#x27;Ivoire avec 100 questions portant sur la géographie, les capitales, l&#x27;histoire et la culture ivoirienne.">
+  <meta property="og:title" content="Côte d&#x27;Ivoire Geography &amp; History Quiz – 100 Questions">
+  <meta property="og:description" content="Test your knowledge on Côte d&#x27;Ivoire with 100 questions covering geography, capitals, historical milestones, and Ivorian culture.">
   <meta property="og:image" content="https://tregz.com/og-image.jpg">
+  <meta property="og:locale" content="en_US">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Côte d&#x27;Ivoire Quiz – 100 Questions d&#x27;Histoire et Géo">
-  <meta name="twitter:description" content="Testez vos connaissances sur la Côte d&#x27;Ivoire avec 100 questions portant sur la géographie, les capitales, l&#x27;histoire et la culture ivoirienne.">
+  <meta name="twitter:title" content="Côte d&#x27;Ivoire Geography &amp; History Quiz – 100 Questions">
+  <meta name="twitter:description" content="Test your knowledge on Côte d&#x27;Ivoire with 100 questions covering geography, capitals, historical milestones, and Ivorian culture.">
   <meta name="twitter:image" content="https://tregz.com/og-image.jpg">
 
   <!-- JSON-LD -->
@@ -28,8 +32,9 @@
 {
   "@context": "https://schema.org",
   "@type": "Quiz",
-  "name": "Côte d'Ivoire Quiz",
-  "description": "Testez vos connaissances sur la Côte d'Ivoire avec 100 questions portant sur la géographie, les capitales, l'histoire et la culture ivoirienne.",
+  "name": "Côte d'Ivoire Geography & History Quiz",
+  "description": "Test your knowledge on Côte d'Ivoire with 100 questions covering geography, capitals, historical milestones, and Ivorian culture.",
+  "inLanguage": "en-US",
   "learningResourceType": "Quiz",
   "hasPart": [
     {
@@ -495,7 +500,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Côte d'Ivoire Quiz",
+      "name": "Côte d'Ivoire Geography & History Quiz",
       "item": "https://tregz.com/quiz/cote-divoire.html"
     }
   ]
@@ -544,10 +549,15 @@
   header {
     margin-bottom: 2rem;
   }
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
   .breadcrumb {
     font-size: 0.875rem;
     color: var(--muted);
-    margin-bottom: 1rem;
     display: flex;
     gap: 0.5rem;
     align-items: center;
@@ -558,6 +568,20 @@
   }
   .breadcrumb a:hover {
     text-decoration: underline;
+  }
+  .lang-toggle {
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 0.25rem 0.65rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text);
+    text-decoration: none;
+    transition: background 0.15s;
+  }
+  .lang-toggle:hover {
+    background: var(--surface-hover);
   }
   .badge {
     display: inline-block;
@@ -728,27 +752,34 @@
 <body>
 <div class="container">
   <header>
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="/">Accueil</a>
-      <span>/</span>
-      <a href="/quiz/">Quiz</a>
-      <span>/</span>
-      <span aria-current="page">Côte d&#x27;Ivoire Quiz</span>
-    </nav>
-    <span class="badge">Géographie &amp; Culture</span>
-    <h1>Côte d&#x27;Ivoire Quiz</h1>
-    <p class="intro-text">Découvrez la richesse culturelle, historique et géographique de la Côte d&#x27;Ivoire à travers 100 questions détaillées. De Yamoussoukro à Abidjan, apprenez-en davantage sur les traditions, la faune, la gastronomie et les grandes figures de la nation ivoirienne.</p>
+    <div class="header-top">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span>/</span>
+        <a href="/quiz/">Quizzes</a>
+        <span>/</span>
+        <span aria-current="page">Côte d&#x27;Ivoire Geography &amp; History Quiz</span>
+      </nav>
+      <a href="https://tregz.com/fr/quiz/cote-divoire.html" class="lang-toggle" hreflang="fr">Passer au français (FR)</a>
+    </div>
+    <span class="badge">Geography &amp; Culture</span>
+    <h1>Côte d&#x27;Ivoire Geography &amp; History Quiz</h1>
+    <p class="intro-text">Discover the cultural richness, geography, and history of Côte d&#x27;Ivoire through 100 comprehensive trivia questions. Learn about Yamoussoukro, Abidjan, indigenous traditions, wildlife, and influential national leaders.</p>
 
     <div class="cta-banner">
       <div class="cta-banner-text">
-        <h2>Pratiquez ce quiz avec minuteur et score</h2>
-        <p>Jouez en direct dans l'application web Tregz Quiz propulsée par Gemini AI.</p>
+        <h2>Practice this quiz with instant scoring & leaderboard</h2>
+        <p>Play live in the interactive Tregz Quiz web app powered by Gemini AI.</p>
       </div>
-      <a href="https://tregz.com/?quiz=C%C3%B4te%20d%27Ivoire" class="play-btn">Lancer le quiz en direct &rarr;</a>
+      <a href="https://tregz.com/?quiz=C%C3%B4te%20d%27Ivoire" class="play-btn">Play Live Quiz in App &rarr;</a>
     </div>
   </header>
 
-  <main>
+    <main>
+    <section class="other-quizzes" style="margin-bottom:2rem;">
+      <h2 style="font-size:1.25rem;margin-bottom:0.75rem;">About this Knowledge Quiz</h2>
+      <p style="font-size:0.95rem;color:var(--muted);line-height:1.65;">Located in West Africa along the Gulf of Guinea, Côte d'Ivoire is celebrated for its cultural diversity, historic kingdoms, and vibrant economic landscape. With Yamoussoukro as its political capital and Abidjan as its bustling metropolis, this quiz tests your understanding of Ivorian geography, wildlife, and history.</p>
+    </section>
     <ol class="quiz-list">
       
       <li class="quiz-card">
@@ -757,9 +788,9 @@
           <li class="option-item">Yamoussoukro</li><li class="option-item">Abidjan</li><li class="option-item">Bouaké</li><li class="option-item">San-Pédro</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Yamoussoukro
+            <strong>Correct Answer:</strong> Yamoussoukro
           </div>
         </details>
       </li>
@@ -769,9 +800,9 @@
           <li class="option-item">Abidjan</li><li class="option-item">Yamoussoukro</li><li class="option-item">Korhogo</li><li class="option-item">Daloa</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Abidjan
+            <strong>Correct Answer:</strong> Abidjan
           </div>
         </details>
       </li>
@@ -781,9 +812,9 @@
           <li class="option-item">French</li><li class="option-item">English</li><li class="option-item">Spanish</li><li class="option-item">Portuguese</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> French
+            <strong>Correct Answer:</strong> French
           </div>
         </details>
       </li>
@@ -793,9 +824,9 @@
           <li class="option-item">Atlantic Ocean</li><li class="option-item">Indian Ocean</li><li class="option-item">Mediterranean Sea</li><li class="option-item">Pacific Ocean</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Atlantic Ocean
+            <strong>Correct Answer:</strong> Atlantic Ocean
           </div>
         </details>
       </li>
@@ -805,9 +836,9 @@
           <li class="option-item">Cocoa</li><li class="option-item">Coffee</li><li class="option-item">Rubber</li><li class="option-item">Palm oil</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Cocoa
+            <strong>Correct Answer:</strong> Cocoa
           </div>
         </details>
       </li>
@@ -817,9 +848,9 @@
           <li class="option-item">West African CFA franc</li><li class="option-item">Euro</li><li class="option-item">US Dollar</li><li class="option-item">Ghanaian Cedi</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> West African CFA franc
+            <strong>Correct Answer:</strong> West African CFA franc
           </div>
         </details>
       </li>
@@ -829,9 +860,9 @@
           <li class="option-item">Félix Houphouët-Boigny</li><li class="option-item">Laurent Gbagbo</li><li class="option-item">Alassane Ouattara</li><li class="option-item">Henri Konan Bédié</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Félix Houphouët-Boigny
+            <strong>Correct Answer:</strong> Félix Houphouët-Boigny
           </div>
         </details>
       </li>
@@ -841,9 +872,9 @@
           <li class="option-item">Elephant</li><li class="option-item">Lion</li><li class="option-item">Leopard</li><li class="option-item">Eagle</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Elephant
+            <strong>Correct Answer:</strong> Elephant
           </div>
         </details>
       </li>
@@ -853,9 +884,9 @@
           <li class="option-item">1960</li><li class="option-item">1955</li><li class="option-item">1965</li><li class="option-item">1970</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> 1960
+            <strong>Correct Answer:</strong> 1960
           </div>
         </details>
       </li>
@@ -865,9 +896,9 @@
           <li class="option-item">Bandama River</li><li class="option-item">Nile River</li><li class="option-item">Congo River</li><li class="option-item">Zambezi River</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Bandama River
+            <strong>Correct Answer:</strong> Bandama River
           </div>
         </details>
       </li>
@@ -877,9 +908,9 @@
           <li class="option-item">Basilica of Our Lady of Peace</li><li class="option-item">St. Peter&#x27;s Basilica</li><li class="option-item">Basilica of the Sagrada Família</li><li class="option-item">Notre Dame Basilica</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Basilica of Our Lady of Peace
+            <strong>Correct Answer:</strong> Basilica of Our Lady of Peace
           </div>
         </details>
       </li>
@@ -889,9 +920,9 @@
           <li class="option-item">Liberia</li><li class="option-item">Ghana</li><li class="option-item">Mali</li><li class="option-item">Nigeria</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Liberia
+            <strong>Correct Answer:</strong> Liberia
           </div>
         </details>
       </li>
@@ -901,9 +932,9 @@
           <li class="option-item">Ghana</li><li class="option-item">Liberia</li><li class="option-item">Burkina Faso</li><li class="option-item">Senegal</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Ghana
+            <strong>Correct Answer:</strong> Ghana
           </div>
         </details>
       </li>
@@ -913,9 +944,9 @@
           <li class="option-item">Islam</li><li class="option-item">Christianity</li><li class="option-item">Hinduism</li><li class="option-item">Buddhism</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Islam
+            <strong>Correct Answer:</strong> Islam
           </div>
         </details>
       </li>
@@ -925,9 +956,9 @@
           <li class="option-item">Coupé-Décalé</li><li class="option-item">Highlife</li><li class="option-item">Afrobeats</li><li class="option-item">Soukous</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Coupé-Décalé
+            <strong>Correct Answer:</strong> Coupé-Décalé
           </div>
         </details>
       </li>
@@ -937,9 +968,9 @@
           <li class="option-item">Nimba Range</li><li class="option-item">Atlas Mountains</li><li class="option-item">Drakensberg Mountains</li><li class="option-item">Rwenzori Mountains</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Nimba Range
+            <strong>Correct Answer:</strong> Nimba Range
           </div>
         </details>
       </li>
@@ -949,9 +980,9 @@
           <li class="option-item">African Development Bank</li><li class="option-item">World Health Organization</li><li class="option-item">United Nations</li><li class="option-item">UNESCO</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> African Development Bank
+            <strong>Correct Answer:</strong> African Development Bank
           </div>
         </details>
       </li>
@@ -961,9 +992,9 @@
           <li class="option-item">Boubou</li><li class="option-item">Kilt</li><li class="option-item">Tuxedo</li><li class="option-item">Kimono</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Boubou
+            <strong>Correct Answer:</strong> Boubou
           </div>
         </details>
       </li>
@@ -973,9 +1004,9 @@
           <li class="option-item">Didier Drogba</li><li class="option-item">Yaya Touré</li><li class="option-item">Kolo Touré</li><li class="option-item">Salomon Kalou</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Didier Drogba
+            <strong>Correct Answer:</strong> Didier Drogba
           </div>
         </details>
       </li>
@@ -985,9 +1016,9 @@
           <li class="option-item">Akan</li><li class="option-item">Mandé</li><li class="option-item">Voltaic</li><li class="option-item">Krou</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Akan
+            <strong>Correct Answer:</strong> Akan
           </div>
         </details>
       </li>
@@ -997,9 +1028,9 @@
           <li class="option-item">Taï National Park</li><li class="option-item">Comoé National Park</li><li class="option-item">Banco National Park</li><li class="option-item">Azagny National Park</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Taï National Park
+            <strong>Correct Answer:</strong> Taï National Park
           </div>
         </details>
       </li>
@@ -1009,9 +1040,9 @@
           <li class="option-item">Football</li><li class="option-item">Basketball</li><li class="option-item">Rugby</li><li class="option-item">Tennis</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Football
+            <strong>Correct Answer:</strong> Football
           </div>
         </details>
       </li>
@@ -1021,9 +1052,9 @@
           <li class="option-item">France</li><li class="option-item">Britain</li><li class="option-item">Portugal</li><li class="option-item">Germany</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> France
+            <strong>Correct Answer:</strong> France
           </div>
         </details>
       </li>
@@ -1033,9 +1064,9 @@
           <li class="option-item">Peace</li><li class="option-item">Strength</li><li class="option-item">Blood</li><li class="option-item">Wealth</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Peace
+            <strong>Correct Answer:</strong> Peace
           </div>
         </details>
       </li>
@@ -1045,9 +1076,9 @@
           <li class="option-item">Savanna</li><li class="option-item">Forest</li><li class="option-item">Sea</li><li class="option-item">Gold</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Savanna
+            <strong>Correct Answer:</strong> Savanna
           </div>
         </details>
       </li>
@@ -1057,9 +1088,9 @@
           <li class="option-item">Forests</li><li class="option-item">Resources</li><li class="option-item">Sky</li><li class="option-item">Mountains</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Forests
+            <strong>Correct Answer:</strong> Forests
           </div>
         </details>
       </li>
@@ -1069,9 +1100,9 @@
           <li class="option-item">Bouaké</li><li class="option-item">Man</li><li class="option-item">Divo</li><li class="option-item">Gagnoa</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Bouaké
+            <strong>Correct Answer:</strong> Bouaké
           </div>
         </details>
       </li>
@@ -1081,9 +1112,9 @@
           <li class="option-item">Alassane Ouattara</li><li class="option-item">Laurent Gbagbo</li><li class="option-item">Henri Konan Bédié</li><li class="option-item">Tidjane Thiam</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Alassane Ouattara
+            <strong>Correct Answer:</strong> Alassane Ouattara
           </div>
         </details>
       </li>
@@ -1093,9 +1124,9 @@
           <li class="option-item">Man</li><li class="option-item">Odienné</li><li class="option-item">Korhogo</li><li class="option-item">Séguéla</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Man
+            <strong>Correct Answer:</strong> Man
           </div>
         </details>
       </li>
@@ -1105,9 +1136,9 @@
           <li class="option-item">Attiéké</li><li class="option-item">Pizza</li><li class="option-item">Sushi</li><li class="option-item">Tacos</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Attiéké
+            <strong>Correct Answer:</strong> Attiéké
           </div>
         </details>
       </li>
@@ -1117,9 +1148,9 @@
           <li class="option-item">Cassava</li><li class="option-item">Rice</li><li class="option-item">Maize</li><li class="option-item">Yams</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Cassava
+            <strong>Correct Answer:</strong> Cassava
           </div>
         </details>
       </li>
@@ -1129,9 +1160,9 @@
           <li class="option-item">Goli</li><li class="option-item">Easter</li><li class="option-item">Christmas</li><li class="option-item">Eid</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Goli
+            <strong>Correct Answer:</strong> Goli
           </div>
         </details>
       </li>
@@ -1141,9 +1172,9 @@
           <li class="option-item">The Elephants</li><li class="option-item">The Lions</li><li class="option-item">The Eagles</li><li class="option-item">The Stallions</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> The Elephants
+            <strong>Correct Answer:</strong> The Elephants
           </div>
         </details>
       </li>
@@ -1153,9 +1184,9 @@
           <li class="option-item">Tano River</li><li class="option-item">Volta River</li><li class="option-item">Niger River</li><li class="option-item">Senegal River</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Tano River
+            <strong>Correct Answer:</strong> Tano River
           </div>
         </details>
       </li>
@@ -1165,9 +1196,9 @@
           <li class="option-item">Ébrié Lagoon</li><li class="option-item">Grand-Lahou Lagoon</li><li class="option-item">Aby Lagoon</li><li class="option-item">Ehotilé Lagoon</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Ébrié Lagoon
+            <strong>Correct Answer:</strong> Ébrié Lagoon
           </div>
         </details>
       </li>
@@ -1177,9 +1208,9 @@
           <li class="option-item">Korhogo</li><li class="option-item">Abengourou</li><li class="option-item">Bouna</li><li class="option-item">Soubré</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Korhogo
+            <strong>Correct Answer:</strong> Korhogo
           </div>
         </details>
       </li>
@@ -1189,9 +1220,9 @@
           <li class="option-item">Western Côte d&#x27;Ivoire</li><li class="option-item">Northern Côte d&#x27;Ivoire</li><li class="option-item">Eastern Côte d&#x27;Ivoire</li><li class="option-item">Southern Côte d&#x27;Ivoire</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Western Côte d&#x27;Ivoire
+            <strong>Correct Answer:</strong> Western Côte d&#x27;Ivoire
           </div>
         </details>
       </li>
@@ -1201,9 +1232,9 @@
           <li class="option-item">Stilt Dance</li><li class="option-item">Salsa</li><li class="option-item">Waltz</li><li class="option-item">Tango</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Stilt Dance
+            <strong>Correct Answer:</strong> Stilt Dance
           </div>
         </details>
       </li>
@@ -1213,9 +1244,9 @@
           <li class="option-item">Camara Laye</li><li class="option-item">Ahmadou Kourouma</li><li class="option-item">Bernard Dadié</li><li class="option-item">Véronique Tadjo</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Camara Laye
+            <strong>Correct Answer:</strong> Camara Laye
           </div>
         </details>
       </li>
@@ -1225,9 +1256,9 @@
           <li class="option-item">Abidjan</li><li class="option-item">San-Pédro</li><li class="option-item">Grand-Bassam</li><li class="option-item">Tabou</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Abidjan
+            <strong>Correct Answer:</strong> Abidjan
           </div>
         </details>
       </li>
@@ -1237,9 +1268,9 @@
           <li class="option-item">Grand-Bassam</li><li class="option-item">Abidjan</li><li class="option-item">Bingerville</li><li class="option-item">Assinie</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Grand-Bassam
+            <strong>Correct Answer:</strong> Grand-Bassam
           </div>
         </details>
       </li>
@@ -1249,9 +1280,9 @@
           <li class="option-item">August 7</li><li class="option-item">July 4</li><li class="option-item">January 1</li><li class="option-item">December 25</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> August 7
+            <strong>Correct Answer:</strong> August 7
           </div>
         </details>
       </li>
@@ -1261,9 +1292,9 @@
           <li class="option-item">RTI</li><li class="option-item">BBC</li><li class="option-item">CNN</li><li class="option-item">ORTF</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> RTI
+            <strong>Correct Answer:</strong> RTI
           </div>
         </details>
       </li>
@@ -1273,9 +1304,9 @@
           <li class="option-item">Aïcha Koné</li><li class="option-item">Dobet Gnahoré</li><li class="option-item">Teeyah</li><li class="option-item">Chantal Taïba</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Aïcha Koné
+            <strong>Correct Answer:</strong> Aïcha Koné
           </div>
         </details>
       </li>
@@ -1285,9 +1316,9 @@
           <li class="option-item">Europe</li><li class="option-item">Asia</li><li class="option-item">South America</li><li class="option-item">Australia</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Europe
+            <strong>Correct Answer:</strong> Europe
           </div>
         </details>
       </li>
@@ -1297,9 +1328,9 @@
           <li class="option-item">Savanes</li><li class="option-item">Lagunes</li><li class="option-item">Montagnes</li><li class="option-item">Bas-Sassandra</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Savanes
+            <strong>Correct Answer:</strong> Savanes
           </div>
         </details>
       </li>
@@ -1309,9 +1340,9 @@
           <li class="option-item">Africa Cup of Nations</li><li class="option-item">FIFA World Cup</li><li class="option-item">Olympic Games</li><li class="option-item">Commonwealth Games</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Africa Cup of Nations
+            <strong>Correct Answer:</strong> Africa Cup of Nations
           </div>
         </details>
       </li>
@@ -1321,9 +1352,9 @@
           <li class="option-item">Assinie</li><li class="option-item">Gorée</li><li class="option-item">Zanzibar</li><li class="option-item">Madagascar</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Assinie
+            <strong>Correct Answer:</strong> Assinie
           </div>
         </details>
       </li>
@@ -1333,9 +1364,9 @@
           <li class="option-item">Communauté Financière Africaine</li><li class="option-item">Central Financial Agency</li><li class="option-item">Congo Financial Area</li><li class="option-item">Common Foreign Asset</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Communauté Financière Africaine
+            <strong>Correct Answer:</strong> Communauté Financière Africaine
           </div>
         </details>
       </li>
@@ -1345,9 +1376,9 @@
           <li class="option-item">Pathé&#x27;O</li><li class="option-item">Coco Chanel</li><li class="option-item">Giorgio Armani</li><li class="option-item">Donatella Versace</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Pathé&#x27;O
+            <strong>Correct Answer:</strong> Pathé&#x27;O
           </div>
         </details>
       </li>
@@ -1357,9 +1388,9 @@
           <li class="option-item">Kedjenou</li><li class="option-item">Paella</li><li class="option-item">Ratatouille</li><li class="option-item">Goulash</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Kedjenou
+            <strong>Correct Answer:</strong> Kedjenou
           </div>
         </details>
       </li>
@@ -1369,9 +1400,9 @@
           <li class="option-item">Abidjan</li><li class="option-item">Yamoussoukro</li><li class="option-item">Bouaké</li><li class="option-item">Man</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Abidjan
+            <strong>Correct Answer:</strong> Abidjan
           </div>
         </details>
       </li>
@@ -1381,9 +1412,9 @@
           <li class="option-item">Moderately high</li><li class="option-item">Very low</li><li class="option-item">Extremely low</li><li class="option-item">Non-existent</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Moderately high
+            <strong>Correct Answer:</strong> Moderately high
           </div>
         </details>
       </li>
@@ -1393,9 +1424,9 @@
           <li class="option-item">Felix Houphouët-Boigny University</li><li class="option-item">Harvard University</li><li class="option-item">Oxford University</li><li class="option-item">Sorbonne</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Felix Houphouët-Boigny University
+            <strong>Correct Answer:</strong> Felix Houphouët-Boigny University
           </div>
         </details>
       </li>
@@ -1405,9 +1436,9 @@
           <li class="option-item">Tropical</li><li class="option-item">Desert</li><li class="option-item">Alpine</li><li class="option-item">Arctic</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Tropical
+            <strong>Correct Answer:</strong> Tropical
           </div>
         </details>
       </li>
@@ -1417,9 +1448,9 @@
           <li class="option-item">Elephant</li><li class="option-item">Lion</li><li class="option-item">Giraffe</li><li class="option-item">Eagle</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Elephant
+            <strong>Correct Answer:</strong> Elephant
           </div>
         </details>
       </li>
@@ -1429,9 +1460,9 @@
           <li class="option-item">Bingerville Botanical Garden</li><li class="option-item">Kew Gardens</li><li class="option-item">Singapore Botanic Gardens</li><li class="option-item">Brooklyn Botanic Garden</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Bingerville Botanical Garden
+            <strong>Correct Answer:</strong> Bingerville Botanical Garden
           </div>
         </details>
       </li>
@@ -1441,9 +1472,9 @@
           <li class="option-item">Alloco</li><li class="option-item">Pizza</li><li class="option-item">Burger</li><li class="option-item">Hotdog</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Alloco
+            <strong>Correct Answer:</strong> Alloco
           </div>
         </details>
       </li>
@@ -1453,9 +1484,9 @@
           <li class="option-item">A3</li><li class="option-item">Route 66</li><li class="option-item">Trans-African Highway 1</li><li class="option-item">M1</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> A3
+            <strong>Correct Answer:</strong> A3
           </div>
         </details>
       </li>
@@ -1465,9 +1496,9 @@
           <li class="option-item">Nouchi</li><li class="option-item">Pidgin</li><li class="option-item">Swahili</li><li class="option-item">Creole</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Nouchi
+            <strong>Correct Answer:</strong> Nouchi
           </div>
         </details>
       </li>
@@ -1477,9 +1508,9 @@
           <li class="option-item">UEMOA</li><li class="option-item">NATO</li><li class="option-item">EU</li><li class="option-item">ASEAN</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> UEMOA
+            <strong>Correct Answer:</strong> UEMOA
           </div>
         </details>
       </li>
@@ -1489,9 +1520,9 @@
           <li class="option-item">Ferralitic soil</li><li class="option-item">Sandy soil</li><li class="option-item">Rocky soil</li><li class="option-item">Clay soil</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Ferralitic soil
+            <strong>Correct Answer:</strong> Ferralitic soil
           </div>
         </details>
       </li>
@@ -1501,9 +1532,9 @@
           <li class="option-item">Mount Nimba</li><li class="option-item">Mount Kilimanjaro</li><li class="option-item">Mount Everest</li><li class="option-item">Mount Fuji</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Mount Nimba
+            <strong>Correct Answer:</strong> Mount Nimba
           </div>
         </details>
       </li>
@@ -1513,9 +1544,9 @@
           <li class="option-item">FIF</li><li class="option-item">FIFA</li><li class="option-item">CAF</li><li class="option-item">UEFA</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> FIF
+            <strong>Correct Answer:</strong> FIF
           </div>
         </details>
       </li>
@@ -1525,9 +1556,9 @@
           <li class="option-item">Christianity</li><li class="option-item">Islam</li><li class="option-item">Traditional African Religions</li><li class="option-item">Judaism</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Christianity
+            <strong>Correct Answer:</strong> Christianity
           </div>
         </details>
       </li>
@@ -1537,9 +1568,9 @@
           <li class="option-item">Western and Southern</li><li class="option-item">Northern</li><li class="option-item">Eastern</li><li class="option-item">Central</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Western and Southern
+            <strong>Correct Answer:</strong> Western and Southern
           </div>
         </details>
       </li>
@@ -1549,9 +1580,9 @@
           <li class="option-item">Awalé</li><li class="option-item">Chess</li><li class="option-item">Backgammon</li><li class="option-item">Ludo</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Awalé
+            <strong>Correct Answer:</strong> Awalé
           </div>
         </details>
       </li>
@@ -1561,9 +1592,9 @@
           <li class="option-item">Korhogo</li><li class="option-item">Odienné</li><li class="option-item">Ferkessédougou</li><li class="option-item">Boundiali</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Korhogo
+            <strong>Correct Answer:</strong> Korhogo
           </div>
         </details>
       </li>
@@ -1573,9 +1604,9 @@
           <li class="option-item">CHU de Cocody</li><li class="option-item">Mayo Clinic</li><li class="option-item">Johns Hopkins</li><li class="option-item">St Jude</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> CHU de Cocody
+            <strong>Correct Answer:</strong> CHU de Cocody
           </div>
         </details>
       </li>
@@ -1585,9 +1616,9 @@
           <li class="option-item">Mali</li><li class="option-item">Ghana</li><li class="option-item">Liberia</li><li class="option-item">Togo</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Mali
+            <strong>Correct Answer:</strong> Mali
           </div>
         </details>
       </li>
@@ -1597,9 +1628,9 @@
           <li class="option-item">National Assembly</li><li class="option-item">Senate</li><li class="option-item">House of Commons</li><li class="option-item">Bundestag</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> National Assembly
+            <strong>Correct Answer:</strong> National Assembly
           </div>
         </details>
       </li>
@@ -1609,9 +1640,9 @@
           <li class="option-item">Magic System</li><li class="option-item">Alpha Blondy</li><li class="option-item">Tiken Jah Fakoly</li><li class="option-item">Meiway</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Magic System
+            <strong>Correct Answer:</strong> Magic System
           </div>
         </details>
       </li>
@@ -1621,9 +1652,9 @@
           <li class="option-item">Cocoa and Wood</li><li class="option-item">Gold</li><li class="option-item">Oil</li><li class="option-item">Diamonds</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Cocoa and Wood
+            <strong>Correct Answer:</strong> Cocoa and Wood
           </div>
         </details>
       </li>
@@ -1633,9 +1664,9 @@
           <li class="option-item">African Development Bank</li><li class="option-item">World Bank</li><li class="option-item">IMF</li><li class="option-item">Barclays</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> African Development Bank
+            <strong>Correct Answer:</strong> African Development Bank
           </div>
         </details>
       </li>
@@ -1645,9 +1676,9 @@
           <li class="option-item">Houphouët-Boigny Bridge</li><li class="option-item">Golden Gate Bridge</li><li class="option-item">Tower Bridge</li><li class="option-item">Brooklyn Bridge</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Houphouët-Boigny Bridge
+            <strong>Correct Answer:</strong> Houphouët-Boigny Bridge
           </div>
         </details>
       </li>
@@ -1657,9 +1688,9 @@
           <li class="option-item">Lycée Scientifique</li><li class="option-item">Eton College</li><li class="option-item">Hogwarts</li><li class="option-item">St Pauls</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Lycée Scientifique
+            <strong>Correct Answer:</strong> Lycée Scientifique
           </div>
         </details>
       </li>
@@ -1669,9 +1700,9 @@
           <li class="option-item">Alpha Blondy</li><li class="option-item">Bob Marley</li><li class="option-item">Peter Tosh</li><li class="option-item">Lucky Dube</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Alpha Blondy
+            <strong>Correct Answer:</strong> Alpha Blondy
           </div>
         </details>
       </li>
@@ -1681,9 +1712,9 @@
           <li class="option-item">Ébrié Lagoon</li><li class="option-item">Aby Lagoon</li><li class="option-item">N&#x27;Gni Lagoon</li><li class="option-item">Tendo Lagoon</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Ébrié Lagoon
+            <strong>Correct Answer:</strong> Ébrié Lagoon
           </div>
         </details>
       </li>
@@ -1693,9 +1724,9 @@
           <li class="option-item">Neo-Classical</li><li class="option-item">Gothic</li><li class="option-item">Brutalist</li><li class="option-item">Modernist</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Neo-Classical
+            <strong>Correct Answer:</strong> Neo-Classical
           </div>
         </details>
       </li>
@@ -1705,9 +1736,9 @@
           <li class="option-item">Commune</li><li class="option-item">Borough</li><li class="option-item">State</li><li class="option-item">Province</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Commune
+            <strong>Correct Answer:</strong> Commune
           </div>
         </details>
       </li>
@@ -1717,9 +1748,9 @@
           <li class="option-item">Baoulé</li><li class="option-item">Sénoufo</li><li class="option-item">Dan</li><li class="option-item">Krou</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Baoulé
+            <strong>Correct Answer:</strong> Baoulé
           </div>
         </details>
       </li>
@@ -1729,9 +1760,9 @@
           <li class="option-item">Comoé National Park</li><li class="option-item">Serengeti</li><li class="option-item">Kruger</li><li class="option-item">Etosha</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Comoé National Park
+            <strong>Correct Answer:</strong> Comoé National Park
           </div>
         </details>
       </li>
@@ -1741,9 +1772,9 @@
           <li class="option-item">Dô</li><li class="option-item">Wake</li><li class="option-item">Shiva</li><li class="option-item">Sitting</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Dô
+            <strong>Correct Answer:</strong> Dô
           </div>
         </details>
       </li>
@@ -1753,9 +1784,9 @@
           <li class="option-item">Korhogo</li><li class="option-item">Bondoukou</li><li class="option-item">Bouaké</li><li class="option-item">Man</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Korhogo
+            <strong>Correct Answer:</strong> Korhogo
           </div>
         </details>
       </li>
@@ -1765,9 +1796,9 @@
           <li class="option-item">Chicken</li><li class="option-item">Fish</li><li class="option-item">Beef</li><li class="option-item">Pork</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Chicken
+            <strong>Correct Answer:</strong> Chicken
           </div>
         </details>
       </li>
@@ -1777,9 +1808,9 @@
           <li class="option-item">Kossou Lake</li><li class="option-item">Lake Victoria</li><li class="option-item">Lake Chad</li><li class="option-item">Lake Volta</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Kossou Lake
+            <strong>Correct Answer:</strong> Kossou Lake
           </div>
         </details>
       </li>
@@ -1789,9 +1820,9 @@
           <li class="option-item">Felix Houphouët-Boigny International Airport</li><li class="option-item">Heathrow</li><li class="option-item">JFK</li><li class="option-item">Charles de Gaulle</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Felix Houphouët-Boigny International Airport
+            <strong>Correct Answer:</strong> Felix Houphouët-Boigny International Airport
           </div>
         </details>
       </li>
@@ -1801,9 +1832,9 @@
           <li class="option-item">Gold</li><li class="option-item">Coal</li><li class="option-item">Copper</li><li class="option-item">Iron</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Gold
+            <strong>Correct Answer:</strong> Gold
           </div>
         </details>
       </li>
@@ -1813,9 +1844,9 @@
           <li class="option-item">Man</li><li class="option-item">Daloa</li><li class="option-item">Gagnoa</li><li class="option-item">Oumé</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Man
+            <strong>Correct Answer:</strong> Man
           </div>
         </details>
       </li>
@@ -1825,9 +1856,9 @@
           <li class="option-item">SARA</li><li class="option-item">CES</li><li class="option-item">Expo</li><li class="option-item">GITEX</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> SARA
+            <strong>Correct Answer:</strong> SARA
           </div>
         </details>
       </li>
@@ -1837,9 +1868,9 @@
           <li class="option-item">Chimpanzee</li><li class="option-item">Penguin</li><li class="option-item">Polar Bear</li><li class="option-item">Kangaroo</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Chimpanzee
+            <strong>Correct Answer:</strong> Chimpanzee
           </div>
         </details>
       </li>
@@ -1849,9 +1880,9 @@
           <li class="option-item">Solibra</li><li class="option-item">Heineken</li><li class="option-item">Guinness</li><li class="option-item">Corona</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Solibra
+            <strong>Correct Answer:</strong> Solibra
           </div>
         </details>
       </li>
@@ -1861,9 +1892,9 @@
           <li class="option-item">Burkina Faso</li><li class="option-item">Mali</li><li class="option-item">Guinea</li><li class="option-item">Nigeria</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Burkina Faso
+            <strong>Correct Answer:</strong> Burkina Faso
           </div>
         </details>
       </li>
@@ -1873,9 +1904,9 @@
           <li class="option-item">National Library of Côte d&#x27;Ivoire</li><li class="option-item">Library of Congress</li><li class="option-item">British Library</li><li class="option-item">Bibliothèque Nationale</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> National Library of Côte d&#x27;Ivoire
+            <strong>Correct Answer:</strong> National Library of Côte d&#x27;Ivoire
           </div>
         </details>
       </li>
@@ -1885,9 +1916,9 @@
           <li class="option-item">Marché</li><li class="option-item">Souq</li><li class="option-item">Bazaar</li><li class="option-item">Mall</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Marché
+            <strong>Correct Answer:</strong> Marché
           </div>
         </details>
       </li>
@@ -1897,9 +1928,9 @@
           <li class="option-item">Bingerville</li><li class="option-item">Abidjan</li><li class="option-item">San-Pédro</li><li class="option-item">Daloa</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Bingerville
+            <strong>Correct Answer:</strong> Bingerville
           </div>
         </details>
       </li>
@@ -1909,9 +1940,9 @@
           <li class="option-item">Boulevard de la République</li><li class="option-item">Broadway</li><li class="option-item">Fifth Avenue</li><li class="option-item">Champs Elysées</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Boulevard de la République
+            <strong>Correct Answer:</strong> Boulevard de la République
           </div>
         </details>
       </li>
@@ -1921,9 +1952,9 @@
           <li class="option-item">Wood carving</li><li class="option-item">Glass blowing</li><li class="option-item">Steel forging</li><li class="option-item">Silk weaving</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Wood carving
+            <strong>Correct Answer:</strong> Wood carving
           </div>
         </details>
       </li>
@@ -1933,9 +1964,9 @@
           <li class="option-item">October</li><li class="option-item">January</li><li class="option-item">May</li><li class="option-item">July</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> October
+            <strong>Correct Answer:</strong> October
           </div>
         </details>
       </li>
@@ -1945,23 +1976,23 @@
           <li class="option-item">Prime Minister</li><li class="option-item">Chancellor</li><li class="option-item">Governor</li><li class="option-item">King</li>
         </ul>
         <details>
-          <summary>Voir la réponse</summary>
+          <summary>Reveal Answer</summary>
           <div class="answer-box">
-            <strong>Réponse correcte :</strong> Prime Minister
+            <strong>Correct Answer:</strong> Prime Minister
           </div>
         </details>
       </li>
     </ol>
 
-    <section class="other-quizzes" aria-label="Explorer d'autres thèmes de quiz">
-      <h2>Explorer d'autres thèmes de quiz</h2>
+    <section class="other-quizzes" aria-label="Explore More Quiz Topics">
+      <h2>Explore More Quiz Topics</h2>
       <ul class="other-grid">
-        <li><a href="ai.html">Artificial Intelligence Quiz (99 questions)</a></li>
-<li><a href="the-beatles.html">The Beatles Trivia Quiz (100 questions)</a></li>
-<li><a href="rock-alternatif.html">Rock Alternatif &amp; Grunge Quiz (100 questions)</a></li>
-<li><a href="musique-country.html">Musique Country Quiz (100 questions)</a></li>
-<li><a href="simaudio.html">Simaudio &amp; High-End Audio Quiz (100 questions)</a></li>
-<li><a href="joe-dwet-file.html">Joe Dwët Filé Quiz (99 questions)</a></li>
+        <li><a href="ai.html">Artificial Intelligence Quiz</a></li>
+<li><a href="the-beatles.html">The Beatles Trivia Quiz</a></li>
+<li><a href="rock-alternatif.html">Alternative Rock &amp; Grunge Quiz</a></li>
+<li><a href="musique-country.html">Country Music Trivia Quiz</a></li>
+<li><a href="simaudio.html">Simaudio &amp; High-End Audio Quiz</a></li>
+<li><a href="joe-dwet-file.html">Joe Dwët Filé Music Quiz</a></li>
 
       </ul>
     </section>

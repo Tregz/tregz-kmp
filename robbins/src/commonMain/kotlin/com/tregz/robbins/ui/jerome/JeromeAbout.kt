@@ -88,7 +88,7 @@ internal fun JeromeAbout(
 private fun MetaRow(key: String, value: String, n: String, geist: FontFamily, mono: FontFamily) {
     Column {
         Row(modifier = Modifier.fillMaxWidth().padding(vertical = 14.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(24.dp)) {
-            Text(key.uppercase(), fontFamily = mono, color = Ink3, fontSize = 12.sp, letterSpacing = 0.8.sp, modifier = Modifier.width(100.dp))
+            Text(key.uppercase(), fontFamily = mono, color = Ink3, fontSize = 12.sp, letterSpacing = 0.8.sp, modifier = Modifier.widthIn(min = 100.dp, max = 140.dp))
             Text(value, fontFamily = geist, color = Ink, fontSize = 14.sp, fontWeight = FontWeight.Medium, modifier = Modifier.weight(1f))
             Text(n, fontFamily = mono, color = Ink3, fontSize = 11.5.sp)
         }

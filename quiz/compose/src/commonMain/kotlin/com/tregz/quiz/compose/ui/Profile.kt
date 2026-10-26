@@ -58,8 +58,9 @@ fun Profile(
             )
         }
     }, {
-        val difficulty = Difficulty.entries[user().board(trivia().id).level]
-        val selected = remember { mutableStateOf(difficulty) }
+        val difficulty = Difficulty.entries
+            .getOrElse(user().board(trivia().id).level) { Difficulty.Default }
+        val selected = remember(trivia().id) { mutableStateOf(difficulty) }
         val difficulties: Map<Difficulty, String> = mapOf(
             Difficulty.Easy to strings().txDifficultyEasy,
             Difficulty.Default to strings().txDifficultyMedium,

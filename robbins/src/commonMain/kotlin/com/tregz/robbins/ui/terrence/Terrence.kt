@@ -8,11 +8,14 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -120,9 +123,11 @@ fun Terrence(onBack: () -> Unit) {
             verticalArrangement = Arrangement.Center
         ) {
 
+            // Intrinsic height: the header grows with large fonts instead of clipping its 24 sp title.
             Row(modifier = Modifier
-                .widthIn(max = pageMax)) {
-                Box(modifier = Modifier.weight(1f).height(100.dp), contentAlignment = Alignment.BottomStart) {
+                .widthIn(max = pageMax)
+                .height(IntrinsicSize.Min)) {
+                Box(modifier = Modifier.weight(1f).fillMaxHeight().heightIn(min = 100.dp), contentAlignment = Alignment.BottomStart) {
                     Button(
                         onClick = onBack,
                         modifier = Modifier.padding(start = 16.dp),
@@ -134,12 +139,12 @@ fun Terrence(onBack: () -> Unit) {
 
                 Box(modifier = Modifier.width(220.dp)
                     .clip(RoundedCornerShape(50.dp))
-                    .height(100.dp)
+                    .heightIn(min = 100.dp)
                     .background(deepRed), contentAlignment = Alignment.Center) {
 
                     Box(modifier = Modifier.width(200.dp)
                         .clip(RoundedCornerShape(50.dp))
-                        .height(100.dp)
+                        .heightIn(min = 100.dp)
                         .background(ashRose), contentAlignment = Alignment.Center) {
                         Text(
                             text = "Canadian Leathercarving Art Studio",
@@ -152,7 +157,7 @@ fun Terrence(onBack: () -> Unit) {
                         )
                     }
                 }
-                Box(modifier = Modifier.weight(1f).height(100.dp))
+                Box(modifier = Modifier.weight(1f).heightIn(min = 100.dp))
             }
 
             Spacer(modifier = Modifier.height(16.dp))
@@ -196,7 +201,11 @@ fun Terrence(onBack: () -> Unit) {
                                 .minimumInteractiveComponentSize()
                                 .padding(4.dp)
                                 .clickable {
-                                    uriHandler.openUri("mailto:canleather@hotmail.com")
+                                    // No mail handler (or a blocked scheme) must not crash the page.
+                                    try {
+                                        uriHandler.openUri("mailto:canleather@hotmail.com")
+                                    } catch (_: Exception) {
+                                    }
                                 },
                             textAlign = TextAlign.Center
                         )
@@ -235,35 +244,46 @@ fun Terrence(onBack: () -> Unit) {
                             }
                         }
 
-                        // Page Indicator
-                        Row(
+                        // Page Indicator: one 48 dp target per slide when they fit, else "n / 8".
+                        BoxWithConstraints(
                             modifier = Modifier
                                 .height(40.dp)
                                 .padding(horizontal = 16.dp)
                                 .fillMaxWidth(),
-                            horizontalArrangement = Arrangement.Center,
-                            verticalAlignment = Alignment.CenterVertically
+                            contentAlignment = Alignment.Center
                         ) {
-                            repeat(slides.size) { iteration ->
-                                val color = if (listState.firstVisibleItemIndex == iteration) Color.White else Color.White.copy(alpha = 0.5f)
-                                Box(
-                                    contentAlignment = Alignment.Center,
-                                    modifier = Modifier
-                                        .minimumInteractiveComponentSize()
-                                        .clickable {
-                                            scope.launch {
-                                                listState.animateScrollToItem(iteration)
-                                            }
-                                        }
-                                        .padding(horizontal = 8.dp)
+                            if (maxWidth >= 48.dp * slides.size) {
+                                Row(
+                                    horizontalArrangement = Arrangement.Center,
+                                    verticalAlignment = Alignment.CenterVertically
                                 ) {
-                                    Box(
-                                        modifier = Modifier
-                                            .size(10.dp)
-                                            .clip(CircleShape)
-                                            .background(color)
-                                    )
+                                    repeat(slides.size) { iteration ->
+                                        val color = if (listState.firstVisibleItemIndex == iteration) Color.White else Color.White.copy(alpha = 0.5f)
+                                        Box(
+                                            contentAlignment = Alignment.Center,
+                                            modifier = Modifier
+                                                .minimumInteractiveComponentSize()
+                                                .clickable {
+                                                    scope.launch {
+                                                        listState.animateScrollToItem(iteration)
+                                                    }
+                                                }
+                                        ) {
+                                            Box(
+                                                modifier = Modifier
+                                                    .size(10.dp)
+                                                    .clip(CircleShape)
+                                                    .background(color)
+                                            )
+                                        }
+                                    }
                                 }
+                            } else {
+                                Text(
+                                    text = "${listState.firstVisibleItemIndex + 1} / ${slides.size}",
+                                    color = Color.White,
+                                    fontSize = 14.sp
+                                )
                             }
                         }
                     }

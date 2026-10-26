@@ -17,7 +17,7 @@
     <meta name="twitter:title" content="Tregz Quiz – AI-generated quiz questions on any subject">
     <meta name="twitter:description" content="Pick a subject and get an AI-generated question. Reveal the answer, then load another.">
     <meta name="twitter:image" content="https://tregz.com/og-image.jpg">
-    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23333%27/%3E%3Ctext x=%2716%27 y=%2723%27 font-size=%2720%27 font-family=%27sans-serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23fff%27%3E?%3C/text%3E%3C/svg%3E">
     <link rel="preload" href="shared.js" as="script">
     <link type="text/css" rel="stylesheet" href="styles.css">
 
@@ -30,7 +30,7 @@
       "url": "https://tregz.com/",
       "applicationCategory": "EducationalApplication",
       "operatingSystem": "Any (web browser)",
-      "browserRequirements": "Requires JavaScript and WebAssembly",
+      "browserRequirements": "Requires JavaScript",
       "description": "Interactive trivia quiz application generating questions on any topic using generative AI. Reveal answers and challenge yourself.",
       "publisher": {
         "@type": "Organization",
@@ -86,7 +86,7 @@
           "name": "Which devices does Tregz Quiz run on?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tregz Quiz is built with Kotlin Multiplatform and Compose. It runs natively across modern web browsers (via WebAssembly and JavaScript), Android phones and tablets, and iOS devices."
+            "text": "Tregz Quiz is built with Kotlin Multiplatform and Compose. It runs across modern web browsers (via JavaScript), Android phones and tablets, and iOS devices."
           }
         },
         {
@@ -132,13 +132,28 @@
     </section>
 
     <section>
+        <h2>Quiz thématiques en français (French Trivia Quizzes)</h2>
+        <p>Découvrez notre sélection de quiz complets en français avec questions vérifiées et réponses détaillées :</p>
+        <ul>
+            <li><a href="/fr/quiz/ai.html">Quiz Intelligence Artificielle (FR)</a> – 99 questions sur l'histoire de l'IA, Alan Turing et les modèles de langage.</li>
+            <li><a href="/fr/quiz/the-beatles.html">Quiz Les Beatles (FR)</a> – 100 questions sur les Fab Four, albums mythiques et anecdotes.</li>
+            <li><a href="/fr/quiz/rock-alternatif.html">Quiz Rock Alternatif &amp; Grunge (FR)</a> – 100 questions sur Nirvana, Pearl Jam et le rock 90s.</li>
+            <li><a href="/fr/quiz/musique-country.html">Quiz Musique Country (FR)</a> – 100 questions sur les légendes de Nashville et tubes country.</li>
+            <li><a href="/fr/quiz/cote-divoire.html">Quiz Côte d'Ivoire (FR)</a> – 100 questions sur la géographie, l'histoire et les traditions ivoiriennes.</li>
+            <li><a href="/fr/quiz/simaudio.html">Quiz Simaudio MOON &amp; Audio Hi-Fi (FR)</a> – 100 questions sur l'ingénierie acoustique et l'amplification.</li>
+            <li><a href="/fr/quiz/joe-dwet-file.html">Quiz Joe Dwët Filé (FR)</a> – 99 questions sur sa discographie zouk et musique urbaine.</li>
+            <li><a href="/fr/quiz/">Répertoire intégral des quiz en français</a> – Bibliothèque complète de trivia bilingue.</li>
+        </ul>
+    </section>
+
+    <section>
         <h2>How Does Tregz Quiz Work?</h2>
         <p>Type any subject into the search bar, and our intelligence engine creates an AI-generated question with four distinct options. Only one option is correct. Challenge your recall, test your friends, reveal the correct explanation whenever you are ready, and instantly generate the next question. You can also bookmark or launch any topic directly using the <code>?quiz=</code> address parameter (for example, <code>/?quiz=Artificial%20Intelligence</code>).</p>
     </section>
 
     <section>
         <h2>Cross-Platform Availability</h2>
-        <p>Tregz Quiz is 100% free with zero ads. The web client utilizes Compose Multiplatform compiled to WebAssembly (Wasm) and JavaScript for 60fps canvas rendering. Native editions are also available for Android and iOS devices, sharing a unified Kotlin core logic for consistent difficulty scaling and leaderboard progression.</p>
+        <p>Tregz Quiz is 100% free with zero ads. The web client utilizes Compose Multiplatform compiled to JavaScript for 60fps canvas rendering. Native editions are also available for Android and iOS devices, sharing a unified Kotlin core logic for consistent difficulty scaling and leaderboard progression.</p>
     </section>
 
     <section>
@@ -166,6 +181,7 @@
     <circle class="spinner-arc" cx="25" cy="25" r="20" stroke-width="4" fill="none" stroke-linecap="round"
             stroke-dasharray="90 125"/>
 </svg>
-<script src="shared.js" defer></script>
+<p id="load-error" class="no-script" role="alert" hidden>Tregz Quiz could not load. Check your connection and reload the page.</p>
+<script src="boot.js"></script>
 </body>
 </html>

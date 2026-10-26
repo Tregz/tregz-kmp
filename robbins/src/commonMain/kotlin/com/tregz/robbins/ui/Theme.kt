@@ -29,7 +29,7 @@ private val RobbinsScheme = ThemeColor.light(
 )
 
 @Composable
-fun Theme(content: @Composable () -> Unit) {
+fun Theme(forest: Boolean = true, content: @Composable () -> Unit) {
     MaterialTheme(colorScheme = RobbinsScheme, shapes = TregzShapes) {
         Surface(
             color = MaterialTheme.colorScheme.surface,
@@ -38,7 +38,8 @@ fun Theme(content: @Composable () -> Unit) {
             Box(
                 modifier = Modifier.fillMaxSize()
             ) {
-                Forest()
+                // Only the landing screen shows the forest; other screens cover it entirely.
+                if (forest) Forest()
                 content()
             }
         }

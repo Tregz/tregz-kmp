@@ -22,23 +22,31 @@ class GoogleAuth : Google {
         let config = GIDConfiguration(clientID: clientID)
         GIDSignIn.sharedInstance.configuration = config
         
-        // Get rootView
-        let scene = UIApplication.shared.connectedScenes.first as? UIWindowScene
-        guard let root = scene?.windows.first?.rootViewController
-        else {
-            fatalError("There is no root view controller!")
+        // Presenter: root view controller of the foreground-active scene's key window.
+        let scenes = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
+        let scene = scenes.first(where: { $0.activationState == .foregroundActive }) ?? scenes.first
+        let window = scene?.windows.first(where: { $0.isKeyWindow }) ?? scene?.windows.first
+        guard let root = window?.rootViewController else {
+            throw AuthenticationError.runtimeError("There is no root view controller")
         }
-        
+
         // Google sign in authentication response
-        let result = try await GIDSignIn.sharedInstance.signIn(withPresenting: root)
+        let result: GIDSignInResult
+        do {
+            result = try await GIDSignIn.sharedInstance.signIn(withPresenting: root)
+        } catch let error as NSError
+            where error.domain == kGIDSignInErrorDomain && error.code == GIDSignInError.canceled.rawValue {
+            // The user closed the Google sheet: not an error.
+            return nil
+        }
         let user = result.user
         guard let id = user.idToken?.tokenString else {
             throw AuthenticationError.runtimeError("Unexpected error occurred, please retry")
         }
-        
+
         return Token(id: id, access: user.accessToken.tokenString)
     }
-    
+
     @MainActor
     func logout() async throws {
         GIDSignIn.sharedInstance.signOut()

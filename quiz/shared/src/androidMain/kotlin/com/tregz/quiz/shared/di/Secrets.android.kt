@@ -4,13 +4,25 @@ import io.github.cdimascio.dotenv.dotenv
 
 class SecretsAndroid : Secrets {
 
-    private val dotenv = dotenv {
-        directory = "/assets"
-        filename = "env"
+    // Missing asset (clean checkout without secrets) must not crash: AI is simply unavailable.
+    private val env by lazy {
+        try {
+            dotenv {
+                directory = "/assets"
+                filename = "env"
+                ignoreIfMissing = true
+            }
+        } catch (ex: Exception) {
+            null
+        }
     }
 
     override fun getEnv(key: String): String {
-        return dotenv[key] ?: ""
+        return try {
+            env?.get(key) ?: ""
+        } catch (ex: Exception) {
+            ""
+        }
     }
 }
 

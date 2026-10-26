@@ -4,6 +4,7 @@ import android.annotation.SuppressLint
 import android.content.Context
 import android.media.AudioDeviceInfo
 import android.os.Build
+import android.util.Log
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.platform.LocalContext
@@ -33,6 +34,7 @@ private class AudioRouterDevice(private val context: Context) : AudioRouter {
     override fun select(output: AudioOutput) {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) return
         val device = devices.firstOrNull { it.id == output.id } ?: return
-        AudioHelper.getAudioManager(context)?.output = device
+        val accepted = AudioHelper.getAudioManager(context)?.setCommunicationDevice(device)
+        if (accepted == false) Log.w("AudioRouter", "Output ${output.id} refused by the system")
     }
 }

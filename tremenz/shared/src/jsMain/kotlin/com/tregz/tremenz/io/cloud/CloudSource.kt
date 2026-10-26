@@ -1,17 +1,29 @@
 package com.tregz.tremenz.io.cloud
 
 import com.tregz.tremenz.io.model.ModelRepository
+import com.tregz.tremenz.io.model.ModelStatus
 import com.tregz.tremenz.io.model.parseMixDocument
 import kotlin.js.Promise
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.MainScope
 import kotlinx.coroutines.await
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
+/** The run in flight, if any, and whether a run has already read every collection. Single threaded. */
+private var inFlight: Job? = null
+private var hasSynced = false
+
 actual class CloudSource actual constructor() {
 
-    actual fun sync() {
-        MainScope().launch {
+    actual fun sync(): Job {
+        ModelRepository.registerRetry("cloud") { CloudSource().sync() }
+        inFlight?.takeIf { it.isActive }?.let { return it }
+        if (hasSynced) return Job().also { it.complete() }
+        ModelRepository.reportMixes(ModelStatus.LOADING)
+        val job = MainScope().launch {
+            var isComplete = false
             try {
                 // Wait until Firebase SDKs (app, auth, firestore, storage) are loaded from index.html
                 var attempts = 0
@@ -26,7 +38,7 @@ actual class CloudSource actual constructor() {
                 }
 
                 val firebase: dynamic = js("window.firebase")
-                if (firebase == null) {
+                if (firebase == null || js("typeof window.firebase.firestore") == "undefined") {
                     console.error("Firebase JS SDK not found on window")
                     return@launch
                 }
@@ -55,20 +67,25 @@ actual class CloudSource actual constructor() {
                 val db = firebase.firestore()
                 val storage = firebase.storage()
 
-                if (ModelRepository.ITEMS.isEmpty()) {
-                    ModelRepository.ITEMS.addAll(listOf(ModelRepository.APERO, ModelRepository.BISTRO, ModelRepository.CLUB))
+                // Every collection is attempted; the run is complete only when all of them were read.
+                isComplete = true
+                for (path in CloudPath.entries.map { it.lowercase() }) {
+                    if (!addVideos(db, storage, path)) isComplete = false
                 }
-
-                addVideos(db, storage, CloudPath.APERO.lowercase())
-                addVideos(db, storage, CloudPath.BISTRO.lowercase())
-                addVideos(db, storage, CloudPath.CLUB.lowercase())
+            } catch (e: CancellationException) {
+                throw e
             } catch (e: Throwable) {
                 console.error("Error in CloudSource.sync", e)
+            } finally {
+                if (isComplete) hasSynced = true else ModelRepository.reportMixes(ModelStatus.FAILED)
             }
         }
+        inFlight = job
+        return job
     }
 
-    private suspend fun addVideos(db: dynamic, storage: dynamic, path: String) {
+    /** False when the collection could not be read; a document that cannot be mapped is skipped. */
+    private suspend fun addVideos(db: dynamic, storage: dynamic, path: String): Boolean {
         try {
             console.log("Fetching collection '$path'...")
             val snapshot = (db.collection(path).get().unsafeCast<Promise<dynamic>>()).await()
@@ -92,6 +109,10 @@ actual class CloudSource actual constructor() {
                     console.error("Error fetching tracks subcollection for doc $id", e)
                 }
                 val (audio, video) = parseMixDocument(id, path, JSON.stringify(doc.data()), tracks)
+                    ?: run {
+                        console.warn("Skipping malformed document $id of '$path'")
+                        continue
+                    }
                 val name = video.name
 
                 // Resolve poster URL from Firebase Storage
@@ -111,8 +132,12 @@ actual class CloudSource actual constructor() {
 
                 ModelRepository.add(audio, video, posterUrl)
             }
+            return true
+        } catch (e: CancellationException) {
+            throw e
         } catch (e: Throwable) {
             console.error("Error fetching collection $path", e)
+            return false
         }
     }
 

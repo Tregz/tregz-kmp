@@ -6,12 +6,24 @@ import com.tregz.quiz.compose.di.console
 import com.tregz.quiz.compose.di.language
 import com.tregz.quiz.compose.io.model.Ask
 import com.tregz.quiz.compose.ai.Strings
+import com.tregz.quiz.compose.io.model.Status
 import com.tregz.quiz.compose.io.model.Trivia
 import com.tregz.quiz.compose.io.model.User
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.TimeoutCancellationException
+import kotlinx.coroutines.async
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withTimeout
+import kotlin.time.Duration.Companion.minutes
+import kotlin.time.Duration.Companion.seconds
+import kotlin.time.TimeMark
+import kotlin.time.TimeSource
 
 class Presenter(
     initializer: Initializer,
@@ -41,6 +53,7 @@ class Presenter(
     var subject: StateFlow<String> = _subject.asStateFlow()
 
     private var subjects = listOf(Initializer.DEFAULT)
+    private var subjectsMark: TimeMark? = null
 
     private val _trivia = MutableStateFlow(
         Trivia(
@@ -53,10 +66,31 @@ class Presenter(
     private val _user = MutableStateFlow(initializer.user)
     val user: StateFlow<User> = _user.asStateFlow()
 
+    private val _status = MutableStateFlow(Status.Loading)
+    val status: StateFlow<Status> = _status.asStateFlow()
+
+    // Reveal and selection live here, not in the pager page, so a swipe never loses or replays them.
+    private val _selected = MutableStateFlow<Int?>(null)
+    val selected: StateFlow<Int?> = _selected.asStateFlow()
+
+    private val _revealed = MutableStateFlow(false)
+    val revealed: StateFlow<Boolean> = _revealed.asStateFlow()
+
+    /** Points and answered count of the current quiz for the current user. */
+    private val _score = MutableStateFlow(0 to 0)
+    val score: StateFlow<Pair<Int, Int>> = _score.asStateFlow()
+
     private var i = 1
 
+    private val quizMutex = Mutex()
+    private var quizJob: Job? = null
+    private var loginJob: Job? = null
+    private var translateJob: Job? = null
+    private var updateJob: Job? = null
+    private var updateMark: TimeMark? = null
+
     init {
-        scope.launch {
+        quizJob = scope.launch {
             try {
                 console.log(file, "launch", "Should get cloud quiz")
                 if (_subject.value != Initializer.DEFAULT &&
@@ -64,20 +98,45 @@ class Presenter(
                 ) {
                     console.log(file, "launch", "Validate subject")
                     intelligence.creator?.submit(_subject.value)?.result?.let {
-                        _subject.value = it
+                        if (it.isNotBlank()) _subject.value = it
                     }
                 }
+            } catch (ex: CancellationException) {
+                throw ex
+            } catch (ex: Throwable) {
+                // A failed validation must not prevent the quiz from loading.
+                console.log(file, "launch", ex.message)
+            }
+            try {
                 quiz()
+            } catch (ex: CancellationException) {
+                throw ex
             } catch (ex: Throwable) {
                 console.log(file, "launch", ex.message)
+                if (_status.value == Status.Loading) _status.value = Status.Failed
             }
         }
     }
 
+    private var catalogMap: Map<String, List<String>> = emptyMap()
+
     suspend fun all(): List<String> {
         console.log(file, ::all.name, "subjects: ${subjects.size}")
-        if (subjects.size == 1) subjects = backend.exam?.all() ?: listOf(Initializer.DEFAULT)
+        val isFresh = subjectsMark?.let { it.elapsedNow() < SUBJECTS_TTL } == true
+        if (!isFresh) {
+            backend.exam?.all()?.let {
+                subjects = it
+                subjectsMark = TimeSource.Monotonic.markNow()
+            }
+        }
         return subjects
+    }
+
+    suspend fun catalog(): Map<String, List<String>> {
+        if (catalogMap.isEmpty()) {
+            catalogMap = backend.exam?.catalog() ?: emptyMap()
+        }
+        return catalogMap
     }
 
     private suspend fun board() {
@@ -88,134 +147,290 @@ class Presenter(
         }
     }
 
-    fun first(level: Int = 0) {
-        _user.value.board(_trivia.value.id).level = level
-        _trivia.value.mix()
-        _question.value = _trivia.value.first(default)
+    private fun refreshScore() {
+        val board = _user.value.board(_trivia.value.id)
+        _score.value = board.points to board.answered
+    }
+
+    /** Starts the quiz over; a null [level] keeps the difficulty already stored for this quiz. */
+    fun first(level: Int? = null) {
+        val trivia = _trivia.value
+        if (level != null) _user.value.board(trivia.id).level = level
+        trivia.mix()
+        i = 1
+        _revealed.value = false
+        _selected.value = null
+        _question.value = trivia.first(default)
+        refreshScore()
         // TODO update cloud level
     }
 
     fun login(context: Any?, onAuthFailure: (String) -> Unit = {}) {
-        scope.launch {
-            _user.value = backend.account?.retrieve(context) { error ->
-                if (error == "Missing or insufficient permissions.")
-                    onAuthFailure(strings().txAuthPermissionsFailure)
-                else
-                    onAuthFailure(error)
-            } ?: User(null, null, null)
+        if (loginJob?.isActive == true) return
+        loginJob = scope.launch {
+            try {
+                _user.value = backend.account?.retrieve(context) { error ->
+                    if (error.contains("insufficient permissions", ignoreCase = true))
+                        onAuthFailure(strings().txAuthPermissionsFailure)
+                    else
+                        onAuthFailure(error)
+                } ?: User(null, null, null)
+                refreshScore()
+            } catch (ex: CancellationException) {
+                throw ex
+            } catch (ex: Throwable) {
+                console.log(file, ::login.name, ex.message)
+                onAuthFailure(ex.message ?: strings().txAuthPermissionsFailure)
+            }
         }
     }
 
-    fun member(context: Any?) {
-        if (_user.value.id == null) {
-            detached.launch {
-                backend.account?.observe(context, _user.value) {
+    /**
+     * Signs a returning member in silently. Suspends in the caller's scope, the screen's effect,
+     * so the Activity [context] is never held past the screen by this retained presenter.
+     */
+    suspend fun member(context: Any?) {
+        if (_user.value.id != null) return
+        try {
+            backend.account?.observe(context, _user.value) {
+                scope.launch {
                     _user.value = it
+                    refreshScore()
                 }
             }
+        } catch (ex: CancellationException) {
+            throw ex
+        } catch (ex: Throwable) {
+            console.log(file, ::member.name, ex.message)
         }
+    }
+
+    fun select(index: Int) {
+        if (_status.value == Status.Loaded && !_revealed.value) _selected.value = index
+    }
+
+    /** Reveals the answer and records it once; needs a selection, and a second call is a no-op. */
+    fun reveal() {
+        if (_status.value != Status.Loaded || _revealed.value) return
+        val index = _selected.value ?: return
+        val success = _question.value.value.answers.getOrNull(index)?.second ?: return
+        _revealed.value = true
+        record(success)
     }
 
     fun next() {
-        val answered = _user.value.board(_trivia.value.id).scores.keys
+        val trivia = _trivia.value
+        val answered = _user.value.board(trivia.id).scores.keys
+        val shuffled = trivia.shuffled
         var question: IndexedValue<Ask>? = null
-        while (question == null && _trivia.value.questions.size > i) {
-            if (answered.contains(_trivia.value.shuffled[i].index.toString())) {
-                i += 1
-            } else {
-                question = _trivia.value.shuffled[i]
-                _question.value = question
-                i += 1
+        while (question == null && i < shuffled.size) {
+            val candidate = shuffled[i]
+            i += 1
+            if (!answered.contains(candidate.index.toString())) question = candidate
+        }
+        if (question != null) {
+            _question.value = question
+            _revealed.value = false
+            _selected.value = null
+        } else {
+            // Every question is answered: start a new round (recording stays idempotent per question).
+            first()
+        }
+    }
+
+    /** Loads the quiz of the current subject; false on failure, keeping any quiz already shown. */
+    suspend fun quiz(): Boolean = quizMutex.withLock { load() }
+
+    fun retry() {
+        if (quizJob?.isActive == true) return
+        quizJob = scope.launch {
+            try {
+                quiz()
+            } catch (ex: CancellationException) {
+                throw ex
+            } catch (ex: Throwable) {
+                console.log(file, ::retry.name, ex.message)
+                if (_status.value == Status.Loading) _status.value = Status.Failed
             }
         }
     }
 
-    suspend fun quiz() {
+    private suspend fun load(): Boolean {
         console.log(file, ::quiz.name, "Should get data")
-        backend.exam?.retrieve(_subject.value, { data ->
+        val previous = _status.value
+        _status.value = Status.Loading
+        val isLoaded = try {
+            withTimeout(TIMEOUT) { fetch() }
+        } catch (ex: TimeoutCancellationException) {
+            console.log(file, ::quiz.name, "Timeout")
+            false
+        } catch (ex: CancellationException) {
+            _status.value = previous
+            throw ex
+        } catch (ex: Throwable) {
+            console.log(file, ::quiz.name, ex.message)
+            false
+        }
+        _status.value = if (isLoaded || previous == Status.Loaded) Status.Loaded else Status.Failed
+        if (isLoaded) {
+            try {
+                withTimeout(TIMEOUT) { board() }
+            } catch (ex: TimeoutCancellationException) {
+                console.log(file, ::board.name, "Timeout")
+            } catch (ex: CancellationException) {
+                throw ex
+            } catch (ex: Throwable) {
+                console.log(file, ::board.name, ex.message)
+            }
+        }
+        return isLoaded
+    }
+
+    private suspend fun fetch(): Boolean {
+        val exam = backend.exam
+        val creator = intelligence.creator
+        if (exam == null && creator == null) return true // nothing to load (preview)
+        val subject = _subject.value
+        val data = exam?.retrieve(subject, { data ->
             console.log(file, ::quiz.name, "Should append new data")
-            intelligence.creator?.append(data)?.let { ask ->
+            creator?.append(data)?.let { ask ->
                 data.questions = data.questions + ask
-                data.id?.let { backend.exam?.insert(it, ask) }
+                data.id?.let { exam?.insert(it, ask) }
                 console.log(file, ::quiz.name, "New answer generated")
             }
         }) { data ->
             intelligence.translator?.localize(data)
-        }?.let {
-            it.user = { _user.value }
-            _trivia.value = it
-            first()
-        } ?: run {
-            console.log(file, ::quiz.name, "Will generate new data")
-            intelligence.creator?.generate(_subject.value) { _user.value }?.let {
-                if (language.code == "en") {
-                    it.user = { _user.value }
-                    _trivia.value = it
-                    first()
-                }
-                it.id = backend.exam?.insert(it)
-                // TODO
-                translate(it)
-            }
         }
-
-        board()
+        if (data != null) {
+            if (data.questions.isEmpty()) return false
+            publish(data)
+            return true
+        }
+        console.log(file, ::quiz.name, "Will generate new data")
+        val generated = creator?.generate(subject) { _user.value } ?: return false
+        if (generated.questions.isEmpty()) return false
+        try {
+            generated.id = exam?.insert(generated)
+        } catch (ex: CancellationException) {
+            throw ex
+        } catch (ex: Throwable) {
+            // Still playable, but without an id the answers cannot be saved.
+            console.log(file, ::quiz.name, ex.message)
+        }
+        publish(generated)
+        if (language.code != "en") translate(generated)
+        return true
     }
 
-    fun record(success: Boolean, onUpdated: () -> Unit) {
+    private fun publish(trivia: Trivia) {
+        trivia.user = { _user.value }
+        _trivia.value = trivia
+        first()
+    }
+
+    /** Applies the answer to the local state on the caller's thread, then saves it in the background. */
+    private fun record(success: Boolean) {
+        val id = _trivia.value.id ?: return
+        val position = _question.value.index
+        val user = _user.value
+        val board = user.board(id)
+        val key = position.toString()
+        if (board.scores.containsKey(key)) return // first answer wins
+        board.scores[key] = success
+        user.quizzes[id] = board.points
+        refreshScore()
         detached.launch {
             try {
-                val position = _question.value.index
-                _trivia.value.id?.let {
-                    _user.value.quizzes[it] = _user.value.board(it).points
-                    _user.value.board(it).scores[position.toString()] = success
-                    onUpdated()
-                    backend.exam?.update(it, position, success)
-                }
-
-                if (_user.value.email != null)
-                    backend.account?.upload(_user.value)
+                backend.exam?.update(id, position, success)
+            } catch (ex: CancellationException) {
+                throw ex
             } catch (ex: Throwable) {
-                console.log(file, ::next.name, ex.message)
+                console.log(file, ::record.name, ex.message)
+            }
+            try {
+                if (user.email != null) backend.account?.upload(user)
+            } catch (ex: CancellationException) {
+                throw ex
+            } catch (ex: Throwable) {
+                console.log(file, ::record.name, ex.message)
             }
         }
     }
 
-    suspend fun submit(subject: String, isValid: Boolean): Response<String> {
+    /** Runs on the presenter scope, so leaving the settings page cannot cancel it half-way. */
+    suspend fun submit(subject: String, isValid: Boolean): Response<String> =
+        scope.async { change(subject.trim(), isValid) }.await()
+
+    private suspend fun change(subject: String, isValid: Boolean): Response<String> {
         val response = if (!isValid)
             intelligence.creator?.submit(subject)
         else
             Response(subject)
 
-        if (_subject.value != response?.result) {
-            response?.result?.let {
-                _subject.value = it
-                quiz()
-            }
-        } else if (_subject.value != subject) {
-            _subject.value = subject
-            quiz()
+        val target = when {
+            response == null -> subject
+            response.isFailure -> return response
+            else -> response.result?.takeIf { it.isNotBlank() }
+                ?: return Response(exception = IllegalArgumentException(strings().tfSubjectError))
         }
-        return response ?: Response(subject)
+        if (target != _subject.value) {
+            val previous = _subject.value
+            _subject.value = target
+            if (!quiz()) {
+                _subject.value = previous
+                return Response(exception = IllegalStateException(strings().txAuthPermissionsFailure))
+            }
+        }
+        return Response(target)
     }
 
     fun translate(trivia: Trivia) {
-        scope.launch {
-            if (language.code != "en") {
-                intelligence.translator?.localize(trivia)
-                _trivia.value = trivia.copy(translated = trivia.translated)
-                first()
+        if (translateJob?.isActive == true) return
+        translateJob = scope.launch {
+            try {
+                if (language.code != "en") {
+                    intelligence.translator?.localize(trivia)
+                    trivia.refresh()
+                    if (_trivia.value.id == trivia.id) {
+                        _trivia.value = trivia.copy()
+                        // Keep the position; swap the visible question only when it is not being answered.
+                        val current = _question.value.index
+                        trivia.shuffled.firstOrNull { it.index == current }?.let {
+                            if (!_revealed.value) {
+                                _question.value = it
+                                _selected.value = null
+                            }
+                        }
+                    }
+                }
+            } catch (ex: CancellationException) {
+                throw ex
+            } catch (ex: Throwable) {
+                console.log(file, ::translate.name, ex.message)
             }
         }
     }
 
     fun update() {
-        scope.launch {
+        if (updateJob?.isActive == true) return
+        if (updateMark?.let { it.elapsedNow() < UPDATE_INTERVAL } == true) return
+        updateJob = scope.launch {
             try {
-                board()
+                withTimeout(TIMEOUT) { board() }
+                updateMark = TimeSource.Monotonic.markNow()
+            } catch (ex: TimeoutCancellationException) {
+                console.log(file, ::update.name, "Timeout")
+            } catch (ex: CancellationException) {
+                throw ex
             } catch (ex: Throwable) {
                 console.log(file, ::update.name, ex.message)
             }
         }
+    }
+
+    private companion object {
+        val TIMEOUT = 60.seconds
+        val SUBJECTS_TTL = 5.minutes
+        val UPDATE_INTERVAL = 3.seconds
     }
 }

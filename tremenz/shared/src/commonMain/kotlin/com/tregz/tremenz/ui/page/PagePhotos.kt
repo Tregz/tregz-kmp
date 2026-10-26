@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -30,6 +31,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -104,7 +106,7 @@ fun PagePhotos(
     modifier: Modifier = Modifier
 ) {
     val scheme = MaterialTheme.colorScheme
-    var selectedPhoto by remember { mutableStateOf<String?>(null) }
+    var selectedPhoto by rememberSaveable { mutableStateOf<String?>(null) }
 
     LazyColumn(
         modifier = modifier.fillMaxSize(),
@@ -145,7 +147,7 @@ fun PagePhotos(
                             ) {
                                 MediaImage(
                                     url = venue.logoUrl,
-                                    contentDescription = "${venue.title} Logo",
+                                    contentDescription = labelText(LabelKey.PHOTO_LOGO).replace("%s", venue.title),
                                     modifier = Modifier
                                         .size(44.dp)
                                         .clip(RoundedCornerShape(8.dp))
@@ -249,6 +251,8 @@ fun PagePhotos(
                     contentDescription = null,
                     modifier = Modifier
                         .fillMaxWidth()
+                        // Short windows would otherwise push the Close button off screen.
+                        .heightIn(max = 360.dp)
                         .aspectRatio(4f / 3f)
                         .clip(RoundedCornerShape(8.dp)),
                     contentScale = ContentScale.Fit

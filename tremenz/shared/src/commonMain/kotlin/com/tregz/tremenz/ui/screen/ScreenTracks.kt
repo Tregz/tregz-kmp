@@ -25,6 +25,7 @@ import androidx.compose.ui.unit.dp
 import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.io.model.ModelRepository
 import com.tregz.tremenz.ui.component.CardMedia
+import com.tregz.tremenz.ui.component.StatusNotice
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
 
@@ -41,6 +42,7 @@ fun ScreenTracks(
 ) {
     val scheme = MaterialTheme.colorScheme
     val songsList by ModelRepository.SONGS_LIVE.collectAsState()
+    val status by ModelRepository.SONGS_STATUS.collectAsState()
 
     // Cards stay one per row until the pane can hold two of them side by side.
     LazyVerticalGrid(
@@ -80,7 +82,13 @@ fun ScreenTracks(
             }
         }
 
-        items(songsList) { song ->
+        if (songsList.isEmpty()) {
+            item(span = { GridItemSpan(maxLineSpan) }) {
+                StatusNotice(status = status, onRetry = ModelRepository::retry)
+            }
+        }
+
+        items(songsList, key = { it.id }) { song ->
             val isCurrentSong = currentMedia == song
             CardMedia(
                 media = song,

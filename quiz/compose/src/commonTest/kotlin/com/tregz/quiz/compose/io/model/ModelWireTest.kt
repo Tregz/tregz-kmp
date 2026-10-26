@@ -1,8 +1,11 @@
 package com.tregz.quiz.compose.io.model
 
 import com.tregz.quiz.compose.ai.Strings
+import com.tregz.quiz.compose.io.Response
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
 import kotlin.test.Test
 import kotlin.test.assertEquals
 
@@ -46,6 +49,29 @@ class ModelWireTest {
     }
 
     @Test
+    fun triviaCopyKeepsTheDocumentIdAndOrder() {
+        val trivia = Trivia("T", listOf(Ask("Q?", listOf("a")))).apply { id = "doc1" }
+        trivia.mix()
+        val copy = trivia.copy(translated = true)
+        assertEquals("doc1", copy.id)
+        assertEquals(trivia.indexed, copy.indexed)
+    }
+
+    @Test
+    fun responseWithoutMessageStillReportsFailure() {
+        val response = Response<String>(exception = Exception())
+        assertEquals(true, response.isFailure)
+        assertEquals(true, response.error != null)
+        assertEquals(null, Response("ok").error)
+    }
+
+    @Test
+    fun boardLevelIsClampedToTheDifficulties() {
+        val board = Board("b1").apply { level = 99 }
+        assertEquals(Difficulty.Expert.ordinal, board.level)
+    }
+
+    @Test
     fun fieldNameConstantsMatchTheSerializedKeys() {
         val trivia = Trivia.serializer().descriptor
         assertEquals(listOf(Trivia.NAME, Trivia.QUESTIONS), List(trivia.elementsCount) { trivia.getElementName(it) })
@@ -63,12 +89,22 @@ class ModelWireTest {
     @Test
     fun stringsRoundTripThroughTheTranslatorShape() {
         val tolerant = Json { ignoreUnknownKeys = true }
-        val element = kotlinx.serialization.json.JsonObject(
-            Strings.en.mapValues { kotlinx.serialization.json.JsonPrimitive(it.value) }
+        val element = JsonObject(
+            Strings.en.mapValues { JsonPrimitive(it.value) }
         )
         val decoded = tolerant.decodeFromJsonElement(Strings.serializer(), element)
         assertEquals(Strings.instance.btCancel, decoded.btCancel)
         assertEquals(Strings.en.size, Strings.en.keys.count { it.isNotBlank() })
+    }
+
+    @Test
+    fun blankTranslatedStringsFallBackToEnglish() {
+        val tolerant = Json { ignoreUnknownKeys = true }
+        val partial = JsonObject(mapOf("btCancel" to JsonPrimitive("Annuler"), "btCopy" to JsonPrimitive(" ")))
+        val merged = Strings.withDefaults(tolerant.decodeFromJsonElement(Strings.serializer(), partial))
+        assertEquals("Annuler", merged.btCancel)
+        assertEquals(Strings.instance.btCopy, merged.btCopy)
+        assertEquals(Strings.instance.btDone, merged.btDone)
     }
 
     private companion object {

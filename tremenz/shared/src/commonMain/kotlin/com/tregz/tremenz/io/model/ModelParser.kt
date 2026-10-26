@@ -6,7 +6,6 @@ import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.decodeFromJsonElement
 import kotlinx.serialization.decodeFromString
-import kotlinx.serialization.json.jsonObject
 
 private val json = Json {
     ignoreUnknownKeys = true
@@ -17,51 +16,80 @@ private val json = Json {
 private const val MILLIS_PER_DAY = 86_400_000L
 
 /**
- * Decodes the `miksing-export.json` payload into songs, sorted by artist. An entry that is not a
- * well-formed object is skipped, as the per-platform parsers this replaces did; a payload that is
- * not JSON at all throws, and the loaders catch it.
+ * Called by the parsers with how many entries were dropped out of how many were present, so the
+ * loaders can log it and treat "everything dropped" as a failed load rather than an empty catalogue.
  */
-fun parseSongsJson(jsonString: String): List<ModelData.Song> {
-    val songs = json.parseToJsonElement(jsonString).jsonObject["song"] as? JsonObject
-        ?: return emptyList()
-    return songs.mapNotNull { (id, element) ->
+typealias ModelSkipped = (skipped: Int, total: Int) -> Unit
+
+private val ignoreSkipped: ModelSkipped = { _, _ -> }
+
+/** The payload root as an object; a captive-portal page or a bare array is an error the loaders report. */
+private fun parseRoot(jsonString: String): JsonObject =
+    json.parseToJsonElement(jsonString) as? JsonObject
+        ?: throw IllegalArgumentException("The payload root is not a JSON object")
+
+/**
+ * Decodes the `miksing-export.json` payload into songs, sorted by artist. An entry that is not a
+ * well-formed object is skipped and reported through [onSkipped], as the per-platform parsers this
+ * replaces did; a payload that is not a JSON object throws, and the loaders catch it.
+ */
+fun parseSongsJson(jsonString: String, onSkipped: ModelSkipped = ignoreSkipped): List<ModelData.Song> {
+    val songs = parseRoot(jsonString)["song"] as? JsonObject ?: return emptyList()
+    val parsed = songs.mapNotNull { (id, element) ->
         element.decodeOrNull<ModelWireSong>()?.toSong(id)
     }.sortedBy { it.artist.lowercase() }
+    onSkipped(songs.size - parsed.size, songs.size)
+    return parsed
 }
 
 /**
  * Decodes the `music_videos.json` payload into the channel programming: channel name, then the a-z
  * hour bucket [ModelChannel.bucketsAt] resolves, then the songs that bucket plays.
  */
-fun parseMusicVideosJson(jsonString: String): Map<String, Map<String, List<ModelData.Song>>> {
-    val root = json.parseToJsonElement(jsonString).jsonObject
+fun parseMusicVideosJson(
+    jsonString: String,
+    onSkipped: ModelSkipped = ignoreSkipped
+): Map<String, Map<String, List<ModelData.Song>>> {
+    val root = parseRoot(jsonString)
     val channels = mutableMapOf<String, Map<String, List<ModelData.Song>>>()
+    var total = 0
+    var skipped = 0
     for ((channel, bucketElement) in root) {
         val bucketObject = bucketElement as? JsonObject ?: continue
         val buckets = mutableMapOf<String, List<ModelData.Song>>()
         for ((bucket, array) in bucketObject) {
             if (array !is JsonArray) continue
-            buckets[bucket] = array.mapNotNull { it.decodeOrNull<ModelWireClip>()?.toSong() }
+            val songs = array.mapNotNull { it.decodeOrNull<ModelWireClip>()?.toSong() }
+            total += array.size
+            skipped += array.size - songs.size
+            buckets[bucket] = songs
         }
         channels[channel] = buckets
     }
+    onSkipped(skipped, total)
     return channels
 }
 
 /**
  * Decodes the `mixes.json` payload into audio/video pairs for the Playlists catalogue.
  */
-fun parseMixesJson(jsonString: String): List<Pair<ModelData.Audio?, ModelData.Video>> {
-    val root = json.parseToJsonElement(jsonString).jsonObject
+fun parseMixesJson(
+    jsonString: String,
+    onSkipped: ModelSkipped = ignoreSkipped
+): List<Pair<ModelData.Audio?, ModelData.Video>> {
+    val root = parseRoot(jsonString)
     val pairs = mutableListOf<Pair<ModelData.Audio?, ModelData.Video>>()
+    var total = 0
     for ((category, array) in root) {
         if (array !is JsonArray) continue
         for (element in array) {
+            total++
             val mix = element.decodeOrNull<ModelWireMix>() ?: continue
             if (mix.id.isEmpty()) continue
             pairs.add(mix.toPair(category))
         }
     }
+    onSkipped(total - pairs.size, total)
     return pairs
 }
 
@@ -69,14 +97,15 @@ fun parseMixesJson(jsonString: String): List<Pair<ModelData.Audio?, ModelData.Vi
  * Maps a Firestore mix document, already serialized to JSON, onto the same audio/video pair
  * [parseMixesJson] builds. The document carries no `id` or `path`: they are the document id and the
  * collection it was read from. [trackJsons] are the `list` subcollection documents, each with its id.
+ * Null when the document itself is malformed, so one bad document does not fail its collection.
  */
 fun parseMixDocument(
     id: String,
     path: String,
     mixJson: String,
     trackJsons: List<String>
-): Pair<ModelData.Audio?, ModelData.Video> {
-    val mix = json.decodeFromString<ModelWireMix>(mixJson)
+): Pair<ModelData.Audio?, ModelData.Video>? {
+    val mix = runCatching { json.decodeFromString<ModelWireMix>(mixJson) }.getOrNull() ?: return null
     val tracks = trackJsons.mapNotNull { runCatching { json.decodeFromString<ModelWireTrack>(it) }.getOrNull() }
     return mix.copy(id = id, path = path, list = tracks).toPair(path)
 }
@@ -106,19 +135,16 @@ private fun ModelWireClip.toSong(): ModelData.Song? {
         artist = artist,
         name = title,
         genre = genre?.ifBlank { null } ?: "YouTube",
-        year = releaseYear(releaseDate)
-    ).also { song -> artwork?.takeIf { it.isNotBlank() }?.let { song.posterUrl = it } }
+        year = releaseYear(releaseDate),
+        artwork = artwork?.takeIf { it.isNotBlank() }
+    )
 }
 
 private fun ModelWireMix.toPair(category: String): Pair<ModelData.Audio?, ModelData.Video> {
     val mixPath = path ?: category
     val mixYear = year.toLong()
-    val audio = sono
-        ?.takeIf { it.contains("mixcloud") || it.contains("soundcloud") }
-        ?.let { ModelData.Audio(id, name, mixPath, it, type, mixYear).also { a -> a.posterUrl = posterUrl } }
-    val video = ModelData.Video(id, host, name, mixPath, type, mixYear).also { it.posterUrl = posterUrl }
-    for (wire in list) {
-        val track = ModelData.Track(
+    val tracks = list.map { wire ->
+        ModelData.Track(
             id = wire.id,
             artist = wire.artist,
             cut = wire.cut,
@@ -127,9 +153,11 @@ private fun ModelWireMix.toPair(category: String): Pair<ModelData.Audio?, ModelD
             mix = wire.mix,
             title = wire.title
         )
-        audio?.list?.add(track)
-        video.list.add(track)
     }
+    val audio = sono
+        ?.takeIf { it.contains("mixcloud") || it.contains("soundcloud") }
+        ?.let { ModelData.Audio(id, name, mixPath, it, type, mixYear, tracks, posterUrl) }
+    val video = ModelData.Video(id, host, name, mixPath, type, mixYear, tracks, posterUrl)
     return audio to video
 }
 

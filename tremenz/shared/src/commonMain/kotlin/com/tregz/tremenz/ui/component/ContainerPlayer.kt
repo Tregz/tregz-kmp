@@ -9,7 +9,9 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -26,6 +28,8 @@ import com.tregz.tremenz.io.notify.NotifyPlayback
 import com.tregz.tremenz.io.player.PlayerMedia
 import com.tregz.tremenz.ui.icon.IconKey
 import com.tregz.tremenz.ui.icon.iconPainter
+import com.tregz.tremenz.ui.label.LabelKey
+import com.tregz.tremenz.ui.label.labelText
 import com.tregz.tremenz.ui.media.MediaEmbedAudio
 import com.tregz.tremenz.ui.media.MediaEmbedVideo
 import com.tregz.tremenz.ui.media.MediaImage
@@ -45,6 +49,7 @@ fun ContainerPlayer(
     onSongError: (Int) -> Unit = {},
     onSongEnding: () -> Unit = {},
     onSongAdDetected: () -> Unit = {},
+    onStop: () -> Unit = {},
     fsNotification: NotifyPlayback?,
     modifier: Modifier = Modifier
 ) {
@@ -80,11 +85,13 @@ fun ContainerPlayer(
                 )
 
                 MediaOverlay(modifier = Modifier.align(Alignment.Center))
+                PrepareCancel(onStop, Modifier.align(Alignment.BottomEnd))
             }
         } else if (mediaItem is ModelData.Video) {
             var hasPreparedThisVideo by remember(mediaItem.id) { mutableStateOf(false) }
-            if (isVideoPlaying) {
-                hasPreparedThisVideo = true
+            // Latched in an effect: writing state while composing invalidates the composition it is in.
+            LaunchedEffect(mediaItem.id, isVideoPlaying) {
+                if (isVideoPlaying) hasPreparedThisVideo = true
             }
 
             MediaSurface(
@@ -111,6 +118,7 @@ fun ContainerPlayer(
                 )
 
                 MediaOverlay(modifier = Modifier.align(Alignment.Center))
+                PrepareCancel(onStop, Modifier.align(Alignment.BottomEnd))
             } else {
                 // Custom video controls overlay
                 Box(
@@ -131,7 +139,8 @@ fun ContainerPlayer(
 
                     IconButton(
                         onClick = {
-                            if (player.isPlaying) {
+                            // The same state the icon shows, so the label and the action never disagree.
+                            if (isVideoPlaying) {
                                 player.pause()
                                 onVideoPlayToggle(false)
                                 fsNotification?.onPlayChanged(false)
@@ -150,7 +159,7 @@ fun ContainerPlayer(
                             painter = iconPainter(
                                 if (isVideoPlaying) IconKey.PAUSE else IconKey.PLAY
                             ),
-                            contentDescription = if (isVideoPlaying) "Pause" else "Play",
+                            contentDescription = labelText(if (isVideoPlaying) LabelKey.PLAYER_PAUSE else LabelKey.PLAYER_PLAY),
                             tint = Color.White,
                             modifier = Modifier.size(36.dp)
                         )
@@ -165,5 +174,13 @@ fun ContainerPlayer(
         } else {
             CarouselHero(modifier = Modifier.fillMaxSize())
         }
+    }
+}
+
+/** A prepare can stall with no timeout, and the play control is hidden until it ends: this stops it. */
+@Composable
+private fun PrepareCancel(onStop: () -> Unit, modifier: Modifier) {
+    TextButton(onClick = onStop, modifier = modifier.padding(8.dp)) {
+        Text(text = labelText(LabelKey.ACTION_CANCEL), color = Color.White)
     }
 }

@@ -23,6 +23,21 @@
     <!-- Shown on a channel whose current hour has no programming in music_videos.json. -->
     <string name="channel_off_air">Nothing scheduled this hour</string>
 
+    <!-- Shared shell labels (LabelKey). Without an entry here a key falls back to its English default. -->
+    <string name="action_cancel">Cancel</string>
+    <string name="action_retry">Retry</string>
+    <string name="channel_other">Other</string>
+    <string name="media_collapse">Collapse</string>
+    <string name="media_details">Details</string>
+    <string name="media_expand">Expand</string>
+    <!-- %s is the venue name, substituted by the shared code. -->
+    <string name="photo_logo" formatted="false">%s logo</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_play">Play</string>
+    <string name="player_unavailable">This video cannot be played.</string>
+    <string name="status_empty">Nothing here yet</string>
+    <string name="status_failed">Could not load. Check your connection and try again.</string>
+
     <string name="menu_audio" translatable="false">Audio</string>
     <string name="menu_video" translatable="false">Video</string>
 

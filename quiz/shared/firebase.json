@@ -51,11 +51,29 @@
         "headers": [
           { "key": "Cache-Control", "value": "public, max-age=86400" }
         ]
+      },
+      {
+        "source": "**/*.json",
+        "headers": [
+          { "key": "Cache-Control", "value": "public, max-age=3600, stale-while-revalidate=86400" }
+        ]
       }
     ],
     "rewrites": [
       {
+        "source": "/quiz",
+        "function": "renderQuiz"
+      },
+      {
         "source": "/quiz/**",
+        "function": "renderQuiz"
+      },
+      {
+        "source": "/fr/quiz",
+        "function": "renderQuiz"
+      },
+      {
+        "source": "/fr/quiz/**",
         "function": "renderQuiz"
       },
       {

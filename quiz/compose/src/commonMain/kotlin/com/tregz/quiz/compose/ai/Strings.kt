@@ -1,7 +1,9 @@
 package com.tregz.quiz.compose.ai
 
+import com.tregz.quiz.compose.di.console
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
 
@@ -69,6 +71,16 @@ class Strings(val version: Int = VERSION_INT) {
         // or issues during class loading in environments like Android Studio Preview.
         val instance by lazy { Strings() }
 
+        /** Drops blank values, so a partial or empty translation shows English for those keys. */
+        fun withDefaults(translated: Strings): Strings = try {
+            val element = json.encodeToJsonElement(serializer(), translated).jsonObject
+            val kept = element.filterValues { it.jsonPrimitive.content.isNotBlank() }
+            json.decodeFromJsonElement(serializer(), JsonObject(kept))
+        } catch (ex: Exception) {
+            console.log(file, "withDefaults", "Error: ${ex.message}")
+            instance
+        }
+
         val en: Map<String, String> by lazy {
             buildMap {
                 val descriptor = serializer().descriptor
@@ -81,7 +93,7 @@ class Strings(val version: Int = VERSION_INT) {
                         }
                     }
                 } catch (ex: Exception) {
-                    // TODO console.log(file, ::en.name, "Error: ${ex.message}")
+                    console.log(file, "en", "Error: ${ex.message}")
                 }
             }
         }
