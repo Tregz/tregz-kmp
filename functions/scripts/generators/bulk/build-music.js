@@ -2,7 +2,7 @@ const { slugify } = require('./topics.js');
 
 // 4. Music (100 topics)
 const MUSIC_TOPICS = [
-    ["The Beatles: Abbey Road to Cavern", "The Beatles : D'Abbey Road au Cavern Club", "the-beatles-abbey-road-to-cavern", ["beatles", "rock"]],
+    ["The Beatles", "The Beatles", "the-beatles", ["beatles", "rock", "classics"]],
     ["Classic Rock Anthems & Legends", "Hymnes et Légendes du Rock Classique", "classic-rock-anthems-and-legends", ["rock", "classics"]],
     ["Baroque Era Masters: Bach & Vivaldi", "Maîtres de l'Époque Baroque : Bach et Vivaldi", "baroque-era-masters-bach-and-vivaldi", ["baroque", "classical"]],
     ["Classical Era Giants: Mozart & Haydn", "Géants du Classicisme : Mozart et Haydn", "classical-era-giants-mozart-and-haydn", ["mozart", "classical"]],

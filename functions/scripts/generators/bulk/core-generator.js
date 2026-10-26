@@ -19,6 +19,17 @@ function createRng(seedStr) {
     };
 }
 
+function capitalizeOption(str) {
+    if (!str || typeof str !== 'string') return str;
+    const trimmed = str.trim();
+    if (!trimmed) return trimmed;
+    const match = trimmed.match(/^([^a-zA-ZÀ-ÿ]*)([a-zA-ZÀ-ÿ])(.*)$/);
+    if (match) {
+        return match[1] + match[2].toUpperCase() + match[3];
+    }
+    return trimmed;
+}
+
 /**
  * Given a list of fact items (each having en & fr questions and answers),
  * formats them into standard Tregz quiz question format.
@@ -31,24 +42,10 @@ function buildQuestions(items) {
     const questions = [];
     const stringsFr = [];
 
-    const seenEn = new Set();
-    const seenFr = new Set();
-
     for (let i = 0; i < items.length; i++) {
         const item = items[i];
-        let inquiryEn = item.inquiryEn.trim();
-        let inquiryFr = item.inquiryFr.trim();
-
-        // Guard against duplicate questions
-        if (seenEn.has(inquiryEn.toLowerCase())) {
-            inquiryEn += ` (#${i + 1})`;
-        }
-        seenEn.add(inquiryEn.toLowerCase());
-
-        if (seenFr.has(inquiryFr.toLowerCase())) {
-            inquiryFr += ` (n°${i + 1})`;
-        }
-        seenFr.add(inquiryFr.toLowerCase());
+        const inquiryEn = item.inquiryEn.trim();
+        const inquiryFr = item.inquiryFr.trim();
 
         // Validate 4 choices
         if (!item.optionsEn || item.optionsEn.length !== 4) {
@@ -58,9 +55,9 @@ function buildQuestions(items) {
             throw new Error(`Item ${i + 1} has ${item.optionsFr?.length} FR options, expected 4`);
         }
 
-        // Ensure distinct options within the question
-        const optionsEn = makeDistinctOptions(item.optionsEn);
-        const optionsFr = makeDistinctOptions(item.optionsFr);
+        // Ensure distinct options within the question, with capitalized initial characters
+        const optionsEn = makeDistinctOptions(item.optionsEn.map(capitalizeOption));
+        const optionsFr = makeDistinctOptions(item.optionsFr.map(capitalizeOption));
 
         questions.push({
             inquiry: inquiryEn,
@@ -98,5 +95,6 @@ function makeDistinctOptions(opts) {
 module.exports = {
     createRng,
     buildQuestions,
-    makeDistinctOptions
+    makeDistinctOptions,
+    capitalizeOption
 };

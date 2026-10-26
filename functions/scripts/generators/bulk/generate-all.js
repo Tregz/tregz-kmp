@@ -37,7 +37,7 @@ async function main() {
     const verifyOnly = args.includes('--verify');
 
     console.log('===============================================================');
-    console.log(' Tregz Quiz: Offline Bulk Generator & Validator (700 Quizzes)  ');
+    console.log(' Tregz Quiz: Offline Bulk Generator & Validator (1,400 Quizzes)');
     console.log('===============================================================\n');
     console.log(`Seeds directory: ${SEEDS_DIR}`);
     if (targetCategory) console.log(`Targeting category: ${targetCategory}`);

@@ -64,3 +64,10 @@ Implement high-capacity programmatic fact and question synthesis modules:
 ### Step 3.7: Gradle Verification & Build Sync
 - Run `./gradlew :quiz:compose:allTests`.
 - Run `./gradlew :quiz:shared:jsDevelopmentExecutableCompileSync`.
+
+### Step 3.8: Catalog Deduplication & SubjectCard Contrast Fix
+- Standardized core subjects (`The Beatles`, `The Simpsons`, `Game of Thrones`, `The Lord of the Rings`, `Marvel Cinematic Universe`, `James Bond 007`, `Friends`, `Seinfeld`, etc.) to clean generic titles across catalogs and generators.
+- Resolved 51 overlapping topics between Batch 1 and Batch 2 in `topics-batch2.js`, replacing them with distinct popular franchise topics (e.g., *The Office*, *The Witcher*, *Red Dead Redemption*, *Zelda: Breath of the Wild*, *BioShock*, *Studio Ghibli*, *Apollo 11*, *Neuroscience*).
+- Deleted redundant `The Beatles: Abbey Road to Cavern` quiz document in remote Firestore and patched `quizzes/_catalog` with the clean 1,400-topic map.
+- Fixed `SubjectCard` selection state in `Subject.kt` with solid gold background (`Color(0xFFCE9720)`) and crisp white text/icons (`Color.White`) for high-contrast accessibility.
+

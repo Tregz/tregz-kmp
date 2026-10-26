@@ -8,14 +8,24 @@ const { CINEMA_TOPICS } = require('./build-cinema.js');
 const { LITERATURE_TOPICS } = require('./build-literature.js');
 const { POP_CULTURE_TOPICS } = require('./build-pop-culture.js');
 
+const {
+    NEW_GEOGRAPHY_TOPICS,
+    NEW_SCIENCE_TOPICS,
+    NEW_HISTORY_TOPICS,
+    NEW_MUSIC_TOPICS,
+    NEW_CINEMA_TOPICS,
+    NEW_LITERATURE_TOPICS,
+    NEW_POP_CULTURE_TOPICS
+} = require('./topics-batch2.js');
+
 const ALL_TOPICS_BY_CATEGORY = {
-    [CATEGORIES.GEOGRAPHY]: GEOGRAPHY_TOPICS,
-    [CATEGORIES.SCIENCE]: SCIENCE_TOPICS,
-    [CATEGORIES.HISTORY]: HISTORY_TOPICS,
-    [CATEGORIES.MUSIC]: MUSIC_TOPICS,
-    [CATEGORIES.CINEMA]: CINEMA_TOPICS,
-    [CATEGORIES.LITERATURE]: LITERATURE_TOPICS,
-    [CATEGORIES.POP_CULTURE]: POP_CULTURE_TOPICS,
+    [CATEGORIES.GEOGRAPHY]: [...GEOGRAPHY_TOPICS, ...NEW_GEOGRAPHY_TOPICS],
+    [CATEGORIES.SCIENCE]: [...SCIENCE_TOPICS, ...NEW_SCIENCE_TOPICS],
+    [CATEGORIES.HISTORY]: [...HISTORY_TOPICS, ...NEW_HISTORY_TOPICS],
+    [CATEGORIES.MUSIC]: [...MUSIC_TOPICS, ...NEW_MUSIC_TOPICS],
+    [CATEGORIES.CINEMA]: [...CINEMA_TOPICS, ...NEW_CINEMA_TOPICS],
+    [CATEGORIES.LITERATURE]: [...LITERATURE_TOPICS, ...NEW_LITERATURE_TOPICS],
+    [CATEGORIES.POP_CULTURE]: [...POP_CULTURE_TOPICS, ...NEW_POP_CULTURE_TOPICS],
 };
 
 // Validate counts and uniqueness
@@ -24,8 +34,8 @@ const allNames = new Set();
 let totalCount = 0;
 
 for (const [cat, topics] of Object.entries(ALL_TOPICS_BY_CATEGORY)) {
-    if (topics.length !== 100) {
-        throw new Error(`Category ${cat} has ${topics.length} topics (expected 100)`);
+    if (topics.length !== 200) {
+        throw new Error(`Category ${cat} has ${topics.length} topics (expected 200)`);
     }
     const catSlugs = new Set();
     for (const t of topics) {
@@ -47,7 +57,7 @@ for (const [cat, topics] of Object.entries(ALL_TOPICS_BY_CATEGORY)) {
     }
 }
 
-console.log(`Successfully validated ${totalCount} topics across all 7 categories (100 each).`);
+console.log(`Successfully validated ${totalCount} topics across all 7 categories (200 each, 1,400 total).`);
 
 module.exports = {
     CATEGORIES,

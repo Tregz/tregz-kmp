@@ -298,13 +298,13 @@ ${jsonLd(breadcrumbSchema)}
 
 function main() {
     console.log('===============================================================');
-    console.log(' Pre-rendering 1,400+ Static HTML Pages for Tregz Quiz Ranking ');
+    console.log(' Pre-rendering 2,800+ Static HTML Pages for Tregz Quiz Ranking');
     console.log('===============================================================\n');
 
     const categories = ['geography', 'science', 'history', 'music', 'cinema', 'literature', 'pop-culture'];
     const allQuizzes = [];
 
-    // 1. Load all 700 seed quizzes
+    // 1. Load all 1,400 seed quizzes
     for (const cat of categories) {
         const catDir = path.join(SEEDS_DIR, cat);
         const files = fs.readdirSync(catDir).filter(f => f.endsWith('.json') && !f.startsWith('.'));
@@ -329,7 +329,7 @@ function main() {
     let renderedQuizzes = 0;
 
     // 2. Render individual quizzes (EN & FR)
-    console.log('Writing physical HTML pages for 700 quizzes (EN & FR)...');
+    console.log('Writing physical HTML pages for 1,400 quizzes (EN & FR)...');
     for (const quiz of allQuizzes) {
         const enHtml = renderQuizHtml(quiz, false);
         const frHtml = renderQuizHtml(quiz, true);
@@ -376,7 +376,7 @@ function main() {
     console.log(' Static Pre-Rendering Summary:');
     console.log(` - Quizzes rendered (EN & FR): ${renderedQuizzes} files`);
     console.log(` - Category Hubs rendered: 14 files`);
-    console.log(` - Physical XML Sitemap: 1 file (1,416 URLs)`);
+    console.log(` - Physical XML Sitemap: 1 file (${2 + CATEGORIES_CATALOG.length * 2 + allQuizzes.length * 2} URLs)`);
     console.log(` - Output location: ${TARGET_WEB_DIR}`);
     console.log('===============================================================\n');
 }

@@ -117,9 +117,38 @@ async function fetchExistingQuizzes(token) {
     return existing;
 }
 
-async function uploadSingleQuiz(token, quiz, existingMap, manifest, dryRun) {
+async function uploadSingleQuiz(token, quiz, existingMap, manifest, dryRun, updateMode) {
     const key = quiz.slug;
-    const existingDocId = existingMap.get(quiz.slug.toLowerCase()) || existingMap.get(quiz.name.toLowerCase());
+    const existingDocId = manifest[key]?.docId || existingMap.get(quiz.slug.toLowerCase()) || existingMap.get(quiz.name.toLowerCase());
+
+    if (existingDocId && updateMode) {
+        if (dryRun) {
+            return { status: 'dry-run-update', docId: existingDocId };
+        }
+
+        const fields = {};
+        for (const [k, v] of Object.entries(quiz)) {
+            fields[k] = toFirestoreValue(v);
+        }
+
+        const patchUrl = `${FIRESTORE_BASE}/${existingDocId}`;
+        const patchRes = await requestWithBackoff(patchUrl, {
+            method: 'PATCH',
+            headers: {
+                'Authorization': `Bearer ${token}`,
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({ fields })
+        });
+
+        if (!patchRes.ok) {
+            const errorText = await patchRes.text();
+            throw new Error(`Failed to update ${quiz.name}: ${patchRes.status} ${errorText}`);
+        }
+
+        manifest[key] = { uploadedAt: new Date().toISOString(), docId: existingDocId, status: 'updated' };
+        return { status: 'updated', docId: existingDocId };
+    }
 
     if (existingDocId) {
         manifest[key] = { uploadedAt: new Date().toISOString(), docId: existingDocId, status: 'existing' };
@@ -166,6 +195,7 @@ async function uploadSingleQuiz(token, quiz, existingMap, manifest, dryRun) {
 async function main() {
     const args = process.argv.slice(2);
     const dryRun = args.includes('--dry-run');
+    const updateMode = args.includes('--update');
     const targetCategory = args.find(a => a.startsWith('--category='))?.split('=')[1];
     const limitArg = args.find(a => a.startsWith('--limit='))?.split('=')[1];
     const limit = limitArg ? parseInt(limitArg, 10) : Infinity;
@@ -174,6 +204,7 @@ async function main() {
     console.log(` Tregz Quiz: Bulk Firestore Uploader (${PROJECT_ID})           `);
     console.log('===============================================================\n');
     if (dryRun) console.log('Mode: --dry-run (no remote writes)');
+    if (updateMode) console.log('Mode: --update (patching existing documents with updated seeds)');
     if (targetCategory) console.log(`Filter Category: ${targetCategory}`);
     if (limitArg) console.log(`Upload Limit: ${limit}`);
 
@@ -183,7 +214,7 @@ async function main() {
     }
 
     const manifest = loadManifest();
-    const existingMap = dryRun ? new Map() : await fetchExistingQuizzes(token);
+    const existingMap = (dryRun && !updateMode) ? new Map() : await fetchExistingQuizzes(token);
 
     // Collect all seed files
     const categories = targetCategory 
@@ -203,21 +234,29 @@ async function main() {
     console.log(`Found ${queue.length} seed quiz files to review.`);
 
     let uploadedCount = 0;
+    let updatedCount = 0;
     let skippedCount = 0;
     let errorCount = 0;
 
-    for (let i = 0; i < queue.length && uploadedCount < limit; i++) {
+    for (let i = 0; i < queue.length && (uploadedCount + updatedCount) < limit; i++) {
         const item = queue[i];
         const quiz = JSON.parse(fs.readFileSync(item.filePath, 'utf8'));
 
         try {
-            const res = await uploadSingleQuiz(token, quiz, existingMap, manifest, dryRun);
+            const res = await uploadSingleQuiz(token, quiz, existingMap, manifest, dryRun, updateMode);
             if (res.status === 'uploaded') {
                 console.log(`[UPLOADED] (${i + 1}/${queue.length}) "${quiz.name}" [${quiz.category}] -> docId: ${res.docId}`);
                 uploadedCount++;
                 saveManifest(manifest);
-                // Mild rate limiting delay between consecutive writes
                 await sleep(150);
+            } else if (res.status === 'updated') {
+                console.log(`[UPDATED] (${i + 1}/${queue.length}) "${quiz.name}" [${quiz.category}] -> docId: ${res.docId}`);
+                updatedCount++;
+                saveManifest(manifest);
+                await sleep(150);
+            } else if (res.status === 'dry-run-update') {
+                console.log(`[DRY-RUN-UPDATE] (${i + 1}/${queue.length}) "${quiz.name}" [${quiz.category}] would patch ${res.docId}`);
+                updatedCount++;
             } else if (res.status === 'dry-run') {
                 console.log(`[DRY-RUN] (${i + 1}/${queue.length}) "${quiz.name}" [${quiz.category}] would upload`);
                 uploadedCount++;
@@ -236,6 +275,7 @@ async function main() {
     console.log(' Upload Summary:');
     console.log(` - Total reviewed: ${queue.length}`);
     console.log(` - Newly Uploaded: ${uploadedCount}`);
+    console.log(` - Updated (Patched): ${updatedCount}`);
     console.log(` - Skipped / Existing: ${skippedCount}`);
     console.log(` - Errors: ${errorCount}`);
     console.log('===============================================================\n');

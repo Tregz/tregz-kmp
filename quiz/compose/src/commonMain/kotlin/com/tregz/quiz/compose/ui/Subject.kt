@@ -75,8 +75,13 @@ fun Subject(
     LaunchedEffect(Unit) {
         isLoading = true
         try {
-            subjectList = subjects()
-            catalog?.let { catalogMap = it() }
+            if (catalog != null) {
+                val loaded = catalog()
+                catalogMap = loaded
+                subjectList = loaded.values.flatten().distinct().ifEmpty { listOf(Initializer.DEFAULT) }
+            } else {
+                subjectList = subjects()
+            }
         } catch (ex: CancellationException) {
             throw ex
         } catch (ex: Throwable) {
@@ -346,7 +351,7 @@ private fun SubjectCard(
     isCurrent: Boolean,
     onClick: () -> Unit
 ) {
-    val bgColor = if (isCurrent) Color(0xFFCE9720).copy(alpha = 0.22f) else Color(0xFF1E222D)
+    val bgColor = if (isCurrent) Color(0xFFCE9720) else Color(0xFF1E222D)
     val borderColor = if (isCurrent) Color(0xFFCE9720) else Color(0xFF333846)
 
     Row(
@@ -367,7 +372,7 @@ private fun SubjectCard(
             MaterialIcon(
                 painter = painterResource(Res.drawable.ic_quiz),
                 contentDescription = title,
-                tint = if (isCurrent) Color(0xFFFFD54F) else MaterialTheme.colorScheme.primary,
+                tint = if (isCurrent) Color.White else MaterialTheme.colorScheme.primary,
                 modifier = Modifier.size(18.dp)
             )
             Spacer(modifier = Modifier.width(8.dp))
@@ -377,13 +382,13 @@ private fun SubjectCard(
                 fontWeight = if (isCurrent) FontWeight.Bold else FontWeight.Normal,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
-                color = if (isCurrent) Color(0xFFFFD54F) else Color.White
+                color = Color.White
             )
         }
         if (isCurrent) {
             Text(
                 text = "✓",
-                color = Color(0xFFFFD54F),
+                color = Color.White,
                 fontWeight = FontWeight.Bold,
                 fontSize = 13.sp
             )

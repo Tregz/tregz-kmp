@@ -5,6 +5,7 @@ import com.tregz.quiz.compose.io.cloud.CloudBackend
 import com.tregz.quiz.compose.di.console
 import com.tregz.quiz.compose.di.language
 import com.tregz.quiz.compose.io.model.Ask
+import com.tregz.quiz.compose.io.model.Category
 import com.tregz.quiz.compose.ai.Strings
 import com.tregz.quiz.compose.io.model.Status
 import com.tregz.quiz.compose.io.model.Trivia
@@ -90,6 +91,11 @@ class Presenter(
     private var updateMark: TimeMark? = null
 
     init {
+        scope.launch {
+            if (catalogMap.isEmpty()) {
+                catalog()
+            }
+        }
         quizJob = scope.launch {
             try {
                 console.log(file, "launch", "Should get cloud quiz")
@@ -121,20 +127,20 @@ class Presenter(
     private var catalogMap: Map<String, List<String>> = emptyMap()
 
     suspend fun all(): List<String> {
-        console.log(file, ::all.name, "subjects: ${subjects.size}")
-        val isFresh = subjectsMark?.let { it.elapsedNow() < SUBJECTS_TTL } == true
-        if (!isFresh) {
-            backend.exam?.all()?.let {
-                subjects = it
-                subjectsMark = TimeSource.Monotonic.markNow()
-            }
+        return if (catalogMap.isNotEmpty()) {
+            catalogMap.values.flatten().distinct()
+        } else {
+            catalog().values.flatten().distinct()
         }
-        return subjects
     }
 
     suspend fun catalog(): Map<String, List<String>> {
-        if (catalogMap.isEmpty()) {
-            catalogMap = backend.exam?.catalog() ?: emptyMap()
+        val isFresh = subjectsMark?.let { it.elapsedNow() < SUBJECTS_TTL } == true
+        if (catalogMap.isEmpty() || !isFresh) {
+            val fetched = backend.exam?.catalog().orEmpty()
+            catalogMap = if (fetched.isNotEmpty()) fetched else Category.seeds()
+            subjects = catalogMap.values.flatten().distinct()
+            subjectsMark = TimeSource.Monotonic.markNow()
         }
         return catalogMap
     }

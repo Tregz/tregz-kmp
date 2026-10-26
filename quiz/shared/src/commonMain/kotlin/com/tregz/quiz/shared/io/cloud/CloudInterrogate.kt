@@ -7,6 +7,7 @@ import com.tregz.quiz.shared.io.model.withTranslations
 import com.tregz.quiz.compose.io.cloud.CloudExam
 import com.tregz.quiz.compose.di.language
 import com.tregz.quiz.compose.io.model.Ask
+import com.tregz.quiz.compose.io.model.Category
 import com.tregz.quiz.compose.ai.Localized
 import com.tregz.quiz.compose.io.model.Trivia
 import dev.gitlive.firebase.Firebase
@@ -45,34 +46,28 @@ class CloudInterrogate : CloudExam {
         }
     }
 
-    override suspend fun all() : List<String> {
-        return try {
-            collection.first().get().documents.mapNotNull { document ->
-                runCatching { document.get<String>(Trivia.NAME) }.getOrNull()
-            }
-        } catch (ex: CancellationException) {
-            throw ex
-        } catch (ex: Exception) {
-            logging.debug(file, ::all.name, ex.message)
-            emptyList()
-        }
-    }
+    override suspend fun all(): List<String> =
+        catalog().values.flatten().distinct()
 
     override suspend fun catalog(): Map<String, List<String>> {
         val result = mutableMapOf<String, MutableList<String>>()
         try {
-            collection.first().get().documents.forEach { doc ->
-                val name = runCatching { doc.get<String>(Trivia.NAME) }.getOrNull()
-                    ?: return@forEach
-                val cat = runCatching { doc.get<String?>("category") }.getOrNull() ?: "other"
-                result.getOrPut(cat) { mutableListOf() }.add(name)
+            val doc = collection.first().document(CATALOG_DOC).get()
+            if (doc.exists) {
+                Category.all.forEach { cat ->
+                    val list = runCatching { doc.get<List<String>>(cat.id) }.getOrNull()
+                    if (!list.isNullOrEmpty()) {
+                        result[cat.id] = list.toMutableList()
+                    }
+                }
+                if (result.isNotEmpty()) return result
             }
         } catch (ex: CancellationException) {
             throw ex
         } catch (ex: Exception) {
             logging.debug(file, ::catalog.name, ex.message)
         }
-        return result
+        return Category.seeds()
     }
 
     override suspend fun exists(subject: String) : Boolean {
@@ -89,7 +84,26 @@ class CloudInterrogate : CloudExam {
     }
 
     override suspend fun insert(data: Trivia): String {
-        return collection.first().add(data).id
+        val id = collection.first().add(data).id
+        try {
+            val doc = collection.first().document(CATALOG_DOC)
+            val snap = doc.get()
+            if (snap.exists) {
+                val list = runCatching { snap.get<List<String>>("other") }.getOrNull() ?: emptyList()
+                if (!list.contains(data.name)) {
+                    doc.update("other" to (list + data.name))
+                }
+            }
+        } catch (ex: CancellationException) {
+            throw ex
+        } catch (ex: Exception) {
+            logging.debug(file, "insert", ex.message)
+        }
+        return id
+    }
+
+    private companion object {
+        const val CATALOG_DOC = "_catalog"
     }
 
     override suspend fun insert(id: String, data: Ask) {

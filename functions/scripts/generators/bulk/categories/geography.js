@@ -93,8 +93,8 @@ function generateGeographyQuiz(topic) {
         }
 
         items.push({
-            inquiryEn: `[${topic.name} Q${i + 1}] ${inquiryEn}`,
-            inquiryFr: `[${topic.nameFr} Q${i + 1}] ${inquiryFr}`,
+            inquiryEn,
+            inquiryFr,
             optionsEn,
             optionsFr
         });

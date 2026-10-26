@@ -14,8 +14,10 @@ const path = require('path');
 const { ALL_TOPICS_BY_CATEGORY, CATEGORIES } = require('./generators/bulk/catalog');
 
 const WEB_RESOURCES_DIR = path.resolve(__dirname, '../../quiz/shared/src/jsMain/resources');
+const COMPOSE_RESOURCES_DIR = path.resolve(__dirname, '../../quiz/compose/src/commonMain/composeResources/files');
 const CATALOG_SIMPLE_PATH = path.join(WEB_RESOURCES_DIR, 'catalog.json');
 const CATALOG_DETAILED_PATH = path.join(WEB_RESOURCES_DIR, 'catalog-detailed.json');
+const CATALOG_COMPOSE_PATH = path.join(COMPOSE_RESOURCES_DIR, 'catalog.json');
 
 function main() {
     console.log('=== Building Static CDN Assets for Tregz Quiz ===\n');
@@ -44,6 +46,9 @@ function main() {
 
     fs.writeFileSync(CATALOG_SIMPLE_PATH, JSON.stringify(simpleCatalog, null, 2), 'utf8');
     fs.writeFileSync(CATALOG_DETAILED_PATH, JSON.stringify(detailedCatalog, null, 2), 'utf8');
+    if (fs.existsSync(COMPOSE_RESOURCES_DIR)) {
+        fs.writeFileSync(CATALOG_COMPOSE_PATH, JSON.stringify(simpleCatalog, null, 2), 'utf8');
+    }
 
     // Also write to functions/scripts/ for easy node consumption
     fs.writeFileSync(path.join(__dirname, 'catalog.json'), JSON.stringify(simpleCatalog, null, 2), 'utf8');

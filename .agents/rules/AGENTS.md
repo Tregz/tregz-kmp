@@ -126,5 +126,6 @@ xcodebuild -project ios/Tregz.xcodeproj -target App -configuration Debug -showBu
 ## 4. Discovered Skills in `intelligence/Global/.agents/skills/`
 
 - **[`project-structure`](intelligence/Global/.agents/rules/project-structure.md)**: Enforces feature-based grouping, folder sizing, unique initial characters, and class naming conventions.
+- **[`quiz-generator`](.agents/skills/quiz-generator/SKILL.md)**: Generates, formats, validates, and pre-renders 100-question bilingual (EN & FR) popular quizzes without bracket prefixes and with capitalized answer options.
 - **[`repo-maintainer`](.agents/skills/repo-maintainer/SKILL.md)**: Hygiene audits, git status invariants, build/test verification, and dependency management.
 - **[`secrets-audit`](.agents/skills/secrets-audit/SKILL.md)**: Auditing gitignored keys, ensuring zero secret leakage, and validating `tregz-secrets.zip` workflows.

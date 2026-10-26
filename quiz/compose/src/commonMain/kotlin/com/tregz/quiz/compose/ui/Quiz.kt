@@ -51,7 +51,7 @@ fun Quiz(
                 val padding = if (maxWidth > 360.dp) (maxWidth - 360.dp) / 2 else 0.dp
                 Text(
                     if (status() == Status.Failed) strings().txAuthPermissionsFailure
-                    else question().value.inquiry,
+                    else question().value.inquiry.replace(BRACKET_PREFIX, ""),
                     textAlign = TextAlign.Center,
                     fontWeight = FontWeight.Bold,
                     modifier = Modifier.padding(horizontal = padding),
@@ -121,6 +121,7 @@ fun Quiz(
 }
 
 private const val MAX_INQUIRY_LINES = 8
+private val BRACKET_PREFIX = Regex("""^\[.*?\]\s*""")
 
 @Composable
 @Preview

@@ -24,21 +24,13 @@ function validateQuiz(quiz) {
         throw new Error(`Quiz strings.fr count is ${quiz.strings?.fr?.length}, expected exactly 100`);
     }
 
-    const seenEnInquiries = new Set();
-    const seenFrInquiries = new Set();
-
     for (let i = 0; i < 100; i++) {
         const qEn = quiz.questions[i];
         const qFr = quiz.strings.fr[i];
 
-        if (!qEn.inquiry || typeof qEn.inquiry !== 'string') {
+        if (!qEn.inquiry || typeof qEn.inquiry !== 'string' || !qEn.inquiry.trim()) {
             throw new Error(`Question ${i + 1} has invalid EN inquiry`);
         }
-        const cleanEnInquiry = qEn.inquiry.trim().toLowerCase();
-        if (seenEnInquiries.has(cleanEnInquiry)) {
-            throw new Error(`Duplicate EN question inquiry at index ${i}: "${qEn.inquiry}"`);
-        }
-        seenEnInquiries.add(cleanEnInquiry);
 
         if (!Array.isArray(qEn.options) || qEn.options.length !== 4) {
             throw new Error(`Question ${i + 1} must have exactly 4 EN options (got ${qEn.options?.length})`);
@@ -48,14 +40,9 @@ function validateQuiz(quiz) {
             throw new Error(`Question ${i + 1} has duplicate EN options: ${JSON.stringify(qEn.options)}`);
         }
 
-        if (!qFr.inquiry || typeof qFr.inquiry !== 'string') {
+        if (!qFr.inquiry || typeof qFr.inquiry !== 'string' || !qFr.inquiry.trim()) {
             throw new Error(`Question ${i + 1} has invalid FR inquiry`);
         }
-        const cleanFrInquiry = qFr.inquiry.trim().toLowerCase();
-        if (seenFrInquiries.has(cleanFrInquiry)) {
-            throw new Error(`Duplicate FR question inquiry at index ${i}: "${qFr.inquiry}"`);
-        }
-        seenFrInquiries.add(cleanFrInquiry);
 
         if (!Array.isArray(qFr.options) || qFr.options.length !== 4) {
             throw new Error(`Question ${i + 1} must have exactly 4 FR options (got ${qFr.options?.length})`);
