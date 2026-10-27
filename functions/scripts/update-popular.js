@@ -8,7 +8,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { toFirestoreValue } = require('./convert-to-firestore');
+const { toFirestoreValue, toQuizFields } = require('./convert-to-firestore');
 
 const CONFIG_PATH = path.join(process.env.HOME || '', '.config/configstore/firebase-tools.json');
 const PROJECT_ID = 'tregz-web';
@@ -56,10 +56,7 @@ async function run() {
 
         if (!existing) {
             console.log(`[CREATE] "${quiz.name}" not found, creating new...`);
-            const fields = {};
-            for (const [k, v] of Object.entries(quiz)) {
-                fields[k] = toFirestoreValue(v);
-            }
+            const fields = toQuizFields(quiz);
             const postRes = await fetch(FIRESTORE_BASE, {
                 method: 'POST',
                 headers: {
@@ -74,9 +71,10 @@ async function run() {
             const docId = existing.docId;
             console.log(`[UPDATE] Updating "${quiz.name}" (${docId}) with ${quiz.questions.length} questions...`);
 
-            const patchUrl = `${FIRESTORE_BASE}/${docId}?updateMask.fieldPaths=questions&updateMask.fieldPaths=strings&updateMask.fieldPaths=popular&updateMask.fieldPaths=category`;
+            const patchUrl = `${FIRESTORE_BASE}/${docId}?updateMask.fieldPaths=questions&updateMask.fieldPaths=questionCount&updateMask.fieldPaths=strings&updateMask.fieldPaths=popular&updateMask.fieldPaths=category`;
             const fields = {
                 questions: toFirestoreValue(quiz.questions),
+                questionCount: toFirestoreValue(quiz.questions.length),
                 strings: toFirestoreValue(quiz.strings),
                 popular: toFirestoreValue(quiz.popular),
                 category: toFirestoreValue(quiz.category)

@@ -3,6 +3,8 @@ This is a Kotlin Multiplatform project targeting Android, iOS, and Web.
 ## Architecture & Modules
 
 ### Quiz Architecture (`quiz/compose` vs. `quiz/shared`)
+See [:quiz README](./quiz/README.md) for detailed architecture, offline catalog generation, cloud group scoreboards, and multiplatform testing documentation.
+
 The Quiz project separates pure UI presentation from backend infrastructure and platform integration via dependency inversion:
 
 * [/quiz/compose](./quiz/compose/src) (**`QuizComposeKit` — Presentation Layer**):

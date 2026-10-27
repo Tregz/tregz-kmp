@@ -60,6 +60,10 @@ class CloudInterrogate : CloudExam {
                         result[cat.id] = list.toMutableList()
                     }
                 }
+                val other = runCatching { doc.get<List<String>>("other") }.getOrNull()
+                if (!other.isNullOrEmpty()) {
+                    result["other"] = other.toMutableList()
+                }
                 if (result.isNotEmpty()) return result
             }
         } catch (ex: CancellationException) {
@@ -67,7 +71,7 @@ class CloudInterrogate : CloudExam {
         } catch (ex: Exception) {
             logging.debug(file, ::catalog.name, ex.message)
         }
-        return Category.seeds()
+        return emptyMap()
     }
 
     override suspend fun exists(subject: String) : Boolean {
@@ -117,7 +121,10 @@ class CloudInterrogate : CloudExam {
                 false
             } else {
                 val updated = questions + data
-                updateFields(document) { Trivia.QUESTIONS to updated }
+                updateFields(document) {
+                    Trivia.QUESTIONS to updated
+                    Trivia.QUESTION_COUNT to updated.size
+                }
                 true
             }
         }

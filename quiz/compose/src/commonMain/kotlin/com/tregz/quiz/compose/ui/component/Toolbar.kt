@@ -39,8 +39,7 @@ fun Toolbar(
     strings: () -> Strings,
     toLogin: suspend () -> Unit,
     toQuiz: suspend () -> Unit,
-    toSettings: suspend () -> Unit,
-    toSubject: (suspend () -> Unit)? = null,
+    toSubject: suspend () -> Unit,
     isLoading: () -> Boolean = { false }
 ) {
     Box(
@@ -55,14 +54,14 @@ fun Toolbar(
         )
         Row(modifier = Modifier.fillMaxWidth()) {
             Icon(Res.drawable.ic_question_mark,
-                strings().btSettingText,
-                { scope.launch { toSettings() } })
+                strings().tfSubjectLabel,
+                onClick = { scope.launch { toSubject() } })
             Spacer(modifier = Modifier.weight(1f))
             Icon(if (!user().username.isNullOrEmpty())
                     Res.drawable.ic_account_on
                 else Res.drawable.ic_account_off,
                 strings().btLoginText,
-                { scope.launch { toLogin() } })
+                onClick = { scope.launch { toLogin() } })
         }
 
         BlueLogo(
@@ -85,7 +84,7 @@ fun Toolbar(
                     modifier = Modifier
                         .width(120.dp)
                         .minimumInteractiveComponentSize()
-                        .clickable(interactionSource = null, indication = null) { scope.launch { toSettings() } }
+                        .clickable(interactionSource = null, indication = null) { scope.launch { toSubject() } }
                 )
                 Spacer(modifier = Modifier.width(40.dp))
                 Text(
@@ -111,7 +110,7 @@ fun Toolbar(
                         .width(120.dp)
                         .minimumInteractiveComponentSize()
                         .clickable(interactionSource = null, indication = null) {
-                            scope.launch { (toSubject ?: toSettings).invoke() }
+                            scope.launch { toSubject() }
                         }
                 )
                 Spacer(modifier = Modifier.width(40.dp))

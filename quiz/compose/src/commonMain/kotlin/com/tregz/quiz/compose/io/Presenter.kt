@@ -7,6 +7,7 @@ import com.tregz.quiz.compose.di.language
 import com.tregz.quiz.compose.io.model.Ask
 import com.tregz.quiz.compose.io.model.Category
 import com.tregz.quiz.compose.ai.Strings
+import com.tregz.quiz.compose.ai.SubjectAssessment
 import com.tregz.quiz.compose.io.model.Status
 import com.tregz.quiz.compose.io.model.Trivia
 import com.tregz.quiz.compose.io.model.User
@@ -47,11 +48,18 @@ class Presenter(
     private val _players = MutableStateFlow(listOf<User>())
     val players: StateFlow<List<User>> = _players.asStateFlow()
 
+    /** Code of the group scoreboard shown instead of all scores; null shows all scores. */
+    private val _groupCode = MutableStateFlow<String?>(null)
+    val groupCode: StateFlow<String?> = _groupCode.asStateFlow()
+
     private val _question = MutableStateFlow(IndexedValue(0, default))
     val question: StateFlow<IndexedValue<Ask>> = _question.asStateFlow()
 
     private var _subject = MutableStateFlow(initializer.subject)
     var subject: StateFlow<String> = _subject.asStateFlow()
+
+    private val _catalog = MutableStateFlow<Map<String, List<String>>>(emptyMap())
+    val catalog: StateFlow<Map<String, List<String>>> = _catalog.asStateFlow()
 
     private var subjects = listOf(Initializer.DEFAULT)
     private var subjectsMark: TimeMark? = null
@@ -92,8 +100,25 @@ class Presenter(
 
     init {
         scope.launch {
-            if (catalogMap.isEmpty()) {
-                catalog()
+            val seeds = Category.seeds()
+            if (_catalog.value.isEmpty()) {
+                _catalog.value = seeds
+                subjects = seeds.values.flatten().distinct()
+            }
+            try {
+                val remote = backend.exam?.catalog().orEmpty()
+                if (remote.isNotEmpty()) {
+                    val merged = (seeds.keys + remote.keys).associateWith { cat ->
+                        ((seeds[cat] ?: emptyList()) + (remote[cat] ?: emptyList())).distinct()
+                    }
+                    _catalog.value = merged
+                    subjects = merged.values.flatten().distinct()
+                    subjectsMark = TimeSource.Monotonic.markNow()
+                }
+            } catch (ex: CancellationException) {
+                throw ex
+            } catch (ex: Throwable) {
+                console.log(file, "catalog", ex.message)
             }
         }
         quizJob = scope.launch {
@@ -124,34 +149,68 @@ class Presenter(
         }
     }
 
-    private var catalogMap: Map<String, List<String>> = emptyMap()
-
     suspend fun all(): List<String> {
-        return if (catalogMap.isNotEmpty()) {
-            catalogMap.values.flatten().distinct()
-        } else {
-            catalog().values.flatten().distinct()
-        }
+        val current = _catalog.value
+        if (current.isNotEmpty()) return current.values.flatten().distinct()
+        return catalog().values.flatten().distinct()
     }
 
     suspend fun catalog(): Map<String, List<String>> {
-        val isFresh = subjectsMark?.let { it.elapsedNow() < SUBJECTS_TTL } == true
-        if (catalogMap.isEmpty() || !isFresh) {
-            val fetched = backend.exam?.catalog().orEmpty()
-            catalogMap = if (fetched.isNotEmpty()) fetched else Category.seeds()
-            subjects = catalogMap.values.flatten().distinct()
-            subjectsMark = TimeSource.Monotonic.markNow()
+        val current = _catalog.value
+        if (current.isNotEmpty()) return current
+        val seeds = Category.seeds()
+        if (seeds.isNotEmpty()) {
+            _catalog.value = seeds
+            subjects = seeds.values.flatten().distinct()
+            return seeds
         }
-        return catalogMap
+        return emptyMap()
     }
 
     private suspend fun board() {
         _trivia.value.id?.let { id ->
-            backend.account?.players(id)?.let {
-                _players.value = it
-            }
+            val account = backend.account ?: return
+            val code = _groupCode.value
+            val ranked = if (code != null) account.group(code, id) else account.players(id)
+            // A group switch during the request makes this list stale.
+            if (code == _groupCode.value) _players.value = ranked
         }
     }
+
+    /** A free group code to offer when the player starts editing the scoreboard group. */
+    suspend fun suggest(): String = scope.async {
+        backend.account?.suggestGroupCode() ?: (100..999).random().toString()
+    }.await()
+
+    /**
+     * Joins group [code] with the current score, or returns to all scores when null. Runs on the
+     * presenter scope, so leaving the scoreboard page cannot cancel it half-way.
+     */
+    suspend fun join(code: String?): Boolean = scope.async {
+        val id = _trivia.value.id
+        val account = backend.account
+        when {
+            code == null -> {
+                _groupCode.value = null
+                if (id != null && account != null) _players.value = account.players(id)
+                true
+            }
+            id == null || account == null -> false
+            else -> {
+                _groupCode.value = code
+                _players.value = account.joinGroup(code, _user.value, id)
+                true
+            }
+        }
+    }.await()
+
+    /** Judges a subject typed in the picker against the catalog; offline, any wordy subject passes. */
+    suspend fun evaluate(subject: String): SubjectAssessment = scope.async {
+        val candidate = subject.trim()
+        intelligence.creator?.evaluate(candidate, catalog())
+            ?: if (candidate.count { it.isLetter() } >= MIN_SUBJECT_LETTERS) SubjectAssessment.Valid(candidate)
+            else SubjectAssessment.Unqualified("")
+    }.await()
 
     private fun refreshScore() {
         val board = _user.value.board(_trivia.value.id)
@@ -301,7 +360,7 @@ class Presenter(
             console.log(file, ::quiz.name, "Should append new data")
             creator?.append(data)?.let { ask ->
                 data.questions = data.questions + ask
-                data.id?.let { exam?.insert(it, ask) }
+                data.id?.let { exam.insert(it, ask) }
                 console.log(file, ::quiz.name, "New answer generated")
             }
         }) { data ->
@@ -360,6 +419,14 @@ class Presenter(
             } catch (ex: Throwable) {
                 console.log(file, ::record.name, ex.message)
             }
+            try {
+                // Keeps the joined group's scoreboard in step with the player's new total.
+                _groupCode.value?.let { backend.account?.joinGroup(it, user, id) }
+            } catch (ex: CancellationException) {
+                throw ex
+            } catch (ex: Throwable) {
+                console.log(file, ::record.name, ex.message)
+            }
         }
     }
 
@@ -385,6 +452,14 @@ class Presenter(
             if (!quiz()) {
                 _subject.value = previous
                 return Response(exception = IllegalStateException(strings().txAuthPermissionsFailure))
+            } else {
+                val cat = "other"
+                val curr = _catalog.value
+                val list = curr[cat] ?: emptyList()
+                if (!list.contains(target)) {
+                    _catalog.value = curr + (cat to (list + target))
+                    subjects = _catalog.value.values.flatten().distinct()
+                }
             }
         }
         return Response(target)
@@ -438,5 +513,6 @@ class Presenter(
         val TIMEOUT = 60.seconds
         val SUBJECTS_TTL = 5.minutes
         val UPDATE_INTERVAL = 3.seconds
+        const val MIN_SUBJECT_LETTERS = 3
     }
 }

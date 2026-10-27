@@ -15,8 +15,8 @@ function extractEntityKey(name) {
     if (!name || typeof name !== 'string') return '';
     let key = name.trim().toLowerCase();
 
-    // Strip common subtitles after colon, dash, slash, or parentheses
-    key = key.split(/[:\-\—\(\/]/)[0].trim();
+    // Strip common subtitles after colon, spaced dash, em-dash, slash, or parentheses
+    key = key.split(/[:\—\(\/]|(\s+-\s+)/)[0].trim();
 
     // Strip leading articles
     key = key.replace(/^(the|a|an|le|la|les|l'|un|une)\s+/i, '');

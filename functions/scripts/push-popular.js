@@ -9,7 +9,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { toFirestoreValue } = require('./convert-to-firestore');
+const { toQuizFields } = require('./convert-to-firestore');
 
 const CONFIG_PATH = path.join(process.env.HOME || '', '.config/configstore/firebase-tools.json');
 const PROJECT_ID = 'tregz-web';
@@ -60,10 +60,7 @@ async function run() {
         console.log(`[PUSH] Adding "${quiz.name}" (${quiz.category}, ${quiz.questions.length} questions)...`);
         
         // Convert plain JSON to Firestore Value map
-        const fields = {};
-        for (const [k, v] of Object.entries(quiz)) {
-            fields[k] = toFirestoreValue(v);
-        }
+        const fields = toQuizFields(quiz);
 
         const postRes = await fetch(FIRESTORE_BASE, {
             method: 'POST',

@@ -2,6 +2,7 @@ package com.tregz.quiz.compose.io.model
 
 import com.tregz.quiz.compose.ai.Strings
 import com.tregz.quiz.compose.io.Response
+import kotlinx.serialization.decodeFromString
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonObject
@@ -40,10 +41,10 @@ class ModelWireTest {
     }
 
     @Test
-    fun triviaStoresNameAndQuestionsOnly() {
+    fun triviaStoresNameQuestionsAndCount() {
         val trivia = Trivia("T", listOf(Ask("Q?", listOf("a"))))
         assertEquals(
-            """{"name":"T","questions":[{"inquiry":"Q?","options":["a"],"score":0,"total":0}]}""",
+            """{"name":"T","questions":[{"inquiry":"Q?","options":["a"],"score":0,"total":0}],"questionCount":1}""",
             json.encodeToString(trivia)
         )
     }
@@ -55,6 +56,12 @@ class ModelWireTest {
         val copy = trivia.copy(translated = true)
         assertEquals("doc1", copy.id)
         assertEquals(trivia.indexed, copy.indexed)
+    }
+
+    @Test
+    fun triviaWithoutStoredCountCountsItsQuestions() {
+        val decoded = json.decodeFromString<Trivia>("""{"name":"T","questions":[{"inquiry":"Q?","options":["a"]}]}""")
+        assertEquals(1, decoded.questionCount)
     }
 
     @Test
@@ -74,7 +81,10 @@ class ModelWireTest {
     @Test
     fun fieldNameConstantsMatchTheSerializedKeys() {
         val trivia = Trivia.serializer().descriptor
-        assertEquals(listOf(Trivia.NAME, Trivia.QUESTIONS), List(trivia.elementsCount) { trivia.getElementName(it) })
+        assertEquals(
+            listOf(Trivia.NAME, Trivia.QUESTIONS, Trivia.QUESTION_COUNT),
+            List(trivia.elementsCount) { trivia.getElementName(it) }
+        )
         val user = User.serializer().descriptor.let { d -> List(d.elementsCount) { d.getElementName(it) } }
         assertEquals(true, User.NAME in user && User.UID in user)
     }
@@ -108,7 +118,7 @@ class ModelWireTest {
     }
 
     private companion object {
-        const val PINNED_VERSION = 11
-        const val PINNED_KEYS = 298105472
+        const val PINNED_VERSION = 12
+        const val PINNED_KEYS = -1512872103
     }
 }

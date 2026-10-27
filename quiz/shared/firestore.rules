@@ -7,9 +7,11 @@ rules_version = '2';
 // auth costs nothing and closes the door on unauthenticated traffic.
 //
 // Known limits, deliberate rather than overlooked:
-//  - `quizzes` and `strings` are crowd-sourced: any signed-in client may append to
-//    them, and anonymous sign-in is open to anyone. That is inherent to the current
-//    design. Locking it down means moving writes behind a Cloud Function.
+//  - `quizzes`, `groups` and `strings` are crowd-sourced and anonymous sign-in is open
+//    to anyone, so the rules below bound the shape of each write (fields, sizes, append
+//    only, no shrinking) rather than who writes. They cannot tell an honest question or
+//    translation from a plausible fake: that needs writes behind a Cloud Function.
+//    Enforce App Check on Firestore in the console to keep scripts without the apps out.
 //  - `users` documents are readable by any signed-in client because players() builds
 //    a leaderboard by querying across users. Those documents contain email addresses.
 //    Narrowing the stored shape (display name + score only) would fix that.
@@ -18,6 +20,10 @@ service cloud.firestore {
 
     function signedIn() {
       return request.auth != null;
+    }
+
+    function changed() {
+      return request.resource.data.diff(resource.data).affectedKeys();
     }
 
     // Leaderboard needs cross-user reads. Writes are restricted to the document
@@ -34,18 +40,96 @@ service cloud.firestore {
       allow delete: if false;
     }
 
-    // Shared quiz bank: readable and appendable by any signed-in client, never deletable.
+    // Shared quiz bank (CloudInterrogate). A client creates a quiz as {name, questions,
+    // questionCount}, then appends questions (capped at Subjects.TOTAL), rewrites the score
+    // counters in place and adds translations under strings.<language>. Seeded documents carry more
+    // fields (slug, category...), which clients may keep but never change. Questions are
+    // never removed, so the bank can grow or be re-counted but not be wiped.
     match /quizzes/{quizId} {
       allow read: if signedIn();
-      allow create, update: if signedIn();
+      allow create: if signedIn()
+                    && quizId != '_catalog'
+                    && request.resource.data.keys().hasOnly(['name', 'questions', 'questionCount'])
+                    && request.resource.data.name is string
+                    && request.resource.data.name.size() > 0
+                    // The in-app catalog has subjects up to 103 characters.
+                    && request.resource.data.name.size() <= 128
+                    && request.resource.data.questions is list
+                    && request.resource.data.questions.size() <= 100
+                    && request.resource.data.get('questionCount', request.resource.data.questions.size())
+                         == request.resource.data.questions.size();
+      allow update: if signedIn() && (
+                      quizId == '_catalog' ? catalogAppend() : quizGrowth());
+      allow delete: if false;
+
+      function quizGrowth() {
+        return changed().hasOnly(['questions', 'strings', 'questionCount'])
+            && request.resource.data.questions is list
+            && request.resource.data.questions.size() >= resource.data.get('questions', []).size()
+            && request.resource.data.questions.size() <= 100
+            && validCount()
+            && request.resource.data.get('strings', {}) is map
+            && request.resource.data.get('strings', {}).size() <= 32;
+      }
+
+      // questionCount feeds the list pages. Clients older than the field append without it,
+      // so a stored count may lag behind, but never exceeds the questions it counts.
+      function validCount() {
+        return !('questionCount' in request.resource.data)
+            || (request.resource.data.questionCount is int
+                && request.resource.data.questionCount >= 0
+                && request.resource.data.questionCount <= request.resource.data.questions.size());
+      }
+
+      // The catalog document lists user-made subjects under `other`; one name at a time,
+      // existing names kept.
+      function catalogAppend() {
+        return changed().hasOnly(['other'])
+            && request.resource.data.other is list
+            && request.resource.data.other.hasAll(resource.data.get('other', []))
+            && request.resource.data.other.size() <= resource.data.get('other', []).size() + 1
+            && request.resource.data.other.size() <= 2000;
+      }
+    }
+
+    // Custom group scoreboards (CloudMember.joinGroup), keyed by a numeric code. A merged
+    // write may only add or rename the caller in `members`. Scores are nested by quiz
+    // id, which rules cannot iterate, so other players' points are bounded by size only.
+    match /groups/{groupId} {
+      allow read: if signedIn();
+      allow create: if signedIn()
+                    && groupId.matches('^[1-9][0-9]{2,11}$')
+                    && request.resource.data.keys().hasOnly(['members', 'scores'])
+                    && request.resource.data.members is map
+                    && request.resource.data.members.keys().hasOnly([request.auth.uid])
+                    && request.resource.data.scores is map
+                    && request.resource.data.scores.size() <= 1;
+      allow update: if signedIn()
+                    && changed().hasOnly(['members', 'scores'])
+                    && request.resource.data.members is map
+                    && request.resource.data.members.diff(resource.data.get('members', {}))
+                         .affectedKeys().hasOnly([request.auth.uid])
+                    && request.resource.data.members.size() <= 200
+                    && request.resource.data.scores is map
+                    && request.resource.data.scores.size() <= 500;
       allow delete: if false;
     }
 
-    // Cached translations, keyed by language code. The client deletes its own stale
-    // entries when Strings.VERSION_INT moves, so delete has to stay open here.
-    match /strings/{languageCode} {
+    // Cached translations: Quiz bundles keyed by language code (flat keys plus `version`,
+    // CloudLocalize) and Polyglot bundles such as `tremenz-fr` ({version, strings}).
+    // Clients never delete them and never replace a newer version with an older one.
+    match /strings/{bundleId} {
       allow read: if signedIn();
-      allow create, update, delete: if signedIn();
+      allow create, update: if signedIn()
+                            && bundleId.matches('^[a-z0-9]+(-[A-Za-z0-9]+){0,2}$')
+                            && bundleId.size() <= 32
+                            && request.resource.data.version is int
+                            && (resource == null
+                                || request.resource.data.version >= resource.data.get('version', 0))
+                            && request.resource.data.size() <= 120
+                            && request.resource.data.get('strings', {}) is map
+                            && request.resource.data.get('strings', {}).size() <= 500;
+      allow delete: if false;
     }
 
     // Café Coding kata (coding/app.js): one shared document of submitted solutions and

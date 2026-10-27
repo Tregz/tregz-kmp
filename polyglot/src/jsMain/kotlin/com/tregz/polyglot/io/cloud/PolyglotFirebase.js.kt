@@ -12,7 +12,8 @@ private var initialized = false
 internal actual fun ensureFirebaseInitialized() {
     if (initialized) return
     try {
-        if (FirebaseApp.getApps().isEmpty()) {
+        // Other named apps (e.g. Tremenz's) may share the SDK; only the default one is Polyglot's
+        if (FirebaseApp.getApps().none { it.name == "[DEFAULT]" }) {
             val config = js("{}")
             config.apiKey = "AIzaSyBCXLr5NA63YrYBVXeppvdOP5ubmg13wbY"
             config.authDomain = "tregz-web.firebaseapp.com"

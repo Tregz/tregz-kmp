@@ -170,9 +170,14 @@ function getLocalCatalogSeeds() {
 
 let catalogCache = { at: 0, quizzes: null };
 
+/** The only fields the sitemap and list pages read; questions stay out of the catalog. */
+const CATALOG_FIELDS = ['name', 'slug', 'category', 'questionCount'];
+
 /**
- * Loads all quiz documents with a short in-memory TTL (per instance) and skips documents
+ * Loads the quiz catalog with a short in-memory TTL (per instance) and skips documents
  * whose name is missing or not a string. Falls back to pre-generated seeds catalog.
+ * Projected to CATALOG_FIELDS: a full document carries 100 questions and their translations,
+ * so reading them all for a list of links cost tens of MB per refresh.
  */
 async function loadCatalog() {
     const now = Date.now();
@@ -181,7 +186,7 @@ async function loadCatalog() {
     }
     let quizzes = [];
     try {
-        const snapshot = await db.collection('quizzes').get();
+        const snapshot = await db.collection('quizzes').select(...CATALOG_FIELDS).get();
         quizzes = snapshot.docs
             .map(d => ({ id: d.id, ...d.data() }))
             .filter(d => typeof d.name === 'string' && d.name.trim().length > 0);
@@ -224,7 +229,18 @@ async function findQuiz(slug) {
     }
     const all = await loadCatalog();
     const lower = slug.toLowerCase();
-    const matched = all.find(d => d.name.toLowerCase() === lower || quizSlug(d) === wanted || d.id === slug);
+    const listed = all.find(d => d.name.toLowerCase() === lower || quizSlug(d) === wanted || d.id === slug);
+    // The catalog is projected, so the page needs the full document behind the match. Local
+    // seed entries (popular, id = slug) have no document and are hydrated from their file below.
+    let matched = listed;
+    if (listed && !listed.popular) {
+        try {
+            const full = await db.collection('quizzes').doc(listed.id).get();
+            if (full.exists) matched = { id: full.id, ...full.data() };
+        } catch (err) {
+            console.warn('Firestore read failed in findQuiz:', err && err.message);
+        }
+    }
     if (matched && (!matched.questions || matched.questions.length === 0)) {
         const seedPath = path.join(__dirname, 'scripts/seeds', matched.category || '', `${matched.slug}.json`);
         if (fs.existsSync(seedPath)) {
@@ -660,8 +676,8 @@ function renderCategoryPage(res, isFr, catId, allQuizzes) {
             const qSlug = quizSlug(q);
             const qUrl = isFr ? `/fr/quiz/${qSlug}.html` : `/quiz/${qSlug}.html`;
             const playUrl = `https://tregz.com/?quiz=${encodeURIComponent(q.name)}`;
-            const qCount = Array.isArray(q.questions) ? q.questions.length : 0;
-            const qCountLabel = isFr ? `${qCount} questions` : `${qCount} questions`;
+            const qCount = Number.isInteger(q.questionCount) ? q.questionCount : 0;
+            const qCountLabel = qCount > 0 ? `${qCount} questions` : '';
 
             quizzesHtml += `
             <div style="background:#181b24;border:1px solid rgba(255,255,255,0.12);border-radius:12px;padding:1.25rem;display:flex;flex-direction:column;justify-content:space-between;">

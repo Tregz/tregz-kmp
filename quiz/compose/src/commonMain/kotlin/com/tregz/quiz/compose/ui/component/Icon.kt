@@ -7,13 +7,16 @@ import androidx.compose.runtime.Composable
 import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.painterResource
 
+private const val DISABLED_ALPHA = 0.38f
+
 @Composable
-fun Icon(resource: DrawableResource, description: String, onClick: () -> Unit) {
-    IconButton(onClick = onClick) {
+fun Icon(resource: DrawableResource, description: String, enabled: Boolean = true, onClick: () -> Unit) {
+    IconButton(onClick = onClick, enabled = enabled) {
+        val tint = MaterialTheme.colorScheme.primary
         Icon(
             painter = painterResource(resource),
             contentDescription = description,
-            tint = MaterialTheme.colorScheme.primary
+            tint = if (enabled) tint else tint.copy(alpha = DISABLED_ALPHA)
         )
     }
 }

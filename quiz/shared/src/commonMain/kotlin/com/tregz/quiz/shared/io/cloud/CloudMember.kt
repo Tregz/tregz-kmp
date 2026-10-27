@@ -2,6 +2,7 @@ package com.tregz.quiz.shared.io.cloud
 
 import com.tregz.quiz.shared.di.auth
 import com.tregz.quiz.shared.di.logging
+import com.tregz.quiz.shared.io.model.Group
 import com.tregz.quiz.shared.io.model.retrieve
 import com.tregz.quiz.compose.io.cloud.CloudAccount
 import com.tregz.quiz.compose.di.console
@@ -155,8 +156,64 @@ class CloudMember : CloudAccount {
         }
     }
 
+    override suspend fun suggestGroupCode(): String {
+        try {
+            ensureSignedIn(file)
+            val collection = Firebase.firestore.collection(Group.COLLECTION)
+            // Random probes rather than a scan: after a few collisions the space is crowded, so widen it.
+            for (digits in Group.MIN_DIGITS..MAX_CODE_DIGITS) {
+                repeat(CODE_PROBES) {
+                    val code = Group.code(digits)
+                    if (!collection.document(code).get().exists) return code
+                }
+            }
+        } catch (ex: CancellationException) {
+            throw ex
+        } catch (ex: Exception) {
+            logging.debug(file, ::suggestGroupCode.name, ex.message)
+        }
+        // Unchecked, yet joining an existing group is harmless: it only adds this player to it.
+        return Group.code(Group.MIN_DIGITS)
+    }
+
+    override suspend fun group(code: String, quizId: String): List<User> {
+        if (!Group.isCode(code)) return emptyList()
+        return try {
+            ensureSignedIn(file)
+            val document = Firebase.firestore.collection(Group.COLLECTION).document(code).get()
+            if (document.exists) document.data<Group>().ranking(quizId) else emptyList()
+        } catch (ex: CancellationException) {
+            throw ex
+        } catch (ex: Exception) {
+            logging.debug(file, ::group.name, ex.message)
+            emptyList()
+        }
+    }
+
+    override suspend fun joinGroup(code: String, user: User, quizId: String): List<User> {
+        if (!Group.isCode(code)) return emptyList()
+        try {
+            ensureSignedIn(file)
+            val uid = Firebase.auth.currentUser?.uid ?: return group(code, quizId)
+            val points = user.quizzes[quizId] ?: user.points(quizId)
+            val entry = Group(
+                members = mapOf(uid to (user.name ?: "")),
+                scores = mapOf(quizId to mapOf(uid to points))
+            )
+            // A merged set creates the group on first use and deep-merges maps afterwards.
+            Firebase.firestore.collection(Group.COLLECTION).document(code).set(entry, merge = true)
+        } catch (ex: CancellationException) {
+            throw ex
+        } catch (ex: Exception) {
+            logging.debug(file, ::joinGroup.name, ex.message)
+        }
+        return group(code, quizId)
+    }
+
     private companion object {
         const val MAX_OBSERVE_ATTEMPTS = 5
         const val OBSERVE_BACKOFF_MS = 1_000L
+        const val MAX_CODE_DIGITS = 6
+        const val CODE_PROBES = 8
     }
 }

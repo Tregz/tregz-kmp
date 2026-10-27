@@ -1,8 +1,9 @@
 /**
  * topics-batch2.js
  *
- * 700 New Popular Mainstream Topics (100 per category) for Tregz Quiz Catalog.
- * Curated for mass cultural appeal, entertainment value, and crowd-pleasing trivia.
+ * 700 Broad Umbrella Quizzes (100 per category) for Tregz Quiz Catalog.
+ * Curated for zero micro-focus collisions, comprehensive director filmographies,
+ * author core canons, civilizational epochs, geological formations, and rich gameplay sagas.
  */
 
 const { slugify } = require('./topics.js');
@@ -19,2410 +20,1513 @@ function mapTuples(tuples, cat) {
 
 const NEW_GEOGRAPHY_TUPLES = [
     [
-        "Eiffel Tower & Parisian Monuments",
-        "La Tour Eiffel et les Monuments Parisiens",
-        [
-            "landmarks",
-            "france"
-        ]
-    ],
-    [
-        "Statue of Liberty & NYC Icons",
-        "La Statue de la Liberté et les Icônes de New York",
-        [
-            "landmarks",
-            "usa"
-        ]
-    ],
-    [
-        "Colosseum & Ancient Rome Landmarks",
-        "Le Colisée et les Monuments de la Rome Antique",
-        [
-            "landmarks",
-            "italy"
-        ]
-    ],
-    [
-        "Taj Mahal & Mughal Architecture",
-        "Le Taj Mahal et l'Architecture Moghile",
-        [
-            "landmarks",
-            "india"
-        ]
-    ],
-    [
-        "Great Wall of China Dynastic Sections",
-        "La Grande Muraille de Chine et ses Tronçons Dynastiques",
-        [
-            "landmarks",
-            "china"
-        ]
-    ],
-    [
-        "Machu Picchu & Incan Mountain Citadel",
-        "Le Machu Picchu et la Citadelle Inca",
-        [
-            "landmarks",
-            "peru"
-        ]
-    ],
-    [
-        "Pyramids of Giza & The Great Sphinx",
-        "Les Pyramides de Gizeh et le Grand Sphinx",
-        [
-            "landmarks",
-            "egypt"
-        ]
-    ],
-    [
-        "Sydney Opera House & Harbour Landmarks",
-        "L'Opéra de Sydney et le Port de Sydney",
-        [
-            "landmarks",
-            "australia"
-        ]
-    ],
-    [
-        "Christ the Redeemer & Rio Monuments",
-        "Le Christ Rédempteur et les Monuments de Rio",
-        [
-            "landmarks",
-            "brazil"
-        ]
-    ],
-    [
-        "Sagrada Familia & Gaudi Barcelona",
-        "La Sagrada Família et le Barcelone de Gaudí",
-        [
-            "landmarks",
-            "spain"
-        ]
-    ],
-    [
-        "Big Ben & London Royal Landmarks",
-        "Big Ben et les Monuments Royaux de Londres",
-        [
-            "landmarks",
-            "uk"
-        ]
-    ],
-    [
-        "Acropolis of Athens & Ancient Parthenon",
-        "L'Acropole d'Athènes et le Parthénon",
-        [
-            "landmarks",
-            "greece"
-        ]
-    ],
-    [
-        "Petra & The Rose-Red Rock City",
-        "Pétra et la Cité Rose de Jordanie",
-        [
-            "landmarks",
-            "jordan"
-        ]
+        "Parana & Iguacu River Basins: Rainforest Cataracts & Hydroelectric Dams",
+        "Bassins des Fleuves Parana et Iguazu : Cascades Tropicales et Barrages",
+        ["rivers", "south-america"]
     ],
     [
-        "Angkor Wat & Khmer Temples",
-        "Angkor Vat et les Temples Khmers",
-        [
-            "landmarks",
-            "cambodia"
-        ]
+        "Pantanal Wetlands: Worlds Largest Tropical Wetland & Biome",
+        "Zone Humide du Pantanal : Plus Grande Zone Inondable Tropicale du Monde",
+        ["wetlands", "brazil"]
     ],
     [
-        "Leaning Tower of Pisa & Piazza dei Miracoli",
-        "La Tour de Pise et la Piazza dei Miracoli",
-        [
-            "landmarks",
-            "italy"
-        ]
+        "Galapagos Archipelago: Volcanic Bioregion & Marine Sanctuary",
+        "Archipel des Galapagos : Bioregion Volcanique et Sanctuaire Marin",
+        ["islands", "ecuador"]
     ],
     [
-        "Mount Fuji Five Lakes & Shrines",
-        "Le Mont Fuji, les Cinq Lacs et les Sanctuaires",
-        [
-            "landmarks",
-            "japan"
-        ]
+        "Melanesia & Coral Triangle: New Guinea to Fiji Marine Biodiversity",
+        "Melanesie et Triangle de Corail : De la Nouvelle-Guinee aux Fidji",
+        ["oceans", "pacific"]
     ],
     [
-        "Neuschwanstein & Bavarian Fairytale Castles",
-        "Neuschwanstein et les Châteaux de Bavière",
-        [
-            "landmarks",
-            "germany"
-        ]
+        "Ile-de-France & Seine River Basin: Topography, Forests & Urban Geography",
+        "Ile-de-France et Bassin de la Seine : Topographie, Forets et Geographie",
+        ["regions", "france"]
     ],
     [
-        "Burj Khalifa & Modern Dubai Architecture",
-        "Le Burj Khalifa et l'Architecture Moderne de Dubaï",
-        [
-            "landmarks",
-            "uae"
-        ]
+        "Hudson River Valley & New York Harbor: Estuaries, Palisades & Watersheds",
+        "Vallee de l'Hudson et Baie de New York : Estuaires et Bassins Versants",
+        ["rivers", "usa"]
     ],
     [
-        "Golden Gate Bridge & San Francisco Icons",
-        "Le Golden Gate Bridge et les Monuments de San Francisco",
-        [
-            "landmarks",
-            "usa"
-        ]
+        "Lazio & Tiber Valley: Volcanic Lakes, Apennines & Roman Campagna",
+        "Latium et Vallee du Tibre : Lacs Volcaniques et Campagne Romaine",
+        ["regions", "italy"]
     ],
     [
-        "Alhambra of Granada & Moorish Palaces",
-        "L'Alhambra de Grenade et les Palais Mauresques",
-        [
-            "landmarks",
-            "spain"
-        ]
+        "Indo-Gangetic Plain: Yamuna, Ganges & Northern Indian Fertile Basins",
+        "Plaine Indo-Gangetique : Bassins Fertiles de l'Indus et du Gange",
+        ["plains", "india"]
     ],
     [
-        "Stonehenge & Megalithic British Sites",
-        "Stonehenge et les Sites Mégalithiques Britanniques",
-        [
-            "landmarks",
-            "uk"
-        ]
+        "Sydney Basin & Blue Mountains: Sandstone Plateaus & Pacific Coastal Bays",
+        "Bassin de Sydney et Montagnes Bleues : Plateaux Greseux et Baies",
+        ["landscapes", "australia"]
     ],
     [
-        "Mont Saint-Michel & Tidal Bay",
-        "Le Mont-Saint-Michel et sa Baie de Marées",
-        [
-            "landmarks",
-            "france"
-        ]
+        "Tuscany & Arno River Basin: Rolling Hills, Val d'Orcia & Chianti Landscapes",
+        "Toscane et Vallee de l'Arno : Collines du Val d'Orcia et Chianti",
+        ["regions", "italy"]
     ],
     [
-        "Dubrovnik Old Town & Adriatic City Walls",
-        "La Vieille Ville de Dubrovnik et ses Remparts",
-        [
-            "landmarks",
-            "croatia"
-        ]
+        "Persian Gulf Coasts & Arabian Dune Fields: Rub' al Khali to Coastal Sabkhas",
+        "Golfe Persique et Dunes d'Arabie : Du Rub al-Khali aux Sebkhas Cotieres",
+        ["deserts", "middle-east"]
     ],
     [
-        "Chichen Itza & Mayan Pyramid Temples",
-        "Chichén Itzá et les Pyramides Mayas",
-        [
-            "landmarks",
-            "mexico"
-        ]
+        "San Francisco Bay Area & Coast Ranges: Estuaries, Redwoods & Marine Fog",
+        "Baie de San Francisco : Estuaires, Forets de Sequioas et Brouillards",
+        ["coasts", "usa"]
     ],
     [
-        "Grand Bazaar & Historical Istanbul",
-        "Le Grand Bazar et les Trésors d'Istanbul",
-        [
-            "landmarks",
-            "turkey"
-        ]
+        "Salisbury Plain & Chalk Downlands: Wiltshire Karst, White Horses & Barrows",
+        "Plaine de Salisbury et Collines Crayeuses : Karst du Wiltshire",
+        ["landscapes", "uk"]
     ],
     [
-        "Tokyo Metropolis: Shibuya, Shinjuku & Ginza",
-        "La Métropole de Tokyo : Shibuya, Shinjuku et Ginza",
-        [
-            "capitals",
-            "japan"
-        ]
+        "Antrim Plateau & Irish Coastal Glens: Basalt Traps, Rathlin & Sea Cliffs",
+        "Plateau d'Antrim et Vallees Cotieres Irlandaises : Falaises de Basalte",
+        ["coasts", "ireland"]
     ],
     [
-        "London Urban Geography: Boroughs & The Thames",
-        "Géographie Urbaine de Londres : Arrondissements et Tamise",
-        [
-            "capitals",
-            "uk"
-        ]
+        "The Burren & Atlantic Karst: Glaciated Limestone Pavements & Western Irish Terranes",
+        "Le Burren et Karst Atlantique : Pavements Calcaires de l'Ouest Irlandais",
+        ["geology", "ireland"]
     ],
     [
-        "Paris Urban Geography: Arrondissements & Bridges",
-        "Géographie de Paris : Arrondissements et Ponts de la Seine",
-        [
-            "capitals",
-            "france"
-        ]
+        "Niagara Escarpment & Great Lakes Basins: Paleozoic Cliffs, Gorges & Vineyards",
+        "Escarpement du Niagara et Grands Lacs : Falaises Paleozoiques et Gorges",
+        ["landscapes", "north-america"]
     ],
     [
-        "Rome: The Eternal City & Seven Hills Geography",
-        "Rome : La Cité Éternelle et ses Sept Collines",
-        [
-            "capitals",
-            "italy"
-        ]
+        "Pennine Alps & Valais Valleys: Monte Rosa, Glacial Horns & High Passes",
+        "Alpes Pennines et Valais : Mont Rose, Aiguilles Glaciaires et Cols",
+        ["mountains", "alps"]
     ],
     [
-        "Cairo: Nile Megacity & Historic Quarters",
-        "Le Caire : Mégapole du Nil et Quartiers Historiques",
-        [
-            "capitals",
-            "egypt"
-        ]
+        "Gulf of Tonkin & Red River Delta: Karstic Archipelagos, Mangroves & Annamite Ranges",
+        "Golfe du Tonkin et Delta du Fleuve Rouge : Archipels Karstiques et Mangroves",
+        ["bays", "asia"]
     ],
     [
-        "Bangkok: Chao Phraya Canals & Historic Temples",
-        "Bangkok : Canaux du Chao Phraya et Temples Royaux",
-        [
-            "capitals",
-            "thailand"
-        ]
+        "Anatolian Travertine Basins & Thermal Rift Valleys: Buyuk Menderes & Geothermal Landscapes",
+        "Bassins de Travertin d'Anatolie : Vallees de Rift et Sources Thermales",
+        ["geology", "turkey"]
     ],
     [
-        "Seoul: Han River, Gangnam & Mountain Fortresses",
-        "Séoul : Le Fleuve Han, Gangnam et les Forteresses",
-        [
-            "capitals",
-            "south-korea"
-        ]
+        "Jordan Rift Valley: Dead Sea Depression, Sea of Galilee & Arabah Desert",
+        "Vallee du Rift Jordanien : Depression de la Mer Morte et Desert d'Arabah",
+        ["valleys", "middle-east"]
     ],
     [
-        "Madrid: Gran Via, Retiro & Imperial Plazas",
-        "Madrid : La Gran Vía, le Retiro et les Places Royales",
-        [
-            "capitals",
-            "spain"
-        ]
+        "Bolivian Altiplano & High Puna Salt Flats: Coipasa, Laguna Colorada & Lithium Basins",
+        "Altiplano Bolivien et Salars de la Puna : Lagunes et Deserts de Sel",
+        ["plains", "south-america"]
     ],
     [
-        "Berlin: Divided City Legacy & Spree River",
-        "Berlin : Héritage de la Ville Divisée et la Spree",
-        [
-            "capitals",
-            "germany"
-        ]
+        "Central Anatolian Volcanic Plateaus: Erciyes Ignimbrites, Tuff Valleys & Steppes",
+        "Plateaux Volcaniques d'Anatolie Centrale : Vallees de Tuf et Steppes",
+        ["geology", "turkey"]
     ],
     [
-        "Buenos Aires: Porteno Barrios & Plaza de Mayo",
-        "Buenos Aires : Quartiers Portègnes et Plaza de Mayo",
-        [
-            "capitals",
-            "argentina"
-        ]
+        "Eastern African Strato-Volcanoes: Kilimanjaro, Mount Kenya & Ngorongoro Highlands",
+        "Strato-Volcans d'Afrique de l'Est : Kilimandjaro, Mont Kenya et Ngorongoro",
+        ["volcanoes", "africa"]
     ],
     [
-        "Rio de Janeiro: Copacabana, Sugarloaf & Corcovado",
-        "Rio de Janeiro : Copacabana, Pain de Sucre et Corcovado",
-        [
-            "cities",
-            "brazil"
-        ]
+        "Subalpine Italian Glacial Lakes: Garda, Maggiore, Como & Prealpine Valleys",
+        "Grands Lacs Glaciaires Subalpins : Garde, Majeur, Come et Prealpes",
+        ["lakes", "italy"]
     ],
     [
-        "Sydney: Port Jackson, Manly & Bondi Coastlines",
-        "Sydney : Port Jackson, Manly et Côtes de Bondi",
-        [
-            "cities",
-            "australia"
-        ]
+        "Canadian Rockies & Continental Ranges: Columbia Icefield, Athabasca & Glacial Canyons",
+        "Rocheuses Canadiennes : Champ de Glace Columbia et Canyons Glaciaires",
+        ["mountains", "canada"]
     ],
     [
-        "Toronto: CN Tower, Islands & Lake Ontario",
-        "Toronto : Tour CN, les Îles et le Lac Ontario",
-        [
-            "cities",
-            "canada"
-        ]
+        "Greater Yellowstone Ecosystem: Caldera Supervolcano, Snake River Headwaters & Teton Faults",
+        "Ecosysteme du Grand Yellowstone : Supervolcan, Geysers et Faille de Teton",
+        ["geology", "usa"]
     ],
     [
-        "Mexico City: Zocalo, Chapultepec & Ancient Canals",
-        "Mexico : Le Zócalo, Chapultepec et les Canaux de Xochimilco",
-        [
-            "capitals",
-            "mexico"
-        ]
+        "Great Wall of China Dynastic Frontiers: Hexi Corridor, Yumen Pass & Northern Steppes",
+        "Frontieres Dynastiques de la Grande Muraille : Corridor du Hexi et Steppes",
+        ["borders", "china"]
     ],
     [
-        "Amsterdam: Concentric Canals & Historic Bridges",
-        "Amsterdam : Canaux Concentriques et Ponts Historiques",
-        [
-            "capitals",
-            "netherlands"
-        ]
+        "Sacred Valley & Peruvian Andes: Urubamba Canyon, Vilcabamba & Incan Terraces",
+        "Vallee Sacree des Andes Peruviennes : Canyon de l'Urubamba et Terrasses",
+        ["valleys", "peru"]
     ],
     [
-        "Vienna: Ringstrasse, Danube & Imperial Palaces",
-        "Vienne : La Ringstraße, le Danube et les Palais Impériaux",
-        [
-            "capitals",
-            "austria"
-        ]
+        "Giza Plateau & Lower Nile Valley: Memphis Necropolis, Floodplains & Delta Margin",
+        "Plateau de Gizeh et Basse-Vallee du Nil : Necropoles et Plaine Alluviale",
+        ["valleys", "egypt"]
     ],
     [
-        "Singapore: Marina Bay, Sentosa & Garden City",
-        "Singapour : Marina Bay, Sentosa et la Ville-Jardin",
-        [
-            "capitals",
-            "singapore"
-        ]
+        "Catalan Coastal Ranges & Montserrat: Conglomerate Needles, Llobregat & Pyrenean Foothills",
+        "Cordilleres Cotieres Catalanes et Montserrat : Aiguilles de Conglomerat",
+        ["mountains", "spain"]
     ],
     [
-        "Cape Town: Table Bay, Cape Point & Peninsula",
-        "Le Cap : Table Bay, Cape Point et la Péninsule",
-        [
-            "cities",
-            "south-africa"
-        ]
+        "Thames Estuary & London Basin: Clay Basins, Tidal Floodplains & North Downs",
+        "Estuaire de la Tamise et Bassin de Londres : Plaines Alluviales et Marais",
+        ["rivers", "uk"]
     ],
     [
-        "Stockholm: Fourteen Islands of Lake Malaren",
-        "Stockholm : Les Quatorze Îles du Lac Mälar",
-        [
-            "capitals",
-            "sweden"
-        ]
+        "Attica Peninsula & Saronic Gulf: Parnitha Mountains, Olive Plains & Aegean Inlets",
+        "Peninsule de l'Attique et Golfe Saronique : Monts Parnitha et Plaines",
+        ["peninsulas", "greece"]
     ],
     [
-        "Prague: Vltava River, Charles Bridge & Castle",
-        "Prague : La Vltava, le Pont Charles et le Château",
-        [
-            "capitals",
-            "czechia"
-        ]
+        "Shara & Mount Seir Sandstone Canyons: Wadi Rum to Petra Rift Valley Formations",
+        "Canyons Greseux du Mont Seir : Formations du Wadi Rum a Petra",
+        ["canyons", "jordan"]
     ],
     [
-        "Italian Pasta & Regional Culinary Traditions",
-        "Pâtes Italiennes et Traditions Culinaires Régionales",
-        [
-            "food",
-            "italy"
-        ]
+        "Tonle Sap Basin & Angkor Plains: Floodplain Ecosystems, Cardamom Mountains & Siem Reap River",
+        "Bassin du Tonle Sap et Plaines d'Angkor : Zones Inondables du Cambodge",
+        ["wetlands", "asia"]
     ],
     [
-        "French Cheeses, Wine Regions & Baguettes",
-        "Fromages Français, Vignobles et Pains Traditionnels",
-        [
-            "food",
-            "france"
-        ]
+        "Bavarian Alps & Allgau Foreland: Foehn Valleys, Glacial Tarns & Limestone Foothills",
+        "Alpes Bavaroises et Piemont de l'Allgau : Vallees a Foehn et Lacs Alpins",
+        ["mountains", "germany"]
     ],
     [
-        "Japanese Sushi, Ramen & Washoku Gastronomy",
-        "Sushi, Ramen et Gastronomie Japonaise Washoku",
-        [
-            "food",
-            "japan"
-        ]
+        "Andalusian Betic Cordillera & Genil Valley: Sierra Nevada, Vega of Granada & Olive Terraces",
+        "Cordilleres Betiques et Vallee du Genil : Sierra Nevada et Vega Andalouse",
+        ["mountains", "spain"]
     ],
     [
-        "Mexican Tacos, Mole & Mesoamerican Flavors",
-        "Tacos Mexicains, Mole et Saveurs Mésoaméricaines",
-        [
-            "food",
-            "mexico"
-        ]
+        "Normandy-Brittany Gulf & Tidal Estuaries: Couesnon River, Salt Marshes & Granite Islets",
+        "Golfe Normand-Breton et Baies a Marees : Marais Salants et Ilots Granitiques",
+        ["coasts", "france"]
     ],
     [
-        "Indian Curries, Biryani & Spices Geography",
-        "Currys Indiens, Biryani et Géographie des Épices",
-        [
-            "food",
-            "india"
-        ]
+        "Dalmatian Coast & Dinaric Karst: Limestone Fjords, Adriatic Archipelagos & Poljes",
+        "Cote Dalmate et Karst Dinarique : Fjords Mediterraneens et Ilots",
+        ["coasts", "croatia"]
     ],
     [
-        "Spanish Tapas, Paella & Jamon Iberico",
-        "Tapas Espagnoles, Paella et Jambon Ibérique",
-        [
-            "food",
-            "spain"
-        ]
+        "Yucatan Peninsula Karst: Cenotes, Chicxulub Ring & Lowland Maya Rainforests",
+        "Karst de la Peninsule du Yucatan : Cenotes et Forets Tropicales Basses",
+        ["geology", "mexico"]
     ],
     [
-        "Thai Street Food: Pad Thai, Tom Yum & Curries",
-        "Cuisine de Rue Thaïlandaise : Pad Thaï, Tom Yum et Currys",
-        [
-            "food",
-            "thailand"
-        ]
+        "Bosphorus Strait & Sea of Marmara: Thracian Peninsulas, Golden Horn & Dardanelles",
+        "Detroit du Bosphore et Mer de Marmara : Corne d'Or et Dardanelles",
+        ["straits", "turkey"]
     ],
     [
-        "Vietnamese Pho, Banh Mi & Fresh Herb Soups",
-        "Pho Vietnamien, Banh Mi et Bouillons d'Herbes Fraîches",
-        [
-            "food",
-            "vietnam"
-        ]
+        "Kanto Plain & Tokyo Bay: Volcanic Ash Lowlands, Tama Hills & Pacific Watersheds",
+        "Plaine du Kanto et Baie de Tokyo : Cendres Volcaniques et Collines de Tama",
+        ["plains", "japan"]
     ],
     [
-        "Greek Souvlaki, Moussaka & Aegean Olive Oils",
-        "Souvlaki Grec, Moussaka et Huiles d'Olive Égéennes",
-        [
-            "food",
-            "greece"
-        ]
+        "Greater London Urban Geography: Thames Drainage, Green Belt & Inner Boroughs",
+        "Geographie Urbaine du Grand Londres : Bassin de Drainage et Ceinture Verte",
+        ["urban", "uk"]
     ],
     [
-        "Chinese Regional Dim Sum, Dumplings & Woks",
-        "Dim Sum Chinois, Raviolis et Spécialités Régionales",
-        [
-            "food",
-            "china"
-        ]
+        "Paris Basin & Ile-de-France Hydrography: Seine Meanders, Marne & Forest Relicts",
+        "Bassin Parisien et Hydrographie d'Ile-de-France : Meandres et Forets",
+        ["rivers", "france"]
     ],
     [
-        "American Regional BBQ Traditions & Styles",
-        "Barbecue Américain : Styles et Traditions Régionales",
-        [
-            "food",
-            "usa"
-        ]
+        "Seven Hills & Tiber Meanders: Volcanic Tuff Ridges & Roman River Terraces",
+        "Sept Collines et Meandres du Tibre : Reliefs de Tuf et Terrasses",
+        ["landscapes", "italy"]
     ],
     [
-        "Turkish Kebabs, Baklava & Meze Culture",
-        "Kebabs Turcs, Baklavas et Culture des Mezzés",
-        [
-            "food",
-            "turkey"
-        ]
+        "Nile Delta & Cairo Confluence: Alluvial Fans, Rosette Branch & Desert Margins",
+        "Delta du Nil et Confluence du Caire : Plaines Alluviales et Bordures",
+        ["deltas", "egypt"]
     ],
     [
-        "Lebanese Mezze: Hummus, Falafel & Tabbouleh",
-        "Mezzés Libanais : Houmous, Falafels et Taboulé",
-        [
-            "food",
-            "lebanon"
-        ]
+        "Chao Phraya River Basin: Central Thai Floodplains, Canals & Gulf of Thailand",
+        "Bassin du Fleuve Chao Phraya : Plaines d'Inondation et Golfe de Thailande",
+        ["rivers", "thailand"]
     ],
     [
-        "Moroccan Tagines, Couscous & Mint Teas",
-        "Tajines Marocains, Couscous et Thés à la Menthe",
-        [
-            "food",
-            "morocco"
-        ]
+        "Han River Basin & Seoul Hills: Bukhansan Granites, Valley Gorges & Yellow Sea Coast",
+        "Bassin du Fleuve Han et Reliefs de Seoul : Granites du Bukhansan",
+        ["rivers", "korea"]
     ],
     [
-        "Brazilian Feijoada, Churrasco & Amazon Fruits",
-        "Feijoada Brésilienne, Churrasco et Fruits d'Amazonie",
-        [
-            "food",
-            "brazil"
-        ]
+        "Meseta Central & Tagus Basin: Spanish Tablelands, Guadarrama & Cereal Plains",
+        "Meseta Centrale et Bassin du Tage : Hauts-Plateaux d'Espagne",
+        ["plateaus", "spain"]
     ],
     [
-        "Argentine Asado, Chimichurri & Empanadas",
-        "Asado Argentin, Chimichurri et Empanadas",
-        [
-            "food",
-            "argentina"
-        ]
+        "Spree-Havel River System: Glacial Valley Sandlands, Brandenburg Lakes & Berlin Plain",
+        "Reseau Spree-Havel : Vallees Glaciaires et Lacs du Brandebourg",
+        ["rivers", "germany"]
     ],
     [
-        "Korean Kimchi, K-BBQ & Fermented Dishes",
-        "Kimchi Coréen, Barbecue et Plats Fermentés",
-        [
-            "food",
-            "korea"
-        ]
+        "Rio de la Plata Estuary: Parana Delta, Pampas Grasslands & Porteno Waterfronts",
+        "Estuaire du Rio de la Plata : Delta du Parana et Plaines de la Pampa",
+        ["estuaries", "south-america"]
     ],
     [
-        "British Pub Classics: Fish & Chips to Roasts",
-        "Classiques des Pubs Britanniques : Du Fish & Chips aux Rôtis",
-        [
-            "food",
-            "uk"
-        ]
+        "Guanabara Bay & Rio Coastal Massifs: Sugarloaf Gneiss, Tijuca Forest & Atlantic Litoral",
+        "Baie de Guanabara et Massifs de Rio : Gneiss du Pain de Sucre et Tijuca",
+        ["bays", "brazil"]
     ],
     [
-        "German Sausages, Pretzels & Beer Culture",
-        "Saucisses Allemandes, Bretzels et Culture Brassicole",
-        [
-            "food",
-            "germany"
-        ]
+        "Port Jackson & Cumberland Plain: Drowned River Valleys, Botany Bay & Pacific Headlands",
+        "Port Jackson et Plaine de Cumberland : Ria de Sydney et Caps Pacifiques",
+        ["coasts", "australia"]
     ],
     [
-        "Belgian Chocolates, Waffles & Trappist Beers",
-        "Chocolats Belges, Gaufres et Bières Trappistes",
-        [
-            "food",
-            "belgium"
-        ]
+        "Lake Ontario Basin & Golden Horseshoe: Niagara Peninsula, Escarpment & Toronto Shorelines",
+        "Bassin du Lac Ontario et Fer a Cheval Dore : Peninsule du Niagara",
+        ["lakes", "canada"]
     ],
     [
-        "Hawaiian Islands: Volcanoes, Craters & Beaches",
-        "Les Îles Hawaï : Volcans, Cratères et Plages",
-        [
-            "islands",
-            "usa"
-        ]
+        "Valley of Mexico & Endorheic Basin: Texcoco Paleolakes, Anahuac Plateau & Volcanic Rings",
+        "Vallee de Mexico et Bassin Endoreique : Paleolacs et Plateau de l'Anahuac",
+        ["valleys", "mexico"]
     ],
     [
-        "Bali: Island of the Gods, Temples & Terraces",
-        "Bali : L'Île des Dieux, Temples et Rizières",
-        [
-            "islands",
-            "indonesia"
-        ]
+        "Amstel River & Dutch Polderlands: Reclaimed Peat bogs, IJ Bay & Concentric Dike Grids",
+        "Fleuve Amstel et Polders Neerlandais : Tourbieres et Digues Reclamées",
+        ["wetlands", "netherlands"]
     ],
     [
-        "Galapagos Islands: Volcanic Archipelago & Endemic Fauna",
-        "Les Maldives : Atolls Coralliens et Lagons Turquoises",
-        [
-            "islands",
-            "maldives"
-        ]
+        "Vienna Basin & Danube Gate: Eastern Alps Foothills, Marchfeld Plain & Thermal Springs",
+        "Bassin de Vienne et Porte du Danube : Piemont des Alpes et Marchfeld",
+        ["valleys", "austria"]
     ],
     [
-        "Galapagos Archipelago: Unique Island Wildlife",
-        "L'Archipel des Galápagos et sa Faune Insulaire",
-        [
-            "islands",
-            "ecuador"
-        ]
+        "Straits of Johor & Singapore Maritime Crossroads: Keppel Harbour, Riau Archipelago & Mangrove Islands",
+        "Detroit de Johor et Carrefour de Singapour : Ports et Mangroves",
+        ["straits", "singapore"]
     ],
     [
-        "Madagascar: Baobabs, Lemurs & Red Island Terrains",
-        "Madagascar : Baobabs, Lémuriens et Terres Rouges",
-        [
-            "islands",
-            "africa"
-        ]
+        "Cape Peninsula & Table Mountain Massif: Fynbos Floral Biome, False Bay & Atlantic Ocean",
+        "Peninsule du Cap et Montagne de la Table : Biome du Fynbos et Baies",
+        ["peninsulas", "south-africa"]
     ],
     [
-        "Iceland: Land of Fire, Ice, Geysers & Glaciers",
-        "L'Islande : Terre de Feu, de Glace, Geysers et Glaciers",
-        [
-            "islands",
-            "iceland"
-        ]
+        "Lake Malaren Archipelagos & Baltic Outlets: Glacial Eskers, Skerries & Swedish Fjords",
+        "Archipels du Lac Malaren et Baies Baltiques : Eskers et Skerries de Suede",
+        ["lakes", "sweden"]
     ],
     [
-        "Santorini: Caldera Cliffs & Aegean Architecture",
-        "Santorin : Falaises de la Caldeira et Villages Égéens",
-        [
-            "islands",
-            "greece"
-        ]
+        "Vltava Basin & Bohemian Massif: Prague Valley, Elbe Confluence & Rolling Uplands",
+        "Bassin de la Vltava et Massif de Boheme : Confluence de l'Elbe",
+        ["rivers", "czechia"]
     ],
     [
-        "Sicily: Mount Etna, Magna Graecia & Coastlines",
-        "La Sicile : Le Mont Etna, Grande-Grèce et Côtes",
-        [
-            "islands",
-            "italy"
-        ]
+        "Po River Valley & Emilia-Romagna Lowlands: Alpine Alluvium, Apennine Watersheds & Adriatic Delta",
+        "Plaine du Po et Bassin d'Emilie-Romagne : Alluvions et Delta Adriatique",
+        ["rivers", "italy"]
     ],
     [
-        "Ibiza & Formentera: Balearic Pine Islands",
-        "Ibiza et Formentera : Les Îles Pityuses des Baléares",
-        [
-            "islands",
-            "spain"
-        ]
+        "Aquitaine Basin & Garonne Valleys: Bordeaux Terraces, Landes Forest & Pyrenean Piedmont",
+        "Bassin Aquitain et Vallees de la Garonne : Foret des Landes et Terrasses",
+        ["plains", "france"]
     ],
     [
-        "Fiji: South Pacific Coral Reefs & Viti Levu",
-        "Les Fidji : Récifs Coralliens et Viti Levu",
-        [
-            "islands",
-            "oceania"
-        ]
+        "Japanese Inland Sea & Seto Coast: Maritime Islands, Tidal Whirlpools & Shikoku Ridges",
+        "Mer Interieure de Seto : Iles Littorales et Tourbillons de Maree",
+        ["seas", "japan"]
     ],
     [
-        "Tahiti & French Polynesian Coral Lagoons",
-        "Tahiti et les Lagons Coralliens de Polynésie Française",
-        [
-            "islands",
-            "france"
-        ]
+        "Mexican Central Highlands & Trans-Mexican Volcanic Belt: Bajio Plains, Agave Valleys & Canyons",
+        "Hauts-Plateaux du Mexique et Ceinture Neovolcanique : Plaines du Bajio",
+        ["plateaus", "mexico"]
     ],
     [
-        "New Zealand South Island Sounds & Fjords",
-        "Les Fjords et Sounds de l'Île du Sud Néo-Zélandaise",
-        [
-            "islands",
-            "new-zealand"
-        ]
+        "Deccan Plateau & Western Ghats: Basalt Traps, Godavari Headwaters & Rainshadow Forests",
+        "Plateau du Deccan et Ghats Occidentaux : Trapps Basaltiques et Forets",
+        ["plateaus", "india"]
     ],
     [
-        "Mallorca & Menorca: Balearic Coves & Tramuntana",
-        "Majorque et Minorque : Calanques et Tramuntana",
-        [
-            "islands",
-            "spain"
-        ]
+        "Guadalquivir River Basin: Andalusian Lowlands, Donana Marshes & Sierra Morena",
+        "Bassin du Guadalquivir : Basses Terres Andalouses et Marais de Donana",
+        ["rivers", "spain"]
     ],
     [
-        "Crete: Gorge of Samaria, Ida Mountain & Harbors",
-        "La Crète : Gorges de Samaria, Mont Ida et Ports Vénitiens",
-        [
-            "islands",
-            "greece"
-        ]
+        "Khorat Plateau & Isan Wetlands: Mun River Basin, Sandstone Ranges & Mekong Borderlands",
+        "Plateau de Khorat et Zones Humides de l'Isan : Bassin de la Riviere Mun",
+        ["plateaus", "thailand"]
     ],
     [
-        "Bahamas Archipelago: Coral Cays & Turquoise Seas",
-        "Les Bahamas : Cayes Coralliennes et Mers Turquoises",
-        [
-            "islands",
-            "caribbean"
-        ]
+        "Annamite Range & Central Vietnamese Coasts: Truong Son Forests, Coastal Lagoons & Passes",
+        "Chaine Annamitique et Littoral du Centre Vietnam : Forets du Truong Son",
+        ["mountains", "vietnam"]
     ],
     [
-        "Jamaica: Blue Mountains, Waterfalls & Reggae Coasts",
-        "La Jamaïque : Blue Mountains, Cascades et Côtes Caraïbes",
-        [
-            "islands",
-            "caribbean"
-        ]
+        "Peloponnese Peninsula & Pindus Mountain Spine: Taygetus Ranges, Corinth Isthmus & Gulfs",
+        "Peninsule du Peloponnese et Massif du Pinde : Monts Taygete et Isthme",
+        ["peninsulas", "greece"]
     ],
     [
-        "Puerto Rico: El Yunque Rainforest & Bio Bays",
-        "Porto Rico : Forêt d'El Yunque et Baies Bioluminescentes",
-        [
-            "islands",
-            "usa"
-        ]
+        "Sichuan Basin & Red Sandstone Valleys: Min River, Mount Emei & Dujiangyan Watershed",
+        "Bassin du Sichuan et Vallees Rouges : Fleuve Min et Mont Emei",
+        ["basins", "china"]
     ],
     [
-        "Vancouver Island: Pacific Rainforests & Whales",
-        "L'Île de Vancouver : Forêts Pluviales et Baleines",
-        [
-            "islands",
-            "canada"
-        ]
+        "Ozark Plateau & Ouachita Mountains: Karst Springs, Boston Mountains & Interior Highlands",
+        "Plateau des Ozarks et Monts Ouachita : Karsts et Hautes Terres Interieures",
+        ["plateaus", "usa"]
     ],
     [
-        "Canary Islands: Teide Volcano & Subtropical Dunes",
-        "Les Îles Canaries : Le Teide et Dunes Subtropicales",
-        [
-            "islands",
-            "spain"
-        ]
+        "Anatolian High Plateau & Taurus Ranges: Lake Tuz Endorheic Basin & Cilician Gates",
+        "Hauts Plateaux d'Anatolie et Monts Taurus : Bassin du Lac Tuz",
+        ["plateaus", "turkey"]
     ],
     [
-        "Faroe Islands: North Atlantic Cliffs & Sea Stacks",
-        "Les Îles Féroé : Falaises et Aiguilles de l'Atlantique Nord",
-        [
-            "islands",
-            "denmark"
-        ]
+        "Mount Lebanon Range & Beqaa Valley: Limestone Pinnacles, Litani River & Anti-Lebanon",
+        "Chaine du Mont-Liban et Vallee de la Bekaa : Vallees du Litani",
+        ["mountains", "lebanon"]
     ],
     [
-        "Niagara Falls: Horseshoe, American & Bridal Veil",
-        "Les Chutes du Niagara : Fer à Cheval, Voile de la Mariée",
-        [
-            "waterfalls",
-            "north-america"
-        ]
+        "Rif Mountains & Moroccan Atlantic Coastal Plains: Sebou River Basin, Cork Forests & Meseta",
+        "Monts du Rif et Plaines Atlantiques du Maroc : Bassin du Sebou",
+        ["mountains", "morocco"]
     ],
     [
-        "Iguazu Falls: Devil Throat & Rainforest Cascades",
-        "Les Chutes d'Iguazú : Gorge du Diable et Cascades Tropicales",
-        [
-            "waterfalls",
-            "south-america"
-        ]
+        "Amazon River Basin & Tropical Rainforests: Solimoes, Rio Negro & Varzea Ecosystems",
+        "Bassin Versant de l'Amazone : Fleuves Solimoes, Rio Negro et Varzeas",
+        ["rainforests", "brazil"]
     ],
     [
-        "Mount Kilimanjaro: Triple Volcano & African Peak",
-        "Le Kilimandjaro : Triple Volcan et Plus Haut Sommet Africain",
-        [
-            "mountains",
-            "africa"
-        ]
-    ],
-    [
-        "Matterhorn & Iconic Alpine Pyramid Peaks",
-        "Le Cervin et les Sommets Pyramidaux des Alpes",
-        [
-            "mountains",
-            "europe"
-        ]
-    ],
-    [
-        "Halong Bay: Limestone Karsts & Emerald Waters",
-        "La Baie d'Along : Karsts Calcaires et Eaux Émeraudes",
-        [
-            "landforms",
-            "vietnam"
-        ]
-    ],
-    [
-        "Pamukkale: Travertine Terraces & Thermal Pools",
-        "Pamukkale : Terrasses de Travertin et Eaux Thermales",
-        [
-            "nature",
-            "turkey"
-        ]
-    ],
-    [
-        "Dead Sea Mineral Waters & Lowest Land Elevation",
-        "La Mer Morte : Eaux Minérales et Point le Plus Bas du Globe",
-        [
-            "lakes",
-            "middle-east"
-        ]
-    ],
-    [
-        "Salar de Uyuni: World Largest Salt Flat",
-        "Le Salar d'Uyuni : Le Plus Grand Désert de Sel du Monde",
-        [
-            "deserts",
-            "bolivia"
-        ]
-    ],
-    [
-        "Cappadocia: Fairy Chimneys & Underground Cities",
-        "La Cappadoce : Cheminées de Fée et Cités Souterraines",
-        [
-            "landforms",
-            "turkey"
-        ]
-    ],
-    [
-        "Iguazu Falls: Argentine-Brazilian Rainforest Cataracts",
-        "Le Grand Trou Bleu et les Atolls du Belize",
-        [
-            "marine",
-            "central-america"
-        ]
-    ],
-    [
-        "Cliffs of Moher & Wild Atlantic Way Coast",
-        "Les Falaises de Moher et la Côte Sauvage d'Irlande",
-        [
-            "coasts",
-            "ireland"
-        ]
-    ],
-    [
-        "Giant Causeway & Basalt Columns Coastline",
-        "La Chaussée des Géants et ses Colonnes de Basalte",
-        [
-            "geology",
-            "uk"
-        ]
-    ],
-    [
-        "Lake Como & Glacial Alpine Villas",
-        "Le Lac de Côme et les Rives Alpines Élégantes",
-        [
-            "lakes",
-            "italy"
-        ]
-    ],
-    [
-        "Banff & Jasper: Canadian Rocky Mountain Parks",
-        "Banff et Jasper : Joyaux des Rocheuses Canadiennes",
-        [
-            "parks",
-            "canada"
-        ]
-    ],
-    [
-        "Yellowstone Geysers: Old Faithful & Grand Prismatic",
-        "Les Geysers de Yellowstone : Old Faithful et Grand Prismatic",
-        [
-            "parks",
-            "usa"
-        ]
+        "Pampas Grasslands & Argentine Humid Plains: Ombu Savannas, Parana Lowlands & Fertile Soils",
+        "Plaines de la Pampa et Terres Humides Argentines : Savanes Fertiles",
+        ["grasslands", "argentina"]
+    ],
+    [
+        "Korean Peninsula Geomorphology: Taebaek Mountain Spine, West Coast Mudflats & Yellow Sea",
+        "Geomorphologie de la Peninsule Coreenne : Monts Taebaek et Vasières",
+        ["peninsulas", "korea"]
+    ],
+    [
+        "Pennines & Yorkshire Dales: Limestone Pavements, Gritstone Edges & Northern English Moors",
+        "Chaine des Pennines et Yorkshire Dales : Pavements Calcaires du Nord",
+        ["hills", "uk"]
+    ],
+    [
+        "Black Forest & Upper Rhine Graben: Crystalline Massifs, Rift Valleys & Vosges Symmetry",
+        "Foret-Noire et Fosse Rhenan : Massifs Cristallins et Fosses d'Effondrement",
+        ["forests", "germany"]
+    ],
+    [
+        "Ardennes Uplands & Meuse Gorge: Hercynian Schists, Dense Deciduous Forests & Belgian Karst",
+        "Hauts Plateaux Ardennais et Gorge de la Meuse : Schistes Hercyniens",
+        ["forests", "belgium"]
+    ],
+    [
+        "Hawaiian Volcanic Chain: Shield Volcanoes, Kilauea Basalts & Coral Reef Ecology",
+        "Archipel Volcanique d'Hawai : Volcans Boucliers et Laves Basaltiques",
+        ["volcanoes", "islands"]
+    ],
+    [
+        "Lesser Sunda Islands: Wallace Line Biogeography, Komodo Dragons & Volcanic Arcs",
+        "Petites Iles de la Sonde : Ligne de Wallace et Arcs Volcaniques",
+        ["islands", "indonesia"]
+    ],
+    [
+        "Madagascar Island Bioregions: Spiny Forests, Tsingy Formations & Endemic Lemur Habitats",
+        "Bioregions de Madagascar : Forets Epineuses et Habitats de Lemuriens",
+        ["islands", "madagascar"]
+    ],
+    [
+        "Icelandic Volcanic Plateau: Mid-Atlantic Rift, Vatnajokull Ice Cap & Basalt Columns",
+        "Plateau Volcanique d'Islande : Rift Medio-Atlantique et Calotte Glaciaire",
+        ["islands", "iceland"]
+    ],
+    [
+        "Cyclades Archipelago: Aegean Volcanic Arcs, Caldera Cliffs & Submerged Terranes",
+        "Archipel des Cyclades : Arcs Volcaniques Egeens et Falaises de Caldeira",
+        ["islands", "greece"]
+    ],
+    [
+        "Sicilian Apennines & Mount Etna Volcanology: Peloritani, Madonie & Mediterranean Littoral",
+        "Apennins Siciliens et Volcanisme de l'Etna : Monts Madonies et Peloritains",
+        ["islands", "italy"]
+    ],
+    [
+        "Balearic Islands & Mallorca Tramuntana: Serres de Llevant, Pine Forests & Karst Coves",
+        "Iles Baleares et Tramuntana de Majorque : Forets de Pins et Calanques",
+        ["islands", "spain"]
+    ],
+    [
+        "Fiji Archipelago & Melanesian Coral Platforms: Viti Levu Highlands, Sigatoka Dunes & Reefs",
+        "Archipel des Fidji et Recifs Melanesiens : Hautes Terres de Viti Levu",
+        ["islands", "pacific"]
+    ],
+    [
+        "Society Islands & Tuamotu Atolls: Tahiti Volcanoes, Barrier Reef Lagoons & Polynesian Seamounts",
+        "Iles de la Societe et Atolls des Tuamotu : Volcans de Tahiti et Lagons",
+        ["islands", "polynesia"]
+    ],
+    [
+        "Southern Alps & Fiordland of New Zealand: Milford Sound, Tasman Glaciers & Alpine Faults",
+        "Alpes du Sud et Fiordland de Nouvelle-Zelande : Glaciers et Fjords",
+        ["mountains", "new-zealand"]
+    ],
+    [
+        "Cretan Highlands & White Mountains: Samaria Gorge, Lefka Ori & Libyan Sea Escarpments",
+        "Montagnes Blanches de Crete : Gorge de Samaria et Escarpements Marins",
+        ["mountains", "greece"]
+    ],
+    [
+        "Bahama Carbonate Platform & Coral Cays: Great Bahama Bank, Blue Holes & Tongue of the Ocean",
+        "Plateforme Carbonatee des Bahamas : Bancs de Corail et Trous Bleus",
+        ["islands", "caribbean"]
+    ],
+    [
+        "Blue Mountains of Jamaica: High Cloud Forests, Cockpit Country Karst & Caribbean Coastlines",
+        "Montagnes Bleues de Jamaique : Forets de Brume et Karst du Cockpit Country",
+        ["mountains", "caribbean"]
+    ],
+    [
+        "Puerto Rico Cordillera Central & Karst Belt: El Yunque Rainforest, Tanama Caves & Bio Bays",
+        "Cordillere Centrale de Porto Rico : Foret d'El Yunque et Baies Bioluminescentes",
+        ["mountains", "caribbean"]
+    ],
+    [
+        "Insular Mountains of Vancouver Island: Pacific Temperate Rainforests, Fjords & Georgia Strait",
+        "Montagnes Insulaires de l'Ile de Vancouver : Forets Pluviales Pacifiques",
+        ["islands", "canada"]
+    ],
+    [
+        "Canary Islands Archipelago: Mount Teide, Caldera de Taburiente & Subtropical Trade Winds",
+        "Archipel des Canaries : Pic du Teide et Caldeira de Taburiente",
+        ["islands", "spain"]
+    ],
+    [
+        "Faroe Islands Basalt Plateaus: Glacial Troughs, Atlantic Bird Cliffs & Sea Stacks",
+        "Plateaux Basaltiques des Feroe : Vallees Glaciaires et Falaises Atlantiques",
+        ["islands", "denmark"]
+    ],
+    [
+        "Appalachian Mountain System: Blue Ridge, Great Smoky Mountains & Ridge-and-Valley Karst",
+        "Systeme des Appalaches : Chaine Blue Ridge et Monts Great Smoky",
+        ["mountains", "north-america"]
+    ],
+    [
+        "Scandinavian Caledonides: Glaciated Fjords, Jotunheimen & Arctic Tundra",
+        "Caledonides Scandinaves : Fjords Glaciaires, Jotunheimen et Toundra Arctique",
+        ["mountains", "scandinavia"]
+    ],
+    [
+        "Atlas Mountain System of the Maghreb: High Atlas, Anti-Atlas & Saharan Rainshadow Boundaries",
+        "Systeme de l'Atlas au Maghreb : Haut Atlas, Anti-Atlas et Limites Sahariennes",
+        ["mountains", "north-africa"]
     ]
 ];
+
 const NEW_SCIENCE_TUPLES = [
     [
-        "Tyrannosaurus Rex & Cretaceous Apex Predators",
-        "Le Tyrannosaure Rex et les Prédateurs du Crétacé",
-        [
-            "dinosaurs",
-            "paleontology"
-        ]
-    ],
-    [
-        "Velociraptors & Feathered Theropod Hunters",
-        "Les Vélociraptors et les Théropodes à Plumes",
-        [
-            "dinosaurs",
-            "paleontology"
-        ]
-    ],
-    [
-        "Triceratops & Ceratopsian Horned Herbivores",
-        "Le Tricératops et les Herbivores à Cornes",
-        [
-            "dinosaurs",
-            "paleontology"
-        ]
-    ],
-    [
-        "Stegosaurus & Armored Plated Dinosaurs",
-        "Le Stégosaure et les Dinosaures à Plaques",
-        [
-            "dinosaurs",
-            "paleontology"
-        ]
-    ],
-    [
-        "Brachiosaurus & Titanosaur Sauropod Giants",
-        "Le Brachiosaure et les Sauropodes Géants",
-        [
-            "dinosaurs",
-            "paleontology"
-        ]
-    ],
-    [
-        "Pterosaurs: Quetzalcoatlus & Flying Reptiles",
-        "Les Ptérosaures : Du Quetzalcoatlus aux Reptiles Volants",
-        [
-            "dinosaurs",
-            "paleontology"
-        ]
-    ],
-    [
-        "Spinosaurus & Semi-Aquatic River Predators",
-        "Le Spinosaure et les Prédateurs Aquatiques",
-        [
-            "dinosaurs",
-            "paleontology"
-        ]
-    ],
-    [
-        "Ankylosaurus & Armored Club-Tailed Beasts",
-        "L'Ankylosaure et les Dinosaures Cuirassés",
-        [
-            "dinosaurs",
-            "paleontology"
-        ]
-    ],
-    [
-        "Woolly Mammoths & Pleistocene Ice Age Fauna",
-        "Les Mammouths Laineux et la Faune de l'Âge de Glace",
-        [
-            "ice-age",
-            "paleontology"
-        ]
-    ],
-    [
-        "Smilodon & Saber-Toothed Feline Predators",
-        "Le Smilodon et les Félins aux Dents de Sabre",
-        [
-            "ice-age",
-            "paleontology"
-        ]
-    ],
-    [
-        "Megalodon & Prehistoric Apex Marine Giants",
-        "Le Mégalodon et les Géants Marins Préhistoriques",
-        [
-            "marine",
-            "paleontology"
-        ]
-    ],
-    [
-        "Archaeopteryx & The Dinosaur-Bird Transition",
-        "L'Archéoptéryx et la Transition Dinosaure-Oiseau",
-        [
-            "evolution",
-            "paleontology"
-        ]
-    ],
-    [
-        "Chicxulub Asteroid Impact & Mass Extinctions",
-        "L'Impact de Chicxulub et l'Extinction de Masse",
-        [
-            "extinction",
-            "paleontology"
-        ]
+        "Triassic Period & Dawn of Dinosaurs: Pangea Climate, Archosaurs & First Theropods",
+        "Periode du Trias et Origine des Dinosaures : Climat de la Pangee et Archosaures",
+        ["paleontology", "fossils"]
     ],
     [
-        "Jurassic Marine Reptiles: Plesiosaurs & Ichthyosaurs",
-        "Les Reptiles Marins du Jurassique : Plésiosaures et Ichthyosaures",
-        [
-            "marine",
-            "paleontology"
-        ]
+        "Jurassic Period & Giant Sauropods: Morrison Formation, Stegosaurs & Ancient Flora",
+        "Periode du Jurassique et Grands Sauropodes : Formation de Morrison et Stegosaures",
+        ["paleontology", "dinosaurs"]
     ],
     [
-        "Fossilization Science: Amber, Molds & Petrified Wood",
-        "La Science de la Fossilisation : De l'Ambre aux Roches",
-        [
-            "geology",
-            "paleontology"
-        ]
+        "Cretaceous Apex Predators: Tyrannosaurids, Abelisaurids & Theropod Radiation",
+        "Grands Predateurs du Cretace : Tyrannosaurides et Abelisaurides",
+        ["paleontology", "predators"]
     ],
     [
-        "Ice Age Neanderthals & Early Homo Sapiens",
-        "Néandertaliens et Premiers Homo Sapiens de l'Âge de Glace",
-        [
-            "anthropology",
-            "evolution"
-        ]
+        "Ceratopsians & Hadrosaurs: Horned Crests, Duckbills & Herbivore Herds",
+        "Ceratopsiens et Hadrosaures : Herbivores a Cornes et a Bec de Canard",
+        ["paleontology", "herbivores"]
     ],
     [
-        "Trilobites & The Cambrian Explosion of Life",
-        "Les Trilobites et l'Explosion Cambrienne de la Vie",
-        [
-            "evolution",
-            "paleontology"
-        ]
+        "Pterosaurs & Prehistoric Flight: Quetzalcoatlus, Pterodactyls & Wing Anatomy",
+        "Pterosaures et Vol Prehistorique : Quetzalcoatlus et Anatomie Alaire",
+        ["paleontology", "flight"]
     ],
     [
-        "Carboniferous Giant Insects & Ancient Swamp Forests",
-        "Les Insectes Géants du Carbonifère et Forêts Primaires",
-        [
-            "evolution",
-            "paleontology"
-        ]
+        "Mesozoic Marine Reptiles: Ichthyosaurs, Plesiosaurs, Mosasaurs & Ancient Seas",
+        "Reptiles Marins du Mesozoique : Ichthyosaures, Plesiosaures et Mosasaures",
+        ["paleontology", "marine-life"]
     ],
     [
-        "Dimetrodon & Permian Synapsid Precursors",
-        "Le Dimétrodon et les Synapsides du Permien",
-        [
-            "evolution",
-            "paleontology"
-        ]
+        "Cenozoic Megaherbivores: Mammoths, Mastodons, Giant Ground Sloths & Megafauna",
+        "Megaherbivores du Cenozoique : Mammouths, Mastodontes et Paresseux Geants",
+        ["paleontology", "ice-age"]
     ],
     [
-        "Dromaeosaurs: Pack Hunting & Sickle Claws",
-        "Les Droméosauridés : Chasse en Meute et Griffes Faucilles",
-        [
-            "dinosaurs",
-            "paleontology"
-        ]
+        "Prehistoric Apex Carnivores: Smilodon, Dire Wolves, Megalodon & Terror Birds",
+        "Carnivores Prehistoriques d'Elite : Smilodons, Loups Geants et Megalodons",
+        ["paleontology", "carnivores"]
     ],
     [
-        "Allosaurus & Late Jurassic Apex Predators",
-        "L'Allosaure et les Prédateurs du Jurassique Supérieur",
-        [
-            "dinosaurs",
-            "paleontology"
-        ]
+        "Avian Evolution & Feathered Dinosaurs: Archaeopteryx, Enantiornithes & Origin of Birds",
+        "Evolution Aviaire et Dinosaures a Plumes : Archaeopteryx et Origine des Oiseaux",
+        ["evolution", "birds"]
     ],
     [
-        "Parasaurolophus & Crested Hadrosaur Vocalizations",
-        "Le Parasaurolophus et les Hadrosaures à Crête",
-        [
-            "dinosaurs",
-            "paleontology"
-        ]
+        "Mass Extinction Events: Big Five, Permian-Triassic Great Dying & K-Pg Impact",
+        "Grandes Extinctions de Masse : Les Cinq Grandes Crises et l'Impact K-Pg",
+        ["geology", "extinction"]
     ],
     [
-        "Carnotaurus & Horned South American Abelisaurids",
-        "Le Carnotosaure et les Abélisauridés Cornus",
-        [
-            "dinosaurs",
-            "paleontology"
-        ]
+        "Cambrian Explosion & Paleozoic Life: Burgess Shale, Trilobites & Early Marine Phyla",
+        "Explosion Cambrienne et Faune Paleozoique : Schistes de Burgess et Trilobites",
+        ["paleontology", "evolution"]
     ],
     [
-        "Iguanodon & The Dawn of Dinosaur Discoveries",
-        "L'Iguanodon et les Premières Découvertes de Dinosaures",
-        [
-            "dinosaurs",
-            "paleontology"
-        ]
+        "Carboniferous Era & Giant Arthropods: Coal Forests, High Oxygen & Meganeura",
+        "Ere Carbonifere et Arthropodes Geants : Forets Houilleres et Meganeura",
+        ["paleontology", "insects"]
     ],
     [
-        "Pleistocene Mega-Fauna: Giant Sloths & Glyptodonts",
-        "La Mégafaune du Pléistocène : Paresseux Géants et Glyptodons",
-        [
-            "ice-age",
-            "paleontology"
-        ]
+        "Permian Period & Synapsids: Dimetrodon, Therapsids & Pre-Mesozoic Evolution",
+        "Periode du Permien et Synapsides : Dimetrodons et Therapsides",
+        ["paleontology", "synapsids"]
     ],
     [
-        "Perseverance Rover & Ingenuity Helicopter on Mars",
-        "Le Rover Perseverance et l'Hélicoptère Ingenuity sur Mars",
-        [
-            "space",
-            "mars"
-        ]
+        "Fossilization & Taphonomy: Amber Inclusions, Permineralization & Trace Fossils",
+        "Fossilisation et Taphonomie : Inclusions d'Ambre et Traces Fossiles",
+        ["geology", "fossils"]
     ],
     [
-        "Curiosity Rover: Gale Crater Science Discoveries",
-        "Le Rover Curiosity et les Découvertes du Cratère Gale",
-        [
-            "space",
-            "mars"
-        ]
+        "Human Evolution & Hominins: Australopithecus, Neanderthals & Homo Sapiens Roots",
+        "Evolution Humaine et Hominines : Australopitheques, Neandertaliens et Origines",
+        ["anthropology", "evolution"]
     ],
     [
-        "Olympus Mons & Valles Marineris Mars Geography",
-        "Le Mont Olympus et les Canyons Martiens de Valles Marineris",
-        [
-            "space",
-            "mars"
-        ]
+        "Epigenetics & Chromatin Dynamics: DNA Methylation, Histone Codes & Gene Regulation",
+        "Epigenetique et Dynamique de la Chromatine : Methylation de l'ADN et Histones",
+        ["genetics", "biology"]
     ],
     [
-        "The Sun: Solar Flares, Coronas & Nuclear Fusion",
-        "Le Soleil : Éruptions Solaires, Couronne et Fusion Nucléaire",
-        [
-            "astronomy",
-            "space"
-        ]
+        "Metabolomics & Cellular Metabolism: Glycolysis, Krebs Cycle & Lipid Pathways",
+        "Metabolomique et Metabolisme Cellulaire : Glycolyse, Cycle de Krebs et Lipides",
+        ["biochemistry", "metabolism"]
     ],
     [
-        "Planet Mercury: Craters, Caloris Basin & Core",
-        "La Planète Mercure : Cratères, Bassin Caloris et Noyau",
-        [
-            "astronomy",
-            "space"
-        ]
+        "CRISPR & Gene Editing Technologies: Cas9, Guide RNAs & Genomic Engineering",
+        "CRISPR et Technologies d'Edition Genique : Cas9, ARN Guides et Ingenierie",
+        ["biotechnology", "genetics"]
     ],
     [
-        "Planet Venus: Toxic Atmospheres & Super-Rotation",
-        "La Planète Vénus : Atmosphère Toxique et Effet de Serre",
-        [
-            "astronomy",
-            "space"
-        ]
+        "Synthetic Biology & Bioengineering: Engineered Plasmids, Bio-Bricks & Gene Drives",
+        "Biologie Synthetique et Bio-Ingenierie : Plasmides Artificiels et Bio-Briques",
+        ["biotechnology", "engineering"]
     ],
     [
-        "Earth Magnetic Dynamo, Van Allen Belts & Aurora",
-        "La Magnétosphère Terrestre, Ceintures de Van Allen et Aurores",
-        [
-            "geophysics",
-            "earth"
-        ]
+        "Stem Cell Biology & Regenerative Medicine: Pluripotency, Blastocysts & Organoids",
+        "Cellules Souches et Medecine Regenerative : Pluripotence et Organoides",
+        ["medicine", "cells"]
     ],
     [
-        "Earth Moon: Impact Basins, Regolith & Lunar Phases",
-        "La Lune : Bassins d'Impact, Régolithe et Phases Lunaires",
-        [
-            "astronomy",
-            "moon"
-        ]
+        "Protein Folding & Structural Proteomics: Chaperones, Prions & Crystallography",
+        "Repliement des Proteines et Proteomique : Chaperonnes et Cristallographie",
+        ["biochemistry", "proteins"]
     ],
     [
-        "Planet Jupiter: Great Red Spot & Gas Giants",
-        "La Planète Jupiter : La Grande Tache Rouge et Gaz Géants",
-        [
-            "astronomy",
-            "space"
-        ]
+        "Microbial Genomics & Metagenomics: Human Microbiome, 16S rRNA & Bacterial Flora",
+        "Genomique Microbienne et Metagenomique : Microbiote Humain et Flore Bacterienne",
+        ["microbiology", "genomics"]
     ],
     [
-        "Galilean Moons: Io Volcanism to Europa Ice Oceans",
-        "Les Lunes Galiléennes : Du Volcanisme d'Io à l'Océan d'Europe",
-        [
-            "astronomy",
-            "space"
-        ]
+        "Immunology & Adaptive Immunity: T-Cells, B-Cells, Antibodies & Major Histocompatibility",
+        "Immunologie et Immunite Adaptative : Lymphocytes T, B et Anticorps",
+        ["immunology", "medicine"]
     ],
     [
-        "Planet Saturn: Rings Dynamics & Cassini Secrets",
-        "La Planète Saturne : Dynamique des Anneaux et Mission Cassini",
-        [
-            "astronomy",
-            "space"
-        ]
+        "Neurobiology & Synaptic Transmission: Action Potentials, Neurotransmitters & Ion Channels",
+        "Neurobiologie et Transmission Synaptique : Potentiels d'Action et Canaux Ioniques",
+        ["neuroscience", "biology"]
     ],
     [
-        "Titan: Saturn Methane Lakes & Dense Nitrogen Sky",
-        "Titan : Les Lacs de Méthane et l'Atmosphère Dense",
-        [
-            "astronomy",
-            "space"
-        ]
+        "Developmental Biology & Morphogenesis: Homeobox Genes, Embryogenesis & Cell Fate",
+        "Biologie du Developpement et Morphogenese : Genes Hox et Embryogenese",
+        ["biology", "development"]
     ],
     [
-        "Planet Uranus: Retrograde Tilted Magnetic Giant",
-        "La Planète Uranus : Géante Glacée et Rotation Inclinée",
-        [
-            "astronomy",
-            "space"
-        ]
+        "Polymer Chemistry & Macromolecules: Plastics, Synthetic Fibers & Polymerization Kinetics",
+        "Chimie des Polymeres et Macromolecules : Plastiques et Polymerisation",
+        ["chemistry", "materials"]
     ],
     [
-        "Planet Neptune: Great Dark Spots & Supersonic Winds",
-        "La Planète Neptune : Taches Sombres et Vents Supersoniques",
-        [
-            "astronomy",
-            "space"
-        ]
+        "Coordination Chemistry & Transition Metals: Crystal Field Theory, Ligands & Chelation",
+        "Chimie de Coordination et Metaux de Transition : Theore du Champ Cristallin",
+        ["chemistry", "inorganic"]
     ],
     [
-        "Pluto & New Horizons Kuiper Belt Discoveries",
-        "Pluton et les Découvertes de la Sonde New Horizons",
-        [
-            "astronomy",
-            "space"
-        ]
+        "Electrochemistry & Redox Reactions: Galvanic Cells, Battery Electrolytes & Corrosion",
+        "Electrochimie et Reactions d'Oxydoreduction : Piles Galvaniques et Batteries",
+        ["chemistry", "energy"]
     ],
     [
-        "Asteroid Belt: Ceres, Vesta & Planetesimals",
-        "La Ceinture d'Astéroïdes : Cérès, Vesta et Planétésimaux",
-        [
-            "astronomy",
-            "space"
-        ]
+        "Thermodynamics & Statistical Mechanics: Entropy, Enthalpy & Free Energy Landscapes",
+        "Thermodynamique et Mecanique Statistique : Entropie, Enthalpie et Energie Libre",
+        ["physics", "thermodynamics"]
     ],
     [
-        "Halley Comet & Deep Space Oort Cloud Secrets",
-        "La Comète de Halley et les Mystères du Nuage d'Oort",
-        [
-            "astronomy",
-            "space"
-        ]
+        "Chemical Kinetics & Catalysis: Reaction Rates, Activation Energy & Enzyme Action",
+        "Cinetique Chimique et Catalyse : Vitesse de Reaction et Energie d'Activation",
+        ["chemistry", "kinetics"]
     ],
     [
-        "James Webb Space Telescope Deep Cosmic Discoveries",
-        "Le Télescope Spatial James Webb et le Cosmos Profond",
-        [
-            "astronomy",
-            "space"
-        ]
+        "Organic Synthesis & Reaction Mechanisms: Electrophiles, Nucleophiles & Carbon Skeletons",
+        "Synthese Organique et Mecanismes : Electrophiles et Nucleophiles",
+        ["chemistry", "organic"]
     ],
     [
-        "Voyager 1 & 2: Interstellar Boundary Missions",
-        "Les Sondes Voyager 1 et 2 et la Frontière Interstellaire",
-        [
-            "space",
-            "nasa"
-        ]
+        "Materials Science & Nanotechnology: Graphene, Carbon Nanotubes & Quantum Dots",
+        "Science des Materiaux et Nanotechnologies : Graphene et Boites Quantiques",
+        ["nanotechnology", "materials"]
     ],
     [
-        "Hubble Space Telescope Three Decades of Imaging",
-        "Trente Ans d'Images Célestes avec le Télescope Hubble",
-        [
-            "astronomy",
-            "space"
-        ]
+        "Superconductivity & Quantum Materials: Cooper Pairs, Meissner Effect & High-Tc Ceramics",
+        "Supraconductivite et Materiaux Quantiques : Paires de Cooper et Effet Meissner",
+        ["physics", "quantum"]
     ],
     [
-        "Exoplanet Hunting: Transit Method & Kepler Archives",
-        "La Chasse aux Exoplanètes : Méthode des Transits et Kepler",
-        [
-            "astronomy",
-            "exoplanets"
-        ]
+        "Semiconductor Physics & Band Theory: Doping, P-N Junctions & Transistor Gates",
+        "Physique des Semiconducteurs et Theorie des Bandes : Jonctions P-N et Transistors",
+        ["physics", "electronics"]
     ],
     [
-        "Supermassive Black Holes: Event Horizons & M87",
-        "Les Trous Noirs Supermassifs : Horizons des Événements et M87",
-        [
-            "astrophysics",
-            "black-holes"
-        ]
+        "Colloid & Interface Science: Emulsions, Surfactants, Brownian Motion & Surface Tension",
+        "Science des Colloides et Interfaces : Emulsions, Tensioactifs et Mouvement Brownien",
+        ["chemistry", "interfaces"]
     ],
     [
-        "Neutron Stars: Pulsars, Magnetars & Density Limits",
-        "Étoiles à Neutrons : Pulsars, Magnétars et Densité Extrême",
-        [
-            "astrophysics",
-            "stars"
-        ]
+        "General Relativity & Gravitation: Spacetime Curvature, Gravitational Lensing & Geodesics",
+        "Relativite Generale et Gravitation : Courbure Spatiotemporelle et Ondes",
+        ["physics", "relativity"]
     ],
     [
-        "Supernovae Explosions & Chemical Element Synthesis",
-        "Explosions de Supernovae et Synthèse des Éléments Chimiques",
-        [
-            "astrophysics",
-            "chemistry"
-        ]
+        "Quantum Mechanics Foundations: Wave-Particle Duality, Uncertainty Principle & Entanglement",
+        "Fondements de la Mecanique Quantique : Dualite Onde-Corpuscule et Intrication",
+        ["physics", "quantum"]
     ],
     [
-        "Exoplanets: Kepler, James Webb & Habitable Zones",
-        "Le Fond Diffus Cosmologique et l'Expansion de l'Univers",
-        [
-            "cosmology",
-            "physics"
-        ]
+        "Quantum Electrodynamics & Field Theory: Feynman Diagrams, Virtual Particles & Gauge Bosons",
+        "Electrodynamique Quantique et Theorie des Champs : Diagrammes de Feynman",
+        ["physics", "particles"]
     ],
     [
-        "Human Heart: Ventricles, Valves & Cardiac Cycles",
-        "Le Cœur Humain : Cavités, Valvules et Cycles Cardiaques",
-        [
-            "anatomy",
-            "medicine"
-        ]
+        "Nuclear Physics & Radioactivity: Alpha, Beta, Gamma Decay & Half-Life Kinetics",
+        "Physique Nucleaire et Radioactivite : Desintegrations Alpha, Beta et Gamma",
+        ["physics", "nuclear"]
     ],
     [
-        "Human Brain Architecture: Lobes, Cortex & Synapses",
-        "L'Architecture Cérébrale : Lobes, Cortex et Synapses",
-        [
-            "anatomy",
-            "neuroscience"
-        ]
+        "Astrophysics & Stellar Evolution: Main Sequence, Supernovae, White Dwarfs & Neutron Stars",
+        "Astrophysique et Evolution Stellaire : Supernovae et Etoiles a Neutrons",
+        ["astronomy", "astrophysics"]
     ],
     [
-        "Nervous System: Action Potentials & Reflex Arcs",
-        "Le Système Nerveux : Potentiels d'Action et Arcs Réflexes",
-        [
-            "anatomy",
-            "neuroscience"
-        ]
+        "Black Holes & Gravitational Physics: Event Horizons, Hawking Radiation & Singularity Theorems",
+        "Trous Noirs et Physique Gravitationnelle : Horizons des Evenements et Rayonnement",
+        ["astronomy", "black-holes"]
     ],
     [
-        "Neuroscience: Neurons, Synapses & Human Memory",
-        "L'Appareil Respiratoire : Alvéoles et Échanges Gazeux",
-        [
-            "anatomy",
-            "physiology"
-        ]
+        "Observational Cosmology & The Big Bang: Cosmic Microwave Background, Dark Energy & Hubble Constant",
+        "Cosmologie Observationnelle et Big Bang : Fond Diffus Cosmologique et Energie Noire",
+        ["cosmology", "astronomy"]
     ],
     [
-        "Human Skeleton: 206 Bones & Articular Joints",
-        "Le Squelette Humain : 206 Os et Articulations",
-        [
-            "anatomy",
-            "skeleton"
-        ]
+        "Exoplanets & Planetary Systems: Radial Velocity, Transit Photometry & Habitable Zones",
+        "Exoplanetes et Systemes Planetaires : Vitesse Radiale et Zones Habitables",
+        ["astronomy", "planets"]
     ],
     [
-        "Digestive Tract Anatomy: From Stomach to Colon",
-        "Le Tractus Digestif : De l'Estomac au Côlon",
-        [
-            "anatomy",
-            "digestion"
-        ]
+        "Solar Physics & Space Weather: Coronal Mass Ejections, Sunspots & Solar Wind Dynamics",
+        "Physique Solaire et Meteorologie Spatiale : Taches Solaires et Vent Solaire",
+        ["astronomy", "sun"]
     ],
     [
-        "Human Liver: Metabolic Pathways & Detoxification",
-        "Le Foie Humain : Fonctions Métaboliques et Détoxification",
-        [
-            "anatomy",
-            "organs"
-        ]
+        "Orbital Mechanics & Astrodynamics: Keplerian Orbits, Hohmann Transfers & Escape Velocity",
+        "Mecanique Orbitale et Astrodynamique : Orbites Kepleriennes et Transferts d'Hohmann",
+        ["physics", "spaceflight"]
     ],
     [
-        "Human Kidneys: Nephrons & Blood Osmoregulation",
-        "Les Reins Humains : Néphrons et Osmorégulation du Sang",
-        [
-            "anatomy",
-            "organs"
-        ]
+        "Plasma Physics & Fusion Energy: Tokamaks, Magnetic Confinement & Stellarators",
+        "Physique des Plasmas et Fusion Nucleaire : Tokamaks et Confinement Magnetique",
+        ["physics", "energy"]
     ],
     [
-        "Immune System Anatomy: Lymph Nodes & Antibodies",
-        "Le Système Immunitaire : Ganglions Lymphatiques et Anticorps",
-        [
-            "anatomy",
-            "immunology"
-        ]
+        "Optics & Laser Physics: Coherence, Photonic Crystals, Fiber Transmission & Diffraction",
+        "Optique et Physique des Lasers : Coherence, Cristaux Photoniques et Fibres",
+        ["physics", "optics"]
     ],
     [
-        "Endocrine System: Thyroid, Pituitary & Hormones",
-        "Le Système Endocrinien : Thyroïde, Hypophyse et Hormones",
-        [
-            "anatomy",
-            "endocrinology"
-        ]
+        "Acoustics & Wave Phenomena: Doppler Effect, Resonance, Sonar & Ultrasonic Waves",
+        "Acoustique et Phenomenes Ondulatoires : Effet Doppler, Resonance et Ultrasons",
+        ["physics", "acoustics"]
     ],
     [
-        "Human Eye Optics: Retina, Cones & Color Vision",
-        "L'Optique de l'Œil Humain : Rétine, Cônes et Vision des Couleurs",
-        [
-            "anatomy",
-            "vision"
-        ]
+        "Fluid Dynamics & Aerodynamics: Navier-Stokes, Bernoulli Principle & Boundary Layers",
+        "Dynamique des Fluides et Aerodynamique : Equations de Navier-Stokes et Bernoulli",
+        ["physics", "aerodynamics"]
     ],
     [
-        "Human Ear Mechanics: Cochlea & Balance Canals",
-        "La Mécanique de l'Oreille : Cochlée et Canaux d'Équilibre",
-        [
-            "anatomy",
-            "hearing"
-        ]
+        "Chaos Theory & Complex Systems: Lorenz Attractor, Butterfly Effect & Fractals",
+        "Theorie du Chaos et Systemes Complexes : Attracteur de Lorenz et Fractales",
+        ["mathematics", "physics"]
     ],
     [
-        "Human Blood: Red Cells, Platelets & ABO Groups",
-        "Le Sang Humain : Globules Rouges, Plaquettes et Groupes ABO",
-        [
-            "anatomy",
-            "hematology"
-        ]
+        "Plate Tectonics & Orogeny: Subduction Zones, Continental Drift & Mountain Building",
+        "Tectonique des Plaques et Orogenese : Zones de Subduction et Derive des Continents",
+        ["geology", "earth"]
     ],
     [
-        "Immunology: Antibodies, T-Cells, Pathogens & Vaccines",
-        "Le Système Musculaire Humain : Muscles Striés, Lisses et Cardiaque",
-        [
-            "anatomy",
-            "muscles"
-        ]
+        "Hydrology & Hydrogeology: Aquifers, Watershed Dynamics & Groundwater Hydrology",
+        "Hydrologie et Hydrogeologie : Aquiferes, Bassins Versants et Nappes Phreatiques",
+        ["earth-science", "water"]
     ],
     [
-        "Human Skin: Epidermis Layers & Thermoregulation",
-        "La Peau Humaine : Couches de l'Épiderme et Thermorégulation",
-        [
-            "anatomy",
-            "dermatology"
-        ]
+        "Meteorology & Atmospheric Dynamics: Coriolis Effect, Jet Streams & Frontal Systems",
+        "Meteorologie et Dynamique Atmospherique : Force de Coriolis et Courants-Jets",
+        ["meteorology", "atmosphere"]
     ],
     [
-        "Photosynthesis: Chloroplasts & Solar Energy Capture",
-        "La Respiration Cellulaire : Cycle de Krebs et Production d'ATP",
-        [
-            "biology",
-            "biochemistry"
-        ]
+        "Ocean Circulation & Marine Currents: Thermohaline Conveyor, Gyres & Upwelling",
+        "Circulation Oceanique et Courants Marins : Boucle Thermohaline et Gyres",
+        ["oceanography", "seas"]
     ],
     [
-        "Human Genetics: 23 Chromosome Pairs & Karyotypes",
-        "Génétique Humaine : 23 Paires de Chromosomes et Caryotypes",
-        [
-            "genetics",
-            "dna"
-        ]
+        "Glaciology & Cryospheric Science: Ice Caps, Moraines, Permafrost & Glacier Flow",
+        "Glaciologie et Cryosphere : Calottes Glaciaires, Moraines et Permafrost",
+        ["glaciology", "ice"]
     ],
     [
-        "Epigenetics: DNA Methylation & Gene Expression",
-        "L'Épigénétique : Méthylation de l'ADN et Expression des Gènes",
-        [
-            "genetics",
-            "biology"
-        ]
+        "Climatology & Paleoclimate Probes: Ice Core Analysis, Dendrochronology & Milankovitch Cycles",
+        "Climatologie et Paleoclimats : Carottes de Glace et Cycles de Milankovitch",
+        ["climatology", "climate"]
     ],
     [
-        "Autonomic Nervous System: Sympathetic & Vagus Nerve",
-        "Le Système Nerveux Autonome : Sympathique et Nerf Vague",
-        [
-            "neuroscience",
-            "anatomy"
-        ]
+        "Geochemistry & Radiometric Dating: Carbon-14, Uranium-Lead & Isotope Geochemistry",
+        "Geochimie et Datation Radiometrique : Carbone 14 et Geochimie Isotopique",
+        ["geochemistry", "dating"]
     ],
     [
-        "Pancreas Anatomy: Insulin, Glucagon & Digestion",
-        "Le Pancréas : Insuline, Glucagon et Digestion",
-        [
-            "anatomy",
-            "endocrinology"
-        ]
+        "Soil Science & Pedology: Soil Horizons, Humus, Biogeochemical Cycling & Erosion",
+        "Science du Sol et Pedologie : Horizons Pedologiques, Humus et Cycles",
+        ["geology", "soil"]
     ],
     [
-        "Circulatory Blood Vessels: Arteries, Capillaries & Veins",
-        "Le Réseau Circulatoire : Artères, Capillaires et Veines",
-        [
-            "anatomy",
-            "cardiology"
-        ]
+        "Forest Ecology & Dendrology: Canopy Layers, Forest Succession & Mycorrhizal Networks",
+        "Ecologie Forestiere et Dendrologie : Canopee et Reseaux Mycorhiziens",
+        ["ecology", "forests"]
     ],
     [
-        "Human Spleen & Lymphatic System Functions",
-        "La Rate Humaine et le Système Lymphatique",
-        [
-            "anatomy",
-            "organs"
-        ]
+        "Marine Biology & Abyssal Ecosystems: Hydrothermal Vents, Bioluminescence & Benthos",
+        "Biologie Marine et Abysses : Sources Hydrothermales et Bioluminescence",
+        ["marine-biology", "oceans"]
     ],
     [
-        "Microbiome Ecology: Gut Flora & Human Health",
-        "L'Écologie du Microbiote : Flore Intestinale et Santé",
-        [
-            "biology",
-            "microbiology"
-        ]
+        "Conservation Biology & Biodiversity: Island Biogeography, Extinction Depths & Keystone Species",
+        "Biologie de la Conservation et Biodiversite : Especes Clefs de Voute",
+        ["ecology", "conservation"]
     ],
     [
-        "Bone Marrow & Stem Cell Hematopoiesis",
-        "Moelle Osseuse et Hématopoïèse des Cellules Souches",
-        [
-            "anatomy",
-            "hematology"
-        ]
+        "Ecotoxicology & Environmental Chemistry: Bioaccumulation, Heavy Metals & Persistent Pollutants",
+        "Ecotoxicologie et Chimie Environnementale : Bioaccumulation et Polluants",
+        ["toxicology", "environment"]
     ],
     [
-        "DNA Replication Mechanisms: Polymerase & Telomeres",
-        "Mécanismes de Réplication de l'ADN : Polymérases et Télomères",
-        [
-            "genetics",
-            "molecular-biology"
-        ]
+        "Speleology & Karst Hydrochemistry: Carbonate Dissolution, Speleothems & Subterranean Streams",
+        "Speleologie et Hydrochimie Karstique : Dissolution Carbonatee et Stalactites",
+        ["geology", "caves"]
     ],
     [
-        "Gutenberg Movable Type & The Print Revolution",
-        "L'Imprimerie de Gutenberg et la Révolution de l'Écrit",
-        [
-            "inventions",
-            "history"
-        ]
+        "Biogeography & Biome Distributions: Wallace Line, Latitudinal Diversity Gradients & Endemism",
+        "Biogeographie et Distribution des Biomes : Ligne de Wallace et Endemisme",
+        ["biology", "biogeography"]
     ],
     [
-        "Thomas Edison & The Incandescent Electric Bulb",
-        "Thomas Edison et l'Ampoule Électrique à Incandescence",
-        [
-            "inventions",
-            "electricity"
-        ]
+        "Renewable Energy Technology: Photovoltaics, Wind Turbine Aerodynamics & Geothermal Enthalpy",
+        "Technologies des Energies Renouvelables : Photovoltaique et Eolien",
+        ["engineering", "energy"]
     ],
     [
-        "Nikola Tesla: Alternating Current & Induction Motors",
-        "Nikola Tesla : Courant Alternatif et Moteurs à Induction",
-        [
-            "inventions",
-            "electricity"
-        ]
+        "Theoretical Computer Science: Turing Machines, NP-Completeness & Computability",
+        "Informatique Theorique : Machines de Turing et NP-Completude",
+        ["computer-science", "theory"]
     ],
     [
-        "James Watt & The Steam Engine Revolution",
-        "James Watt et la Révolution de la Machine à Vapeur",
-        [
-            "inventions",
-            "industry"
-        ]
+        "Data Structures & Algorithms: Binary Trees, Graph Traversal, Sorting & Dynamic Programming",
+        "Structures de Donnees et Algorithmes : Arbres Binaires et Tri",
+        ["computer-science", "algorithms"]
     ],
     [
-        "Alexander Graham Bell & Telephone Transmission",
-        "Alexander Graham Bell et la Transmission Téléphonique",
-        [
-            "inventions",
-            "communications"
-        ]
+        "Cryptography & Information Security: RSA Encryption, Diffie-Hellman, SHA & Zero-Knowledge",
+        "Cryptographie et Securite de l'Information : Chiffrement RSA et Hashes",
+        ["cryptography", "security"]
     ],
     [
-        "Wright Brothers & Powered Aircraft Flight (1903)",
-        "Les Frères Wright et le Premier Vol Motorisé (1903)",
-        [
-            "inventions",
-            "aviation"
-        ]
+        "Computer Architecture & Microprocessors: RISC, Instruction Pipelines, Cache Memory & Buses",
+        "Architecture des Ordinateurs : Processeurs RISC et Memoires Cache",
+        ["hardware", "computing"]
     ],
     [
-        "Alexander Fleming & Penicillin Antibiotics",
-        "Alexander Fleming et la Découverte de la Pénicilline",
-        [
-            "inventions",
-            "medicine"
-        ]
+        "Operating Systems & Concurrency: Process Scheduling, Mutexes, Memory Paging & Deadlocks",
+        "Systemes d'Exploitation : Ordonnancement, Mutex et Memoire Virtuelle",
+        ["software", "operating-systems"]
     ],
     [
-        "Edward Jenner & The Eradication of Smallpox",
-        "Edward Jenner et l'Éradication de la Variole",
-        [
-            "inventions",
-            "medicine"
-        ]
+        "Internet Architecture & Networking: TCP/IP Stack, BGP Routing, DNS & Packet Switching",
+        "Architecture d'Internet et Reseaux : Protocoles TCP/IP et Routage BGP",
+        ["networking", "internet"]
     ],
     [
-        "Alan Turing & Modern Computing Architecture",
-        "Alan Turing et l'Architecture de l'Informatique Moderne",
-        [
-            "inventions",
-            "computing"
-        ]
+        "Artificial Intelligence & Machine Learning: Backpropagation, Gradient Descent & Deep Neural Networks",
+        "Intelligence Artificielle et Apprentissage Automatique : Reseaux de Neurones",
+        ["ai", "machine-learning"]
     ],
     [
-        "Tim Berners-Lee & The World Wide Web Protocols",
-        "Tim Berners-Lee et les Protocoles du World Wide Web",
-        [
-            "inventions",
-            "internet"
-        ]
+        "Natural Language Processing: Transformers, Attention Mechanisms & Language Models",
+        "Traitement du Langage Naturel : Transformeurs et Modeles Linguistiques",
+        ["ai", "nlp"]
     ],
     [
-        "Karl Benz, Henry Ford & The Automobile Era",
-        "Karl Benz, Henry Ford et l'Ère de l'Automobile",
-        [
-            "inventions",
-            "automotive"
-        ]
+        "Computer Vision & Image Processing: Convolutional Networks, Edge Detection & Feature Extraction",
+        "Vision par Ordinateur et Traitement d'Images : Reseaux Convolutifs",
+        ["ai", "vision"]
     ],
     [
-        "Magnetic Compass & Early Maritime Navigation",
-        "La Boussole Magnétique et la Navigation Maritime",
-        [
-            "inventions",
-            "navigation"
-        ]
+        "Robotics & Kinematics: Inverse Kinematics, SLAM Navigation & Actuator Systems",
+        "Robotique et Cinematique : Cinematique Inverse et Navigation SLAM",
+        ["robotics", "engineering"]
     ],
     [
-        "Optical Telescopes: From Galileo to Mount Palomar",
-        "Les Télescopes Optiques : De Galilée au Mont Palomar",
-        [
-            "inventions",
-            "optics"
-        ]
-    ],
-    [
-        "Optical Microscopes & Antonie van Leeuwenhoek",
-        "Les Microscopes Optiques et Antonie van Leeuwenhoek",
-        [
-            "inventions",
-            "microbiology"
-        ]
-    ],
-    [
-        "Wilhelm Rontgen & Discovery of Diagnostic X-Rays",
-        "Wilhelm Röntgen et la Découverte des Rayons X",
-        [
-            "inventions",
-            "physics"
-        ]
-    ],
-    [
-        "Guglielmo Marconi & Wireless Radio Transmission",
-        "Guglielmo Marconi et la Transmission Radio sans Fil",
-        [
-            "inventions",
-            "communications"
-        ]
-    ],
-    [
-        "Nuclear Fusion & Stellar Nucleosynthesis: Star Engines",
-        "La Fission Nucléaire : Fermi, Hahn et les Réacteurs Atomiques",
-        [
-            "inventions",
-            "nuclear"
-        ]
-    ],
-    [
-        "Photography History: Daguerreotypes to Film Rolls",
-        "L'Histoire de la Photographie : Du Daguerréotype aux Pellicules",
-        [
-            "inventions",
-            "photography"
-        ]
-    ],
-    [
-        "Semiconductor Transistors & Silicon Valley Roots",
-        "Les Transistors à Semi-Conducteurs et l'Essor du Silicium",
-        [
-            "inventions",
-            "electronics"
-        ]
-    ],
-    [
-        "Epigenetics: DNA Methylation & Histone Modification",
-        "CRISPR-Cas9 et la Révolution de l'Édition Génomique",
-        [
-            "inventions",
-            "genetics"
-        ]
-    ],
-    [
-        "Artificial Intelligence: Perceptrons to Neural Networks",
-        "L'Intelligence Artificielle : Des Perceptrons aux Réseaux de Neurones",
-        [
-            "inventions",
-            "ai"
-        ]
-    ],
-    [
-        "Fiber Optic Communications & Laser Light Transmission",
-        "La Fibre Optique et la Transmission par Faisceau Laser",
-        [
-            "inventions",
-            "telecom"
-        ]
-    ],
-    [
-        "GPS Satellite Constellations & Atomic Clocks",
-        "Les Constellations GPS et les Horloges Atomiques",
-        [
-            "inventions",
-            "navigation"
-        ]
-    ],
-    [
-        "Refrigeration Chemistry: CFCs to Modern Heat Pumps",
-        "La Réfrigération : Des Gaz Frigorigènes aux Pompes à Chaleur",
-        [
-            "inventions",
-            "chemistry"
-        ]
-    ],
-    [
-        "Geothermal & Hydroelectric Power Systems",
-        "Énergies Renouvelables : Photovoltaïque et Turbines Éoliennes",
-        [
-            "inventions",
-            "energy"
-        ]
+        "Database Architecture: Relational Algebra, ACID Properties, B-Trees & NoSQL Models",
+        "Architecture des Bases de Donnees : Algebre Relationnelle et ACID",
+        ["databases", "software"]
+    ],
+    [
+        "Cloud Computing Architecture: Distributed Systems, Containerization, Microservices & Raft Consensus",
+        "Architecture Cloud et Systemes Distribues : Conteneurs et Consensus Raft",
+        ["cloud", "computing"]
+    ],
+    [
+        "Quantum Computing & Qubits: Quantum Gates, Shor Algorithm & Quantum Supremacy",
+        "Informatique Quantique et Qubits : Portes Quantiques et Algorithme de Shor",
+        ["quantum", "computing"]
+    ],
+    [
+        "Information Theory & Coding: Shannon Entropy, Channel Capacity & Error-Correcting Codes",
+        "Theorie de l'Information : Entropie de Shannon et Codes Correcteurs",
+        ["mathematics", "information"]
+    ],
+    [
+        "Number Theory & Prime Numbers: Riemann Hypothesis, Modular Arithmetic & Diophantine Equations",
+        "Theorie des Nombres et Nombres Premiers : Arithmetique Modulaire",
+        ["mathematics", "numbers"]
+    ],
+    [
+        "Graph Theory & Network Science: Euler Paths, Small-World Networks & Graph Coloring",
+        "Theorie des Graphes et Science des Reseaux : Chemins Euleriens",
+        ["mathematics", "graphs"]
+    ],
+    [
+        "Calculus & Real Analysis: Limits, Continuity, Integration & Fundamental Theorems",
+        "Calcul Differentiel et Analyse Reelle : Limites, Integrales et Continuite",
+        ["mathematics", "analysis"]
+    ],
+    [
+        "Linear Algebra & Matrix Theory: Eigenvalues, Vector Spaces, Orthogonality & SVD Decomposition",
+        "Algebre Lineaire et Theorie Matricielle : Valeurs Propres et Espaces Vectoriels",
+        ["mathematics", "algebra"]
+    ],
+    [
+        "Probability Theory & Stochastic Processes: Markov Chains, Central Limit Theorem & Poisson Distributions",
+        "Theorie des Probabilites et Processus Stochastiques : Chaines de Markov",
+        ["mathematics", "probability"]
+    ],
+    [
+        "Topology & Geometric Analysis: Manifolds, Euler Characteristic & Poincare Conjecture",
+        "Topologie et Analyse Geometrique : Varietes et Caracteristique d'Euler",
+        ["mathematics", "topology"]
+    ],
+    [
+        "Aviation Engineering History: Aerofoils, Jet Engines, Supersonic Flight & Avionics",
+        "Histoire de l'Aviation et Ingenierie : Reacteurs et Vol Supersonique",
+        ["history", "aviation"]
+    ],
+    [
+        "Automotive Engineering Evolution: Internal Combustion, Hybrid Engines & Electric Drives",
+        "Evolution de l'Ingenierie Automobile : Moteurs Thermiques et Electriques",
+        ["engineering", "automotive"]
+    ],
+    [
+        "History of Telecommunications: Telegraph, Telephone Exchanges & Cellular Networks",
+        "Histoire des Telecommunications : Telegraphe, Telephone et Reseaux Mobiles",
+        ["history", "telecom"]
+    ],
+    [
+        "History of Computing Hardware: Vacuum Tubes, Transistors, Integrated Circuits & Microchips",
+        "Histoire du Materiel Informatique : Tubes a Vide, Transistors et Puces",
+        ["history", "computing"]
+    ],
+    [
+        "History of Microscopy: Optical Scopes, Electron Microscopy & Atomic Force Scopes",
+        "Histoire de la Microscopie : Microscopes Optiques et Electroniques",
+        ["history", "microscopy"]
+    ],
+    [
+        "History of Telescopes & Astronomical Instruments: Astrolabes, Refractors & Space Telescopes",
+        "Histoire des Telescopes : Astrolabes, Lunettes et Observatoires Spatiaux",
+        ["history", "astronomy"]
+    ],
+    [
+        "History of Medicine & Surgery: Antiseptics, Anesthesia, Antibiotics & Organ Transplants",
+        "Histoire de la Medecine et de la Chirurgie : Anesthesie et Antibiotiques",
+        ["history", "medicine"]
+    ],
+    [
+        "History of Vaccination: Variolation, Inactivated Viruses, Toxoids & mRNA Technologies",
+        "Histoire de la Vaccination : Variolisation, Vaccins Inactives et ARN Messager",
+        ["history", "vaccines"]
+    ],
+    [
+        "History of Agriculture & Green Revolution: Selective Breeding, Nitrogen Fixation & Mechanization",
+        "Histoire de l'Agriculture et Revolution Verte : Selection et Mecanisation",
+        ["history", "agriculture"]
+    ],
+    [
+        "History of Navigation: Astrolabes, Marine Chronometers, Sextants & Satellite Constellations",
+        "Histoire de la Navigation : Chronometres Marins, Sextants et Satellites",
+        ["history", "navigation"]
+    ],
+    [
+        "History of Photography: Daguerreotypes, Wet Plates, Film Emulsions & Digital CCDs",
+        "Histoire de la Photographie : Daguerreotypes, Plaques et Capteurs Numeriques",
+        ["history", "photography"]
+    ],
+    [
+        "History of Sound Recording: Phonograph Cylinders, Vinyl Records, Magnetic Tape & Digital Audio",
+        "Histoire de l'Enregistrement Sonore : Cylindres, Vinyles et Bandes",
+        ["history", "audio"]
+    ],
+    [
+        "History of Printing & Typography: Movable Type, Printing Presses & Phototypesetting",
+        "Histoire de l'Imprimerie et Typographie : Caracteres Mobiles et Presses",
+        ["history", "printing"]
+    ],
+    [
+        "History of Radiology: X-Rays, Computed Tomography, MRI & PET Scans",
+        "Histoire de la Radiologie : Rayons X, Tomodensitometrie et IRM",
+        ["history", "radiology"]
+    ],
+    [
+        "Space Exploration Technology: Liquid-Fueled Rockets, Multi-Stage Launchers & Heat Shields",
+        "Technologies de l'Exploration Spatiale : Lanceurs et Boucliers Thermiques",
+        ["history", "space"]
     ]
 ];
+
 const NEW_HISTORY_TUPLES = [
     [
-        "Tutankhamun Tomb Discovery & Howard Carter",
-        "La Découverte de la Tombe de Toutânkhamon par Howard Carter",
-        [
-            "egypt",
-            "archaeology"
-        ]
-    ],
-    [
-        "Ramses the Great & Abu Simbel Temples",
-        "Ramsès II le Grand et les Temples d'Abou Simbel",
-        [
-            "egypt",
-            "pharaohs"
-        ]
-    ],
-    [
-        "Cleopatra VII: Ptolemaic Dynasties & Alliances",
-        "Cléopâtre VII : Dynasties Lagides et Alliances avec Rome",
-        [
-            "egypt",
-            "antiquity"
-        ]
-    ],
-    [
-        "Hatshepsut: Female Pharaoh of the 18th Dynasty",
-        "Hatchepsout : Femme Pharaon de la XVIIIe Dynastie",
-        [
-            "egypt",
-            "pharaohs"
-        ]
-    ],
-    [
-        "Akhenaten & The Amarna Sun Temple Heresy",
-        "Akhénaton et l'Hérésie Monothéiste d'Amarna",
-        [
-            "egypt",
-            "pharaohs"
-        ]
-    ],
-    [
-        "Pyramids of Giza Architecture & Builders",
-        "L'Architecture des Pyramides de Gizeh et leurs Bâtisseurs",
-        [
-            "egypt",
-            "monuments"
-        ]
-    ],
-    [
-        "Great Sphinx of Giza Legends & Excavations",
-        "Le Grand Sphinx de Gizeh : Légendes et Fouilles",
-        [
-            "egypt",
-            "monuments"
-        ]
-    ],
-    [
-        "Egyptian Book of the Dead & Funerary Rites",
-        "Le Livre des Morts Égyptien et les Rituels Funéraires",
-        [
-            "egypt",
-            "religion"
-        ]
-    ],
-    [
-        "Rosetta Stone Decipherment & Jean-Francois Champollion",
-        "Le Déchiffrement de la Pierre de Rosette par Champollion",
-        [
-            "egypt",
-            "linguistics"
-        ]
-    ],
-    [
-        "Nile Floods & Ancient Egyptian Agriculture",
-        "Les Crues du Nil et l'Agriculture en Égypte Antique",
-        [
-            "egypt",
-            "agriculture"
-        ]
-    ],
-    [
-        "Valley of the Kings: Royal Theban Tombs",
-        "La Vallée des Rois et les Tombes Royales Thébaines",
-        [
-            "egypt",
-            "archaeology"
-        ]
-    ],
-    [
-        "Karnak Temple Complex & Amun-Ra Priesthood",
-        "Le Complexe de Karnak et le Clergé d'Amon-Rê",
-        [
-            "egypt",
-            "temples"
-        ]
-    ],
-    [
-        "Ancient Egyptian Hieroglyphs & Papyrus Scrolls",
-        "Les Hiéroglyphes Égyptiens et les Rouleaux de Papyrus",
-        [
-            "egypt",
-            "writing"
-        ]
+        "Reconstruction Era of the United States: Radical Republicans, Black Codes & Jim Crow",
+        "Ere de Reconstruction des Etats-Unis : Republicains Radicaux et Lois Jim Crow",
+        ["usa", "19th-century"]
     ],
     [
-        "Mummification Secrets & Anubis Embalming Rites",
-        "Les Mystères de la Momification et Rituels d'Anubis",
-        [
-            "egypt",
-            "rites"
-        ]
+        "Kingdom of Jerusalem & Crusader Outremer: Latin States, Antioch & Knights Hospitaller",
+        "Royaume de Jerusalem et Etats Latins d'Orient : Antioche et Chevaliers Hospitaliers",
+        ["middle-east", "crusades"]
     ],
     [
-        "Battle of Kadesh: Chariots of Ramses & Hittites",
-        "La Bataille de Qadesh : Chars de Ramsès et des Hittites",
-        [
-            "egypt",
-            "battles"
-        ]
+        "Abbasid Caliphate: Golden Age of Baghdad, House of Wisdom & Translation Movement",
+        "Califat Abbasside : Age d'Or de Bagdad et Maison de la Sagesse",
+        ["islamic-world", "middle-ages"]
     ],
     [
-        "Nefertiti: Queen of the Sun & Amarna Art",
-        "Néfertiti : Reine Solaire et Art d'Amarna",
-        [
-            "egypt",
-            "royalty"
-        ]
+        "Umayyad Caliphate of Cordoba: Al-Andalus, Madinat al-Zahra & Iberian Convivencia",
+        "Califat Omeyyade de Cordoue : Al-Andalus et Madinat al-Zahra",
+        ["spain", "middle-ages"]
     ],
     [
-        "Step Pyramid of Djoser & Architect Imhotep",
-        "La Pyramide à Degrés de Djéser et l'Architecte Imhotep",
-        [
-            "egypt",
-            "architecture"
-        ]
+        "Venetian Republic: Doges, Venetian Fleet, Serenissima & Mediterranean Maritime Empire",
+        "Republique de Venise : Doges, Flotte Venitienne et la Serenissime",
+        ["italy", "republic"]
     ],
     [
-        "Old Kingdom Pharaohs: Sneferu & Khufu Pyramids",
-        "Les Pharaons de l'Ancien Empire : Snéfrou et Khéops",
-        [
-            "egypt",
-            "pharaohs"
-        ]
+        "Achaemenid Persian Empire: Cyrus the Great, Persepolis & Royal Road Network",
+        "Empire Perse Achemenide : Cyrus le Grand, Persepolis et la Voie Royale",
+        ["persia", "ancient-world"]
     ],
     [
-        "Kingdom of Kush & Black Pharaohs of Nubia",
-        "Le Royaume de Koush et les Pharaons Noirs de Nubie",
-        [
-            "nubia",
-            "africa"
-        ]
+        "Sassanid Empire: Ctesiphon Arch, Zoroastrian State & Roman-Persian Conflicts",
+        "Empire Sassanide : Voute de Ctesiphon et Conflits Romano-Perses",
+        ["persia", "antiquity"]
     ],
     [
-        "Alexandria & The Ancient Great Library of Egypt",
-        "Alexandrie et la Grande Bibliothèque Antique d'Égypte",
-        [
-            "egypt",
-            "antiquity"
-        ]
+        "Hellenistic World: Diadochi Kingdoms, Alexandria Lighthouse & Seleucid Rule",
+        "Monde Hellenistique : Royaumes des Diadoques et Phare d'Alexandrie",
+        ["greece", "antiquity"]
     ],
     [
-        "Julius Caesar: Crossing the Rubicon & Dictatorship",
-        "Jules César : Le Franchissement du Rubicon et la Dictature",
-        [
-            "rome",
-            "caesar"
-        ]
+        "Greco-Persian Wars: Thermopylae, Salamis, Marathon & Persian Invasions",
+        "Guerres Mediques : Thermopyles, Salamine, Marathon et Invasions Perses",
+        ["greece", "war"]
     ],
     [
-        "Augustus Caesar & Pax Romana Golden Age",
-        "L'Empereur Auguste et l'Âge d'Or de la Pax Romana",
-        [
-            "rome",
-            "emperors"
-        ]
+        "Crisis of the Third Century: Diocletian Tetrarchy, Barracks Emperors & Gallic Empire",
+        "Crise du Troisieme Siecle : Tetrarchie de Diocletien et Empereurs Soldats",
+        ["rome", "antiquity"]
     ],
     [
-        "Nero & The Great Fire of Rome (64 AD)",
-        "L'Empereur Néron et le Grand Incendie de Rome (64)",
-        [
-            "rome",
-            "emperors"
-        ]
+        "Gothic Wars & Justinian Reconquest: Belisarius, Ostrogoths, Ravenna & Rome Sieges",
+        "Guerres Gothiques et Reconquete de Justinien : Belisaire, Ravenne et Ostrogoths",
+        ["italy", "byzantium"]
     ],
     [
-        "Marcus Aurelius: Stoic Emperor & The Meditations",
-        "Marc Aurèle : L'Empereur Stoïcien et ses Pensées",
-        [
-            "rome",
-            "emperors"
-        ]
+        "Kingdom of Kush & Nubian Dynasties: Meroitic Script, Iron Furnaces & Candaces",
+        "Royaume de Kouch et Dynasties Nubiennes : Ecriture Meroitique et Candaces",
+        ["africa", "ancient-world"]
     ],
     [
-        "Trajan Column & The Dacian Imperial Campaigns",
-        "La Colonne Trajane et les Campagnes de Dacie",
-        [
-            "rome",
-            "emperors"
-        ]
+        "Tang Dynasty Golden Age: Chang'an Silk Road Cosmopolitanism, Woodblock & Tea Culture",
+        "Age d'Or de la Dynastie Tang : Chang'an et Cosmopolitisme de la Route de la Soie",
+        ["china", "middle-ages"]
     ],
     [
-        "Constantine the Great & The Edict of Milan",
-        "Constantin le Grand et l'Édit de Milan",
-        [
-            "rome",
-            "emperors"
-        ]
+        "Song Dynasty Renaissance: Kaifeng Prosperity, Movable Type, Paper Money & Neo-Confucianism",
+        "Renaissance de la Dynastie Song : Papier-Monnaie et Neo-Confucianisme",
+        ["china", "middle-ages"]
     ],
     [
-        "Spartacus & The Third Servile War Gladiators",
-        "Spartacus et la Révolte des Gladiateurs",
-        [
-            "rome",
-            "rebellion"
-        ]
+        "Ming Dynasty Era: Forbidden City, Zheng He Treasure Fleets & Great Wall Restoration",
+        "Dynastie Ming : Cite Interdite et Flottes des Tresors de Zheng He",
+        ["china", "early-modern"]
     ],
     [
-        "Feudal Japan & Samurai: Shogunates, Kyoto & Bushido",
-        "Les Jeux du Colisée et Combats de Gladiateurs",
-        [
-            "rome",
-            "gladiators"
-        ]
+        "Qing Dynasty Epoch: High Qing Prosperity, Eight Banners, Canton System & Opium Wars",
+        "Epoque de la Dynastie Qing : Bourses des Huit Bannieres et Guerres de l'Opium",
+        ["china", "imperial"]
     ],
     [
-        "Roman Aqueducts & Classical Engineering Feats",
-        "Les Aqueducs Romains et le Génie Civil Antique",
-        [
-            "rome",
-            "engineering"
-        ]
+        "Tokugawa Shogunate: Edo Urbanity, Sakoku Isolation, Bushido Code & Floating World",
+        "Shogunat Tokugawa : Isolement Sakoku, Bushido et Periode d'Edo",
+        ["japan", "feudal"]
     ],
     [
-        "Inca Empire: Machu Picchu, Cusco & Andean Roads",
-        "Empire Inca : Machu Picchu, Cuzco et Routes Andines",
-        [
-            "rome",
-            "disaster"
-        ]
+        "Goryeo Dynasty of Korea: Tripitaka Koreana, Celadon Ceramics & Metal Movable Type",
+        "Dynastie Goryeo de Coree : Tripitaka Koreana et Ceramiques Celadon",
+        ["korea", "middle-ages"]
     ],
     [
-        "Hadrian Wall & Frontiers of the Roman Empire",
-        "Le Mur d'Hadrien et les Frontières de l'Empire Romain",
-        [
-            "rome",
-            "britain"
-        ]
+        "Joseon Dynasty of Korea: King Sejong, Hangul Alphabet, Neo-Confucianism & Turtle Ships",
+        "Dynastie Joseon de Coree : Roi Sejong, Alphabet Hangeul et Bateaux-Tortues",
+        ["korea", "early-modern"]
     ],
     [
-        "Caligula & The Eccentricities of Imperial Rome",
-        "Caligula et les Excès du Pouvoir Impérial Romain",
-        [
-            "rome",
-            "emperors"
-        ]
+        "Vedic Period & Mahajanapadas: Upanishads, Sanskrit Epics & Iron Age Urbanization",
+        "Periode Vedique et Mahajanapadas : Upanishads et Epopées Sanskrites",
+        ["india", "ancient-world"]
     ],
     [
-        "Roman Senate: Tribunes, Consuls & The Forum",
-        "Le Sénat Romain : Tribuns, Consuls et le Forum",
-        [
-            "rome",
-            "politics"
-        ]
+        "Maurya Empire: Chandragupta, Chanakya Arthashastra & Ashoka Edicts of Dharma",
+        "Empire Maurya : Chandragupta, Chanakya et les Edits d'Ashoka",
+        ["india", "antiquity"]
     ],
     [
-        "Praetorian Guard: Kingmakers of Imperial Rome",
-        "La Garde Prétorienne : Faiseurs d'Empereurs à Rome",
-        [
-            "rome",
-            "military"
-        ]
+        "Gupta Empire Golden Age: Classical Indian Arts, Aryabhata Astronomy & Sanskrit Drama",
+        "Age d'Or de l'Empire Gupta : Arts Classiques et Astronomie d'Aryabhata",
+        ["india", "classical"]
     ],
     [
-        "Roman Legion Tactics: Centurions, Shields & Gladius",
-        "Les Légions Romaines : Tactiques, Centurions et Glaives",
-        [
-            "rome",
-            "military"
-        ]
+        "Mughal Imperial Era: Akbar Religious Tolerance, Baburnama, Shah Jahan & Mansabdari",
+        "Empire Moghol : Tolerance Religieuse d'Akbar et Regne de Shah Jahan",
+        ["india", "early-modern"]
     ],
     [
-        "Twelve Caesars: Suetonius Biographies of Emperors",
-        "La Vie des Douze Césars selon Suétone",
-        [
-            "rome",
-            "history"
-        ]
+        "Maratha Empire: Shivaji Bhonsle, Guerilla Warfare & Eighteenth-Century Confederacy",
+        "Empire Marathe : Shivaji Bhonsle et Guerilla au XVIIIe Siecle",
+        ["india", "early-modern"]
     ],
     [
-        "Battle of Actium: Octavian Defeats Antony and Cleopatra",
-        "La Bataille d'Actium : Octave bat Antoine et Cléopâtre",
-        [
-            "rome",
-            "battles"
-        ]
+        "Kingdom of Pagan: Burmese Buddhist Stupas, Irrawaddy Empire & Anawrahta",
+        "Royaume de Pagan : Stupas Bouddhistes Birmans et Empire de l'Irrawaddy",
+        ["myanmar", "buddhism"]
     ],
     [
-        "Hannibal Crossing the Alps with War Elephants",
-        "Hannibal et la Traversée des Alpes avec ses Éléphants",
-        [
-            "carthage",
-            "battles"
-        ]
+        "Srivijaya & Majapahit: Maritime Thalassocracies, Spice Route & Southeast Asian Trade",
+        "Srivijaya et Majapahit : Thalassocraties Maritimes et Route des Epices",
+        ["indonesia", "middle-ages"]
     ],
     [
-        "Circus Maximus & Chariot Races of Rome",
-        "Le Circus Maximus et les Courses de Chars à Rome",
-        [
-            "rome",
-            "sports"
-        ]
+        "Ancient Mesopotamia: Sumerian City-States, Cuneiform Writing, Ziggurats & Ur III",
+        "Mesopotamie Antique : Cites-Etats Sumeriennes et Ecriture Cuneiforme",
+        ["mesopotamia", "ancient-world"]
     ],
     [
-        "Roman Pantheon & Domes of Ancient Architecture",
-        "Le Panthéon de Rome et l'Art des Coupoles Antiques",
-        [
-            "rome",
-            "architecture"
-        ]
+        "Babylonian Empire: Code of Hammurabi, Ishtar Gate & Nebuchadnezzar Astronomy",
+        "Empire Babylonien : Code d'Hammurabi et Porte d'Ishtar",
+        ["mesopotamia", "ancient-world"]
     ],
     [
-        "Leonardo da Vinci: Mona Lisa, Inventions & Notebooks",
-        "Léonard de Vinci : La Joconde, Inventions et Carnets",
-        [
-            "renaissance",
-            "art"
-        ]
+        "Assyrian Empire: Ashurbanipal Library, Iron Chariots & Nineveh Palaces",
+        "Empire Assyrien : Bibliotheque d'Assurbanipal et Palais de Ninive",
+        ["mesopotamia", "ancient-world"]
     ],
     [
-        "Michelangelo: Sistine Chapel & Statue of David Masterpieces",
-        "Michel-Ange : La Chapelle Sixtine et le David",
-        [
-            "renaissance",
-            "art"
-        ]
+        "Lydian Kingdom: Invention of Coinage, King Croesus & Sardis Wealth",
+        "Royaume de Lydie : Invention de la Monnaie et Richesse de Cresus",
+        ["ancient-world", "middle-east"]
     ],
     [
-        "Raphael Sanzio: School of Athens & Vatican Frescoes",
-        "Raphaël : L'École d'Athènes et les Fresques du Vatican",
-        [
-            "renaissance",
-            "art"
-        ]
+        "Viking Age Expansion: Danelaw, Varangian Guard, Vinland Settlement & Longships",
+        "Expansion de l'Ere Viking : Danelaw, Garde Varegue et Colonies du Vinland",
+        ["scandinavia", "middle-ages"]
     ],
     [
-        "Medici Family & Patronage of Renaissance Florence",
-        "La Famille Médicis et le Mécénat à Florence",
-        [
-            "renaissance",
-            "florence"
-        ]
+        "Carolingian Renaissance: Charlemagne, Monastic Scriptoriums & Aachen Court",
+        "Renaissance Carolingienne : Charlemagne et Scriptoriums Monastiques",
+        ["france", "middle-ages"]
     ],
     [
-        "Niccolo Machiavelli & The Prince Political Realism",
-        "Nicolas Machiavel et le Réalisme Politique du Prince",
-        [
-            "renaissance",
-            "politics"
-        ]
+        "Holy Roman Empire: Golden Bull of 1356, Prince-Electors, Diets & Imperial Circles",
+        "Saint-Empire Romain Germanique : Bulle d'Or de 1356 et Princes-Electeurs",
+        ["germany", "middle-ages"]
     ],
     [
-        "Galileo Galilei: Telescope Inventions & Roman Inquisition",
-        "Galilée : Découvertes à la Lunette et Procès de l'Inquisition",
-        [
-            "renaissance",
-            "science"
-        ]
+        "Crusades: Outremer Latin States, Saladin, Knights Templar & Fall of Acre",
+        "Croisades : Etats Latins d'Orient, Saladin et Ordre du Temple",
+        ["middle-east", "middle-ages"]
     ],
     [
-        "Isaac Newton: Principia Mathematica & Universal Gravitation",
-        "Isaac Newton : Principia et Gravitation Universelle",
-        [
-            "scientific-revolution",
-            "physics"
-        ]
+        "War of the Spanish Succession: Treaty of Utrecht, Marlborough & Bourbon Dynasties",
+        "Guerre de Succession d'Espagne : Traite d'Utrecht et Dynasties Bourbon",
+        ["europe", "18th-century"]
     ],
     [
-        "Christopher Columbus: 1492 First Atlantic Crossing",
-        "Christophe Colomb et la Première Traversée de 1492",
-        [
-            "exploration",
-            "navigation"
-        ]
+        "English Restoration: Charles II, Great Fire of London & Glorious Revolution of 1688",
+        "Restauration Anglaise : Charles II, Grand Incendie de Londres et 1688",
+        ["uk", "17th-century"]
     ],
     [
-        "Ferdinand Magellan: First Global Circumnavigation Crew",
-        "Fernand de Magellan et le Premier Tour du Monde",
-        [
-            "exploration",
-            "navigation"
-        ]
+        "Italian Renaissance City-States: Florence, Venice, Milan, Medici Banking & Diplomacy",
+        "Cites-Etats de la Renaissance Italienne : Florence, Venise et Banques Medicis",
+        ["italy", "renaissance"]
     ],
     [
-        "Vasco da Gama & The Maritime Passage to India",
-        "Vasco de Gama et la Route Maritime des Indes",
-        [
-            "exploration",
-            "portugal"
-        ]
+        "Protestant Reformation: Martin Luther, John Calvin, Anabaptists & Peace of Augsburg",
+        "Reforme Protestante : Martin Luther, Jean Calvin et Paix d'Augsbourg",
+        ["europe", "reformation"]
     ],
     [
-        "Marco Polo: Silk Road Travels to Court of Kublai Khan",
-        "Marco Polo et ses Voyages à la Cour de Kubilai Khan",
-        [
-            "exploration",
-            "venice"
-        ]
+        "Catholic Counter-Reformation: Council of Trent, Jesuits, Baroque Art & Inquisition",
+        "Contre-Reforme Catholique : Concile de Trente et Compagnie de Jesus",
+        ["europe", "early-modern"]
     ],
     [
-        "Captain James Cook: Pacific Voyages & HMS Endeavour",
-        "Le Capitaine James Cook et l'Endeavour dans le Pacifique",
-        [
-            "exploration",
-            "pacific"
-        ]
+        "Thirty Years War: Defenestration of Prague, Gustavus Adolphus & Peace of Westphalia",
+        "Guerre de Trente Ans : Defenestration de Prague et Paix de Westphalie",
+        ["europe", "17th-century"]
     ],
     [
-        "Sir Francis Drake: The Golden Hind & Circumnavigation",
-        "Sir Francis Drake : Le Golden Hind et le Corsaire Royal",
-        [
-            "exploration",
-            "england"
-        ]
+        "Mongol World Empire: Genghis Khan, Pax Mongolica, Postal Yam & Silk Trade",
+        "Empire Mondial Mongol : Gengis Khan, Pax Mongolica et Reseau Postal Yam",
+        ["mongolia", "middle-ages"]
     ],
     [
-        "Jacques Cartier: Exploration of the Saint Lawrence River",
-        "Jacques Cartier et l'Exploration du Fleuve Saint-Laurent",
-        [
-            "exploration",
-            "france"
-        ]
+        "Mongol Successor States: Golden Horde, Ilkhanate, Chagatai & Yuan Dynasty",
+        "Etats Successeurs Mongols : Horde d'Or, Ilkhanat et Dynastie Yuan",
+        ["asia", "middle-ages"]
     ],
     [
-        "Samuel de Champlain & The Founding of Quebec",
-        "Samuel de Champlain et la Fondation de Québec",
-        [
-            "exploration",
-            "canada"
-        ]
+        "Timurid Renaissance: Tamerlane, Samarkand Architecture, Ulugh Beg & Persianate Arts",
+        "Renaissance Timouride : Tamerlan, Architecture de Samarcande et Ulugh Beg",
+        ["central-asia", "middle-ages"]
     ],
     [
-        "Lewis and Clark: Expedition Across North America",
-        "L'Expédition Lewis et Clark à Travers l'Amérique",
-        [
-            "exploration",
-            "usa"
-        ]
+        "Mamluk Sultanate of Cairo: Defeat of Mongols, Cairo Architecture & Red Sea Trade",
+        "Sultanat Mamelouk du Caire : Victoire sur les Mongols et Commerce de Mer Rouge",
+        ["egypt", "middle-ages"]
     ],
     [
-        "Roald Amundsen & The Race to the South Pole (1911)",
-        "Roald Amundsen et la Conquête du Pôle Sud (1911)",
-        [
-            "exploration",
-            "polar"
-        ]
+        "Safavid Persian Renaissance: Shah Abbas, Isfahan Square & Silk Monopolies",
+        "Renaissance Safavide : Chah Abbas et Place Royale d'Ispahan",
+        ["persia", "early-modern"]
     ],
     [
-        "David Livingstone & Henry Morton Stanley in Africa",
-        "David Livingstone et Henry Morton Stanley en Afrique",
-        [
-            "exploration",
-            "africa"
-        ]
+        "Age of Discovery: Portuguese Caravels, Prince Henry, Vasco da Gama & Spice Routes",
+        "Grandes Decouvertes : Caravelles Portugaises et Route des Indes",
+        ["portugal", "exploration"]
     ],
     [
-        "Ibn Battuta: Thirty Years of Medieval World Travel",
-        "Ibn Battuta : Trente Ans de Pérégrinations Médiévales",
-        [
-            "exploration",
-            "islamic-world"
-        ]
+        "Spanish Golden Age Empire: Silver Fleets, Philip II, Lepanto & Global Hegemony",
+        "Siecle d'Or Espagnol : Flottes de l'Argent, Philippe II et Bataille de Lepante",
+        ["spain", "empire"]
     ],
     [
-        "Zheng He: Ming Dynasty Treasure Fleet Voyages",
-        "Zheng He et la Flotte des Trésors de la Dynastie Ming",
-        [
-            "exploration",
-            "china"
-        ]
+        "Dutch Golden Age: VOC East India Company, Amsterdam Stock Exchange & Global Trade",
+        "Siecle d'Or Neerlandais : Compagnie des Indes Orientales et Bourse d'Amsterdam",
+        ["netherlands", "17th-century"]
     ],
     [
-        "Apollo 11 Mission: Sea of Tranquility Moon Landing",
-        "La Mission Apollo 11 et l'Alunissage sur la Mer de la Tranquillité",
-        [
-            "space-race",
-            "apollo"
-        ]
+        "Tudor Dynasty of England: Henry VIII, Elizabeth I, Golden Age & Spanish Armada",
+        "Dynastie Tudor : Henri VIII, Elisabeth Ire et l'Invincible Armada",
+        ["uk", "early-modern"]
     ],
     [
-        "Neil Armstrong & Buzz Aldrin: First Moonwalkers",
-        "Neil Armstrong et Buzz Aldrin : Les Premiers Hommes sur la Lune",
-        [
-            "space-race",
-            "nasa"
-        ]
+        "Stuart Dynasty & English Civil War: Charles I, Oliver Cromwell, Restoration & Glorious Revolution",
+        "Dynastie Stuart et Guerre Civile Anglaise : Cromwell et Glorieuse Revolution",
+        ["uk", "17th-century"]
     ],
     [
-        "Apollo 13 Crisis: Successful Failure & Houston Recovery",
-        "La Crise d'Apollo 13 : Retour Héroïque vers la Terre",
-        [
-            "space-race",
-            "nasa"
-        ]
+        "Age of Absolutism: Louis XIV, Versailles Court, Colbertism & Divine Right of Kings",
+        "Siecle de l'Absolutisme : Louis XIV, Cour de Versailles et Colbertisme",
+        ["france", "17th-century"]
     ],
     [
-        "Apollo 8: First Lunar Orbital Flight & Earthrise Photo",
-        "Apollo 8 : Premier Vol Orbital Lunaire et Lever de Terre",
-        [
-            "space-race",
-            "nasa"
-        ]
+        "Tsardom of Russia: Ivan the Terrible, Time of Troubles & Early Romanovs",
+        "Tsarat de Russie : Ivan le Terrible, Temps des Troubles et Premiers Romanov",
+        ["russia", "early-modern"]
     ],
     [
-        "Saturn V Rocket: Wernher von Braun Engineering",
-        "La Fusée Saturn V et l'Ingénierie de Wernher von Braun",
-        [
-            "space-race",
-            "rocketry"
-        ]
+        "Russian Imperial Emergence: Peter the Great, St Petersburg Foundation & Great Northern War",
+        "Naissance de l'Empire Russe : Pierre le Grand et Fondation de Saint-Petersbourg",
+        ["russia", "18th-century"]
     ],
     [
-        "Apollo 17 Mission: Gene Cernan & Last Moonwalk",
-        "Apollo 17 : Gene Cernan et le Dernier Pas sur la Lune",
-        [
-            "space-race",
-            "nasa"
-        ]
+        "Catherine the Great & Russian Enlightenment: Partitions of Poland, Crimea & Expansion",
+        "Catherine II et les Lumieres Russes : Partages de la Pologne et Crimee",
+        ["russia", "18th-century"]
     ],
     [
-        "Lunar Roving Vehicle: Driving on the Moon Surface",
-        "Le Rover Lunaire : Conduire sur la Surface de la Lune",
-        [
-            "space-race",
-            "nasa"
-        ]
+        "Kingdom of Poland-Lithuania: Commonwealth, Golden Liberty, Sejm & Winged Hussars",
+        "Republique des Deux Nations : Pologne-Lituanie et Hussards Ailes",
+        ["poland", "early-modern"]
     ],
     [
-        "Apollo Command Module & Re-Entry Heat Shields",
-        "Le Module de Commande Apollo et la Rentrée Atmosphérique",
-        [
-            "space-race",
-            "nasa"
-        ]
+        "Kingdom of Benin & West African Civilizations: Bronze Guilds, Obas & Earthworks",
+        "Royaume du Benin et Civilisations Ouest-Africaines : Bronzes et Obas",
+        ["africa", "middle-ages"]
     ],
     [
-        "Yuri Gagarin & Vostok 1: First Human Spaceflight (1961)",
-        "Youri Gagarine et Vostok 1 : Premier Homme dans l'Espace (1961)",
-        [
-            "space-race",
-            "ussr"
-        ]
+        "Mali Empire Golden Age: Mansa Musa Hajj, Timbuktu University of Sankore & Gold",
+        "Age d'Or de l'Empire du Mali : Pelerinage de Mansa Moussa et Tombouctou",
+        ["africa", "middle-ages"]
     ],
     [
-        "Mercury Seven & The Pioneers of American Spaceflight",
-        "Les Mercury Seven et les Pionniers Spatiaux Américains",
-        [
-            "space-race",
-            "nasa"
-        ]
+        "Oyo Empire: Yoruba Cavalry, Alaafins, Ife Bronzes & West African Trade",
+        "Empire d'Oyo : Cavalerie Yoruba, Alaafins et Bronzes d'Ife",
+        ["africa", "kingdoms"]
     ],
     [
-        "Gemini Program: Spacewalks, Docking & Orbital Rendezvous",
-        "Le Programme Gemini : Sorties Spatiales et Rendez-vous Orbitaux",
-        [
-            "space-race",
-            "nasa"
-        ]
+        "Kingdom of Kongo: Manikongo Kings, Mbanza Kongo & Atlantic Portuguese Encounters",
+        "Royaume du Kongo : Souverains Manikongo et Premiers Contacts Portugais",
+        ["africa", "early-modern"]
     ],
     [
-        "Mir Space Station: Decade of Soviet Orbital Long-Duration",
-        "La Station Mir : Une Décennie de Missions Orbitales Soviétiques",
-        [
-            "space-race",
-            "space-station"
-        ]
+        "Swahili Coast Maritime Civilization: Kilwa Sultans, Dhow Trade & Coral City Architecture",
+        "Civilisation Maritime Swahilie : Sultans de Kilwa et Commerce en Boutres",
+        ["africa", "middle-ages"]
     ],
     [
-        "Space Shuttle Columbia: Maiden Flight STS-1 (1981)",
-        "La Navette Spatiale Columbia : Premier Vol STS-1 (1981)",
-        [
-            "space-shuttle",
-            "nasa"
-        ]
+        "Maya Classical Epoch: Palenque, Tikal, Hieroglyphic Codices & Astronomical Calendars",
+        "Epoque Classique Maya : Palenque, Tikal et Calendriers Astronomiques",
+        ["mesoamerica", "antiquity"]
     ],
     [
-        "Space Shuttle Challenger Tragedy & Rogers Commission",
-        "La Catastrophe de Challenger et la Commission Rogers",
-        [
-            "space-shuttle",
-            "disaster"
-        ]
+        "Aztec Imperial Civilization: Tenochtitlan Island Capital, Triple Alliance & Calmecac",
+        "Civilisation Imperiale Azteque : Tenochtitlan et Triple Alliance",
+        ["mesoamerica", "pre-columbian"]
     ],
     [
-        "International Space Station: 25 Years of Continuous Habitation",
-        "La Station Spatiale Internationale : 25 Ans de Présence Humaine",
-        [
-            "space-station",
-            "global"
-        ]
+        "Inca Empire (Tawantinsuyu): Cusco Sacred Center, Qhapaq Nan Roads & Quipu Records",
+        "Empire Inca (Tawantinsuyu) : Centre Sacre de Cusco et Routes du Qhapaq Nan",
+        ["south-america", "pre-columbian"]
     ],
     [
-        "Valentina Tereshkova: First Woman in Space (1963)",
-        "Valentina Terechkova : Première Femme dans l'Espace (1963)",
-        [
-            "space-race",
-            "ussr"
-        ]
+        "Muisca & Chibcha Civilizations: Golden Raft of El Dorado, Zipas & Andean Metallurgy",
+        "Civilisations Muiscas et Chibchas : Radeau d'El Dorado et Metallurgie",
+        ["south-america", "pre-columbian"]
     ],
     [
-        "John Glenn & Friendship 7: First American in Orbit",
-        "John Glenn et Friendship 7 : Premier Américain en Orbite",
-        [
-            "space-race",
-            "nasa"
-        ]
+        "Polynesian Maritime Navigation: Catamarans, Star Compasses, Moai & Pacific Settlement",
+        "Navigation Maritime Polynesienne : Catamarans, Compas Stellaires et Moai",
+        ["polynesia", "ancient-world"]
     ],
     [
-        "Alexei Leonov: First Spacewalk in History (Voskhod 2)",
-        "Alexeï Leonov : Première Sortie Extravéhiculaire de l'Histoire",
-        [
-            "space-race",
-            "ussr"
-        ]
+        "Age of Enlightenment: Voltaire, Jean-Jacques Rousseau, Montesquieu & The Encyclopedie",
+        "Siecle des Lumieres : Voltaire, Jean-Jacques Rousseau et l'Encyclopedie",
+        ["europe", "18th-century"]
     ],
     [
-        "Apollo-Soyuz Test Project: 1975 Historic Orbital Handshake",
-        "Le Vol Apollo-Soyouz et la Poignée de Main Orbitale de 1975",
-        [
-            "cold-war",
-            "detente"
-        ]
+        "American Revolutionary War: Continental Congress, Saratoga, Yorktown & Paris Treaty",
+        "Guerre d'Independance Americaine : Congres Continental et Traite de Paris",
+        ["usa", "18th-century"]
     ],
     [
-        "Artemis Program: Return to the Moon & Lunar Gateway",
-        "Le Programme Artemis : Retour vers la Lune et Lunar Gateway",
-        [
-            "modern-space",
-            "artemis"
-        ]
+        "French Revolution Epoch: Bastille Storming, Estates General, Reign of Terror & Directory",
+        "Epoque de la Revolution Francaise : Prise de la Bastille et la Terreur",
+        ["france", "revolution"]
     ],
     [
-        "Meiji Restoration: Modernization of Imperial Japan",
-        "La Prise de la Bastille et l'Éveil Révolutionnaire de 1789",
-        [
-            "france",
-            "revolution"
-        ]
+        "Napoleonic Era & Imperial Wars: Code Civil, Grande Armee, Austerlitz & Waterloo Campaign",
+        "Epopée Napoleonienne : Code Civil, Grande Armee et Campagne de Waterloo",
+        ["france", "19th-century"]
     ],
     [
-        "American Declaration of Independence (July 4, 1776)",
-        "La Déclaration d'Indépendance Américaine du 4 Juillet 1776",
-        [
-            "usa",
-            "independence"
-        ]
+        "Latin American Wars of Independence: Simon Bolivar, Jose de San Martin & Gran Colombia",
+        "Guerres d'Independance d'Amerique Latine : Simon Bolivar et Jose de San Martin",
+        ["south-america", "19th-century"]
     ],
     [
-        "George Washington & Crossing of the Delaware River",
-        "George Washington et la Traversée Héroïque de la Delaware",
-        [
-            "usa",
-            "revolution"
-        ]
+        "Haitian Revolution: Toussaint Louverture, Jean-Jacques Dessalines & Black Republic",
+        "Revolution Haitienne : Toussaint Louverture et Premiere Republique Noire",
+        ["caribbean", "revolution"]
     ],
     [
-        "Battle of Gettysburg & Lincoln Famous Address (1863)",
-        "La Bataille de Gettysburg et le Discours d'Abraham Lincoln",
-        [
-            "civil-war",
-            "lincoln"
-        ]
+        "Industrial Revolution in Britain: Steam Engines, Textile Mills, Canals & Railway Boom",
+        "Revolution Industrielle Britannique : Machines a Vapeur et Essor du Rail",
+        ["uk", "19th-century"]
     ],
     [
-        "Alexander the Great & The Battle of Gaugamela",
-        "Alexandre le Grand et la Victoire Décisive de Gaugamèle",
-        [
-            "antiquity",
-            "greece"
-        ]
+        "Second Industrial Revolution: Bessemer Steel, Electrification, Assembly Lines & Chemicals",
+        "Seconde Revolution Industrielle : Acier Bessemer, Electricite et Chimie",
+        ["world", "industry"]
     ],
     [
-        "Battle of Agincourt (1415) & English Longbow Victory",
-        "La Bataille d'Azincourt (1415) et les Archers Anglais",
-        [
-            "medieval",
-            "france"
-        ]
+        "Revolutions of 1848: Spring of Nations, Liberal Uprisings, Barricades & Manifestos",
+        "Revolutions de 1848 : Printemps des Peuples et Barricades Europeennes",
+        ["europe", "19th-century"]
     ],
     [
-        "American Civil War: Gettysburg, Lincoln & Emancipation",
-        "La Bataille de Waterloo (1815) et la Chute de Napoléon",
-        [
-            "napoleon",
-            "battles"
-        ]
+        "Unification of Italy (Risorgimento): Garibaldi Redshirts, Cavour, Mazzini & Victor Emmanuel",
+        "Unite Italienne (Risorgimento) : Chemises Rouges de Garibaldi et Cavour",
+        ["italy", "19th-century"]
     ],
     [
-        "Battle of Trafalgar (1805): Nelson & Royal Navy",
-        "La Bataille de Trafalgar (1805) et l'Amiral Nelson",
-        [
-            "napoleon",
-            "naval"
-        ]
-    ],
-    [
-        "Battle of the Somme (1916) & Western Front Attrition",
-        "La Bataille de la Somme (1916) et la Guerre de Tranchées",
-        [
-            "ww1",
-            "battles"
-        ]
-    ],
-    [
-        "Battle of Verdun (1916): French Defense & Fort Douaumont",
-        "La Bataille de Verdun (1916) et la Résistance de Douaumont",
-        [
-            "ww1",
-            "france"
-        ]
-    ],
-    [
-        "Battle of Britain (1940): Spitfires & The Few",
-        "La Bataille d'Angleterre (1940) et les Chasseurs Spitfire",
-        [
-            "ww2",
-            "raf"
-        ]
-    ],
-    [
-        "Pearl Harbor Attack (December 7, 1941) & US Entry into WWII",
-        "L'Attaque de Pearl Harbor (1941) et l'Entrée en Guerre des USA",
-        [
-            "ww2",
-            "pacific"
-        ]
-    ],
-    [
-        "Atomic Bombings of Hiroshima & Nagasaki (August 1945)",
-        "Les Bombardements Atomiques d'Hiroshima et Nagasaki (1945)",
-        [
-            "ww2",
-            "atomic"
-        ]
-    ],
-    [
-        "Winston Churchill & The Iron Curtain Speech at Fulton",
-        "Winston Churchill et le Discours du Rideau de Fer à Fulton",
-        [
-            "cold-war",
-            "churchill"
-        ]
-    ],
-    [
-        "Charles de Gaulle & The Appeal of 18 June 1940",
-        "Charles de Gaulle et l'Appel du 18 Juin 1940",
-        [
-            "ww2",
-            "france"
-        ]
-    ],
-    [
-        "Berlin Airlift (1948-1949): Cold War Operation Vittles",
-        "Le Pont Aérien de Berlin (1948-1949) Face au Blocus",
-        [
-            "cold-war",
-            "berlin"
-        ]
-    ],
-    [
-        "Martin Luther King Jr: The 1963 March on Washington",
-        "Martin Luther King Jr et la Marche sur Washington de 1963",
-        [
-            "civil-rights",
-            "usa"
-        ]
-    ],
-    [
-        "Mahatma Gandhi & The Salt March to Dandi (1930)",
-        "Le Mahatma Gandhi et la Marche du Sel à Dandi (1930)",
-        [
-            "india",
-            "independence"
-        ]
-    ],
-    [
-        "Apollo 11 & The Moon Landing: Armstrong & Tranquility",
-        "Le Naufrage du Titanic (Avril 1912) et ses Enquêtes",
-        [
-            "maritime",
-            "tragedy"
-        ]
-    ],
-    [
-        "California Gold Rush (1849) & Western Frontier Boom",
-        "La Ruée vers l'Or en Californie (1849) et l'Ouest Américain",
-        [
-            "usa",
-            "frontier"
-        ]
+        "Unification of Germany: Otto von Bismarck, Realpolitik, Franco-Prussian War & 1871 Empire",
+        "Unification Allemande : Bismarck, Realpolitik et Empire de 1871",
+        ["germany", "19th-century"]
+    ],
+    [
+        "Victorian Era British Empire: Pax Britannica, Industrial Dominance & Great Exhibition",
+        "Ere Victorienne de l'Empire Britannique : Pax Britannica et Exposition Universelle",
+        ["uk", "victorian"]
+    ],
+    [
+        "Meiji Restoration in Japan: End of the Shogunate, Industrialization, Zaibatsu & Modern Army",
+        "Restauration de Meiji au Japon : Fin du Shogunat et Industrialisation",
+        ["japan", "19th-century"]
+    ],
+    [
+        "Scramble for Africa & Colonial Resistance: Berlin Conference of 1884, Battle of Adwa & Treaties",
+        "Partage de l'Afrique et Resistances : Conference de Berlin et Bataille d'Adoua",
+        ["africa", "colonialism"]
+    ],
+    [
+        "Mexican Revolution: Emiliano Zapata, Pancho Villa, Porfiriato & 1917 Constitution",
+        "Revolution Mexicaine : Emiliano Zapata, Pancho Villa et Constitution de 1917",
+        ["mexico", "20th-century"]
+    ],
+    [
+        "Russian Revolution & Civil War: Bolsheviks, Vladimir Lenin, Soviets & Red October 1917",
+        "Revolution Russe et Guerre Civile : Bolcheviks, Lenine et Octobre 1917",
+        ["russia", "20th-century"]
+    ],
+    [
+        "Weimar Republic & Interwar Crisis: Hyperinflation, Bauhaus, Treaties & Rise of Extremism",
+        "Republique de Weimar et Crise d'Entre-Deux-Guerres : Hyperinflation et Bauhaus",
+        ["germany", "interwar"]
+    ],
+    [
+        "Greek War of Independence: Philhellenes, Lord Byron, Navarino & Modern Greece",
+        "Guerre d'Independance Grecque : Philhellenes, Lord Byron et Bataille de Navarin",
+        ["greece", "independence"]
+    ],
+    [
+        "Interwar Great Depression: 1929 Wall Street Crash, Dust Bowl, New Deal & Global Slump",
+        "Grande Depression de l'Entre-Deux-Guerres : Krach de 1929 et New Deal",
+        ["world", "economy"]
+    ],
+    [
+        "World War II European Theater: Battle of the Atlantic, Stalingrad, Normandy & V-E Day",
+        "Front Europeen de la Seconde Guerre Mondiale : Stalingrad et Debarquement",
+        ["world-war-ii", "europe"]
+    ],
+    [
+        "World War II Pacific Theater: Midway, Island Hopping, Kamikazes, Atomic Bombs & V-J Day",
+        "Front Pacifique de la Seconde Guerre Mondiale : Midway et Bombes Atomiques",
+        ["world-war-ii", "pacific"]
+    ],
+    [
+        "The Holocaust & Nazi Totalitarianism: Concentration Camps, Nuremberg Trials & Resistance",
+        "La Shoah et Totalitarisme Nazi : Camps d'Extermination et Proces de Nuremberg",
+        ["world-war-ii", "holocaust"]
+    ],
+    [
+        "Founding of the United Nations: San Francisco Conference, Charter & Universal Declaration",
+        "Fondation de l'Organisation des Nations Unies : Conference de San Francisco",
+        ["international", "diplomacy"]
+    ],
+    [
+        "Cold War Confrontation: Marshall Plan, Berlin Airlift, NATO, Warsaw Pact & Iron Curtain",
+        "Affrontement de la Guerre Froide : Plan Marshall, OTAN et Rideau de Fer",
+        ["cold-war", "geopolitics"]
+    ],
+    [
+        "Chinese Civil War & People's Republic: Long March, Mao Zedong, Taiwan Retreat & 1949",
+        "Guerre Civile Chinoise et Republique Populaire : Longue Marche et 1949",
+        ["china", "20th-century"]
+    ],
+    [
+        "Partition of India & Independence: Mahatma Gandhi, Jawaharlal Nehru, Jinnah & Decolonization",
+        "Partition et Independance de l'Inde : Gandhi, Nehru et Decolonisation",
+        ["india", "decolonization"]
+    ],
+    [
+        "Korean War & Peninsula Division: Inchon Landing, 38th Parallel & 1953 Panmunjom Armistice",
+        "Guerre de Coree et Division de la Peninsule : Debarquement d'Incheon et Armistice",
+        ["korea", "cold-war"]
+    ],
+    [
+        "Decolonization of Africa: Pan-Africanism, Kwame Nkrumah, Mau Mau & Algerian Independence",
+        "Decolonisation de l'Afrique : Panafricanisme et Independance Algerienne",
+        ["africa", "decolonization"]
+    ],
+    [
+        "Cuban Revolution & Missile Crisis: Fidel Castro, Che Guevara, Bay of Pigs & 1962 Crisis",
+        "Revolution Cubaine et Crise des Missiles : Fidel Castro et Che Guevara",
+        ["caribbean", "cold-war"]
+    ],
+    [
+        "American Civil Rights Movement: Brown v Board, Montgomery Bus Boycott, MLK & 1964 Act",
+        "Mouvement des Droits Civiques Americain : Boycott de Montgomery et MLK",
+        ["usa", "civil-rights"]
+    ],
+    [
+        "Vietnam War & Indochina Conflicts: Dien Bien Phu, Gulf of Tonkin, Tet Offensive & Fall of Saigon",
+        "Guerre du Vietnam et Conflits d'Indochine : Dien Bien Phu et Offensive du Tet",
+        ["asia", "cold-war"]
+    ],
+    [
+        "Space Race & Cold War Geopolitics: Sputnik, Yuri Gagarin, Apollo Program & Mir Station",
+        "Course a l'Espace et Guerre Froide : Spoutnik, Gagarine et Programme Apollo",
+        ["space", "cold-war"]
+    ],
+    [
+        "Breakup of Yugoslavia & Balkan Wars: Dayton Accords, Sarajevo & Post-Cold War Conflicts",
+        "Dislocation de la Yougoslavie et Guerres des Balkans : Accords de Dayton et Sarajevo",
+        ["balkans", "modern-history"]
+    ],
+    [
+        "End of Apartheid in South Africa: Nelson Mandela, ANC, Soweto Uprising & 1994 Elections",
+        "Fin de l'Apartheid en Afrique du Sud : Nelson Mandela et Elections de 1994",
+        ["south-africa", "human-rights"]
+    ],
+    [
+        "European Integration & European Union: Schuman Declaration, Treaty of Rome & Maastricht",
+        "Construction Europeenne et Union Europeenne : De Schuman au Traite de Maastricht",
+        ["europe", "diplomacy"]
     ]
 ];
+
 const NEW_MUSIC_TUPLES = [
     [
         "Electronic Synthwave & Retrowave: 80s Digital Neon",
@@ -3225,2419 +2329,1532 @@ const NEW_MUSIC_TUPLES = [
         ]
     ]
 ];
+
+
 const NEW_CINEMA_TUPLES = [
     [
-        "Studio Ghibli Classics: Miyazaki, Totoro & Chihiro",
-        "L'Univers Cinématographique Marvel : De la Phase 1 à Endgame",
-        [
-            "mcu",
-            "marvel"
-        ]
-    ],
-    [
-        "Indiana Jones: Raiders of the Lost Ark & Crusade",
-        "Star Wars : La Trilogie Originale (Épisodes IV à VI)",
-        [
-            "star-wars",
-            "sci-fi"
-        ]
-    ],
-    [
-        "Star Wars: The Prequel Trilogy Lore (Episodes I-III)",
-        "Star Wars : La Prélogie et l'Ordre Jedi (Épisodes I à III)",
-        [
-            "star-wars",
-            "sci-fi"
-        ]
-    ],
-    [
-        "Star Wars: Sequel Trilogy & The Mandalorian Universe",
-        "Star Wars : La Postlogie et l'Univers The Mandalorian",
-        [
-            "star-wars",
-            "sci-fi"
-        ]
-    ],
-    [
-        "The Matrix: Neo, Morpheus & Cyberpunk Reality",
-        "Le Seigneur des Anneaux : La Trilogie Culte de Peter Jackson",
-        [
-            "lotr",
-            "fantasy"
-        ]
-    ],
-    [
-        "The Hobbit Cinematic Trilogy: An Unexpected Journey",
-        "La Trilogie Le Hobbit : Un Voyage Inattendu en Terre du Milieu",
-        [
-            "hobbit",
-            "fantasy"
-        ]
-    ],
-    [
-        "Harry Potter: The Complete Eight Film Saga",
-        "Harry Potter : La Saga Complète des Huit Films",
-        [
-            "harry-potter",
-            "magic"
-        ]
-    ],
-    [
-        "The Dark Knight Trilogy: Nolan & Christian Bale Batman",
-        "La Trilogie The Dark Knight de Christopher Nolan avec Christian Bale",
-        [
-            "batman",
-            "superheroes"
-        ]
-    ],
-    [
-        "Mission: Impossible: Ethan Hunt & Impossible Stunts",
-        "Mission : Impossible : Ethan Hunt et Cascades",
-        [
-            "james-bond",
-            "spy"
-        ]
-    ],
-    [
-        "Fast & Furious Franchise: Street Cars to Global Heists",
-        "La Saga Fast & Furious : Des Courses de Rue aux Braquages Mondiaux",
-        [
-            "fast-and-furious",
-            "action"
-        ]
-    ],
-    [
-        "Mission Impossible: Tom Cruise & Impossible Stunts",
-        "Mission : Impossible, Tom Cruise et les Cascades de Légende",
-        [
-            "mission-impossible",
-            "action"
-        ]
-    ],
-    [
-        "Jurassic Park & Jurassic World Prehistoric Dinosaurs",
-        "Jurassic Park et Jurassic World : L'Ère des Dinosaures au Cinéma",
-        [
-            "jurassic-park",
-            "dinosaurs"
-        ]
-    ],
-    [
-        "Pirates of the Caribbean: Captain Jack Sparrow Adventures",
-        "Pirates des Caraïbes et les Aventures du Capitaine Jack Sparrow",
-        [
-            "pirates",
-            "adventure"
-        ]
+        "Luc Besson: Nikita, Leon, The Fifth Element & French Action Stylism",
+        "Luc Besson : Nikita, Leon, Le Cinquieme Element et Cinema d'Action",
+        ["directors", "french"]
     ],
     [
-        "Indiana Jones: Raiders to Dial of Destiny Archeology",
-        "Indiana Jones : Des Aventuriers de l'Arche Perdue au Cadran de la Destinée",
-        [
-            "indiana-jones",
-            "adventure"
-        ]
+        "William Friedkin: The French Connection, The Exorcist, Sorcerer & Gritty Realism",
+        "William Friedkin : French Connection, L'Exorciste et Le Convoi de la Peur",
+        ["directors", "hollywood"]
     ],
     [
-        "The Matrix Saga: Keanu Reeves, Bullet Time & Cyberpunk",
-        "La Saga Matrix : Keanu Reeves, le Bullet Time et le Cyberpunk",
-        [
-            "the-matrix",
-            "cyberpunk"
-        ]
+        "Terry Gilliam: Brazil, 12 Monkeys, Time Bandits & Surrealist Dystopias",
+        "Terry Gilliam : Brazil, L'Armee des Douze Singes et Bandits Bandits",
+        ["directors", "surrealism"]
     ],
     [
-        "Back to the Future: The Complete Marty and Doc Trilogy",
-        "Retour vers le Futur : La Trilogie Culte de Marty et Doc",
-        [
-            "back-to-the-future",
-            "sci-fi"
-        ]
+        "Robert Rodriguez: El Mariachi, Sin City, Desperado & Austin Rebel Cinema",
+        "Robert Rodriguez : El Mariachi, Sin City, Desperado et Cinema Rebelle",
+        ["directors", "cult"]
     ],
     [
-        "The Terminator Franchise: Arnold, Skynet & Judgement Day",
-        "La Saga Terminator : Arnold Schwarzenegger et le Jugement Dernier",
-        [
-            "terminator",
-            "sci-fi"
-        ]
+        "James Cameron: The Terminator, Aliens, Titanic & Avatar Technological Epics",
+        "James Cameron : Terminator, Aliens, Titanic et Avatar",
+        ["directors", "blockbuster"]
     ],
     [
-        "Alien & Aliens Sci-Fi Horror: Ripley & Xenomorphs",
-        "Alien et Aliens : Ellen Ripley face aux Xénomorphes",
-        [
-            "alien",
-            "horror"
-        ]
+        "David Fincher: Se7en, Fight Club, Zodiac & The Social Network Dark Precision",
+        "David Fincher : Seven, Fight Club, Zodiac et The Social Network",
+        ["directors", "thriller"]
     ],
     [
-        "Predator Franchise: Jungle Hunters to Alien Battles",
-        "La Saga Predator : Chasseurs Extraterrestres et Choc des Espèces",
-        [
-            "predator",
-            "sci-fi"
-        ]
+        "Barry Levinson: Rain Man, Good Morning Vietnam, Bugsy & Baltimore Dramas",
+        "Barry Levinson : Rain Man, Good Morning Vietnam et Bugsy",
+        ["directors", "drama"]
     ],
     [
-        "Mad Max Saga: Road Warrior to Fury Road Wastelands",
-        "La Saga Mad Max : Du Guerrier de la Route à Fury Road",
-        [
-            "mad-max",
-            "action"
-        ]
+        "Paul Thomas Anderson: Boogie Nights, Magnolia, There Will Be Blood & American Odysseys",
+        "Paul Thomas Anderson : Boogie Nights, Magnolia et There Will Be Blood",
+        ["directors", "drama"]
     ],
     [
-        "Die Hard Action Franchise: John McClane & Nakatomi Plaza",
-        "La Saga Piège de Cristal (Die Hard) et John McClane",
-        [
-            "die-hard",
-            "action"
-        ]
+        "Tony Scott: Top Gun, True Romance, Crimson Tide & Kinetic Style",
+        "Tony Scott : Top Gun, True Romance et Maree Rouge",
+        ["directors", "action"]
     ],
     [
-        "Rocky & Creed Sagas: Sylvester Stallone Boxing Lore",
-        "Les Sagas Rocky et Creed : L'Épopée Boxe de Sylvester Stallone",
-        [
-            "rocky",
-            "sports"
-        ]
+        "Jean-Pierre Jeunet: Amelie, The City of Lost Children, Delicatessen & French Whimsy",
+        "Jean-Pierre Jeunet : Le Fabuleux Destin d'Amelie Poulain et Delicatessen",
+        ["directors", "french"]
     ],
     [
-        "John Wick: Keanu Reeves, The Continental & Gun-Fu",
-        "John Wick : Keanu Reeves, Le Continental et l'Art du Gun-Fu",
-        [
-            "john-wick",
-            "action"
-        ]
+        "Oliver Stone: Platoon, JFK, Wall Street, Born on the Fourth of July & Political Cinema",
+        "Oliver Stone : Platoon, JFK, Wall Street et Cinema Politique",
+        ["directors", "drama"]
     ],
     [
-        "Planet of the Apes: Classic 1968 to Caesar Trilogy",
-        "La Planète des Singes : Du Film Culte de 1968 à la Trilogie de César",
-        [
-            "planet-of-the-apes",
-            "sci-fi"
-        ]
+        "Hayao Miyazaki: Studio Ghibli, Spirited Away, Mononoke & Totoro Animation",
+        "Hayao Miyazaki : Le Voyage de Chihiro, Princesse Mononoke et Totoro",
+        ["animation", "japan"]
     ],
     [
-        "Ghostbusters: Proton Packs, Slimer & Manhattan Spooks",
-        "SOS Fantômes : Packs de Protons, Bouffe-tout et Spectres de New York",
-        [
-            "ghostbusters",
-            "comedy"
-        ]
+        "Takeshi Kitano: Sonatine, Hana-Bi, Zatoichi & Deadpan Yakuza Cinema",
+        "Takeshi Kitano : Sonatine, Hana-Bi et Zatoichi",
+        ["directors", "japan"]
     ],
     [
-        "Stanley Kubrick: 2001, A Clockwork Orange & Shining",
-        "Le Parrain : Le Chef-d'Œuvre de Coppola sur la Famille Corleone",
-        [
-            "the-godfather",
-            "mafia"
-        ]
+        "Claude Chabrol: The Butcher, Madame Bovary & French Psychological Murder Mysteries",
+        "Claude Chabrol : Le Boucher et Drames Psychologiques Francais",
+        ["directors", "nouvelle-vague"]
     ],
     [
-        "Titanic (1997): James Cameron Epic Disaster Romance",
-        "Titanic (1997) : Le Chef-d'Œuvre aux Onze Oscars de James Cameron",
-        [
-            "titanic",
-            "romance"
-        ]
+        "Francois Truffaut: The 400 Blows, Jules and Jim & Autodidact French Realism",
+        "Francois Truffaut : Les Quatre Cents Coups et Jules et Jim",
+        ["directors", "nouvelle-vague"]
     ],
     [
-        "Forrest Gump: Tom Hanks, Box of Chocolates & History",
-        "Forrest Gump : Tom Hanks, la Boîte de Chocolats et l'Histoire Américaine",
-        [
-            "forrest-gump",
-            "drama"
-        ]
+        "Luchino Visconti: The Leopard, Death in Venice, Rocco and His Brothers & Aristocratic Melodrama",
+        "Luchino Visconti : Le Guepard, Mort a Venise et Rocco et ses Freres",
+        ["directors", "italy"]
     ],
     [
-        "Schindler List: Steven Spielberg Holocaust Masterpiece",
-        "La Liste de Schindler : Le Chef-d'Œuvre Historique de Steven Spielberg",
-        [
-            "schindler",
-            "history"
-        ]
+        "Ingmar Bergman: The Seventh Seal, Wild Strawberries, Persona & Existential Doubts",
+        "Ingmar Bergman : Le Septieme Sceau, Les Fraises Sauvages et Persona",
+        ["directors", "sweden"]
     ],
     [
-        "Casablanca (1942): Bogart, Bergman & Rick Cafe Americain",
-        "Casablanca (1942) : Humphrey Bogart, Ingrid Bergman et le Café de Rick",
-        [
-            "casablanca",
-            "classics"
-        ]
+        "Orson Welles: Citizen Kane, Touch of Evil, The Magnificent Ambersons & Deep Focus",
+        "Orson Welles : Citizen Kane et La Soif du Mal",
+        ["directors", "classics"]
     ],
     [
-        "Gone with the Wind (1939): Scarlett O'Hara & Old Hollywood",
-        "Autant en Emporte le Vent (1939) : Scarlett O'Hara et Hollywood",
-        [
-            "gone-with-the-wind",
-            "classics"
-        ]
+        "John Ford: Stagecoach, The Searchers, The Grapes of Wrath & Monument Valley Westerns",
+        "John Ford : La Chevauchee Fantastique et La Prisonniere du Desert",
+        ["directors", "western"]
     ],
     [
-        "Ben-Hur (1959): Charlton Heston Chariot Race Spectacle",
-        "Ben-Hur (1959) : Charlton Heston et la Course de Chars Mythique",
-        [
-            "ben-hur",
-            "peplum"
-        ]
+        "Howard Hawks: Bringing Up Baby, Rio Bravo, His Girl Friday & Genre Versatility",
+        "Howard Hawks : L'Impossible Monsieur Bebe et Rio Bravo",
+        ["directors", "classics"]
     ],
     [
-        "Lawrence of Arabia (1962): Peter O'Toole Desert Epic",
-        "Lawrence d'Arabie (1962) : Peter O'Toole et les Épopées du Désert",
-        [
-            "lawrence-of-arabia",
-            "adventure"
-        ]
+        "Ernst Lubitsch: To Be or Not to Be, The Shop Around the Corner & The Lubitsch Touch",
+        "Ernst Lubitsch : Jeux Dangereux, Rendez-vous et la Lubitsch Touch",
+        ["directors", "classics"]
     ],
     [
-        "Citizen Kane (1941): Orson Welles & Rosebud Mystery",
-        "Citizen Kane (1941) : Orson Welles et le Mystère de Rosebud",
-        [
-            "citizen-kane",
-            "masterpieces"
-        ]
+        "Frank Capra: It's a Wonderful Life, Mr. Smith Goes to Washington & Populist Heart",
+        "Frank Capra : La Vie est Belle et Monsieur Smith au Senat",
+        ["directors", "classics"]
     ],
     [
-        "The Silence of the Lambs: Anthony Hopkins Hannibal Lecter",
-        "Le Silence des Agneaux : Anthony Hopkins et Hannibal Lecter",
-        [
-            "thriller",
-            "suspense"
-        ]
+        "Nicolas Winding Refn: Drive, The Neon Demon, Pusher Trilogy & Neon-Drenched Noir",
+        "Nicolas Winding Refn : Drive, The Neon Demon et Trilogie Pusher",
+        ["directors", "neo-noir"]
     ],
     [
-        "Pulp Fiction & 90s Tarantino Cult Cinema",
-        "Les Affranchis (1990) : Martin Scorsese et le Cinéma de Mafieux",
-        [
-            "goodfellas",
-            "mafia"
-        ]
+        "Michel Gondry: Eternal Sunshine of the Spotless Mind, The Science of Sleep & Visual Inventions",
+        "Michel Gondry : Eternal Sunshine of the Spotless Mind et La Science des Reves",
+        ["directors", "visuals"]
     ],
     [
-        "Fight Club (1999): David Fincher, Brad Pitt & First Rule",
-        "Fight Club (1999) : David Fincher, Brad Pitt et la Première Règle",
-        [
-            "fight-club",
-            "cult"
-        ]
+        "Alejandro Gonzalez Inarritu: Amores Perros, Birdman, The Revenant & Visceral Cinema",
+        "Alejandro Gonzalez Inarritu : Amours Chiennes, Birdman et The Revenant",
+        ["directors", "mexico"]
     ],
     [
-        "The Shawshank Redemption: Tim Robbins & Morgan Freeman",
-        "Les Évadés (1994) : Tim Robbins, Morgan Freeman et l'Espoir",
-        [
-            "shawshank",
-            "drama"
-        ]
+        "Pedro Almodovar: Women on the Verge, All About My Mother & Technicolor Melodrama",
+        "Pedro Almodovar : Femmes au Bord de la Crise de Nerfs et Tout sur ma Mere",
+        ["directors", "spain"]
     ],
     [
-        "Alfred Hitchcock: Psycho, Rear Window & Vertigo",
-        "12 Hommes en Colère (1957) : Sidney Lumet et le Chef-d'Œuvre Judiciaire",
-        [
-            "12-angry-men",
-            "drama"
-        ]
+        "Michael Mann: Thief, Heat, Collateral & Neon-Lit Urban Crime Masterpieces",
+        "Michael Mann : Le Solitaire, Heat et Collateral",
+        ["directors", "neo-noir"]
     ],
     [
-        "One Flew Over the Cuckoo Nest: Jack Nicholson Classic",
-        "Vol au-dessus d'un Nid de Coucou : Jack Nicholson au Sommet",
-        [
-            "drama",
-            "classics"
-        ]
+        "Terrence Malick: Badlands, Days of Heaven, The Thin Red Line & Poetic Transcendence",
+        "Terrence Malick : La Balade Sauvage, Les Moissons du Ciel et La Ligne Rouge",
+        ["directors", "poetic"]
     ],
     [
-        "Apocalypse Now (1979): Marlon Brando & Ride of the Valkyries",
-        "Apocalypse Now (1979) : Marlon Brando et la Chevauchée des Walkyries",
-        [
-            "war",
-            "masterpieces"
-        ]
+        "Brian De Palma: Carrie, Scarface, The Untouchables & Hitchcockian Suspense",
+        "Brian De Palma : Carrie, Scarface et Les Incorruptibles",
+        ["directors", "thriller"]
     ],
     [
-        "Gladiator (2000): Russell Crowe, Ridley Scott & Rome Arena",
-        "Gladiator (2000) : Russell Crowe et l'Arène de Ridley Scott",
-        [
-            "gladiator",
-            "peplum"
-        ]
+        "George Miller: Mad Max Franchise, The Road Warrior & Fury Road Kinetic Action",
+        "George Miller : Saga Mad Max, Le Defi et Fury Road",
+        ["directors", "action"]
     ],
     [
-        "Braveheart (1995): Mel Gibson & Scottish Freedom Battle",
-        "Braveheart (1995) : Mel Gibson et la Lutte Écossaise pour la Liberté",
-        [
-            "braveheart",
-            "history"
-        ]
+        "John Carpenter: Halloween, The Thing, Escape from New York & Synth Horror",
+        "John Carpenter : Halloween, The Thing et New York 1997",
+        ["directors", "horror"]
     ],
     [
-        "Saving Private Ryan (1998): Omaha Beach D-Day Cinematography",
-        "Il Faut Sauver le Soldat Ryan (1998) : Le Débarquement d'Omaha Beach",
-        [
-            "saving-private-ryan",
-            "war"
-        ]
+        "David Cronenberg: The Fly, Videodrome, Scanners & Body Horror Transformations",
+        "David Cronenberg : La Mouche, Videodrome et Scanners",
+        ["directors", "body-horror"]
     ],
     [
-        "The Departed (2006): Leonardo DiCaprio, Matt Damon & Boston Mob",
-        "Les Infiltrés (2006) : DiCaprio, Matt Damon et la Mafia Irlandaise",
-        [
-            "the-departed",
-            "thriller"
-        ]
+        "Sam Raimi: The Evil Dead Trilogy, Spider-Man Trilogy & Kinetic Camera Gags",
+        "Sam Raimi : Trilogie Evil Dead et Trilogie Spider-Man",
+        ["directors", "cult"]
     ],
     [
-        "No Country for Old Men (2007): Coen Brothers & Anton Chigurh",
-        "No Country for Old Men (2007) : Les Frères Coen et Anton Chigurh",
-        [
-            "coen-brothers",
-            "thriller"
-        ]
+        "Edgar Wright: The Three Flavours Cornetto Trilogy, Scott Pilgrim & Rhythmic Editing",
+        "Edgar Wright : Trilogie Cornetto et Scott Pilgrim",
+        ["directors", "comedy"]
     ],
     [
-        "There Will Be Blood (2007): Daniel Day-Lewis Oil Baron",
-        "There Will Be Blood (2007) : Daniel Day-Lewis et les Magnats du Pétrole",
-        [
-            "drama",
-            "masterpieces"
-        ]
+        "John Hughes: The Breakfast Club, Ferris Bueller & 1980s Teen Canon Comedy",
+        "John Hughes : Breakfast Club et La Folle Journee de Ferris Bueller",
+        ["directors", "80s"]
     ],
     [
-        "Parasite (2019): Bong Joon-ho Historic Cannes & Oscar Win",
-        "Parasite (2019) : Le Triomphe Historique de Bong Joon-ho aux Oscars",
-        [
-            "parasite",
-            "korean-cinema"
-        ]
+        "Spike Lee: Do the Right Thing, Malcolm X, BlacKkKlansman & Brooklyn Chronicles",
+        "Spike Lee : Do the Right Thing, Malcolm X et BlacKkKlansman",
+        ["directors", "drama"]
     ],
     [
-        "Oppenheimer (2023): Christopher Nolan Atomic Trinity Epic",
-        "Oppenheimer (2023) : Christopher Nolan et l'Épopée Atomique",
-        [
-            "oppenheimer",
-            "biopic"
-        ]
+        "Kim Jee-woon: A Tale of Two Sisters, I Saw the Devil & Korean Genre Cinema",
+        "Kim Jee-woon : Deux Soeurs, J'ai Rencontre le Diable et Cinema Coreen",
+        ["directors", "korea"]
     ],
     [
-        "La La Land (2016): Damien Chazelle Modern Hollywood Musical",
-        "La La Land (2016) : Damien Chazelle et la Magie des Comédies Musicales",
-        [
-            "la-la-land",
-            "musical"
-        ]
+        "Park Chan-wook: The Vengeance Trilogy, Oldboy & The Handmaiden Visceral Style",
+        "Park Chan-wook : Trilogie de la Vengeance, Oldboy et Mademoiselle",
+        ["directors", "korea"]
     ],
     [
-        "The Lion King (1994): Simba, Mufasa & Pride Lands",
-        "Le Roi Lion (1994) : Simba, Mufasa et la Terre des Lions",
-        [
-            "disney",
-            "animation"
-        ]
+        "Johnnie To: The Mission, Election, PTU & Hong Kong Stylized Crime Thrillers",
+        "Johnnie To : The Mission, Election et Polars Stylises de Hong Kong",
+        ["directors", "hong-kong"]
     ],
     [
-        "Aladdin (1992): Robin Williams Genie & Agrabah Adventures",
-        "Aladdin (1992) : Le Génie de Robin Williams et les Nuits d'Agrabah",
-        [
-            "disney",
-            "animation"
-        ]
+        "Mira Nair: Salaam Bombay, Monsoon Wedding & Cross-Cultural Independent Cinema",
+        "Mira Nair : Salaam Bombay et Le Mariage des Moussons",
+        ["directors", "india"]
     ],
     [
-        "Beauty and the Beast (1991): Belle, Beast & Enchanted Castle",
-        "La Belle et la Bête (1991) : Belle et le Château Enchanté",
-        [
-            "disney",
-            "animation"
-        ]
+        "Asghar Farhadi: A Separation, The Salesman & Moral Dilemmas of Modern Iran",
+        "Asghar Farhadi : Une Separation, Le Client et le Cinema Iranien",
+        ["directors", "iran"]
     ],
     [
-        "The Little Mermaid (1989): Ariel, Sebastian & Under the Sea",
-        "La Petite Sirène (1989) : Ariel, Sébastien et Sous l'Océan",
-        [
-            "disney",
-            "animation"
-        ]
+        "Lars von Trier: Breaking the Waves, Dancer in the Dark & Dogme 95 Extremes",
+        "Lars von Trier : Breaking the Waves et Dancer in the Dark",
+        ["directors", "europe"]
     ],
     [
-        "Frozen Franchise: Elsa, Anna, Olaf & Arendelle Magic",
-        "La Reine des Neiges : Elsa, Anna, Olaf et la Magie d'Arendelle",
-        [
-            "disney",
-            "animation"
-        ]
+        "Michael Haneke: Funny Games, Cache, The White Ribbon & Psychological Discomfort",
+        "Michael Haneke : Funny Games, Cache et Le Ruban Blanc",
+        ["directors", "austria"]
     ],
     [
-        "Moana: Polynesian Wayfinding & Maui Demigod Ocean Quest",
-        "Vaiana, la Légende du Bout du Monde : Maui et l'Océan Pacifique",
-        [
-            "disney",
-            "animation"
-        ]
+        "Sergio Leone: The Dollars Trilogy, Once Upon a Time in the West & Epic Staredowns",
+        "Sergio Leone : Trilogie du Dollar et Il Etait une Fois dans l'Ouest",
+        ["directors", "spaghetti-western"]
     ],
     [
-        "Toy Story Franchise: Woody, Buzz Lightyear & Pixar Origins",
-        "La Saga Toy Story : Woody, Buzz l'Éclair et la Révolution Pixar",
-        [
-            "pixar",
-            "animation"
-        ]
+        "Richard Linklater: Dazed and Confused, Before Trilogy & Boyhood Temporal Cinema",
+        "Richard Linklater : Generation Rebelle, Trilogie Before et Boyhood",
+        ["directors", "indie"]
     ],
     [
-        "Finding Nemo & Finding Dory: Great Barrier Reef Journeys",
-        "Le Monde de Nemo et Le Monde de Dory : Traversée de l'Océan",
-        [
-            "pixar",
-            "animation"
-        ]
+        "Jim Jarmusch: Stranger Than Paradise, Down by Law & Dead Man Indie Cool",
+        "Jim Jarmusch : Stranger Than Paradise et Dead Man",
+        ["directors", "indie"]
     ],
     [
-        "The Incredibles Franchise: Parr Superhero Family Adventures",
-        "Les Indestructibles : La Famille de Super-Héros Parr",
-        [
-            "pixar",
-            "superheroes"
-        ]
+        "Sofia Coppola: The Virgin Suicides, Lost in Translation & Melancholic Luxury",
+        "Sofia Coppola : Virgin Suicides et Lost in Translation",
+        ["directors", "drama"]
     ],
     [
-        "Monsters Inc & Monsters University: Sulley, Mike & Boo",
-        "Monstres & Cie : Sulli, Bob Razowski et les Portes Magiques",
-        [
-            "pixar",
-            "animation"
-        ]
+        "Greta Gerwig: Lady Bird, Little Women, Barbie & Modern Feminist Blockbusters",
+        "Greta Gerwig : Lady Bird, Les Filles du Docteur March et Barbie",
+        ["directors", "modern"]
     ],
     [
-        "Ratatouille (2007): Remy, Gusteau & Parisian Haute Cuisine",
-        "Ratatouille (2007) : Rémy, Gusteau et la Haute Gastronomie Parisienne",
-        [
-            "pixar",
-            "animation"
-        ]
+        "Jordan Peele: Get Out, Us, Nope & Social Thriller Allegories",
+        "Jordan Peele : Get Out, Us et Nope",
+        ["directors", "horror"]
     ],
     [
-        "WALL-E (2008): Pixar Silent Dystopia & Starship Axiom",
-        "WALL-E (2008) : Le Petit Robot Éboueur et le Vaisseau Axiom",
-        [
-            "pixar",
-            "sci-fi"
-        ]
+        "Danny Boyle: Trainspotting, 28 Days Later, Slumdog Millionaire & Kinetic British Energy",
+        "Danny Boyle : Trainspotting, 28 Jours Plus Tard et Slumdog Millionaire",
+        ["directors", "uk"]
     ],
     [
-        "Up (2009): Carl, Russell, Balloon House & Paradise Falls",
-        "Là-haut (2009) : Carl, Russell et la Maison Flottante",
-        [
-            "pixar",
-            "animation"
-        ]
+        "Scandinavian Silent Golden Age: Victor Sjostrom, Mauritz Stiller & The Phantom Carriage",
+        "L'Age d'Or du Muet Scandinave : Victor Sjostrom, Mauritz Stiller et La Charrette Fantome",
+        ["history", "silent-cinema"]
     ],
     [
-        "Coco (2017): Land of the Dead & Mexican Folk Traditions",
-        "Coco (2017) : Le Pays des Morts et la Fête Mexicaine",
-        [
-            "pixar",
-            "animation"
-        ]
+        "Left Bank Cinema Movement: Chris Marker, Alain Robbe-Grillet & Literary Avant-Garde",
+        "Le Mouvement Rive Gauche : Chris Marker, Alain Robbe-Grillet et l'Avant-Garde",
+        ["movements", "france"]
     ],
     [
-        "Inside Out Franchise: Joy, Sadness & Headquarters Mind",
-        "Vice-Versa : Joie, Tristesse et le Quartier Cérébral",
-        [
-            "pixar",
-            "animation"
-        ]
+        "Cinema of the Soviet Montage: Sergei Eisenstein, Battleship Potemkin & Dziga Vertov",
+        "Le Cinema du Montage Sovietique : Serguei Eisenstein et Le Cuirasse Potemkine",
+        ["movements", "russia"]
     ],
     [
-        "Shrek Franchise: DreamWorks Fractured Fairy Tale World",
-        "La Saga Shrek : Les Contes de Fées Déjantés de DreamWorks",
-        [
-            "dreamworks",
-            "animation"
-        ]
+        "Pre-Code Hollywood (1929-1934): Censorship, Early Sound & Moral Ambiguity",
+        "Hollywood Pre-Code (1929-1934) : Censure, Premiers Parlants et Liberte de Ton",
+        ["history", "hollywood"]
     ],
     [
-        "How to Train Your Dragon: Hiccup, Toothless & Berk Vikings",
-        "Dragons : Harold, Krokmou et l'Île des Vikings de Beurk",
-        [
-            "dreamworks",
-            "animation"
-        ]
+        "New Hollywood Era (1967-1980): Bonnie and Clyde, Easy Rider, The Graduate & Counterculture",
+        "Le Nouvel Hollywood : Bonnie et Clyde, Easy Rider et Le Laureat",
+        ["history", "usa"]
     ],
     [
-        "Kung Fu Panda Franchise: Po, Master Shifu & Dragon Warrior",
-        "Kung Fu Panda : Po, Maître Shifu et le Guerrier Dragon",
-        [
-            "dreamworks",
-            "animation"
-        ]
+        "American Independent Cinema Wave of the 1990s: Sundance, Miramax & Low-Budget Breakouts",
+        "Cinema Independant Americain des Annees 90 : Sundance et Miramax",
+        ["movements", "indie"]
     ],
     [
-        "Spider-Man: Into the Spider-Verse Animation Innovations",
-        "Spider-Man: New Generation : L'Art Révolutionnaire de l'Animation",
-        [
-            "marvel",
-            "animation"
-        ]
+        "British Film Noir & Post-War Shadows: The Third Man, Brighton Rock & Odd Man Out",
+        "Film Noir Britannique d'Apres-Guerre : Le Troisieme Homme et Gangsters Anglais",
+        ["genres", "noir"]
     ],
     [
-        "Spirited Away (2001): Chihiro, Haku & The Bathhouse of Spirits",
-        "Le Voyage de Chihiro (2001) : Chihiro, Haku et les Bains des Esprits",
-        [
-            "ghibli",
-            "anime"
-        ]
+        "Neo-Noir Cinema: Chinatown, L.A. Confidential, Memento & Cynical Moral Decay",
+        "Le Cinema Neo-Noir : Chinatown, L.A. Confidential et Memento",
+        ["genres", "neo-noir"]
     ],
     [
-        "My Neighbor Totoro (1988): Satsuki, Mei & The Forest Spirit",
-        "Mon Voisin Totoro (1988) : Satsuki, Mei et l'Esprit de la Forêt",
-        [
-            "ghibli",
-            "anime"
-        ]
+        "French Poetic Realism: Jean Renoir, The Rules of the Game, Marcel Carne & Pre-War Despair",
+        "Le Realisme Poetique Francais : La Regle du Jeu et Quai des Brumes",
+        ["movements", "france"]
     ],
     [
-        "Princess Mononoke (1997): Ashitaka, San & The Great Forest",
-        "Princesse Mononoké (1997) : Ashitaka, San et le Dieu-Cerf",
-        [
-            "ghibli",
-            "anime"
-        ]
+        "Czech New Wave: Closely Watched Trains, Daisies, Milos Forman & Surrealist Irony",
+        "La Nouvelle Vague Tcheque : Trains Etroitement Surveilles et Les Petites Marguerites",
+        ["movements", "czechia"]
     ],
     [
-        "Howl Moving Castle (2004): Sophie, Howl & Calcifer Fire",
-        "Le Château Ambulant (2004) : Sophie, Hauru et le Démon Calcifer",
-        [
-            "ghibli",
-            "anime"
-        ]
+        "British Kitchen Sink Realism & Free Cinema: Saturday Night and Sunday Morning to Ken Loach",
+        "Realisme Social Britannique : Du Free Cinema a Ken Loach",
+        ["movements", "uk"]
     ],
     [
-        "Zootopia (2016): Judy Hopps, Nick Wilde & Mammal Metropolis",
-        "Zootopie (2016) : Judy Hopps, Nick Wilde et la Cité Animale",
-        [
-            "disney",
-            "animation"
-        ]
+        "Hong Kong Action Cinema: Shaw Brothers, Golden Harvest, John Woo & Gun-Fu Ballets",
+        "Cinema d'Action de Hong Kong : Freres Shaw, Golden Harvest et John Woo",
+        ["genres", "action"]
     ],
     [
-        "Tangled (2010): Rapunzel, Flynn Rider & Floating Lanterns",
-        "Raiponce (2010) : Les Lanternes Flottantes et Flynn Rider",
-        [
-            "disney",
-            "animation"
-        ]
+        "Japanese Golden Age of Cinema: Ozu, Mizoguchi, Kurosawa & Post-War Humanism",
+        "L'Age d'Or du Cinema Japonais : Ozu, Mizoguchi et Kurosawa",
+        ["movements", "japan"]
     ],
     [
-        "Pretty Woman (1990): Julia Roberts & Richard Gere Romance",
-        "Pretty Woman (1990) : Julia Roberts, Richard Gere et Rodeo Drive",
-        [
-            "rom-com",
-            "1990s"
-        ]
+        "Latin American Cinema Revolution: Cinema Novo, Glauber Rocha & New Argentine Cinema",
+        "Cinema Latino-Americain : Cinema Novo Bresilien et Nouveau Cinema Argentin",
+        ["movements", "latin-america"]
     ],
     [
-        "Notting Hill (1999): Julia Roberts & Hugh Grant London Love",
-        "Coup de Foudre à Notting Hill (1999) : Hugh Grant et Julia Roberts",
-        [
-            "rom-com",
-            "1990s"
-        ]
+        "New Taiwanese Cinema: Hou Hsiao-hsien, Edward Yang & Long-Take Modernity",
+        "Le Nouveau Cinema Taiwanais : Hou Hsiao-hsien et Edward Yang",
+        ["movements", "taiwan"]
     ],
     [
-        "Clueless (1990s): Beverly Hills Teen Culture & Jane Austen",
-        "Clueless (1995) : Cher Horowitz et la Mode Lycéenne de Beverly Hills",
-        [
-            "comedy",
-            "teen"
-        ]
+        "Disney Golden Age & Silver Age: Snow White to The Jungle Book Classic Cel Animation",
+        "L'Age d'Or et d'Argent de Disney : De Blanche-Neige au Livre de la Jungle",
+        ["animation", "disney"]
     ],
     [
-        "10 Things I Hate About You: Heath Ledger & 90s Teen Comedy",
-        "10 Bonnes Raisons de te Larguer : Heath Ledger et la Comédie Culte",
-        [
-            "rom-com",
-            "teen"
-        ]
+        "Disney Renaissance Era: 1989-1999 Broadway Musicals & Hand-Drawn Animated Classics",
+        "L'Ere de la Renaissance Disney : Comedies Musicales de 1989 a 1999",
+        ["animation", "disney"]
     ],
     [
-        "Groundhog Day (1993): Bill Murray & Punxsutawney Time Loop",
-        "Un Jour sans Fin (1993) : Bill Murray et la Boucle Temporelle",
-        [
-            "comedy",
-            "time-loop"
-        ]
+        "Pixar Animation Studios Legacy: Toy Story, Finding Nemo, The Incredibles & CGI Milestones",
+        "Les Studios d'Animation Pixar : Toy Story, Le Monde de Nemo et Les Indestructibles",
+        ["animation", "pixar"]
     ],
     [
-        "When Harry Met Sally (1989): Meg Ryan & Billy Crystal Banter",
-        "Quand Harry Rencontre Sally (1989) : Meg Ryan et Billy Crystal",
-        [
-            "rom-com",
-            "classics"
-        ]
+        "Studio Ghibli Feature Canon: Totoro, Mononoke, Spirited Away & Hand-Drawn Wonder",
+        "Chefs-d'Oeuvre du Studio Ghibli : Totoro, Mononoke et Chihiro",
+        ["animation", "ghibli"]
     ],
     [
-        "Sleepless in Seattle: Tom Hanks & Meg Ryan Destiny Romance",
-        "Nuits Blanches à Seattle (1993) : Tom Hanks et Meg Ryan",
-        [
-            "rom-com",
-            "1990s"
-        ]
+        "Anime Feature Film Masterpieces: Akira, Ghost in the Shell, Satoshi Kon & Makoto Shinkai",
+        "Grands Longs Metrages d'Animation Japonaise : Akira et Ghost in the Shell",
+        ["animation", "anime"]
     ],
     [
-        "You Got Mail (1998): Early Internet Chat & Manhattan Bookstores",
-        "Vous Avez un Message (1998) : Tom Hanks, Meg Ryan et l'Internet Débutant",
-        [
-            "rom-com",
-            "1990s"
-        ]
+        "DreamWorks Animation Studios: Shrek, How to Train Your Dragon & Kung Fu Panda Franchises",
+        "Studios DreamWorks Animation : Shrek, Dragons et Kung Fu Panda",
+        ["animation", "dreamworks"]
     ],
     [
-        "Four Weddings and a Funeral (1994): Hugh Grant & British Wit",
-        "Quatre Mariages et un Enterrement (1994) : L'Humour Britannique de Hugh Grant",
-        [
-            "rom-com",
-            "british"
-        ]
+        "Stop-Motion Animation Masterpieces: Ray Harryhausen, Aardman, Laika & Puppet Artistry",
+        "L'Animation en Volume (Stop-Motion) : Ray Harryhausen, Aardman et Laika",
+        ["animation", "stop-motion"]
     ],
     [
-        "Jerry Maguire (1996): Show Me the Money & Tom Cruise Sports",
-        "Jerry Maguire (1996) : Tom Cruise et le Culte de Show Me the Money",
-        [
-            "comedy",
-            "sports"
-        ]
+        "Courtroom Drama Classics: 12 Angry Men, Anatomy of a Murder & Legal Suspense",
+        "Grands Drames Judiciaires : Douze Hommes en Colere et Autopsie d'un Meurtre",
+        ["genres", "drama"]
     ],
     [
-        "The Big Lebowski (1998): The Dude, Bowling & Coen Cult",
-        "The Big Lebowski (1998) : Le Duc, le Bowling et l'Humour des Frères Coen",
-        [
-            "cult",
-            "comedy"
-        ]
+        "Prison Incarceration & Escape Cinema: The Shawshank Redemption, Alcatraz & Great Escapes",
+        "Cinema Carceral et d'Evasion : Les Evades et L'Evade d'Alcatraz",
+        ["genres", "drama"]
     ],
     [
-        "Ferris Bueller Day Off: Matthew Broderick Chicago Escapade",
-        "La Folle Journée de Ferris Bueller (1986) : L'Escapade à Chicago",
-        [
-            "comedy",
-            "1980s"
-        ]
+        "Submarine Warfare Cinema: Das Boot, The Hunt for Red October & Crimson Tide",
+        "Cinema de Guerre Sous-Marine : Das Boot, A la Poursuite d'Octobre Rouge",
+        ["genres", "war"]
     ],
     [
-        "The Breakfast Club (1985): John Hughes Saturday Detention",
-        "The Breakfast Club (1985) : La Retenue Mythique de John Hughes",
-        [
-            "cult",
-            "1980s"
-        ]
-    ],
-    [
-        "Mean Girls (2004): Tina Fey, The Plastics & Burn Book",
-        "Lolita Malgré Moi (2004) : Les Plastiques et le Burn Book",
-        [
-            "comedy",
-            "teen"
-        ]
-    ],
-    [
-        "Legally Blonde (2001): Reese Witherspoon Elle Woods Harvard",
-        "La Revanche d'une Blonde (2001) : Elle Woods à Harvard",
-        [
-            "comedy",
-            "2000s"
-        ]
-    ],
-    [
-        "Superbad (2007): Jonah Hill, Michael Cera & McLovin Fake ID",
-        "SuperGrave (2007) : Jonah Hill, Michael Cera et le Faux Permis McLovin",
-        [
-            "comedy",
-            "cult"
-        ]
-    ],
-    [
-        "Anchorman: Will Ferrell & The Legend of Ron Burgundy",
-        "Présentateur Vedette : Will Ferrell et Ron Burgundy",
-        [
-            "comedy",
-            "cult"
-        ]
-    ],
-    [
-        "Step Brothers (2008): Will Ferrell & John C Reilly Antics",
-        "Frangins Malgré Eux (2008) : Will Ferrell et John C. Reilly",
-        [
-            "comedy",
-            "cult"
-        ]
-    ],
-    [
-        "The Hangover (2009): Las Vegas Bachelor Party Chaos",
-        "Very Bad Trip (2009) : Enterrement de Vie de Garçon à Las Vegas",
-        [
-            "comedy",
-            "las-vegas"
-        ]
-    ],
-    [
-        "Shaun of the Dead (2004): Edgar Wright & Simon Pegg Cornetto",
-        "Shaun of the Dead (2004) : La Comédie Zombie d'Edgar Wright",
-        [
-            "comedy",
-            "zombie"
-        ]
-    ],
-    [
-        "Hot Fuzz (2007): Action Movie Homage in Rural England",
-        "Hot Fuzz (2007) : Parodie Policière Culte dans la Campagne Anglaise",
-        [
-            "comedy",
-            "action"
-        ]
-    ],
-    [
-        "School of Rock (2003): Jack Black & Battle of the Bands",
-        "Rock Academy (2003) : Jack Black et la Classe de Rock",
-        [
-            "comedy",
-            "music"
-        ]
-    ],
-    [
-        "Dumb and Dumber (1994): Jim Carrey & Jeff Daniels Road Trip",
-        "Dumb and Dumber (1994) : Jim Carrey, Jeff Daniels et le Véhicule Chien",
-        [
-            "comedy",
-            "jim-carrey"
-        ]
-    ],
-    [
-        "Ace Ventura: Pet Detective & Jim Carrey 90s Comedy Stardom",
-        "Ace Ventura, Détective Chiens et Chats : La Folie Jim Carrey",
-        [
-            "comedy",
-            "jim-carrey"
-        ]
-    ],
-    [
-        "The Mask (1994): Jim Carrey, Cameron Diaz & Edge City",
-        "The Mask (1994) : Jim Carrey, Cameron Diaz et la Boîte de Nuit Coco Bongo",
-        [
-            "comedy",
-            "jim-carrey"
-        ]
-    ]
-];
-const NEW_LITERATURE_TUPLES = [
-    [
-        "Harry Potter: Sorcerer Stone Foundations & Diagon Alley",
-        "Harry Potter à l'École des Sorciers et le Chemin de Traverse",
-        [
-            "harry-potter",
-            "fantasy"
-        ]
-    ],
-    [
-        "Harry Potter: Deathly Hallows Finale & Horcrux Hunts",
-        "Harry Potter et les Reliques de la Mort : La Chasse aux Horcruxes",
-        [
-            "harry-potter",
-            "fantasy"
-        ]
-    ],
-    [
-        "Hogwarts Houses: Gryffindor, Slytherin, Ravenclaw, Hufflepuff",
-        "Les Quatre Maisons de Poudlard : Gryffondor, Serpentard et Traditions",
-        [
-            "harry-potter",
-            "magic"
-        ]
-    ],
-    [
-        "Wizarding Spells & Charms: Patronus to Expelliarmus",
-        "Sortilèges et Maléfices du Monde Magique : Du Patronus à l'Expelliarmus",
-        [
-            "harry-potter",
-            "magic"
-        ]
-    ],
-    [
-        "Quidditch & Flying Brooms: Golden Snitch to Bludgers",
-        "Le Quidditch et les Balais Volants : Du Vif d'Or aux Cognards",
-        [
-            "harry-potter",
-            "sports"
-        ]
-    ],
-    [
-        "Fantastic Beasts & Magical Creatures of Hogwarts",
-        "Les Animaux Fantastiques et Créatures Magiques de Poudlard",
-        [
-            "harry-potter",
-            "creatures"
-        ]
-    ],
-    [
-        "The Lord of the Rings: Fellowship of the Ring Journey",
-        "Le Seigneur des Anneaux : Le Départ de la Communauté de l'Anneau",
-        [
-            "lotr",
-            "fantasy"
-        ]
-    ],
-    [
-        "The Lord of the Rings: The Two Towers & Return of the King",
-        "Le Seigneur des Anneaux : Les Deux Tours et le Retour du Roi",
-        [
-            "lotr",
-            "fantasy"
-        ]
-    ],
-    [
-        "J.R.R. Tolkien: The Hobbit & Bilbo Baggins Shire Quest",
-        "J.R.R. Tolkien : Bilbo le Hobbit et l'Aventure en Terre du Milieu",
-        [
-            "tolkien",
-            "fantasy"
-        ]
-    ],
-    [
-        "The Silmarillion: First Age of Arda & Elven History",
-        "Le Silmarillion : Le Premier Âge d'Arda et la Genèse des Elfes",
-        [
-            "tolkien",
-            "fantasy"
-        ]
-    ],
-    [
-        "The Chronicles of Narnia: C.S. Lewis & Aslan Allegories",
-        "Le Monde de Narnia : C.S. Lewis et les Allégories d'Aslan",
-        [
-            "narnia",
-            "fantasy"
-        ]
-    ],
-    [
-        "A Song of Ice and Fire: George R.R. Martin Westeros Novels",
-        "Le Trône de Fer : Les Romans de Westeros de George R.R. Martin",
-        [
-            "westeros",
-            "fantasy"
-        ]
-    ],
-    [
-        "The Wheel of Time: Robert Jordan & The Dragon Reborn",
-        "La Roue du Temps : Robert Jordan et le Dragon Réincarné",
-        [
-            "fantasy",
-            "epic"
-        ]
-    ],
-    [
-        "Brandon Sanderson: Mistborn & The Cosmere Magic System",
-        "Brandon Sanderson : Fils-des-Brumes et la Magie du Cosmere",
-        [
-            "sanderson",
-            "fantasy"
-        ]
-    ],
-    [
-        "Percy Jackson & The Olympians: Rick Riordan Camp Half-Blood",
-        "Percy Jackson : Rick Riordan et la Colonie des Sang-Mêlé",
-        [
-            "mythology",
-            "ya-fantasy"
-        ]
-    ],
-    [
-        "The Hunger Games Trilogy: Suzanne Collins & Panem Arenas",
-        "La Trilogie Hunger Games : Suzanne Collins et les Arènes de Panem",
-        [
-            "dystopia",
-            "ya-fiction"
-        ]
-    ],
-    [
-        "His Dark Materials: Philip Pullman & The Golden Compass",
-        "À la Croisée des Mondes : Philip Pullman et la Boussole d'Or",
-        [
-            "fantasy",
-            "adventure"
-        ]
-    ],
-    [
-        "Discworld Universe: Terry Pratchett Comic Fantasy World",
-        "Les Annales du Disque-Monde : L'Humour Fantastique de Terry Pratchett",
-        [
-            "discworld",
-            "humor"
-        ]
-    ],
-    [
-        "Dune Literature: Frank Herbert Arrakis Sandworms & Spice",
-        "Le Cycle de Dune : Frank Herbert, les Vers des Sables et l'Épice",
-        [
-            "sci-fi",
-            "space-opera"
-        ]
-    ],
-    [
-        "The Witcher Saga: Andrzej Sapkowski Short Stories & Novels",
-        "La Saga du Sorceleur : Les Nouvelles et Romans d'Andrzej Sapkowski",
-        [
-            "witcher",
-            "fantasy"
-        ]
-    ],
-    [
-        "Ender Game: Orson Scott Card Sci-Fi Battle School",
-        "La Stratégie Ender : Orson Scott Card et l'École de Guerre",
-        [
-            "sci-fi",
-            "classics"
-        ]
-    ],
-    [
-        "Foundation Series: Isaac Asimov Psychohistory Galactic Empire",
-        "Le Cycle de Fondation : Isaac Asimov et la Psychohistoire",
-        [
-            "asimov",
-            "sci-fi"
-        ]
-    ],
-    [
-        "Neuromancer: William Gibson Cyberpunk & The Sprawl",
-        "Neuromancien : William Gibson et les Fondations du Cyberpunk",
-        [
-            "cyberpunk",
-            "sci-fi"
-        ]
-    ],
-    [
-        "The Name of the Wind: Patrick Rothfuss Kingkiller Chronicle",
-        "Le Nom du Vent : Patrick Rothfuss et la Chronique du Tueur de Roi",
-        [
-            "fantasy",
-            "magic"
-        ]
-    ],
-    [
-        "The Dark Tower: Stephen King Gunslinger Multiverse Quest",
-        "La Tour Sombre : Stephen King et la Quête du Pistolero",
-        [
-            "stephen-king",
-            "fantasy"
-        ]
-    ],
-    [
-        "Agatha Christie: Queen of Crime & Poison Plots",
-        "Agatha Christie : La Reine du Crime et ses Intrigues Criminelles",
-        [
-            "agatha-christie",
-            "mystery"
-        ]
-    ],
-    [
-        "Hercule Poirot: The Belgian Detective Little Grey Cells",
-        "Hercule Poirot : Le Détective Belge et ses Petites Cellules Grises",
-        [
-            "hercule-poirot",
-            "detective"
-        ]
-    ],
-    [
-        "Miss Jane Marple: St Mary Mead Village Sleuth",
-        "Miss Marple : La Fine Mouche du Village de St. Mary Mead",
-        [
-            "miss-marple",
-            "mystery"
-        ]
-    ],
-    [
-        "Murder on the Orient Express: Detective Investigation Classics",
-        "Le Crime de l'Orient-Express : Une Enquête Huis Clos Légendaire",
-        [
-            "agatha-christie",
-            "train"
-        ]
-    ],
-    [
-        "And Then There Were None: Christie Isolated Island Mystery",
-        "Dix Petits Nègres (Ils Étaient Dix) : Le Mystère de l'Île Isolée",
-        [
-            "agatha-christie",
-            "island"
-        ]
-    ],
-    [
-        "The Murder of Roger Ackroyd: Narrator Plot Twist Brilliance",
-        "Le Meurtre de Roger Ackroyd : Le Coup de Théâtre Littéraire Culte",
-        [
-            "agatha-christie",
-            "twist"
-        ]
-    ],
-    [
-        "Death on the Nile: Poirot Egyptian Steamer Murders",
-        "Mort sur le Nil : Poirot et les Crimes sur le Bateau à Vapeur",
-        [
-            "agatha-christie",
-            "egypt"
-        ]
-    ],
-    [
-        "Arthur Conan Doyle: Sherlock Holmes of 221B Baker Street",
-        "Arthur Conan Doyle : Sherlock Holmes au 221B Baker Street",
-        [
-            "sherlock-holmes",
-            "detective"
-        ]
-    ],
-    [
-        "A Study in Scarlet: First Sherlock and Watson Meeting",
-        "Une Étude en Rouge : La Première Rencontre de Holmes et Watson",
-        [
-            "sherlock-holmes",
-            "mystery"
-        ]
-    ],
-    [
-        "The Hound of the Baskervilles: Dartmoor Moorland Mystery",
-        "Le Chien des Baskerville : Mystère sur les Landes de Dartmoor",
-        [
-            "sherlock-holmes",
-            "gothic"
-        ]
-    ],
-    [
-        "Professor James Moriarty: Napoleon of Crime & Reichenbach",
-        "Le Professeur Moriarty : Le Napoléon du Crime et les Chutes du Reichenbach",
-        [
-            "sherlock-holmes",
-            "villain"
-        ]
-    ],
-    [
-        "Edgar Allan Poe: Murders in the Rue Morgue & Auguste Dupin",
-        "Edgar Allan Poe : Double Assassinat dans la Rue Morgue et Dupin",
-        [
-            "edgar-allan-poe",
-            "detective"
-        ]
-    ],
-    [
-        "Dashiell Hammett: The Maltese Falcon & Sam Spade Detective",
-        "Dashiell Hammett : Le Faucon Maltais et Sam Spade",
-        [
-            "hardboiled",
-            "noir"
-        ]
-    ],
-    [
-        "Raymond Chandler: Philip Marlowe & The Big Sleep Hardboiled",
-        "Raymond Chandler : Philip Marlowe et Le Grand Sommeil",
-        [
-            "hardboiled",
-            "noir"
-        ]
-    ],
-    [
-        "Dan Brown: The Da Vinci Code, Symbology & Robert Langdon",
-        "Dan Brown : Da Vinci Code, Symboles et Robert Langdon",
-        [
-            "dan-brown",
-            "thriller"
-        ]
-    ],
-    [
-        "Gillian Flynn: Gone Girl & Psychological Domestic Thrillers",
-        "Gillian Flynn : Les Apparences (Gone Girl) et les Thrillers Noirs",
-        [
-            "thriller",
-            "modern"
-        ]
-    ],
-    [
-        "Stieg Larsson: The Girl with the Dragon Tattoo & Salander",
-        "Stieg Larsson : Millénium et Lisbeth Salander",
-        [
-            "nordic-noir",
-            "mystery"
-        ]
-    ],
-    [
-        "Gaston Leroux: The Phantom of the Opera & Yellow Room",
-        "Gaston Leroux : Le Fantôme de l'Opéra et Le Mystère de la Chambre Jaune",
-        [
-            "french-mystery",
-            "gothic"
-        ]
-    ],
-    [
-        "Maurice Leblanc: Arsene Lupin Gentleman Thief Adventures",
-        "Maurice Leblanc : Les Aventures d'Arsène Lupin, Gentleman-Cambrioleur",
-        [
-            "arsene-lupin",
-            "thief"
-        ]
-    ],
-    [
-        "Wilkie Collins: The Moonstone & Birth of English Mystery",
-        "Wilkie Collins : La Pierre de Lune et les Débuts du Roman Policier",
-        [
-            "victorian",
-            "mystery"
-        ]
-    ],
-    [
-        "Patricia Highsmith: The Talented Mr Ripley & Con Games",
-        "Patricia Highsmith : Monsieur Ripley et l'Art de l'Imposture",
-        [
-            "thriller",
-            "psychological"
-        ]
-    ],
-    [
-        "Georges Simenon: Inspector Maigret Parisian Investigations",
-        "Georges Simenon : Le Commissaire Maigret et les Rues de Paris",
-        [
-            "simenon",
-            "maigret"
-        ]
-    ],
-    [
-        "John le Carre: The Spy Who Came in from the Cold Fiction",
-        "John le Carré : L'Espion qui Venait du Froid et l'Espionnage Réaliste",
-        [
-            "spy-fiction",
-            "cold-war"
-        ]
-    ],
-    [
-        "Umberto Eco: The Name of the Rose Medieval Abbey Murders",
-        "Umberto Eco : Le Nom de la Rose et les Meurtres à l'Abbaye",
-        [
-            "medieval",
-            "mystery"
-        ]
-    ],
-    [
-        "Thomas Harris: Red Dragon, Hannibal Lecter & Clarice Starling",
-        "Thomas Harris : Dragon Rouge, Hannibal Lecter et Clarice Starling",
-        [
-            "psychological",
-            "thriller"
-        ]
-    ],
-    [
-        "George Orwell: 1984, Big Brother, Thoughtcrime & Newspeak",
-        "George Orwell : 1984, Big Brother, la Novlangue et le Crime de Pensée",
-        [
-            "orwell",
-            "dystopia"
-        ]
-    ],
-    [
-        "George Orwell: Animal Farm & Satirical Manor Farm Allegory",
-        "George Orwell : La Ferme des Animaux et la Satire Politique",
-        [
-            "orwell",
-            "satire"
-        ]
-    ],
-    [
-        "Aldous Huxley: Brave New World, Soma & Hatchery State",
-        "Aldous Huxley : Le Meilleur des Mondes, le Soma et l'État Mondial",
-        [
-            "huxley",
-            "dystopia"
-        ]
-    ],
-    [
-        "Ray Bradbury: Fahrenheit 451 & Mechanical Hound Book Burners",
-        "Ray Bradbury : Fahrenheit 451 et les Pompiers Brûleurs de Livres",
-        [
-            "bradbury",
-            "dystopia"
-        ]
-    ],
-    [
-        "Margaret Atwood: The Handmaid Tale & Gilead Republic",
-        "Margaret Atwood : La Servante Écarlate et la République de Gilead",
-        [
-            "atwood",
-            "dystopia"
-        ]
-    ],
-    [
-        "William Golding: Lord of the Flies & Desert Island Savagery",
-        "William Golding : Sa Majesté des Mouches et la Nature Humaine",
-        [
-            "golding",
-            "classics"
-        ]
-    ],
-    [
-        "Anthony Burgess: A Clockwork Orange & Nadsat Slang",
-        "Anthony Burgess : Orange Mécanique et le Jargon Nadsat",
-        [
-            "burgess",
-            "dystopia"
-        ]
-    ],
-    [
-        "Franz Kafka: The Metamorphosis & Gregor Samsa Awakening",
-        "Franz Kafka : La Métamorphose et le Réveil de Gregor Samsa",
-        [
-            "kafka",
-            "absurd"
-        ]
-    ],
-    [
-        "Franz Kafka: The Trial & Bureaucratic Legal Nightmares",
-        "Franz Kafka : Le Procès et les Labyrinthes de la Justice",
-        [
-            "kafka",
-            "classics"
-        ]
-    ],
-    [
-        "Albert Camus: The Stranger, Meursault & Algiers Sun",
-        "Albert Camus : L'Étranger, Meursault et le Soleil d'Alger",
-        [
-            "camus",
-            "philosophy"
-        ]
-    ],
-    [
-        "Jean-Paul Sartre: Nausea, No Exit & French Existentialism",
-        "Jean-Paul Sartre : La Nausée, Huis Clos et l'Existentialisme",
-        [
-            "sartre",
-            "philosophy"
-        ]
-    ],
-    [
-        "Harper Lee: To Kill a Mockingbird & Atticus Finch Courtroom",
-        "Harper Lee : Ne Tirez pas sur l'Oiseau Moqueur et Atticus Finch",
-        [
-            "harper-lee",
-            "courtroom"
-        ]
-    ],
-    [
-        "F. Scott Fitzgerald: The Great Gatsby, Daisy & Green Light",
-        "F. Scott Fitzgerald : Gatsby le Magnifique et la Lumière Verte",
-        [
-            "fitzgerald",
-            "jazz-age"
-        ]
-    ],
-    [
-        "John Steinbeck: The Grapes of Wrath & Dust Bowl Migrants",
-        "John Steinbeck : Les Raisins de la Colère et la Route 66",
-        [
-            "steinbeck",
-            "realism"
-        ]
-    ],
-    [
-        "Ernest Hemingway: The Old Man and the Sea & Cuban Fishermen",
-        "Ernest Hemingway : Le Vieil Homme et la Mer et le Courage",
-        [
-            "hemingway",
-            "nobel"
-        ]
-    ],
-    [
-        "Ernest Hemingway: For Whom the Bell Tolls & Spanish War",
-        "Ernest Hemingway : Pour qui Sonne le Glas et la Guerre d'Espagne",
-        [
-            "hemingway",
-            "war"
-        ]
-    ],
-    [
-        "J.D. Salinger: The Catcher in the Rye & Holden Caulfield",
-        "J.D. Salinger : L'Attrape-Cœurs et les Pensées de Holden Caulfield",
-        [
-            "salinger",
-            "coming-of-age"
-        ]
-    ],
-    [
-        "Cormac McCarthy: The Road & Post-Apocalyptic Prose",
-        "Cormac McCarthy : La Route et la Marche vers le Sud",
-        [
-            "mccarthy",
-            "post-apocalyptic"
-        ]
-    ],
-    [
-        "Kurt Vonnegut: Slaughterhouse-Five, Billy Pilgrim & Tralfamadore",
-        "Kurt Vonnegut : Abattoir 5 et les Voyages de Billy Pilgrim",
-        [
-            "vonnegut",
-            "satire"
-        ]
-    ],
-    [
-        "Joseph Heller: Catch-22 & Military Bureaucracy Paradoxes",
-        "Joseph Heller : Catch-22 et les Paradoxes de l'Armée",
-        [
-            "heller",
-            "satire"
-        ]
-    ],
-    [
-        "Gabriel Garcia Marquez: One Hundred Years of Solitude & Macondo",
-        "Gabriel García Márquez : Cent Ans de Solitude et Macondo",
-        [
-            "marquez",
-            "magical-realism"
-        ]
-    ],
-    [
-        "Toni Morrison: Beloved & African American Pulitzer Prose",
-        "Toni Morrison : Beloved et la Voix de la Littérature Noire Américaine",
-        [
-            "morrison",
-            "pulitzer"
-        ]
-    ],
-    [
-        "Virginia Woolf: Mrs Dalloway, The Lighthouse & Modernism",
-        "Virginia Woolf : Mrs Dalloway, Vers le Phare et le Modernisme",
-        [
-            "woolf",
-            "modernism"
-        ]
-    ],
-    [
-        "Jack Kerouac: On the Road & Beat Generation Crossroads",
-        "Jack Kerouac : Sur la Route et la Beat Generation",
-        [
-            "kerouac",
-            "beat"
-        ]
-    ],
-    [
-        "Ken Kesey: One Flew Over the Cuckoo Nest Asylum Struggle",
-        "Ken Kesey : Vol au-dessus d'un Nid de Coucou et l'Asile",
-        [
-            "kesey",
-            "counterculture"
-        ]
-    ],
-    [
-        "Greek Mythology: The Twelve Olympian Gods of Mount Olympus",
-        "Mythologie Grecque : Les Douze Dieux Olympiens du Mont Olympe",
-        [
-            "greek-myth",
-            "gods"
-        ]
-    ],
-    [
-        "Celtic & Irish Mythology: Cu Chulainn & Tuatha De Danann",
-        "Mythologie Grecque : Héraclès et les Douze Travaux Légendaires",
-        [
-            "greek-myth",
-            "heroes"
-        ]
-    ],
-    [
-        "Hindu Epics: Mahabharata, Ramayana & Bhagavad Gita",
-        "Épopées Hindoues : Mahabharata, Ramayana et Bhagavad-Gita",
-        [
-            "greek-myth",
-            "troy"
-        ]
-    ],
-    [
-        "Mesopotamian Mythology: Epic of Gilgamesh & Enkidu",
-        "Mythologie Mésopotamienne : L'Épopée de Gilgamesh",
-        [
-            "greek-myth",
-            "quests"
-        ]
-    ],
-    [
-        "Japanese Folklore: Amaterasu, Shinto & Yokai",
-        "Mythologie Grecque : Persée, la Méduse et le Cheval Ailé Pégase",
-        [
-            "greek-myth",
-            "monsters"
-        ]
-    ],
-    [
-        "Slavic Folklore: Perun, Baba Yaga & Rusalka",
-        "Mythologie Grecque : Thésée, le Minotaure et le Labyrinthe Crétois",
-        [
-            "greek-myth",
-            "labyrinth"
-        ]
-    ],
-    [
-        "Chinese Mythology: Journey to the West & Sun Wukong",
-        "Mythologie Grecque : Le Voyage d'Ulysse et le Cyclope Polyphème",
-        [
-            "greek-myth",
-            "odyssey"
-        ]
-    ],
-    [
-        "Norse Mythology: Odin the Allfather, Raven Whispers & Valhalla",
-        "Mythologie Nordique : Odin le Père de Tout, ses Corbeaux et le Valhalla",
-        [
-            "norse-myth",
-            "odin"
-        ]
-    ],
-    [
-        "Norse Mythology: Thor, Mjolnir Hammer & Storm Battles",
-        "Mythologie Nordique : Thor, le Marteau Mjöllnir et les Tempêtes",
-        [
-            "norse-myth",
-            "thor"
-        ]
-    ],
-    [
-        "Norse Mythology: Loki Tricks, Fenrir Wolf & Sleipnir",
-        "Mythologie Nordique : Les Malices de Loki, le Loup Fenrir et Sleipnir",
-        [
-            "norse-myth",
-            "loki"
-        ]
-    ],
-    [
-        "Norse Mythology: Ragnarok & The Twilight of the Gods",
-        "Mythologie Nordique : Le Ragnarök et le Crépuscule des Dieux",
-        [
-            "norse-myth",
-            "ragnarok"
-        ]
-    ],
-    [
-        "Norse Mythology: Yggdrasil Tree of Life & Nine Realms",
-        "Mythologie Nordique : Yggdrasil, l'Arbre de Vie et les Neuf Mondes",
-        [
-            "norse-myth",
-            "yggdrasil"
-        ]
-    ],
-    [
-        "Egyptian Mythology: Ra the Sun God & Solar Barque Journey",
-        "Mythologie Égyptienne : Rê le Dieu Soleil et sa Barque Céleste",
-        [
-            "egyptian-myth",
-            "ra"
-        ]
-    ],
-    [
-        "Egyptian Mythology: Osiris, Isis & The Horus Falcon Avengement",
-        "Mythologie Égyptienne : Le Mythe d'Osiris, Isis et Horus",
-        [
-            "egyptian-myth",
-            "osiris"
-        ]
-    ],
-    [
-        "Egyptian Mythology: Anubis, Feather of Truth & Heart Weighing",
-        "Mythologie Égyptienne : Anubis et la Pesée du Cœur",
-        [
-            "egyptian-myth",
-            "anubis"
-        ]
-    ],
-    [
-        "Arthurian Legend: King Arthur, Excalibur & Camelot Castle",
-        "La Légende Arthurienne : Le Roi Arthur, Excalibur et Camelot",
-        [
-            "arthurian",
-            "excalibur"
-        ]
-    ],
-    [
-        "Gabriel Garcia Marquez: One Hundred Years of Solitude",
-        "La Légende Arthurienne : Les Chevaliers de la Table Ronde et le Graal",
-        [
-            "arthurian",
-            "grail"
-        ]
-    ],
-    [
-        "Arthurian Legend: Merlin the Enchanter & Lady of the Lake",
-        "La Légende Arthurienne : Merlin l'Enchanteur et la Dame du Lac",
-        [
-            "arthurian",
-            "merlin"
-        ]
-    ],
-    [
-        "Franz Kafka: The Metamorphosis & The Trial",
-        "Les Mille et Une Nuits : Schéhérazade et ses Contes Merveilleux",
-        [
-            "arabian-nights",
-            "tales"
-        ]
-    ],
-    [
-        "Brothers Grimm Fairy Tales: Cinderella, Snow White & Rapunzel",
-        "Les Contes des Frères Grimm : Cendrillon, Blanche-Neige et Raiponce",
-        [
-            "fairy-tales",
-            "grimm"
-        ]
-    ],
-    [
-        "Hans Christian Andersen Tales: The Little Mermaid & Snow Queen",
-        "Les Contes d'Andersen : La Petite Sirène et la Reine des Neiges",
-        [
-            "fairy-tales",
-            "andersen"
-        ]
-    ],
-    [
-        "Dante Alighieri: The Divine Comedy, Inferno & Virgil Journey",
-        "Dante Alighieri : La Divine Comédie, l'Enfer et le Guide Virgile",
-        [
-            "dante",
-            "classics"
-        ]
-    ],
-    [
-        "John Milton: Paradise Lost, Lucifer & Eden Rebellion",
-        "John Milton : Le Paradis Perdu, Lucifer et la Chute d'Éden",
-        [
-            "milton",
-            "epics"
-        ]
-    ],
-    [
-        "Bram Stoker: Dracula, Transylvania & Gothic Vampire Lore",
-        "Bram Stoker : Dracula, la Transylvanie et le Mythe du Vampire",
-        [
-            "dracula",
-            "gothic"
-        ]
-    ],
-    [
-        "Mary Shelley: Frankenstein & The Modern Prometheus Monster",
-        "Mary Shelley : Frankenstein et le Monstre du Prométhée Moderne",
-        [
-            "frankenstein",
-            "gothic"
-        ]
-    ]
-];
-const NEW_POP_CULTURE_TUPLES = [
-    [
-        "The Office (US): Dunder Mifflin & Michael Scott",
-        "La Série Culte Friends : Le Central Perk, Rachel et Ross",
-        [
-            "friends",
-            "sitcom"
-        ]
-    ],
-    [
-        "The Office US: Dunder Mifflin Scranton Branch Antics",
-        "The Office (US) : Dunder Mifflin et les Frasques de Scranton",
-        [
-            "the-office",
-            "sitcom"
-        ]
-    ],
-    [
-        "How I Met Your Mother: Ted Mosby & Barney Stinson",
-        "Seinfeld : La Série sur Rien et les Aventures de Jerry",
-        [
-            "seinfeld",
-            "sitcom"
-        ]
-    ],
-    [
-        "Family Guy: Peter Griffin & Quahog Shenanigans",
-        "Les Simpson : 35 Ans de Délires à Springfield",
-        [
-            "the-simpsons",
-            "animation"
-        ]
-    ],
-    [
-        "Brooklyn Nine-Nine: Detective Jake Peralta & The 99th",
-        "Brooklyn Nine-Nine : Le Détective Jake Peralta et la 99e Brigade",
-        [
-            "brooklyn-nine-nine",
-            "comedy"
-        ]
-    ],
-    [
-        "Parks and Recreation: Pawnee Town Hall & Leslie Knope",
-        "Parks and Recreation : La Mairie de Pawnee et Leslie Knope",
-        [
-            "parks-and-rec",
-            "comedy"
-        ]
-    ],
-    [
-        "How I Met Your Mother: Ted Mosby & Barney Stinson Playbook",
-        "How I Met Your Mother : Ted Mosby et le Playbook de Barney",
-        [
-            "himym",
-            "sitcom"
-        ]
-    ],
-    [
-        "The Big Bang Theory: Sheldon Cooper, Bazinga & Caltech",
-        "The Big Bang Theory : Sheldon Cooper, Bazinga et Caltech",
-        [
-            "big-bang-theory",
-            "sitcom"
-        ]
-    ],
-    [
-        "Modern Family: Dunphys, Pritchetts & Mockumentary Laughs",
-        "Modern Family : Les Familles Dunphy, Pritchett et Tucker",
-        [
-            "modern-family",
-            "sitcom"
-        ]
-    ],
-    [
-        "It Always Sunny in Philadelphia: Paddy Pub & The Gang",
-        "Philadelphia : Le Pub Paddy's et les Coups Foireux de la Bande",
-        [
-            "always-sunny",
-            "sitcom"
-        ]
-    ],
-    [
-        "That 70s Show: The Basement Circle & Point Place Gang",
-        "That '70s Show : Le Sous-sol d'Eric Forman et les Années 70",
-        [
-            "that-70s-show",
-            "sitcom"
-        ]
-    ],
-    [
-        "Malcolm in the Middle: Cranston Hal & Family Chaos",
-        "Malcolm : Hal, Lois et les Bêtises de Frères Turbulents",
-        [
-            "malcolm",
-            "sitcom"
-        ]
-    ],
-    [
-        "Futurama: Fry, Leela, Bender & Planet Express",
-        "South Park : Cartman, Stan, Kyle et la Satire du Colorado",
-        [
-            "south-park",
-            "animation"
-        ]
-    ],
-    [
-        "Family Guy: Peter Griffin, Stewie & Quahog Shenanigans",
-        "Les Griffin : Peter Griffin, Stewie et les Délires de Quahog",
-        [
-            "family-guy",
-            "animation"
-        ]
-    ],
-    [
-        "Futurama: Fry, Bender, Leela & Planet Express 3000",
-        "Futurama : Fry, Bender, Leela et l'An 3000",
-        [
-            "futurama",
-            "animation"
-        ]
-    ],
-    [
-        "Community: Greendale Study Group & Paintball Battles",
-        "Community : Le Groupe d'Étude de Greendale et Batailles de Paintball",
-        [
-            "community",
-            "comedy"
-        ]
-    ],
-    [
-        "Arrested Development: Bluth Family Frozen Banana Stand",
-        "Arrested Development : La Famille Bluth et le Kiosque à Bananes",
-        [
-            "arrested-development",
-            "comedy"
-        ]
-    ],
-    [
-        "Schitt Creek: The Rose Family & Rose Apothecary",
-        "Bienvenue à Schitt's Creek : La Famille Rose et l'Apothecary",
-        [
-            "schitts-creek",
-            "comedy"
-        ]
-    ],
-    [
-        "The Good Place: Eleanor Shellstrop & Moral Philosophy",
-        "The Good Place : Eleanor Shellstrop et la Philosophie Morale",
-        [
-            "the-good-place",
-            "comedy"
-        ]
-    ],
-    [
-        "New Girl: Loft 4D, Jess Day & Nick Miller Romances",
-        "New Girl : Le Loft 4D, Jess Day et Nick Miller",
-        [
-            "new-girl",
-            "sitcom"
-        ]
-    ],
-    [
-        "Scrubs: Sacred Heart Hospital, JD & Turk Bromance",
-        "Scrubs : L'Hôpital du Sacré-Cœur, J.D. et Turk",
-        [
-            "scrubs",
-            "comedy"
-        ]
-    ],
-    [
-        "Full House: Tanner Family San Francisco Victorian House",
-        "La Fête à la Maison : La Famille Tanner à San Francisco",
-        [
-            "full-house",
-            "sitcom"
-        ]
-    ],
-    [
-        "The Fresh Prince of Bel-Air: Will Smith Mansion Comedy",
-        "Le Prince de Bel-Air : Will Smith dans le Manoir des Banks",
-        [
-            "fresh-prince",
-            "sitcom"
-        ]
-    ],
-    [
-        "Boy Meets World: Cory Matthews & Mr Feeny Wisdom",
-        "Incorrigible Cory : Cory Matthews et les Conseils de M. Feeny",
-        [
-            "boy-meets-world",
-            "teen"
-        ]
-    ],
-    [
-        "Ted Lasso: AFC Richmond, Biscuits & Believe Optimism",
-        "Ted Lasso : L'AFC Richmond, les Biscuits et l'Optimisme Believe",
-        [
-            "ted-lasso",
-            "comedy"
-        ]
-    ],
-    [
-        "Twin Peaks: David Lynch, Laura Palmer & Black Lodge",
-        "Twin Peaks : David Lynch, Laura Palmer et Mystères",
-        [
-            "stranger-things",
-            "sci-fi"
-        ]
-    ],
-    [
-        "The Witcher: Geralt of Rivia, Ciri & Monsters",
-        "Game of Thrones : Les Grandes Maisons de Westeros et le Trône de Fer",
-        [
-            "game-of-thrones",
-            "fantasy"
-        ]
-    ],
-    [
-        "Breaking Bad: Walter White, Heisenberg & Meth Empire",
-        "Breaking Bad : Walter White, Heisenberg et l'Empire de la Méth",
-        [
-            "breaking-bad",
-            "drama"
-        ]
-    ],
-    [
-        "Better Call Saul: Jimmy McGill to Saul Goodman Law",
-        "Better Call Saul : La Métamorphose de Jimmy McGill en Saul Goodman",
-        [
-            "better-call-saul",
-            "drama"
-        ]
-    ],
-    [
-        "Squid Game: Korean Children Games & Global Thriller",
-        "Squid Game : Les Jeux d'Enfants Coréens et le Frisson Mondial",
-        [
-            "squid-game",
-            "k-drama"
-        ]
-    ],
-    [
-        "The Mandalorian: Din Djarin, Grogu & Beskar Armor",
-        "The Mandalorian : Din Djarin, Grogu et l'Armure en Beskar",
-        [
-            "mandalorian",
-            "star-wars"
-        ]
-    ],
-    [
-        "The Last of Us: Joel, Ellie & Cordyceps Post-Apocalypse",
-        "The Last of Us : Joel, Ellie et le Monde Post-Apocalyptique",
-        [
-            "the-last-of-us",
-            "gaming-tv"
-        ]
-    ],
-    [
-        "Succession: Roy Family, Waystar Royco & Power Moves",
-        "Succession : La Famille Roy et les Trahisons chez Waystar Royco",
-        [
-            "succession",
-            "drama"
-        ]
-    ],
-    [
-        "The Crown: Queen Elizabeth II & Decades of Monarchy",
-        "The Crown : La Reine Elizabeth II et les Décennies Royales",
-        [
-            "the-crown",
-            "biopic"
-        ]
-    ],
-    [
-        "The Witcher: Geralt of Rivia & Monster Slaying Contracts",
-        "The Witcher : Geralt de Riv et la Chasse aux Monstres",
-        [
-            "the-witcher",
-            "fantasy"
-        ]
-    ],
-    [
-        "Peaky Blinders: Tommy Shelby & Birmingham Gang Territory",
-        "Peaky Blinders : Tommy Shelby et les Rues de Birmingham",
-        [
-            "peaky-blinders",
-            "drama"
-        ]
-    ],
-    [
-        "Severance: Lumon Industries & Innie Memory Partition",
-        "Severance : Lumon Industries et la Dissociation de la Mémoire",
-        [
-            "severance",
-            "sci-fi"
-        ]
-    ],
-    [
-        "Black Mirror: Techno-Dystopias & Digital Nightmares",
-        "Black Mirror : Les Dystopies Technologiques et Cauchemars Numériques",
-        [
-            "black-mirror",
-            "sci-fi"
-        ]
-    ],
-    [
-        "The Boys: Homelander, Vought & Anti-Superhero Satire",
-        "The Boys : Le Protecteur, Vought et la Satire des Super-Héros",
-        [
-            "the-boys",
-            "superheroes"
-        ]
-    ],
-    [
-        "Euphoria: High School Drama, Rue & Visual Aesthetics",
-        "Euphoria : Rue Bennett et l'Esthétique Visuelle Sombre",
-        [
-            "euphoria",
-            "teen-drama"
-        ]
-    ],
-    [
-        "Wednesday: Jenna Ortega & Nevermore Academy Mysteries",
-        "Mercredi : Jenna Ortega et les Mystères de l'Académie Nevermore",
-        [
-            "wednesday",
-            "addams-family"
-        ]
-    ],
-    [
-        "Bridgerton: Regency Romance & Lady Whistledown Papers",
-        "La Chronique des Bridgerton : Scandales Régence et Lady Whistledown",
-        [
-            "bridgerton",
-            "romance"
-        ]
-    ],
-    [
-        "Money Heist (La Casa de Papel): The Professor & Royal Mint",
-        "La Casa de Papel : Le Professeur, les Masques de Dalí et la Fabrique",
-        [
-            "money-heist",
-            "thriller"
-        ]
-    ],
-    [
-        "Yellowstone Drama: Dutton Family Ranch & Montana Range",
-        "Yellowstone : Le Ranch de la Famille Dutton dans le Montana",
-        [
-            "yellowstone",
-            "drama"
-        ]
-    ],
-    [
-        "Westworld: Delos Theme Park, Hosts & Sentience Mazes",
-        "Westworld : Le Parc Delos, les Hôtes et la Conscience Artificielle",
-        [
-            "westworld",
-            "sci-fi"
-        ]
-    ],
-    [
-        "Ozark: Byrde Family Money Laundering & Missouri Lakes",
-        "Ozark : La Famille Byrde et le Blanchiment d'Argent aux Lacs",
-        [
-            "ozark",
-            "crime"
-        ]
-    ],
-    [
-        "Downton Abbey: Crawley Aristocracy & Servant Quarters",
-        "Downton Abbey : L'Aristocratie des Crawley et leurs Domestiques",
-        [
-            "downton-abbey",
-            "period-drama"
-        ]
-    ],
-    [
-        "The Sopranos: Tony Soprano, New Jersey Mob & Therapy",
-        "Les Soprano : Tony Soprano, la Mafia du New Jersey et la Thérapie",
-        [
-            "the-sopranos",
-            "mafia"
-        ]
-    ],
-    [
-        "The Wire: Baltimore Streets, Wiretaps & Institutional Life",
-        "Sur Écoute (The Wire) : Les Rues de Baltimore et les Écoutes",
-        [
-            "the-wire",
-            "crime"
-        ]
-    ],
-    [
-        "Mad Men: Don Draper, Madison Avenue & 60s Advertising",
-        "Mad Men : Don Draper et l'Âge d'Or de la Publicité sur Madison Avenue",
-        [
-            "mad-men",
-            "period-drama"
-        ]
-    ],
-    [
-        "Red Dead Redemption: Arthur Morgan & Wild West",
-        "Grand Theft Auto : Los Santos, Vice City et Braquages Cultes",
-        [
-            "gta",
-            "gaming"
-        ]
-    ],
-    [
-        "The Legend of Zelda: Breath of the Wild & Hyrule",
-        "Minecraft : Mode Survie, Artisanat et Dragon de l'Ender",
-        [
-            "minecraft",
-            "gaming"
-        ]
-    ],
-    [
-        "Fortnite: Battle Royale Island, Tilted Towers & Dances",
-        "Fortnite : L'Île Battle Royale, Tilted Towers et Danses",
-        [
-            "fortnite",
-            "battle-royale"
-        ]
-    ],
-    [
-        "Zelda Breath of the Wild & Tears of the Kingdom Open World",
-        "Zelda Breath of the Wild et Tears of the Kingdom : Mondes Ouverts",
-        [
-            "zelda",
-            "nintendo"
-        ]
-    ],
-    [
-        "Super Mario Odyssey & Galaxy: Power Stars & 3D Platforming",
-        "Super Mario Odyssey et Galaxy : Étoiles de Puissance et Plateforme 3D",
-        [
-            "mario",
-            "nintendo"
-        ]
-    ],
-    [
-        "Call of Duty: Modern Warfare, Warzone & Black Ops",
-        "Call of Duty : Modern Warfare, Warzone et Black Ops",
-        [
-            "call-of-duty",
-            "fps"
-        ]
-    ],
-    [
-        "Diablo: Sanctuary, Lord of Terror & Deckard Cain",
-        "World of Warcraft : Azeroth et les Raids Horde contre Alliance",
-        [
-            "warcraft",
-            "mmo"
-        ]
-    ],
-    [
-        "League of Legends: Summoner Rift, Champions & Esports",
-        "League of Legends : La Faille de l'Invocateur et l'Esport",
-        [
-            "league-of-legends",
-            "moba"
-        ]
-    ],
-    [
-        "Overwatch: Tracer, Winston & Team Payload Battles",
-        "Overwatch : Tracer, Winston et les Combats d'Équipe",
-        [
-            "overwatch",
-            "fps"
-        ]
-    ],
-    [
-        "Apex Legends: Kings Canyon & Outlands Battle Champions",
-        "Apex Legends : Le Canyon des Rois et Légendes du Combat",
-        [
-            "apex-legends",
-            "battle-royale"
-        ]
-    ],
-    [
-        "BioShock: Rapture, Columbia & Big Daddies",
-        "L'Univers Halo : Le Master Chief, Cortana et les Covenants",
-        [
-            "halo",
-            "xbox"
-        ]
-    ],
-    [
-        "God of War: Kratos in Sparta & Norse Realm Mythologies",
-        "God of War : Kratos de Sparte aux Royaumes Nordiques",
-        [
-            "god-of-war",
-            "playstation"
-        ]
-    ],
-    [
-        "Red Dead Redemption: Arthur Morgan & Van der Linde Gang",
-        "Red Dead Redemption : Arthur Morgan et la Bande de Dutch",
-        [
-            "red-dead",
-            "gaming"
-        ]
-    ],
-    [
-        "The Witcher 3: Geralt Wild Hunt & White Orchard Quests",
-        "The Witcher 3 : La Traque Sauvage et les Quêtes de Geralt",
-        [
-            "witcher-games",
-            "rpg"
-        ]
-    ],
-    [
-        "Elden Ring: Lands Between, Tarnished & Malenia Bosses",
-        "Elden Ring : L'Entre-Terre, les Sans-Éclat et Malenia",
-        [
-            "elden-ring",
-            "fromsoftware"
-        ]
-    ],
-    [
-        "Dark Souls Series: Lordran Bonfires & Estus Flasks",
-        "La Saga Dark Souls : Les Feux de Camp de Lordran et Fioles d'Estus",
-        [
-            "dark-souls",
-            "fromsoftware"
-        ]
-    ],
-    [
-        "Final Fantasy VII: Cloud Strife, Sephiroth & Midgar",
-        "Final Fantasy VII : Cloud Strife, Sephiroth et Midgar",
-        [
-            "final-fantasy",
-            "rpg"
-        ]
-    ],
-    [
-        "Assassin Creed Saga: Animus, Hidden Blades & Brotherhoods",
-        "La Saga Assassin's Creed : L'Animus et les Lames Secrètes",
-        [
-            "assassins-creed",
-            "gaming"
-        ]
-    ],
-    [
-        "Resident Evil: Raccoon City, T-Virus & Umbrella Corp",
-        "Resident Evil : Raccoon City, le Virus T et Umbrella Corporation",
-        [
-            "resident-evil",
-            "horror-games"
-        ]
-    ],
-    [
-        "Silent Hill Horror: Foggy Streets, Pyramid Head & Siren",
-        "Silent Hill : Brouillard Épais, Pyramid Head et Cauchemars",
-        [
-            "silent-hill",
-            "horror-games"
-        ]
-    ],
-    [
-        "Doom Slayer: Hell on Mars & BFG 9000 Arsenal",
-        "Doom : Le Doom Slayer, l'Enfer sur Mars et le BFG 9000",
-        [
-            "doom",
-            "fps"
-        ]
-    ],
-    [
-        "Super Mario: Mushroom Kingdom, Bowser & Power-Ups",
-        "Sonic le Hérisson : Green Hill Zone, Anneaux d'Or et Tails",
-        [
-            "sonic",
-            "sega"
-        ]
-    ],
-    [
-        "Tomb Raider: Lara Croft Ancient Tombs & Artifacts",
-        "Tomb Raider : Lara Croft et les Mystères des Tombeaux Antiques",
-        [
-            "tomb-raider",
-            "gaming"
-        ]
-    ],
-    [
-        "Super Smash Bros Ultimate: Nintendo Massive Roster Brawls",
-        "Super Smash Bros. Ultimate : Combats Géants de l'Univers Nintendo",
-        [
-            "smash-bros",
-            "nintendo"
-        ]
-    ],
-    [
-        "Cyberpunk 2077: Night City Mercenaries & Johnny Silverhand",
-        "Cyberpunk 2077 : Les Mercenaires de Night City et Johnny Silverhand",
-        [
-            "cyberpunk-2077",
-            "rpg"
-        ]
-    ],
-    [
-        "Viral Internet Memes: Rickroll, Doge & Epic Fails",
-        "Les Mèmes Internet Viraux : Du Rickroll à Doge et Fails Cultes",
-        [
-            "memes",
-            "internet"
-        ]
-    ],
-    [
-        "YouTube Culture: PewDiePie, MrBeast & Creator Milestones",
-        "La Culture YouTube : De PewDiePie à MrBeast et Créateurs",
-        [
-            "youtube",
-            "creators"
-        ]
-    ],
-    [
-        "TikTok Trends: Viral Dances, Sounds & Creator Communities",
-        "Tendances TikTok : Danses Virales, Sons et Communautés",
-        [
-            "tiktok",
-            "trends"
-        ]
-    ],
-    [
-        "Bleach: Ichigo Kurosaki & Soul Reapers",
-        "Dragon Ball Z : Goku, les Super Saiyans et le Kaméhaméha",
-        [
-            "dragon-ball",
-            "anime"
-        ]
-    ],
-    [
-        "Death Note: Light Yagami, L & Ryuk",
-        "Naruto et Shippuden : Les Ninjas de Konoha et le Rasengan",
-        [
-            "naruto",
-            "anime"
-        ]
-    ],
-    [
-        "Fullmetal Alchemist: Edward & Alphonse Elric",
-        "One Piece : Luffy, l'Équipage du Chapeau de Paille et Grand Line",
-        [
-            "one-piece",
-            "anime"
-        ]
-    ],
-    [
-        "Demon Slayer: Tanjiro, Nezuko & Hashira Blades",
-        "L'Attaque des Titans : Eren Jäger, le Bataillon d'Exploration et Murs",
-        [
-            "attack-on-titan",
-            "anime"
-        ]
-    ],
-    [
-        "Demon Slayer: Tanjiro, Nezuko & Breathing Techniques",
-        "Demon Slayer : Tanjiro, Nezuko et le Souffle de l'Eau",
-        [
-            "demon-slayer",
-            "anime"
-        ]
-    ],
-    [
-        "Death Note: Light Yagami, L & The Shinigami Notebook",
-        "Death Note : Light Yagami, L et le Carnet du Shinigami",
-        [
-            "death-note",
-            "anime"
-        ]
-    ],
-    [
-        "Jujutsu Kaisen: Yuji Itadori, Satoru Gojo & Curses",
-        "Jujutsu Kaisen : Yuji Itadori, Satoru Gojo et les Fléaux",
-        [
-            "jujutsu-kaisen",
-            "anime"
-        ]
-    ],
-    [
-        "Fullmetal Alchemist: Edward, Alphonse & The Philosopher Stone",
-        "Fullmetal Alchemist : Les Frères Elric et la Pierre Philosophale",
-        [
-            "fullmetal-alchemist",
-            "anime"
-        ]
-    ],
-    [
-        "Bleach Anime: Ichigo Kurosaki, Soul Reapers & Bankai",
-        "Bleach : Ichigo Kurosaki, les Shinigamis et le Bankai",
-        [
-            "bleach",
-            "anime"
-        ]
-    ],
-    [
-        "Cowboy Bebop: Spike Spiegel & Space Bounty Hunter Jazz",
-        "Cowboy Bebop : Spike Spiegel et les Chasseurs de Primes du Jazz",
-        [
-            "cowboy-bebop",
-            "anime"
-        ]
-    ],
-    [
-        "Cowboy Bebop: Spike Spiegel & Bounty Hunters",
-        "Neon Genesis Evangelion : Les Unités EVA, NERV et les Anges",
-        [
-            "evangelion",
-            "anime"
-        ]
-    ],
-    [
-        "My Hero Academia: Deku, All Might & Quirks High School",
-        "My Hero Academia : Deku, All Might et l'Académie des Héros",
-        [
-            "my-hero-academia",
-            "anime"
-        ]
-    ],
-    [
-        "Marvel Memes & Infinity Gauntlet Snap Moments",
-        "Mèmes Marvel et le Claquement de Doigts du Gant de l'Infini",
-        [
-            "marvel",
-            "memes"
-        ]
-    ],
-    [
-        "Stan Lee Cameos & Marvel Comic Book Innovations",
-        "Les Caméos de Stan Lee et la Magie des Comics Marvel",
-        [
-            "stan-lee",
-            "marvel"
-        ]
-    ],
-    [
-        "Board Game Renaissance: Catan & Carcassonne",
-        "Le Comic-Con de San Diego : Cosplay, Bandes-Annonces et Fans",
-        [
-            "comic-con",
-            "geek-culture"
-        ]
-    ],
-    [
-        "Retro 80s Nostalgia: Arcades, Boomboxes & VHS Tapes",
-        "Nostalgie des Années 80 : Bornes d'Arcade, Cassettes VHS et Walkmans",
-        [
-            "retro-80s",
-            "nostalgia"
-        ]
-    ],
-    [
-        "Retro 90s Nostalgia: Tamagotchis, Pagers & Dial-Up Sounds",
-        "Nostalgie des Années 90 : Tamagotchis, Bips et Sons de Modems",
-        [
-            "retro-90s",
-            "nostalgia"
-        ]
-    ],
-    [
-        "Y2K Aesthetic: Flip Phones, CD Burners & Early Web",
-        "L'Esthétique Y2K de l'An 2000 : Téléphones à Clapet et Premiers Chats",
-        [
-            "y2k",
-            "nostalgia"
-        ]
-    ],
-    [
-        "Twitch Streaming Culture: PogChamp, Emotes & Speedruns",
-        "La Culture Twitch : Émotes Cultes, PogChamp et Speedruns",
-        [
-            "twitch",
-            "gaming"
-        ]
-    ],
-    [
-        "Stand-Up Comedy Legends: Pryor, Carlin & Chappelle",
-        "L'Ère des Podcasts : Du True Crime aux Récits Audio",
-        [
-            "podcasts",
-            "audio"
-        ]
-    ],
-    [
-        "Board Game Renaissance: Catan, Ticket to Ride & Carcassonne",
-        "Le Renouveau des Jeux de Société : Catane, Les Aventuriers du Rail",
-        [
-            "board-games",
-            "gaming"
-        ]
-    ],
-    [
-        "Sneakerhead Culture: Air Jordans, Yeezys & Streetwear",
-        "La Culture Sneakerhead : Air Jordans et Streetwear Mondial",
-        [
-            "streetwear",
-            "fashion"
-        ]
+        "Heist & Caper Cinema: The Killing, Rififi, Ocean's Eleven & The Perfect Safe Cracking",
+        "Films de Casse et de Braquage : Du Rififi chez les Hommes et Ocean's Eleven",
+        ["genres", "heist"]
+    ],
+    [
+        "Romantic Comedy Golden Era: 1980s-1990s Meet-Cutes, Meg Ryan, Hugh Grant & Nora Ephron",
+        "L'Age d'Or de la Comedie Romantique : Annees 80 et 90, Meg Ryan et Hugh Grant",
+        ["genres", "romcom"]
+    ],
+    [
+        "2000s Improvisational Comedy: Judd Apatow, The Frat Pack, Ferrell & R-Rated Laughs",
+        "La Comedie Americaine des Annees 2000 : Judd Apatow et le Frat Pack",
+        ["genres", "comedy"]
+    ],
+    [
+        "Slapstick Comedy Pioneers: Charlie Chaplin, Buster Keaton, Harold Lloyd & Silent Stunts",
+        "Les Pionniers du Burlesque : Charlie Chaplin, Buster Keaton et Harold Lloyd",
+        ["history", "slapstick"]
+    ],
+    [
+        "Jim Carrey 90s Comedy Stardom: Ace Ventura, The Mask, Liar Liar & Rubber-Faced Genius",
+        "La Folie Comique de Jim Carrey : Ace Ventura, The Mask et Menteur Menteur",
+        ["actors", "comedy"]
+    ],
+    [
+        "Teen & Coming-of-Age Cinema: Fast Times, Clueless, Mean Girls & High School Rites",
+        "Films pour Adolescents et Rites de Passage : Clueless et Lolita Malgre Moi",
+        ["genres", "teen"]
+    ],
+    [
+        "Sports Cinema Classics: Rocky, Raging Bull, Hoosiers & Underdog Championship Journeys",
+        "Classiques du Cinema Sportif : Rocky, Raging Bull et Le Meilleur",
+        ["genres", "sports"]
+    ],
+    [
+        "Biographical Drama Cinema: Lawrence of Arabia, Gandhi, Amadeus & Historical Biopics",
+        "Grands Biopics Historiques : Lawrence d'Arabie, Gandhi et Amadeus",
+        ["genres", "biopic"]
+    ],
+    [
+        "Disaster Movie Spectacles: The Towering Inferno, Titanic, Twister & Apocalyptic Cinema",
+        "Films Catastrophes Spectaculaires : La Tour Infernale, Titanic et Twister",
+        ["genres", "disaster"]
+    ],
+    [
+        "Found Footage & Psychological Horror: The Blair Witch Project, Paranormal Activity & Dread",
+        "Found Footage et Epouvante Psychologique : Le Projet Blair Witch",
+        ["genres", "horror"]
+    ],
+    [
+        "Slasher Film Franchises: Halloween, Friday the 13th, A Nightmare on Elm Street & Scream",
+        "Grandes Sagas Slasher : Halloween, Vendredi 13 et Les Griffes de la Nuit",
+        ["genres", "slasher"]
+    ],
+    [
+        "Sci-Fi Creature Features & Monsters: King Kong, Godzilla, Jurassic Park & Kaiju Battles",
+        "Creatures et Monstres de Science-Fiction : King Kong, Godzilla et Kaijus",
+        ["genres", "monsters"]
+    ],
+    [
+        "Space Odyssey & Interstellar Sci-Fi: 2001, Contact, Gravity & Cosmic Voyages",
+        "Epopées Spatiales et Sci-Fi Interstellaire : 2001 l'Odyssee de l'Espace et Contact",
+        ["genres", "sci-fi"]
+    ],
+    [
+        "Martial Arts Cinema Traditions: Bruce Lee, Jackie Chan, Jet Li & Wuxia Choreography",
+        "Arts Martiaux et Wuxia au Cinema : Bruce Lee, Jackie Chan et Jet Li",
+        ["genres", "martial-arts"]
+    ],
+    [
+        "Hollywood Musicals Golden Era: Singin' in the Rain, West Side Story & Broadway Adaptations",
+        "Grandes Comedies Musicales d'Hollywood : Chantons sous la Pluie et West Side Story",
+        ["genres", "musicals"]
+    ],
+    [
+        "Planet of the Apes Franchise: Pierre Boulle, Charlton Heston & Caesar Reboot Trilogy",
+        "La Saga de la Planete des Singes : Pierre Boulle, Charlton Heston et Cesar",
+        ["franchises", "sci-fi"]
+    ],
+    [
+        "The Matrix Saga: Wachowskis, Keanu Reeves, Bullet Time & Cyberpunk Philosophy",
+        "La Saga Matrix : Soeurs Wachowski, Keanu Reeves et Cyberpunk",
+        ["franchises", "cyberpunk"]
+    ],
+    [
+        "The Dark Knight Trilogy: Christopher Nolan, Christian Bale & Gotham Realism",
+        "La Trilogie Dark Knight : Christopher Nolan, Christian Bale et Gotham",
+        ["franchises", "batman"]
+    ],
+    [
+        "Mission: Impossible Franchise: Tom Cruise, Ethan Hunt & Death-Defying Stunts",
+        "La Franchise Mission Impossible : Tom Cruise et Cascades Vertigineuses",
+        ["franchises", "action"]
+    ],
+    [
+        "Fast & Furious Saga: Street Racing Origins, Family Lore & Global Heists",
+        "La Saga Fast and Furious : Des Courses de Rue aux Braquages Mondiaux",
+        ["franchises", "action"]
+    ],
+    [
+        "Jurassic Park & Jurassic World Sagas: Michael Crichton, InGen & Prehistoric Clones",
+        "Sagas Jurassic Park et Jurassic World : Michael Crichton et Dinosaures Clones",
+        ["franchises", "sci-fi"]
+    ],
+    [
+        "Pirates of the Caribbean Saga: Captain Jack Sparrow, Black Pearl & High Seas Curses",
+        "Saga Pirates des Caraibes : Capitaine Jack Sparrow et le Black Pearl",
+        ["franchises", "adventure"]
+    ],
+    [
+        "Back to the Future Trilogy: Robert Zemeckis, Marty McFly & DeLorean Time Travel",
+        "La Trilogie Retour vers le Futur : Robert Zemeckis, Marty McFly et la DeLorean",
+        ["franchises", "sci-fi"]
+    ],
+    [
+        "Rocky & Creed Sagas: Sylvester Stallone, Balboa Boxing Legacy & Underdog Grit",
+        "Sagas Rocky et Creed : Sylvester Stallone et la Boxe a Philadelphie",
+        ["franchises", "boxing"]
+    ],
+    [
+        "John Wick Franchise: Keanu Reeves, The Continental & High Table Gun-Fu Lore",
+        "La Franchise John Wick : Keanu Reeves, L'Hotel Continental et Gun-Fu",
+        ["franchises", "action"]
     ]
 ];
 
+const NEW_LITERATURE_TUPLES = [
+    [
+        "Theodore Dreiser: Sister Carrie, An American Tragedy & Chicago Naturalism",
+        "Theodore Dreiser : Sister Carrie, Une Tragedie Americaine et Naturalisme",
+        ["authors", "american"]
+    ],
+    [
+        "Willa Cather: O Pioneers, My Antonia & Great Plains Frontier Fiction",
+        "Willa Cather : Pionniers, Mon Antonia et Romans de la Frontiere",
+        ["authors", "american"]
+    ],
+    [
+        "E.M. Forster: A Passage to India, A Room with a View & Edwardian Society",
+        "E.M. Forster : Route des Indes et Avec Vue sur Chambre",
+        ["authors", "british"]
+    ],
+    [
+        "Clifford D. Simak: City, Way Station & Pastoral Science Fiction",
+        "Clifford D. Simak : Demain les Chiens et Science-Fiction Pastorale",
+        ["authors", "sci-fi"]
+    ],
+    [
+        "Margaret Atwood: The Handmaid's Tale, Oryx and Crake & Speculative Dystopias",
+        "Margaret Atwood : La Servante Ecarlate et Fictions Speculatives",
+        ["authors", "canadian"]
+    ],
+    [
+        "William Golding: Lord of the Flies, The Inheritors & Allegories of Human Darkness",
+        "William Golding : Sa Majeste des Mouches et Allegories Humaines",
+        ["authors", "british"]
+    ],
+    [
+        "Anthony Burgess: A Clockwork Orange, Earthly Powers & Linguistic Satire",
+        "Anthony Burgess : Orange Mecanique et Satires Linguistiques",
+        ["authors", "british"]
+    ],
+    [
+        "Andre Gide: The Immoralist, The Counterfeiters & French Moralist Literature",
+        "Andre Gide : L'Immoraliste, Les Faux-Monnayeurs et Litterature Moraliste",
+        ["authors", "french"]
+    ],
+    [
+        "Eugene Ionesco: The Bald Soprano, Rhinoceros & Avant-Garde French Absurdism",
+        "Eugene Ionesco : La Cantatrice Chauve, Rhinoceros et Theatre de l'Absurde",
+        ["theatre", "absurdist"]
+    ],
+    [
+        "Harper Lee: To Kill a Mockingbird, Go Set a Watchman & Southern Legal Drama",
+        "Harper Lee : Ne Tirez pas sur l'Oiseau Moqueur et Drame du Sud",
+        ["authors", "american"]
+    ],
+    [
+        "Sinclair Lewis: Babbitt, Main Street & First American Nobel Laureate",
+        "Sinclair Lewis : Babbitt, Main Street et Prix Nobel Americain",
+        ["authors", "american"]
+    ],
+    [
+        "J.D. Salinger: The Catcher in the Rye, Franny and Zooey & Nine Stories",
+        "J.D. Salinger : L'Attrape-Coeurs et la Famille Glass",
+        ["authors", "american"]
+    ],
+    [
+        "Cormac McCarthy: Blood Meridian, The Border Trilogy, The Road & Southern Gothic",
+        "Cormac McCarthy : Meriden de Sang, La Route et Gothique du Sud",
+        ["authors", "american"]
+    ],
+    [
+        "Kurt Vonnegut: Slaughterhouse-Five, Cat's Cradle, Sirens of Titan & Satire",
+        "Kurt Vonnegut : Abattoir 5 et Le Berceau du Chat",
+        ["authors", "american"]
+    ],
+    [
+        "Joseph Heller: Catch-22, Something Happened & Anti-War Bureaucratic Paradoxes",
+        "Joseph Heller : Catch 22 et Paradoxes Militaires",
+        ["authors", "american"]
+    ],
+    [
+        "Juan Rulfo: Pedro Paramo, The Burning Plain & Mexican Ghost Literature",
+        "Juan Rulfo : Pedro Paramo, Le Llano en Flammes et Realisme Magique",
+        ["authors", "mexican"]
+    ],
+    [
+        "Toni Morrison: Beloved, Song of Solomon, The Bluest Eye & African American Canon",
+        "Toni Morrison : Beloved, Le Chant de Salomon et Prix Nobel",
+        ["authors", "american"]
+    ],
+    [
+        "Jack Kerouac: On the Road, The Dharma Bums & Beat Generation Spontaneous Prose",
+        "Jack Kerouac : Sur la Route et la Beat Generation",
+        ["authors", "beat"]
+    ],
+    [
+        "Ken Kesey: One Flew Over the Cuckoo's Nest, Sometimes a Great Notion & Counterculture",
+        "Ken Kesey : Vol au-Dessus d'un Nid de Coucou et Contre-Culture",
+        ["authors", "american"]
+    ],
+    [
+        "Choderlos de Laclos: Les Liaisons Dangereuses & Epistolary French Seduction",
+        "Choderlos de Laclos : Les Liaisons Dangereuses et Roman Epistolaire",
+        ["authors", "french"]
+    ],
+    [
+        "Edmond and Jules de Goncourt: Naturalist Journals, Germinie Lacerteux & The Goncourt Prize",
+        "Edmond et Jules de Goncourt : Journal des Goncourt et Prix Goncourt",
+        ["authors", "french"]
+    ],
+    [
+        "Guy de Maupassant: Bel-Ami, Boule de Suif & Master of the French Short Story",
+        "Guy de Maupassant : Bel-Ami, Boule de Suif et Contes Normands",
+        ["authors", "french"]
+    ],
+    [
+        "Stendhal: The Red and the Black, The Charterhouse of Parma & Psychological Realism",
+        "Stendhal : Le Rouge et le Noir et La Chartreuse de Parme",
+        ["authors", "french"]
+    ],
+    [
+        "Boris Pasternak: Doctor Zhivago, Yuriatin & Nobel Russian Poetry",
+        "Boris Pasternak : Le Docteur Jivago et Poesie Nobel Russe",
+        ["authors", "russian"]
+    ],
+    [
+        "Thomas Hardy: Tess of the d'Urbervilles, Jude the Obscure & Wessex Tragedies",
+        "Thomas Hardy : Tess d'Urberville et Tragedies du Wessex",
+        ["authors", "british"]
+    ],
+    [
+        "George Eliot: Middlemarch, Silas Marner, The Mill on the Floss & Victorian Realism",
+        "George Eliot : Middlemarch et Le Moulin sur la Floss",
+        ["authors", "victorian"]
+    ],
+    [
+        "Elizabeth Gaskell: North and South, Cranford & Victorian Industrial Realism",
+        "Elizabeth Gaskell : Nord et Sud, Cranford et Realisme Industriel",
+        ["authors", "victorian"]
+    ],
+    [
+        "George Bernard Shaw: Pygmalion, Saint Joan & Fabian Social Drama",
+        "George Bernard Shaw : Pygmalion, Sainte Jeanne et Drames Sociaux",
+        ["theatre", "irish"]
+    ],
+    [
+        "Maxim Gorky: The Lower Depths, Mother & Russian Proletarian Realism",
+        "Maxime Gorki : Les Bas-Fonds, La Mere et Realisme Proletarien",
+        ["authors", "russian"]
+    ],
+    [
+        "Mikhail Lermontov: A Hero of Our Time & Caucasian Romantic Poetry",
+        "Mikhail Lermontov : Un Heros de Notre Temps et Poesie Romantique",
+        ["authors", "russian"]
+    ],
+    [
+        "Nikolai Gogol: Dead Souls, The Overcoat, The Government Inspector & Petersburg Tales",
+        "Nikolai Gogol : Les Ames Mortes, Le Manteau et Nouvelles de Petersbourg",
+        ["authors", "russian"]
+    ],
+    [
+        "Ivan Turgenev: Fathers and Sons, A Sportsman's Sketches & Russian Nihilism",
+        "Ivan Tourgueniev : Peres et Fils et Memoires d'un Chasseur",
+        ["authors", "russian"]
+    ],
+    [
+        "Adolfo Bioy Casares: The Invention of Morel & Argentine Fantastic Literature",
+        "Adolfo Bioy Casares : L'Invention de Morel et Litterature Fantastique",
+        ["authors", "argentine"]
+    ],
+    [
+        "Julio Cortazar: Hopscotch, Blow-Up, Bestiary & Argentine Fantastic Tales",
+        "Julio Cortazar : Marelle et Nouvelles Fantastiques",
+        ["authors", "argentine"]
+    ],
+    [
+        "Mario Vargas Llosa: The Time of the Hero, The Feast of the Goat & Peruvian Realism",
+        "Mario Vargas Llosa : La Ville et les Chiens et La Fete au Bouc",
+        ["authors", "peruvian"]
+    ],
+    [
+        "Isabel Allende: The House of the Spirits, Eva Luna & Latin American Family Sagas",
+        "Isabel Allende : La Maison aux Esprits et Sagas Familiales",
+        ["authors", "chilean"]
+    ],
+    [
+        "Dino Buzzati: The Tartar Steppe, Surrealist Italian Parables & Short Stories",
+        "Dino Buzzati : Le Desert des Tartares et Parables Surrealistes",
+        ["authors", "italian"]
+    ],
+    [
+        "Hermann Hesse: Steppenwolf, Siddhartha, The Glass Bead Game & Spiritual Quests",
+        "Hermann Hesse : Le Loup des Steppes, Siddhartha et Le Jeu des Perles de Verre",
+        ["authors", "german"]
+    ],
+    [
+        "Stefan Zweig: The World of Yesterday, Chess Story, Letter from an Unknown Woman",
+        "Stefan Zweig : Le Monde d'Hier et Le Joueur d'Echecs",
+        ["authors", "austrian"]
+    ],
+    [
+        "Robert Musil: The Man Without Qualities & Austro-Hungarian Modernist Irony",
+        "Robert Musil : L'Homme sans Qualites et Modernisme Viennois",
+        ["authors", "austrian"]
+    ],
+    [
+        "Arthur Rimbaud: A Season in Hell, Illuminations & Symbolist Poetic Rebellion",
+        "Arthur Rimbaud : Une Saison en Enfer, Les Illuminations et Symbolisme",
+        ["poets", "french"]
+    ],
+    [
+        "Gerard de Nerval: Aurelia, Les Chimeres & French Romantic Oneiric Verse",
+        "Gerard de Nerval : Aurelia, Les Chimeres et Poesie Onirique",
+        ["poets", "french"]
+    ],
+    [
+        "Paul Verlaine & Stephane Mallarme: French Symbolism, Decadence & Pure Poetry",
+        "Paul Verlaine et Stephane Mallarme : Symbolisme et Poesie Pure",
+        ["poets", "french"]
+    ],
+    [
+        "Rainer Maria Rilke: Letters to a Young Poet, Duino Elegies, Sonnets to Orpheus",
+        "Rainer Maria Rilke : Lettres a un Jeune Poete et Elegies de Duino",
+        ["poets", "german"]
+    ],
+    [
+        "Pablo Neruda: Twenty Love Poems, Canto General, Elemental Odes & Chilean Verse",
+        "Pablo Neruda : Vingt Poemes d'Amour et Chant General",
+        ["poets", "chilean"]
+    ],
+    [
+        "Federico Garcia Lorca: Gypsy Ballads, Blood Wedding, Poet in New York & Duende",
+        "Federico Garcia Lorca : Romancero Gitan, Noces de Sang et Duende",
+        ["poets", "spanish"]
+    ],
+    [
+        "Lope de Vega: Fuenteovejuna, Golden Age Spanish Drama & Capa y Espada Plays",
+        "Lope de Vega : Fuenteovejuna et le Theatre du Siecle d'Or Espagnol",
+        ["theatre", "spanish"]
+    ],
+    [
+        "Sir Gawain and the Green Knight & Alliterative Medieval English Romance",
+        "Sire Gauvain et le Chevalier Vert : Epopées Alliteratives Medievales",
+        ["medieval", "chivalry"]
+    ],
+    [
+        "John Milton: Paradise Lost, Paradise Regained, Samson Agonistes & Epic Verse",
+        "John Milton : Le Paradis Perdu et Poesie Epique",
+        ["authors", "british"]
+    ],
+    [
+        "William Blake: Songs of Innocence and of Experience, The Marriage of Heaven and Hell",
+        "William Blake : Chants d'Innocence et d'Experience et Visions Mystiques",
+        ["poets", "british"]
+    ],
+    [
+        "Lord Byron & Percy Bysshe Shelley: Childe Harold, Prometheus Unbound & Romantic Revolt",
+        "Lord Byron et Percy Bysshe Shelley : Romantisme et Revolte Poetique",
+        ["poets", "romanticism"]
+    ],
+    [
+        "John Keats: Odes to a Nightingale and on a Grecian Urn & Negative Capability",
+        "John Keats : Odes Poétiques et Romantisme Britannique",
+        ["poets", "romanticism"]
+    ],
+    [
+        "Ralph Waldo Emerson: Nature, Self-Reliance & American Transcendentalism",
+        "Ralph Waldo Emerson : Nature, Confiance en Soi et Transcendentalisme",
+        ["philosophy", "american"]
+    ],
+    [
+        "Henry David Thoreau: Walden, Civil Disobedience & Naturalist Solitude",
+        "Henry David Thoreau : Walden ou la Vie dans les Bois et Desobeissance Civile",
+        ["philosophy", "american"]
+    ],
+    [
+        "Kazi Nazrul Islam: The Rebel Poet, Bidrohi & Bengali Revolutionary Verse",
+        "Kazi Nazrul Islam : Le Poete Rebelle et Poesie Revolutionnaire Bengalaise",
+        ["poets", "bengali"]
+    ],
+    [
+        "Rumi & Hafez: Masnavi, The Divan of Hafez & Classical Persian Sufi Poetry",
+        "Rumi et Hafez : Masnavi et Poesie Soufie Persane",
+        ["poets", "persian"]
+    ],
+    [
+        "The Arabian Nights: Scheherazade, One Thousand and One Nights & Middle Eastern Folktales",
+        "Les Mille et Une Nuits : Scheherazade et Contes Orientaux",
+        ["folklore", "middle-east"]
+    ],
+    [
+        "Maya Angelou: I Know Why the Caged Bird Sings & Autobiographical Poetics",
+        "Maya Angelou : Je Sais Pourquoi Chante l'Oiseau en Cage",
+        ["authors", "civil-rights"]
+    ],
+    [
+        "Langston Hughes & Zora Neale Hurston: Their Eyes Were Watching God & Harlem Renaissance",
+        "Langston Hughes et Zora Neale Hurston : Renaissance de Harlem",
+        ["authors", "harlem"]
+    ],
+    [
+        "James Baldwin: Go Tell It on the Mountain, Giovanni's Room & Civil Rights Prose",
+        "James Baldwin : La Conversion et La Chambre de Giovanni",
+        ["authors", "american"]
+    ],
+    [
+        "Robert A. Heinlein: Stranger in a Strange Land, Starship Troopers & Sci-Fi Golden Age",
+        "Robert A. Heinlein : En Terre Etrangere et Etoiles, Garde a Vous",
+        ["authors", "sci-fi"]
+    ],
+    [
+        "Larry Niven: Ringworld, Known Space & Hard Science Fiction Concepts",
+        "Larry Niven : L'Anneau-Monde et Hard Science-Fiction",
+        ["authors", "sci-fi"]
+    ],
+    [
+        "Mary Wollstonecraft: A Vindication of the Rights of Woman & Radical Enlightenment",
+        "Mary Wollstonecraft : Defense des Droits de la Femme et les Lumieres",
+        ["philosophy", "feminism"]
+    ],
+    [
+        "Alexandre Dumas: The Count of Monte Cristo, The Three Musketeers & Swashbuckling Classics",
+        "Alexandre Dumas : Le Comte de Monte-Cristo et Les Trois Mousquetaires",
+        ["authors", "french"]
+    ],
+    [
+        "Ursula K. Le Guin: The Left Hand of Darkness, The Dispossessed & Earthsea Cycle",
+        "Ursula K. Le Guin : La Main Gauche de la Nuit et Cycle de Terremer",
+        ["authors", "fantasy"]
+    ],
+    [
+        "Octavia Butler: Kindred, Parable of the Sower, Xenogenesis & Afrofuturist Speculation",
+        "Octavia Butler : La Parabole du Semeur et Liens de Sang",
+        ["authors", "afrofuturism"]
+    ],
+    [
+        "Jack London: The Call of the Wild, White Fang, The Sea-Wolf & Klondike Naturalism",
+        "Jack London : L'Appel de la Foret, Croc-Blanc et le Klondike",
+        ["authors", "adventure"]
+    ],
+    [
+        "William Gibson: Neuromancer, Count Zero, Sprawl Trilogy & Cyberpunk Origins",
+        "William Gibson : Neuromancien et Trilogie du Sprawl",
+        ["authors", "cyberpunk"]
+    ],
+    [
+        "Frank Herbert: Dune Chronicles, Arrakis Ecology, Spice & Kwisatz Haderach",
+        "Frank Herbert : Le Cycle de Dune, Arrakis et l'Epice",
+        ["authors", "sci-fi"]
+    ],
+    [
+        "Stephen King: The Shining, It, The Stand, The Dark Tower & Modern Horror Canon",
+        "Stephen King : Shining, Ca, Le Fleau et La Tour Sombre",
+        ["authors", "horror"]
+    ],
+    [
+        "H.P. Lovecraft: Cthulhu Mythos, The Shadow over Innsmouth & Cosmic Horror",
+        "H.P. Lovecraft : Le Mythe de Cthulhu et l'Horreur Cosmique",
+        ["authors", "horror"]
+    ],
+    [
+        "Shirley Jackson: The Haunting of Hill House, We Have Always Lived in the Castle & Dread",
+        "Shirley Jackson : La Maison Hantee et Nous Avons Toujours Vecu au Chateau",
+        ["authors", "gothic"]
+    ],
+    [
+        "Sheridan Le Fanu: Carmilla, Uncle Silas & Victorian Anglo-Irish Gothic Mystery",
+        "Sheridan Le Fanu : Carmilla et Nouvelles Gothiques Anglo-Irlandaises",
+        ["authors", "gothic"]
+    ],
+    [
+        "Ann Radcliffe: The Mysteries of Udolpho & Gothic Romance Foundations",
+        "Ann Radcliffe : Les Mysteres d'Udolphe et Roman Gothique",
+        ["authors", "gothic"]
+    ],
+    [
+        "Daphne du Maurier: Rebecca, The Birds, Jamaica Inn & Cornish Gothic Melodrama",
+        "Daphne du Maurier : Rebecca, Les Oiseaux et l'Auberge de la Jamaique",
+        ["authors", "british"]
+    ],
+    [
+        "Dashiell Hammett & Raymond Chandler: Sam Spade, Philip Marlowe & Hardboiled Detective Noir",
+        "Dashiell Hammett et Raymond Chandler : Romans Noirs et Detectives Prives",
+        ["authors", "detective"]
+    ],
+    [
+        "Georges Simenon: Inspector Maigret, Quai des Orfevres & French Police Procedural Realism",
+        "Georges Simenon : Commissaire Maigret et Romans Policiers",
+        ["authors", "belgian"]
+    ],
+    [
+        "John le Carre: The Spy Who Came in from the Cold, George Smiley & Cold War Espionage",
+        "John le Carre : L'Espion qui Venait du Froid et George Smiley",
+        ["authors", "espionage"]
+    ],
+    [
+        "Thomas Harris: The Silence of the Lambs, Red Dragon & Hannibal Lecter Psychological Thrillers",
+        "Thomas Harris : Le Silence des Agneaux et Hannibal Lecter",
+        ["authors", "thriller"]
+    ],
+    [
+        "Patricia Highsmith: The Talented Mr. Ripley, Strangers on a Train & Psychological Guilt",
+        "Patricia Highsmith : Monsieur Ripley et L'Inconnu du Nord-Express",
+        ["authors", "thriller"]
+    ],
+    [
+        "Wilkie Collins: The Woman in White, The Moonstone & Victorian Sensation Fiction",
+        "Wilkie Collins : La Dame en Blanc et La Pierre de Lune",
+        ["authors", "victorian"]
+    ],
+    [
+        "Maurice Leblanc & Gaston Leroux: Arsene Lupin, The Phantom of the Opera & French Mystery",
+        "Maurice Leblanc et Gaston Leroux : Arsene Lupin et Le Fantome de l'Opera",
+        ["authors", "mystery"]
+    ],
+    [
+        "George R.R. Martin: A Song of Ice and Fire, Westeros Dynasties & Iron Throne Feuds",
+        "George R.R. Martin : Le Trone de Fer et Chroniques de Westeros",
+        ["authors", "fantasy"]
+    ],
+    [
+        "Robert Jordan: The Wheel of Time, Rand al'Thor & Epic High Fantasy Weaving",
+        "Robert Jordan : La Roue du Temps et High Fantasy",
+        ["authors", "fantasy"]
+    ],
+    [
+        "Brandon Sanderson: Mistborn Series, The Stormlight Archive & Cosmere Magic Systems",
+        "Brandon Sanderson : Fils-des-Brumes et Les Archives de Roshar",
+        ["authors", "fantasy"]
+    ],
+    [
+        "Terry Pratchett: Discworld Universe, Rincewind, The City Watch & Comic Fantasy Satire",
+        "Terry Pratchett : Les Annales du Disque-Monde et Fantasy Burlesque",
+        ["authors", "humor"]
+    ],
+    [
+        "Philip Pullman: His Dark Materials, The Golden Compass, Daemons & Dust Multiverse",
+        "Philip Pullman : A la Croisee des Mondes et Les Royaumes du Nord",
+        ["authors", "fantasy"]
+    ],
+    [
+        "George MacDonald: Phantastes, The Princess and the Goblin & Victorian Fairytales",
+        "George MacDonald : Phantastes et Contes Fantastiques Victoriens",
+        ["authors", "fantasy"]
+    ],
+    [
+        "Suzanne Collins: The Hunger Games Trilogy, Katniss Everdeen & Panem Dystopian Arenas",
+        "Suzanne Collins : La Trilogie Hunger Games et Katniss Everdeen",
+        ["authors", "ya"]
+    ],
+    [
+        "Rick Riordan: Percy Jackson, Camp Half-Blood & Greco-Roman YA Mythological Quests",
+        "Rick Riordan : Percy Jackson et la Colonie des Sang-Mele",
+        ["authors", "mythology"]
+    ],
+    [
+        "Celtic & Irish Mythology: The Tuatha De Danann, Cu Chulainn, Ulster Cycle & Fenian Epics",
+        "Mythologie Celtique et Irlandaise : Tuatha De Danann et Cycle d'Ulster",
+        ["mythology", "celtic"]
+    ],
+    [
+        "Hindu Epics: Mahabharata, Ramayana, Bhagavad Gita, Pandavas & Kurukshetra Dharma",
+        "Grandes Epopées Hindoues : Mahabharata, Ramayana et Bhagavad-Gita",
+        ["mythology", "india"]
+    ],
+    [
+        "Mesopotamian Mythology: Epic of Gilgamesh, Enkidu, Ishtar & The Great Flood Tablet",
+        "Mythologie Mesopotamienne : Epopée de Gilgamesh et Deesse Ishtar",
+        ["mythology", "ancient-world"]
+    ],
+    [
+        "Japanese Shinto & Folklore: Izanagi, Izanami, Amaterasu, Yokai & Kami Traditions",
+        "Shintoisme et Folklore Japonais : Amaterasu, Yokais et Dieux Kamis",
+        ["folklore", "japan"]
+    ],
+    [
+        "Slavic Mythology: Perun, Veles, Baba Yaga, Rusalkas & East Slavic Pantheon",
+        "Mythologie Slave : Perun, Veles et Contes de Baba Yaga",
+        ["mythology", "slavic"]
+    ],
+    [
+        "Chinese Mythological Epics: Journey to the West, Sun Wukong, Chang'e & Pangu Creation",
+        "Epopées Mythologiques Chinoises : Le Roi Singe et Voyage vers l'Occident",
+        ["mythology", "china"]
+    ],
+    [
+        "Arthurian Romance Cycle: Holy Grail Quest, Sir Lancelot, Guinevere & Camelot Legends",
+        "Cycle des Romans Arthuriens : Quete du Graal, Lancelot et Guenievre",
+        ["medieval", "legends"]
+    ],
+    [
+        "Grimm Brothers Fairy Tales: Folk Origins, Snow White, Hansel and Gretel & Black Forest Lore",
+        "Contes des Freres Grimm : Origines Populaires et Blanche-Neige",
+        ["folklore", "fairy-tales"]
+    ],
+    [
+        "Hans Christian Andersen Fairy Tales: The Little Mermaid, The Ugly Duckling & Danish Fables",
+        "Contes d'Andersen : La Petite Sirene et Le Vilain Petit Canard",
+        ["folklore", "denmark"]
+    ],
+    [
+        "Classical French Drama: Corneille, Racine, Moliere, Alexandrines & Three Unities",
+        "Le Theatre Classique Francais : Corneille, Racine et Moliere",
+        ["theatre", "french"]
+    ]
+];
+
+const NEW_POP_CULTURE_TUPLES = [
+    [
+        "The Office (US): Dunder Mifflin, Michael Scott, Jim & Pam Scranton Antics",
+        "The Office (US) : Dunder Mifflin, Michael Scott et les Employes de Scranton",
+        ["tv", "sitcom"]
+    ],
+    [
+        "How I Met Your Mother: Ted Mosby, Barney Stinson, The Playbook & Maclaren's Pub",
+        "How I Met Your Mother : Ted Mosby, Barney Stinson et le Playbook",
+        ["tv", "comedy"]
+    ],
+    [
+        "Family Guy: Seth MacFarlane, Peter Griffin, Stewie & Quahog Satire",
+        "Les Griffin (Family Guy) : Peter Griffin, Stewie et Satires de Quahog",
+        ["tv", "animation"]
+    ],
+    [
+        "Futurama: Matt Groening, Fry, Bender, Leela & Planet Express 3000 Sci-Fi",
+        "Futurama : Fry, Bender, Leela et l'Equipe de Planet Express",
+        ["tv", "animation"]
+    ],
+    [
+        "The Big Bang Theory: Sheldon Cooper, Leonard, Penny & Caltech Geek Humor",
+        "The Big Bang Theory : Sheldon Cooper, Leonard, Penny et Humour Geek",
+        ["tv", "sitcom"]
+    ],
+    [
+        "Parks and Recreation: Leslie Knope, Ron Swanson & Pawnee Indiana Town Hall",
+        "Parks and Recreation : Leslie Knope, Ron Swanson et la Ville de Pawnee",
+        ["tv", "comedy"]
+    ],
+    [
+        "Brooklyn Nine-Nine: Jake Peralta, Captain Holt & 99th Precinct Detective Antics",
+        "Brooklyn Nine-Nine : Jake Peralta, Capitaine Holt et le 99e Commissariat",
+        ["tv", "comedy"]
+    ],
+    [
+        "Modern Family: Dunphy and Pritchett Families, Phil Dunphy & Mockumentary Laughs",
+        "Modern Family : Les Familles Dunphy et Pritchett, et Phil Dunphy",
+        ["tv", "sitcom"]
+    ],
+    [
+        "It's Always Sunny in Philadelphia: Paddy's Pub Gang, Dennis, Mac & Charlie Shenanigans",
+        "It's Always Sunny in Philadelphia : Le Bar de Paddy et la Bande a Philadelphie",
+        ["tv", "comedy"]
+    ],
+    [
+        "Community: Dan Harmon, Greendale Community College, Jeff Winger & Meta Tropes",
+        "Community : Greendale, Jeff Winger et References Pop-Culture",
+        ["tv", "cult"]
+    ],
+    [
+        "Arrested Development: Mitch Hurwitz, The Bluth Family, Frozen Banana Stand & Narrator",
+        "Arrested Development : La Famille Bluth et le Kiosque a Bananes",
+        ["tv", "comedy"]
+    ],
+    [
+        "Schitt's Creek: Dan and Eugene Levy, The Rose Family & Rose Apothecary Small Town Charm",
+        "Schitt's Creek : La Famille Rose et la Petite Ville de Schitt's Creek",
+        ["tv", "comedy"]
+    ],
+    [
+        "The Good Place: Michael Schur, Eleanor Shellstrop & Moral Philosophy afterlife Comedy",
+        "The Good Place : Eleanor Shellstrop, Philosophie Morale et l'Au-Dela",
+        ["tv", "comedy"]
+    ],
+    [
+        "Scrubs: Bill Lawrence, J.D., Turk, Dr. Cox & Sacred Heart Hospital Medical Comedy",
+        "Scrubs : J.D., Turk, Docteur Cox et l'Hopital du Sacre-Coeur",
+        ["tv", "sitcom"]
+    ],
+    [
+        "Curb Your Enthusiasm: Larry David, Social Ineptitude & Improvised Cringe Comedy",
+        "Curb Your Enthusiasm : Larry David et Malaise Social Improvise",
+        ["tv", "comedy"]
+    ],
+    [
+        "Will and Grace: Will, Grace, Jack, Karen & Groundbreaking Primetime Sitcoms",
+        "Will et Grace : Will, Grace, Jack, Karen et Sitcoms des Annees 2000",
+        ["tv", "sitcom"]
+    ],
+    [
+        "Beavis and Butt-Head: Mike Judge, 90s MTV Animation & Slacker Satire",
+        "Beavis et Butt-Head : Mike Judge, Animation MTV des Annees 90 et Satires",
+        ["tv", "animation"]
+    ],
+    [
+        "Breaking Bad: Vince Gilligan, Walter White, Jesse Pinkman & Heisenberg Meth Empire",
+        "Breaking Bad : Walter White, Jesse Pinkman et l'Empire Heisenberg",
+        ["tv", "drama"]
+    ],
+    [
+        "Better Call Saul: Jimmy McGill, Kim Wexler, Mike Ehrmantraut & Albuquerque Legal Noir",
+        "Better Call Saul : Jimmy McGill, Saul Goodman et Drames Juridiques",
+        ["tv", "drama"]
+    ],
+    [
+        "The Sopranos: David Chase, Tony Soprano, New Jersey Mob & Psychiatry Drama",
+        "Les Soprano : Tony Soprano, la Mafia du New Jersey et la Psychanalyse",
+        ["tv", "mob"]
+    ],
+    [
+        "The Wire: David Simon, Baltimore Police, Drug Corners, Port & Public Schools",
+        "Sur Ecoute (The Wire) : Police de Baltimore, Trafics et Institutions",
+        ["tv", "crime"]
+    ],
+    [
+        "Mad Men: Matthew Weiner, Don Draper, Sterling Cooper & 1960s Madison Avenue Ad Agencies",
+        "Mad Men : Don Draper, Publicite et Madison Avenue des Annees 60",
+        ["tv", "drama"]
+    ],
+    [
+        "Succession: Jesse Armstrong, The Roy Family, Waystar Royco & Media Dynasty Feuds",
+        "Succession : La Famille Roy, Waystar Royco et Guerres d'Heritage",
+        ["tv", "drama"]
+    ],
+    [
+        "Peaky Blinders: Steven Knight, Tommy Shelby, Peaky Blinders & Birmingham Gangs",
+        "Peaky Blinders : Tommy Shelby et les Gangs de Birmingham",
+        ["tv", "drama"]
+    ],
+    [
+        "Supernatural: Sam and Dean Winchester, Impala 67 & Demon Hunting Road Trips",
+        "Supernatural : Sam et Dean Winchester, l'Impala 67 et Chasse aux Demons",
+        ["tv", "supernatural"]
+    ],
+    [
+        "The Crown: Peter Morgan, Queen Elizabeth II & Decades of British Royal History",
+        "The Crown : La Reine Elisabeth II et la Monarchie Britannique",
+        ["tv", "drama"]
+    ],
+    [
+        "Black Mirror: Charlie Brooker, Dystopian Tech Parables & Near-Future Paranoia",
+        "Black Mirror : Parables Technologiques et Cauchemars Futuristes",
+        ["tv", "sci-fi"]
+    ],
+    [
+        "The Boys: Eric Kripke, Homelander, Billy Butcher & Corrupt Corporate Superhero Satire",
+        "The Boys : Le Protecteur, Billy Butcher et Super-Heros Corrompus",
+        ["tv", "superheroes"]
+    ],
+    [
+        "Vikings TV Series: Ragnar Lothbrok, Shieldmaidens, Kattegat & Norse Raids",
+        "Serie Vikings : Ragnar Lothbrok, Guerrieres au Bouclier et Raids Nordiques",
+        ["tv", "history"]
+    ],
+    [
+        "Twin Peaks: David Lynch, Mark Frost, Agent Dale Cooper & Laura Palmer Murder Mystery",
+        "Twin Peaks : Agent Dale Cooper et le Meurtre de Laura Palmer",
+        ["tv", "mystery"]
+    ],
+    [
+        "The Twilight Zone: Rod Serling, Anthologies, Irony & Speculative Mid-Century Sci-Fi",
+        "La Quatrieme Dimension (The Twilight Zone) : Rod Serling et Fictions Etranges",
+        ["tv", "sci-fi"]
+    ],
+    [
+        "Buffy the Vampire Slayer: Joss Whedon, Sunnydale Hellmouth, Scooby Gang & Slayers",
+        "Buffy contre les Vampires : La Bouche de l'Enfer et Sunnydale",
+        ["tv", "supernatural"]
+    ],
+    [
+        "Stargate SG-1: Stargate Command, Goa'uld, Daniel Jackson & Chevron Dialing",
+        "Stargate SG-1 : Porte des Etoiles, Goa'ulds et Colonel O'Neill",
+        ["tv", "sci-fi"]
+    ],
+    [
+        "Star Trek Franchise: Enterprise, Spock, Captain Kirk, Picard & Starfleet Ideals",
+        "Franchise Star Trek : L'Enterprise, Spock, Capitaine Kirk et Starfleet",
+        ["tv", "sci-fi"]
+    ],
+    [
+        "Battlestar Galactica: Ronald D. Moore, Cylons, Commander Adama & Twelve Colonies Fleet",
+        "Battlestar Galactica : Cylons, Commandant Adama et la Flotte Coloniale",
+        ["tv", "sci-fi"]
+    ],
+    [
+        "The Mandalorian: Jon Favreau, Din Djarin, Grogu & Beskar Armor Bounty Hunting",
+        "The Mandalorian : Din Djarin, Grogu et Chasseurs de Primes",
+        ["tv", "star-wars"]
+    ],
+    [
+        "The Last of Us: Neil Druckmann, Joel, Ellie & Cordyceps Post-Apocalyptic Survival",
+        "The Last of Us : Joel, Ellie et Survie Post-Apocalyptique au Cordyceps",
+        ["gaming", "survival"]
+    ],
+    [
+        "Severance: Dan Erickson, Lumon Industries, Innies and Outies & Memory Partition",
+        "Severance : Entreprise Lumon et Separation de la Memoire",
+        ["tv", "thriller"]
+    ],
+    [
+        "Ted Lasso: Jason Sudeikis, AFC Richmond, Biscuits & Optimistic Football Coaching",
+        "Ted Lasso : AFC Richmond et Management Optimiste du Football",
+        ["tv", "comedy"]
+    ],
+    [
+        "Downton Abbey: Julian Fellowes, Crawley Family Aristocracy & British Manor Life",
+        "Downton Abbey : Famille Crawley et Vie Aristocratique Anglaise",
+        ["tv", "drama"]
+    ],
+    [
+        "The Witcher Video Game Series: CD Projekt Red, Geralt of Rivia & Wild Hunt RPGs",
+        "Jeux Video The Witcher : CD Projekt Red, Geralt de Riv et RPG",
+        ["gaming", "rpg"]
+    ],
+    [
+        "Red Dead Redemption Series: Rockstar Games, Arthur Morgan, John Marston & Wild West",
+        "Serie Red Dead Redemption : Arthur Morgan, John Marston et Western",
+        ["gaming", "open-world"]
+    ],
+    [
+        "Grand Theft Auto Franchise: Rockstar Games, Liberty City, Vice City, San Andreas & Heists",
+        "Franchise Grand Theft Auto : Liberty City, Vice City et Braquages",
+        ["gaming", "open-world"]
+    ],
+    [
+        "The Elder Scrolls Franchise: Bethesda, Skyrim, Morrowind, Oblivion & Tamriel Lore",
+        "Franchise The Elder Scrolls : Skyrim, Morrowind et Terres de Tamriel",
+        ["gaming", "rpg"]
+    ],
+    [
+        "Fallout Video Game Series: Wasteland Vault-Tec, Pip-Boy, Brotherhood of Steel & Nuka-Cola",
+        "Serie de Jeux Video Fallout : Abris Vault-Tec, Pip-Boy et Terres Devastees",
+        ["gaming", "rpg"]
+    ],
+    [
+        "BioShock Video Game Trilogy: Ken Levine, Rapture Underwater Objectivism & Columbia",
+        "Trilogie BioShock : Ville Sous-Marine de Rapture et Cite Volante de Columbia",
+        ["gaming", "fps"]
+    ],
+    [
+        "Borderlands Franchise: Gearbox, Vault Hunters, Handsome Jack, Claptrap & Looter Shooters",
+        "Franchise Borderlands : Chasseurs de l'Arche, Beau Jack et Claptrap",
+        ["gaming", "fps"]
+    ],
+    [
+        "Dragon Age Series: BioWare, Thedas, Grey Wardens & Darkspawn Blights",
+        "Serie Dragon Age : Monde de Thedas et Gardes des Ombres",
+        ["gaming", "rpg"]
+    ],
+    [
+        "Dark Souls & FromSoftware Soulslike Canon: Hidetaka Miyazaki, Lordran Bonfires & Estus",
+        "Dark Souls et Jeux Soulslike : Feux de Camp de Lordran et Fioles d'Estus",
+        ["gaming", "action"]
+    ],
+    [
+        "Elden Ring: FromSoftware, George R.R. Martin, The Lands Between & The Tarnished",
+        "Elden Ring : L'Entre-Terre, Les Sans-Eclat et l'Ordre d'Or",
+        ["gaming", "rpg"]
+    ],
+    [
+        "Bloodborne: FromSoftware, Yharnam, Hunter Dream & Lovecraftian Gothic Nightmares",
+        "Bloodborne : Ville de Yharnam et Cauchemars Gothiques Lovecraftiens",
+        ["gaming", "horror"]
+    ],
+    [
+        "Final Fantasy Franchise: Square Enix, Cloud Strife, Sephiroth, Chocobos & Moogles",
+        "Franchise Final Fantasy : Cloud Strife, Sephiroth, Chocobos et Mogs",
+        ["gaming", "jrpg"]
+    ],
+    [
+        "Kingdom Hearts Series: Tetsuya Nomura, Sora, Keyblade Wielders, Disney & Square Enix",
+        "Serie Kingdom Hearts : Sora, Porteurs de Keyblade et Mondes Disney",
+        ["gaming", "action-rpg"]
+    ],
+    [
+        "Persona Series: Atlus, Shin Megami Tensei, High School Life & Velvet Room Personas",
+        "Serie Persona : Lyceens Japonais, Voleurs Fantomes et Chambre de Velours",
+        ["gaming", "jrpg"]
+    ],
+    [
+        "Dragon Quest Franchise: Yuji Horii, Akira Toriyama Slimes & Foundation of JRPGs",
+        "Franchise Dragon Quest : Gluants d'Akira Toriyama et Origines du JRPG",
+        ["gaming", "jrpg"]
+    ],
+    [
+        "Chrono Trigger & Chrono Cross: Square Golden Age, Time Travel & Akira Toriyama Art",
+        "Chrono Trigger et Chrono Cross : Voyages Temporels et Age d'Or du RPG",
+        ["gaming", "jrpg"]
+    ],
+    [
+        "Monster Hunter Series: Capcom, Wyverns, Rathalos, Palicoes & Gathering Hub Hunts",
+        "Serie Monster Hunter : Chasse aux Wyvernes, Rathalos et Compagnons Felynes",
+        ["gaming", "action"]
+    ],
+    [
+        "Resident Evil Franchise: Capcom, Survival Horror, Raccoon City, T-Virus & Umbrella Corp",
+        "Franchise Resident Evil : Raccoon City, Virus-T et Societe Umbrella",
+        ["gaming", "horror"]
+    ],
+    [
+        "Silent Hill Series: Konami, Psychological Fog, Pyramid Head & Siren Terrors",
+        "Serie Silent Hill : Brouillard Psychologique, Pyramid Head et Frissons",
+        ["gaming", "horror"]
+    ],
+    [
+        "Metal Gear Solid Series: Hideo Kojima, Tactical Espionage Action, Solid Snake & Big Boss",
+        "Serie Metal Gear Solid : Solid Snake, Big Boss et Infiltration Tactique",
+        ["gaming", "stealth"]
+    ],
+    [
+        "Deus Ex Series: Warren Spector, Cyberpunk Conspiracies, JC Denton & Nanotech Augments",
+        "Serie Deus Ex : Conspirations Cyberpunk et Ameliorations Nanotechnologiques",
+        ["gaming", "cyberpunk"]
+    ],
+    [
+        "Cyberpunk 2077: CD Projekt Red, Mike Pondsmith, Night City & Johnny Silverhand",
+        "Cyberpunk 2077 : Megalopole de Night City et Johnny Silverhand",
+        ["gaming", "rpg"]
+    ],
+    [
+        "Half-Life Series: Valve Software, Gordon Freeman, Black Mesa, City 17 & Gravity Guns",
+        "Serie Half-Life : Gordon Freeman, Complexe de Black Mesa et Cite 17",
+        ["gaming", "fps"]
+    ],
+    [
+        "Portal Series: Valve Software, Chell, GLaDOS, Aperture Science & Portal Physics",
+        "Serie Portal : Chell, Intelligence Artificielle GLaDOS et Aperture Science",
+        ["gaming", "puzzle"]
+    ],
+    [
+        "Doom & Quake Franchises: id Software, John Carmack, Doom Slayer & 90s FPS Pioneers",
+        "Franchises Doom et Quake : Doom Slayer et Pionniers du Jeu de Tir 3D",
+        ["gaming", "fps"]
+    ],
+    [
+        "Halo Franchise: Bungie, 343 Industries, Master Chief, Cortana & Spartan Armor Lore",
+        "Franchise Halo : Master Chief, Cortana et Armure Spartan",
+        ["gaming", "fps"]
+    ],
+    [
+        "Call of Duty Franchise: Infinity Ward, Modern Warfare, Black Ops & Warzone Military FPS",
+        "Franchise Call of Duty : Modern Warfare, Black Ops et Jeux de Tir Guerriers",
+        ["gaming", "fps"]
+    ],
+    [
+        "Assassin's Creed Franchise: Ubisoft, The Animus, Hidden Blades, Assassins & Templars",
+        "Franchise Assassin's Creed : L'Animus, Lame Secrete et Ordre des Templiers",
+        ["gaming", "action"]
+    ],
+    [
+        "Tomb Raider Franchise: Core Design, Lara Croft, Ancient Relics & Dual Pistols",
+        "Franchise Tomb Raider : Lara Croft, Temples Anciens et Pistolets Jumeaux",
+        ["gaming", "adventure"]
+    ],
+    [
+        "God of War Franchise: Santa Monica Studio, Kratos, Blades of Chaos, Greek & Norse Sagas",
+        "Franchise God of War : Kratos, Lames du Chaos et Mythologies Nordiques",
+        ["gaming", "action"]
+    ],
+    [
+        "Uncharted Series: Naughty Dog, Nathan Drake, Sully, El Dorado & Treasure Hunting",
+        "Serie Uncharted : Nathan Drake, Chasses au Tresor et Cites Perdues",
+        ["gaming", "adventure"]
+    ],
+    [
+        "Street Fighter Franchise: Capcom, Ryu, Ken, Chun-Li, Hadoukens & Fighting Game History",
+        "Franchise Street Fighter : Ryu, Ken, Chun-Li et Coups Hadouken",
+        ["gaming", "fighting"]
+    ],
+    [
+        "Mortal Kombat Franchise: Midway, NetherRealm, Fatalities, Scorpion & Sub-Zero",
+        "Franchise Mortal Kombat : Coups Fatality, Scorpion et Sub-Zero",
+        ["gaming", "fighting"]
+    ],
+    [
+        "Tekken Franchise: Bandai Namco, The Mishima Bloodline, Heihachi & King of Iron Fist",
+        "Franchise Tekken : Dynastie Mishima, Heihachi et Tournoi Iron Fist",
+        ["gaming", "fighting"]
+    ],
+    [
+        "Super Smash Bros Franchise: Masahiro Sakurai, Nintendo Crossover Brawlers & Arenas",
+        "Franchise Super Smash Bros : Combats de Crossover Nintendo et Arenes",
+        ["gaming", "fighting"]
+    ],
+    [
+        "Sonic the Hedgehog Franchise: Sega, Sonic, Tails, Knuckles, Dr. Eggman & Green Hill Zone",
+        "Franchise Sonic le Herisson : Tails, Knuckles et Docteur Robotnik",
+        ["gaming", "platformer"]
+    ],
+    [
+        "Mega Man Franchise: Capcom, The Blue Bomber, Robot Masters, Dr. Wily & Mega Man X",
+        "Franchise Mega Man : Robot Masters, Docteur Wily et Mega Man X",
+        ["gaming", "platformer"]
+    ],
+    [
+        "Castlevania Franchise: Konami, The Belmont Clan, Vampire Killer Whip & Dracula's Castle",
+        "Franchise Castlevania : Clan Belmont, Fouet Vampire Killer et Dracula",
+        ["gaming", "metroidvania"]
+    ],
+    [
+        "F-Zero Franchise: Captain Falcon, Blue Falcon, Mute City & High-Speed Sci-Fi Racers",
+        "Franchise F-Zero : Captain Falcon, Blue Falcon et Courses Futuristes",
+        ["gaming", "racing"]
+    ],
+    [
+        "Terraria: Re-Logic, 2D Sandbox Mining, Boss Raids & Underground Exploration",
+        "Terraria : Re-Logic, Minage Bac a Sable 2D et Raids Souterrains",
+        ["gaming", "sandbox"]
+    ],
+    [
+        "World of Warcraft & Warcraft Universe: Blizzard Entertainment, Azeroth, Horde & Alliance",
+        "Univers de Warcraft : Terres d'Azeroth, Conflits de la Horde et de l'Alliance",
+        ["gaming", "mmo"]
+    ],
+    [
+        "Diablo Franchise: Blizzard Entertainment, Sanctuary, Deckard Cain & Lord of Terror",
+        "Franchise Diablo : Monde de Sanctuaire et Seigneur de la Terreur",
+        ["gaming", "action-rpg"]
+    ],
+    [
+        "Overwatch Franchise: Blizzard Entertainment, Tracer, Winston & Team Objective Shooters",
+        "Franchise Overwatch : Tracer, Winston et Combats d'Equipe Objectifs",
+        ["gaming", "fps"]
+    ],
+    [
+        "League of Legends & Runeterra Lore: Riot Games, Summoner's Rift & Champions",
+        "League of Legends et Runeterra : Faille de l'Invocateur et Champions",
+        ["gaming", "moba"]
+    ],
+    [
+        "Fortnite: Epic Games, Battle Royale Island, Building Mechanics, Tilted Towers & Dances",
+        "Fortnite : Ile de Battle Royale, Construction et Tilted Towers",
+        ["gaming", "battle-royale"]
+    ],
+    [
+        "Apex Legends: Respawn Entertainment, Titanfall Universe, Kings Canyon & Battle Champions",
+        "Apex Legends : Univers de Titanfall et Champions du Canyon des Rois",
+        ["gaming", "battle-royale"]
+    ],
+    [
+        "Dragon Ball Franchise: Akira Toriyama, Goku, Super Saiyan & Seven Dragon Balls",
+        "Franchise Dragon Ball : Akira Toriyama, Sangoku et les Sept Boules de Cristal",
+        ["anime", "shonen"]
+    ],
+    [
+        "Fairy Tail: Hiro Mashima, Natsu Dragneel, Lucy Heartfilia & Magic Guilds",
+        "Fairy Tail : Hiro Mashima, Natsu Dragneel et Guildes de Mages",
+        ["anime", "shonen"]
+    ],
+    [
+        "Naruto & Shippuden: Masashi Kishimoto, Hidden Leaf Village, Rasengan & Hokages",
+        "Naruto et Shippuden : Village Cache de Konoha, Rasengan et Ninjas",
+        ["anime", "shonen"]
+    ],
+    [
+        "Bleach: Tite Kubo, Ichigo Kurosaki, Soul Society, Zanpakuto & Bankai Battles",
+        "Bleach : Ichigo Kurosaki, Soul Society, Zanpakuto et Bankai",
+        ["anime", "shonen"]
+    ],
+    [
+        "Death Note: Tsugumi Ohba, Takeshi Obata, Light Yagami, L & Shinigami Notebook",
+        "Death Note : Light Yagami, L et le Cahier du Dieu de la Mort",
+        ["anime", "thriller"]
+    ],
+    [
+        "Fullmetal Alchemist: Hiromu Arakawa, Edward & Alphonse Elric, Amestris & Alchemy",
+        "Fullmetal Alchemist : Freres Elric, Pays d'Amestris et Alchimie",
+        ["anime", "shonen"]
+    ],
+    [
+        "Demon Slayer (Kimetsu no Yaiba): Koyoharu Gotouge, Tanjiro, Nezuko & Hashira Blades",
+        "Demon Slayer (Kimetsu no Yaiba) : Tanjiro, Nezuko et les Piliers Pourfendeurs",
+        ["anime", "shonen"]
+    ],
+    [
+        "Tokyo Ghoul: Sui Ishida, Ken Kaneki, Kagune & 20th Ward Ghoul Coffee",
+        "Tokyo Ghoul : Sui Ishida, Ken Kaneki et Cafe de l'Antique",
+        ["anime", "dark-fantasy"]
+    ],
+    [
+        "Jujutsu Kaisen: Gege Akutami, Yuji Itadori, Satoru Gojo & Cursed Energy Sorcerers",
+        "Jujutsu Kaisen : Yuji Itadori, Satoru Gojo et Exorcistes de l'Energie Occulte",
+        ["anime", "shonen"]
+    ],
+    [
+        "My Hero Academia: Kohei Horikoshi, Izuku Midoriya, All Might & Quirks Hero Academy",
+        "My Hero Academia : Izuku Midoriya, All Might et l'Academie des Heros",
+        ["anime", "superheroes"]
+    ],
+    [
+        "Hunter x Hunter: Yoshihiro Togashi, Gon Freecss, Killua Zoldyck & Nen Combat Systems",
+        "Hunter x Hunter : Gon Freecss, Killua Zoldik et le Systeme de Combat Nen",
+        ["anime", "shonen"]
+    ],
+    [
+        "JoJo's Bizarre Adventure: Hirohiko Araki, Joestar Bloodline, Hamon & Stand Powers",
+        "JoJo's Bizarre Adventure : Lignee Joestar, Energie Hamon et Pouvoirs Stand",
+        ["anime", "shonen"]
+    ],
+    [
+        "Cowboy Bebop: Shinichiro Watanabe, Spike Spiegel, Faye Valentine & Bebop Space Jazz",
+        "Cowboy Bebop : Spike Spiegel, Chasseurs de Primes et Jazz Spatial",
+        ["anime", "sci-fi"]
+    ],
+    [
+        "Gundam Wing: After Colony, Mobile Suits, Heero Yuy & Giant Mecha Battles",
+        "Gundam Wing : Ere After Colony, Mechas Geants et Heero Yuy",
+        ["anime", "mecha"]
+    ]
+];
+
+
+const NEW_GEOGRAPHY_TOPICS = mapTuples(NEW_GEOGRAPHY_TUPLES, 'geography');
+const NEW_SCIENCE_TOPICS = mapTuples(NEW_SCIENCE_TUPLES, 'science');
+const NEW_HISTORY_TOPICS = mapTuples(NEW_HISTORY_TUPLES, 'history');
+const NEW_MUSIC_TOPICS = mapTuples(NEW_MUSIC_TUPLES, 'music');
+const NEW_CINEMA_TOPICS = mapTuples(NEW_CINEMA_TUPLES, 'cinema');
+const NEW_LITERATURE_TOPICS = mapTuples(NEW_LITERATURE_TUPLES, 'literature');
+const NEW_POP_CULTURE_TOPICS = mapTuples(NEW_POP_CULTURE_TUPLES, 'pop-culture');
+
 module.exports = {
-    NEW_GEOGRAPHY_TOPICS: mapTuples(NEW_GEOGRAPHY_TUPLES, 'geography'),
-    NEW_SCIENCE_TOPICS: mapTuples(NEW_SCIENCE_TUPLES, 'science'),
-    NEW_HISTORY_TOPICS: mapTuples(NEW_HISTORY_TUPLES, 'history'),
-    NEW_MUSIC_TOPICS: mapTuples(NEW_MUSIC_TUPLES, 'music'),
-    NEW_CINEMA_TOPICS: mapTuples(NEW_CINEMA_TUPLES, 'cinema'),
-    NEW_LITERATURE_TOPICS: mapTuples(NEW_LITERATURE_TUPLES, 'literature'),
-    NEW_POP_CULTURE_TOPICS: mapTuples(NEW_POP_CULTURE_TUPLES, 'pop-culture')
+    NEW_GEOGRAPHY_TOPICS,
+    NEW_SCIENCE_TOPICS,
+    NEW_HISTORY_TOPICS,
+    NEW_MUSIC_TOPICS,
+    NEW_CINEMA_TOPICS,
+    NEW_LITERATURE_TOPICS,
+    NEW_POP_CULTURE_TOPICS
 };

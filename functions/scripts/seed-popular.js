@@ -236,6 +236,7 @@ async function run() {
     let createdCount = 0;
     let skippedCount = 0;
     let failedCount = 0;
+    let backfilledCount = 0;
 
     for (const topic of filteredTopics) {
         const slug = slugify(topic.name);
@@ -247,22 +248,27 @@ async function run() {
 
         if (existing && !isForce) {
             console.log(`[SKIP] "${topic.name}" (slug: ${slug}) already exists in Firestore.`);
-            // If existing document lacks category or popular flag, backfill metadata
-            if (!isDryRun) {
-                const data = existing.data();
-                if (!data.category || data.popular !== true) {
-                    console.log(`  -> Backfilling category & popular metadata on existing doc ${existing.id}...`);
+            const data = existing.data();
+            // Metadata is rewritten only when it is missing, as before; a missing or stale
+            // questionCount on its own touches nothing else (slugs are public URLs).
+            const update = {};
+            if (!data.category || data.popular !== true) {
+                Object.assign(update, { category: topic.category, category_name: cat.name, popular: true, slug: slug });
+            }
+            const questionCount = Array.isArray(data.questions) ? data.questions.length : 0;
+            if (data.questionCount !== questionCount) update.questionCount = questionCount;
+            if (Object.keys(update).length > 0) {
+                console.log(`  -> ${isDryRun ? 'Would backfill' : 'Backfilling'} ${Object.keys(update).join(', ')} on existing doc ${existing.id}...`);
+                if (!isDryRun) {
                     try {
-                        await existing.ref.update({
-                            category: topic.category,
-                            category_name: cat.name,
-                            popular: true,
-                            slug: slug
-                        });
+                        await existing.ref.update(update);
+                        backfilledCount++;
                     } catch (err) {
                         failedCount++;
                         console.error(`  [ERROR] Failed to backfill "${topic.name}":`, err.message);
                     }
+                } else {
+                    backfilledCount++;
                 }
             }
             skippedCount++;
@@ -288,6 +294,7 @@ async function run() {
                 category_name: cat.name,
                 created_at: new Date().toISOString(),
                 questions: questions,
+                questionCount: questions.length,
                 strings: strings
             };
 
@@ -316,6 +323,7 @@ async function run() {
     console.log(`Processed: ${filteredTopics.length} topics`);
     console.log(`Created/Updated: ${createdCount}`);
     console.log(`Skipped: ${skippedCount}`);
+    console.log(`Backfilled: ${backfilledCount}`);
     console.log(`Failed: ${failedCount}`);
     if (failedCount > 0) {
         process.exitCode = 1;

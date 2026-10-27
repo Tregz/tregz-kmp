@@ -12,7 +12,10 @@ data class Trivia(
     @Transient var user: () -> User = { User(null, null, null) },
     // Part of the constructor so that copy() keeps them: dropping the id loses every saved score.
     @Transient var id: String? = null, // Firebase document id
-    @Transient var indexed: List<IndexedValue<Ask>>? = null
+    @Transient var indexed: List<IndexedValue<Ask>>? = null,
+    // Stored so list pages can show the size without reading every question; set on create
+    // and kept by each append. Older documents may lack it or lag behind.
+    @SerialName(QUESTION_COUNT) var questionCount: Int = questions.size
 ) {
     constructor(name: String, questions: List<Ask>, user: () -> User) :
         this(name, questions, false, user)
@@ -30,6 +33,7 @@ data class Trivia(
         /** Firestore field names, shared with the queries and partial updates that address them. */
         const val NAME = "name"
         const val QUESTIONS = "questions"
+        const val QUESTION_COUNT = "questionCount"
     }
 
     fun first(default: Ask): IndexedValue<Ask> =

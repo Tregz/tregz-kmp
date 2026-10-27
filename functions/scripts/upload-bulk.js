@@ -13,7 +13,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { toFirestoreValue } = require('./convert-to-firestore');
+const { toQuizFields } = require('./convert-to-firestore');
 
 const CONFIG_PATH = path.join(process.env.HOME || '', '.config/configstore/firebase-tools.json');
 const PROJECT_ID = process.env.GCP_PROJECT || 'tregz-web';
@@ -126,10 +126,7 @@ async function uploadSingleQuiz(token, quiz, existingMap, manifest, dryRun, upda
             return { status: 'dry-run-update', docId: existingDocId };
         }
 
-        const fields = {};
-        for (const [k, v] of Object.entries(quiz)) {
-            fields[k] = toFirestoreValue(v);
-        }
+        const fields = toQuizFields(quiz);
 
         const patchUrl = `${FIRESTORE_BASE}/${existingDocId}`;
         const patchRes = await requestWithBackoff(patchUrl, {
@@ -164,10 +161,7 @@ async function uploadSingleQuiz(token, quiz, existingMap, manifest, dryRun, upda
     }
 
     // Convert to Firestore Fields
-    const fields = {};
-    for (const [k, v] of Object.entries(quiz)) {
-        fields[k] = toFirestoreValue(v);
-    }
+    const fields = toQuizFields(quiz);
 
     const postRes = await requestWithBackoff(FIRESTORE_BASE, {
         method: 'POST',

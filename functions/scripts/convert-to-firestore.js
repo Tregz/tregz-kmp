@@ -21,13 +21,21 @@ function toFirestoreValue(val) {
     return { stringValue: String(val) };
 }
 
-function convertFile(filePath) {
-    const data = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+/**
+ * Firestore fields for a quiz document, with the questionCount the list pages and sitemap
+ * read instead of the questions (functions/index.js loadCatalog).
+ */
+function toQuizFields(quiz) {
+    const data = Array.isArray(quiz.questions) ? { ...quiz, questionCount: quiz.questions.length } : quiz;
     const fields = {};
     for (const [k, v] of Object.entries(data)) {
         fields[k] = toFirestoreValue(v);
     }
-    return { fields };
+    return fields;
+}
+
+function convertFile(filePath) {
+    return { fields: toQuizFields(JSON.parse(fs.readFileSync(filePath, 'utf8'))) };
 }
 
 if (require.main === module && process.argv[2]) {
@@ -35,4 +43,4 @@ if (require.main === module && process.argv[2]) {
     console.log(JSON.stringify(converted));
 }
 
-module.exports = { toFirestoreValue, convertFile };
+module.exports = { toFirestoreValue, toQuizFields, convertFile };

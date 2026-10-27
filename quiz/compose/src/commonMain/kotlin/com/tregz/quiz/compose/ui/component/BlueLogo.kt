@@ -50,7 +50,7 @@ fun BlueLogo(
             while (isActive) {
                 rotation.animateTo(
                     targetValue = rotation.value + 360f,
-                    animationSpec = tween(durationMillis = 2400, easing = LinearEasing)
+                    animationSpec = tween(durationMillis = 4800, easing = LinearEasing)
                 )
             }
         }

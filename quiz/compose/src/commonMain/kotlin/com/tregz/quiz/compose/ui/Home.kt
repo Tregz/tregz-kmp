@@ -1,5 +1,13 @@
 package com.tregz.quiz.compose.ui
 
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -65,6 +73,8 @@ fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intellig
     val selected by presenter.selected.collectAsState()
     val revealed by presenter.revealed.collectAsState()
     val status by presenter.status.collectAsState()
+    val catalog by presenter.catalog.collectAsState()
+    val groupCode by presenter.groupCode.collectAsState()
     val context = runtime.getContext()
     // Out of the composition body: observed once per Activity, and cancelled with it.
     LaunchedEffect(context) { presenter.member(context) }
@@ -74,15 +84,13 @@ fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intellig
 
     Theme {
         val scope = rememberCoroutineScope()
-        var toSubjectAction: () -> Unit = {}
-        var toSettingsAction: () -> Unit = {}
+        var isScoreboardVisible by remember { mutableStateOf(false) }
         var toQuizAction: () -> Unit = {}
 
         val subjectPane: @Composable () -> Unit = {
             Subject(
                 { subject },
-                { presenter.all() },
-                catalog = { presenter.catalog() },
+                catalog = { catalog },
                 strings = { strings },
                 onSelect = { selection ->
                     scope.launch {
@@ -90,21 +98,21 @@ fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intellig
                         presenter.submit(selection, true)
                     }
                 },
-                onCancel = {
-                    toSettingsAction()
+                onEvaluate = { candidate ->
+                    presenter.evaluate(candidate)
                 }
             )
         }
-        val settingsPane: @Composable () -> Unit = {
-            Settings(
-                { subject },
-                onOpenSubject = { toSubjectAction() },
+        val scoreboardPane: @Composable () -> Unit = {
+            Scoreboard(
+                { groupCode },
                 { players },
                 { strings },
                 { trivia },
-                { subject, isValid ->
-                    presenter.submit(subject, isValid)
-                }, {
+                onBack = { isScoreboardVisible = false },
+                onSuggest = { presenter.suggest() },
+                onGroupChanged = { code -> presenter.join(code) },
+                onReloadTranslations = {
                     presenter.translate(trivia)
                 }
             )
@@ -123,7 +131,42 @@ fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intellig
                 {
                     resources.retry()
                     presenter.retry()
+                },
+                onScoreClick = {
+                    isScoreboardVisible = true
+                    presenter.update()
                 })
+        }
+        val quizContent: @Composable () -> Unit = {
+            AnimatedContent(
+                targetState = isScoreboardVisible,
+                transitionSpec = {
+                    if (targetState) {
+                        (slideInVertically(
+                            animationSpec = tween(durationMillis = 350, easing = FastOutSlowInEasing),
+                            initialOffsetY = { fullHeight -> fullHeight }
+                        ) + fadeIn(
+                            animationSpec = tween(durationMillis = 350)
+                        )).togetherWith(
+                            fadeOut(animationSpec = tween(durationMillis = 300))
+                        )
+                    } else {
+                        fadeIn(animationSpec = tween(durationMillis = 300)).togetherWith(
+                            slideOutVertically(
+                                animationSpec = tween(durationMillis = 350, easing = FastOutSlowInEasing),
+                                targetOffsetY = { fullHeight -> fullHeight }
+                            ) + fadeOut(animationSpec = tween(durationMillis = 350))
+                        )
+                    }
+                },
+                label = "QuizToScoreboard"
+            ) { showScoreboard ->
+                if (showScoreboard) {
+                    scoreboardPane()
+                } else {
+                    quizPane()
+                }
+            }
         }
         val profilePane: @Composable () -> Unit = {
             Profile(
@@ -157,8 +200,12 @@ fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intellig
             Spacer(modifier = Modifier.height(24.dp))
 
             val state = rememberPagerState(pageCount = { Route.entries.size }, initialPage = Route.Quiz.page)
+            LaunchedEffect(state.currentPage) {
+                if (state.currentPage != Route.Quiz.page) isScoreboardVisible = false
+            }
             // targetPage, not currentPage: a tap mid-animation must not flip the direction.
             val toLogin = suspend {
+                isScoreboardVisible = false
                 if (state.targetPage != Route.Profile.page) {
                     state.animateScrollToPage(Route.Profile.page)
                 } else {
@@ -166,28 +213,21 @@ fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intellig
                 }
             }
             val toQuiz = suspend {
+                isScoreboardVisible = false
                 if (state.targetPage != Route.Quiz.page) {
                     state.animateScrollToPage(Route.Quiz.page)
                 }
             }
-            val toSettings = suspend {
-                if (state.targetPage != Route.Settings.page) {
-                    state.animateScrollToPage(Route.Settings.page)
-                    presenter.update()
+            // The subject picker replaces the former settings page as the subject configuration.
+            val toSubject = suspend {
+                isScoreboardVisible = false
+                if (state.targetPage != Route.Subject.page) {
+                    state.animateScrollToPage(Route.Subject.page)
                 } else {
                     state.animateScrollToPage(Route.Quiz.page)
                 }
             }
-            val toSubject = suspend {
-                if (state.targetPage != Route.Subject.page) {
-                    state.animateScrollToPage(Route.Subject.page)
-                } else {
-                    state.animateScrollToPage(Route.Settings.page)
-                }
-            }
 
-            toSubjectAction = { scope.launch { toSubject() } }
-            toSettingsAction = { scope.launch { toSettings() } }
             toQuizAction = { scope.launch { toQuiz() } }
 
             Toolbar(
@@ -196,7 +236,6 @@ fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intellig
                 { strings },
                 toLogin,
                 toQuiz,
-                toSettings,
                 toSubject,
                 isLoading = { status == Status.Loading }
             )
@@ -209,8 +248,7 @@ fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intellig
                 Box(contentAlignment = Alignment.TopCenter, modifier = Modifier.fillMaxWidth()) {
                     when (page) {
                         Route.Subject.page -> subjectPane()
-                        Route.Settings.page -> settingsPane()
-                        Route.Quiz.page -> quizPane()
+                        Route.Quiz.page -> quizContent()
                         Route.Profile.page -> profilePane()
                     }
                 }
