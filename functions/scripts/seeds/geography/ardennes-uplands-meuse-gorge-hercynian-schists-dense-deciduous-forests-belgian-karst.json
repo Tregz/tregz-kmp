@@ -1,1106 +1,1111 @@
 {
   "name": "Ardennes Uplands & Meuse Gorge: Hercynian Schists, Dense Deciduous Forests & Belgian Karst",
+  "nameFr": "Hauts Plateaux Ardennais et Gorge de la Meuse : Schistes Hercyniens",
   "slug": "ardennes-uplands-meuse-gorge-hercynian-schists-dense-deciduous-forests-belgian-karst",
   "category": "geography",
+  "tags": [
+    "forests",
+    "belgium"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T23:29:11.475Z",
+  "created_at": "2026-10-29T21:51:41.641Z",
   "questions": [
     {
-      "inquiry": "Which country is home to the capital city of Canberra?",
+      "inquiry": "Which summit, at 694 meters, is the highest point of Belgium?",
       "options": [
-        "Australia",
-        "Canada",
+        "The Signal de Botrange",
+        "The Baraque Michel",
+        "The Baraque de Fraiture",
+        "The Croix Scaille"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which upland hamlet, at 652 meters, is the highest point of the Belgian province of Luxembourg?",
+      "options": [
+        "The Baraque de Fraiture",
+        "The Signal de Botrange",
+        "The Kneiff",
+        "The Mont Rigi"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which wooded summit on the Franco-Belgian border is the highest point of the French Ardennes department?",
+      "options": [
+        "The Croix Scaille",
+        "The Mont Malgré Tout",
+        "The Baraque de Fraiture",
+        "The Signal de Botrange"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the name of the Ardennes region of northern Luxembourg?",
+      "options": [
+        "The Oesling",
+        "The Gutland",
+        "The Minett",
+        "The Mullerthal"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The Ardennes form the western part of which larger Variscan upland?",
+      "options": [
+        "The Rhenish Massif",
+        "The Bohemian Massif",
+        "The Armorican Massif",
+        "The Massif Central"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which German upland is the direct eastern continuation of the Ardennes?",
+      "options": [
+        "The Eifel",
+        "The Hunsrück",
+        "The Taunus",
+        "The Westerwald"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which mountain-building event, culminating in the Carboniferous, folded the Devonian rocks of the Ardennes?",
+      "options": [
+        "The Variscan orogeny",
+        "The Alpine orogeny",
+        "The Laramide orogeny",
+        "The Pan-African orogeny"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which geological period were most of the slates and quartzites of the central Ardennes deposited?",
+      "options": [
+        "The Devonian",
+        "The Jurassic",
+        "The Cretaceous",
+        "The Permian"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Cambrian-Ordovician inlier, older than the Variscan folds, underlies the Hautes Fagnes?",
+      "options": [
+        "The Stavelot-Venn Massif",
+        "The Rocroi Massif",
+        "The London-Brabant Massif",
+        "The Givonne Massif"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Caledonian inlier is crossed by the Meuse between Revin and Fumay?",
+      "options": [
+        "The Rocroi Massif",
+        "The Stavelot Massif",
+        "The Brabant Massif",
+        "The Givonne Massif"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Herbeumont, Martelange and Fumay were historically famous for quarrying which rock?",
+      "options": [
+        "Slate",
+        "Marble",
+        "Granite",
+        "Chalk"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which major Variscan thrust marks the northern edge of the Ardennes allochthon?",
+      "options": [
+        "The Midi Fault",
+        "The Bray Fault",
+        "The Hunsrück Boundary Fault",
+        "The North Anatolian Fault"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Late Devonian stage takes its name from a Belgian depression of soft shales?",
+      "options": [
+        "The Famennian",
+        "The Frasnian",
+        "The Givetian",
+        "The Tournaisian"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Middle Devonian stage is named after a French town on the Meuse?",
+      "options": [
+        "The Givetian",
+        "The Eifelian",
+        "The Frasnian",
+        "The Famennian"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What kind of ecosystem dominates the Hautes Fagnes plateau?",
+      "options": [
+        "A raised peat bog",
+        "A coastal salt marsh",
+        "A limestone pavement",
+        "A sandy heath dune"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which Belgian province do the Hautes Fagnes lie?",
+      "options": [
+        "Liège",
+        "Luxembourg",
+        "Namur",
+        "Hainaut"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which moss builds up the peat of the Hautes Fagnes bogs?",
+      "options": [
+        "Sphagnum",
+        "Spanish moss",
+        "Irish moss",
+        "Club moss"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which endangered grouse survives in Belgium only on the Hautes Fagnes?",
+      "options": [
+        "The black grouse",
+        "The capercaillie",
+        "The rock ptarmigan",
+        "The hazel grouse"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which French department does the Meuse rise?",
+      "options": [
+        "Haute-Marne",
+        "Vosges",
+        "Meuse",
+        "Ardennes"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which country does the Meuse reach the North Sea through a delta shared with the Rhine?",
+      "options": [
+        "The Netherlands",
+        "Belgium",
         "Germany",
-        "India"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Australia?",
-      "options": [
-        "Murray",
-        "Saint Lawrence",
-        "Rhine",
-        "Ganges"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Italy?",
-      "options": [
-        "Gran Paradiso",
-        "Mafadi",
-        "Aconcagua",
-        "Mount Everest"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "China Basin",
-        "Norway Coast",
-        "Spain Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Kenya?",
-      "options": [
-        "Indian Ocean",
-        "Lake Geneva",
-        "Pacific Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Santiago?",
-      "options": [
-        "Chile",
-        "Kenya",
-        "Switzerland",
-        "New Zealand"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Mexico?",
-      "options": [
-        "Rio Grande",
-        "Mekong",
-        "Draa",
-        "Kizilirmak"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in France?",
-      "options": [
-        "Mont Blanc",
-        "Mount Fuji",
-        "Mount Catherine",
-        "Pico da Neblina"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Brazil Basin",
-        "Australia Coast",
-        "Canada Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Canada?",
-      "options": [
-        "Arctic Ocean",
-        "North Sea",
-        "Indian Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Rome?",
-      "options": [
-        "Italy",
-        "South Africa",
-        "Argentina",
-        "China"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Norway?",
-      "options": [
-        "Glomma",
-        "Tagus",
-        "Aliakmon",
-        "Loa"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Chile?",
-      "options": [
-        "Ojos del Salado",
-        "Mount Kenya",
-        "Dufourspitze",
-        "Aoraki Mount Cook"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Switzerland Basin",
-        "New Zealand Coast",
-        "Iceland Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Switzerland?",
-      "options": [
-        "Lake Geneva",
-        "Pacific Ocean",
-        "Atlantic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Mexico City?",
-      "options": [
-        "Mexico",
-        "Vietnam",
-        "Morocco",
-        "Turkey"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Morocco?",
-      "options": [
-        "Draa",
-        "Kizilirmak",
-        "Seine",
-        "Shinano"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Japan?",
-      "options": [
-        "Mount Fuji",
-        "Mount Catherine",
-        "Pico da Neblina",
-        "Mount Kosciuszko"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Canada Basin",
-        "Germany Coast",
-        "India Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of India?",
-      "options": [
-        "Indian Ocean",
-        "Mediterranean Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Buenos Aires?",
-      "options": [
-        "Argentina",
-        "China",
-        "Norway",
-        "Spain"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Greece?",
-      "options": [
-        "Aliakmon",
-        "Loa",
-        "Tana",
-        "Aare"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Iceland?",
-      "options": [
-        "Hvannadalshnukur",
-        "Huascaran",
-        "Pico de Orizaba",
-        "Fansipan"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Mexico Basin",
-        "Vietnam Coast",
-        "Morocco Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of France?",
-      "options": [
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Mediterranean Sea",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Canberra?",
-      "options": [
-        "Australia",
-        "Canada",
-        "Germany",
-        "India"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering India?",
-      "options": [
-        "Ganges",
-        "Po",
-        "Orange",
-        "Paraná"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in South Africa?",
-      "options": [
-        "Mafadi",
-        "Aconcagua",
-        "Mount Everest",
-        "Galdhøpiggen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "China Basin",
-        "Norway Coast",
-        "Spain Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Spain?",
-      "options": [
-        "Atlantic Ocean",
-        "Aegean Sea",
-        "Pacific Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Reykjavik?",
-      "options": [
-        "Iceland",
-        "Peru",
-        "Mexico",
-        "Vietnam"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Iceland?",
-      "options": [
-        "Thjorsa",
-        "Ucayali",
-        "Rio Grande",
-        "Mekong"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Mexico?",
-      "options": [
-        "Pico de Orizaba",
-        "Fansipan",
-        "Toubkal",
-        "Mount Ararat"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Brazil Basin",
-        "Australia Coast",
-        "Canada Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Brazil?",
-      "options": [
-        "Atlantic Ocean",
-        "Indian Ocean",
-        "Arctic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Rome?",
-      "options": [
-        "Italy",
-        "South Africa",
-        "Argentina",
-        "China"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering South Africa?",
-      "options": [
-        "Orange",
-        "Paraná",
-        "Yangtze",
-        "Glomma"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Norway?",
-      "options": [
-        "Galdhøpiggen",
-        "Teide",
-        "Mount Olympus",
-        "Ojos del Salado"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Switzerland Basin",
-        "New Zealand Coast",
-        "Iceland Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Mexico?",
-      "options": [
-        "Gulf of Mexico",
-        "South China Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Hanoi?",
-      "options": [
-        "Vietnam",
-        "Morocco",
-        "Turkey",
         "France"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Egypt?",
+      "inquiry": "What is the Dutch name of the Meuse?",
       "options": [
-        "Nile",
-        "Amazon",
-        "Murray",
-        "Saint Lawrence"
+        "Maas",
+        "Waal",
+        "Schelde",
+        "Rijn"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Japan?",
+      "inquiry": "Roughly how long is the Meuse from source to sea?",
       "options": [
-        "Mount Fuji",
-        "Mount Catherine",
-        "Pico da Neblina",
-        "Mount Kosciuszko"
+        "About 925 kilometers",
+        "About 525 kilometers",
+        "About 1,325 kilometers",
+        "About 1,725 kilometers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "How did the Meuse carve deep meanders through the hard Ardennes rocks?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Germany Basin",
-        "India Coast",
-        "Italy Highlands"
+        "It kept incising while the massif slowly rose",
+        "Glaciers gouged the valley during the Ice Age",
+        "A volcanic rift opened along its course",
+        "The sea eroded the valley before retreating"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Italy?",
+      "inquiry": "Between which two French towns does the Meuse cut its gorge across the Ardennes?",
       "options": [
-        "Mediterranean Sea",
-        "Atlantic Ocean",
-        "Atlantic Ocean (2)",
-        "Southern Ocean"
+        "Charleville-Mézières and Givet",
+        "Neufchâteau and Saint-Mihiel",
+        "Commercy and Verdun",
+        "Stenay and Charleville-Mézières"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Beijing?",
+      "inquiry": "At which French town does the Semois join the Meuse?",
       "options": [
-        "China",
-        "Norway",
-        "Spain",
-        "Greece"
+        "Monthermé",
+        "Charleville-Mézières",
+        "Nouzonville",
+        "Haybes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Kenya?",
+      "inquiry": "Which crags overlooking Monthermé take their name from an hour of the day?",
       "options": [
-        "Tana",
-        "Aare",
-        "Waikato",
-        "Thjorsa"
+        "The Roches de Sept Heures",
+        "The Dames de Meuse",
+        "The Rocher Bayard",
+        "The Roche aux Sept Villages"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Switzerland?",
+      "inquiry": "Which ridge near Laifour is linked to the legend of three unfaithful wives turned to stone?",
       "options": [
-        "Dufourspitze",
-        "Aoraki Mount Cook",
-        "Hvannadalshnukur",
-        "Huascaran"
+        "The Dames de Meuse",
+        "The Roches de Sept Heures",
+        "The Rocher Bayard",
+        "The Pierre Brunehaut"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "A monumental statue of the Four Sons of Aymon on their horse overlooks the Meuse at which town?",
       "options": [
-        "Jordan Rift Valley",
-        "Mexico Basin",
-        "Vietnam Coast",
-        "Morocco Highlands"
+        "Bogny-sur-Meuse",
+        "Joigny-sur-Meuse",
+        "Nouzonville",
+        "Haybes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Morocco?",
+      "inquiry": "Which legendary horse, carrying the four Aymon brothers, supposedly split a rock beside the Meuse with its hoof?",
       "options": [
-        "Atlantic Ocean",
-        "Black Sea",
-        "Arctic Ocean",
-        "Southern Ocean"
+        "Bayard",
+        "Bucephalus",
+        "Veillantif",
+        "Babieca"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Canberra?",
+      "inquiry": "The Rocher Bayard rock needle stands beside the Meuse in which Belgian town?",
       "options": [
-        "Australia",
-        "Canada",
-        "Germany",
-        "India"
+        "Dinant",
+        "Namur",
+        "Huy",
+        "Andenne"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Brazil?",
+      "inquiry": "Which instrument maker, inventor of the saxophone, was born in Dinant in 1814?",
       "options": [
-        "Amazon",
-        "Murray",
-        "Saint Lawrence",
-        "Rhine"
+        "Adolphe Sax",
+        "César Franck",
+        "Eugène Ysaÿe",
+        "Henri Vieuxtemps"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Germany?",
+      "inquiry": "Which river joins the Meuse at Namur?",
       "options": [
-        "Zugspitze",
-        "Kangchenjunga",
-        "Gran Paradiso",
-        "Mafadi"
+        "The Sambre",
+        "The Lesse",
+        "The Ourthe",
+        "The Semois"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "Which Meuse city is the capital of Wallonia?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Norway Basin",
-        "Spain Coast",
-        "Greece Highlands"
+        "Namur",
+        "Liège",
+        "Huy",
+        "Dinant"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Greece?",
+      "inquiry": "At which city does the Ourthe flow into the Meuse?",
       "options": [
-        "Aegean Sea",
-        "Pacific Ocean",
-        "Indian Ocean",
-        "Southern Ocean"
+        "Liège",
+        "Namur",
+        "Huy",
+        "Visé"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Reykjavik?",
+      "inquiry": "The Lesse flows into the Meuse at which village just upstream of Dinant?",
       "options": [
-        "Iceland",
-        "Peru",
-        "Mexico",
-        "Vietnam"
+        "Anseremme",
+        "Waulsort",
+        "Hastière",
+        "Heer-Agimont"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Peru?",
+      "inquiry": "Which French town, in a narrow salient jutting into Belgium, is guarded by the Charlemont fortress?",
       "options": [
-        "Ucayali",
-        "Rio Grande",
-        "Mekong",
-        "Draa"
+        "Givet",
+        "Rocroi",
+        "Sedan",
+        "Fumay"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Turkey?",
+      "inquiry": "Which poet was born in Charleville in 1854?",
       "options": [
-        "Mount Ararat",
-        "Mont Blanc",
-        "Mount Fuji",
-        "Mount Catherine"
+        "Arthur Rimbaud",
+        "Paul Verlaine",
+        "Stéphane Mallarmé",
+        "Charles Baudelaire"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "Charleville's museum dedicated to Rimbaud occupies which riverside building?",
       "options": [
-        "Jordan Rift Valley",
-        "Australia Basin",
-        "Canada Coast",
-        "Germany Highlands"
+        "The Old Mill",
+        "The Ducal Palace",
+        "The Town Hall",
+        "The Saint-Remi Church"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Brazil?",
+      "inquiry": "Charleville-Mézières hosts a renowned world festival of which art?",
       "options": [
-        "Atlantic Ocean",
-        "Indian Ocean",
-        "Arctic Ocean",
-        "Southern Ocean"
+        "Puppetry",
+        "Comics",
+        "Short film",
+        "Jazz"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Ottawa?",
+      "inquiry": "What is the prefecture of the French Ardennes department?",
       "options": [
-        "Canada",
-        "Germany",
-        "India",
-        "Italy"
+        "Charleville-Mézières",
+        "Sedan",
+        "Rethel",
+        "Vouziers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Italy?",
+      "inquiry": "In which star-shaped fortress town did the Duke of Enghien defeat the Spanish tercios in 1643?",
       "options": [
-        "Po",
-        "Orange",
-        "Paraná",
-        "Yangtze"
+        "Rocroi",
+        "Sedan",
+        "Givet",
+        "Mézières"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Chile?",
+      "inquiry": "Which emperor was captured after the Battle of Sedan in 1870?",
       "options": [
-        "Ojos del Salado",
-        "Mount Kenya",
-        "Dufourspitze",
-        "Aoraki Mount Cook"
+        "Napoleon III",
+        "Napoleon I",
+        "Wilhelm I",
+        "Franz Joseph I"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "Which German general's panzer corps forced the Meuse crossing at Sedan in May 1940?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "New Zealand Basin",
-        "Iceland Coast",
-        "Peru Highlands"
+        "Heinz Guderian",
+        "Erwin Rommel",
+        "Walter Model",
+        "Friedrich Paulus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Mexico?",
+      "inquiry": "By what nickname is the 1940 German plan to strike through the Ardennes known?",
       "options": [
-        "Gulf of Mexico",
-        "South China Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
+        "The Sickle Cut",
+        "Operation Sea Lion",
+        "Operation Barbarossa",
+        "Operation Market Garden"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Hanoi?",
+      "inquiry": "On what date did the German offensive known as the Battle of the Bulge begin?",
       "options": [
-        "Vietnam",
-        "Morocco",
-        "Turkey",
-        "France"
+        "December 16, 1944",
+        "December 16, 1943",
+        "June 6, 1944",
+        "August 25, 1944"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Turkey?",
+      "inquiry": "Which American general replied \"Nuts!\" to the German demand to surrender Bastogne?",
       "options": [
-        "Kizilirmak",
-        "Seine",
-        "Shinano",
-        "Nile"
+        "Anthony McAuliffe",
+        "George S. Patton",
+        "Troy H. Middleton",
+        "Matthew Ridgway"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Canada?",
+      "inquiry": "Which American airborne division was encircled at Bastogne in December 1944?",
       "options": [
-        "Mount Logan",
-        "Zugspitze",
-        "Kangchenjunga",
-        "Gran Paradiso"
+        "The 101st Airborne",
+        "The 82nd Airborne",
+        "The 17th Airborne",
+        "The 11th Airborne"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "Which star-shaped monument near Bastogne honors American soldiers of the Battle of the Bulge?",
       "options": [
-        "Jordan Rift Valley",
-        "South Africa Basin",
-        "Argentina Coast",
-        "China Highlands"
+        "The Mardasson Memorial",
+        "The Menin Gate",
+        "The Lion's Mound",
+        "The Yser Tower"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of India?",
+      "inquiry": "Which Russian tsar gave his name to a Spa mineral spring pavilion after taking the waters in 1717?",
       "options": [
-        "Indian Ocean",
-        "Mediterranean Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
+        "Peter the Great",
+        "Catherine the Great",
+        "Alexander I",
+        "Nicholas II"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Beijing?",
+      "inquiry": "In the Spa area, what does the local word \"pouhon\" designate?",
       "options": [
-        "China",
-        "Norway",
-        "Spain",
-        "Greece"
+        "An iron-rich spring",
+        "A hot sulfur spring",
+        "A salt-water well",
+        "A peat-cutting site"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Spain?",
+      "inquiry": "Which famous corner of the Spa-Francorchamps circuit climbs steeply after the start?",
       "options": [
-        "Tagus",
-        "Aliakmon",
-        "Loa",
-        "Tana"
+        "Eau Rouge",
+        "Parabolica",
+        "Tamburello",
+        "Maggotts"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in New Zealand?",
+      "inquiry": "Which white-clad, long-nosed figures parade during the Laetare carnival in Stavelot?",
       "options": [
-        "Aoraki Mount Cook",
-        "Hvannadalshnukur",
-        "Huascaran",
-        "Pico de Orizaba"
+        "The Blancs Moussis",
+        "The Gilles",
+        "The Chinels",
+        "The Haguètes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "Which saint founded the twin abbeys of Stavelot and Malmedy around 650?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Morocco Basin",
-        "Turkey Coast",
-        "France Highlands"
+        "Saint Remaclus",
+        "Saint Hubert",
+        "Saint Lambert",
+        "Saint Servatius"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Morocco?",
+      "inquiry": "Under which treaty were Eupen and Malmedy transferred from Germany to Belgium?",
       "options": [
-        "Atlantic Ocean",
-        "Black Sea",
-        "Arctic Ocean",
-        "Southern Ocean"
+        "The Treaty of Versailles",
+        "The Treaty of Frankfurt",
+        "The Treaty of Locarno",
+        "The Treaty of London"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Cairo?",
+      "inquiry": "Which town is the seat of the German-speaking Community of Belgium?",
       "options": [
-        "Egypt",
-        "Brazil",
-        "Australia",
-        "Canada"
+        "Eupen",
+        "Malmedy",
+        "Sankt Vith",
+        "Arlon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Australia?",
+      "inquiry": "Which river does the Eupen dam impound?",
       "options": [
-        "Murray",
-        "Saint Lawrence",
-        "Rhine",
-        "Ganges"
+        "The Vesdre",
+        "The Warche",
+        "The Amblève",
+        "The Ourthe"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Germany?",
+      "inquiry": "Lakes Robertville and Bütgenbach are reservoirs on which river?",
       "options": [
-        "Zugspitze",
-        "Kangchenjunga",
-        "Gran Paradiso",
-        "Mafadi"
+        "The Warche",
+        "The Vesdre",
+        "The Salm",
+        "The Sûre"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "Which dam near Jalhay is crowned by a giant stone lion?",
       "options": [
-        "Jordan Rift Valley",
-        "Norway Basin",
-        "Spain Coast",
-        "Greece Highlands"
+        "The Gileppe dam",
+        "The Eupen dam",
+        "The Nisramont dam",
+        "The Robertville dam"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Norway?",
+      "inquiry": "The Coo waterfall lies on which river?",
       "options": [
-        "Norwegian Sea",
-        "Atlantic Ocean",
-        "Aegean Sea",
-        "Southern Ocean"
+        "The Amblève",
+        "The Ourthe",
+        "The Lesse",
+        "The Semois"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Santiago?",
+      "inquiry": "What type of power station occupies the hills above Coo?",
       "options": [
-        "Chile",
-        "Kenya",
-        "Switzerland",
-        "New Zealand"
+        "A pumped-storage plant",
+        "A nuclear power plant",
+        "A coal-fired power plant",
+        "A biomass power plant"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Peru?",
+      "inquiry": "What does the lower reservoir of the Coo plant occupy?",
       "options": [
-        "Ucayali",
-        "Rio Grande",
-        "Mekong",
-        "Draa"
+        "An abandoned meander of the Amblève",
+        "A flooded former slate quarry of the Fagnes",
+        "A natural lake left by glaciers",
+        "A collapsed underground coal mine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Turkey?",
+      "inquiry": "In the Remouchamps caves, visitors end with a boat ride on which underground stream?",
       "options": [
-        "Mount Ararat",
-        "Mont Blanc",
-        "Mount Fuji",
-        "Mount Catherine"
+        "The Rubicon",
+        "The Styx",
+        "The Lethe",
+        "The Acheron"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "Which river flows underground through the caves of Han?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "France Basin",
-        "Japan Coast",
-        "Egypt Highlands"
+        "The Lesse",
+        "The Lomme",
+        "The Ourthe",
+        "The Meuse"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Canada?",
+      "inquiry": "At which chasm does the Lesse disappear underground upstream of the Han caves?",
       "options": [
-        "Arctic Ocean",
-        "North Sea",
-        "Indian Ocean",
-        "Southern Ocean"
+        "The Gouffre de Belvaux",
+        "The Gouffre de Padirac",
+        "The Gouffre de Proumeyssac",
+        "The Gouffre de Poudrey"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Rome?",
+      "inquiry": "What is the Walloon term for a swallow hole where a stream vanishes into limestone?",
       "options": [
-        "Italy",
-        "South Africa",
-        "Argentina",
-        "China"
+        "Chantoir",
+        "Emposieu",
+        "Igue",
+        "Bétoire"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering China?",
+      "inquiry": "Which narrow limestone strip between Famenne and Ardenne hosts the caves of Han, Rochefort and Hotton?",
       "options": [
-        "Yangtze",
-        "Glomma",
-        "Tagus",
-        "Aliakmon"
+        "The Calestienne",
+        "The Condroz",
+        "The Gaume",
+        "The Fagne"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Norway?",
+      "inquiry": "In the Condroz, what are the limestone hollows between sandstone ridges called?",
       "options": [
-        "Galdhøpiggen",
-        "Teide",
-        "Mount Olympus",
-        "Ojos del Salado"
+        "Chavées",
+        "Tiges",
+        "Dolines",
+        "Fagnes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "Which Ardennes town's cave is nicknamed the \"Cave of the Thousand and One Nights\"?",
       "options": [
-        "Jordan Rift Valley",
-        "New Zealand Basin",
-        "Iceland Coast",
-        "Peru Highlands"
+        "Hotton",
+        "Rochefort",
+        "Remouchamps",
+        "Han-sur-Lesse"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of New Zealand?",
+      "inquiry": "Which tributary flowing past Rochefort joins the Lesse?",
       "options": [
-        "Pacific Ocean",
-        "Atlantic Ocean",
-        "Arctic Ocean",
-        "Southern Ocean"
+        "The Lomme",
+        "The Hoyoux",
+        "The Vesdre",
+        "The Sûre"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Hanoi?",
+      "inquiry": "The soft water of the Vesdre made Verviers a world center for processing which material?",
       "options": [
-        "Vietnam",
-        "Morocco",
-        "Turkey",
-        "France"
+        "Wool",
+        "Glass",
+        "Steel",
+        "Paper"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering France?",
+      "inquiry": "Which valley around Pepinster and Chaudfontaine was devastated by floods in July 2021?",
       "options": [
-        "Seine",
-        "Shinano",
-        "Nile",
-        "Amazon"
+        "The Vesdre valley",
+        "The Semois valley",
+        "The Lesse valley",
+        "The Sûre valley"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Egypt?",
+      "inquiry": "Near which Famenne town does the Trappist abbey of Notre-Dame de Saint-Rémy brew its beer?",
       "options": [
-        "Mount Catherine",
-        "Pico da Neblina",
-        "Mount Kosciuszko",
-        "Mount Logan"
+        "Rochefort",
+        "Chimay",
+        "Westmalle",
+        "Marche-en-Famenne"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "According to legend, what does the trout on Orval's emblem hold in its mouth?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Canada Basin",
-        "Germany Coast",
-        "India Highlands"
+        "A golden ring",
+        "A silver key",
+        "A small cross",
+        "A royal crown"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Argentina?",
+      "inquiry": "Orval Abbey lies in which southern Belgian region?",
       "options": [
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Norwegian Sea",
-        "Southern Ocean"
+        "Gaume",
+        "Famenne",
+        "Condroz",
+        "Hesbaye"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Buenos Aires?",
+      "inquiry": "From which abbey do the Chimay Trappist beers come?",
       "options": [
-        "Argentina",
-        "China",
-        "Norway",
-        "Spain"
+        "Notre-Dame de Scourmont",
+        "Notre-Dame de Saint-Rémy",
+        "Saint-Sixtus of Westvleteren",
+        "Notre-Dame d'Orval"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Switzerland?",
+      "inquiry": "The Ardennes town of Saint-Hubert honors the patron saint of whom?",
       "options": [
-        "Aare",
-        "Waikato",
-        "Thjorsa",
-        "Ucayali"
+        "Hunters",
+        "Fishermen",
+        "Miners",
+        "Brewers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Peru?",
+      "inquiry": "In the conversion legend of Saint Hubert, what appeared between the antlers of a stag?",
       "options": [
-        "Huascaran",
-        "Pico de Orizaba",
-        "Fansipan",
-        "Toubkal"
+        "A crucifix",
+        "A crown",
+        "A dove",
+        "A star"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "Which open-air museum near Saint-Hubert presents traditional Walloon rural life?",
       "options": [
-        "Jordan Rift Valley",
-        "Mexico Basin",
-        "Vietnam Coast",
-        "Morocco Highlands"
+        "Fourneau Saint-Michel",
+        "Bokrijk",
+        "Blegny-Mine",
+        "Bois-du-Luc"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Turkey?",
+      "inquiry": "Which large beech forest of the southern Belgian Ardennes lies between Habay and Martelange?",
       "options": [
-        "Black Sea",
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Southern Ocean"
+        "The Anlier Forest",
+        "The Sonian Forest",
+        "The Hertogenwald",
+        "The Grünewald"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which tree is the main native broadleaf of the Ardennes upland forests?",
+      "options": [
+        "European beech",
+        "Holm oak",
+        "Sweet chestnut",
+        "Black poplar"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Woinic, a giant metal sculpture beside the A34 motorway in the French Ardennes, depicts which animal?",
+      "options": [
+        "A wild boar",
+        "A red deer",
+        "A grey wolf",
+        "A brown bear"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "When can visitors hear the bellowing rut of red deer in Ardennes forests?",
+      "options": [
+        "Late September to mid-October",
+        "Late March to mid-April",
+        "Late June to mid-July",
+        "Late December to mid-January"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Godfrey of Bouillon pledged his castle to which prelate to fund the First Crusade?",
+      "options": [
+        "The Prince-Bishop of Liège",
+        "The Archbishop of Trier",
+        "The Bishop of Metz",
+        "The Archbishop of Cologne"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Bouillon Castle overlooks which river?",
+      "options": [
+        "The Semois",
+        "The Ourthe",
+        "The Lesse",
+        "The Amblève"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The \"Giant's Tomb\" meander of the Semois is viewed from which village?",
+      "options": [
+        "Botassart",
+        "Frahan",
+        "Rochehaut",
+        "Corbion"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Under what name does the Semois continue after crossing into France?",
+      "options": [
+        "Semoy",
+        "Semouse",
+        "Sormonne",
+        "Sambre"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which crop, dried in wooden sheds, made the Semois valley around Vresse famous?",
+      "options": [
+        "Tobacco",
+        "Chicory",
+        "Flax",
+        "Hops"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Ourthe town promotes itself as the \"smallest city in the world\"?",
+      "options": [
+        "Durbuy",
+        "Hotton",
+        "Barvaux",
+        "Esneux"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "La Roche-en-Ardenne lies in a tight bend of which river?",
+      "options": [
+        "The Ourthe",
+        "The Amblève",
+        "The Lesse",
+        "The Salm"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is Luxembourg's Upper Sûre Lake mainly used for?",
+      "options": [
+        "Drinking water supply",
+        "Nuclear plant cooling",
+        "Commercial shipping",
+        "Salt production"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Into which river does the Sûre flow at Wasserbillig?",
+      "options": [
+        "The Moselle",
+        "The Meuse",
+        "The Rhine",
+        "The Saar"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which French writer lived in exile in Vianden in 1871?",
+      "options": [
+        "Victor Hugo",
+        "Émile Zola",
+        "Alexandre Dumas",
+        "Gustave Flaubert"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Vianden lies on which river forming the border between Luxembourg and Germany?",
+      "options": [
+        "The Our",
+        "The Sûre",
+        "The Alzette",
+        "The Clerve"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which landmark photography exhibition, curated by Edward Steichen, is permanently shown in Clervaux Castle?",
+      "options": [
+        "The Family of Man",
+        "The Decisive Moment",
+        "The Americans",
+        "Genesis"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The long-distance GR5 footpath, which crosses the Ardennes, ends at which Mediterranean city?",
+      "options": [
+        "Nice",
+        "Marseille",
+        "Menton",
+        "Monaco"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The Transardennaise hiking route links La Roche-en-Ardenne with which town?",
+      "options": [
+        "Bouillon",
+        "Dinant",
+        "Spa",
+        "Bastogne"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the RAVeL in Wallonia?",
+      "options": [
+        "A network of walking and cycling greenways",
+        "A high-speed passenger railway line to Luxembourg",
+        "A regional network of hydroelectric dams and lakes",
+        "A label for protected old-growth forests"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Celtic-Roman goddess, sometimes shown riding a boar, personified the Ardennes forest?",
+      "options": [
+        "Arduinna",
+        "Epona",
+        "Sirona",
+        "Nantosuelta"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of the Belgian province of Luxembourg?",
+      "options": [
+        "Arlon",
+        "Bastogne",
+        "Neufchâteau",
+        "Marche-en-Famenne"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Unlike the Ardennes, the neighboring Volcanic Eifel is famous for which crater lakes?",
+      "options": [
+        "Maars",
+        "Fjords",
+        "Cenotes",
+        "Oxbows"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel pays a pour capitale la ville de Canberra ?",
+        "inquiry": "Quel sommet, culminant à 694 mètres, est le point le plus élevé de la Belgique ?",
         "options": [
-          "L'Australie",
-          "Le Canada",
-          "L'Allemagne",
-          "L'Inde"
+          "Le signal de Botrange",
+          "La Baraque Michel",
+          "La Baraque de Fraiture",
+          "La Croix Scaille"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Australie ?",
+        "inquiry": "Quel hameau, à 652 mètres, est le point culminant de la province belge de Luxembourg ?",
         "options": [
-          "Le Murray",
-          "Le Saint-Laurent",
+          "La Baraque de Fraiture",
+          "Le signal de Botrange",
+          "Le Kneiff",
+          "Le mont Rigi"
+        ]
+      },
+      {
+        "inquiry": "Quel sommet boisé de la frontière franco-belge est le point culminant du département français des Ardennes ?",
+        "options": [
+          "La Croix Scaille",
+          "Le mont Malgré-Tout",
+          "La Baraque de Fraiture",
+          "Le signal de Botrange"
+        ]
+      },
+      {
+        "inquiry": "Comment s'appelle la partie ardennaise du nord du Luxembourg ?",
+        "options": [
+          "L'Oesling",
+          "Le Gutland",
+          "La Minette",
+          "Le Mullerthal"
+        ]
+      },
+      {
+        "inquiry": "Les Ardennes forment la partie occidentale de quel ensemble montagneux varisque plus vaste ?",
+        "options": [
+          "Le Massif rhénan",
+          "Le Massif de Bohême",
+          "Le Massif armoricain",
+          "Le Massif central"
+        ]
+      },
+      {
+        "inquiry": "Quel massif allemand prolonge directement les Ardennes vers l'est ?",
+        "options": [
+          "L'Eifel",
+          "Le Hunsrück",
+          "Le Taunus",
+          "Le Westerwald"
+        ]
+      },
+      {
+        "inquiry": "Quelle orogenèse, culminant au Carbonifère, a plissé les roches dévoniennes des Ardennes ?",
+        "options": [
+          "L'orogenèse varisque",
+          "L'orogenèse alpine",
+          "L'orogenèse laramienne",
+          "L'orogenèse panafricaine"
+        ]
+      },
+      {
+        "inquiry": "Au cours de quelle période géologique se sont déposés la plupart des schistes et quartzites du centre des Ardennes ?",
+        "options": [
+          "Le Dévonien",
+          "Le Jurassique",
+          "Le Crétacé",
+          "Le Permien"
+        ]
+      },
+      {
+        "inquiry": "Quel massif cambro-ordovicien, plus ancien que les plis varisques, forme le socle des Hautes Fagnes ?",
+        "options": [
+          "Le massif de Stavelot-Venn",
+          "Le massif de Rocroi",
+          "Le massif de Londres-Brabant",
+          "Le massif de Givonne"
+        ]
+      },
+      {
+        "inquiry": "Quel massif calédonien la Meuse traverse-t-elle entre Revin et Fumay ?",
+        "options": [
+          "Le massif de Rocroi",
+          "Le massif de Stavelot",
+          "Le massif du Brabant",
+          "Le massif de Givonne"
+        ]
+      },
+      {
+        "inquiry": "Herbeumont, Martelange et Fumay étaient historiquement réputés pour l'extraction de quelle roche ?",
+        "options": [
+          "L'ardoise",
+          "Le marbre",
+          "Le granite",
+          "La craie"
+        ]
+      },
+      {
+        "inquiry": "Quel grand chevauchement varisque marque la bordure nord de l'allochtone ardennais ?",
+        "options": [
+          "La faille du Midi",
+          "La faille de Bray",
+          "La faille bordière du Hunsrück",
+          "La faille nord-anatolienne"
+        ]
+      },
+      {
+        "inquiry": "Quel étage du Dévonien supérieur doit son nom à une dépression belge de schistes tendres ?",
+        "options": [
+          "Le Famennien",
+          "Le Frasnien",
+          "Le Givétien",
+          "Le Tournaisien"
+        ]
+      },
+      {
+        "inquiry": "Quel étage du Dévonien moyen porte le nom d'une ville française sur la Meuse ?",
+        "options": [
+          "Le Givétien",
+          "L'Eifélien",
+          "Le Frasnien",
+          "Le Famennien"
+        ]
+      },
+      {
+        "inquiry": "Quel type d'écosystème domine le plateau des Hautes Fagnes ?",
+        "options": [
+          "Une tourbière haute",
+          "Un marais salé côtier",
+          "Un lapiaz calcaire",
+          "Une dune de lande sableuse"
+        ]
+      },
+      {
+        "inquiry": "Dans quelle province belge se trouvent les Hautes Fagnes ?",
+        "options": [
+          "Liège",
+          "Luxembourg",
+          "Namur",
+          "Hainaut"
+        ]
+      },
+      {
+        "inquiry": "Quelle mousse édifie la tourbe des fagnes ?",
+        "options": [
+          "La sphaigne",
+          "La mousse espagnole",
+          "La mousse d'Irlande",
+          "Le lycopode"
+        ]
+      },
+      {
+        "inquiry": "Quel tétraonidé menacé ne survit en Belgique que dans les Hautes Fagnes ?",
+        "options": [
+          "Le tétras lyre",
+          "Le grand tétras",
+          "Le lagopède alpin",
+          "La gélinotte des bois"
+        ]
+      },
+      {
+        "inquiry": "Dans quel département français la Meuse prend-elle sa source ?",
+        "options": [
+          "La Haute-Marne",
+          "Les Vosges",
+          "La Meuse",
+          "Les Ardennes"
+        ]
+      },
+      {
+        "inquiry": "Dans quel pays la Meuse rejoint-elle la mer du Nord par un delta commun avec le Rhin ?",
+        "options": [
+          "Les Pays-Bas",
+          "La Belgique",
+          "L'Allemagne",
+          "La France"
+        ]
+      },
+      {
+        "inquiry": "Quel est le nom néerlandais de la Meuse ?",
+        "options": [
+          "Maas",
+          "Waal",
+          "Schelde",
+          "Rijn"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la longueur approximative de la Meuse, de la source à la mer ?",
+        "options": [
+          "Environ 925 kilomètres",
+          "Environ 525 kilomètres",
+          "Environ 1 325 kilomètres",
+          "Environ 1 725 kilomètres"
+        ]
+      },
+      {
+        "inquiry": "Comment la Meuse a-t-elle creusé des méandres profonds dans les roches dures de l'Ardenne ?",
+        "options": [
+          "Elle s'est enfoncée pendant le lent soulèvement du massif",
+          "Des glaciers ont raboté la vallée durant l'ère glaciaire",
+          "Un rift volcanique s'est ouvert le long de son cours",
+          "La mer a érodé la vallée avant de se retirer"
+        ]
+      },
+      {
+        "inquiry": "Entre quelles deux villes françaises la Meuse creuse-t-elle sa gorge à travers l'Ardenne ?",
+        "options": [
+          "Charleville-Mézières et Givet",
+          "Neufchâteau et Saint-Mihiel",
+          "Commercy et Verdun",
+          "Stenay et Charleville-Mézières"
+        ]
+      },
+      {
+        "inquiry": "Dans quelle ville française la Semois rejoint-elle la Meuse ?",
+        "options": [
+          "Monthermé",
+          "Charleville-Mézières",
+          "Nouzonville",
+          "Haybes"
+        ]
+      },
+      {
+        "inquiry": "Quels rochers dominant Monthermé tirent leur nom d'une heure de la journée ?",
+        "options": [
+          "Les Roches de Sept Heures",
+          "Les Dames de Meuse",
+          "Le Rocher Bayard",
+          "La Roche aux Sept Villages"
+        ]
+      },
+      {
+        "inquiry": "Quelle crête proche de Laifour est liée à la légende de trois épouses infidèles changées en pierre ?",
+        "options": [
+          "Les Dames de Meuse",
+          "Les Roches de Sept Heures",
+          "Le Rocher Bayard",
+          "La Pierre Brunehaut"
+        ]
+      },
+      {
+        "inquiry": "Une statue monumentale des quatre fils Aymon sur leur cheval domine la Meuse dans quelle commune ?",
+        "options": [
+          "Bogny-sur-Meuse",
+          "Joigny-sur-Meuse",
+          "Nouzonville",
+          "Haybes"
+        ]
+      },
+      {
+        "inquiry": "Quel cheval légendaire, portant les quatre frères Aymon, aurait fendu un rocher au bord de la Meuse d'un coup de sabot ?",
+        "options": [
+          "Bayard",
+          "Bucéphale",
+          "Veillantif",
+          "Babieca"
+        ]
+      },
+      {
+        "inquiry": "L'aiguille rocheuse du Rocher Bayard se dresse au bord de la Meuse dans quelle ville belge ?",
+        "options": [
+          "Dinant",
+          "Namur",
+          "Huy",
+          "Andenne"
+        ]
+      },
+      {
+        "inquiry": "Quel facteur d'instruments, inventeur du saxophone, est né à Dinant en 1814 ?",
+        "options": [
+          "Adolphe Sax",
+          "César Franck",
+          "Eugène Ysaÿe",
+          "Henri Vieuxtemps"
+        ]
+      },
+      {
+        "inquiry": "Quelle rivière rejoint la Meuse à Namur ?",
+        "options": [
+          "La Sambre",
+          "La Lesse",
+          "L'Ourthe",
+          "La Semois"
+        ]
+      },
+      {
+        "inquiry": "Quelle ville mosane est la capitale de la Wallonie ?",
+        "options": [
+          "Namur",
+          "Liège",
+          "Huy",
+          "Dinant"
+        ]
+      },
+      {
+        "inquiry": "Dans quelle ville l'Ourthe se jette-t-elle dans la Meuse ?",
+        "options": [
+          "Liège",
+          "Namur",
+          "Huy",
+          "Visé"
+        ]
+      },
+      {
+        "inquiry": "La Lesse se jette dans la Meuse dans quel village situé juste en amont de Dinant ?",
+        "options": [
+          "Anseremme",
+          "Waulsort",
+          "Hastière",
+          "Heer-Agimont"
+        ]
+      },
+      {
+        "inquiry": "Quelle ville française, située dans une étroite avancée en territoire belge, est gardée par le fort de Charlemont ?",
+        "options": [
+          "Givet",
+          "Rocroi",
+          "Sedan",
+          "Fumay"
+        ]
+      },
+      {
+        "inquiry": "Quel poète est né à Charleville en 1854 ?",
+        "options": [
+          "Arthur Rimbaud",
+          "Paul Verlaine",
+          "Stéphane Mallarmé",
+          "Charles Baudelaire"
+        ]
+      },
+      {
+        "inquiry": "Le musée Rimbaud de Charleville occupe quel bâtiment au bord de la Meuse ?",
+        "options": [
+          "Le Vieux Moulin",
+          "Le Palais ducal",
+          "L'hôtel de ville",
+          "L'église Saint-Remi"
+        ]
+      },
+      {
+        "inquiry": "Charleville-Mézières accueille un célèbre festival mondial consacré à quel art ?",
+        "options": [
+          "Les marionnettes",
+          "La bande dessinée",
+          "Le court métrage",
+          "Le jazz"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la préfecture du département français des Ardennes ?",
+        "options": [
+          "Charleville-Mézières",
+          "Sedan",
+          "Rethel",
+          "Vouziers"
+        ]
+      },
+      {
+        "inquiry": "Dans quelle place forte en étoile le duc d'Enghien a-t-il vaincu les tercios espagnols en 1643 ?",
+        "options": [
+          "Rocroi",
+          "Sedan",
+          "Givet",
+          "Mézières"
+        ]
+      },
+      {
+        "inquiry": "Quel empereur fut fait prisonnier après la bataille de Sedan en 1870 ?",
+        "options": [
+          "Napoléon III",
+          "Napoléon Ier",
+          "Guillaume Ier",
+          "François-Joseph Ier"
+        ]
+      },
+      {
+        "inquiry": "Le corps blindé de quel général allemand a forcé le passage de la Meuse à Sedan en mai 1940 ?",
+        "options": [
+          "Heinz Guderian",
+          "Erwin Rommel",
+          "Walter Model",
+          "Friedrich Paulus"
+        ]
+      },
+      {
+        "inquiry": "Sous quel surnom connaît-on le plan allemand de 1940 visant à percer par les Ardennes ?",
+        "options": [
+          "Le coup de faucille",
+          "L'opération Otarie",
+          "L'opération Barbarossa",
+          "L'opération Market Garden"
+        ]
+      },
+      {
+        "inquiry": "À quelle date a commencé l'offensive allemande connue sous le nom de bataille des Ardennes ?",
+        "options": [
+          "Le 16 décembre 1944",
+          "Le 16 décembre 1943",
+          "Le 6 juin 1944",
+          "Le 25 août 1944"
+        ]
+      },
+      {
+        "inquiry": "Quel général américain a répondu « Nuts! » à la sommation allemande de rendre Bastogne ?",
+        "options": [
+          "Anthony McAuliffe",
+          "George S. Patton",
+          "Troy H. Middleton",
+          "Matthew Ridgway"
+        ]
+      },
+      {
+        "inquiry": "Quelle division aéroportée américaine fut encerclée à Bastogne en décembre 1944 ?",
+        "options": [
+          "La 101e aéroportée",
+          "La 82e aéroportée",
+          "La 17e aéroportée",
+          "La 11e aéroportée"
+        ]
+      },
+      {
+        "inquiry": "Quel monument en forme d'étoile, près de Bastogne, honore les soldats américains de la bataille des Ardennes ?",
+        "options": [
+          "Le Mémorial du Mardasson",
+          "La porte de Menin",
+          "La butte du Lion",
+          "La tour de l'Yser"
+        ]
+      },
+      {
+        "inquiry": "Quel tsar russe a donné son nom à un pavillon de source de Spa après y avoir pris les eaux en 1717 ?",
+        "options": [
+          "Pierre le Grand",
+          "Catherine II",
+          "Alexandre Ier",
+          "Nicolas II"
+        ]
+      },
+      {
+        "inquiry": "Dans la région de Spa, que désigne le mot local « pouhon » ?",
+        "options": [
+          "Une source ferrugineuse",
+          "Une source chaude soufrée",
+          "Un puits d'eau salée",
+          "Un lieu d'extraction de tourbe"
+        ]
+      },
+      {
+        "inquiry": "Quel célèbre virage du circuit de Spa-Francorchamps grimpe fortement après le départ ?",
+        "options": [
+          "Eau Rouge",
+          "Parabolica",
+          "Tamburello",
+          "Maggotts"
+        ]
+      },
+      {
+        "inquiry": "Quels personnages vêtus de blanc et au long nez défilent lors du Laetare de Stavelot ?",
+        "options": [
+          "Les Blancs Moussis",
+          "Les Gilles",
+          "Les Chinels",
+          "Les Haguètes"
+        ]
+      },
+      {
+        "inquiry": "Quel saint a fondé vers 650 les abbayes jumelles de Stavelot et de Malmedy ?",
+        "options": [
+          "Saint Remacle",
+          "Saint Hubert",
+          "Saint Lambert",
+          "Saint Servais"
+        ]
+      },
+      {
+        "inquiry": "En vertu de quel traité Eupen et Malmedy furent-ils transférés de l'Allemagne à la Belgique ?",
+        "options": [
+          "Le traité de Versailles",
+          "Le traité de Francfort",
+          "Le traité de Locarno",
+          "Le traité de Londres"
+        ]
+      },
+      {
+        "inquiry": "Quelle ville est le siège de la Communauté germanophone de Belgique ?",
+        "options": [
+          "Eupen",
+          "Malmedy",
+          "Sankt Vith",
+          "Arlon"
+        ]
+      },
+      {
+        "inquiry": "Quelle rivière le barrage d'Eupen retient-il ?",
+        "options": [
+          "La Vesdre",
+          "La Warche",
+          "L'Amblève",
+          "L'Ourthe"
+        ]
+      },
+      {
+        "inquiry": "Les lacs de Robertville et de Bütgenbach sont des réservoirs sur quelle rivière ?",
+        "options": [
+          "La Warche",
+          "La Vesdre",
+          "La Salm",
+          "La Sûre"
+        ]
+      },
+      {
+        "inquiry": "Quel barrage proche de Jalhay est couronné d'un lion de pierre géant ?",
+        "options": [
+          "Le barrage de la Gileppe",
+          "Le barrage d'Eupen",
+          "Le barrage de Nisramont",
+          "Le barrage de Robertville"
+        ]
+      },
+      {
+        "inquiry": "Sur quelle rivière se trouve la cascade de Coo ?",
+        "options": [
+          "L'Amblève",
+          "L'Ourthe",
+          "La Lesse",
+          "La Semois"
+        ]
+      },
+      {
+        "inquiry": "Quel type de centrale occupe les hauteurs de Coo ?",
+        "options": [
+          "Une centrale de pompage",
+          "Une centrale nucléaire",
+          "Une centrale à charbon",
+          "Une centrale à biomasse"
+        ]
+      },
+      {
+        "inquiry": "Qu'occupe le bassin inférieur de la centrale de Coo ?",
+        "options": [
+          "Un ancien méandre de l'Amblève",
+          "Une ancienne ardoisière inondée des Fagnes",
+          "Un lac naturel laissé par les glaciers",
+          "Une ancienne mine de charbon effondrée"
+        ]
+      },
+      {
+        "inquiry": "Dans les grottes de Remouchamps, la visite s'achève par une navigation sur quel cours d'eau souterrain ?",
+        "options": [
+          "Le Rubicon",
+          "Le Styx",
+          "Le Léthé",
+          "L'Achéron"
+        ]
+      },
+      {
+        "inquiry": "Quelle rivière traverse souterrainement les grottes de Han ?",
+        "options": [
+          "La Lesse",
+          "La Lomme",
+          "L'Ourthe",
+          "La Meuse"
+        ]
+      },
+      {
+        "inquiry": "Dans quel gouffre la Lesse disparaît-elle sous terre en amont des grottes de Han ?",
+        "options": [
+          "Le gouffre de Belvaux",
+          "Le gouffre de Padirac",
+          "Le gouffre de Proumeyssac",
+          "Le gouffre de Poudrey"
+        ]
+      },
+      {
+        "inquiry": "Quel terme wallon désigne une perte où un ruisseau disparaît dans le calcaire ?",
+        "options": [
+          "Chantoir",
+          "Emposieu",
+          "Igue",
+          "Bétoire"
+        ]
+      },
+      {
+        "inquiry": "Quelle étroite bande calcaire entre Famenne et Ardenne abrite les grottes de Han, Rochefort et Hotton ?",
+        "options": [
+          "La Calestienne",
+          "Le Condroz",
+          "La Gaume",
+          "La Fagne"
+        ]
+      },
+      {
+        "inquiry": "Dans le Condroz, comment appelle-t-on les dépressions calcaires séparant les crêtes de grès ?",
+        "options": [
+          "Chavées",
+          "Tiges",
+          "Dolines",
+          "Fagnes"
+        ]
+      },
+      {
+        "inquiry": "La grotte de quelle localité ardennaise est surnommée « grotte des Mille et Une Nuits » ?",
+        "options": [
+          "Hotton",
+          "Rochefort",
+          "Remouchamps",
+          "Han-sur-Lesse"
+        ]
+      },
+      {
+        "inquiry": "Quel affluent passant par Rochefort rejoint la Lesse ?",
+        "options": [
+          "La Lomme",
+          "Le Hoyoux",
+          "La Vesdre",
+          "La Sûre"
+        ]
+      },
+      {
+        "inquiry": "L'eau douce de la Vesdre a fait de Verviers un centre mondial du traitement de quelle matière ?",
+        "options": [
+          "La laine",
+          "Le verre",
+          "L'acier",
+          "Le papier"
+        ]
+      },
+      {
+        "inquiry": "Quelle vallée, autour de Pepinster et Chaudfontaine, fut dévastée par les inondations de juillet 2021 ?",
+        "options": [
+          "La vallée de la Vesdre",
+          "La vallée de la Semois",
+          "La vallée de la Lesse",
+          "La vallée de la Sûre"
+        ]
+      },
+      {
+        "inquiry": "Près de quelle ville de Famenne l'abbaye trappiste Notre-Dame de Saint-Rémy brasse-t-elle sa bière ?",
+        "options": [
+          "Rochefort",
+          "Chimay",
+          "Westmalle",
+          "Marche-en-Famenne"
+        ]
+      },
+      {
+        "inquiry": "Selon la légende, que tient dans sa bouche la truite de l'emblème d'Orval ?",
+        "options": [
+          "Un anneau d'or",
+          "Une clé d'argent",
+          "Une petite croix",
+          "Une couronne royale"
+        ]
+      },
+      {
+        "inquiry": "Dans quelle région du sud de la Belgique se trouve l'abbaye d'Orval ?",
+        "options": [
+          "La Gaume",
+          "La Famenne",
+          "Le Condroz",
+          "La Hesbaye"
+        ]
+      },
+      {
+        "inquiry": "De quelle abbaye proviennent les bières trappistes de Chimay ?",
+        "options": [
+          "Notre-Dame de Scourmont",
+          "Notre-Dame de Saint-Rémy",
+          "Saint-Sixte de Westvleteren",
+          "Notre-Dame d'Orval"
+        ]
+      },
+      {
+        "inquiry": "La ville ardennaise de Saint-Hubert honore le saint patron de qui ?",
+        "options": [
+          "Les chasseurs",
+          "Les pêcheurs",
+          "Les mineurs",
+          "Les brasseurs"
+        ]
+      },
+      {
+        "inquiry": "Selon la légende de la conversion de saint Hubert, qu'est-il apparu entre les bois d'un cerf ?",
+        "options": [
+          "Un crucifix",
+          "Une couronne",
+          "Une colombe",
+          "Une étoile"
+        ]
+      },
+      {
+        "inquiry": "Quel musée de plein air proche de Saint-Hubert présente la vie rurale wallonne traditionnelle ?",
+        "options": [
+          "Le Fourneau Saint-Michel",
+          "Bokrijk",
+          "Blegny-Mine",
+          "Bois-du-Luc"
+        ]
+      },
+      {
+        "inquiry": "Quelle grande hêtraie du sud de l'Ardenne belge s'étend entre Habay et Martelange ?",
+        "options": [
+          "La forêt d'Anlier",
+          "La forêt de Soignes",
+          "L'Hertogenwald",
+          "Le Grünewald"
+        ]
+      },
+      {
+        "inquiry": "Quel arbre est le principal feuillu indigène des forêts d'altitude ardennaises ?",
+        "options": [
+          "Le hêtre commun",
+          "Le chêne vert",
+          "Le châtaignier",
+          "Le peuplier noir"
+        ]
+      },
+      {
+        "inquiry": "Woinic, sculpture métallique géante au bord de l'autoroute A34 dans les Ardennes françaises, représente quel animal ?",
+        "options": [
+          "Un sanglier",
+          "Un cerf élaphe",
+          "Un loup gris",
+          "Un ours brun"
+        ]
+      },
+      {
+        "inquiry": "À quelle période peut-on entendre le brame du cerf dans les forêts ardennaises ?",
+        "options": [
+          "De fin septembre à mi-octobre",
+          "De fin mars à mi-avril",
+          "De fin juin à mi-juillet",
+          "De fin décembre à mi-janvier"
+        ]
+      },
+      {
+        "inquiry": "À quel prélat Godefroy de Bouillon a-t-il engagé son château pour financer la première croisade ?",
+        "options": [
+          "Le prince-évêque de Liège",
+          "L'archevêque de Trèves",
+          "L'évêque de Metz",
+          "L'archevêque de Cologne"
+        ]
+      },
+      {
+        "inquiry": "Quelle rivière le château de Bouillon domine-t-il ?",
+        "options": [
+          "La Semois",
+          "L'Ourthe",
+          "La Lesse",
+          "L'Amblève"
+        ]
+      },
+      {
+        "inquiry": "Le méandre du « Tombeau du Géant » sur la Semois se contemple depuis quel village ?",
+        "options": [
+          "Botassart",
+          "Frahan",
+          "Rochehaut",
+          "Corbion"
+        ]
+      },
+      {
+        "inquiry": "Sous quel nom la Semois poursuit-elle son cours après son entrée en France ?",
+        "options": [
+          "La Semoy",
+          "La Semouse",
+          "La Sormonne",
+          "La Sambre"
+        ]
+      },
+      {
+        "inquiry": "Quelle culture, séchée dans des hangars en bois, a fait la renommée de la vallée de la Semois autour de Vresse ?",
+        "options": [
+          "Le tabac",
+          "La chicorée",
+          "Le lin",
+          "Le houblon"
+        ]
+      },
+      {
+        "inquiry": "Quelle localité de l'Ourthe se présente comme « la plus petite ville du monde » ?",
+        "options": [
+          "Durbuy",
+          "Hotton",
+          "Barvaux",
+          "Esneux"
+        ]
+      },
+      {
+        "inquiry": "La Roche-en-Ardenne se niche dans un méandre serré de quelle rivière ?",
+        "options": [
+          "L'Ourthe",
+          "L'Amblève",
+          "La Lesse",
+          "La Salm"
+        ]
+      },
+      {
+        "inquiry": "À quoi sert principalement le lac de la Haute-Sûre au Luxembourg ?",
+        "options": [
+          "L'eau potable",
+          "Le refroidissement nucléaire",
+          "La navigation commerciale",
+          "La production de sel"
+        ]
+      },
+      {
+        "inquiry": "Dans quelle rivière la Sûre se jette-t-elle à Wasserbillig ?",
+        "options": [
+          "La Moselle",
+          "La Meuse",
           "Le Rhin",
-          "Le Gange"
+          "La Sarre"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Italie ?",
+        "inquiry": "Quel écrivain français a séjourné en exil à Vianden en 1871 ?",
         "options": [
-          "Le Grand Paradis",
-          "Le Mafadi",
-          "L'Aconcagua",
-          "L'Everest"
+          "Victor Hugo",
+          "Émile Zola",
+          "Alexandre Dumas",
+          "Gustave Flaubert"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Vianden est située sur quelle rivière formant la frontière entre le Luxembourg et l'Allemagne ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la Chine",
-          "Côte de la Norvège",
-          "Hauts plateaux de l'Espagne"
+          "L'Our",
+          "La Sûre",
+          "L'Alzette",
+          "La Clerve"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Kenya ?",
+        "inquiry": "Quelle exposition photographique mythique, conçue par Edward Steichen, est présentée en permanence au château de Clervaux ?",
         "options": [
-          "L'Océan Indien",
-          "Le Lac Léman",
-          "L'Océan Pacifique",
-          "L'Océan Austral"
+          "The Family of Man",
+          "Images à la sauvette",
+          "Les Américains",
+          "Genesis"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Santiago ?",
+        "inquiry": "Le sentier de grande randonnée GR5, qui traverse l'Ardenne, aboutit dans quelle ville méditerranéenne ?",
         "options": [
-          "Le Chili",
-          "Le Kenya",
-          "La Suisse",
-          "La Nouvelle-Zélande"
+          "Nice",
+          "Marseille",
+          "Menton",
+          "Monaco"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Mexique ?",
+        "inquiry": "L'itinéraire de randonnée de la Transardennaise relie La Roche-en-Ardenne à quelle ville ?",
         "options": [
-          "Le Rio Grande",
-          "Le Mékong",
-          "Le Drâa",
-          "Le Kızılırmak"
+          "Bouillon",
+          "Dinant",
+          "Spa",
+          "Bastogne"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la France ?",
+        "inquiry": "Qu'est-ce que le RAVeL en Wallonie ?",
         "options": [
-          "Le Mont Blanc",
-          "Le Mont Fuji",
-          "Le Mont Sainte-Catherine",
-          "Le Pico da Neblina"
+          "Un réseau de voies lentes pour piétons et cyclistes",
+          "Une ligne ferroviaire à grande vitesse vers Luxembourg",
+          "Un réseau régional de barrages hydroélectriques",
+          "Un label pour les forêts anciennes protégées"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quelle déesse gallo-romaine, parfois représentée chevauchant un sanglier, personnifiait la forêt d'Ardenne ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de le Brésil",
-          "Côte de l'Australie",
-          "Hauts plateaux de le Canada"
+          "Arduinna",
+          "Épona",
+          "Sirona",
+          "Nantosuelta"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Canada ?",
+        "inquiry": "Quel est le chef-lieu de la province belge de Luxembourg ?",
         "options": [
-          "L'Océan Arctique",
-          "La Mer du Nord",
-          "L'Océan Indien",
-          "L'Océan Austral"
+          "Arlon",
+          "Bastogne",
+          "Neufchâteau",
+          "Marche-en-Famenne"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Rome ?",
+        "inquiry": "Contrairement à l'Ardenne, l'Eifel volcanique voisin est célèbre pour quels lacs de cratère ?",
         "options": [
-          "L'Italie",
-          "L'Afrique du Sud",
-          "L'Argentine",
-          "La Chine"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Norvège ?",
-        "options": [
-          "La Glomma",
-          "Le Tage",
-          "L'Aliakmon",
-          "Le Loa"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Chili ?",
-        "options": [
-          "L'Ojos del Salado",
-          "Le Mont Kenya",
-          "La Pointe Dufour",
-          "L'Aoraki Mont Cook"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la Suisse",
-          "Côte de la Nouvelle-Zélande",
-          "Hauts plateaux de l'Islande"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Suisse ?",
-        "options": [
-          "Le Lac Léman",
-          "L'Océan Pacifique",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Mexico ?",
-        "options": [
-          "Le Mexique",
-          "Le Viêt Nam",
-          "Le Maroc",
-          "La Turquie"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Maroc ?",
-        "options": [
-          "Le Drâa",
-          "Le Kızılırmak",
-          "La Seine",
-          "Le Shinano"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Japon ?",
-        "options": [
-          "Le Mont Fuji",
-          "Le Mont Sainte-Catherine",
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de le Canada",
-          "Côte de l'Allemagne",
-          "Hauts plateaux de l'Inde"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Inde ?",
-        "options": [
-          "L'Océan Indien",
-          "La Mer Méditerranée",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Buenos Aires ?",
-        "options": [
-          "L'Argentine",
-          "La Chine",
-          "La Norvège",
-          "L'Espagne"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Grèce ?",
-        "options": [
-          "L'Aliakmon",
-          "Le Loa",
-          "Le Tana",
-          "L'Aar"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Islande ?",
-        "options": [
-          "L'Hvannadalshnjúkur",
-          "Le Huascarán",
-          "Le Pic d'Orizaba",
-          "Le Fansipan"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Mexique",
-          "Côte de le Viêt Nam",
-          "Hauts plateaux de le Maroc"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la France ?",
-        "options": [
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "La Mer Méditerranée",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Canberra ?",
-        "options": [
-          "L'Australie",
-          "Le Canada",
-          "L'Allemagne",
-          "L'Inde"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Inde ?",
-        "options": [
-          "Le Gange",
-          "Le Pô",
-          "Le fleuve Orange",
-          "Le Paraná"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Afrique du Sud ?",
-        "options": [
-          "Le Mafadi",
-          "L'Aconcagua",
-          "L'Everest",
-          "Le Galdhøpiggen"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de la Chine",
-          "Côte de la Norvège",
-          "Hauts plateaux de l'Espagne"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Espagne ?",
-        "options": [
-          "L'Océan Atlantique",
-          "La Mer Égée",
-          "L'Océan Pacifique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Reykjavik ?",
-        "options": [
-          "L'Islande",
-          "Le Pérou",
-          "Le Mexique",
-          "Le Viêt Nam"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Islande ?",
-        "options": [
-          "La Þjórsá",
-          "L'Ucayali",
-          "Le Rio Grande",
-          "Le Mékong"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Mexique ?",
-        "options": [
-          "Le Pic d'Orizaba",
-          "Le Fansipan",
-          "Le Toubkal",
-          "Le Mont Ararat"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Brésil",
-          "Côte de l'Australie",
-          "Hauts plateaux de le Canada"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Brésil ?",
-        "options": [
-          "L'Océan Atlantique",
-          "L'Océan Indien",
-          "L'Océan Arctique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Rome ?",
-        "options": [
-          "L'Italie",
-          "L'Afrique du Sud",
-          "L'Argentine",
-          "La Chine"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Afrique du Sud ?",
-        "options": [
-          "Le fleuve Orange",
-          "Le Paraná",
-          "Le Yangtsé",
-          "La Glomma"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Norvège ?",
-        "options": [
-          "Le Galdhøpiggen",
-          "Le Teide",
-          "Le Mont Olympe",
-          "L'Ojos del Salado"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de la Suisse",
-          "Côte de la Nouvelle-Zélande",
-          "Hauts plateaux de l'Islande"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Mexique ?",
-        "options": [
-          "Le Golfe du Mexique",
-          "La Mer de Chine Méridionale",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Hanoï ?",
-        "options": [
-          "Le Viêt Nam",
-          "Le Maroc",
-          "La Turquie",
-          "La France"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Égypte ?",
-        "options": [
-          "Le Nil",
-          "L'Amazone",
-          "Le Murray",
-          "Le Saint-Laurent"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Japon ?",
-        "options": [
-          "Le Mont Fuji",
-          "Le Mont Sainte-Catherine",
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de l'Allemagne",
-          "Côte de l'Inde",
-          "Hauts plateaux de l'Italie"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Italie ?",
-        "options": [
-          "La Mer Méditerranée",
-          "L'Océan Atlantique",
-          "L'Océan Atlantique (2)",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Pékin ?",
-        "options": [
-          "La Chine",
-          "La Norvège",
-          "L'Espagne",
-          "La Grèce"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Kenya ?",
-        "options": [
-          "Le Tana",
-          "L'Aar",
-          "Le Waikato",
-          "La Þjórsá"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Suisse ?",
-        "options": [
-          "La Pointe Dufour",
-          "L'Aoraki Mont Cook",
-          "L'Hvannadalshnjúkur",
-          "Le Huascarán"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de le Mexique",
-          "Côte de le Viêt Nam",
-          "Hauts plateaux de le Maroc"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Maroc ?",
-        "options": [
-          "L'Océan Atlantique",
-          "La Mer Noire",
-          "L'Océan Arctique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Canberra ?",
-        "options": [
-          "L'Australie",
-          "Le Canada",
-          "L'Allemagne",
-          "L'Inde"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Brésil ?",
-        "options": [
-          "L'Amazone",
-          "Le Murray",
-          "Le Saint-Laurent",
-          "Le Rhin"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Allemagne ?",
-        "options": [
-          "La Zugspitze",
-          "Le Kangchenjunga",
-          "Le Grand Paradis",
-          "Le Mafadi"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la Norvège",
-          "Côte de l'Espagne",
-          "Hauts plateaux de la Grèce"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Grèce ?",
-        "options": [
-          "La Mer Égée",
-          "L'Océan Pacifique",
-          "L'Océan Indien",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Reykjavik ?",
-        "options": [
-          "L'Islande",
-          "Le Pérou",
-          "Le Mexique",
-          "Le Viêt Nam"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Pérou ?",
-        "options": [
-          "L'Ucayali",
-          "Le Rio Grande",
-          "Le Mékong",
-          "Le Drâa"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Turquie ?",
-        "options": [
-          "Le Mont Ararat",
-          "Le Mont Blanc",
-          "Le Mont Fuji",
-          "Le Mont Sainte-Catherine"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Australie",
-          "Côte de le Canada",
-          "Hauts plateaux de l'Allemagne"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Brésil ?",
-        "options": [
-          "L'Océan Atlantique",
-          "L'Océan Indien",
-          "L'Océan Arctique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Ottawa ?",
-        "options": [
-          "Le Canada",
-          "L'Allemagne",
-          "L'Inde",
-          "L'Italie"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Italie ?",
-        "options": [
-          "Le Pô",
-          "Le fleuve Orange",
-          "Le Paraná",
-          "Le Yangtsé"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Chili ?",
-        "options": [
-          "L'Ojos del Salado",
-          "Le Mont Kenya",
-          "La Pointe Dufour",
-          "L'Aoraki Mont Cook"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la Nouvelle-Zélande",
-          "Côte de l'Islande",
-          "Hauts plateaux de le Pérou"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Mexique ?",
-        "options": [
-          "Le Golfe du Mexique",
-          "La Mer de Chine Méridionale",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Hanoï ?",
-        "options": [
-          "Le Viêt Nam",
-          "Le Maroc",
-          "La Turquie",
-          "La France"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Turquie ?",
-        "options": [
-          "Le Kızılırmak",
-          "La Seine",
-          "Le Shinano",
-          "Le Nil"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Canada ?",
-        "options": [
-          "Le Mont Logan",
-          "La Zugspitze",
-          "Le Kangchenjunga",
-          "Le Grand Paradis"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Afrique du Sud",
-          "Côte de l'Argentine",
-          "Hauts plateaux de la Chine"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Inde ?",
-        "options": [
-          "L'Océan Indien",
-          "La Mer Méditerranée",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Pékin ?",
-        "options": [
-          "La Chine",
-          "La Norvège",
-          "L'Espagne",
-          "La Grèce"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Espagne ?",
-        "options": [
-          "Le Tage",
-          "L'Aliakmon",
-          "Le Loa",
-          "Le Tana"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Nouvelle-Zélande ?",
-        "options": [
-          "L'Aoraki Mont Cook",
-          "L'Hvannadalshnjúkur",
-          "Le Huascarán",
-          "Le Pic d'Orizaba"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Maroc",
-          "Côte de la Turquie",
-          "Hauts plateaux de la France"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Maroc ?",
-        "options": [
-          "L'Océan Atlantique",
-          "La Mer Noire",
-          "L'Océan Arctique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Le Caire ?",
-        "options": [
-          "L'Égypte",
-          "Le Brésil",
-          "L'Australie",
-          "Le Canada"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Australie ?",
-        "options": [
-          "Le Murray",
-          "Le Saint-Laurent",
-          "Le Rhin",
-          "Le Gange"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Allemagne ?",
-        "options": [
-          "La Zugspitze",
-          "Le Kangchenjunga",
-          "Le Grand Paradis",
-          "Le Mafadi"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de la Norvège",
-          "Côte de l'Espagne",
-          "Hauts plateaux de la Grèce"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Norvège ?",
-        "options": [
-          "La Mer de Norvège",
-          "L'Océan Atlantique",
-          "La Mer Égée",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Santiago ?",
-        "options": [
-          "Le Chili",
-          "Le Kenya",
-          "La Suisse",
-          "La Nouvelle-Zélande"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Pérou ?",
-        "options": [
-          "L'Ucayali",
-          "Le Rio Grande",
-          "Le Mékong",
-          "Le Drâa"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Turquie ?",
-        "options": [
-          "Le Mont Ararat",
-          "Le Mont Blanc",
-          "Le Mont Fuji",
-          "Le Mont Sainte-Catherine"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la France",
-          "Côte de le Japon",
-          "Hauts plateaux de l'Égypte"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Canada ?",
-        "options": [
-          "L'Océan Arctique",
-          "La Mer du Nord",
-          "L'Océan Indien",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Rome ?",
-        "options": [
-          "L'Italie",
-          "L'Afrique du Sud",
-          "L'Argentine",
-          "La Chine"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Chine ?",
-        "options": [
-          "Le Yangtsé",
-          "La Glomma",
-          "Le Tage",
-          "L'Aliakmon"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Norvège ?",
-        "options": [
-          "Le Galdhøpiggen",
-          "Le Teide",
-          "Le Mont Olympe",
-          "L'Ojos del Salado"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de la Nouvelle-Zélande",
-          "Côte de l'Islande",
-          "Hauts plateaux de le Pérou"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Nouvelle-Zélande ?",
-        "options": [
-          "L'Océan Pacifique",
-          "L'Océan Atlantique",
-          "L'Océan Arctique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Hanoï ?",
-        "options": [
-          "Le Viêt Nam",
-          "Le Maroc",
-          "La Turquie",
-          "La France"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la France ?",
-        "options": [
-          "La Seine",
-          "Le Shinano",
-          "Le Nil",
-          "L'Amazone"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Égypte ?",
-        "options": [
-          "Le Mont Sainte-Catherine",
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko",
-          "Le Mont Logan"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Canada",
-          "Côte de l'Allemagne",
-          "Hauts plateaux de l'Inde"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Argentine ?",
-        "options": [
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "La Mer de Norvège",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Buenos Aires ?",
-        "options": [
-          "L'Argentine",
-          "La Chine",
-          "La Norvège",
-          "L'Espagne"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Suisse ?",
-        "options": [
-          "L'Aar",
-          "Le Waikato",
-          "La Þjórsá",
-          "L'Ucayali"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Pérou ?",
-        "options": [
-          "Le Huascarán",
-          "Le Pic d'Orizaba",
-          "Le Fansipan",
-          "Le Toubkal"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de le Mexique",
-          "Côte de le Viêt Nam",
-          "Hauts plateaux de le Maroc"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Turquie ?",
-        "options": [
-          "La Mer Noire",
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "L'Océan Austral"
+          "Les maars",
+          "Les fjords",
+          "Les cénotes",
+          "Les bras morts"
         ]
       }
     ]

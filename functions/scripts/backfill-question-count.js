@@ -9,20 +9,22 @@
  * and categories are left as they are. Safe to run again.
  *
  * Usage:
- *   node functions/scripts/backfill-question-count.js [--dry-run] --project=<firebase-project-id> [--credentials=<service-account.json>]
+ *   node functions/scripts/backfill-question-count.js [--dry-run] --project=<firebase-project-id> [--credentials=<service-account key or user login file>]
  *
- * Credentials come from GOOGLE_APPLICATION_CREDENTIALS, --credentials, or the application
+ * Credentials come from --credentials or GOOGLE_APPLICATION_CREDENTIALS (a service-account key
+ * or a user login file from `gcloud auth application-default login`), else the application
  * default credentials, and need write access to Firestore in the target project.
  */
 
 const fs = require('fs');
-const { initializeApp, cert, getApps } = require('firebase-admin/app');
+const { initializeApp, applicationDefault, cert, getApps } = require('firebase-admin/app');
 const { getFirestore, FieldPath } = require('firebase-admin/firestore');
 
 const args = process.argv.slice(2);
 const isDryRun = args.includes('--dry-run');
 const projectId = (args.find(a => a.startsWith('--project=')) || '').replace('--project=', '');
-const credsPath = process.env.GOOGLE_APPLICATION_CREDENTIALS || (args.find(a => a.startsWith('--credentials=')) || '').replace('--credentials=', '');
+const credsPath = (args.find(a => a.startsWith('--credentials=')) || '').replace('--credentials=', '')
+    || process.env.GOOGLE_APPLICATION_CREDENTIALS || '';
 
 const PAGE_SIZE = 200;
 const BATCH_SIZE = 400;
@@ -32,10 +34,17 @@ if (!projectId) {
     process.exit(2);
 }
 if (getApps().length === 0) {
-    if (credsPath && fs.existsSync(credsPath)) {
-        initializeApp({ credential: cert(JSON.parse(fs.readFileSync(credsPath, 'utf8'))), projectId });
+    if (credsPath && !fs.existsSync(credsPath)) {
+        console.error(`Credentials file not found: ${credsPath}`);
+        process.exit(2);
+    }
+    const creds = credsPath ? JSON.parse(fs.readFileSync(credsPath, 'utf8')) : null;
+    if (creds && creds.type === 'service_account') {
+        initializeApp({ credential: cert(creds), projectId });
     } else {
-        initializeApp({ projectId });
+        // A user login file is read through the application default chain.
+        if (credsPath) process.env.GOOGLE_APPLICATION_CREDENTIALS = credsPath;
+        initializeApp({ credential: applicationDefault(), projectId });
     }
 }
 const db = getFirestore();

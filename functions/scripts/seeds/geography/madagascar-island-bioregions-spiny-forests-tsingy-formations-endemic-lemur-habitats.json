@@ -1,1106 +1,1111 @@
 {
   "name": "Madagascar Island Bioregions: Spiny Forests, Tsingy Formations & Endemic Lemur Habitats",
+  "nameFr": "Biorégions de Madagascar : Forêts Épineuses et Habitats de Lémuriens",
   "slug": "madagascar-island-bioregions-spiny-forests-tsingy-formations-endemic-lemur-habitats",
   "category": "geography",
+  "tags": [
+    "islands",
+    "madagascar"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T23:29:11.477Z",
+  "created_at": "2026-10-30T00:04:06.942Z",
   "questions": [
     {
-      "inquiry": "Which country is home to the capital city of Brasília?",
+      "inquiry": "From which southern supercontinent did Madagascar originally break away?",
       "options": [
-        "Brazil",
-        "Australia",
-        "Canada",
-        "Germany"
+        "Gondwana",
+        "Laurasia",
+        "Rodinia",
+        "Columbia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Brazil?",
+      "inquiry": "Roughly when did Madagascar, still attached to India, begin separating from Africa?",
       "options": [
-        "Amazon",
-        "Murray",
-        "Saint Lawrence",
-        "Rhine"
+        "About 165 million years ago",
+        "About 20 million years ago",
+        "About 300 million years ago",
+        "About 66 million years ago"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in South Africa?",
+      "inquiry": "Which landmass rifted away from Madagascar about 88 million years ago?",
       "options": [
-        "Mafadi",
-        "Aconcagua",
-        "Mount Everest",
-        "Galdhøpiggen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Norway Basin",
-        "Spain Coast",
-        "Greece Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Chile?",
-      "options": [
-        "Pacific Ocean",
-        "Indian Ocean",
-        "Lake Geneva",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Bern?",
-      "options": [
-        "Switzerland",
-        "New Zealand",
-        "Iceland",
-        "Peru"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Peru?",
-      "options": [
-        "Ucayali",
-        "Rio Grande",
-        "Mekong",
-        "Draa"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Vietnam?",
-      "options": [
-        "Fansipan",
-        "Toubkal",
-        "Mount Ararat",
-        "Mont Blanc"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Brazil Basin",
-        "Australia Coast",
-        "Canada Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Brazil?",
-      "options": [
-        "Atlantic Ocean",
-        "Indian Ocean",
-        "Arctic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Pretoria?",
-      "options": [
-        "South Africa",
-        "Argentina",
-        "China",
-        "Norway"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Argentina?",
-      "options": [
-        "Paraná",
-        "Yangtze",
-        "Glomma",
-        "Tagus"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Spain?",
-      "options": [
-        "Teide",
-        "Mount Olympus",
-        "Ojos del Salado",
-        "Mount Kenya"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "New Zealand Basin",
-        "Iceland Coast",
-        "Peru Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Switzerland?",
-      "options": [
-        "Lake Geneva",
-        "Pacific Ocean",
-        "Atlantic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Ankara?",
-      "options": [
-        "Turkey",
-        "France",
-        "Japan",
-        "Egypt"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Egypt?",
-      "options": [
-        "Nile",
-        "Amazon",
-        "Murray",
-        "Saint Lawrence"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Japan?",
-      "options": [
-        "Mount Fuji",
-        "Mount Catherine",
-        "Pico da Neblina",
-        "Mount Kosciuszko"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "India Basin",
-        "Italy Coast",
-        "South Africa Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Italy?",
-      "options": [
-        "Mediterranean Sea",
-        "Atlantic Ocean",
-        "Atlantic Ocean (2)",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Athens?",
-      "options": [
-        "Greece",
-        "Chile",
-        "Kenya",
-        "Switzerland"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Switzerland?",
-      "options": [
-        "Aare",
-        "Waikato",
-        "Thjorsa",
-        "Ucayali"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Peru?",
-      "options": [
-        "Huascaran",
-        "Pico de Orizaba",
-        "Fansipan",
-        "Toubkal"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Morocco Basin",
-        "Turkey Coast",
-        "France Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of France?",
-      "options": [
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Mediterranean Sea",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Tokyo?",
-      "options": [
-        "Japan",
-        "Egypt",
-        "Brazil",
-        "Australia"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Canada?",
-      "options": [
-        "Saint Lawrence",
-        "Rhine",
-        "Ganges",
-        "Po"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Italy?",
-      "options": [
-        "Gran Paradiso",
-        "Mafadi",
-        "Aconcagua",
-        "Mount Everest"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Argentina Basin",
-        "China Coast",
-        "Norway Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Norway?",
-      "options": [
-        "Norwegian Sea",
-        "Atlantic Ocean",
-        "Aegean Sea",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Reykjavik?",
-      "options": [
-        "Iceland",
-        "Peru",
-        "Mexico",
-        "Vietnam"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Iceland?",
-      "options": [
-        "Thjorsa",
-        "Ucayali",
-        "Rio Grande",
-        "Mekong"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Vietnam?",
-      "options": [
-        "Fansipan",
-        "Toubkal",
-        "Mount Ararat",
-        "Mont Blanc"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Australia Basin",
-        "Canada Coast",
-        "Germany Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Brazil?",
-      "options": [
-        "Atlantic Ocean",
-        "Indian Ocean",
-        "Arctic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Pretoria?",
-      "options": [
-        "South Africa",
-        "Argentina",
-        "China",
-        "Norway"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering South Africa?",
-      "options": [
-        "Orange",
-        "Paraná",
-        "Yangtze",
-        "Glomma"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in China?",
-      "options": [
-        "Mount Everest",
-        "Galdhøpiggen",
-        "Teide",
-        "Mount Olympus"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Switzerland Basin",
-        "New Zealand Coast",
-        "Iceland Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Mexico?",
-      "options": [
-        "Gulf of Mexico",
-        "South China Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Ankara?",
-      "options": [
-        "Turkey",
-        "France",
-        "Japan",
-        "Egypt"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Turkey?",
-      "options": [
-        "Kizilirmak",
-        "Seine",
-        "Shinano",
-        "Nile"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Brazil?",
-      "options": [
-        "Pico da Neblina",
-        "Mount Kosciuszko",
-        "Mount Logan",
-        "Zugspitze"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "South Africa Basin",
-        "Argentina Coast",
-        "China Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Italy?",
-      "options": [
-        "Mediterranean Sea",
-        "Atlantic Ocean",
-        "Atlantic Ocean (2)",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Athens?",
-      "options": [
-        "Greece",
-        "Chile",
-        "Kenya",
-        "Switzerland"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Greece?",
-      "options": [
-        "Aliakmon",
-        "Loa",
-        "Tana",
-        "Aare"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Peru?",
-      "options": [
-        "Huascaran",
-        "Pico de Orizaba",
-        "Fansipan",
-        "Toubkal"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Mexico Basin",
-        "Vietnam Coast",
-        "Morocco Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of France?",
-      "options": [
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Mediterranean Sea",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Brasília?",
-      "options": [
-        "Brazil",
-        "Australia",
-        "Canada",
-        "Germany"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Canada?",
-      "options": [
-        "Saint Lawrence",
-        "Rhine",
-        "Ganges",
-        "Po"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Argentina?",
-      "options": [
-        "Aconcagua",
-        "Mount Everest",
-        "Galdhøpiggen",
-        "Teide"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Argentina Basin",
-        "China Coast",
-        "Norway Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Spain?",
-      "options": [
-        "Atlantic Ocean",
-        "Aegean Sea",
-        "Pacific Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Wellington?",
-      "options": [
-        "New Zealand",
-        "Iceland",
-        "Peru",
-        "Mexico"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Peru?",
-      "options": [
-        "Ucayali",
-        "Rio Grande",
-        "Mekong",
-        "Draa"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in France?",
-      "options": [
-        "Mont Blanc",
-        "Mount Fuji",
-        "Mount Catherine",
-        "Pico da Neblina"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Egypt Basin",
-        "Brazil Coast",
-        "Australia Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Brazil?",
-      "options": [
-        "Atlantic Ocean",
-        "Indian Ocean",
-        "Arctic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Berlin?",
-      "options": [
-        "Germany",
         "India",
-        "Italy",
-        "South Africa"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering South Africa?",
-      "options": [
-        "Orange",
-        "Paraná",
-        "Yangtze",
-        "Glomma"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Norway?",
-      "options": [
-        "Galdhøpiggen",
-        "Teide",
-        "Mount Olympus",
-        "Ojos del Salado"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Iceland Basin",
-        "Peru Coast",
-        "Mexico Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of New Zealand?",
-      "options": [
-        "Pacific Ocean",
-        "Atlantic Ocean",
-        "Arctic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Lima?",
-      "options": [
-        "Peru",
-        "Mexico",
-        "Vietnam",
-        "Morocco"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Japan?",
-      "options": [
-        "Shinano",
-        "Nile",
-        "Amazon",
-        "Murray"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Japan?",
-      "options": [
-        "Mount Fuji",
-        "Mount Catherine",
-        "Pico da Neblina",
-        "Mount Kosciuszko"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Germany Basin",
-        "India Coast",
-        "Italy Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of China?",
-      "options": [
-        "Pacific Ocean",
-        "Norwegian Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Athens?",
-      "options": [
-        "Greece",
-        "Chile",
-        "Kenya",
-        "Switzerland"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Chile?",
-      "options": [
-        "Loa",
-        "Tana",
-        "Aare",
-        "Waikato"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in New Zealand?",
-      "options": [
-        "Aoraki Mount Cook",
-        "Hvannadalshnukur",
-        "Huascaran",
-        "Pico de Orizaba"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Vietnam Basin",
-        "Morocco Coast",
-        "Turkey Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Turkey?",
-      "options": [
-        "Black Sea",
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Cairo?",
-      "options": [
-        "Egypt",
-        "Brazil",
         "Australia",
-        "Canada"
+        "Antarctica",
+        "South America"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Brazil?",
+      "inquiry": "Which body of water separates Madagascar from mainland Africa?",
       "options": [
-        "Amazon",
-        "Murray",
-        "Saint Lawrence",
-        "Rhine"
+        "The Mozambique Channel",
+        "The Gulf of Aden",
+        "The Strait of Bab-el-Mandeb",
+        "The Somali Basin Sea"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Italy?",
+      "inquiry": "How does Madagascar rank among the world's largest islands?",
       "options": [
-        "Gran Paradiso",
-        "Mafadi",
-        "Aconcagua",
-        "Mount Everest"
+        "Fourth largest",
+        "Second largest",
+        "Sixth largest",
+        "Third largest"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "Which nickname refers to the laterite soils that colour much of Madagascar?",
       "options": [
-        "Jordan Rift Valley",
-        "Spain Basin",
-        "Greece Coast",
-        "Chile Highlands"
+        "The Great Red Island",
+        "The Emerald Isle",
+        "The Spice Island",
+        "The Pearl of the Ocean"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Chile?",
+      "inquiry": "What is the highest summit of Madagascar, at about 2,876 meters?",
       "options": [
-        "Pacific Ocean",
-        "Indian Ocean",
-        "Lake Geneva",
-        "Southern Ocean"
+        "Maromokotro",
+        "Pic Boby",
+        "Tsiafajavona",
+        "Pic d'Ivohibe"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Nairobi?",
+      "inquiry": "In which northern massif does Madagascar's highest peak rise?",
       "options": [
-        "Kenya",
-        "Switzerland",
-        "New Zealand",
-        "Iceland"
+        "Tsaratanana",
+        "Andringitra",
+        "Ankaratra",
+        "Isalo"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Mexico?",
+      "inquiry": "Pic Boby, also called Imarivolanitra, is the high point of which granite massif?",
       "options": [
-        "Rio Grande",
-        "Mekong",
-        "Draa",
-        "Kizilirmak"
+        "Andringitra",
+        "Tsaratanana",
+        "Ankaratra",
+        "Marojejy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Morocco?",
+      "inquiry": "Which volcanic massif rises in the highlands between Antananarivo and Antsirabe?",
       "options": [
-        "Toubkal",
-        "Mount Ararat",
-        "Mont Blanc",
-        "Mount Fuji"
+        "Ankaratra",
+        "Isalo",
+        "Makay",
+        "Andringitra"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "Which national park near Ranohira is famed for its eroded sandstone canyons and natural pools?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "France Basin",
-        "Japan Coast",
-        "Egypt Highlands"
+        "Isalo",
+        "Ankarafantsika",
+        "Andasibe-Mantadia",
+        "Zahamena"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Brazil?",
+      "inquiry": "What name is given to the deep erosion gullies that scar highland hillsides?",
       "options": [
-        "Atlantic Ocean",
-        "Indian Ocean",
-        "Arctic Ocean",
-        "Southern Ocean"
+        "Lavaka",
+        "Tanety",
+        "Baiboho",
+        "Tavy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Ottawa?",
+      "inquiry": "Why does the eastern escarpment receive far more rain than the west?",
       "options": [
-        "Canada",
-        "Germany",
-        "India",
-        "Italy"
+        "Moist trade winds rise against it",
+        "Monsoon winds arrive from the Sahara",
+        "A cold current fogs the coast",
+        "Westerly storms cross the channel"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering China?",
+      "inquiry": "In which year were the Rainforests of the Atsinanana inscribed as a UNESCO World Heritage Site?",
       "options": [
-        "Yangtze",
-        "Glomma",
-        "Tagus",
-        "Aliakmon"
+        "In 2007",
+        "In 1990",
+        "In 2001",
+        "In 2015"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Greece?",
+      "inquiry": "How many national parks make up the Rainforests of the Atsinanana World Heritage Site?",
       "options": [
-        "Mount Olympus",
-        "Ojos del Salado",
-        "Mount Kenya",
-        "Dufourspitze"
+        "Six",
+        "Four",
+        "Eight",
+        "Three"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "Which of these parks is one of the components of the Rainforests of the Atsinanana?",
       "options": [
-        "Jordan Rift Valley",
-        "New Zealand Basin",
-        "Iceland Coast",
-        "Peru Highlands"
+        "Masoala",
+        "Isalo",
+        "Kirindy",
+        "Ankarafantsika"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Peru?",
+      "inquiry": "Why were the Rainforests of the Atsinanana placed on the List of World Heritage in Danger in 2010?",
       "options": [
-        "Pacific Ocean",
-        "Gulf of Mexico",
-        "South China Sea",
-        "Southern Ocean"
+        "Illegal rosewood logging",
+        "Offshore oil drilling",
+        "A hydroelectric dam project",
+        "Mass coral bleaching"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Mexico City?",
+      "inquiry": "The Masoala peninsula, Madagascar's largest protected area, borders which bay?",
       "options": [
-        "Mexico",
-        "Vietnam",
-        "Morocco",
-        "Turkey"
+        "Antongil Bay",
+        "Bombetoka Bay",
+        "Saint-Augustin Bay",
+        "Narinda Bay"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Egypt?",
+      "inquiry": "Which northeastern mountain park is the main refuge of the critically endangered silky sifaka?",
       "options": [
-        "Nile",
-        "Amazon",
-        "Murray",
-        "Saint Lawrence"
+        "Marojejy",
+        "Andohahela",
+        "Isalo",
+        "Kirindy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Brazil?",
+      "inquiry": "What does the name Ranomafana mean in Malagasy, after the area's thermal springs?",
       "options": [
-        "Pico da Neblina",
-        "Mount Kosciuszko",
-        "Mount Logan",
-        "Zugspitze"
+        "Hot water",
+        "Big river",
+        "Red forest",
+        "Sacred hill"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "Which lemur, discovered near Ranomafana in the 1980s, feeds on bamboo containing cyanide?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Germany Basin",
-        "India Coast",
-        "Italy Highlands"
+        "The golden bamboo lemur",
+        "The ring-tailed lemur",
+        "The red ruffed lemur",
+        "The crowned lemur"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of China?",
+      "inquiry": "Which park near Tolagnaro spans both humid rainforest and spiny forest?",
       "options": [
-        "Pacific Ocean",
-        "Norwegian Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
+        "Andohahela",
+        "Zahamena",
+        "Masoala",
+        "Marojejy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Athens?",
+      "inquiry": "Zahamena National Park lies between the east coast and which large lake?",
       "options": [
-        "Greece",
-        "Chile",
-        "Kenya",
-        "Switzerland"
+        "Lake Alaotra",
+        "Lake Itasy",
+        "Lake Kinkony",
+        "Lake Tsimanampetsotsa"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Greece?",
+      "inquiry": "Which lemur's haunting song is the signature sound of Andasibe-Mantadia?",
       "options": [
-        "Aliakmon",
-        "Loa",
-        "Tana",
-        "Aare"
+        "The indri",
+        "The aye-aye",
+        "The ring-tailed lemur",
+        "The grey mouse lemur"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Switzerland?",
+      "inquiry": "What distinction does the indri hold among living lemurs?",
       "options": [
-        "Dufourspitze",
-        "Aoraki Mount Cook",
-        "Hvannadalshnukur",
-        "Huascaran"
+        "It is the largest",
+        "It is the smallest",
+        "It is the only nocturnal one",
+        "It has the longest tail"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "Near which western town lies the Kirindy dry deciduous forest?",
       "options": [
-        "Jordan Rift Valley",
-        "Peru Basin",
-        "Mexico Coast",
-        "Vietnam Highlands"
+        "Morondava",
+        "Toliara",
+        "Mahajanga",
+        "Antsiranana"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Morocco?",
+      "inquiry": "Which endemic rodent of the Menabe forests hops on its hind legs like a small wallaby?",
       "options": [
-        "Atlantic Ocean",
-        "Black Sea",
-        "Arctic Ocean",
-        "Southern Ocean"
+        "The giant jumping rat",
+        "The Gambian pouched rat",
+        "The springhare",
+        "The desert jerboa"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which sifaka is a highlight of Ankarafantsika National Park?",
+      "options": [
+        "Coquerel's sifaka",
+        "The silky sifaka",
+        "The diademed sifaka",
+        "Tattersall's sifaka"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Ankarafantsika National Park lies inland from which northwestern port city?",
+      "options": [
+        "Mahajanga",
+        "Toamasina",
+        "Toliara",
+        "Manakara"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which part of Madagascar does the spiny forest grow?",
+      "options": [
+        "The arid south and southwest",
+        "The humid northeast coast",
+        "The central highlands",
+        "The Sambirano valley in the northwest"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Didierea and Alluaudia, emblematic plants of the spiny forest, belong to which family?",
+      "options": [
+        "Didiereaceae",
+        "Cactaceae",
+        "Euphorbiaceae",
+        "Apocynaceae"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which spiny forest plant, with tentacle-like thorny branches, is nicknamed the octopus tree?",
+      "options": [
+        "Didierea madagascariensis",
+        "Pachypodium lamerei",
+        "Adansonia za",
+        "Ravenala madagascariensis"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which southern people's name means \"people of the thorns\"?",
+      "options": [
+        "The Antandroy",
+        "The Merina",
+        "The Betsimisaraka",
+        "The Sakalava"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How many baobab species are endemic to Madagascar?",
+      "options": [
+        "Six",
+        "One",
+        "Three",
+        "Nine"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Near which western town does the famous Avenue of the Baobabs stand?",
+      "options": [
+        "Morondava",
+        "Mahajanga",
+        "Toliara",
+        "Fianarantsoa"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which species forms the giant trees of the Avenue of the Baobabs?",
+      "options": [
+        "Grandidier's baobab",
+        "The African baobab",
+        "Adansonia za",
+        "Adansonia madagascariensis"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fan-shaped endemic plant, a national emblem, is known as the traveller's tree?",
+      "options": [
+        "Ravenala",
+        "Raffia",
+        "Pandanus",
+        "Dypsis"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which river carries spectacular red sediment into Bombetoka Bay near Mahajanga?",
+      "options": [
+        "The Betsiboka",
+        "The Mangoky",
+        "The Onilahy",
+        "The Mananjary"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What mainly causes the red colour of the Betsiboka's waters?",
+      "options": [
+        "Laterite soil eroded from deforested highlands",
+        "Iron-rich algae blooming in the estuary",
+        "Copper waste from upstream mines",
+        "Volcanic ash washed from the Ankaratra"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which major southwestern river reaches the Mozambique Channel through a large delta near Morombe?",
+      "options": [
+        "The Mangoky",
+        "The Betsiboka",
+        "The Sofia",
+        "The Mananara"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which river enters the sea at Saint-Augustin Bay, south of Toliara?",
+      "options": [
+        "The Onilahy",
+        "The Fiherenana",
+        "The Mangoky",
+        "The Linta"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The western town of Belo, a pirogue-descent finish point north of Morondava, lies near the mouth of which river?",
+      "options": [
+        "The Tsiribihina",
+        "The Manambolo",
+        "The Mangoky",
+        "The Onilahy"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is Madagascar's largest lake, surrounded by the country's main rice-growing plain?",
+      "options": [
+        "Lake Alaotra",
+        "Lake Itasy",
+        "Lake Kinkony",
+        "Lake Ihotry"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which critically endangered lemur lives only in the reed beds around Lake Alaotra?",
+      "options": [
+        "The Alaotra gentle lemur",
+        "The ring-tailed lemur",
+        "The black lemur",
+        "The mongoose lemur"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chain of lagoons and canals running along the east coast south of Toamasina called?",
+      "options": [
+        "The Pangalanes Canal",
+        "The Betsiboka Canal",
+        "The Antongil Waterway",
+        "The Mangoro Channel"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which northwestern island, nicknamed the perfume island, is known for its ylang-ylang plantations?",
+      "options": [
+        "Nosy Be",
+        "Nosy Boraha",
+        "Nosy Mangabe",
+        "Nosy Varika"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the Malagasy name of Île Sainte-Marie, off the east coast?",
+      "options": [
+        "Nosy Boraha",
+        "Nosy Be",
+        "Nosy Komba",
+        "Nosy Iranja"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which whales gather off Île Sainte-Marie to breed, roughly from July to September?",
+      "options": [
+        "Humpback whales",
+        "Blue whales",
+        "Sperm whales",
+        "Minke whales"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What does the Malagasy word tsingy roughly evoke?",
+      "options": [
+        "Where one cannot walk barefoot",
+        "Forest of stone giants",
+        "Land of the red river",
+        "Place of the ancestors"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which year was the Tsingy de Bemaraha Strict Nature Reserve inscribed by UNESCO?",
+      "options": [
+        "In 1990",
+        "In 2007",
+        "In 1985",
+        "In 2001"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which rock are the grey pinnacles of Bemaraha and Ankarana carved from?",
+      "options": [
+        "Limestone",
+        "Granite",
+        "Basalt",
+        "Sandstone"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which part of Madagascar is Ankarana, a reserve of limestone pinnacles and caves?",
+      "options": [
+        "The far north",
+        "The far south",
+        "The east coast",
+        "The central highlands"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What are the Tsingy Rouge near Antsiranana sculpted from?",
+      "options": [
+        "Red laterite and sandstone",
+        "Grey karst limestone",
+        "Black volcanic basalt columns",
+        "Pink coral reef rock"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What social trait characterizes ring-tailed lemur troops?",
+      "options": [
+        "Females dominate males",
+        "A single male rules",
+        "Adults live alone",
+        "Pairs mate for life"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How does Verreaux's sifaka travel across open ground, earning its \"dancing\" reputation?",
+      "options": [
+        "By hopping sideways on its hind legs",
+        "By walking on all four limbs",
+        "By swinging from its arms",
+        "By sliding on its belly"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which body feature does the aye-aye use to tap wood and extract grubs?",
+      "options": [
+        "A long, thin middle finger",
+        "A sticky, extendable tongue",
+        "Sharp, chisel-like toenails",
+        "A prehensile, hooked tail"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In many Malagasy communities, how is the aye-aye traditionally regarded?",
+      "options": [
+        "As an omen of bad luck",
+        "As a royal ancestor",
+        "As a sign of rain",
+        "As a bringer of wealth"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which western Malagasy species is often cited as the world's smallest primate?",
+      "options": [
+        "Madame Berthe's mouse lemur",
+        "The pygmy marmoset",
+        "The aye-aye",
+        "The western tarsier"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which extinct giant lemur may have rivalled a male gorilla in size?",
+      "options": [
+        "Archaeoindris",
+        "Megaladapis",
+        "Hadropithecus",
+        "Mesopropithecus"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "When did Madagascar's giant lemurs largely disappear?",
+      "options": [
+        "After human arrival, within about the last 2,000 years",
+        "During the dinosaur extinction",
+        "When Madagascar left India",
+        "During the last Ice Age peak"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Besides Madagascar, where do wild lemurs live, probably introduced by people?",
+      "options": [
+        "The Comoros",
+        "Mauritius",
+        "Mainland Africa",
+        "Réunion"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "According to the most widely accepted hypothesis, how did lemur ancestors reach Madagascar?",
+      "options": [
+        "By rafting on floating vegetation",
+        "Over a land bridge from India",
+        "Carried by early human settlers",
+        "By swimming during an ice age"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the largest native carnivore of Madagascar?",
+      "options": [
+        "The fossa",
+        "The falanouc",
+        "The ring-tailed vontsira",
+        "The Malagasy civet"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "To which family, endemic to Madagascar, does the fossa belong?",
+      "options": [
+        "Eupleridae",
+        "Felidae",
+        "Viverridae",
+        "Herpestidae"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which tenrec can produce litters of more than 30 young, among the largest of any mammal?",
+      "options": [
+        "The common tenrec",
+        "The lowland streaked tenrec",
+        "The lesser hedgehog tenrec",
+        "The web-footed tenrec"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How does the lowland streaked tenrec communicate with its group?",
+      "options": [
+        "By rubbing special quills together",
+        "By drumming its tail on logs",
+        "By inflating a bright throat sac",
+        "By marking trees with its teeth"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Roughly what share of the world's chameleon species live in Madagascar?",
+      "options": [
+        "About half",
+        "About a tenth",
+        "Nearly all",
+        "About a fifth"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chameleon, described in 2021, is among the smallest reptiles known?",
+      "options": [
+        "Brookesia nana",
+        "Calumma parsonii",
+        "Furcifer pardalis",
+        "Furcifer oustaleti"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Parson's chameleon, one of the heaviest chameleons, belongs to which genus?",
+      "options": [
+        "Calumma",
+        "Furcifer",
+        "Brookesia",
+        "Chamaeleo"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chameleon has colour forms named after localities such as Nosy Be and Ambilobe?",
+      "options": [
+        "The panther chameleon",
+        "The veiled chameleon",
+        "Jackson's chameleon",
+        "The carpet chameleon"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which town on Antongil Bay is a stronghold of the bright red tomato frog?",
+      "options": [
+        "Maroantsetra",
+        "Morondava",
+        "Mahajanga",
+        "Manakara"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What kind of animals were Madagascar's extinct elephant birds such as Aepyornis?",
+      "options": [
+        "Giant flightless ratites",
+        "Giant soaring raptors",
+        "Giant wading storks",
+        "Giant diving seabirds"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which living birds did DNA studies reveal as the closest relatives of the elephant birds?",
+      "options": [
+        "The kiwis",
+        "The ostriches",
+        "The emus",
+        "The rheas"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which endemic bird family shows a striking radiation of bill shapes, often compared to Darwin's finches?",
+      "options": [
+        "The vangas",
+        "The sunbirds",
+        "The weavers",
+        "The bulbuls"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Roughly what share of Madagascar's native plant species is often cited as endemic?",
+      "options": [
+        "About 90 percent",
+        "About 25 percent",
+        "About 50 percent",
+        "About 10 percent"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which northeastern region is the heart of Madagascar's vanilla production?",
+      "options": [
+        "SAVA",
+        "Menabe",
+        "Boeny",
+        "Analamanga"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is Madagascar's position in world natural vanilla production?",
+      "options": [
+        "The largest producer",
+        "The third producer",
+        "A minor producer",
+        "A net importer"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which eastern region, whose name refers to cloves, is a centre of clove growing?",
+      "options": [
+        "Analanjirofo",
+        "Atsinanana",
+        "Vatovavy",
+        "Alaotra-Mangoro"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which genus of precious hardwoods, illegally logged in Masoala and Marojejy, is known as rosewood?",
+      "options": [
+        "Dalbergia",
+        "Diospyros",
+        "Swietenia",
+        "Tectona"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the Malagasy term for slash-and-burn rice cultivation on forested slopes?",
+      "options": [
+        "Tavy",
+        "Fady",
+        "Kabary",
+        "Lamba"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which highland people are renowned for elaborate rice terraces around Fianarantsoa and Ambalavao?",
+      "options": [
+        "The Betsileo",
+        "The Antandroy",
+        "The Sakalava",
+        "The Vezo"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which humped cattle are a key symbol of wealth and offered in ritual sacrifices?",
+      "options": [
+        "Zebu",
+        "Water buffalo",
+        "Yak",
+        "Bison"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which coast of Madagascar is most exposed to landfalling Indian Ocean cyclones?",
+      "options": [
+        "The east coast",
+        "The west coast",
+        "The south coast",
+        "The north coast"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which 2023 cyclone, among the longest-lived ever recorded, crossed southern Madagascar before twice hitting Mozambique?",
+      "options": [
+        "Freddy",
+        "Batsirai",
+        "Gafilo",
+        "Enawo"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What Antandroy word names the recurrent drought-driven famines of the Grand Sud?",
+      "options": [
+        "Kere",
+        "Tavy",
+        "Fady",
+        "Lavaka"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which king unified the Merina kingdom in the late 18th century?",
+      "options": [
+        "Andrianampoinimerina",
+        "Radama I",
+        "Andrianjaka",
+        "Ralambo"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which year did fire gut the Rova, the royal palace complex of Antananarivo?",
+      "options": [
+        "In 1995",
+        "In 1972",
+        "In 2002",
+        "In 1960"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which year was the Royal Hill of Ambohimanga inscribed by UNESCO?",
+      "options": [
+        "In 2001",
+        "In 1990",
+        "In 2007",
+        "In 1995"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which queen, the last Merina monarch, was exiled by the French in 1897?",
+      "options": [
+        "Ranavalona III",
+        "Ranavalona I",
+        "Rasoherina",
+        "Ranavalona II"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which year did Madagascar gain independence from France?",
+      "options": [
+        "In 1960",
+        "In 1947",
+        "In 1975",
+        "In 1958"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What does the name Antananarivo mean?",
+      "options": [
+        "City of the Thousand",
+        "City of the Hills",
+        "City of the Kings",
+        "City of the Rice"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What was the colonial name of Toamasina, Madagascar's main seaport?",
+      "options": [
+        "Tamatave",
+        "Majunga",
+        "Tuléar",
+        "Diego-Suarez"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Antsiranana, set on one of the world's largest natural bays, was formerly called what?",
+      "options": [
+        "Diego-Suarez",
+        "Fort-Dauphin",
+        "Majunga",
+        "Tamatave"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which southwestern port city lies close to the Tropic of Capricorn?",
+      "options": [
+        "Toliara",
+        "Mahajanga",
+        "Antsiranana",
+        "Toamasina"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Fianarantsoa is linked to which east-coast town by a celebrated mountain railway?",
+      "options": [
+        "Manakara",
+        "Toamasina",
+        "Mananjary",
+        "Farafangana"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "To which language family does Malagasy belong?",
+      "options": [
+        "Austronesian",
+        "Bantu",
+        "Afro-Asiatic",
+        "Dravidian"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "To which language of southern Borneo is Malagasy most closely related?",
+      "options": [
+        "Ma'anyan",
+        "Javanese",
+        "Tagalog",
+        "Malay"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Roughly when did Austronesian seafarers settle Madagascar, according to most estimates?",
+      "options": [
+        "During the first millennium AD",
+        "Around 10,000 BC",
+        "During the 15th century",
+        "Around 3000 BC"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What happens during the highland famadihana ceremony?",
+      "options": [
+        "Ancestors' remains are rewrapped in fresh shrouds",
+        "Young zebu are branded for the first time",
+        "Rice fields are blessed before planting",
+        "Boys are circumcised in a royal rite"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What does the Malagasy word fady denote?",
+      "options": [
+        "A taboo",
+        "A tomb",
+        "A festival",
+        "A proverb"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel pays a pour capitale la ville de Brasília ?",
+        "inquiry": "De quel supercontinent austral Madagascar s'est-elle détachée à l'origine ?",
         "options": [
-          "Le Brésil",
-          "L'Australie",
-          "Le Canada",
-          "L'Allemagne"
+          "Le Gondwana",
+          "La Laurasia",
+          "La Rodinia",
+          "La Columbia"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Brésil ?",
+        "inquiry": "Approximativement quand Madagascar, encore soudée à l'Inde, a-t-elle commencé à se séparer de l'Afrique ?",
         "options": [
-          "L'Amazone",
-          "Le Murray",
-          "Le Saint-Laurent",
-          "Le Rhin"
+          "Il y a environ 165 millions d'années",
+          "Il y a environ 20 millions d'années",
+          "Il y a environ 300 millions d'années",
+          "Il y a environ 66 millions d'années"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Afrique du Sud ?",
+        "inquiry": "Quelle masse continentale s'est détachée de Madagascar il y a environ 88 millions d'années ?",
         "options": [
-          "Le Mafadi",
-          "L'Aconcagua",
-          "L'Everest",
-          "Le Galdhøpiggen"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la Norvège",
-          "Côte de l'Espagne",
-          "Hauts plateaux de la Grèce"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Chili ?",
-        "options": [
-          "L'Océan Pacifique",
-          "L'Océan Indien",
-          "Le Lac Léman",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Berne ?",
-        "options": [
-          "La Suisse",
-          "La Nouvelle-Zélande",
-          "L'Islande",
-          "Le Pérou"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Pérou ?",
-        "options": [
-          "L'Ucayali",
-          "Le Rio Grande",
-          "Le Mékong",
-          "Le Drâa"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Viêt Nam ?",
-        "options": [
-          "Le Fansipan",
-          "Le Toubkal",
-          "Le Mont Ararat",
-          "Le Mont Blanc"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de le Brésil",
-          "Côte de l'Australie",
-          "Hauts plateaux de le Canada"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Brésil ?",
-        "options": [
-          "L'Océan Atlantique",
-          "L'Océan Indien",
-          "L'Océan Arctique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Pretoria ?",
-        "options": [
-          "L'Afrique du Sud",
-          "L'Argentine",
-          "La Chine",
-          "La Norvège"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Argentine ?",
-        "options": [
-          "Le Paraná",
-          "Le Yangtsé",
-          "La Glomma",
-          "Le Tage"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Espagne ?",
-        "options": [
-          "Le Teide",
-          "Le Mont Olympe",
-          "L'Ojos del Salado",
-          "Le Mont Kenya"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la Nouvelle-Zélande",
-          "Côte de l'Islande",
-          "Hauts plateaux de le Pérou"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Suisse ?",
-        "options": [
-          "Le Lac Léman",
-          "L'Océan Pacifique",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Ankara ?",
-        "options": [
-          "La Turquie",
-          "La France",
-          "Le Japon",
-          "L'Égypte"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Égypte ?",
-        "options": [
-          "Le Nil",
-          "L'Amazone",
-          "Le Murray",
-          "Le Saint-Laurent"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Japon ?",
-        "options": [
-          "Le Mont Fuji",
-          "Le Mont Sainte-Catherine",
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Inde",
-          "Côte de l'Italie",
-          "Hauts plateaux de l'Afrique du Sud"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Italie ?",
-        "options": [
-          "La Mer Méditerranée",
-          "L'Océan Atlantique",
-          "L'Océan Atlantique (2)",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Athènes ?",
-        "options": [
-          "La Grèce",
-          "Le Chili",
-          "Le Kenya",
-          "La Suisse"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Suisse ?",
-        "options": [
-          "L'Aar",
-          "Le Waikato",
-          "La Þjórsá",
-          "L'Ucayali"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Pérou ?",
-        "options": [
-          "Le Huascarán",
-          "Le Pic d'Orizaba",
-          "Le Fansipan",
-          "Le Toubkal"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Maroc",
-          "Côte de la Turquie",
-          "Hauts plateaux de la France"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la France ?",
-        "options": [
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "La Mer Méditerranée",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Tokyo ?",
-        "options": [
-          "Le Japon",
-          "L'Égypte",
-          "Le Brésil",
-          "L'Australie"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Canada ?",
-        "options": [
-          "Le Saint-Laurent",
-          "Le Rhin",
-          "Le Gange",
-          "Le Pô"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Italie ?",
-        "options": [
-          "Le Grand Paradis",
-          "Le Mafadi",
-          "L'Aconcagua",
-          "L'Everest"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Argentine",
-          "Côte de la Chine",
-          "Hauts plateaux de la Norvège"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Norvège ?",
-        "options": [
-          "La Mer de Norvège",
-          "L'Océan Atlantique",
-          "La Mer Égée",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Reykjavik ?",
-        "options": [
-          "L'Islande",
-          "Le Pérou",
-          "Le Mexique",
-          "Le Viêt Nam"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Islande ?",
-        "options": [
-          "La Þjórsá",
-          "L'Ucayali",
-          "Le Rio Grande",
-          "Le Mékong"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Viêt Nam ?",
-        "options": [
-          "Le Fansipan",
-          "Le Toubkal",
-          "Le Mont Ararat",
-          "Le Mont Blanc"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de l'Australie",
-          "Côte de le Canada",
-          "Hauts plateaux de l'Allemagne"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Brésil ?",
-        "options": [
-          "L'Océan Atlantique",
-          "L'Océan Indien",
-          "L'Océan Arctique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Pretoria ?",
-        "options": [
-          "L'Afrique du Sud",
-          "L'Argentine",
-          "La Chine",
-          "La Norvège"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Afrique du Sud ?",
-        "options": [
-          "Le fleuve Orange",
-          "Le Paraná",
-          "Le Yangtsé",
-          "La Glomma"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Chine ?",
-        "options": [
-          "L'Everest",
-          "Le Galdhøpiggen",
-          "Le Teide",
-          "Le Mont Olympe"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de la Suisse",
-          "Côte de la Nouvelle-Zélande",
-          "Hauts plateaux de l'Islande"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Mexique ?",
-        "options": [
-          "Le Golfe du Mexique",
-          "La Mer de Chine Méridionale",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Ankara ?",
-        "options": [
-          "La Turquie",
-          "La France",
-          "Le Japon",
-          "L'Égypte"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Turquie ?",
-        "options": [
-          "Le Kızılırmak",
-          "La Seine",
-          "Le Shinano",
-          "Le Nil"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Brésil ?",
-        "options": [
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko",
-          "Le Mont Logan",
-          "La Zugspitze"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de l'Afrique du Sud",
-          "Côte de l'Argentine",
-          "Hauts plateaux de la Chine"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Italie ?",
-        "options": [
-          "La Mer Méditerranée",
-          "L'Océan Atlantique",
-          "L'Océan Atlantique (2)",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Athènes ?",
-        "options": [
-          "La Grèce",
-          "Le Chili",
-          "Le Kenya",
-          "La Suisse"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Grèce ?",
-        "options": [
-          "L'Aliakmon",
-          "Le Loa",
-          "Le Tana",
-          "L'Aar"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Pérou ?",
-        "options": [
-          "Le Huascarán",
-          "Le Pic d'Orizaba",
-          "Le Fansipan",
-          "Le Toubkal"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de le Mexique",
-          "Côte de le Viêt Nam",
-          "Hauts plateaux de le Maroc"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la France ?",
-        "options": [
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "La Mer Méditerranée",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Brasília ?",
-        "options": [
-          "Le Brésil",
-          "L'Australie",
-          "Le Canada",
-          "L'Allemagne"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Canada ?",
-        "options": [
-          "Le Saint-Laurent",
-          "Le Rhin",
-          "Le Gange",
-          "Le Pô"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Argentine ?",
-        "options": [
-          "L'Aconcagua",
-          "L'Everest",
-          "Le Galdhøpiggen",
-          "Le Teide"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de l'Argentine",
-          "Côte de la Chine",
-          "Hauts plateaux de la Norvège"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Espagne ?",
-        "options": [
-          "L'Océan Atlantique",
-          "La Mer Égée",
-          "L'Océan Pacifique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Wellington ?",
-        "options": [
-          "La Nouvelle-Zélande",
-          "L'Islande",
-          "Le Pérou",
-          "Le Mexique"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Pérou ?",
-        "options": [
-          "L'Ucayali",
-          "Le Rio Grande",
-          "Le Mékong",
-          "Le Drâa"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la France ?",
-        "options": [
-          "Le Mont Blanc",
-          "Le Mont Fuji",
-          "Le Mont Sainte-Catherine",
-          "Le Pico da Neblina"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Égypte",
-          "Côte de le Brésil",
-          "Hauts plateaux de l'Australie"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Brésil ?",
-        "options": [
-          "L'Océan Atlantique",
-          "L'Océan Indien",
-          "L'Océan Arctique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Berlin ?",
-        "options": [
-          "L'Allemagne",
           "L'Inde",
-          "L'Italie",
-          "L'Afrique du Sud"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Afrique du Sud ?",
-        "options": [
-          "Le fleuve Orange",
-          "Le Paraná",
-          "Le Yangtsé",
-          "La Glomma"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Norvège ?",
-        "options": [
-          "Le Galdhøpiggen",
-          "Le Teide",
-          "Le Mont Olympe",
-          "L'Ojos del Salado"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de l'Islande",
-          "Côte de le Pérou",
-          "Hauts plateaux de le Mexique"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Nouvelle-Zélande ?",
-        "options": [
-          "L'Océan Pacifique",
-          "L'Océan Atlantique",
-          "L'Océan Arctique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Lima ?",
-        "options": [
-          "Le Pérou",
-          "Le Mexique",
-          "Le Viêt Nam",
-          "Le Maroc"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Japon ?",
-        "options": [
-          "Le Shinano",
-          "Le Nil",
-          "L'Amazone",
-          "Le Murray"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Japon ?",
-        "options": [
-          "Le Mont Fuji",
-          "Le Mont Sainte-Catherine",
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Allemagne",
-          "Côte de l'Inde",
-          "Hauts plateaux de l'Italie"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Chine ?",
-        "options": [
-          "L'Océan Pacifique",
-          "La Mer de Norvège",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Athènes ?",
-        "options": [
-          "La Grèce",
-          "Le Chili",
-          "Le Kenya",
-          "La Suisse"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Chili ?",
-        "options": [
-          "Le Loa",
-          "Le Tana",
-          "L'Aar",
-          "Le Waikato"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Nouvelle-Zélande ?",
-        "options": [
-          "L'Aoraki Mont Cook",
-          "L'Hvannadalshnjúkur",
-          "Le Huascarán",
-          "Le Pic d'Orizaba"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Viêt Nam",
-          "Côte de le Maroc",
-          "Hauts plateaux de la Turquie"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Turquie ?",
-        "options": [
-          "La Mer Noire",
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Le Caire ?",
-        "options": [
-          "L'Égypte",
-          "Le Brésil",
           "L'Australie",
-          "Le Canada"
+          "L'Antarctique",
+          "L'Amérique du Sud"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Brésil ?",
+        "inquiry": "Quelle étendue d'eau sépare Madagascar du continent africain ?",
         "options": [
-          "L'Amazone",
-          "Le Murray",
-          "Le Saint-Laurent",
-          "Le Rhin"
+          "Le canal du Mozambique",
+          "Le golfe d'Aden",
+          "Le détroit de Bab-el-Mandeb",
+          "La mer du bassin somalien"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Italie ?",
+        "inquiry": "Quel est le rang de Madagascar parmi les plus grandes îles du monde ?",
         "options": [
-          "Le Grand Paradis",
-          "Le Mafadi",
-          "L'Aconcagua",
-          "L'Everest"
+          "Quatrième",
+          "Deuxième",
+          "Sixième",
+          "Troisième"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quel surnom fait référence aux sols latéritiques qui colorent une grande partie de Madagascar ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Espagne",
-          "Côte de la Grèce",
-          "Hauts plateaux de le Chili"
+          "La Grande Île rouge",
+          "L'Île d'émeraude",
+          "L'Île aux épices",
+          "La Perle de l'océan"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Chili ?",
+        "inquiry": "Quel est le plus haut sommet de Madagascar, à environ 2 876 mètres ?",
         "options": [
-          "L'Océan Pacifique",
-          "L'Océan Indien",
-          "Le Lac Léman",
-          "L'Océan Austral"
+          "Le Maromokotro",
+          "Le pic Boby",
+          "Le Tsiafajavona",
+          "Le pic d'Ivohibe"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Nairobi ?",
+        "inquiry": "Dans quel massif du nord s'élève le plus haut sommet de Madagascar ?",
         "options": [
-          "Le Kenya",
-          "La Suisse",
-          "La Nouvelle-Zélande",
-          "L'Islande"
+          "Le Tsaratanana",
+          "L'Andringitra",
+          "L'Ankaratra",
+          "L'Isalo"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Mexique ?",
+        "inquiry": "Le pic Boby, aussi appelé Imarivolanitra, est le point culminant de quel massif granitique ?",
         "options": [
-          "Le Rio Grande",
-          "Le Mékong",
-          "Le Drâa",
-          "Le Kızılırmak"
+          "L'Andringitra",
+          "Le Tsaratanana",
+          "L'Ankaratra",
+          "Le Marojejy"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Maroc ?",
+        "inquiry": "Quel massif volcanique s'élève sur les hautes terres entre Antananarivo et Antsirabe ?",
         "options": [
-          "Le Toubkal",
-          "Le Mont Ararat",
-          "Le Mont Blanc",
-          "Le Mont Fuji"
+          "L'Ankaratra",
+          "L'Isalo",
+          "Le Makay",
+          "L'Andringitra"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel parc national proche de Ranohira est célèbre pour ses canyons de grès érodés et ses piscines naturelles ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la France",
-          "Côte de le Japon",
-          "Hauts plateaux de l'Égypte"
+          "L'Isalo",
+          "L'Ankarafantsika",
+          "Andasibe-Mantadia",
+          "Zahamena"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Brésil ?",
+        "inquiry": "Quel nom donne-t-on aux profondes ravines d'érosion qui entaillent les collines des hautes terres ?",
         "options": [
-          "L'Océan Atlantique",
-          "L'Océan Indien",
-          "L'Océan Arctique",
-          "L'Océan Austral"
+          "Les lavaka",
+          "Les tanety",
+          "Les baiboho",
+          "Les tavy"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Ottawa ?",
+        "inquiry": "Pourquoi l'escarpement oriental reçoit-il bien plus de pluie que l'ouest ?",
         "options": [
-          "Le Canada",
-          "L'Allemagne",
-          "L'Inde",
-          "L'Italie"
+          "Les alizés humides s'y élèvent",
+          "Des vents de mousson arrivent du Sahara",
+          "Un courant froid noie la côte de brume",
+          "Des tempêtes d'ouest traversent le canal"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Chine ?",
+        "inquiry": "En quelle année les forêts humides de l'Atsinanana ont-elles été inscrites au patrimoine mondial de l'UNESCO ?",
         "options": [
-          "Le Yangtsé",
-          "La Glomma",
-          "Le Tage",
-          "L'Aliakmon"
+          "En 2007",
+          "En 1990",
+          "En 2001",
+          "En 2015"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Grèce ?",
+        "inquiry": "Combien de parcs nationaux composent le site du patrimoine mondial des forêts humides de l'Atsinanana ?",
         "options": [
-          "Le Mont Olympe",
-          "L'Ojos del Salado",
-          "Le Mont Kenya",
-          "La Pointe Dufour"
+          "Six",
+          "Quatre",
+          "Huit",
+          "Trois"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Lequel de ces parcs fait partie des forêts humides de l'Atsinanana ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de la Nouvelle-Zélande",
-          "Côte de l'Islande",
-          "Hauts plateaux de le Pérou"
+          "Masoala",
+          "L'Isalo",
+          "Kirindy",
+          "L'Ankarafantsika"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Pérou ?",
+        "inquiry": "Pourquoi les forêts humides de l'Atsinanana ont-elles été inscrites sur la liste du patrimoine mondial en péril en 2010 ?",
         "options": [
-          "L'Océan Pacifique",
-          "Le Golfe du Mexique",
-          "La Mer de Chine Méridionale",
-          "L'Océan Austral"
+          "L'exploitation illégale du bois de rose",
+          "Des forages pétroliers en mer",
+          "Un projet de barrage hydroélectrique",
+          "Un blanchissement massif des coraux"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Mexico ?",
+        "inquiry": "La péninsule de Masoala, plus grande aire protégée de Madagascar, borde quelle baie ?",
         "options": [
-          "Le Mexique",
-          "Le Viêt Nam",
-          "Le Maroc",
-          "La Turquie"
+          "La baie d'Antongil",
+          "La baie de Bombetoka",
+          "La baie de Saint-Augustin",
+          "La baie de Narinda"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Égypte ?",
+        "inquiry": "Quel parc montagneux du nord-est est le principal refuge du propithèque soyeux, en danger critique ?",
         "options": [
-          "Le Nil",
-          "L'Amazone",
-          "Le Murray",
-          "Le Saint-Laurent"
+          "Le Marojejy",
+          "L'Andohahela",
+          "L'Isalo",
+          "Kirindy"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Brésil ?",
+        "inquiry": "Que signifie le nom Ranomafana en malgache, en référence aux sources thermales de la région ?",
         "options": [
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko",
-          "Le Mont Logan",
-          "La Zugspitze"
+          "Eau chaude",
+          "Grand fleuve",
+          "Forêt rouge",
+          "Colline sacrée"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel lémurien, découvert près de Ranomafana dans les années 1980, se nourrit de bambou contenant du cyanure ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de l'Allemagne",
-          "Côte de l'Inde",
-          "Hauts plateaux de l'Italie"
+          "L'hapalémur doré",
+          "Le maki catta",
+          "Le vari roux",
+          "Le lémur couronné"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Chine ?",
+        "inquiry": "Quel parc proche de Tolagnaro englobe à la fois forêt humide et forêt épineuse ?",
         "options": [
-          "L'Océan Pacifique",
-          "La Mer de Norvège",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
+          "L'Andohahela",
+          "Zahamena",
+          "Masoala",
+          "Le Marojejy"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Athènes ?",
+        "inquiry": "Le parc national de Zahamena se situe entre la côte est et quel grand lac ?",
         "options": [
-          "La Grèce",
-          "Le Chili",
-          "Le Kenya",
-          "La Suisse"
+          "Le lac Alaotra",
+          "Le lac Itasy",
+          "Le lac Kinkony",
+          "Le lac Tsimanampetsotsa"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Grèce ?",
+        "inquiry": "Le chant envoûtant de quel lémurien est le son emblématique d'Andasibe-Mantadia ?",
         "options": [
-          "L'Aliakmon",
-          "Le Loa",
-          "Le Tana",
-          "L'Aar"
+          "L'indri",
+          "L'aye-aye",
+          "Le maki catta",
+          "Le microcèbe murin"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Suisse ?",
+        "inquiry": "Quelle distinction l'indri détient-il parmi les lémuriens actuels ?",
         "options": [
-          "La Pointe Dufour",
-          "L'Aoraki Mont Cook",
-          "L'Hvannadalshnjúkur",
-          "Le Huascarán"
+          "C'est le plus grand",
+          "C'est le plus petit",
+          "C'est le seul nocturne",
+          "Il a la plus longue queue"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Près de quelle ville de l'ouest se trouve la forêt sèche caducifoliée de Kirindy ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de le Pérou",
-          "Côte de le Mexique",
-          "Hauts plateaux de le Viêt Nam"
+          "Morondava",
+          "Toliara",
+          "Mahajanga",
+          "Antsiranana"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Maroc ?",
+        "inquiry": "Quel rongeur endémique des forêts du Menabe se déplace en sautant sur ses pattes arrière comme un petit wallaby ?",
         "options": [
-          "L'Océan Atlantique",
-          "La Mer Noire",
-          "L'Océan Arctique",
-          "L'Océan Austral"
+          "Le rat sauteur géant",
+          "Le rat de Gambie",
+          "Le lièvre sauteur",
+          "La gerboise du désert"
+        ]
+      },
+      {
+        "inquiry": "Quel propithèque est l'une des vedettes du parc national d'Ankarafantsika ?",
+        "options": [
+          "Le propithèque de Coquerel",
+          "Le propithèque soyeux",
+          "Le propithèque à diadème",
+          "Le propithèque de Tattersall"
+        ]
+      },
+      {
+        "inquiry": "Le parc national d'Ankarafantsika se trouve dans l'arrière-pays de quelle ville portuaire du nord-ouest ?",
+        "options": [
+          "Mahajanga",
+          "Toamasina",
+          "Toliara",
+          "Manakara"
+        ]
+      },
+      {
+        "inquiry": "Dans quelle partie de Madagascar pousse la forêt épineuse ?",
+        "options": [
+          "Le sud et le sud-ouest arides",
+          "La côte humide du nord-est",
+          "Les hautes terres centrales",
+          "La vallée du Sambirano au nord-ouest"
+        ]
+      },
+      {
+        "inquiry": "Didierea et Alluaudia, plantes emblématiques de la forêt épineuse, appartiennent à quelle famille ?",
+        "options": [
+          "Les Didiéréacées",
+          "Les Cactacées",
+          "Les Euphorbiacées",
+          "Les Apocynacées"
+        ]
+      },
+      {
+        "inquiry": "Quelle plante de la forêt épineuse, aux branches épineuses semblables à des tentacules, est surnommée l'arbre-pieuvre ?",
+        "options": [
+          "Didierea madagascariensis",
+          "Pachypodium lamerei",
+          "Adansonia za",
+          "Ravenala madagascariensis"
+        ]
+      },
+      {
+        "inquiry": "Quel peuple du sud porte un nom signifiant « ceux des épines » ?",
+        "options": [
+          "Les Antandroy",
+          "Les Merina",
+          "Les Betsimisaraka",
+          "Les Sakalava"
+        ]
+      },
+      {
+        "inquiry": "Combien d'espèces de baobabs sont endémiques de Madagascar ?",
+        "options": [
+          "Six",
+          "Une",
+          "Trois",
+          "Neuf"
+        ]
+      },
+      {
+        "inquiry": "Près de quelle ville de l'ouest se dresse la célèbre allée des Baobabs ?",
+        "options": [
+          "Morondava",
+          "Mahajanga",
+          "Toliara",
+          "Fianarantsoa"
+        ]
+      },
+      {
+        "inquiry": "Quelle espèce forme les arbres géants de l'allée des Baobabs ?",
+        "options": [
+          "Le baobab de Grandidier",
+          "Le baobab africain",
+          "Adansonia za",
+          "Adansonia madagascariensis"
+        ]
+      },
+      {
+        "inquiry": "Quelle plante endémique en forme d'éventail, emblème national, est connue sous le nom d'arbre du voyageur ?",
+        "options": [
+          "Le ravenala",
+          "Le raphia",
+          "Le pandanus",
+          "Le dypsis"
+        ]
+      },
+      {
+        "inquiry": "Quel fleuve charrie de spectaculaires sédiments rouges dans la baie de Bombetoka, près de Mahajanga ?",
+        "options": [
+          "La Betsiboka",
+          "Le Mangoky",
+          "L'Onilahy",
+          "La Mananjary"
+        ]
+      },
+      {
+        "inquiry": "Qu'est-ce qui cause principalement la couleur rouge des eaux de la Betsiboka ?",
+        "options": [
+          "La latérite arrachée aux hautes terres déboisées",
+          "Des algues riches en fer dans l'estuaire",
+          "Des déchets de cuivre issus de mines en amont",
+          "Des cendres volcaniques lessivées de l'Ankaratra"
+        ]
+      },
+      {
+        "inquiry": "Quel grand fleuve du sud-ouest atteint le canal du Mozambique par un vaste delta près de Morombe ?",
+        "options": [
+          "Le Mangoky",
+          "La Betsiboka",
+          "La Sofia",
+          "La Mananara"
+        ]
+      },
+      {
+        "inquiry": "Quel fleuve se jette dans la baie de Saint-Augustin, au sud de Toliara ?",
+        "options": [
+          "L'Onilahy",
+          "Le Fiherenana",
+          "Le Mangoky",
+          "La Linta"
+        ]
+      },
+      {
+        "inquiry": "La ville de Belo, point d'arrivée des descentes en pirogue au nord de Morondava, se trouve près de l'embouchure de quel fleuve ?",
+        "options": [
+          "La Tsiribihina",
+          "Le Manambolo",
+          "Le Mangoky",
+          "L'Onilahy"
+        ]
+      },
+      {
+        "inquiry": "Quel est le plus grand lac de Madagascar, entouré par la principale plaine rizicole du pays ?",
+        "options": [
+          "Le lac Alaotra",
+          "Le lac Itasy",
+          "Le lac Kinkony",
+          "Le lac Ihotry"
+        ]
+      },
+      {
+        "inquiry": "Quel lémurien en danger critique vit uniquement dans les roselières du lac Alaotra ?",
+        "options": [
+          "L'hapalémur du lac Alaotra",
+          "Le maki catta",
+          "Le lémur macaco",
+          "Le lémur mongoz"
+        ]
+      },
+      {
+        "inquiry": "Comment appelle-t-on la chaîne de lagunes et de canaux qui longe la côte est au sud de Toamasina ?",
+        "options": [
+          "Le canal des Pangalanes",
+          "Le canal de la Betsiboka",
+          "La voie d'eau d'Antongil",
+          "Le chenal du Mangoro"
+        ]
+      },
+      {
+        "inquiry": "Quelle île du nord-ouest, surnommée l'île aux parfums, est connue pour ses plantations d'ylang-ylang ?",
+        "options": [
+          "Nosy Be",
+          "Nosy Boraha",
+          "Nosy Mangabe",
+          "Nosy Varika"
+        ]
+      },
+      {
+        "inquiry": "Quel est le nom malgache de l'île Sainte-Marie, au large de la côte est ?",
+        "options": [
+          "Nosy Boraha",
+          "Nosy Be",
+          "Nosy Komba",
+          "Nosy Iranja"
+        ]
+      },
+      {
+        "inquiry": "Quelles baleines se rassemblent au large de l'île Sainte-Marie pour se reproduire, environ de juillet à septembre ?",
+        "options": [
+          "Les baleines à bosse",
+          "Les baleines bleues",
+          "Les cachalots",
+          "Les petits rorquals"
+        ]
+      },
+      {
+        "inquiry": "Qu'évoque approximativement le mot malgache tsingy ?",
+        "options": [
+          "Là où l'on ne peut marcher pieds nus",
+          "La forêt des géants de pierre",
+          "Le pays de la rivière rouge",
+          "Le lieu des ancêtres"
+        ]
+      },
+      {
+        "inquiry": "En quelle année la réserve naturelle intégrale du Tsingy de Bemaraha a-t-elle été inscrite par l'UNESCO ?",
+        "options": [
+          "En 1990",
+          "En 2007",
+          "En 1985",
+          "En 2001"
+        ]
+      },
+      {
+        "inquiry": "Dans quelle roche les pinacles gris de Bemaraha et d'Ankarana sont-ils sculptés ?",
+        "options": [
+          "Le calcaire",
+          "Le granite",
+          "Le basalte",
+          "Le grès"
+        ]
+      },
+      {
+        "inquiry": "Dans quelle partie de Madagascar se trouve l'Ankarana, réserve de pinacles calcaires et de grottes ?",
+        "options": [
+          "L'extrême nord",
+          "L'extrême sud",
+          "La côte est",
+          "Les hautes terres centrales"
+        ]
+      },
+      {
+        "inquiry": "Dans quoi les Tsingy Rouges près d'Antsiranana sont-ils sculptés ?",
+        "options": [
+          "La latérite et le grès rouges",
+          "Le calcaire karstique gris",
+          "Des colonnes de basalte volcanique noir",
+          "La roche de récif corallien rose"
+        ]
+      },
+      {
+        "inquiry": "Quel trait social caractérise les groupes de makis cattas ?",
+        "options": [
+          "Les femelles dominent les mâles",
+          "Un seul mâle domine",
+          "Les adultes vivent seuls",
+          "Les couples sont unis à vie"
+        ]
+      },
+      {
+        "inquiry": "Comment le propithèque de Verreaux se déplace-t-il au sol, ce qui lui vaut sa réputation de « danseur » ?",
+        "options": [
+          "En bondissant de côté sur ses pattes arrière",
+          "En marchant sur ses quatre membres",
+          "En se balançant par les bras",
+          "En glissant sur le ventre"
+        ]
+      },
+      {
+        "inquiry": "Quelle particularité anatomique l'aye-aye utilise-t-il pour tapoter le bois et en extraire des larves ?",
+        "options": [
+          "Un majeur long et fin",
+          "Une langue collante extensible",
+          "Des ongles d'orteils tranchants",
+          "Une queue préhensile crochue"
+        ]
+      },
+      {
+        "inquiry": "Dans de nombreuses communautés malgaches, comment l'aye-aye est-il traditionnellement perçu ?",
+        "options": [
+          "Comme un présage de malheur",
+          "Comme un ancêtre royal",
+          "Comme un signe de pluie",
+          "Comme un porteur de richesse"
+        ]
+      },
+      {
+        "inquiry": "Quelle espèce de l'ouest malgache est souvent citée comme le plus petit primate du monde ?",
+        "options": [
+          "Le microcèbe de Mme Berthe",
+          "Le ouistiti pygmée",
+          "L'aye-aye",
+          "Le tarsier de Bornéo"
+        ]
+      },
+      {
+        "inquiry": "Quel lémurien géant éteint aurait pu rivaliser en taille avec un gorille mâle ?",
+        "options": [
+          "Archaeoindris",
+          "Megaladapis",
+          "Hadropithecus",
+          "Mesopropithecus"
+        ]
+      },
+      {
+        "inquiry": "Quand les lémuriens géants de Madagascar ont-ils en grande partie disparu ?",
+        "options": [
+          "Après l'arrivée de l'homme, au cours des 2 000 dernières années environ",
+          "Lors de l'extinction des dinosaures",
+          "Lors de la séparation d'avec l'Inde",
+          "Au maximum de la dernière glaciation"
+        ]
+      },
+      {
+        "inquiry": "En dehors de Madagascar, où vivent des lémuriens sauvages, probablement introduits par l'homme ?",
+        "options": [
+          "Aux Comores",
+          "À Maurice",
+          "En Afrique continentale",
+          "À La Réunion"
+        ]
+      },
+      {
+        "inquiry": "Selon l'hypothèse la plus répandue, comment les ancêtres des lémuriens ont-ils atteint Madagascar ?",
+        "options": [
+          "En dérivant sur des radeaux de végétation",
+          "Par un pont terrestre depuis l'Inde",
+          "Transportés par les premiers humains",
+          "À la nage lors d'une glaciation"
+        ]
+      },
+      {
+        "inquiry": "Quel est le plus grand carnivore indigène de Madagascar ?",
+        "options": [
+          "Le fossa",
+          "Le falanouc",
+          "Le galidie à queue annelée",
+          "La civette malgache"
+        ]
+      },
+      {
+        "inquiry": "À quelle famille endémique de Madagascar le fossa appartient-il ?",
+        "options": [
+          "Les Eupléridés",
+          "Les Félidés",
+          "Les Viverridés",
+          "Les Herpestidés"
+        ]
+      },
+      {
+        "inquiry": "Quel tenrec peut avoir des portées de plus de 30 petits, parmi les plus grandes de tous les mammifères ?",
+        "options": [
+          "Le tenrec commun",
+          "Le tenrec rayé des plaines",
+          "Le petit tenrec-hérisson",
+          "Le tenrec aquatique"
+        ]
+      },
+      {
+        "inquiry": "Comment le tenrec rayé des plaines communique-t-il avec son groupe ?",
+        "options": [
+          "En frottant des piquants spéciaux",
+          "En tambourinant de la queue sur le bois",
+          "En gonflant un sac gulaire coloré",
+          "En marquant les arbres de ses dents"
+        ]
+      },
+      {
+        "inquiry": "Quelle part approximative des espèces de caméléons du monde vit à Madagascar ?",
+        "options": [
+          "Environ la moitié",
+          "Environ un dixième",
+          "Presque toutes",
+          "Environ un cinquième"
+        ]
+      },
+      {
+        "inquiry": "Quel caméléon, décrit en 2021, figure parmi les plus petits reptiles connus ?",
+        "options": [
+          "Brookesia nana",
+          "Calumma parsonii",
+          "Furcifer pardalis",
+          "Furcifer oustaleti"
+        ]
+      },
+      {
+        "inquiry": "Le caméléon de Parson, l'un des plus lourds caméléons, appartient à quel genre ?",
+        "options": [
+          "Calumma",
+          "Furcifer",
+          "Brookesia",
+          "Chamaeleo"
+        ]
+      },
+      {
+        "inquiry": "Quel caméléon possède des formes colorées nommées d'après des localités comme Nosy Be et Ambilobe ?",
+        "options": [
+          "Le caméléon panthère",
+          "Le caméléon casqué",
+          "Le caméléon de Jackson",
+          "Le caméléon-tapis"
+        ]
+      },
+      {
+        "inquiry": "Quelle ville de la baie d'Antongil est un bastion de la grenouille tomate, d'un rouge vif ?",
+        "options": [
+          "Maroantsetra",
+          "Morondava",
+          "Mahajanga",
+          "Manakara"
+        ]
+      },
+      {
+        "inquiry": "Quel type d'animaux étaient les oiseaux-éléphants éteints de Madagascar, comme Aepyornis ?",
+        "options": [
+          "Des ratites géants inaptes au vol",
+          "Des rapaces géants planeurs",
+          "Des cigognes géantes échassières",
+          "Des oiseaux marins géants plongeurs"
+        ]
+      },
+      {
+        "inquiry": "Quels oiseaux actuels les études ADN ont-elles révélés comme les plus proches parents des oiseaux-éléphants ?",
+        "options": [
+          "Les kiwis",
+          "Les autruches",
+          "Les émeus",
+          "Les nandous"
+        ]
+      },
+      {
+        "inquiry": "Quelle famille d'oiseaux endémique présente une remarquable diversité de formes de bec, souvent comparée aux pinsons de Darwin ?",
+        "options": [
+          "Les vangas",
+          "Les souimangas",
+          "Les tisserins",
+          "Les bulbuls"
+        ]
+      },
+      {
+        "inquiry": "Quelle part approximative des espèces végétales indigènes de Madagascar est souvent citée comme endémique ?",
+        "options": [
+          "Environ 90 %",
+          "Environ 25 %",
+          "Environ 50 %",
+          "Environ 10 %"
+        ]
+      },
+      {
+        "inquiry": "Quelle région du nord-est est le cœur de la production de vanille de Madagascar ?",
+        "options": [
+          "La SAVA",
+          "Le Menabe",
+          "Le Boeny",
+          "L'Analamanga"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la position de Madagascar dans la production mondiale de vanille naturelle ?",
+        "options": [
+          "Premier producteur",
+          "Troisième producteur",
+          "Petit producteur",
+          "Importateur net"
+        ]
+      },
+      {
+        "inquiry": "Quelle région de l'est, dont le nom évoque le giroflier, est un centre de culture du clou de girofle ?",
+        "options": [
+          "L'Analanjirofo",
+          "L'Atsinanana",
+          "Le Vatovavy",
+          "L'Alaotra-Mangoro"
+        ]
+      },
+      {
+        "inquiry": "Quel genre de bois précieux, exploité illégalement à Masoala et au Marojejy, est connu sous le nom de bois de rose ?",
+        "options": [
+          "Dalbergia",
+          "Diospyros",
+          "Swietenia",
+          "Tectona"
+        ]
+      },
+      {
+        "inquiry": "Quel est le terme malgache désignant la riziculture sur brûlis des pentes forestières ?",
+        "options": [
+          "Le tavy",
+          "Le fady",
+          "Le kabary",
+          "Le lamba"
+        ]
+      },
+      {
+        "inquiry": "Quel peuple des hautes terres est réputé pour ses rizières en terrasses autour de Fianarantsoa et d'Ambalavao ?",
+        "options": [
+          "Les Betsileo",
+          "Les Antandroy",
+          "Les Sakalava",
+          "Les Vezo"
+        ]
+      },
+      {
+        "inquiry": "Quels bovins à bosse sont un symbole majeur de richesse et offerts lors de sacrifices rituels ?",
+        "options": [
+          "Les zébus",
+          "Les buffles d'eau",
+          "Les yacks",
+          "Les bisons"
+        ]
+      },
+      {
+        "inquiry": "Quelle côte de Madagascar est la plus exposée aux cyclones de l'océan Indien qui touchent terre ?",
+        "options": [
+          "La côte est",
+          "La côte ouest",
+          "La côte sud",
+          "La côte nord"
+        ]
+      },
+      {
+        "inquiry": "Quel cyclone de 2023, parmi les plus longs jamais observés, a traversé le sud de Madagascar avant de frapper deux fois le Mozambique ?",
+        "options": [
+          "Freddy",
+          "Batsirai",
+          "Gafilo",
+          "Enawo"
+        ]
+      },
+      {
+        "inquiry": "Quel mot antandroy désigne les famines récurrentes liées à la sécheresse dans le Grand Sud ?",
+        "options": [
+          "Le kere",
+          "Le tavy",
+          "Le fady",
+          "Le lavaka"
+        ]
+      },
+      {
+        "inquiry": "Quel roi a unifié le royaume merina à la fin du XVIIIe siècle ?",
+        "options": [
+          "Andrianampoinimerina",
+          "Radama Ier",
+          "Andrianjaka",
+          "Ralambo"
+        ]
+      },
+      {
+        "inquiry": "En quelle année un incendie a-t-il ravagé le Rova, le palais royal d'Antananarivo ?",
+        "options": [
+          "En 1995",
+          "En 1972",
+          "En 2002",
+          "En 1960"
+        ]
+      },
+      {
+        "inquiry": "En quelle année la colline royale d'Ambohimanga a-t-elle été inscrite par l'UNESCO ?",
+        "options": [
+          "En 2001",
+          "En 1990",
+          "En 2007",
+          "En 1995"
+        ]
+      },
+      {
+        "inquiry": "Quelle reine, dernière souveraine merina, a été exilée par les Français en 1897 ?",
+        "options": [
+          "Ranavalona III",
+          "Ranavalona Ire",
+          "Rasoherina",
+          "Ranavalona II"
+        ]
+      },
+      {
+        "inquiry": "En quelle année Madagascar a-t-elle obtenu son indépendance de la France ?",
+        "options": [
+          "En 1960",
+          "En 1947",
+          "En 1975",
+          "En 1958"
+        ]
+      },
+      {
+        "inquiry": "Que signifie le nom Antananarivo ?",
+        "options": [
+          "La ville des Mille",
+          "La ville des collines",
+          "La ville des rois",
+          "La ville du riz"
+        ]
+      },
+      {
+        "inquiry": "Quel était le nom colonial de Toamasina, principal port de Madagascar ?",
+        "options": [
+          "Tamatave",
+          "Majunga",
+          "Tuléar",
+          "Diego-Suarez"
+        ]
+      },
+      {
+        "inquiry": "Antsiranana, située sur l'une des plus grandes baies naturelles du monde, portait autrefois quel nom ?",
+        "options": [
+          "Diego-Suarez",
+          "Fort-Dauphin",
+          "Majunga",
+          "Tamatave"
+        ]
+      },
+      {
+        "inquiry": "Quelle ville portuaire du sud-ouest se trouve près du tropique du Capricorne ?",
+        "options": [
+          "Toliara",
+          "Mahajanga",
+          "Antsiranana",
+          "Toamasina"
+        ]
+      },
+      {
+        "inquiry": "Fianarantsoa est reliée à quelle ville de la côte est par une célèbre ligne ferroviaire de montagne ?",
+        "options": [
+          "Manakara",
+          "Toamasina",
+          "Mananjary",
+          "Farafangana"
+        ]
+      },
+      {
+        "inquiry": "À quelle famille de langues appartient le malgache ?",
+        "options": [
+          "Austronésienne",
+          "Bantoue",
+          "Afro-asiatique",
+          "Dravidienne"
+        ]
+      },
+      {
+        "inquiry": "De quelle langue du sud de Bornéo le malgache est-il le plus proche ?",
+        "options": [
+          "Le ma'anyan",
+          "Le javanais",
+          "Le tagalog",
+          "Le malais"
+        ]
+      },
+      {
+        "inquiry": "Approximativement quand des navigateurs austronésiens se sont-ils installés à Madagascar, selon la plupart des estimations ?",
+        "options": [
+          "Au cours du premier millénaire",
+          "Vers 10 000 av. J.-C.",
+          "Au cours du XVe siècle",
+          "Vers 3000 av. J.-C."
+        ]
+      },
+      {
+        "inquiry": "Que se passe-t-il lors de la cérémonie du famadihana sur les hautes terres ?",
+        "options": [
+          "Les restes des ancêtres sont enveloppés de nouveaux linceuls",
+          "Les jeunes zébus sont marqués pour la première fois",
+          "Les rizières sont bénies avant la plantation",
+          "Les garçons sont circoncis lors d'un rite royal"
+        ]
+      },
+      {
+        "inquiry": "Que désigne le mot malgache fady ?",
+        "options": [
+          "Un interdit",
+          "Un tombeau",
+          "Une fête",
+          "Un proverbe"
         ]
       }
     ]

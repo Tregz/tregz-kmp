@@ -132,3 +132,33 @@ node functions/scripts/upload-bulk.js --dry-run --update
 # Live upload/patch
 node functions/scripts/upload-bulk.js --update
 ```
+
+---
+
+## 4. Authentic High-Depth Quiz Generation Pipeline (Option A & Multi-Model Execution)
+
+When generating comprehensive, authoritative, non-synthetic quizzes across science, geography, history, and literature:
+
+### 1. The Rate Limit Obstacle & Option A Architectural Pattern
+- External free-tier API endpoints (e.g. Gemini free-tier REST endpoints) suffer from restrictive requests-per-minute (RPM) and tokens-per-day (TPD) quotas, throwing `429 Resource Exhausted`.
+- **Option A (In-Session Agent & CLI Generation)**: Bypasses external free-tier endpoints by generating structured knowledge directly within high-capacity agent sessions or via local CLI tools (`functions/scripts/run-claude-pipeline.js`).
+
+### 2. Two-Phase Question Chunking (`50 + 50`)
+- Attempting to output 100 deep bilingual questions with explanations in a single LLM generation payload frequently hits model output token limits, leading to truncated or malformed JSON.
+- Always decompose quiz authoring into two deterministic phases:
+  - **Phase 1**: Author questions 1–50 (`scratch/q<ID>_p1.json`).
+  - **Phase 2**: Author questions 51–100 (`scratch/q<ID>_p2.json`).
+- Run `assemble-quiz.js` to validate schema conformance, verify array lengths, merge arrays, and output complete 100-question seed files.
+
+### 3. Schema Invariants for Authentic Datasets
+- Exactly 100 questions per quiz.
+- Exactly 4 options per question (`options[0]` = correct answer).
+- Bilingual parity: English (`questions[i]`) and French (`strings.fr.questions[i]`) must have identical question IDs, matching option indices, and non-empty explanations.
+- Zero synthetic fillers: every distractor must be a plausible, scientifically valid entity belonging to the same semantic class.
+
+### 4. Authoring Script Pattern (current practice)
+- `assemble-quiz.js` does not exist; each authentic quiz is a self-contained script in `functions/scripts/authoring/<topic>.js` (reference: `authoring/lesser-sunda-islands.js`).
+- Each script holds `Q = [[enInquiry, enOptions, frInquiry, frOptions], ...]`, enforces the invariants (100 entries, capitalized options, no prefixes, « » only in French, straight quotes only in English), calls `validateQuiz`, writes `seeds/<category>/<slug>.json`, and sets the slug in `seeds/.authentic-manifest.json`.
+- **Answer-length bias**: the correct option must be strictly the longest in at most ~30% of questions; scripts print the ratio and fail above 35%.
+- **Overlapping catalog topics**: cap shared sub-topics (e.g. Tsingy in Madagascar, Milford Sound in Southern Alps) so the dedicated quiz keeps its scope, and skim related authentic seeds to avoid repeated inquiries.
+- **Parallel agents**: give each agent its own scratch subfolder; re-run a script if a concurrent manifest write dropped its slug.

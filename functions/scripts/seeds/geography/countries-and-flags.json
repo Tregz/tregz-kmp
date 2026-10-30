@@ -3,1104 +3,1104 @@
   "slug": "countries-and-flags",
   "category": "geography",
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.564Z",
+  "created_at": "2026-10-27T07:24:39.867Z",
   "questions": [
     {
-      "inquiry": "Which country is home to the capital city of Paris?",
+      "inquiry": "Which African nation features a red star on its green field, symbolizing socialism and unity?",
       "options": [
-        "France",
+        "Burkina Faso",
+        "Mali",
+        "Senegal",
+        "Cameroon"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag is the oldest continuously used national flag in the world, dating back to at least the 14th century?",
+      "options": [
+        "Denmark",
         "Japan",
-        "Egypt",
-        "Brazil"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Australia?",
-      "options": [
-        "Murray",
-        "Saint Lawrence",
-        "Rhine",
-        "Ganges"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in India?",
-      "options": [
-        "Kangchenjunga",
-        "Gran Paradiso",
-        "Mafadi",
-        "Aconcagua"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Greece Basin",
-        "Chile Coast",
-        "Kenya Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Greece?",
-      "options": [
-        "Aegean Sea",
-        "Pacific Ocean",
-        "Indian Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Wellington?",
-      "options": [
-        "New Zealand",
-        "Iceland",
-        "Peru",
-        "Mexico"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Peru?",
-      "options": [
-        "Ucayali",
-        "Rio Grande",
-        "Mekong",
-        "Draa"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Vietnam?",
-      "options": [
-        "Fansipan",
-        "Toubkal",
-        "Mount Ararat",
-        "Mont Blanc"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Japan Basin",
-        "Egypt Coast",
-        "Brazil Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Canada?",
-      "options": [
-        "Arctic Ocean",
-        "North Sea",
-        "Indian Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of New Delhi?",
-      "options": [
-        "India",
-        "Italy",
-        "South Africa",
-        "Argentina"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering China?",
-      "options": [
-        "Yangtze",
-        "Glomma",
-        "Tagus",
-        "Aliakmon"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Norway?",
-      "options": [
-        "Galdhøpiggen",
-        "Teide",
-        "Mount Olympus",
-        "Ojos del Salado"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Chile Basin",
-        "Kenya Coast",
-        "Switzerland Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Peru?",
-      "options": [
-        "Pacific Ocean",
-        "Gulf of Mexico",
-        "South China Sea",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Lima?",
-      "options": [
-        "Peru",
-        "Mexico",
-        "Vietnam",
-        "Morocco"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Egypt?",
-      "options": [
-        "Nile",
-        "Amazon",
-        "Murray",
-        "Saint Lawrence"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Japan?",
-      "options": [
-        "Mount Fuji",
-        "Mount Catherine",
-        "Pico da Neblina",
-        "Mount Kosciuszko"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Canada Basin",
-        "Germany Coast",
-        "India Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of India?",
-      "options": [
-        "Indian Ocean",
-        "Mediterranean Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Beijing?",
-      "options": [
-        "China",
-        "Norway",
-        "Spain",
-        "Greece"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Chile?",
-      "options": [
-        "Loa",
-        "Tana",
-        "Aare",
-        "Waikato"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Switzerland?",
-      "options": [
-        "Dufourspitze",
-        "Aoraki Mount Cook",
-        "Hvannadalshnukur",
-        "Huascaran"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Morocco Basin",
-        "Turkey Coast",
-        "France Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Turkey?",
-      "options": [
-        "Black Sea",
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Tokyo?",
-      "options": [
-        "Japan",
-        "Egypt",
-        "Brazil",
-        "Australia"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Germany?",
-      "options": [
-        "Rhine",
-        "Ganges",
-        "Po",
-        "Orange"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in India?",
-      "options": [
-        "Kangchenjunga",
-        "Gran Paradiso",
-        "Mafadi",
-        "Aconcagua"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Argentina Basin",
-        "China Coast",
-        "Norway Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Norway?",
-      "options": [
-        "Norwegian Sea",
-        "Atlantic Ocean",
-        "Aegean Sea",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Reykjavik?",
-      "options": [
-        "Iceland",
-        "Peru",
-        "Mexico",
-        "Vietnam"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Iceland?",
-      "options": [
-        "Thjorsa",
-        "Ucayali",
-        "Rio Grande",
-        "Mekong"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Vietnam?",
-      "options": [
-        "Fansipan",
-        "Toubkal",
-        "Mount Ararat",
-        "Mont Blanc"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Egypt Basin",
-        "Brazil Coast",
-        "Australia Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Brazil?",
-      "options": [
-        "Atlantic Ocean",
-        "Indian Ocean",
-        "Arctic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Pretoria?",
-      "options": [
-        "South Africa",
-        "Argentina",
-        "China",
-        "Norway"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Norway?",
-      "options": [
-        "Glomma",
-        "Tagus",
-        "Aliakmon",
-        "Loa"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Greece?",
-      "options": [
-        "Mount Olympus",
-        "Ojos del Salado",
-        "Mount Kenya",
-        "Dufourspitze"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Iceland Basin",
-        "Peru Coast",
-        "Mexico Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Iceland?",
-      "options": [
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Gulf of Mexico",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Rabat?",
-      "options": [
-        "Morocco",
-        "Turkey",
-        "France",
-        "Japan"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Japan?",
-      "options": [
-        "Shinano",
-        "Nile",
-        "Amazon",
-        "Murray"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Brazil?",
-      "options": [
-        "Pico da Neblina",
-        "Mount Kosciuszko",
-        "Mount Logan",
-        "Zugspitze"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Canada Basin",
-        "Germany Coast",
-        "India Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of South Africa?",
-      "options": [
-        "Atlantic Ocean",
-        "Indian Ocean",
-        "Pacific Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Oslo?",
-      "options": [
-        "Norway",
-        "Spain",
-        "Greece",
-        "Chile"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Greece?",
-      "options": [
-        "Aliakmon",
-        "Loa",
-        "Tana",
-        "Aare"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Peru?",
-      "options": [
-        "Huascaran",
-        "Pico de Orizaba",
-        "Fansipan",
-        "Toubkal"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Morocco Basin",
-        "Turkey Coast",
-        "France Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Japan?",
-      "options": [
-        "Pacific Ocean",
-        "Mediterranean Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Canberra?",
-      "options": [
-        "Australia",
-        "Canada",
-        "Germany",
-        "India"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering India?",
-      "options": [
-        "Ganges",
-        "Po",
-        "Orange",
-        "Paraná"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in South Africa?",
-      "options": [
-        "Mafadi",
-        "Aconcagua",
-        "Mount Everest",
-        "Galdhøpiggen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Spain Basin",
-        "Greece Coast",
-        "Chile Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Spain?",
-      "options": [
-        "Atlantic Ocean",
-        "Aegean Sea",
-        "Pacific Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Reykjavik?",
-      "options": [
-        "Iceland",
-        "Peru",
-        "Mexico",
-        "Vietnam"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering New Zealand?",
-      "options": [
-        "Waikato",
-        "Thjorsa",
-        "Ucayali",
-        "Rio Grande"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Mexico?",
-      "options": [
-        "Pico de Orizaba",
-        "Fansipan",
-        "Toubkal",
-        "Mount Ararat"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Egypt Basin",
-        "Brazil Coast",
-        "Australia Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Egypt?",
-      "options": [
-        "Mediterranean Sea",
-        "Atlantic Ocean",
-        "Indian Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Pretoria?",
-      "options": [
-        "South Africa",
-        "Argentina",
-        "China",
-        "Norway"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Norway?",
-      "options": [
-        "Glomma",
-        "Tagus",
-        "Aliakmon",
-        "Loa"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in China?",
-      "options": [
-        "Mount Everest",
-        "Galdhøpiggen",
-        "Teide",
-        "Mount Olympus"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Kenya Basin",
-        "Switzerland Coast",
-        "New Zealand Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Switzerland?",
-      "options": [
-        "Lake Geneva",
-        "Pacific Ocean",
-        "Atlantic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Mexico City?",
-      "options": [
-        "Mexico",
-        "Vietnam",
-        "Morocco",
-        "Turkey"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Turkey?",
-      "options": [
-        "Kizilirmak",
-        "Seine",
-        "Shinano",
-        "Nile"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Egypt?",
-      "options": [
-        "Mount Catherine",
-        "Pico da Neblina",
-        "Mount Kosciuszko",
-        "Mount Logan"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "India Basin",
-        "Italy Coast",
-        "South Africa Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of China?",
-      "options": [
-        "Pacific Ocean",
-        "Norwegian Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Athens?",
-      "options": [
-        "Greece",
-        "Chile",
-        "Kenya",
+        "Scotland",
         "Switzerland"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Spain?",
+      "inquiry": "Which South American country's flag features the Sun of May, a representation of the Incas' sun god Inti?",
       "options": [
-        "Tagus",
-        "Aliakmon",
-        "Loa",
-        "Tana"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Peru?",
-      "options": [
-        "Huascaran",
-        "Pico de Orizaba",
-        "Fansipan",
-        "Toubkal"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Mexico Basin",
-        "Vietnam Coast",
-        "Morocco Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Morocco?",
-      "options": [
-        "Atlantic Ocean",
-        "Black Sea",
-        "Arctic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Brasília?",
-      "options": [
-        "Brazil",
-        "Australia",
-        "Canada",
-        "Germany"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Canada?",
-      "options": [
-        "Saint Lawrence",
-        "Rhine",
-        "Ganges",
-        "Po"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in India?",
-      "options": [
-        "Kangchenjunga",
-        "Gran Paradiso",
-        "Mafadi",
-        "Aconcagua"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "China Basin",
-        "Norway Coast",
-        "Spain Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Norway?",
-      "options": [
-        "Norwegian Sea",
-        "Atlantic Ocean",
-        "Aegean Sea",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Wellington?",
-      "options": [
-        "New Zealand",
-        "Iceland",
-        "Peru",
-        "Mexico"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering New Zealand?",
-      "options": [
-        "Waikato",
-        "Thjorsa",
-        "Ucayali",
-        "Rio Grande"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Turkey?",
-      "options": [
-        "Mount Ararat",
-        "Mont Blanc",
-        "Mount Fuji",
-        "Mount Catherine"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "France Basin",
-        "Japan Coast",
-        "Egypt Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Egypt?",
-      "options": [
-        "Mediterranean Sea",
-        "Atlantic Ocean",
-        "Indian Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Rome?",
-      "options": [
-        "Italy",
-        "South Africa",
         "Argentina",
-        "China"
+        "Uruguay",
+        "Peru",
+        "Bolivia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering South Africa?",
+      "inquiry": "Which island nation's flag depicts an open book, a hoe, a rifle, and a star, making it one of the few flags featuring a modern firearm?",
       "options": [
-        "Orange",
-        "Paraná",
-        "Yangtze",
-        "Glomma"
+        "Mozambique",
+        "Angola",
+        "Rwanda",
+        "Haiti"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Spain?",
+      "inquiry": "What do the five stars on the flag of China represent?",
       "options": [
-        "Teide",
-        "Mount Olympus",
-        "Ojos del Salado",
-        "Mount Kenya"
+        "The Communist Party and the four social classes",
+        "The five largest ethnic groups",
+        "The five autonomous regions",
+        "The five ancient dynasties"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "Which country adopted a flag in 2004 that features the Coptic cross alongside the Islamic crescent and Christian cross within its design elements?",
       "options": [
-        "Jordan Rift Valley",
-        "Kenya Basin",
-        "Switzerland Coast",
-        "New Zealand Highlands"
+        "Comoros",
+        "Egypt",
+        "Sudan",
+        "Mauritania"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Iceland?",
+      "inquiry": "Whose national flag is the only one in the world to be square-shaped alongside the Vatican City flag?",
       "options": [
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Gulf of Mexico",
-        "Southern Ocean"
+        "Switzerland",
+        "Monaco",
+        "Liechtenstein",
+        "San Marino"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Mexico City?",
+      "inquiry": "Which Caribbean nation's flag features a yellow star inside a green diamond, placed on a blue and yellow diagonal background?",
+      "options": [
+        "Saint Vincent and the Grenadines",
+        "Barbados",
+        "Grenada",
+        "Dominica"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which European country's flag is known as the 'Dannebrog', meaning the 'Cloth of the Danes'?",
+      "options": [
+        "Denmark",
+        "Norway",
+        "Sweden",
+        "Finland"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country features an architectural silhouette of Angkor Wat prominently on its national flag?",
+      "options": [
+        "Cambodia",
+        "Laos",
+        "Thailand",
+        "Myanmar"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What distinct bird species is depicted on the coat of arms located on the flag of Dominica?",
+      "options": [
+        "Sisserou parrot",
+        "Bald eagle",
+        "Resplendent quetzal",
+        "Andean condor"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag is the only national flag to depict a building (specifically a church) on its official design?",
+      "options": [
+        "San Marino",
+        "Andorra",
+        "Liechtenstein",
+        "Vatican City"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What color combination characterizes the flag of the United Arab Emirates, reflecting pan-Arab colors?",
+      "options": [
+        "Red, green, white, and black",
+        "Red, white, and blue",
+        "Green, yellow, and red",
+        "Black, gold, and red"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features a cedar tree in the center, symbolizing eternity and steadfastness?",
+      "options": [
+        "Lebanon",
+        "Cyprus",
+        "Jordan",
+        "Syria"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The flag of which nation is unique for having two entirely different designs on the front and back sides?",
+      "options": [
+        "Paraguay",
+        "Bolivia",
+        "Ecuador",
+        "Venezuela"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which nation's flag features a black silhouette of a traditional local hut and spear on a red, white, and blue field?",
+      "options": [
+        "Eswatini",
+        "Lesotho",
+        "Botswana",
+        "Namibia"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What shape is prominently featured in the center of the flag of Greenland?",
+      "options": [
+        "A circle (representing the sun)",
+        "A cross",
+        "A star",
+        "A crescent"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features the silhouette of the country itself mapped across a green background?",
+      "options": [
+        "Cyprus",
+        "Kosovo",
+        "Bosnia and Herzegovina",
+        "Eritrea"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What weapon is depicted crossed with a sword on the national emblem and flag of Saudi Arabia?",
+      "options": [
+        "None; it features a single sword and text",
+        "A curved dagger (khanjar)",
+        "A spear",
+        "A bow and arrow"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which African country changed its national flag in 2010 to feature a gold sun with 44 rays and a traditional African shield with spears?",
+      "options": [
+        "Malawi",
+        "Rwanda",
+        "Zambia",
+        "Burundi"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What color is missing from the standard tricolor flag of France?",
+      "options": [
+        "Green",
+        "Blue",
+        "White",
+        "Red"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country features a dragon known as the Druk on its diagonal yellow and orange national flag?",
+      "options": [
+        "Bhutan",
+        "Sri Lanka",
+        "Nepal",
+        "Mongolia"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which oceanic country's flag features a stylized blue koru (fern frond) design?",
+      "options": [
+        "New Zealand (Proposed flag design)",
+        "Fiji",
+        "Tuvalu",
+        "Vanuatu"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What unique feature appears on the flag of Belize that makes it stand out from almost all other national flags?",
+      "options": [
+        "It features detailed human figures in its coat of arms",
+        "It is neon pink",
+        "It has circular stripes",
+        "It is triangular"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which island nation's flag depicts a golden sun with 40 rays above the blue and white waves of the Pacific Ocean?",
+      "options": [
+        "Kiribati",
+        "Nauru",
+        "Palau",
+        "Marshall Islands"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which European country's flag features the Cross of Burgundy (a red saltire resembling crossed rustic branches)?",
+      "options": [
+        "Spain (Historically and used by military)",
+        "France",
+        "Italy",
+        "Austria"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What animal, traditionally considered a symbol of strength and nobility, holds a sword on the flag of Sri Lanka?",
+      "options": [
+        "A lion",
+        "A tiger",
+        "An elephant",
+        "A leopard"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Central Asian nation's flag features a golden sun with 40 rays and a stylized 'tunduk' (the crown of a yurt)?",
+      "options": [
+        "Kyrgyzstan",
+        "Kazakhstan",
+        "Tajikistan",
+        "Turkmenistan"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which African country's flag contains an AK-47 assault rifle, a hoe, and an open book?",
+      "options": [
+        "Mozambique",
+        "Angola",
+        "Zimbabwe",
+        "Uganda"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country features a flag with a blue background and a yellow Nordic cross, historically influenced by Denmark's flag?",
+      "options": [
+        "Sweden",
+        "Finland",
+        "Iceland",
+        "Norway"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the primary background color of the flag of Wales, which features a prominent red dragon?",
+      "options": [
+        "Green and white",
+        "Red and white",
+        "Yellow and black",
+        "Blue and white"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features the 'Union Jack' in the canton, combined with a blue field and a southern cross constellation?",
+      "options": [
+        "Australia",
+        "New Zealand",
+        "Fiji",
+        "Tuvalu"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What unique geographic feature is stylized on the blue and white flag of the United Nations?",
+      "options": [
+        "A map of the world centered on the North Pole",
+        "A globe showing only the Americas",
+        "A Mercator projection of Africa",
+        "A satellite view of the equator"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features a red circle slightly offset to the hoist side, representing the rising sun?",
+      "options": [
+        "Bangladesh",
+        "Japan",
+        "Palau",
+        "Laos"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which nation's flag consists of a simple white cross on a red background, the inverse of the Swiss flag?",
+      "options": [
+        "Denmark",
+        "Norway",
+        "England",
+        "Greece"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's national flag features a golden eagle perched on a prickly pear cactus, devouring a snake?",
       "options": [
         "Mexico",
-        "Vietnam",
-        "Morocco",
-        "Turkey"
+        "Egypt",
+        "Bolivia",
+        "Kazakhstan"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Turkey?",
+      "inquiry": "What does the large blue triangle on the flag of the Philippines represent?",
       "options": [
-        "Kizilirmak",
-        "Seine",
-        "Shinano",
-        "Nile"
+        "Liberty, equality, and fraternity / patriotism",
+        "The Pacific Ocean",
+        "The sky and freedom",
+        "The ruling government"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Egypt?",
+      "inquiry": "Which small European principality has a flag split horizontally into blue and red, with a golden crown in the upper-left corner?",
       "options": [
-        "Mount Catherine",
-        "Pico da Neblina",
-        "Mount Kosciuszko",
-        "Mount Logan"
+        "Liechtenstein",
+        "Monaco",
+        "Andorra",
+        "Luxembourg"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "Which country's flag features a yellow sun with 32 rays on a light blue background, designed by Mahatma Gandhi originally?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "India Basin",
-        "Italy Coast",
-        "South Africa Highlands"
+        "India (pre-independence concepts)",
+        "Bangladesh",
+        "Pakistan",
+        "Sri Lanka"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of South Africa?",
+      "inquiry": "What prominent symbol appears in the center of the flag of India, replacing Gandhi's spinning wheel on the final official version?",
       "options": [
-        "Atlantic Ocean",
-        "Indian Ocean",
-        "Pacific Ocean",
-        "Southern Ocean"
+        "Ashoka Chakra (24-spoke wheel)",
+        "Lotus flower",
+        "Tiger silhouette",
+        "Om symbol"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Oslo?",
+      "inquiry": "Which African nation's flag features a soaring yellow bird known as the Fish Eagle?",
       "options": [
-        "Norway",
-        "Spain",
+        "Zambia",
+        "Zimbabwe",
+        "South Africa",
+        "Namibia"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Caribbean island's flag is divided diagonally by a black band bordered in yellow, with two white stars inside?",
+      "options": [
+        "Saint Kitts and Nevis",
+        "Antigua and Barbuda",
+        "Dominica",
+        "Saint Lucia"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What are the three colors of the flag of Ireland, presented as vertical stripes?",
+      "options": [
+        "Green, white, and orange",
+        "Green, yellow, and red",
+        "Blue, white, and red",
+        "Green, white, and gold"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country features a flag with a blue hoist side bearing a yellow triangle and nine yellow five-pointed stars?",
+      "options": [
+        "Bosnia and Herzegovina",
+        "Kosovo",
+        "Montenegro",
+        "Albania"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which nation's flag consists of a large white crescent moon and a five-pointed star on a solid red background?",
+      "options": [
+        "Turkey",
+        "Tunisia",
+        "Algeria",
+        "Pakistan"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What mythical bird is featured prominently on the coat of arms and flag of Ecuador?",
+      "options": [
+        "Andean Condor",
+        "Phoenix",
+        "Garuda",
+        "Thunderbird"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which European country's flag has two horizontal stripes of white and blue, famously associated with its maritime history?",
+      "options": [
         "Greece",
-        "Chile"
+        "San Marino",
+        "Malta",
+        "Cyprus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Greece?",
+      "inquiry": "Which Central American country's flag features a blue-white-blue horizontal stripe pattern with the words 'República de Centroamérica' historically inscribed?",
       "options": [
-        "Aliakmon",
-        "Loa",
-        "Tana",
-        "Aare"
+        "Honduras",
+        "El Salvador",
+        "Nicaragua",
+        "Costa Rica"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Kenya?",
+      "inquiry": "Which African nation's flag has a unique design featuring a yellow-topped sun rising over a green field with a red stripe at the bottom?",
       "options": [
-        "Mount Kenya",
-        "Dufourspitze",
-        "Aoraki Mount Cook",
-        "Hvannadalshnukur"
+        "Malawi",
+        "Rwanda",
+        "Uganda",
+        "Kenya"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "Which country's flag is the only national flag that is not rectangular or square?",
       "options": [
-        "Jordan Rift Valley",
-        "Turkey Basin",
-        "France Coast",
-        "Japan Highlands"
+        "NEPAL",
+        "BHUTAN",
+        "SWITZERLAND",
+        "VATICAN CITY"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Turkey?",
+      "inquiry": "Which country features the silhouette of an AK-47 assault rifle on its national flag?",
       "options": [
-        "Black Sea",
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Southern Ocean"
+        "MOZAMBIQUE",
+        "ANGOLA",
+        "ZIMBABWE",
+        "RWANDA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the only country in the world with a purple color on its national flag?",
+      "options": [
+        "DOMINICA",
+        "ECUADOR",
+        "NICARAGUA",
+        "BOLIVIA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features a traditional cedar tree?",
+      "options": [
+        "LEBANON",
+        "CYPRUS",
+        "JORDAN",
+        "SYRIA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag is completely red with a central green pentagram?",
+      "options": [
+        "MOROCCO",
+        "SENEGAL",
+        "TUNISIA",
+        "ALGERIA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Whose national flag depicts the sun with a face, known as the Sun of May?",
+      "options": [
+        "ARGENTINA",
+        "URUGUAY",
+        "PERU",
+        "CHILE"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag has a map of the country and two olive branches on a white background?",
+      "options": [
+        "CYPRUS",
+        "KOSOVO",
+        "BOSNIA AND HERZEGOVINA",
+        "CAMBODIA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features a dragon holding wish-fulfilling jewels?",
+      "options": [
+        "BHUTAN",
+        "CHINA",
+        "VIETNAM",
+        "THAILAND"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features the constellation of the Southern Cross over a blue disc?",
+      "options": [
+        "BRAZIL",
+        "AUSTRALIA",
+        "NEW ZEALAND",
+        "PAPUA NEW GUINEA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country has a national flag that is identical to Indonesia's, except for its dimensions?",
+      "options": [
+        "MONACO",
+        "POLAND",
+        "SINGAPORE",
+        "AUSTRIA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which African country's flag features an open book, a hoe, and a rifle?",
+      "options": [
+        "MOZAMBIQUE",
+        "ANGOLA",
+        "RWANDA",
+        "KENYA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag is the only one in the world that can be hoisted upside down as an international distress signal?",
+      "options": [
+        "PHILIPPINES",
+        "HAITI",
+        "LIECHTENSTEIN",
+        "SAN MARINO"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag depicts the ancient symbol of the Buddhist wheel of law, the Ashoka Chakra?",
+      "options": [
+        "INDIA",
+        "SRI LANKA",
+        "THAILAND",
+        "MYANMAR"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which flag features the Grand Star of Africa inside a green field?",
+      "options": [
+        "LIBYA",
+        "NIGERIA",
+        "MAURITANIA",
+        "ZAMBIA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag has a golden eagle perched on a cactus devouring a snake?",
+      "options": [
+        "MEXICO",
+        "EGYPT",
+        "BOLIVIA",
+        "ECUADOR"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which European country's flag consists of two equal horizontal bands of white and red, but is officially called 'cinnabar red' and white?",
+      "options": [
+        "MONACO",
+        "POLAND",
+        "LATVIA",
+        "MALTA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which island nation's flag depicts a unique red silhouette of a coquí frog?",
+      "options": [
+        "PUERTO RICO",
+        "DOMINICA",
+        "BARBADOS",
+        "JAMAICA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features a red maple leaf with 11 points?",
+      "options": [
+        "CANADA",
+        "DENMARK",
+        "SWEDEN",
+        "NORWAY"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Whose national flag contains the motto 'Order and Progress' (Ordem e Progresso)?",
+      "options": [
+        "BRAZIL",
+        "PORTUGAL",
+        "MOZAMBIQUE",
+        "CAPE VERDE"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag is the oldest continuously used national flag in the world?",
+      "options": [
+        "DENMARK",
+        "NETHERLANDS",
+        "SCOTLAND",
+        "FRANCE"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features a double-headed eagle borrowed from the Byzantine Empire?",
+      "options": [
+        "ALBANIA",
+        "SERBIA",
+        "MONTENEGRO",
+        "RUSSIA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag has a yellow sun with 40 rays and a traditional yurt crown (tunduk) in the center?",
+      "options": [
+        "KYRGYZSTAN",
+        "KAZAKHSTAN",
+        "MONGOLIA",
+        "UZBEKISTAN"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features a golden trident known as the Trishula?",
+      "options": [
+        "BARBADOS",
+        "INDIA",
+        "SRI LANKA",
+        "NEPAL"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features the Star of David?",
+      "options": [
+        "ISRAEL",
+        "JORDAN",
+        "LEBANON",
+        "CYPRUS"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which African country's flag is divided diagonally from the bottom hoist to the top fly with green, yellow, and red triangles?",
+      "options": [
+        "CONGO",
+        "CAMEROON",
+        "ZIMBABWE",
+        "GHANA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag is unique because the front and back sides are different?",
+      "options": [
+        "PARAGUAY",
+        "MOLDOVA",
+        "SAUDI ARABIA",
+        "BELIZE"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag depicts a large yellow sun with 32 rays on a red background?",
+      "options": [
+        "NORTH MACEDONIA",
+        "JAPAN",
+        "BANGLADESH",
+        "KYRGYZSTAN"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features the Union Jack in the canton and the Southern Cross on a light blue field?",
+      "options": [
+        "TUVALU",
+        "AUSTRALIA",
+        "FIJI",
+        "NEW ZEALAND"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features a giant yellow star in the center of a red field?",
+      "options": [
+        "VIETNAM",
+        "CHINA",
+        "ANGOLA",
+        "TURKEY"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Caribbean island's flag features a distinctive green saltire (diagonal cross) superimposed with a yellow-bordered black cross?",
+      "options": [
+        "JAMAICA",
+        "DOMINICA",
+        "SAINT LUCIA",
+        "BARBADOS"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag has a white crescent moon and a white five-pointed star on a red background, similar to Turkey's but with a reversed color scheme?",
+      "options": [
+        "TUNISIA",
+        "ALGERIA",
+        "PAKISTAN",
+        "MALAYSIA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features the National Emblem of the country, consisting of an eagle holding a ribbon with the national motto in Spanish?",
+      "options": [
+        "MEXICO",
+        "GUATEMALA",
+        "COLOMBIA",
+        "PERU"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features a blue field with the constellation of the Big Dipper and the North Star?",
+      "options": [
+        "ALASKA",
+        "AUSTRALIA",
+        "NEW ZEALAND",
+        "BRAZIL"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which small European nation's flag consists of two equal horizontal bands of blue and white, with the national coat of arms in the center?",
+      "options": [
+        "SAN MARINO",
+        "ANDORRA",
+        "LIECHTENSTEIN",
+        "VATICAN CITY"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features the 'Sun of May' and is striped in light blue and white?",
+      "options": [
+        "ARGENTINA",
+        "HONDURAS",
+        "NICARAGUA",
+        "EL SALVADOR"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features a distinctive white Maltese cross in the upper left corner?",
+      "options": [
+        "MALTA",
+        "SWITZERLAND",
+        "DENMARK",
+        "ICELAND"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which African nation's flag features a striking vertical red stripe on the left with a yellow star, and two horizontal bands of green and yellow?",
+      "options": [
+        "CAMEROON",
+        "SENEGAL",
+        "MALI",
+        "GUINEA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features a large red circle slightly offset to the hoist side on a green background?",
+      "options": [
+        "BANGLADESH",
+        "JAPAN",
+        "PALAU",
+        "GREENLAND"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features a blue field with a yellow Scandinavian cross offset to the left?",
+      "options": [
+        "SWEDEN",
+        "FINLAND",
+        "ICELAND",
+        "NORWAY"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features a white Nordic cross inside a red field, inverted from Denmark's flag?",
+      "options": [
+        "NORWAY",
+        "SWEDEN",
+        "FINLAND",
+        "ICELAND"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features the Islamic declaration of faith, the Shahada, written in Arabic script?",
+      "options": [
+        "SAUDI ARABIA",
+        "IRAN",
+        "AFGHANISTAN",
+        "IRAQ"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag is divided into three vertical stripes of green, white, and red, with a coat of arms featuring an eagle in the center?",
+      "options": [
+        "MEXICO",
+        "ITALY",
+        "HUNGARY",
+        "IRAN"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Pacific island nation's flag features a blue field with 24 white stars arranged in a circle?",
+      "options": [
+        "MICRONESIA",
+        "PALAU",
+        "NAURU",
+        "VANUATU"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features a yellow sun rising over a blue and white striped field with a red triangular canton?",
+      "options": [
+        "CEBU",
+        "THE BAHAMAS",
+        "SEYCHELLES",
+        "DJIBOUTI"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag has five horizontal bands of blue, white, red, white, and blue, with a yellow sun and four red stars in the center?",
+      "options": [
+        "HONDURAS",
+        "NICARAGUA",
+        "EL SALVADOR",
+        "COSTA RICA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features an emblem of a golden sword and two crossed curved daggers?",
+      "options": [
+        "OMAN",
+        "SAUDI ARABIA",
+        "QATAR",
+        "YEMEN"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features a large golden star on a solid red background, inspired by the flag of Vietnam?",
+      "options": [
+        "SURINAME",
+        "GHANA",
+        "CHINA",
+        "MOROCCO"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features a white cross on a red background, exactly inverted from the flag of Switzerland?",
+      "options": [
+        "DENMARK",
+        "ENGLAND",
+        "NORWAY",
+        "FINLAND"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Caribbean nation's flag has a broad black diagonal band bordered by thin yellow stripes, separating two green triangles?",
+      "options": [
+        "SAINT VINCENT AND THE GRENADINES",
+        "DOMINICA",
+        "SAINT KITTS AND NEVIS",
+        "ANTIGUA AND BARBUDA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features a yellow sun with 16 rays emerging from a blue sea on a white background?",
+      "options": [
+        "ARGENTINA",
+        "URUGUAY",
+        "GREECE",
+        "BAHAMAS"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features a red field with a black-bordered yellow triangle containing a yellow sun and a soaring bird of paradise?",
+      "options": [
+        "PAPUA NEW GUINEA",
+        "SOLOMON ISLANDS",
+        "VANUATU",
+        "FIJI"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1109,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel pays a pour capitale la ville de Paris ?",
+        "inquiry": "Quel pays africain arbore une étoile rouge sur son drapeau vert, symbolisant le socialisme et l'unité ?",
         "options": [
-          "La France",
-          "Le Japon",
-          "L'Égypte",
-          "Le Brésil"
+          "Burkina Faso",
+          "Mali",
+          "Sénégal",
+          "Cameroun"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Australie ?",
+        "inquiry": "Quel drapeau national est le plus ancien au monde à être utilisé de manière continue, remontant au moins au XIVe siècle ?",
         "options": [
-          "Le Murray",
-          "Le Saint-Laurent",
-          "Le Rhin",
-          "Le Gange"
+          "Danemark",
+          "Japon",
+          "Écosse",
+          "Suisse"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Inde ?",
+        "inquiry": "Le drapeau de quel pays sud-américain présente le Soleil de Mai, une représentation du dieu du soleil des Incas, Inti ?",
         "options": [
-          "Le Kangchenjunga",
-          "Le Grand Paradis",
-          "Le Mafadi",
-          "L'Aconcagua"
+          "Argentine",
+          "Uruguay",
+          "Pérou",
+          "Bolivie"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Le drapeau de quelle île ou nation représente un livre ouvert, une houe, un fusil et une étoile, ce qui en fait l'un des rares drapeaux dotés d'une arme à feu moderne ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la Grèce",
-          "Côte de le Chili",
-          "Hauts plateaux de le Kenya"
+          "Mozambique",
+          "Angola",
+          "Rwanda",
+          "Haïti"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Grèce ?",
+        "inquiry": "Que représentent les cinq étoiles sur le drapeau de la Chine ?",
         "options": [
-          "La Mer Égée",
-          "L'Océan Pacifique",
-          "L'Océan Indien",
-          "L'Océan Austral"
+          "Le Parti communiste et les quatre classes sociales",
+          "Les cinq plus grands groupes ethniques",
+          "Les cinq régions autonomes",
+          "Les cinq dynasties anciennes"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Wellington ?",
+        "inquiry": "Quel pays a adopté en 2004 un drapeau arborant la croix copte aux côtés du croissant islamique et de la croix chrétienne dans ses éléments de conception ?",
         "options": [
-          "La Nouvelle-Zélande",
-          "L'Islande",
-          "Le Pérou",
-          "Le Mexique"
+          "Comores",
+          "Égypte",
+          "Soudan",
+          "Mauritanie"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Pérou ?",
+        "inquiry": "Quel drapeau national est le seul au monde à être de forme carrée avec celui de la Cité du Vatican ?",
         "options": [
-          "L'Ucayali",
-          "Le Rio Grande",
-          "Le Mékong",
-          "Le Drâa"
+          "Suisse",
+          "Monaco",
+          "Liechtenstein",
+          "Saint-Marin"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Viêt Nam ?",
+        "inquiry": "Le drapeau de quelle nation des Caraïbes comporte une étoile jaune à l'intérieur d'un losange vert, placé sur un fond diagonal bleu et jaune ?",
         "options": [
-          "Le Fansipan",
-          "Le Toubkal",
-          "Le Mont Ararat",
-          "Le Mont Blanc"
+          "Saint-Vincent-et-les-Grenadines",
+          "Barbade",
+          "Grenade",
+          "Dominique"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Comment appelle-t-on le drapeau de quel pays européen, connu sous le nom de « Dannebrog », ce qui signifie le « Tissu des Danois » ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de le Japon",
-          "Côte de l'Égypte",
-          "Hauts plateaux de le Brésil"
+          "Danemark",
+          "Norvège",
+          "Suède",
+          "Finlande"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Canada ?",
+        "inquiry": "Quel pays arbore la silhouette architecturale d'Angkor Wat en bonne place sur son drapeau national ?",
         "options": [
-          "L'Océan Arctique",
-          "La Mer du Nord",
-          "L'Océan Indien",
-          "L'Océan Austral"
+          "Cambodge",
+          "Laos",
+          "Thaïlande",
+          "Myanmar"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de New Delhi ?",
+        "inquiry": "Quelle espèce d'oiseau distincte est représentée sur les armoiries situées sur le drapeau de la Dominique ?",
         "options": [
-          "L'Inde",
-          "L'Italie",
-          "L'Afrique du Sud",
-          "L'Argentine"
+          "Perroquet sisserou",
+          "Pygargue à tête blanche",
+          "Quetzal resplendissant",
+          "Condor des Andes"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Chine ?",
+        "inquiry": "Quel drapeau national est le seul à représenter un bâtiment (plus précisément une église) sur sa conception officielle ?",
         "options": [
-          "Le Yangtsé",
-          "La Glomma",
-          "Le Tage",
-          "L'Aliakmon"
+          "Saint-Marin",
+          "Andorre",
+          "Liechtenstein",
+          "Cité du Vatican"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Norvège ?",
+        "inquiry": "Quelle combinaison de couleurs caractérise le drapeau des Émirats arabes unis, reflétant les couleurs panarabes ?",
         "options": [
-          "Le Galdhøpiggen",
-          "Le Teide",
-          "Le Mont Olympe",
-          "L'Ojos del Salado"
+          "Rouge, vert, blanc et noir",
+          "Rouge, blanc et bleu",
+          "Vert, jaune et rouge",
+          "Noir, or et rouge"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Le drapeau de quel pays comporte un cèdre en son centre, symbolisant l'éternité et la constance ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Chili",
-          "Côte de le Kenya",
-          "Hauts plateaux de la Suisse"
+          "Liban",
+          "Chypre",
+          "Jordanie",
+          "Syrie"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Pérou ?",
+        "inquiry": "Le drapeau de quelle nation est unique car il présente deux motifs entièrement différents sur les faces avant et arrière ?",
         "options": [
-          "L'Océan Pacifique",
-          "Le Golfe du Mexique",
-          "La Mer de Chine Méridionale",
-          "L'Océan Austral"
+          "Paraguay",
+          "Bolivie",
+          "Équateur",
+          "Venezuela"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Lima ?",
+        "inquiry": "Le drapeau de quelle nation présente la silhouette noire d'une hutte traditionnelle locale et d'une lance sur un champ rouge, blanc et bleu ?",
         "options": [
-          "Le Pérou",
-          "Le Mexique",
-          "Le Viêt Nam",
-          "Le Maroc"
+          "Eswatini",
+          "Lesotho",
+          "Botswana",
+          "Namibie"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Égypte ?",
+        "inquiry": "Quelle forme occupe une place importante au centre du drapeau du Groenland ?",
         "options": [
-          "Le Nil",
-          "L'Amazone",
-          "Le Murray",
-          "Le Saint-Laurent"
+          "Un cercle (représentant le soleil)",
+          "Une croix",
+          "Une étoile",
+          "Un croissant"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Japon ?",
+        "inquiry": "Le drapeau de quel pays présente la silhouette du pays lui-même tracée sur un fond vert ?",
         "options": [
-          "Le Mont Fuji",
-          "Le Mont Sainte-Catherine",
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko"
+          "Chypre",
+          "Kosovo",
+          "Bosnie-Herzégovine",
+          "Érythrée"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quelle arme est représentée croisée avec une épée sur l'emblème national et le drapeau de l'Arabie saoudite ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de le Canada",
-          "Côte de l'Allemagne",
-          "Hauts plateaux de l'Inde"
+          "Aucune ; il comporte une seule épée et du texte",
+          "Un poignard courbe (khanjar)",
+          "Une lance",
+          "Un arc et des flèches"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Inde ?",
+        "inquiry": "Quel pays africain a changé son drapeau national en 2010 pour y inclure un soleil doré à 44 rayons et un bouclier africain traditionnel avec des lances ?",
         "options": [
-          "L'Océan Indien",
-          "La Mer Méditerranée",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
+          "Malawi",
+          "Rwanda",
+          "Zambie",
+          "Burundi"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Pékin ?",
+        "inquiry": "Quelle couleur manque au drapeau tricolore standard de la France ?",
         "options": [
-          "La Chine",
-          "La Norvège",
-          "L'Espagne",
-          "La Grèce"
+          "Vert",
+          "Bleu",
+          "Blanc",
+          "Rouge"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Chili ?",
+        "inquiry": "Quel pays arbore un dragon connu sous le nom de Druk sur son drapeau national diagonal jaune et orange ?",
         "options": [
-          "Le Loa",
-          "Le Tana",
-          "L'Aar",
-          "Le Waikato"
+          "Bhoutan",
+          "Sri Lanka",
+          "Népal",
+          "Mongolie"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Suisse ?",
+        "inquiry": "Le drapeau de quel pays océanien présente un motif de koru (fronde de fougère) bleu stylisé ?",
         "options": [
-          "La Pointe Dufour",
-          "L'Aoraki Mont Cook",
-          "L'Hvannadalshnjúkur",
-          "Le Huascarán"
+          "Nouvelle-Zélande (Proposition de design de drapeau)",
+          "Fidji",
+          "Tuvalu",
+          "Vanuatu"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quelle caractéristique unique apparaît sur le drapeau du Belize qui le distingue de presque tous les autres drapeaux nationaux ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Maroc",
-          "Côte de la Turquie",
-          "Hauts plateaux de la France"
+          "Il présente des figures humaines détaillées dans ses armoiries",
+          "Il est rose néon",
+          "Il a des rayures circulaires",
+          "Il est triangulaire"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Turquie ?",
+        "inquiry": "Le drapeau de quelle nation insulaire représente un soleil doré à 40 rayons au-dessus des vagues bleues et blanches de l'océan Pacifique ?",
         "options": [
-          "La Mer Noire",
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "L'Océan Austral"
+          "Kiribati",
+          "Nauru",
+          "Palaos",
+          "Îles Marshall"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Tokyo ?",
+        "inquiry": "Le drapeau de quel pays européen comporte la Croix de Bourgogne (un sautoir rouge ressemblant à des branches rustiques croisées) ?",
         "options": [
-          "Le Japon",
-          "L'Égypte",
-          "Le Brésil",
-          "L'Australie"
+          "Espagne (Historiquement et utilisé par l'armée)",
+          "France",
+          "Italie",
+          "Autriche"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Allemagne ?",
+        "inquiry": "Quel animal, traditionnellement considéré comme un symbole de force et de noblesse, tient une épée sur le drapeau du Sri Lanka ?",
         "options": [
-          "Le Rhin",
-          "Le Gange",
-          "Le Pô",
-          "Le fleuve Orange"
+          "Un lion",
+          "Un tigre",
+          "Un éléphant",
+          "Un léopard"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Inde ?",
+        "inquiry": "Le drapeau de quelle nation d'Asie centrale comporte un soleil doré à 40 rayons et un « tunduk » stylisé (la couronne d'une yurte) ?",
         "options": [
-          "Le Kangchenjunga",
-          "Le Grand Paradis",
-          "Le Mafadi",
-          "L'Aconcagua"
+          "Kirghizistan",
+          "Kazakhstan",
+          "Tadjikistan",
+          "Turkménistan"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Le drapeau de quel pays africain contient un fusil d'assaut AK-47, une houe et un livre ouvert ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Argentine",
-          "Côte de la Chine",
-          "Hauts plateaux de la Norvège"
+          "Mozambique",
+          "Angola",
+          "Zimbabwe",
+          "Ouganda"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Norvège ?",
+        "inquiry": "Quel pays possède un drapeau à fond bleu et une croix nordique jaune, historiquement influencé par le drapeau du Danemark ?",
         "options": [
-          "La Mer de Norvège",
-          "L'Océan Atlantique",
-          "La Mer Égée",
-          "L'Océan Austral"
+          "Suède",
+          "Finlande",
+          "Islande",
+          "Norvège"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Reykjavik ?",
+        "inquiry": "Quelle est la couleur de fond principale du drapeau du Pays de Galles, qui présente un dragon rouge proéminent ?",
         "options": [
-          "L'Islande",
-          "Le Pérou",
-          "Le Mexique",
-          "Le Viêt Nam"
+          "Vert et blanc",
+          "Rouge et blanc",
+          "Jaune et noir",
+          "Bleu et blanc"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Islande ?",
+        "inquiry": "Le drapeau de quel pays comporte l'« Union Jack » dans le canton, combiné à un champ bleu et à la constellation de la Croix du Sud ?",
         "options": [
-          "La Þjórsá",
-          "L'Ucayali",
-          "Le Rio Grande",
-          "Le Mékong"
+          "Australie",
+          "Nouvelle-Zélande",
+          "Fidji",
+          "Tuvalu"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Viêt Nam ?",
+        "inquiry": "Quelle caractéristique géographique unique est stylisée sur le drapeau bleu et blanc des Nations Unies ?",
         "options": [
-          "Le Fansipan",
-          "Le Toubkal",
-          "Le Mont Ararat",
-          "Le Mont Blanc"
+          "Une carte du monde centrée sur le pôle Nord",
+          "Un globe montrant uniquement les Amériques",
+          "Une projection de Mercator de l'Afrique",
+          "Une vue satellite de l'équateur"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Le drapeau de quel pays comporte un cercle rouge légèrement décalé vers la canne, représentant le soleil levant ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de l'Égypte",
-          "Côte de le Brésil",
-          "Hauts plateaux de l'Australie"
+          "Bangladesh",
+          "Japon",
+          "Palaos",
+          "Laos"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Brésil ?",
+        "inquiry": "Le drapeau de quelle nation consiste en une simple croix blanche sur fond rouge, l'inverse du drapeau suisse ?",
         "options": [
-          "L'Océan Atlantique",
-          "L'Océan Indien",
-          "L'Océan Arctique",
-          "L'Océan Austral"
+          "Danemark",
+          "Norvège",
+          "Angleterre",
+          "Grèce"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Pretoria ?",
+        "inquiry": "Le drapeau national de quel pays représente un aigle royal perçant sur un figuier de barbarie, dévorant un serpent ?",
         "options": [
-          "L'Afrique du Sud",
-          "L'Argentine",
-          "La Chine",
-          "La Norvège"
+          "Mexique",
+          "Égypte",
+          "Bolivie",
+          "Kazakhstan"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Norvège ?",
+        "inquiry": "Que représente le grand triangle bleu sur le drapeau des Philippines ?",
         "options": [
-          "La Glomma",
-          "Le Tage",
-          "L'Aliakmon",
-          "Le Loa"
+          "La liberté, l'égalité et la fraternité / le patriotisme",
+          "L'océan Pacifique",
+          "Le ciel et la liberté",
+          "Le gouvernement en place"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Grèce ?",
+        "inquiry": "Quelle petite principauté européenne possède un drapeau divisé horizontalement en bleu et rouge, avec une couronne dorée dans le coin supérieur gauche ?",
         "options": [
-          "Le Mont Olympe",
-          "L'Ojos del Salado",
-          "Le Mont Kenya",
-          "La Pointe Dufour"
+          "Liechtenstein",
+          "Monaco",
+          "Andorre",
+          "Luxembourg"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Le drapeau de quel pays comporte un soleil jaune de 32 rayons sur fond bleu clair, conçu à l'origine par Mahatma Gandhi ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Islande",
-          "Côte de le Pérou",
-          "Hauts plateaux de le Mexique"
+          "Inde (concepts d'avant l'indépendance)",
+          "Bangladesh",
+          "Pakistan",
+          "Sri Lanka"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Islande ?",
+        "inquiry": "Quel symbole important apparaît au centre du drapeau de l'Inde, remplaçant le rouet de Gandhi sur la version officielle finale ?",
         "options": [
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "Le Golfe du Mexique",
-          "L'Océan Austral"
+          "Ashoka Chakra (roue à 24 rayons)",
+          "Fleur de lotus",
+          "Silhouette de tigre",
+          "Symbole Om"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Rabat ?",
+        "inquiry": "Le drapeau de quel pays africain présente un oiseau jaune en vol connu sous le nom d'aigle pêcheur ?",
         "options": [
-          "Le Maroc",
-          "La Turquie",
-          "La France",
-          "Le Japon"
+          "Zambie",
+          "Zimbabwe",
+          "Afrique du Sud",
+          "Namibie"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Japon ?",
+        "inquiry": "Le drapeau de quelle île des Caraïbes est divisé en diagonale par une bande noire bordée de jaune, avec deux étoiles blanches à l'intérieur ?",
         "options": [
-          "Le Shinano",
-          "Le Nil",
-          "L'Amazone",
-          "Le Murray"
+          "Saint-Christophe-et-Niévès",
+          "Antigua-et-Barbuda",
+          "Dominique",
+          "Sainte-Lucie"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Brésil ?",
+        "inquiry": "Quelles sont les trois couleurs du drapeau de l'Irlande, présentées sous forme de bandes verticales ?",
         "options": [
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko",
-          "Le Mont Logan",
-          "La Zugspitze"
+          "Vert, blanc et orange",
+          "Vert, jaune et rouge",
+          "Bleu, blanc et rouge",
+          "Vert, blanc et or"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel pays possède un drapeau avec un côté hissé bleu portant un triangle jaune et neuf étoiles jaunes à cinq branches ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Canada",
-          "Côte de l'Allemagne",
-          "Hauts plateaux de l'Inde"
+          "Bosnie-Herzégovine",
+          "Kosovo",
+          "Monténégro",
+          "Albanie"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Afrique du Sud ?",
+        "inquiry": "Le drapeau de quelle nation est composé d'un grand croissant de lune blanc et d'une étoile à cinq branches sur fond rouge uni ?",
         "options": [
-          "L'Océan Atlantique",
-          "L'Océan Indien",
-          "L'Océan Pacifique",
-          "L'Océan Austral"
+          "Turquie",
+          "Tunisie",
+          "Algérie",
+          "Pakistan"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Oslo ?",
+        "inquiry": "Quel oiseau mythique est représenté en bonne place sur les armoiries et le drapeau de l'Équateur ?",
         "options": [
-          "La Norvège",
-          "L'Espagne",
-          "La Grèce",
-          "Le Chili"
+          "Condor des Andes",
+          "Phénix",
+          "Garuda",
+          "Oiseau-tonnerre"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Grèce ?",
+        "inquiry": "Le drapeau de quel pays européen comporte deux bandes horizontales de blanc et de bleu, célèbres pour leur association avec son histoire maritime ?",
         "options": [
-          "L'Aliakmon",
-          "Le Loa",
-          "Le Tana",
-          "L'Aar"
+          "Grèce",
+          "Saint-Marin",
+          "Malte",
+          "Chypre"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Pérou ?",
+        "inquiry": "Le drapeau de quel pays d'Amérique centrale présente un motif de rayures horizontales bleu-blanc-bleu avec les mots « República de Centroamérica » inscrits historiquement ?",
         "options": [
-          "Le Huascarán",
-          "Le Pic d'Orizaba",
-          "Le Fansipan",
-          "Le Toubkal"
+          "Honduras",
+          "El Salvador",
+          "Nicaragua",
+          "Costa Rica"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Le drapeau de quel pays africain présente un design unique comprenant un soleil à sommet jaune s'élevant au-dessus d'un champ vert avec une bande rouge en bas ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de le Maroc",
-          "Côte de la Turquie",
-          "Hauts plateaux de la France"
+          "Malawi",
+          "Rwanda",
+          "Ouganda",
+          "Kenya"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Japon ?",
+        "inquiry": "Quel drapeau national est le seul à n'être ni rectangulaire ni carré ?",
         "options": [
-          "L'Océan Pacifique",
-          "La Mer Méditerranée",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
+          "NÉPAL",
+          "BHOUTAN",
+          "SUISSE",
+          "CITÉ DU VATICAN"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Canberra ?",
+        "inquiry": "Quel pays arbore la silhouette d'un fusil d'assaut AK-47 sur son drapeau national ?",
         "options": [
-          "L'Australie",
-          "Le Canada",
-          "L'Allemagne",
-          "L'Inde"
+          "MOZAMBIQUE",
+          "ANGOLA",
+          "ZIMBABWE",
+          "RWANDA"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Inde ?",
+        "inquiry": "Quel est le seul pays au monde à intégrer du violet sur son drapeau national ?",
         "options": [
-          "Le Gange",
-          "Le Pô",
-          "Le fleuve Orange",
-          "Le Paraná"
+          "DOMINIQUE",
+          "ÉQUATEUR",
+          "NICARAGUA",
+          "BOLIVIE"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Afrique du Sud ?",
+        "inquiry": "Quel drapeau national arbore un cèdre traditionnel ?",
         "options": [
-          "Le Mafadi",
-          "L'Aconcagua",
-          "L'Everest",
-          "Le Galdhøpiggen"
+          "LIBAN",
+          "CHYPRE",
+          "JORDANIE",
+          "SYRIE"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel drapeau est entièrement rouge avec un pentagramme vert au centre ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de l'Espagne",
-          "Côte de la Grèce",
-          "Hauts plateaux de le Chili"
+          "MAROC",
+          "SÉNÉGAL",
+          "TUNISIE",
+          "ALGÉRIE"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Espagne ?",
+        "inquiry": "Quel drapeau national représente le soleil avec un visage, connu sous le nom de Soleil de Mai ?",
         "options": [
-          "L'Océan Atlantique",
-          "La Mer Égée",
-          "L'Océan Pacifique",
-          "L'Océan Austral"
+          "ARGENTINE",
+          "URUGUAY",
+          "PÉROU",
+          "CHILI"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Reykjavik ?",
+        "inquiry": "Quel drapeau présente la carte du pays et deux rameaux d'olivier sur fond blanc ?",
         "options": [
-          "L'Islande",
-          "Le Pérou",
-          "Le Mexique",
-          "Le Viêt Nam"
+          "CHYPRE",
+          "KOSOVO",
+          "BOSNIE-HERZÉGOVINE",
+          "CAMBODGE"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Nouvelle-Zélande ?",
+        "inquiry": "Quel drapeau représente un dragon tenant des joyaux exauçant les vœux ?",
         "options": [
-          "Le Waikato",
-          "La Þjórsá",
-          "L'Ucayali",
-          "Le Rio Grande"
+          "BHOUTAN",
+          "CHINE",
+          "VIETNAM",
+          "THAÏLANDE"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Mexique ?",
+        "inquiry": "Quel drapeau arbore la constellation de la Croix du Sud sur un disque bleu ?",
         "options": [
-          "Le Pic d'Orizaba",
-          "Le Fansipan",
-          "Le Toubkal",
-          "Le Mont Ararat"
+          "BRÉSIL",
+          "AUSTRALIE",
+          "NOUVELLE-ZÉLANDE",
+          "PAPOUASIE-NOUVELLE-GUINÉE"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quel pays a un drapeau national identique à celui de l'Indonésie, à l'exception de ses dimensions ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Égypte",
-          "Côte de le Brésil",
-          "Hauts plateaux de l'Australie"
+          "MONACO",
+          "POLOGNE",
+          "SINGAPOUR",
+          "AUTRICHE"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Égypte ?",
+        "inquiry": "Quel drapeau d'un pays africain comporte un livre ouvert, une houe et un fusil ?",
         "options": [
-          "La Mer Méditerranée",
-          "L'Océan Atlantique",
-          "L'Océan Indien",
-          "L'Océan Austral"
+          "MOZAMBIQUE",
+          "ANGOLA",
+          "RWANDA",
+          "KENYA"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Pretoria ?",
+        "inquiry": "Quel drapeau national est le seul au monde à pouvoir être hissé à l'envers comme signal de détresse international ?",
         "options": [
-          "L'Afrique du Sud",
-          "L'Argentine",
-          "La Chine",
-          "La Norvège"
+          "PHILIPPINES",
+          "HAÏTI",
+          "LIECHTENSTEIN",
+          "SAINT-MARIN"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Norvège ?",
+        "inquiry": "Quel drapeau représente l'ancien symbole de la roue de la loi bouddhiste, l'Ashoka Chakra ?",
         "options": [
-          "La Glomma",
-          "Le Tage",
-          "L'Aliakmon",
-          "Le Loa"
+          "INDE",
+          "SRI LANKA",
+          "THAÏLANDE",
+          "MYANMAR"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Chine ?",
+        "inquiry": "Quel drapeau arbore la Grande Étoile d'Afrique sur un fond vert ?",
         "options": [
-          "L'Everest",
-          "Le Galdhøpiggen",
-          "Le Teide",
-          "Le Mont Olympe"
+          "LIBYE",
+          "NIGÉRIA",
+          "MAURITANIE",
+          "ZAMBIE"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel drapeau présente un aigle royal posé sur un cactus dévorant un serpent ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Kenya",
-          "Côte de la Suisse",
-          "Hauts plateaux de la Nouvelle-Zélande"
+          "MEXIQUE",
+          "ÉGYPTE",
+          "BOLIVIE",
+          "ÉQUATEUR"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Suisse ?",
+        "inquiry": "Quel drapeau européen se compose de deux bandes horizontales égales de blanc et de rouge, officiellement appelé rouge cinabre et blanc ?",
         "options": [
-          "Le Lac Léman",
-          "L'Océan Pacifique",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
+          "MONACO",
+          "POLOGNE",
+          "LETTONIE",
+          "MALTE"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Mexico ?",
+        "inquiry": "Quel drapeau insulaire représente une silhouette rouge unique d'une grenouille coquí ?",
         "options": [
-          "Le Mexique",
-          "Le Viêt Nam",
-          "Le Maroc",
-          "La Turquie"
+          "PORTO RICO",
+          "DOMINIQUE",
+          "BARBADE",
+          "JAMAÏQUE"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Turquie ?",
+        "inquiry": "Quel drapeau arbore une feuille d'érable rouge à 11 pointes ?",
         "options": [
-          "Le Kızılırmak",
-          "La Seine",
-          "Le Shinano",
-          "Le Nil"
+          "CANADA",
+          "DANEMARK",
+          "SUÈDE",
+          "NORVÈGE"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Égypte ?",
+        "inquiry": "Quel drapeau national contient la devise « Ordre et Progrès » (Ordem e Progresso) ?",
         "options": [
-          "Le Mont Sainte-Catherine",
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko",
-          "Le Mont Logan"
+          "BRÉSIL",
+          "PORTUGAL",
+          "MOZAMBIQUE",
+          "CAP-VERT"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quel drapeau national est le plus ancien au monde à être utilisé de manière continue ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Inde",
-          "Côte de l'Italie",
-          "Hauts plateaux de l'Afrique du Sud"
+          "DANEMARK",
+          "PAYS-BAS",
+          "ÉCOSSE",
+          "FRANCE"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Chine ?",
+        "inquiry": "Quel drapeau arbore un aigle à deux têtes emprunté à l'Empire byzantin ?",
         "options": [
-          "L'Océan Pacifique",
-          "La Mer de Norvège",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
+          "ALBANIE",
+          "SERBIE",
+          "MONTÉNÉGRO",
+          "RUSSIE"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Athènes ?",
+        "inquiry": "Quel drapeau possède un soleil jaune à 40 rayons et une couronne de yourte traditionnelle (tunduk) en son centre ?",
         "options": [
-          "La Grèce",
-          "Le Chili",
-          "Le Kenya",
-          "La Suisse"
+          "KIRGHIZISTAN",
+          "KAZAKHSTAN",
+          "MONGOLIE",
+          "OUZBÉKISTAN"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Espagne ?",
+        "inquiry": "Quel drapeau arbore un trident doré connu sous le nom de Trishula ?",
         "options": [
-          "Le Tage",
-          "L'Aliakmon",
-          "Le Loa",
-          "Le Tana"
+          "BARBADE",
+          "INDE",
+          "SRI LANKA",
+          "NÉPAL"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Pérou ?",
+        "inquiry": "Quel drapeau national arbore l'Étoile de David ?",
         "options": [
-          "Le Huascarán",
-          "Le Pic d'Orizaba",
-          "Le Fansipan",
-          "Le Toubkal"
+          "ISRAËL",
+          "JORDANIE",
+          "LIBAN",
+          "CHYPRE"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel pays africain a un drapeau divisé en diagonale avec des triangles vert, jaune et rouge ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Mexique",
-          "Côte de le Viêt Nam",
-          "Hauts plateaux de le Maroc"
+          "CONGO",
+          "CAMEROUN",
+          "ZIMBABWE",
+          "GHANA"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Maroc ?",
+        "inquiry": "Quel drapeau est unique car ses faces avant et arrière sont différentes ?",
         "options": [
-          "L'Océan Atlantique",
-          "La Mer Noire",
-          "L'Océan Arctique",
-          "L'Océan Austral"
+          "PARAGUAY",
+          "MOLDAVIE",
+          "ARABIE SAOUDITE",
+          "BELIZE"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Brasília ?",
+        "inquiry": "Quel drapeau représente un grand soleil jaune à 32 rayons sur fond rouge ?",
         "options": [
-          "Le Brésil",
-          "L'Australie",
-          "Le Canada",
-          "L'Allemagne"
+          "MACÉDOINE DU NORD",
+          "JAPON",
+          "BANGLADESH",
+          "KIRGHIZISTAN"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Canada ?",
+        "inquiry": "Quel drapeau comporte l'Union Jack dans le canton et la Croix du Sud sur fond bleu clair ?",
         "options": [
-          "Le Saint-Laurent",
-          "Le Rhin",
-          "Le Gange",
-          "Le Pô"
+          "TUVALU",
+          "AUSTRALIE",
+          "FIDJI",
+          "NOUVELLE-ZÉLANDE"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Inde ?",
+        "inquiry": "Quel drapeau arbore une étoile jaune géante au centre d'un champ rouge ?",
         "options": [
-          "Le Kangchenjunga",
-          "Le Grand Paradis",
-          "Le Mafadi",
-          "L'Aconcagua"
+          "VIETNAM",
+          "CHINE",
+          "ANGOLA",
+          "TURQUIE"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quel drapeau des Caraïbes présente un sautoir vert distinctif surimposé d'une croix noire bordée de jaune ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de la Chine",
-          "Côte de la Norvège",
-          "Hauts plateaux de l'Espagne"
+          "JAMAÏQUE",
+          "DOMINIQUE",
+          "SAINTE-LUCIE",
+          "BARBADE"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Norvège ?",
+        "inquiry": "Quel drapeau possède un croissant de lune blanc et une étoile blanche à cinq branches sur fond rouge, aux couleurs inversées par rapport à la Turquie ?",
         "options": [
-          "La Mer de Norvège",
-          "L'Océan Atlantique",
-          "La Mer Égée",
-          "L'Océan Austral"
+          "TUNISIE",
+          "ALGÉRIE",
+          "PAKISTAN",
+          "MALAISIE"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Wellington ?",
+        "inquiry": "Quel drapeau présente l'emblème national du pays, composé d'un aigle tenant un ruban avec la devise nationale en espagnol ?",
         "options": [
-          "La Nouvelle-Zélande",
-          "L'Islande",
-          "Le Pérou",
-          "Le Mexique"
+          "MEXIQUE",
+          "GUATEMALA",
+          "COLOMBIE",
+          "PÉROU"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Nouvelle-Zélande ?",
+        "inquiry": "Quel drapeau présente un champ bleu avec la constellation de la Grande Ourse et l'Étoile polaire ?",
         "options": [
-          "Le Waikato",
-          "La Þjórsá",
-          "L'Ucayali",
-          "Le Rio Grande"
+          "ALASKA",
+          "AUSTRALIE",
+          "NOUVELLE-ZÉLANDE",
+          "BRÉSIL"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Turquie ?",
+        "inquiry": "Quel drapeau d'une petite nation européenne se compose de deux bandes horizontales égales de bleu et de blanc, avec les armoiries nationales au centre ?",
         "options": [
-          "Le Mont Ararat",
-          "Le Mont Blanc",
-          "Le Mont Fuji",
-          "Le Mont Sainte-Catherine"
+          "SAINT-MARIN",
+          "ANDORRE",
+          "LIECHTENSTEIN",
+          "CITÉ DU VATICAN"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel drapeau arbore le « Soleil de Mai » et est rayé de bleu clair et de blanc ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la France",
-          "Côte de le Japon",
-          "Hauts plateaux de l'Égypte"
+          "ARGENTINE",
+          "HONDURAS",
+          "NICARAGUA",
+          "SALVADOR"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Égypte ?",
+        "inquiry": "Quel drapeau comporte une croix de Malte blanche distinctive dans le coin supérieur gauche ?",
         "options": [
-          "La Mer Méditerranée",
-          "L'Océan Atlantique",
-          "L'Océan Indien",
-          "L'Océan Austral"
+          "MALTE",
+          "SUISSE",
+          "DANEMARK",
+          "ISLANDE"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Rome ?",
+        "inquiry": "Quel drapeau d'une nation africaine présente une bande verticale rouge frappée d'une étoile jaune à gauche, et deux bandes horizontales vert et jaune ?",
         "options": [
-          "L'Italie",
-          "L'Afrique du Sud",
-          "L'Argentine",
-          "La Chine"
+          "CAMEROUN",
+          "SÉNÉGAL",
+          "MALI",
+          "GUINÉE"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Afrique du Sud ?",
+        "inquiry": "Quel drapeau présente un grand cercle rouge légèrement décentré vers la hane sur fond vert ?",
         "options": [
-          "Le fleuve Orange",
-          "Le Paraná",
-          "Le Yangtsé",
-          "La Glomma"
+          "BANGLADESH",
+          "JAPON",
+          "PALAOS",
+          "GROENLAND"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Espagne ?",
+        "inquiry": "Quel drapeau présente un champ bleu avec une croix scandinave jaune décalée vers la gauche ?",
         "options": [
-          "Le Teide",
-          "Le Mont Olympe",
-          "L'Ojos del Salado",
-          "Le Mont Kenya"
+          "SUÈDE",
+          "FINLANDE",
+          "ISLANDE",
+          "NORVÈGE"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quel drapeau comporte une croix nordique blanche sur fond rouge, inversée par rapport au drapeau du Danemark ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de le Kenya",
-          "Côte de la Suisse",
-          "Hauts plateaux de la Nouvelle-Zélande"
+          "NORVÈGE",
+          "SUÈDE",
+          "FINLANDE",
+          "ISLANDE"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Islande ?",
+        "inquiry": "Quel drapeau arbore la profession de foi islamique, la Chahada, écrite en caractères arabes ?",
         "options": [
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "Le Golfe du Mexique",
-          "L'Océan Austral"
+          "ARABIE SAOUDITE",
+          "IRAN",
+          "AFGHANISTAN",
+          "IRAK"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Mexico ?",
+        "inquiry": "Quel drapeau est divisé en trois bandes verticales verte, blanche et rouge, avec des armoiries représentant un aigle au centre ?",
         "options": [
-          "Le Mexique",
-          "Le Viêt Nam",
-          "Le Maroc",
-          "La Turquie"
+          "MEXIQUE",
+          "ITALIE",
+          "HONGRIE",
+          "IRAN"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Turquie ?",
+        "inquiry": "Quel drapeau d'une nation insulaire du Pacifique présente un champ bleu avec 24 étoiles blanches disposées en cercle ?",
         "options": [
-          "Le Kızılırmak",
-          "La Seine",
-          "Le Shinano",
-          "Le Nil"
+          "MICRONÉSIE",
+          "PALAOS",
+          "NAURU",
+          "VANUATU"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Égypte ?",
+        "inquiry": "Quel drapeau présente un soleil jaune se levant sur un champ à rayures bleues et blanches avec un canton triangulaire rouge ?",
         "options": [
-          "Le Mont Sainte-Catherine",
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko",
-          "Le Mont Logan"
+          "PHILIPPINES",
+          "BAHAMAS",
+          "SEYCHELLES",
+          "DJIBOUTI"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel drapeau possède cinq bandes horizontales bleue, blanche, rouge, blanche et bleue, avec un soleil jaune et quatre étoiles rouges au centre ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de l'Inde",
-          "Côte de l'Italie",
-          "Hauts plateaux de l'Afrique du Sud"
+          "HONDURAS",
+          "NICARAGUA",
+          "SALVADOR",
+          "COSTA RICA"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Afrique du Sud ?",
+        "inquiry": "Quel drapeau présente un emblème composé d'un sabre doré et de deux poignets incurvés croisés ?",
         "options": [
-          "L'Océan Atlantique",
-          "L'Océan Indien",
-          "L'Océan Pacifique",
-          "L'Océan Austral"
+          "OMAN",
+          "ARABIE SAOUDITE",
+          "QATAR",
+          "YÉMEN"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Oslo ?",
+        "inquiry": "Quel drapeau arbore une grande étoile dorée sur fond rouge uni, inspiré du drapeau du Vietnam ?",
         "options": [
-          "La Norvège",
-          "L'Espagne",
-          "La Grèce",
-          "Le Chili"
+          "SURINAME",
+          "GHANA",
+          "CHINE",
+          "MAROC"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Grèce ?",
+        "inquiry": "Quel drapeau comporte une croix blanche sur fond rouge, exactement inversée par rapport au drapeau de la Suisse ?",
         "options": [
-          "L'Aliakmon",
-          "Le Loa",
-          "Le Tana",
-          "L'Aar"
+          "DANEMARK",
+          "ANGLETERRE",
+          "NORVÈGE",
+          "FINLANDE"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Kenya ?",
+        "inquiry": "Quel drapeau d'une nation des Caraïbes possède une large bande diagonale noire bordée de fines rayures jaunes, séparant deux triangles verts ?",
         "options": [
-          "Le Mont Kenya",
-          "La Pointe Dufour",
-          "L'Aoraki Mont Cook",
-          "L'Hvannadalshnjúkur"
+          "SAINT-VINCENT-ET-LES-GRENADINES",
+          "DOMINIQUE",
+          "SAINT-KITTS-ET-NEVIS",
+          "ANTIGUA-ET-BARBUDA"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quel drapeau présente un soleil jaune à 16 rayons émergeant d'une mer bleue sur fond blanc ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de la Turquie",
-          "Côte de la France",
-          "Hauts plateaux de le Japon"
+          "ARGENTINE",
+          "URUGUAY",
+          "GRÈCE",
+          "BAHAMAS"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Turquie ?",
+        "inquiry": "Quel drapeau présente un champ rouge avec un triangle jaune bordé de noir contenant un soleil jaune et un oiseau de paradis en vol ?",
         "options": [
-          "La Mer Noire",
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "L'Océan Austral"
+          "PAPOUASIE-NOUVELLE-GUINÉE",
+          "ÎLES SALOMON",
+          "VANUATU",
+          "FIDJI"
         ]
       }
     ]

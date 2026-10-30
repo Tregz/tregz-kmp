@@ -1,1106 +1,1111 @@
 {
   "name": "Canadian Rockies & Continental Ranges: Columbia Icefield, Athabasca & Glacial Canyons",
+  "nameFr": "Rocheuses Canadiennes : Champ de Glace Columbia et Canyons Glaciaires",
   "slug": "canadian-rockies-continental-ranges-columbia-icefield-athabasca-glacial-canyons",
   "category": "geography",
+  "tags": [
+    "mountains",
+    "canada"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T23:29:11.438Z",
+  "created_at": "2026-10-28T02:11:37.780Z",
   "questions": [
     {
-      "inquiry": "Which country is home to the capital city of Paris?",
+      "inquiry": "Which vast icefield, the largest in the Rocky Mountains, straddles the boundary between Banff and Jasper National Parks?",
       "options": [
-        "France",
+        "Columbia Icefield",
+        "Wapta Icefield",
+        "Clemenceau Icefield",
+        "Chaba Icefield"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Roughly how large is the Columbia Icefield?",
+      "options": [
+        "About 325 square kilometres",
+        "About 75 square kilometres",
+        "About 900 square kilometres",
+        "About 2,000 square kilometres"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the approximate maximum thickness of the ice in the Columbia Icefield?",
+      "options": [
+        "About 365 metres",
+        "About 40 metres",
+        "About 1,200 metres",
+        "About 90 metres"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How many major outlet glaciers does the Columbia Icefield feed?",
+      "options": [
+        "Eight",
+        "Three",
+        "Twelve",
+        "Twenty"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Approximately how long is the Athabasca Glacier, the most visited outlet of the Columbia Icefield?",
+      "options": [
+        "About 6 kilometres",
+        "About 800 metres",
+        "About 22 kilometres",
+        "About 45 kilometres"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Since the late 19th century, how far has the toe of the Athabasca Glacier retreated?",
+      "options": [
+        "More than 1.5 kilometres",
+        "About 50 metres",
+        "About 12 kilometres",
+        "It has not retreated at all"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which summit beside the Columbia Icefield is considered the hydrological apex of North America?",
+      "options": [
+        "Snow Dome",
+        "Mount Kitchener",
+        "Mount Stutfield",
+        "Mount Saskatchewan"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Meltwater from Snow Dome can flow toward which three destinations?",
+      "options": [
+        "The Pacific Ocean, the Arctic Ocean and Hudson Bay",
+        "The Pacific Ocean, the Gulf of Mexico and Hudson Bay",
+        "The Gulf of Mexico, the Arctic Ocean and the Atlantic Ocean",
+        "Hudson Bay, the Gulf of St. Lawrence and the Pacific Ocean"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Via the Athabasca and Mackenzie rivers, meltwater from the Athabasca Glacier ultimately reaches which ocean?",
+      "options": [
+        "The Arctic Ocean",
+        "The Pacific Ocean",
+        "The Atlantic Ocean",
+        "The Gulf of Mexico"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The Saskatchewan Glacier feeds the North Saskatchewan River, whose waters eventually drain into which body of water?",
+      "options": [
+        "Hudson Bay",
+        "The Pacific Ocean",
+        "The Beaufort Sea",
+        "The Gulf of Mexico"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Meltwater from the Columbia Icefield's western flank reaches the Pacific Ocean through which major river?",
+      "options": [
+        "The Columbia River",
+        "The Fraser River",
+        "The Skeena River",
+        "The Yukon River"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which British mountaineer and chemist first reached the Columbia Icefield region in 1898 and helped reveal its extent?",
+      "options": [
+        "J. Norman Collie",
+        "Edward Whymper",
+        "James Outram",
+        "Arthur Wheeler"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which enormous cave system, beneath the Columbia Icefield's edge, is among the longest and deepest in Canada?",
+      "options": [
+        "Castleguard Cave",
+        "Rat's Nest Cave",
+        "Nakimu Caves",
+        "Cave and Basin"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which outlet glacier of the Columbia Icefield is the source of the North Saskatchewan River?",
+      "options": [
+        "Saskatchewan Glacier",
+        "Dome Glacier",
+        "Stutfield Glacier",
+        "Crowfoot Glacier"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What kind of oversized-tire vehicles carry visitors onto the Athabasca Glacier?",
+      "options": [
+        "Ice Explorers",
+        "Snowmobiles",
+        "Dog sleds",
+        "Aerial cable cars"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which scenic highway, numbered Highway 93, runs alongside the Columbia Icefield?",
+      "options": [
+        "The Icefield Parkway",
+        "The Bow Valley Parkway",
+        "The Yellowhead Highway",
+        "The Kootenay Parkway"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "About how long is the Icefield Parkway?",
+      "options": [
+        "About 232 kilometres",
+        "About 120 kilometres",
+        "About 340 kilometres",
+        "About 450 kilometres"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which two communities does the Icefield Parkway connect?",
+      "options": [
+        "Lake Louise and Jasper",
+        "Banff and Canmore",
+        "Golden and Revelstoke",
+        "Calgary and Edmonton"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which pass on the Icefield Parkway marks the boundary between Banff and Jasper National Parks?",
+      "options": [
+        "Sunwapta Pass",
+        "Bow Summit",
+        "Vermilion Pass",
+        "Kicking Horse Pass"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "From which parkway viewpoint near Bow Summit is the turquoise Peyto Lake famously seen?",
+      "options": [
+        "Peyto Lake Viewpoint",
+        "Mount Edith Cavell Viewpoint",
+        "Tangle Ridge Viewpoint",
+        "Wilcox Pass Viewpoint"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "At Saskatchewan River Crossing, the North Saskatchewan River is joined by which two other rivers?",
+      "options": [
+        "The Howse and the Mistaya",
+        "The Bow and the Spray",
+        "The Maligne and the Miette",
+        "The Kicking Horse and the Beaverfoot"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which cliff face along the Icefield Parkway, laced with seasonal streams and ice, is nicknamed the Weeping Wall?",
+      "options": [
+        "The flank of Cirrus Mountain",
+        "The flank of Mount Rundle",
+        "The flank of Mount Temple",
+        "The flank of Castle Mountain"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the name of the glass-floored lookout platform built over the Sunwapta Valley in 2014?",
+      "options": [
+        "Glacier Skywalk",
+        "Sky Bridge",
+        "Cliffhanger Walk",
+        "Icefield Overlook"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which trail near the Columbia Icefield climbs to a ridge offering views of the Athabasca Glacier and Mount Athabasca?",
+      "options": [
+        "Wilcox Pass",
+        "Plain of Six Glaciers",
+        "Larch Valley",
+        "Berg Lake Trail"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the highest peak in the Canadian Rockies?",
+      "options": [
+        "Mount Robson",
+        "Mount Columbia",
+        "Mount Assiniboine",
+        "Mount Alberta"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which province does Mount Robson, rising to about 3,954 metres, stand?",
+      "options": [
+        "British Columbia",
+        "Alberta",
+        "Saskatchewan",
+        "Yukon"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Mount Columbia, at about 3,747 metres, holds which distinction?",
+      "options": [
+        "Highest peak in Alberta",
+        "Highest peak in British Columbia",
+        "Highest peak in Banff National Park",
+        "Highest peak in Yoho National Park"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which pair of climbers made the first ascent of Mount Athabasca in 1898?",
+      "options": [
+        "J. Norman Collie and Hermann Woolley",
+        "Conrad Kain and Albert MacCarthy",
+        "James Outram and Christian Kaufmann",
+        "Edward Feuz and Walter Wilcox"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Who made the first ascent of Mount Columbia in 1902 with the Swiss guide Christian Kaufmann?",
+      "options": [
+        "James Outram",
+        "J. Norman Collie",
+        "Mary Schäffer",
+        "Tom Wilson"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Austrian-born guide led the 1913 first ascent of Mount Robson?",
+      "options": [
+        "Conrad Kain",
+        "Christian Häsler",
+        "Edward Feuz",
+        "Rudolph Aemmer"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which pyramid-shaped peak, about 3,618 metres, is nicknamed the \"Matterhorn of the Rockies\"?",
+      "options": [
+        "Mount Assiniboine",
+        "Mount Temple",
+        "Mount Forbes",
+        "Mount Fryatt"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Mount Edith Cavell, near Jasper, honours a nurse of which nationality executed in 1915 during the First World War?",
+      "options": [
+        "British",
+        "Canadian",
+        "French",
+        "Belgian"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which glacier, shaped like outstretched wings, hangs on the north face of Mount Edith Cavell?",
+      "options": [
+        "Angel Glacier",
+        "Peyto Glacier",
+        "Crowfoot Glacier",
+        "Victoria Glacier"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The formidable Mount Alberta was first climbed in 1925 by an expedition from which country?",
+      "options": [
         "Japan",
-        "Egypt",
-        "Brazil"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Brazil?",
-      "options": [
-        "Amazon",
-        "Murray",
-        "Saint Lawrence",
-        "Rhine"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Italy?",
-      "options": [
-        "Gran Paradiso",
-        "Mafadi",
-        "Aconcagua",
-        "Mount Everest"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Norway Basin",
-        "Spain Coast",
-        "Greece Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Norway?",
-      "options": [
-        "Norwegian Sea",
-        "Atlantic Ocean",
-        "Aegean Sea",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Wellington?",
-      "options": [
-        "New Zealand",
-        "Iceland",
-        "Peru",
-        "Mexico"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Iceland?",
-      "options": [
-        "Thjorsa",
-        "Ucayali",
-        "Rio Grande",
-        "Mekong"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Mexico?",
-      "options": [
-        "Pico de Orizaba",
-        "Fansipan",
-        "Toubkal",
-        "Mount Ararat"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "France Basin",
-        "Japan Coast",
-        "Egypt Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Brazil?",
-      "options": [
-        "Atlantic Ocean",
-        "Indian Ocean",
-        "Arctic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Rome?",
-      "options": [
-        "Italy",
-        "South Africa",
-        "Argentina",
-        "China"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Norway?",
-      "options": [
-        "Glomma",
-        "Tagus",
-        "Aliakmon",
-        "Loa"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Norway?",
-      "options": [
-        "Galdhøpiggen",
-        "Teide",
-        "Mount Olympus",
-        "Ojos del Salado"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "New Zealand Basin",
-        "Iceland Coast",
-        "Peru Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Mexico?",
-      "options": [
-        "Gulf of Mexico",
-        "South China Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Hanoi?",
-      "options": [
-        "Vietnam",
-        "Morocco",
-        "Turkey",
-        "France"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Turkey?",
-      "options": [
-        "Kizilirmak",
-        "Seine",
-        "Shinano",
-        "Nile"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Egypt?",
-      "options": [
-        "Mount Catherine",
-        "Pico da Neblina",
-        "Mount Kosciuszko",
-        "Mount Logan"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "India Basin",
-        "Italy Coast",
-        "South Africa Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of India?",
-      "options": [
-        "Indian Ocean",
-        "Mediterranean Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Oslo?",
-      "options": [
-        "Norway",
-        "Spain",
-        "Greece",
-        "Chile"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Spain?",
-      "options": [
-        "Tagus",
-        "Aliakmon",
-        "Loa",
-        "Tana"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in New Zealand?",
-      "options": [
-        "Aoraki Mount Cook",
-        "Hvannadalshnukur",
-        "Huascaran",
-        "Pico de Orizaba"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Peru Basin",
-        "Mexico Coast",
-        "Vietnam Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of France?",
-      "options": [
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Mediterranean Sea",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Cairo?",
-      "options": [
-        "Egypt",
-        "Brazil",
-        "Australia",
-        "Canada"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Germany?",
-      "options": [
-        "Rhine",
-        "Ganges",
-        "Po",
-        "Orange"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Italy?",
-      "options": [
-        "Gran Paradiso",
-        "Mafadi",
-        "Aconcagua",
-        "Mount Everest"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Norway Basin",
-        "Spain Coast",
-        "Greece Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Kenya?",
-      "options": [
-        "Indian Ocean",
-        "Lake Geneva",
-        "Pacific Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Wellington?",
-      "options": [
-        "New Zealand",
-        "Iceland",
-        "Peru",
-        "Mexico"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Peru?",
-      "options": [
-        "Ucayali",
-        "Rio Grande",
-        "Mekong",
-        "Draa"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Vietnam?",
-      "options": [
-        "Fansipan",
-        "Toubkal",
-        "Mount Ararat",
-        "Mont Blanc"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "France Basin",
-        "Japan Coast",
-        "Egypt Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Germany?",
-      "options": [
-        "North Sea",
-        "Indian Ocean",
-        "Mediterranean Sea",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Rome?",
-      "options": [
-        "Italy",
-        "South Africa",
-        "Argentina",
-        "China"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering China?",
-      "options": [
-        "Yangtze",
-        "Glomma",
-        "Tagus",
-        "Aliakmon"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Norway?",
-      "options": [
-        "Galdhøpiggen",
-        "Teide",
-        "Mount Olympus",
-        "Ojos del Salado"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Iceland Basin",
-        "Peru Coast",
-        "Mexico Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Iceland?",
-      "options": [
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Gulf of Mexico",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Hanoi?",
-      "options": [
-        "Vietnam",
-        "Morocco",
-        "Turkey",
-        "France"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Morocco?",
-      "options": [
-        "Draa",
-        "Kizilirmak",
-        "Seine",
-        "Shinano"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Canada?",
-      "options": [
-        "Mount Logan",
-        "Zugspitze",
-        "Kangchenjunga",
-        "Gran Paradiso"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Germany Basin",
-        "India Coast",
-        "Italy Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Argentina?",
-      "options": [
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Norwegian Sea",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Buenos Aires?",
-      "options": [
-        "Argentina",
-        "China",
-        "Norway",
-        "Spain"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Kenya?",
-      "options": [
-        "Tana",
-        "Aare",
-        "Waikato",
-        "Thjorsa"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Kenya?",
-      "options": [
-        "Mount Kenya",
-        "Dufourspitze",
-        "Aoraki Mount Cook",
-        "Hvannadalshnukur"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Morocco Basin",
-        "Turkey Coast",
-        "France Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of France?",
-      "options": [
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Mediterranean Sea",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Paris?",
-      "options": [
-        "France",
-        "Japan",
-        "Egypt",
-        "Brazil"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering India?",
-      "options": [
-        "Ganges",
-        "Po",
-        "Orange",
-        "Paraná"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Argentina?",
-      "options": [
-        "Aconcagua",
-        "Mount Everest",
-        "Galdhøpiggen",
-        "Teide"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Norway Basin",
-        "Spain Coast",
-        "Greece Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Norway?",
-      "options": [
-        "Norwegian Sea",
-        "Atlantic Ocean",
-        "Aegean Sea",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Santiago?",
-      "options": [
-        "Chile",
-        "Kenya",
         "Switzerland",
-        "New Zealand"
+        "Austria",
+        "United States"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering New Zealand?",
+      "inquiry": "Which 3,543-metre peak is the highest in the Lake Louise area?",
       "options": [
-        "Waikato",
-        "Thjorsa",
-        "Ucayali",
-        "Rio Grande"
+        "Mount Temple",
+        "Mount Victoria",
+        "Mount Lefroy",
+        "Mount Whyte"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Turkey?",
+      "inquiry": "Which peak beside the Athabasca Glacier is named after the British field marshal Horatio Herbert Kitchener?",
       "options": [
-        "Mount Ararat",
-        "Mont Blanc",
-        "Mount Fuji",
-        "Mount Catherine"
+        "Mount Kitchener",
+        "Mount Andromeda",
+        "Mount Athabasca",
+        "Mount Stutfield"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "Which neighbouring peak is named for the princess of Greek myth chained to a rock?",
       "options": [
-        "Jordan Rift Valley",
-        "Australia Basin",
-        "Canada Coast",
-        "Germany Highlands"
+        "Mount Andromeda",
+        "Mount Kitchener",
+        "Mount Persephone",
+        "Mount Antigone"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Canada?",
+      "inquiry": "Approximately how high is Mount Athabasca?",
       "options": [
-        "Arctic Ocean",
-        "North Sea",
-        "Indian Ocean",
-        "Southern Ocean"
+        "About 3,491 metres",
+        "About 2,650 metres",
+        "About 4,200 metres",
+        "About 3,000 metres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Ottawa?",
+      "inquiry": "Which Banff landmark was renamed Mount Eisenhower in 1946 before reverting to its original name in 1979?",
       "options": [
-        "Canada",
-        "Germany",
-        "India",
-        "Italy"
+        "Castle Mountain",
+        "Mount Rundle",
+        "Cascade Mountain",
+        "Mount Norquay"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Norway?",
+      "inquiry": "Which fur-trade route over the Continental Divide, west of Jasper, was used by David Thompson's brigades from 1811?",
       "options": [
-        "Glomma",
-        "Tagus",
-        "Aliakmon",
-        "Loa"
+        "Athabasca Pass",
+        "Kicking Horse Pass",
+        "Crowsnest Pass",
+        "Vermilion Pass"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Chile?",
+      "inquiry": "Which pass did David Thompson cross in 1807, becoming the first to take the fur trade over the Rockies there?",
       "options": [
-        "Ojos del Salado",
-        "Mount Kenya",
-        "Dufourspitze",
-        "Aoraki Mount Cook"
+        "Howse Pass",
+        "Yellowhead Pass",
+        "Rogers Pass",
+        "Akamina Pass"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "Which low pass on the Alberta–British Columbia border carries Highway 16 and a transcontinental rail line?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Switzerland Basin",
-        "New Zealand Coast",
-        "Iceland Highlands"
+        "Yellowhead Pass",
+        "Sunwapta Pass",
+        "Bow Summit",
+        "Pipestone Pass"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Mexico?",
+      "inquiry": "How did Kicking Horse Pass get its name after the 1858 Palliser expedition?",
       "options": [
-        "Gulf of Mexico",
-        "South China Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
+        "A horse kicked the geologist James Hector",
+        "A horse fell into the river",
+        "A horse kicked a Cree guide",
+        "A horse stampeded a camp"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Ankara?",
+      "inquiry": "What engineering feature did the Canadian Pacific Railway build in Yoho in 1909 to ease the steep Big Hill?",
       "options": [
-        "Turkey",
-        "France",
-        "Japan",
-        "Egypt"
+        "The Spiral Tunnels",
+        "The Connaught Tunnel",
+        "The Rogers Pass Snowsheds",
+        "The Hell's Gate Bridge"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Japan?",
+      "inquiry": "Rogers Pass, crossed by the Trans-Canada Highway, cuts through which mountain range?",
       "options": [
-        "Shinano",
-        "Nile",
-        "Amazon",
-        "Murray"
+        "The Selkirk Mountains",
+        "The Rocky Mountains",
+        "The Purcell Mountains",
+        "The Monashee Mountains"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Brazil?",
+      "inquiry": "Which long valley separates the Canadian Rockies from the Columbia Mountains to the west?",
       "options": [
-        "Pico da Neblina",
-        "Mount Kosciuszko",
-        "Mount Logan",
-        "Zugspitze"
+        "The Rocky Mountain Trench",
+        "The Okanagan Valley",
+        "The Bow Valley",
+        "The Peace River Valley"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "Which of these ranges is NOT part of the Columbia Mountains?",
       "options": [
-        "Jordan Rift Valley",
-        "Germany Basin",
-        "India Coast",
-        "Italy Highlands"
+        "The Front Ranges",
+        "The Selkirks",
+        "The Purcells",
+        "The Monashees"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of China?",
+      "inquiry": "Which 1903 disaster in the Crowsnest Pass buried part of a mining town beneath limestone from Turtle Mountain?",
       "options": [
-        "Pacific Ocean",
-        "Norwegian Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
+        "The Frank Slide",
+        "The Hope Slide",
+        "The Kinbasket Flood",
+        "The Lake Louise Avalanche"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Madrid?",
+      "inquiry": "Which pass links Banff and Kootenay National Parks along Highway 93 South?",
       "options": [
-        "Spain",
-        "Greece",
-        "Chile",
-        "Kenya"
+        "Vermilion Pass",
+        "Sunwapta Pass",
+        "Athabasca Pass",
+        "Roger's Pass"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Spain?",
+      "inquiry": "Along most of its length, the Alberta–British Columbia boundary follows which natural feature?",
       "options": [
-        "Tagus",
-        "Aliakmon",
-        "Loa",
-        "Tana"
+        "The Continental Divide",
+        "The Bow River",
+        "The 49th parallel",
+        "The Rocky Mountain Trench"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Switzerland?",
+      "inquiry": "About how deep is the limestone gorge of Maligne Canyon near Jasper at its deepest?",
       "options": [
-        "Dufourspitze",
-        "Aoraki Mount Cook",
-        "Hvannadalshnukur",
-        "Huascaran"
+        "About 50 metres",
+        "About 8 metres",
+        "About 120 metres",
+        "About 300 metres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "What does the French word \"maligne\", in the names of Maligne Canyon and Maligne Lake, mean?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Mexico Basin",
-        "Vietnam Coast",
-        "Morocco Highlands"
+        "Wicked",
+        "Winding",
+        "Sacred",
+        "Silent"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Japan?",
+      "inquiry": "Which Jesuit missionary is credited with naming the Maligne River after its treacherous crossing in 1846?",
       "options": [
-        "Pacific Ocean",
-        "Mediterranean Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
+        "Pierre-Jean De Smet",
+        "Jacques Marquette",
+        "Albert Lacombe",
+        "Jean de Brébeuf"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Cairo?",
+      "inquiry": "Which Banff National Park canyon, with catwalks bolted to its walls, leads to the Lower and Upper Falls?",
       "options": [
-        "Egypt",
-        "Brazil",
-        "Australia",
-        "Canada"
+        "Johnston Canyon",
+        "Mistaya Canyon",
+        "Marble Canyon",
+        "Sinclair Canyon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering India?",
+      "inquiry": "Beyond Johnston Canyon's Upper Falls, a trail leads to which cluster of cold, colourful mineral springs?",
       "options": [
-        "Ganges",
-        "Po",
-        "Orange",
-        "Paraná"
+        "The Ink Pots",
+        "The Paint Pots",
+        "The Cave and Basin",
+        "The Miette Springs"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Italy?",
+      "inquiry": "Which narrow canyon near Saskatchewan River Crossing is cut through limestone by the Mistaya River?",
       "options": [
-        "Gran Paradiso",
-        "Mafadi",
-        "Aconcagua",
-        "Mount Everest"
+        "Mistaya Canyon",
+        "Maligne Canyon",
+        "Box Canyon",
+        "Sunwapta Canyon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "The name Mistaya, from a First Nations word, refers to which animal?",
       "options": [
-        "Jordan Rift Valley",
-        "Greece Basin",
-        "Chile Coast",
-        "Kenya Highlands"
+        "The grizzly bear",
+        "The mountain goat",
+        "The wolf",
+        "The elk"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Kenya?",
+      "inquiry": "About how high is Athabasca Falls, a thundering cascade of the Athabasca River near Jasper?",
       "options": [
-        "Indian Ocean",
-        "Lake Geneva",
-        "Pacific Ocean",
-        "Southern Ocean"
+        "About 23 metres",
+        "About 5 metres",
+        "About 80 metres",
+        "About 150 metres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Bern?",
+      "inquiry": "The Athabasca River has sculpted potholes and gorges at Athabasca Falls through which very hard rock?",
       "options": [
-        "Switzerland",
-        "New Zealand",
-        "Iceland",
-        "Peru"
+        "Quartzite",
+        "Sandstone",
+        "Chalk",
+        "Shale"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Peru?",
+      "inquiry": "Which falls on the Sunwapta River, near its junction with the Athabasca, lie just off the Icefield Parkway?",
       "options": [
-        "Ucayali",
-        "Rio Grande",
-        "Mekong",
-        "Draa"
+        "Sunwapta Falls",
+        "Bridal Veil Falls",
+        "Takakkaw Falls",
+        "Wapta Falls"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in France?",
+      "inquiry": "The Stoney Nakoda name Sunwapta is usually translated as what?",
       "options": [
-        "Mont Blanc",
-        "Mount Fuji",
-        "Mount Catherine",
-        "Pico da Neblina"
+        "Turbulent river",
+        "Frozen lake",
+        "Blue water",
+        "Sleeping bear"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "Which canyon in Kootenay National Park, carved by Tokumm Creek, is a narrow limestone gorge crossed by footbridges?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Egypt Basin",
-        "Brazil Coast",
-        "Australia Highlands"
+        "Marble Canyon",
+        "Johnston Canyon",
+        "Sinclair Canyon",
+        "Maligne Canyon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Canada?",
+      "inquiry": "Near Marble Canyon, the Paint Pots are famous for what natural material?",
       "options": [
-        "Arctic Ocean",
-        "North Sea",
-        "Indian Ocean",
-        "Southern Ocean"
+        "Iron-oxide ochre",
+        "Volcanic obsidian",
+        "Rose quartz",
+        "Black coal"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Pretoria?",
+      "inquiry": "Which red-walled gorge forms the western entrance to Kootenay National Park near Radium Hot Springs?",
       "options": [
-        "South Africa",
-        "Argentina",
-        "China",
-        "Norway"
+        "Sinclair Canyon",
+        "Johnston Canyon",
+        "Mistaya Canyon",
+        "Marble Canyon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering South Africa?",
+      "inquiry": "Which Yoho National Park waterfall, plunging about 373 metres, is among the highest in Canada?",
       "options": [
-        "Orange",
-        "Paraná",
-        "Yangtze",
-        "Glomma"
+        "Takakkaw Falls",
+        "Wapta Falls",
+        "Athabasca Falls",
+        "Sunwapta Falls"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Greece?",
+      "inquiry": "What does the Cree word Takakkaw mean?",
       "options": [
-        "Mount Olympus",
-        "Ojos del Salado",
-        "Mount Kenya",
-        "Dufourspitze"
+        "It is magnificent",
+        "Place of ice",
+        "Falling spirit",
+        "Silver water"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "Takakkaw Falls is fed by meltwater from which glacier?",
       "options": [
-        "Jordan Rift Valley",
-        "Iceland Basin",
-        "Peru Coast",
-        "Mexico Highlands"
+        "Daly Glacier",
+        "Athabasca Glacier",
+        "Peyto Glacier",
+        "Saskatchewan Glacier"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Mexico?",
+      "inquiry": "Which Yoho feature is a rock formation where the Kicking Horse River has carved a channel beneath a bridge of rock?",
       "options": [
-        "Gulf of Mexico",
-        "South China Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
+        "The Natural Bridge",
+        "The Spiral Arch",
+        "The Emerald Gate",
+        "The Hector Span"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Rabat?",
+      "inquiry": "Which Jasper-area lake drains each autumn through underground karst passages and refills by spring?",
       "options": [
-        "Morocco",
-        "Turkey",
-        "France",
-        "Japan"
+        "Medicine Lake",
+        "Pyramid Lake",
+        "Patricia Lake",
+        "Lac Beauvert"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Morocco?",
+      "inquiry": "What are the swirling, drilled cylindrical hollows found in rock of canyons like Maligne called?",
       "options": [
-        "Draa",
-        "Kizilirmak",
-        "Seine",
-        "Shinano"
+        "Potholes",
+        "Hoodoos",
+        "Cirques",
+        "Erratics"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Canada?",
+      "inquiry": "What is a valley whose floor sits high above the main valley, so its stream plunges as a waterfall, called?",
       "options": [
-        "Mount Logan",
-        "Zugspitze",
-        "Kangchenjunga",
-        "Gran Paradiso"
+        "A hanging valley",
+        "A fault valley",
+        "A rift valley",
+        "A blind valley"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "Which fine glacier-ground sediment suspended in meltwater gives Peyto Lake its turquoise colour?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "India Basin",
-        "Italy Coast",
-        "South Africa Highlands"
+        "Rock flour",
+        "Volcanic ash",
+        "Algal bloom",
+        "Limestone gravel"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of China?",
+      "inquiry": "What is the characteristic cross-section of a valley carved by a glacier?",
       "options": [
-        "Pacific Ocean",
-        "Norwegian Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
+        "U-shaped",
+        "V-shaped",
+        "Flat and wide",
+        "Zigzag"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Buenos Aires?",
+      "inquiry": "What is the bowl-shaped hollow at the head of a glacial valley called?",
       "options": [
-        "Argentina",
-        "China",
-        "Norway",
-        "Spain"
+        "A cirque",
+        "A kettle",
+        "An esker",
+        "A drumlin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Switzerland?",
+      "inquiry": "What do geologists call a pyramidal peak sculpted by several cirques, like Mount Assiniboine?",
       "options": [
-        "Aare",
-        "Waikato",
-        "Thjorsa",
-        "Ucayali"
+        "A glacial horn",
+        "A butte",
+        "A tor",
+        "A mesa"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Iceland?",
+      "inquiry": "What are the deep cracks that open in the moving ice of the Athabasca Glacier called?",
       "options": [
-        "Hvannadalshnukur",
-        "Huascaran",
-        "Pico de Orizaba",
-        "Fansipan"
+        "Crevasses",
+        "Moulins",
+        "Seracs",
+        "Moraines"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "The ridges of rock debris marking the Athabasca Glacier's former advances are called what?",
       "options": [
-        "Jordan Rift Valley",
-        "Turkey Basin",
-        "France Coast",
-        "Japan Highlands"
+        "Moraines",
+        "Eskers",
+        "Arêtes",
+        "Nunataks"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Turkey?",
+      "inquiry": "In a glacier, what is the zone where melting exceeds snow accumulation called?",
       "options": [
-        "Black Sea",
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Southern Ocean"
+        "The ablation zone",
+        "The accumulation zone",
+        "The firn line",
+        "The bergschrund"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "After whom was Lake Louise named in 1884?",
+      "options": [
+        "Princess Louise Caroline Alberta",
+        "Queen Victoria",
+        "Louise de Bourbon",
+        "Louise Schäffer"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Peyto Lake is named after which Banff-area outfitter and guide?",
+      "options": [
+        "Bill Peyto",
+        "Tom Wilson",
+        "Jim Brewster",
+        "Jimmy Simpson"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Bow Lake, below the Wapta Icefield's Bow Glacier, is the source of which river that later flows through Calgary?",
+      "options": [
+        "The Bow River",
+        "The Elbow River",
+        "The Red Deer River",
+        "The Athabasca River"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which island, resembling a canoe-shaped spit of land, is the most photographed feature of Maligne Lake?",
+      "options": [
+        "Spirit Island",
+        "Moose Island",
+        "Eagle Island",
+        "Medicine Island"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which woman, with Mollie Adams and guide Sampson Beaver, explored Maligne Lake in 1908 and helped map it?",
+      "options": [
+        "Mary Schäffer",
+        "Mary Vaux",
+        "Gertrude Benham",
+        "Georgia Engelhard"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which lake, set in the Valley of the Ten Peaks, appeared on the back of the Canadian twenty-dollar bill in the 1969 and 1979 series?",
+      "options": [
+        "Moraine Lake",
+        "Lake Louise",
+        "Emerald Lake",
+        "Peyto Lake"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Who named Moraine Lake in 1899, mistaking the rockpile damming it for a glacial moraine?",
+      "options": [
+        "Walter Wilcox",
+        "Bill Peyto",
+        "James Hector",
+        "Arthur Wheeler"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which national park is the green, glacier-fed Emerald Lake found?",
+      "options": [
+        "Yoho National Park",
+        "Jasper National Park",
+        "Waterton Lakes National Park",
+        "Kootenay National Park"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which lake at the foot of Mount Robson is known for icebergs calving from the Berg Glacier?",
+      "options": [
+        "Berg Lake",
+        "Kinney Lake",
+        "Moose Lake",
+        "Yellowhead Lake"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Together with Glacier National Park in Montana, which Canadian park forms the world's first International Peace Park, established in 1932?",
+      "options": [
+        "Waterton Lakes National Park",
+        "Banff National Park",
+        "Yoho National Park",
+        "Jasper National Park"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which mountain-building episode, roughly 80 to 55 million years ago, thrust up the Canadian Rockies?",
+      "options": [
+        "The Laramide orogeny",
+        "The Caledonian orogeny",
+        "The Acadian orogeny",
+        "The Alpine orogeny"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which sedimentary rocks dominate the Main Ranges of the Canadian Rockies?",
+      "options": [
+        "Limestone and dolomite",
+        "Granite and gneiss",
+        "Basalt and obsidian",
+        "Marble and slate only"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which geologist discovered the Burgess Shale fossils in 1909?",
+      "options": [
+        "Charles Doolittle Walcott",
+        "James Hector",
+        "Sir William Logan",
+        "Charles Lyell"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Roughly how old are the Burgess Shale fossils?",
+      "options": [
+        "About 508 million years",
+        "About 66 million years",
+        "About 12,000 years",
+        "About 2 billion years"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In what year did the Canadian Rocky Mountain Parks gain UNESCO World Heritage status?",
+      "options": [
+        "In 1984",
+        "In 1967",
+        "In 1999",
+        "In 2008"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Rocky Mountain park, created around the Cave and Basin hot springs in 1885, was Canada's first national park?",
+      "options": [
+        "Banff National Park",
+        "Jasper National Park",
+        "Yoho National Park",
+        "Kootenay National Park"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "After whom is the town and park of Jasper named?",
+      "options": [
+        "Jasper Hawes, a North West Company clerk",
+        "Jasper Johns, a painter",
+        "Jasper Wilson, a surveyor",
+        "Jasper Stoney, a chief"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Jasper National Park is home to one of the largest accessible protected areas of which kind in the world?",
+      "options": [
+        "Dark Sky Preserve",
+        "Wetland Reserve",
+        "Biosphere Desert",
+        "Marine Sanctuary"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which deciduous conifer turns golden in autumn in high-country spots such as Larch Valley?",
+      "options": [
+        "The alpine larch",
+        "The Douglas fir",
+        "The lodgepole pine",
+        "The Engelmann spruce"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which small, rock-dwelling mammal, a relative of rabbits, whistles from talus slopes near the Athabasca Glacier?",
+      "options": [
+        "The collared pika",
+        "The hoary marmot",
+        "The snowshoe hare",
+        "The pine marten"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which bird, a jay-like corvid, depends on and disperses the seeds of whitebark pine in the high Rockies?",
+      "options": [
+        "Clark's nutcracker",
+        "The common raven",
+        "The bald eagle",
+        "The great horned owl"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The Cree-derived name of Yoho National Park expresses which feeling?",
+      "options": [
+        "Awe and wonder",
+        "Cold and silence",
+        "Sorrow",
+        "Abundance"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel pays a pour capitale la ville de Paris ?",
+        "inquiry": "Quel vaste champ de glace, le plus grand des montagnes Rocheuses, chevauche la limite entre les parcs nationaux Banff et Jasper ?",
         "options": [
-          "La France",
+          "Le champ de glace Columbia",
+          "Le champ de glace Wapta",
+          "Le champ de glace Clemenceau",
+          "Le champ de glace Chaba"
+        ]
+      },
+      {
+        "inquiry": "Quelle est approximativement la superficie du champ de glace Columbia ?",
+        "options": [
+          "Environ 325 kilomètres carrés",
+          "Environ 75 kilomètres carrés",
+          "Environ 900 kilomètres carrés",
+          "Environ 2 000 kilomètres carrés"
+        ]
+      },
+      {
+        "inquiry": "Quelle est l'épaisseur maximale approximative de la glace dans le champ de glace Columbia ?",
+        "options": [
+          "Environ 365 mètres",
+          "Environ 40 mètres",
+          "Environ 1 200 mètres",
+          "Environ 90 mètres"
+        ]
+      },
+      {
+        "inquiry": "Combien de glaciers émissaires majeurs le champ de glace Columbia alimente-t-il ?",
+        "options": [
+          "Huit",
+          "Trois",
+          "Douze",
+          "Vingt"
+        ]
+      },
+      {
+        "inquiry": "Quelle est approximativement la longueur du glacier Athabasca, l'émissaire le plus visité du champ de glace Columbia ?",
+        "options": [
+          "Environ 6 kilomètres",
+          "Environ 800 mètres",
+          "Environ 22 kilomètres",
+          "Environ 45 kilomètres"
+        ]
+      },
+      {
+        "inquiry": "Depuis la fin du XIXe siècle, de quelle distance le front du glacier Athabasca a-t-il reculé ?",
+        "options": [
+          "Plus de 1,5 kilomètre",
+          "Environ 50 mètres",
+          "Environ 12 kilomètres",
+          "Il n'a pas du tout reculé"
+        ]
+      },
+      {
+        "inquiry": "Quel sommet voisin du champ de glace Columbia est considéré comme l'apex hydrologique de l'Amérique du Nord ?",
+        "options": [
+          "Le Snow Dome",
+          "Le mont Kitchener",
+          "Le mont Stutfield",
+          "Le mont Saskatchewan"
+        ]
+      },
+      {
+        "inquiry": "Vers quelles trois destinations l'eau de fonte du Snow Dome peut-elle s'écouler ?",
+        "options": [
+          "L'océan Pacifique, l'océan Arctique et la baie d'Hudson",
+          "L'océan Pacifique, le golfe du Mexique et la baie d'Hudson",
+          "Le golfe du Mexique, l'océan Arctique et l'océan Atlantique",
+          "La baie d'Hudson, le golfe du Saint-Laurent et l'océan Pacifique"
+        ]
+      },
+      {
+        "inquiry": "Par les rivières Athabasca et Mackenzie, l'eau de fonte du glacier Athabasca atteint finalement quel océan ?",
+        "options": [
+          "L'océan Arctique",
+          "L'océan Pacifique",
+          "L'océan Atlantique",
+          "Le golfe du Mexique"
+        ]
+      },
+      {
+        "inquiry": "Le glacier Saskatchewan alimente la rivière Saskatchewan Nord, dont les eaux se déversent finalement dans quelle étendue d'eau ?",
+        "options": [
+          "La baie d'Hudson",
+          "L'océan Pacifique",
+          "La mer de Beaufort",
+          "Le golfe du Mexique"
+        ]
+      },
+      {
+        "inquiry": "L'eau de fonte du versant ouest du champ de glace Columbia atteint l'océan Pacifique par quel grand fleuve ?",
+        "options": [
+          "Le fleuve Columbia",
+          "Le fleuve Fraser",
+          "La rivière Skeena",
+          "Le fleuve Yukon"
+        ]
+      },
+      {
+        "inquiry": "Quel alpiniste et chimiste britannique a atteint la région du champ de glace Columbia en 1898 et en a révélé l'étendue ?",
+        "options": [
+          "J. Norman Collie",
+          "Edward Whymper",
+          "James Outram",
+          "Arthur Wheeler"
+        ]
+      },
+      {
+        "inquiry": "Quel immense réseau de cavernes, sous le bord du champ de glace Columbia, compte parmi les plus longs et profonds du Canada ?",
+        "options": [
+          "La grotte Castleguard",
+          "La grotte Rat's Nest",
+          "Les grottes Nakimu",
+          "Cave and Basin"
+        ]
+      },
+      {
+        "inquiry": "Quel glacier émissaire du champ de glace Columbia est la source de la rivière Saskatchewan Nord ?",
+        "options": [
+          "Le glacier Saskatchewan",
+          "Le glacier Dome",
+          "Le glacier Stutfield",
+          "Le glacier Crowfoot"
+        ]
+      },
+      {
+        "inquiry": "Quels véhicules à pneus surdimensionnés transportent les visiteurs sur le glacier Athabasca ?",
+        "options": [
+          "Les Ice Explorers",
+          "Les motoneiges",
+          "Les traîneaux à chiens",
+          "Les téléphériques"
+        ]
+      },
+      {
+        "inquiry": "Quelle route panoramique, numérotée Highway 93, longe le champ de glace Columbia ?",
+        "options": [
+          "La promenade des Glaciers (Icefield Parkway)",
+          "La promenade de la vallée de la Bow",
+          "La route Yellowhead",
+          "La promenade Kootenay"
+        ]
+      },
+      {
+        "inquiry": "Quelle est approximativement la longueur de la promenade des Glaciers ?",
+        "options": [
+          "Environ 232 kilomètres",
+          "Environ 120 kilomètres",
+          "Environ 340 kilomètres",
+          "Environ 450 kilomètres"
+        ]
+      },
+      {
+        "inquiry": "Quelles deux localités la promenade des Glaciers relie-t-elle ?",
+        "options": [
+          "Lake Louise et Jasper",
+          "Banff et Canmore",
+          "Golden et Revelstoke",
+          "Calgary et Edmonton"
+        ]
+      },
+      {
+        "inquiry": "Quel col de la promenade des Glaciers marque la limite entre les parcs nationaux Banff et Jasper ?",
+        "options": [
+          "Le col Sunwapta",
+          "Le sommet Bow",
+          "Le col Vermilion",
+          "Le col du Cheval-qui-ruade"
+        ]
+      },
+      {
+        "inquiry": "De quel belvédère de la promenade, près du sommet Bow, aperçoit-on le célèbre lac Peyto turquoise ?",
+        "options": [
+          "Le belvédère du lac Peyto",
+          "Le belvédère du mont Edith Cavell",
+          "Le belvédère de Tangle Ridge",
+          "Le belvédère du col Wilcox"
+        ]
+      },
+      {
+        "inquiry": "À Saskatchewan River Crossing, la rivière Saskatchewan Nord est rejointe par quelles deux autres rivières ?",
+        "options": [
+          "La Howse et la Mistaya",
+          "La Bow et la Spray",
+          "La Maligne et la Miette",
+          "La Kicking Horse et la Beaverfoot"
+        ]
+      },
+      {
+        "inquiry": "Quelle paroi de la promenade des Glaciers, parcourue de ruisseaux saisonniers et de glace, est surnommée le Mur des pleurs ?",
+        "options": [
+          "Le flanc du mont Cirrus",
+          "Le flanc du mont Rundle",
+          "Le flanc du mont Temple",
+          "Le flanc du mont Castle"
+        ]
+      },
+      {
+        "inquiry": "Comment s'appelle la plateforme d'observation à plancher de verre construite au-dessus de la vallée Sunwapta en 2014 ?",
+        "options": [
+          "Glacier Skywalk",
+          "Sky Bridge",
+          "Cliffhanger Walk",
+          "Icefield Overlook"
+        ]
+      },
+      {
+        "inquiry": "Quel sentier près du champ de glace Columbia monte vers une crête offrant des vues sur le glacier Athabasca et le mont Athabasca ?",
+        "options": [
+          "Le col Wilcox",
+          "La plaine des Six Glaciers",
+          "La vallée des Mélèzes",
+          "Le sentier du lac Berg"
+        ]
+      },
+      {
+        "inquiry": "Quel est le plus haut sommet des Rocheuses canadiennes ?",
+        "options": [
+          "Le mont Robson",
+          "Le mont Columbia",
+          "Le mont Assiniboine",
+          "Le mont Alberta"
+        ]
+      },
+      {
+        "inquiry": "Dans quelle province se dresse le mont Robson, qui culmine à environ 3 954 mètres ?",
+        "options": [
+          "La Colombie-Britannique",
+          "L'Alberta",
+          "La Saskatchewan",
+          "Le Yukon"
+        ]
+      },
+      {
+        "inquiry": "Le mont Columbia, haut d'environ 3 747 mètres, détient quelle distinction ?",
+        "options": [
+          "Plus haut sommet de l'Alberta",
+          "Plus haut sommet de la Colombie-Britannique",
+          "Plus haut sommet du parc national Banff",
+          "Plus haut sommet du parc national Yoho"
+        ]
+      },
+      {
+        "inquiry": "Quel duo d'alpinistes a réalisé la première ascension du mont Athabasca en 1898 ?",
+        "options": [
+          "J. Norman Collie et Hermann Woolley",
+          "Conrad Kain et Albert MacCarthy",
+          "James Outram et Christian Kaufmann",
+          "Edward Feuz et Walter Wilcox"
+        ]
+      },
+      {
+        "inquiry": "Qui a réalisé la première ascension du mont Columbia en 1902 avec le guide suisse Christian Kaufmann ?",
+        "options": [
+          "James Outram",
+          "J. Norman Collie",
+          "Mary Schäffer",
+          "Tom Wilson"
+        ]
+      },
+      {
+        "inquiry": "Quel guide d'origine autrichienne a mené la première ascension du mont Robson en 1913 ?",
+        "options": [
+          "Conrad Kain",
+          "Christian Häsler",
+          "Edward Feuz",
+          "Rudolph Aemmer"
+        ]
+      },
+      {
+        "inquiry": "Quel sommet pyramidal, haut d'environ 3 618 mètres, est surnommé le « Cervin des Rocheuses » ?",
+        "options": [
+          "Le mont Assiniboine",
+          "Le mont Temple",
+          "Le mont Forbes",
+          "Le mont Fryatt"
+        ]
+      },
+      {
+        "inquiry": "Le mont Edith Cavell, près de Jasper, honore une infirmière de quelle nationalité, exécutée en 1915 pendant la Première Guerre mondiale ?",
+        "options": [
+          "Britannique",
+          "Canadienne",
+          "Française",
+          "Belge"
+        ]
+      },
+      {
+        "inquiry": "Quel glacier, en forme d'ailes déployées, est suspendu sur la face nord du mont Edith Cavell ?",
+        "options": [
+          "Le glacier Angel",
+          "Le glacier Peyto",
+          "Le glacier Crowfoot",
+          "Le glacier Victoria"
+        ]
+      },
+      {
+        "inquiry": "L'imposant mont Alberta a été gravi pour la première fois en 1925 par une expédition de quel pays ?",
+        "options": [
           "Le Japon",
-          "L'Égypte",
-          "Le Brésil"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Brésil ?",
-        "options": [
-          "L'Amazone",
-          "Le Murray",
-          "Le Saint-Laurent",
-          "Le Rhin"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Italie ?",
-        "options": [
-          "Le Grand Paradis",
-          "Le Mafadi",
-          "L'Aconcagua",
-          "L'Everest"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la Norvège",
-          "Côte de l'Espagne",
-          "Hauts plateaux de la Grèce"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Norvège ?",
-        "options": [
-          "La Mer de Norvège",
-          "L'Océan Atlantique",
-          "La Mer Égée",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Wellington ?",
-        "options": [
-          "La Nouvelle-Zélande",
-          "L'Islande",
-          "Le Pérou",
-          "Le Mexique"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Islande ?",
-        "options": [
-          "La Þjórsá",
-          "L'Ucayali",
-          "Le Rio Grande",
-          "Le Mékong"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Mexique ?",
-        "options": [
-          "Le Pic d'Orizaba",
-          "Le Fansipan",
-          "Le Toubkal",
-          "Le Mont Ararat"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de la France",
-          "Côte de le Japon",
-          "Hauts plateaux de l'Égypte"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Brésil ?",
-        "options": [
-          "L'Océan Atlantique",
-          "L'Océan Indien",
-          "L'Océan Arctique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Rome ?",
-        "options": [
-          "L'Italie",
-          "L'Afrique du Sud",
-          "L'Argentine",
-          "La Chine"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Norvège ?",
-        "options": [
-          "La Glomma",
-          "Le Tage",
-          "L'Aliakmon",
-          "Le Loa"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Norvège ?",
-        "options": [
-          "Le Galdhøpiggen",
-          "Le Teide",
-          "Le Mont Olympe",
-          "L'Ojos del Salado"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la Nouvelle-Zélande",
-          "Côte de l'Islande",
-          "Hauts plateaux de le Pérou"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Mexique ?",
-        "options": [
-          "Le Golfe du Mexique",
-          "La Mer de Chine Méridionale",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Hanoï ?",
-        "options": [
-          "Le Viêt Nam",
-          "Le Maroc",
-          "La Turquie",
-          "La France"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Turquie ?",
-        "options": [
-          "Le Kızılırmak",
-          "La Seine",
-          "Le Shinano",
-          "Le Nil"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Égypte ?",
-        "options": [
-          "Le Mont Sainte-Catherine",
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko",
-          "Le Mont Logan"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Inde",
-          "Côte de l'Italie",
-          "Hauts plateaux de l'Afrique du Sud"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Inde ?",
-        "options": [
-          "L'Océan Indien",
-          "La Mer Méditerranée",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Oslo ?",
-        "options": [
-          "La Norvège",
-          "L'Espagne",
-          "La Grèce",
-          "Le Chili"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Espagne ?",
-        "options": [
-          "Le Tage",
-          "L'Aliakmon",
-          "Le Loa",
-          "Le Tana"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Nouvelle-Zélande ?",
-        "options": [
-          "L'Aoraki Mont Cook",
-          "L'Hvannadalshnjúkur",
-          "Le Huascarán",
-          "Le Pic d'Orizaba"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Pérou",
-          "Côte de le Mexique",
-          "Hauts plateaux de le Viêt Nam"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la France ?",
-        "options": [
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "La Mer Méditerranée",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Le Caire ?",
-        "options": [
-          "L'Égypte",
-          "Le Brésil",
-          "L'Australie",
-          "Le Canada"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Allemagne ?",
-        "options": [
-          "Le Rhin",
-          "Le Gange",
-          "Le Pô",
-          "Le fleuve Orange"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Italie ?",
-        "options": [
-          "Le Grand Paradis",
-          "Le Mafadi",
-          "L'Aconcagua",
-          "L'Everest"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de la Norvège",
-          "Côte de l'Espagne",
-          "Hauts plateaux de la Grèce"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Kenya ?",
-        "options": [
-          "L'Océan Indien",
-          "Le Lac Léman",
-          "L'Océan Pacifique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Wellington ?",
-        "options": [
-          "La Nouvelle-Zélande",
-          "L'Islande",
-          "Le Pérou",
-          "Le Mexique"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Pérou ?",
-        "options": [
-          "L'Ucayali",
-          "Le Rio Grande",
-          "Le Mékong",
-          "Le Drâa"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Viêt Nam ?",
-        "options": [
-          "Le Fansipan",
-          "Le Toubkal",
-          "Le Mont Ararat",
-          "Le Mont Blanc"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la France",
-          "Côte de le Japon",
-          "Hauts plateaux de l'Égypte"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Allemagne ?",
-        "options": [
-          "La Mer du Nord",
-          "L'Océan Indien",
-          "La Mer Méditerranée",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Rome ?",
-        "options": [
-          "L'Italie",
-          "L'Afrique du Sud",
-          "L'Argentine",
-          "La Chine"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Chine ?",
-        "options": [
-          "Le Yangtsé",
-          "La Glomma",
-          "Le Tage",
-          "L'Aliakmon"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Norvège ?",
-        "options": [
-          "Le Galdhøpiggen",
-          "Le Teide",
-          "Le Mont Olympe",
-          "L'Ojos del Salado"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Islande",
-          "Côte de le Pérou",
-          "Hauts plateaux de le Mexique"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Islande ?",
-        "options": [
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "Le Golfe du Mexique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Hanoï ?",
-        "options": [
-          "Le Viêt Nam",
-          "Le Maroc",
-          "La Turquie",
-          "La France"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Maroc ?",
-        "options": [
-          "Le Drâa",
-          "Le Kızılırmak",
-          "La Seine",
-          "Le Shinano"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Canada ?",
-        "options": [
-          "Le Mont Logan",
-          "La Zugspitze",
-          "Le Kangchenjunga",
-          "Le Grand Paradis"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de l'Allemagne",
-          "Côte de l'Inde",
-          "Hauts plateaux de l'Italie"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Argentine ?",
-        "options": [
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "La Mer de Norvège",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Buenos Aires ?",
-        "options": [
-          "L'Argentine",
-          "La Chine",
-          "La Norvège",
-          "L'Espagne"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Kenya ?",
-        "options": [
-          "Le Tana",
-          "L'Aar",
-          "Le Waikato",
-          "La Þjórsá"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Kenya ?",
-        "options": [
-          "Le Mont Kenya",
-          "La Pointe Dufour",
-          "L'Aoraki Mont Cook",
-          "L'Hvannadalshnjúkur"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de le Maroc",
-          "Côte de la Turquie",
-          "Hauts plateaux de la France"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la France ?",
-        "options": [
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "La Mer Méditerranée",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Paris ?",
-        "options": [
-          "La France",
-          "Le Japon",
-          "L'Égypte",
-          "Le Brésil"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Inde ?",
-        "options": [
-          "Le Gange",
-          "Le Pô",
-          "Le fleuve Orange",
-          "Le Paraná"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Argentine ?",
-        "options": [
-          "L'Aconcagua",
-          "L'Everest",
-          "Le Galdhøpiggen",
-          "Le Teide"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la Norvège",
-          "Côte de l'Espagne",
-          "Hauts plateaux de la Grèce"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Norvège ?",
-        "options": [
-          "La Mer de Norvège",
-          "L'Océan Atlantique",
-          "La Mer Égée",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Santiago ?",
-        "options": [
-          "Le Chili",
-          "Le Kenya",
           "La Suisse",
-          "La Nouvelle-Zélande"
+          "L'Autriche",
+          "Les États-Unis"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Nouvelle-Zélande ?",
+        "inquiry": "Quel sommet de 3 543 mètres est le plus haut de la région de Lake Louise ?",
         "options": [
-          "Le Waikato",
-          "La Þjórsá",
-          "L'Ucayali",
-          "Le Rio Grande"
+          "Le mont Temple",
+          "Le mont Victoria",
+          "Le mont Lefroy",
+          "Le mont Whyte"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Turquie ?",
+        "inquiry": "Quel sommet voisin du glacier Athabasca porte le nom du maréchal britannique Horatio Herbert Kitchener ?",
         "options": [
-          "Le Mont Ararat",
-          "Le Mont Blanc",
-          "Le Mont Fuji",
-          "Le Mont Sainte-Catherine"
+          "Le mont Kitchener",
+          "Le mont Andromède",
+          "Le mont Athabasca",
+          "Le mont Stutfield"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quel sommet voisin porte le nom de la princesse de la mythologie grecque enchaînée à un rocher ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Australie",
-          "Côte de le Canada",
-          "Hauts plateaux de l'Allemagne"
+          "Le mont Andromède",
+          "Le mont Kitchener",
+          "Le mont Perséphone",
+          "Le mont Antigone"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Canada ?",
+        "inquiry": "Quelle est approximativement l'altitude du mont Athabasca ?",
         "options": [
-          "L'Océan Arctique",
-          "La Mer du Nord",
-          "L'Océan Indien",
-          "L'Océan Austral"
+          "Environ 3 491 mètres",
+          "Environ 2 650 mètres",
+          "Environ 4 200 mètres",
+          "Environ 3 000 mètres"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Ottawa ?",
+        "inquiry": "Quel repère de Banff a été rebaptisé mont Eisenhower en 1946 avant de retrouver son nom d'origine en 1979 ?",
         "options": [
-          "Le Canada",
-          "L'Allemagne",
-          "L'Inde",
-          "L'Italie"
+          "Le mont Castle",
+          "Le mont Rundle",
+          "Le mont Cascade",
+          "Le mont Norquay"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Norvège ?",
+        "inquiry": "Quelle route de la traite des fourrures franchissant la ligne de partage des eaux, à l'ouest de Jasper, fut empruntée par les brigades de David Thompson dès 1811 ?",
         "options": [
-          "La Glomma",
-          "Le Tage",
-          "L'Aliakmon",
-          "Le Loa"
+          "Le col Athabasca",
+          "Le col du Cheval-qui-ruade",
+          "Le col du Nid-de-Corbeau",
+          "Le col Vermilion"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Chili ?",
+        "inquiry": "Quel col David Thompson a-t-il franchi en 1807 pour ouvrir la traite des fourrures par les Rocheuses ?",
         "options": [
-          "L'Ojos del Salado",
-          "Le Mont Kenya",
-          "La Pointe Dufour",
-          "L'Aoraki Mont Cook"
+          "Le col Howse",
+          "Le col Yellowhead",
+          "Le col Rogers",
+          "Le col Akamina"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel col peu élevé, à la frontière Alberta–Colombie-Britannique, accueille la route 16 et une voie ferrée transcontinentale ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la Suisse",
-          "Côte de la Nouvelle-Zélande",
-          "Hauts plateaux de l'Islande"
+          "Le col Yellowhead",
+          "Le col Sunwapta",
+          "Le sommet Bow",
+          "Le col Pipestone"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Mexique ?",
+        "inquiry": "Comment le col du Cheval-qui-ruade a-t-il reçu son nom après l'expédition Palliser de 1858 ?",
         "options": [
-          "Le Golfe du Mexique",
-          "La Mer de Chine Méridionale",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
+          "Un cheval a donné un coup de sabot au géologue James Hector",
+          "Un cheval est tombé dans la rivière",
+          "Un cheval a rué sur un guide cri",
+          "Un cheval a semé la panique dans le camp"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Ankara ?",
+        "inquiry": "Quel ouvrage le Canadien Pacifique a-t-il construit dans Yoho en 1909 pour atténuer la forte pente de Big Hill ?",
         "options": [
-          "La Turquie",
-          "La France",
-          "Le Japon",
-          "L'Égypte"
+          "Les tunnels hélicoïdaux",
+          "Le tunnel Connaught",
+          "Les pare-avalanches du col Rogers",
+          "Le pont de Hell's Gate"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Japon ?",
+        "inquiry": "Le col Rogers, franchi par la Transcanadienne, traverse quelle chaîne de montagnes ?",
         "options": [
-          "Le Shinano",
-          "Le Nil",
-          "L'Amazone",
-          "Le Murray"
+          "Les monts Selkirk",
+          "Les montagnes Rocheuses",
+          "Les monts Purcell",
+          "Les monts Monashee"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Brésil ?",
+        "inquiry": "Quelle longue vallée sépare les Rocheuses canadiennes des monts Columbia à l'ouest ?",
         "options": [
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko",
-          "Le Mont Logan",
-          "La Zugspitze"
+          "Le sillon des Rocheuses",
+          "La vallée de l'Okanagan",
+          "La vallée de la Bow",
+          "La vallée de la rivière de la Paix"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Laquelle de ces chaînes ne fait PAS partie des monts Columbia ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Allemagne",
-          "Côte de l'Inde",
-          "Hauts plateaux de l'Italie"
+          "Les chaînons Front",
+          "Les Selkirk",
+          "Les Purcell",
+          "Les Monashee"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Chine ?",
+        "inquiry": "Quelle catastrophe de 1903 dans le col du Nid-de-Corbeau a enseveli une partie d'une ville minière sous le calcaire du mont Turtle ?",
         "options": [
-          "L'Océan Pacifique",
-          "La Mer de Norvège",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
+          "L'éboulement de Frank",
+          "L'éboulement de Hope",
+          "L'inondation de Kinbasket",
+          "L'avalanche de Lake Louise"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Madrid ?",
+        "inquiry": "Quel col relie les parcs nationaux Banff et Kootenay sur la route 93 Sud ?",
         "options": [
-          "L'Espagne",
-          "La Grèce",
-          "Le Chili",
-          "Le Kenya"
+          "Le col Vermilion",
+          "Le col Sunwapta",
+          "Le col Athabasca",
+          "Le col Rogers"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Espagne ?",
+        "inquiry": "Sur la majeure partie de son tracé, la frontière Alberta–Colombie-Britannique suit quel élément naturel ?",
         "options": [
-          "Le Tage",
-          "L'Aliakmon",
-          "Le Loa",
-          "Le Tana"
+          "La ligne de partage des eaux continentale",
+          "La rivière Bow",
+          "Le 49e parallèle",
+          "Le sillon des Rocheuses"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Suisse ?",
+        "inquiry": "Quelle est approximativement la profondeur maximale de la gorge calcaire du canyon Maligne, près de Jasper ?",
         "options": [
-          "La Pointe Dufour",
-          "L'Aoraki Mont Cook",
-          "L'Hvannadalshnjúkur",
-          "Le Huascarán"
+          "Environ 50 mètres",
+          "Environ 8 mètres",
+          "Environ 120 mètres",
+          "Environ 300 mètres"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Que signifie le mot français « maligne » dans les noms du canyon et du lac Maligne ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Mexique",
-          "Côte de le Viêt Nam",
-          "Hauts plateaux de le Maroc"
+          "Mauvaise, perfide",
+          "Sinueuse",
+          "Sacrée",
+          "Silencieuse"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Japon ?",
+        "inquiry": "Quel missionnaire jésuite aurait nommé la rivière Maligne à cause de sa traversée périlleuse en 1846 ?",
         "options": [
-          "L'Océan Pacifique",
-          "La Mer Méditerranée",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
+          "Pierre-Jean De Smet",
+          "Jacques Marquette",
+          "Albert Lacombe",
+          "Jean de Brébeuf"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Le Caire ?",
+        "inquiry": "Quel canyon du parc national Banff, doté de passerelles fixées à ses parois, mène aux chutes inférieures et supérieures ?",
         "options": [
-          "L'Égypte",
-          "Le Brésil",
-          "L'Australie",
-          "Le Canada"
+          "Le canyon Johnston",
+          "Le canyon Mistaya",
+          "Le canyon Marble",
+          "Le canyon Sinclair"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Inde ?",
+        "inquiry": "Au-delà des chutes supérieures du canyon Johnston, un sentier mène à quel groupe de sources minérales froides et colorées ?",
         "options": [
-          "Le Gange",
-          "Le Pô",
-          "Le fleuve Orange",
-          "Le Paraná"
+          "Les Ink Pots",
+          "Les Paint Pots",
+          "Cave and Basin",
+          "Les sources Miette"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Italie ?",
+        "inquiry": "Quel étroit canyon près de Saskatchewan River Crossing a été creusé dans le calcaire par la rivière Mistaya ?",
         "options": [
-          "Le Grand Paradis",
-          "Le Mafadi",
-          "L'Aconcagua",
-          "L'Everest"
+          "Le canyon Mistaya",
+          "Le canyon Maligne",
+          "Le canyon Box",
+          "Le canyon Sunwapta"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Le nom Mistaya, issu d'un mot autochtone, fait référence à quel animal ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de la Grèce",
-          "Côte de le Chili",
-          "Hauts plateaux de le Kenya"
+          "Le grizzly",
+          "La chèvre de montagne",
+          "Le loup",
+          "Le wapiti"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Kenya ?",
+        "inquiry": "Quelle est approximativement la hauteur des chutes Athabasca, cascade tonitruante de la rivière Athabasca près de Jasper ?",
         "options": [
-          "L'Océan Indien",
-          "Le Lac Léman",
-          "L'Océan Pacifique",
-          "L'Océan Austral"
+          "Environ 23 mètres",
+          "Environ 5 mètres",
+          "Environ 80 mètres",
+          "Environ 150 mètres"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Berne ?",
+        "inquiry": "La rivière Athabasca a sculpté marmites et gorges aux chutes Athabasca dans quelle roche très dure ?",
         "options": [
-          "La Suisse",
-          "La Nouvelle-Zélande",
-          "L'Islande",
-          "Le Pérou"
+          "Le quartzite",
+          "Le grès",
+          "La craie",
+          "Le schiste"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Pérou ?",
+        "inquiry": "Quelles chutes de la rivière Sunwapta, près de sa jonction avec l'Athabasca, se trouvent tout près de la promenade des Glaciers ?",
         "options": [
-          "L'Ucayali",
-          "Le Rio Grande",
-          "Le Mékong",
-          "Le Drâa"
+          "Les chutes Sunwapta",
+          "Les chutes Bridal Veil",
+          "Les chutes Takakkaw",
+          "Les chutes Wapta"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la France ?",
+        "inquiry": "Le nom stoney nakoda Sunwapta est généralement traduit par quoi ?",
         "options": [
-          "Le Mont Blanc",
-          "Le Mont Fuji",
-          "Le Mont Sainte-Catherine",
-          "Le Pico da Neblina"
+          "Rivière turbulente",
+          "Lac gelé",
+          "Eau bleue",
+          "Ours endormi"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel canyon du parc national Kootenay, creusé par le ruisseau Tokumm, est une étroite gorge calcaire franchie par des passerelles ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de l'Égypte",
-          "Côte de le Brésil",
-          "Hauts plateaux de l'Australie"
+          "Le canyon Marble",
+          "Le canyon Johnston",
+          "Le canyon Sinclair",
+          "Le canyon Maligne"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Canada ?",
+        "inquiry": "Près du canyon Marble, les Paint Pots sont célèbres pour quel matériau naturel ?",
         "options": [
-          "L'Océan Arctique",
-          "La Mer du Nord",
-          "L'Océan Indien",
-          "L'Océan Austral"
+          "L'ocre d'oxyde de fer",
+          "L'obsidienne volcanique",
+          "Le quartz rose",
+          "Le charbon noir"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Pretoria ?",
+        "inquiry": "Quelle gorge aux parois rouges forme l'entrée ouest du parc national Kootenay, près de Radium Hot Springs ?",
         "options": [
-          "L'Afrique du Sud",
-          "L'Argentine",
-          "La Chine",
-          "La Norvège"
+          "Le canyon Sinclair",
+          "Le canyon Johnston",
+          "Le canyon Mistaya",
+          "Le canyon Marble"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Afrique du Sud ?",
+        "inquiry": "Quelle chute du parc national Yoho, d'environ 373 mètres, compte parmi les plus hautes du Canada ?",
         "options": [
-          "Le fleuve Orange",
-          "Le Paraná",
-          "Le Yangtsé",
-          "La Glomma"
+          "Les chutes Takakkaw",
+          "Les chutes Wapta",
+          "Les chutes Athabasca",
+          "Les chutes Sunwapta"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Grèce ?",
+        "inquiry": "Que signifie le mot cri Takakkaw ?",
         "options": [
-          "Le Mont Olympe",
-          "L'Ojos del Salado",
-          "Le Mont Kenya",
-          "La Pointe Dufour"
+          "C'est magnifique",
+          "Lieu de glace",
+          "Esprit qui tombe",
+          "Eau d'argent"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Les chutes Takakkaw sont alimentées par l'eau de fonte de quel glacier ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Islande",
-          "Côte de le Pérou",
-          "Hauts plateaux de le Mexique"
+          "Le glacier Daly",
+          "Le glacier Athabasca",
+          "Le glacier Peyto",
+          "Le glacier Saskatchewan"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Mexique ?",
+        "inquiry": "Quelle formation de Yoho est un pont de roc sous lequel la rivière Kicking Horse a creusé son chenal ?",
         "options": [
-          "Le Golfe du Mexique",
-          "La Mer de Chine Méridionale",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
+          "Le Pont naturel",
+          "L'Arche hélicoïdale",
+          "La Porte d'Émeraude",
+          "Le Pont Hector"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Rabat ?",
+        "inquiry": "Quel lac de la région de Jasper se vide chaque automne par des conduits karstiques souterrains avant de se remplir au printemps ?",
         "options": [
-          "Le Maroc",
-          "La Turquie",
-          "La France",
-          "Le Japon"
+          "Le lac Medicine",
+          "Le lac Pyramid",
+          "Le lac Patricia",
+          "Le lac Beauvert"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Maroc ?",
+        "inquiry": "Comment appelle-t-on les cavités cylindriques creusées par des tourbillons dans la roche de canyons comme celui de Maligne ?",
         "options": [
-          "Le Drâa",
-          "Le Kızılırmak",
-          "La Seine",
-          "Le Shinano"
+          "Des marmites de géant",
+          "Des cheminées de fées",
+          "Des cirques",
+          "Des blocs erratiques"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Canada ?",
+        "inquiry": "Comment appelle-t-on une vallée dont le fond est perché au-dessus de la vallée principale, et dont le cours d'eau tombe en cascade ?",
         "options": [
-          "Le Mont Logan",
-          "La Zugspitze",
-          "Le Kangchenjunga",
-          "Le Grand Paradis"
+          "Une vallée suspendue",
+          "Une vallée de faille",
+          "Un fossé d'effondrement",
+          "Une vallée aveugle"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel fin sédiment broyé par les glaciers, en suspension dans l'eau de fonte, donne au lac Peyto sa couleur turquoise ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de l'Inde",
-          "Côte de l'Italie",
-          "Hauts plateaux de l'Afrique du Sud"
+          "La farine de roche",
+          "Les cendres volcaniques",
+          "La prolifération d'algues",
+          "Le gravier calcaire"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Chine ?",
+        "inquiry": "Quelle est la section caractéristique d'une vallée creusée par un glacier ?",
         "options": [
-          "L'Océan Pacifique",
-          "La Mer de Norvège",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
+          "En forme de U",
+          "En forme de V",
+          "Plate et large",
+          "En zigzag"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Buenos Aires ?",
+        "inquiry": "Comment appelle-t-on la dépression en forme de cuvette à la tête d'une vallée glaciaire ?",
         "options": [
-          "L'Argentine",
-          "La Chine",
-          "La Norvège",
-          "L'Espagne"
+          "Un cirque",
+          "Une kettle",
+          "Un esker",
+          "Un drumlin"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Suisse ?",
+        "inquiry": "Comment les géologues nomment-ils un sommet pyramidal sculpté par plusieurs cirques, comme le mont Assiniboine ?",
         "options": [
-          "L'Aar",
-          "Le Waikato",
-          "La Þjórsá",
-          "L'Ucayali"
+          "Un horn glaciaire",
+          "Une butte-témoin",
+          "Un tor",
+          "Une mesa"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Islande ?",
+        "inquiry": "Comment appelle-t-on les profondes fissures qui s'ouvrent dans la glace en mouvement du glacier Athabasca ?",
         "options": [
-          "L'Hvannadalshnjúkur",
-          "Le Huascarán",
-          "Le Pic d'Orizaba",
-          "Le Fansipan"
+          "Des crevasses",
+          "Des moulins",
+          "Des séracs",
+          "Des moraines"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Comment appelle-t-on les crêtes de débris rocheux marquant les anciennes avancées du glacier Athabasca ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de la Turquie",
-          "Côte de la France",
-          "Hauts plateaux de le Japon"
+          "Des moraines",
+          "Des eskers",
+          "Des arêtes",
+          "Des nunataks"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Turquie ?",
+        "inquiry": "Dans un glacier, comment nomme-t-on la zone où la fonte dépasse l'accumulation de neige ?",
         "options": [
-          "La Mer Noire",
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "L'Océan Austral"
+          "La zone d'ablation",
+          "La zone d'accumulation",
+          "La ligne de névé",
+          "La rimaye"
+        ]
+      },
+      {
+        "inquiry": "En l'honneur de qui le lac Louise a-t-il été nommé en 1884 ?",
+        "options": [
+          "La princesse Louise Caroline Alberta",
+          "La reine Victoria",
+          "Louise de Bourbon",
+          "Louise Schäffer"
+        ]
+      },
+      {
+        "inquiry": "Le lac Peyto porte le nom de quel guide et pourvoyeur de la région de Banff ?",
+        "options": [
+          "Bill Peyto",
+          "Tom Wilson",
+          "Jim Brewster",
+          "Jimmy Simpson"
+        ]
+      },
+      {
+        "inquiry": "Le lac Bow, sous le glacier Bow du champ de glace Wapta, est la source de quelle rivière qui traverse ensuite Calgary ?",
+        "options": [
+          "La rivière Bow",
+          "La rivière Elbow",
+          "La rivière Red Deer",
+          "La rivière Athabasca"
+        ]
+      },
+      {
+        "inquiry": "Quelle île, évoquant une langue de terre en forme de canot, est l'élément le plus photographié du lac Maligne ?",
+        "options": [
+          "L'île de l'Esprit (Spirit Island)",
+          "L'île de l'Orignal",
+          "L'île de l'Aigle",
+          "L'île Medicine"
+        ]
+      },
+      {
+        "inquiry": "Quelle femme, accompagnée de Mollie Adams et du guide Sampson Beaver, a exploré le lac Maligne en 1908 et contribué à le cartographier ?",
+        "options": [
+          "Mary Schäffer",
+          "Mary Vaux",
+          "Gertrude Benham",
+          "Georgia Engelhard"
+        ]
+      },
+      {
+        "inquiry": "Quel lac, niché dans la vallée des Dix Pics, figurait au dos du billet canadien de vingt dollars des séries de 1969 et 1979 ?",
+        "options": [
+          "Le lac Moraine",
+          "Le lac Louise",
+          "Le lac Emerald",
+          "Le lac Peyto"
+        ]
+      },
+      {
+        "inquiry": "Qui a nommé le lac Moraine en 1899, prenant à tort l'amas rocheux qui le retient pour une moraine glaciaire ?",
+        "options": [
+          "Walter Wilcox",
+          "Bill Peyto",
+          "James Hector",
+          "Arthur Wheeler"
+        ]
+      },
+      {
+        "inquiry": "Dans quel parc national se trouve le lac Emerald, vert et alimenté par des glaciers ?",
+        "options": [
+          "Le parc national Yoho",
+          "Le parc national Jasper",
+          "Le parc national des Lacs-Waterton",
+          "Le parc national Kootenay"
+        ]
+      },
+      {
+        "inquiry": "Quel lac, au pied du mont Robson, est connu pour les icebergs détachés du glacier Berg ?",
+        "options": [
+          "Le lac Berg",
+          "Le lac Kinney",
+          "Le lac Moose",
+          "Le lac Yellowhead"
+        ]
+      },
+      {
+        "inquiry": "Avec le parc national Glacier du Montana, quel parc canadien forme le premier parc international de la paix au monde, créé en 1932 ?",
+        "options": [
+          "Le parc national des Lacs-Waterton",
+          "Le parc national Banff",
+          "Le parc national Yoho",
+          "Le parc national Jasper"
+        ]
+      },
+      {
+        "inquiry": "Quel épisode de formation de montagnes, il y a environ 80 à 55 millions d'années, a soulevé les Rocheuses canadiennes ?",
+        "options": [
+          "L'orogenèse laramienne",
+          "L'orogenèse calédonienne",
+          "L'orogenèse acadienne",
+          "L'orogenèse alpine"
+        ]
+      },
+      {
+        "inquiry": "Quelles roches sédimentaires dominent les chaînons principaux des Rocheuses canadiennes ?",
+        "options": [
+          "Le calcaire et la dolomie",
+          "Le granite et le gneiss",
+          "Le basalte et l'obsidienne",
+          "Le marbre et l'ardoise seulement"
+        ]
+      },
+      {
+        "inquiry": "Quel géologue a découvert les fossiles du schiste de Burgess en 1909 ?",
+        "options": [
+          "Charles Doolittle Walcott",
+          "James Hector",
+          "Sir William Logan",
+          "Charles Lyell"
+        ]
+      },
+      {
+        "inquiry": "Quel âge ont approximativement les fossiles du schiste de Burgess ?",
+        "options": [
+          "Environ 508 millions d'années",
+          "Environ 66 millions d'années",
+          "Environ 12 000 ans",
+          "Environ 2 milliards d'années"
+        ]
+      },
+      {
+        "inquiry": "En quelle année les parcs des montagnes Rocheuses canadiennes ont-ils été inscrits au patrimoine mondial de l'UNESCO ?",
+        "options": [
+          "En 1984",
+          "En 1967",
+          "En 1999",
+          "En 2008"
+        ]
+      },
+      {
+        "inquiry": "Quel parc des Rocheuses, créé en 1885 autour des sources chaudes de Cave and Basin, fut le premier parc national du Canada ?",
+        "options": [
+          "Le parc national Banff",
+          "Le parc national Jasper",
+          "Le parc national Yoho",
+          "Le parc national Kootenay"
+        ]
+      },
+      {
+        "inquiry": "De qui la ville et le parc de Jasper tirent-ils leur nom ?",
+        "options": [
+          "Jasper Hawes, un commis de la Compagnie du Nord-Ouest",
+          "Jasper Johns, un peintre",
+          "Jasper Wilson, un arpenteur",
+          "Jasper Stoney, un chef"
+        ]
+      },
+      {
+        "inquiry": "Le parc national Jasper abrite l'une des plus vastes aires protégées accessibles de quel type au monde ?",
+        "options": [
+          "Une réserve de ciel étoilé",
+          "Une réserve de milieux humides",
+          "Un désert de la biosphère",
+          "Un sanctuaire marin"
+        ]
+      },
+      {
+        "inquiry": "Quel conifère à feuilles caduques devient doré à l'automne dans des sites d'altitude comme la vallée des Mélèzes ?",
+        "options": [
+          "Le mélèze de Lyall",
+          "Le douglas",
+          "Le pin tordu",
+          "L'épinette d'Engelmann"
+        ]
+      },
+      {
+        "inquiry": "Quel petit mammifère des éboulis, parent des lapins, siffle sur les pentes près du glacier Athabasca ?",
+        "options": [
+          "Le pika à collier",
+          "La marmotte des Rocheuses",
+          "Le lièvre d'Amérique",
+          "La martre d'Amérique"
+        ]
+      },
+      {
+        "inquiry": "Quel oiseau, un corvidé semblable au geai, dépend du pin à écorce blanche et en disperse les graines dans les hautes Rocheuses ?",
+        "options": [
+          "Le cassenoix d'Amérique",
+          "Le grand corbeau",
+          "Le pygargue à tête blanche",
+          "Le grand-duc d'Amérique"
+        ]
+      },
+      {
+        "inquiry": "Le nom du parc national Yoho, d'origine crie, exprime quel sentiment ?",
+        "options": [
+          "Le saisissement et l'émerveillement",
+          "Le froid et le silence",
+          "La tristesse",
+          "L'abondance"
         ]
       }
     ]

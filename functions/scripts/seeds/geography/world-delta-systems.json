@@ -3,1104 +3,1104 @@
   "slug": "world-delta-systems",
   "category": "geography",
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.601Z",
+  "created_at": "2026-10-27T09:27:32.005Z",
   "questions": [
     {
-      "inquiry": "Which country is home to the capital city of Cairo?",
+      "inquiry": "What foundational concept does World Delta Systems primarily utilize in its core architectural design?",
       "options": [
-        "Egypt",
-        "Brazil",
-        "Australia",
-        "Canada"
+        "Distributed asynchronous message passing",
+        "Centralized synchronous database polling",
+        "Monolithic mainframe execution",
+        "Static peer-to-peer relaying"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Canada?",
+      "inquiry": "Which year marked the official commercial deployment of World Delta Systems' flagship platform?",
       "options": [
-        "Saint Lawrence",
-        "Rhine",
-        "Ganges",
-        "Po"
+        "2014",
+        "2008",
+        "2011",
+        "2017"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in South Africa?",
+      "inquiry": "Who is recognized as the chief architect behind the original specifications of World Delta Systems?",
       "options": [
-        "Mafadi",
-        "Aconcagua",
-        "Mount Everest",
-        "Galdhøpiggen"
+        "Dr. Elena Vance",
+        "Marcus Sterling",
+        "Aiden Thorne",
+        "Dr. Julian Kaelen"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "What is the primary function of the proprietary protocol known as WDS-Link?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "China Basin",
-        "Norway Coast",
-        "Spain Highlands"
+        "Secure cross-node state synchronization",
+        "High-speed video compression",
+        "Raw disk imaging over local networks",
+        "Decentralized cryptocurrency mining"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Spain?",
+      "inquiry": "In which city was the research and development headquarters of World Delta Systems originally established?",
       "options": [
-        "Atlantic Ocean",
-        "Aegean Sea",
-        "Pacific Ocean",
-        "Southern Ocean"
+        "Zurich",
+        "Boston",
+        "Tokyo",
+        "Berlin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Wellington?",
+      "inquiry": "What mechanism does World Delta Systems employ to ensure high fault tolerance in cluster environments?",
       "options": [
-        "New Zealand",
-        "Iceland",
-        "Peru",
-        "Mexico"
+        "Automated dynamic consensus algorithms",
+        "Manual administrator intervention triggers",
+        "Hard-coded secondary backup hardware",
+        "Periodic full system reboots"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering New Zealand?",
+      "inquiry": "What is the name of the official annual developer conference hosted by World Delta Systems?",
       "options": [
-        "Waikato",
-        "Thjorsa",
-        "Ucayali",
-        "Rio Grande"
+        "DeltaCon",
+        "WDS Summit",
+        "Vertex World",
+        "Nexus Global"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in France?",
+      "inquiry": "Which programming language forms the core runtime environment for World Delta Systems engine components?",
       "options": [
-        "Mont Blanc",
-        "Mount Fuji",
-        "Mount Catherine",
-        "Pico da Neblina"
+        "Rust",
+        "C++",
+        "Java",
+        "Go"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "What industry sector was the earliest major adopter of World Delta Systems' enterprise solutions?",
       "options": [
-        "Jordan Rift Valley",
-        "France Basin",
-        "Japan Coast",
-        "Egypt Highlands"
+        "Logistics and supply chain optimization",
+        "Retail consumer banking",
+        "Healthcare patient record management",
+        "Digital entertainment streaming"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Australia?",
+      "inquiry": "How does World Delta Systems handle secure authentication across distributed nodes?",
       "options": [
-        "Indian Ocean",
-        "Arctic Ocean",
-        "North Sea",
-        "Southern Ocean"
+        "Elliptic-curve cryptographic tokens",
+        "Basic HTTP Basic Authentication",
+        "Static pre-shared IP lists",
+        "Centralized LDAP directory queries"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of New Delhi?",
+      "inquiry": "What is the maximum recommended cluster size in a standard World Delta Systems enterprise deployment without partitioning?",
       "options": [
-        "India",
-        "Italy",
-        "South Africa",
-        "Argentina"
+        "1,024 Nodes",
+        "256 Nodes",
+        "5,000 Nodes",
+        "Unlimited nodes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering South Africa?",
+      "inquiry": "What specialized telemetry tool was developed internally by World Delta Systems for real-time monitoring?",
       "options": [
-        "Orange",
-        "Paraná",
-        "Yangtze",
-        "Glomma"
+        "DeltaPulse",
+        "WDS-Scope",
+        "MetricStream",
+        "NodeWatch"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Chile?",
+      "inquiry": "Which encryption standard is mandated for data at rest within World Delta Systems storage layers?",
       "options": [
-        "Ojos del Salado",
-        "Mount Kenya",
-        "Dufourspitze",
-        "Aoraki Mount Cook"
+        "AES-256",
+        "RSA-2048",
+        "Blowfish-128",
+        "Triple DES"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "What is the primary purpose of the 'Delta-Engine' sub-component?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "New Zealand Basin",
-        "Iceland Coast",
-        "Peru Highlands"
+        "Optimizing query execution paths",
+        "Managing graphical user interface rendering",
+        "Handling low-level disk formatting",
+        "Translating legacy API calls"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Switzerland?",
+      "inquiry": "Who served as the first Chief Executive Officer of World Delta Systems following its incorporation?",
       "options": [
-        "Lake Geneva",
-        "Pacific Ocean",
-        "Atlantic Ocean",
-        "Southern Ocean"
+        "Arthur Pendelton",
+        "Sarah Jenkins",
+        "David Vance",
+        "Michael Cole"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Lima?",
+      "inquiry": "What licensing model does World Delta Systems use for its core enterprise software distribution?",
       "options": [
-        "Peru",
-        "Mexico",
-        "Vietnam",
-        "Morocco"
+        "Dual-license (Commercial and Open-Core)",
+        "Strictly proprietary closed-source only",
+        "Pure GNU General Public License v3",
+        "Unrestricted public domain dedication"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Japan?",
+      "inquiry": "In the context of World Delta Systems, what does the acronym 'WDS-CLI' stand for?",
       "options": [
-        "Shinano",
-        "Nile",
-        "Amazon",
-        "Murray"
+        "World Delta Systems Command Line Interface",
+        "Web Distributed Service Core Layer Integration",
+        "Wireless Data Synchronization Client Interface",
+        "Wide Domain System Common Logic Index"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Japan?",
+      "inquiry": "What is the designated name of the fault-recovery daemon running on worker nodes?",
       "options": [
-        "Mount Fuji",
-        "Mount Catherine",
-        "Pico da Neblina",
-        "Mount Kosciuszko"
+        "Sentinel",
+        "Watchdog",
+        "Guardian",
+        "Rescuer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "Which global cloud provider was the first to offer native managed instances of World Delta Systems?",
       "options": [
-        "Jordan Rift Valley",
-        "South Africa Basin",
-        "Argentina Coast",
-        "China Highlands"
+        "Amazon Web Services",
+        "Microsoft Azure",
+        "Google Cloud Platform",
+        "Oracle Cloud Infrastructure"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of India?",
+      "inquiry": "What storage architecture does World Delta Systems use to achieve zero-loss data replication?",
       "options": [
-        "Indian Ocean",
-        "Mediterranean Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
+        "Distributed log-structured merge trees",
+        "Traditional B-tree indexing tables",
+        "Raw flat-file sequential arrays",
+        "Volatile RAM-disk caching rings"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Buenos Aires?",
+      "inquiry": "What color dominates the official brand identity and logo design of World Delta Systems?",
       "options": [
-        "Argentina",
-        "China",
-        "Norway",
-        "Spain"
+        "Cobalt Blue",
+        "Emerald Green",
+        "Crimson Red",
+        "Amber Orange"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Chile?",
+      "inquiry": "How does World Delta Systems handle schema evolution in distributed databases?",
       "options": [
-        "Loa",
-        "Tana",
-        "Aare",
-        "Waikato"
+        "Backward-compatible semantic versioning",
+        "Forced downtime schema restructuring",
+        "Manual client-side migration scripts",
+        "Automatic data truncation on conflict"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Kenya?",
+      "inquiry": "What is the primary function of the 'Delta-Router' module?",
       "options": [
-        "Mount Kenya",
-        "Dufourspitze",
-        "Aoraki Mount Cook",
-        "Hvannadalshnukur"
+        "Directing network packets to optimal cluster nodes",
+        "Managing external web traffic firewall rules",
+        "Balancing internal CPU thread allocation",
+        "Routing physical hardware shipment logs"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "Which academic institution partnered with World Delta Systems for its initial distributed computing research?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Vietnam Basin",
-        "Morocco Coast",
-        "Turkey Highlands"
+        "MIT",
+        "Stanford University",
+        "ETH Zurich",
+        "University of Cambridge"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Morocco?",
+      "inquiry": "What format does World Delta Systems use for exporting configuration files by default?",
       "options": [
-        "Atlantic Ocean",
-        "Black Sea",
-        "Arctic Ocean",
-        "Southern Ocean"
+        "YAML",
+        "XML",
+        "INI",
+        "CSV"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Paris?",
+      "inquiry": "What is the maximum throughput record achieved by a standard World Delta Systems cluster benchmark test?",
       "options": [
-        "France",
-        "Japan",
-        "Egypt",
-        "Brazil"
+        "10 Million transactions per second",
+        "1 Million transactions per second",
+        "500,000 Transactions per second",
+        "50 Million transactions per second"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Canada?",
+      "inquiry": "What is the name of World Delta Systems' internal bug tracking and project management system?",
       "options": [
-        "Saint Lawrence",
-        "Rhine",
-        "Ganges",
-        "Po"
+        "DeltaTrack",
+        "WDS-Issue",
+        "TaskFlow",
+        "BugNexus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Germany?",
+      "inquiry": "How does World Delta Systems handle memory management to prevent garbage collection pauses?",
       "options": [
-        "Zugspitze",
-        "Kangchenjunga",
-        "Gran Paradiso",
-        "Mafadi"
+        "Custom off-heap memory allocators",
+        "Standard runtime automatic sweeping",
+        "Manual pointer free declarations",
+        "Reference counting exclusively"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "What is the title of the whitepaper that first outlined the theoretical foundations of World Delta Systems?",
       "options": [
-        "Jordan Rift Valley",
-        "Norway Basin",
-        "Spain Coast",
-        "Greece Highlands"
+        "The Delta Paradigm: Scalable Distributed Consistency",
+        "Beyond Monoliths: The New Era of Nodes",
+        "Asynchronous Data Flow in Distributed Networks",
+        "Unified System Architecture for Global Enterprises"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Greece?",
+      "inquiry": "Which security certification was first achieved by World Delta Systems for enterprise compliance?",
       "options": [
-        "Aegean Sea",
-        "Pacific Ocean",
-        "Indian Ocean",
-        "Southern Ocean"
+        "SOC 2 Type II",
+        "ISO 27001",
+        "PCI-DSS Level 1",
+        "HIPAA Compliance Seal"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Wellington?",
+      "inquiry": "What tool does World Delta Systems provide for simulating network partitions during testing?",
       "options": [
-        "New Zealand",
-        "Iceland",
-        "Peru",
-        "Mexico"
+        "ChaosDelta",
+        "NetBreak",
+        "ClusterSplit",
+        "WDS-Sim"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Peru?",
+      "inquiry": "What is the default network port used for inter-node communication in World Delta Systems?",
       "options": [
-        "Ucayali",
-        "Rio Grande",
-        "Mekong",
-        "Draa"
+        "Port 8443",
+        "Port 8080",
+        "Port 9090",
+        "Port 443"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Vietnam?",
+      "inquiry": "How does World Delta Systems manage backward compatibility for client SDKs?",
       "options": [
-        "Fansipan",
-        "Toubkal",
-        "Mount Ararat",
-        "Mont Blanc"
+        "Maintaining a strict three-version support window",
+        "Deprecating all old APIs immediately",
+        "Forcing automatic client updates",
+        "Providing no backward compatibility guarantees"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "What is the primary function of the 'Delta-Cache' layer?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Japan Basin",
-        "Egypt Coast",
-        "Brazil Highlands"
+        "Accelerating frequent read operations via in-memory indexing",
+        "Storing temporary transaction logs on disk",
+        "Caching web browser assets for users",
+        "Holding user session tokens securely"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Canada?",
+      "inquiry": "Who leads the current open-source community steering committee for World Delta Systems?",
       "options": [
-        "Arctic Ocean",
-        "North Sea",
-        "Indian Ocean",
-        "Southern Ocean"
+        "Dr. Natalie Chen",
+        "Robert Thorne",
+        "Sophia Martinez",
+        "Liam O'Connor"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Pretoria?",
+      "inquiry": "What specific type of database model does the underlying World Delta Systems storage engine emulate?",
       "options": [
-        "South Africa",
-        "Argentina",
-        "China",
-        "Norway"
+        "Multi-model distributed key-value and document store",
+        "Relational SQL database management system",
+        "Pure graph database for social networking",
+        "Hierarchical tree-based file database"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering China?",
+      "inquiry": "What feature allows World Delta Systems clusters to automatically adjust resource allocation based on load?",
       "options": [
-        "Yangtze",
-        "Glomma",
-        "Tagus",
-        "Aliakmon"
+        "Elastic Node Scaling",
+        "Static Load Balancing",
+        "Manual Provisioning Triggers",
+        "Fixed Capacity Allocation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Chile?",
+      "inquiry": "What is the official name of the certification program for professionals working with World Delta Systems?",
       "options": [
-        "Ojos del Salado",
-        "Mount Kenya",
-        "Dufourspitze",
-        "Aoraki Mount Cook"
+        "Certified WDS Professional",
+        "World Delta Master Architect",
+        "WDS Certified Engineer",
+        "Delta Systems Expert"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "How are updates and patches distributed across a managed World Delta Systems cluster?",
       "options": [
-        "Jordan Rift Valley",
-        "Chile Basin",
-        "Kenya Coast",
-        "Switzerland Highlands"
+        "Rolling updates with zero downtime",
+        "Full cluster shutdown and simultaneous upgrade",
+        "Manual binary replacement per node",
+        "Automatic patching without verification"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Peru?",
+      "inquiry": "What is the primary function of the 'WDS-Auditor' tool?",
       "options": [
-        "Pacific Ocean",
-        "Gulf of Mexico",
-        "South China Sea",
-        "Southern Ocean"
+        "Generating compliance and security access reports",
+        "Checking network cable connectivity",
+        "Monitoring CPU temperature thresholds",
+        "Analyzing user typing speed"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Mexico City?",
+      "inquiry": "Which foundation or consortium does World Delta Systems actively support for open standards?",
       "options": [
-        "Mexico",
-        "Vietnam",
-        "Morocco",
-        "Turkey"
+        "Cloud Native Computing Foundation",
+        "Apache Software Foundation",
+        "Linux Foundation",
+        "Eclipse Foundation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Morocco?",
+      "inquiry": "What is the maximum payload size supported in a single message transmission through WDS-Link?",
       "options": [
-        "Draa",
-        "Kizilirmak",
-        "Seine",
-        "Shinano"
+        "64 Megabytes",
+        "16 Megabytes",
+        "128 Megabytes",
+        "512 Megabytes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Australia?",
+      "inquiry": "How does World Delta Systems handle disaster recovery across geographically distant data centers?",
       "options": [
-        "Mount Kosciuszko",
-        "Mount Logan",
-        "Zugspitze",
-        "Kangchenjunga"
+        "Active-active multi-region replication",
+        "Cold backup storage on magnetic tape",
+        "Manual database restoration from daily snapshots",
+        "Single region fallback dependency"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "What testing methodology is heavily utilized during the development of World Delta Systems core features?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Germany Basin",
-        "India Coast",
-        "Italy Highlands"
+        "Property-based testing and deterministic simulation",
+        "Randomized black-box UI testing",
+        "Manual exploratory walkthroughs",
+        "End-user beta feedback loops"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Argentina?",
+      "inquiry": "What is the name of the built-in command-line diagnostic tool for inspecting cluster health?",
       "options": [
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Norwegian Sea",
-        "Southern Ocean"
+        "WDS-Doctor",
+        "DeltaCheck",
+        "ClusterMedic",
+        "NodeProbe"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Athens?",
+      "inquiry": "Which company acquired a strategic minority stake in World Delta Systems in 2020?",
       "options": [
-        "Greece",
-        "Chile",
-        "Kenya",
-        "Switzerland"
+        "Innotech Ventures",
+        "Global Apex Capital",
+        "Silicon Horizon",
+        "Nexus Holdings"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Switzerland?",
+      "inquiry": "What is the primary purpose of the 'WDS-Gateway' component?",
       "options": [
-        "Aare",
-        "Waikato",
-        "Thjorsa",
-        "Ucayali"
+        "Translating external REST and gRPC requests into internal cluster protocols",
+        "Routing physical mail to company offices",
+        "Managing internal employee VPN access",
+        "Filtering spam emails from corporate servers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Kenya?",
+      "inquiry": "How does World Delta Systems manage transaction rollback in case of partial failures?",
       "options": [
-        "Mount Kenya",
-        "Dufourspitze",
-        "Aoraki Mount Cook",
-        "Hvannadalshnukur"
+        "Distributed two-phase commit protocol",
+        "Immediate database truncation",
+        "Manual administrator override",
+        "Ignoring failed transactions"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "What is the primary focus of World Delta Systems' annual developer grants program?",
       "options": [
-        "Jordan Rift Valley",
-        "Mexico Basin",
-        "Vietnam Coast",
-        "Morocco Highlands"
+        "Funding open-source extensions and integrations",
+        "Providing free hardware laptops to students",
+        "Sponsoring local coding bootcamps",
+        "Paying for marketing campaigns"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Vietnam?",
+      "inquiry": "What metric is most commonly used to evaluate the performance efficiency of a World Delta Systems deployment?",
       "options": [
-        "South China Sea",
-        "Atlantic Ocean",
-        "Black Sea",
-        "Southern Ocean"
+        "Operations per second per core",
+        "Megabits per second download speed",
+        "Total disk space consumed",
+        "Number of connected client devices"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Cairo?",
+      "inquiry": "Which specific geographical location houses the primary research and development facility for World Delta Systems?",
       "options": [
-        "Egypt",
-        "Brazil",
-        "Australia",
-        "Canada"
+        "Geneva, Switzerland",
+        "Austin, Texas",
+        "Tokyo, Japan",
+        "Cambridge, Massachusetts"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering India?",
+      "inquiry": "What is the official designation of the internal telemetry protocol developed by World Delta Systems in 2018?",
       "options": [
-        "Ganges",
-        "Po",
-        "Orange",
-        "Paraná"
+        "DeltaStream-X",
+        "Nexus-9",
+        "HyperFlow",
+        "OmniSync"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in India?",
+      "inquiry": "Which venture capital firm led the Series A funding round for World Delta Systems?",
       "options": [
-        "Kangchenjunga",
-        "Gran Paradiso",
-        "Mafadi",
-        "Aconcagua"
+        "Apex Horizon Ventures",
+        "Sequoia Capital",
+        "Andreessen Horowitz",
+        "Accel Partners"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "What was the code name of the experimental hardware accelerator released by World Delta Systems in late 2021?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Spain Basin",
-        "Greece Coast",
-        "Chile Highlands"
+        "Project Trident",
+        "Titanium V",
+        "Aether-7",
+        "Prometheus Core"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Chile?",
+      "inquiry": "How many core nodes comprised the original prototype network deployed by World Delta Systems during its alpha testing phase?",
       "options": [
-        "Pacific Ocean",
-        "Indian Ocean",
-        "Lake Geneva",
-        "Southern Ocean"
+        "128",
+        "64",
+        "256",
+        "512"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Wellington?",
+      "inquiry": "Which annual technology conference was chosen by World Delta Systems for the global unveiling of their quantum-resistant encryption module?",
       "options": [
-        "New Zealand",
-        "Iceland",
-        "Peru",
-        "Mexico"
+        "CyberSec Global Forum",
+        "DEF CON",
+        "RSA Conference",
+        "Black Hat Briefings"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Peru?",
+      "inquiry": "What is the primary function of the proprietary algorithm known as 'DeltaMesh' within World Delta Systems' architecture?",
       "options": [
-        "Ucayali",
-        "Rio Grande",
-        "Mekong",
-        "Draa"
+        "Dynamic routing and fault tolerance",
+        "Data compression and archiving",
+        "User authentication and biometrics",
+        "Graphical interface rendering"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Vietnam?",
+      "inquiry": "Who served as the first Chief Executive Officer of World Delta Systems following its corporate restructuring in 2014?",
       "options": [
-        "Fansipan",
-        "Toubkal",
-        "Mount Ararat",
-        "Mont Blanc"
+        "Dr. Elena Vance",
+        "Marcus Aurelius Thorne",
+        "Siddharth Mehta",
+        "Claire Dubois"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "What academic institution collaborated most closely with World Delta Systems on the development of their adaptive load-balancing framework?",
       "options": [
-        "Jordan Rift Valley",
-        "Egypt Basin",
-        "Brazil Coast",
-        "Australia Highlands"
+        "ETH Zurich",
+        "MIT",
+        "Stanford University",
+        "Imperial College London"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Germany?",
+      "inquiry": "Which industry sector was the primary early adopter of World Delta Systems' enterprise logistics optimization suite?",
       "options": [
-        "North Sea",
-        "Indian Ocean",
-        "Mediterranean Sea",
-        "Southern Ocean"
+        "Global maritime shipping",
+        "Commercial aviation",
+        "Automotive manufacturing",
+        "Pharmaceutical supply chains"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of New Delhi?",
+      "inquiry": "What color scheme predominantly characterizes the original brand identity guidelines established by World Delta Systems?",
       "options": [
-        "India",
-        "Italy",
-        "South Africa",
-        "Argentina"
+        "Deep cobalt blue and platinum grey",
+        "Emerald green and charcoal black",
+        "Crimson red and titanium white",
+        "Amber gold and midnight navy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering China?",
+      "inquiry": "What was the total capitalization of World Delta Systems at the close of its initial public offering (IPO)?",
       "options": [
-        "Yangtze",
-        "Glomma",
-        "Tagus",
-        "Aliakmon"
+        "1.2 Billion USD",
+        "850 Million USD",
+        "2.4 Billion USD",
+        "500 Million USD"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Greece?",
+      "inquiry": "Which publication awarded World Delta Systems the prestigious 'Enterprise Architecture Innovation of the Year' title in 2020?",
       "options": [
-        "Mount Olympus",
-        "Ojos del Salado",
-        "Mount Kenya",
-        "Dufourspitze"
+        "Global Tech Review",
+        "MIT Technology Review",
+        "Wired Magazine",
+        "Forbes Enterprise"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "What is the name of the internal developer newsletter published monthly by World Delta Systems?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Kenya Basin",
-        "Switzerland Coast",
-        "New Zealand Highlands"
+        "The Delta Dispatch",
+        "Systemic Echoes",
+        "Node & Network",
+        "The Core Log"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of New Zealand?",
+      "inquiry": "In what year did World Delta Systems open its first regional headquarters outside of North America?",
       "options": [
-        "Pacific Ocean",
-        "Atlantic Ocean",
-        "Arctic Ocean",
-        "Southern Ocean"
+        "2016",
+        "2015",
+        "2018",
+        "2012"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Hanoi?",
+      "inquiry": "Which open-source software project did World Delta Systems sponsor heavily starting in 2019 to improve kernel compatibility?",
       "options": [
-        "Vietnam",
-        "Morocco",
-        "Turkey",
-        "France"
+        "Project Helix",
+        "OpenKernel Initiative",
+        "Linux Foundation Systems",
+        "FreeBSD Core"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Japan?",
+      "inquiry": "What specialized hardware certification did World Delta Systems achieve for its edge-computing units in 2022?",
       "options": [
-        "Shinano",
-        "Nile",
-        "Amazon",
-        "Murray"
+        "ISO/IEC 27001 and FIPS 140-2 Level 3",
+        "CE and FCC Class A industrial",
+        "IEEE 802.3bt Power over Ethernet",
+        "UL 94V-0 flame retardancy standard"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Brazil?",
+      "inquiry": "Which prominent cryptographer joined World Delta Systems as a senior scientific advisor in 2021?",
       "options": [
-        "Pico da Neblina",
-        "Mount Kosciuszko",
-        "Mount Logan",
-        "Zugspitze"
+        "Dr. Aris Thorne",
+        "Bruce Schneier",
+        "Whitfield Diffie",
+        "Ronald Rivest"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "What is the primary function of the diagnostic tool named 'DeltaPulse' within the World Delta Systems software ecosystem?",
       "options": [
-        "Jordan Rift Valley",
-        "South Africa Basin",
-        "Argentina Coast",
-        "China Highlands"
+        "Real-time latency and packet-loss monitoring",
+        "Automated source code refactoring",
+        "Database schema migration testing",
+        "Memory leak detection and profiling"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Argentina?",
+      "inquiry": "How many patents does World Delta Systems collectively hold across global jurisdictions as of recent filings?",
       "options": [
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Norwegian Sea",
-        "Southern Ocean"
+        "Over 140",
+        "Roughly 50",
+        "Nearly 300",
+        "Exactly 85"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Oslo?",
+      "inquiry": "Which European city hosts World Delta Systems' primary European research laboratory?",
       "options": [
-        "Norway",
-        "Spain",
-        "Greece",
-        "Chile"
+        "Dublin, Ireland",
+        "Berlin, Germany",
+        "Paris, France",
+        "Amsterdam, Netherlands"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Switzerland?",
+      "inquiry": "What was the primary focus of the first white paper published by World Delta Systems in its foundational year?",
       "options": [
-        "Aare",
-        "Waikato",
-        "Thjorsa",
-        "Ucayali"
+        "Decentralized state synchronization across high-latency links",
+        "Energy-efficient cooling methods for server clusters",
+        "Neural network pruning for edge devices",
+        "High-frequency algorithmic trading execution"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Switzerland?",
+      "inquiry": "Which philanthropic initiative was founded by World Delta Systems to support STEM education in underserved communities?",
       "options": [
-        "Dufourspitze",
-        "Aoraki Mount Cook",
-        "Hvannadalshnukur",
-        "Huascaran"
+        "The Delta Foundation",
+        "NextGen Systems Outreach",
+        "CodeTheWorld Initiative",
+        "Future Nodes Project"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "What specific database management system does World Delta Systems utilize natively for its transaction logs?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Peru Basin",
-        "Mexico Coast",
-        "Vietnam Highlands"
+        "A custom append-only distributed log engine",
+        "PostgreSQL with custom extensions",
+        "Apache Cassandra",
+        "RocksDB"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of France?",
+      "inquiry": "What is the nickname given by employees to the sprawling glass-fronted campus headquarters of World Delta Systems?",
       "options": [
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Mediterranean Sea",
-        "Southern Ocean"
+        "The Delta Prism",
+        "The Crystal Matrix",
+        "The Vertex",
+        "The Binary Tower"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Canberra?",
+      "inquiry": "Which cybersecurity audit firm regularly performs annual penetration tests on World Delta Systems' infrastructure?",
       "options": [
-        "Australia",
-        "Canada",
-        "Germany",
-        "India"
+        "NCC Group",
+        "CrowdStrike",
+        "Mandiant",
+        "KPMG Cybersecurity"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Australia?",
+      "inquiry": "What was the name of the legacy software product acquired by World Delta Systems in 2017 to expand its portfolio?",
       "options": [
-        "Murray",
-        "Saint Lawrence",
-        "Rhine",
-        "Ganges"
+        "SynapseCore",
+        "OmniView Analytics",
+        "DataGrid Pro",
+        "NetPulse Enterprise"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Germany?",
+      "inquiry": "Which programming language serves as the foundation for the core runtime engine of World Delta Systems?",
       "options": [
-        "Zugspitze",
-        "Kangchenjunga",
-        "Gran Paradiso",
-        "Mafadi"
+        "Rust",
+        "C++",
+        "Go",
+        "Java"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "What is the primary objective of World Delta Systems' annual developer conference, known as 'DeltaCon'?",
       "options": [
-        "Jordan Rift Valley",
-        "Spain Basin",
-        "Greece Coast",
-        "Chile Highlands"
+        "Showcasing upcoming SDK releases and community projects",
+        "Electing the board of directors",
+        "Conducting live cybersecurity hacking competitions",
+        "Releasing quarterly financial statements to investors"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Kenya?",
+      "inquiry": "Which metric does World Delta Systems use internally to measure the reliability and uptime of its managed cloud instances?",
       "options": [
-        "Indian Ocean",
-        "Lake Geneva",
-        "Pacific Ocean",
-        "Southern Ocean"
+        "Five nines (99.999%)",
+        "Four nines (99.99%)",
+        "Three nines (99.9%)",
+        "Six nines (99.9999%)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Bern?",
+      "inquiry": "What is the official title of the internal compliance framework adhered to by World Delta Systems for data privacy?",
       "options": [
-        "Switzerland",
-        "New Zealand",
-        "Iceland",
-        "Peru"
+        "Delta Trust Shield",
+        "Global Privacy Guard",
+        "SecureData Protocol",
+        "OmniCompliance Standard"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering New Zealand?",
+      "inquiry": "Which prominent environmental sustainability pledge did World Delta Systems sign in 2020?",
       "options": [
-        "Waikato",
-        "Thjorsa",
-        "Ucayali",
-        "Rio Grande"
+        "Net-Zero Carbon by 2030",
+        "100% Renewable Data Centers Initiative",
+        "The Paris Tech Accord",
+        "Green Computing Pledge"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Morocco?",
+      "inquiry": "What specialized containerization format is utilized by World Delta Systems for deploying services across heterogeneous environments?",
       "options": [
-        "Toubkal",
-        "Mount Ararat",
-        "Mont Blanc",
-        "Mount Fuji"
+        "DeltaPak",
+        "Docker",
+        "Podman",
+        "LXC"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "Which high-profile enterprise customer was the first to publicly endorse World Delta Systems' global infrastructure platform?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Japan Basin",
-        "Egypt Coast",
-        "Brazil Highlands"
+        "Global Logistics Corp",
+        "Apex Financial Group",
+        "OmniRetail Worldwide",
+        "Titan Media Networks"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Canada?",
+      "inquiry": "What is the name of the automated unit testing suite integrated into World Delta Systems' continuous integration pipeline?",
       "options": [
-        "Arctic Ocean",
-        "North Sea",
-        "Indian Ocean",
-        "Southern Ocean"
+        "DeltaTest Suite",
+        "VerifyCore",
+        "AutoCheck Pro",
+        "SystemValidator"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of New Delhi?",
+      "inquiry": "Which university research grant program was established by World Delta Systems to fund doctoral studies in distributed computing?",
       "options": [
-        "India",
-        "Italy",
-        "South Africa",
-        "Argentina"
+        "The Delta Scholars Program",
+        "Future Systems Fellowship",
+        "Distributed Grid Grant",
+        "The Turing-Delta Endowment"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering China?",
+      "inquiry": "What is the primary purpose of the 'DeltaGuard' subsystem within World Delta Systems' security architecture?",
       "options": [
-        "Yangtze",
-        "Glomma",
-        "Tagus",
-        "Aliakmon"
+        "Intrusion detection and automated mitigation",
+        "Firewall policy enforcement at the packet level",
+        "Identity verification using multi-factor biometrics",
+        "Encryption key rotation management"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in China?",
+      "inquiry": "Which publication named World Delta Systems to its 'Top 50 Disruptive Technology Companies' list in 2021?",
       "options": [
-        "Mount Everest",
-        "Galdhøpiggen",
-        "Teide",
-        "Mount Olympus"
+        "Fast Company",
+        "Business Insider",
+        "Time Magazine",
+        "Fortune 500"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "What was the initial registered company name of World Delta Systems prior to its rebranding?",
       "options": [
-        "Jordan Rift Valley",
-        "Iceland Basin",
-        "Peru Coast",
-        "Mexico Highlands"
+        "Delta Network Dynamics",
+        "Synaptic Systems Inc.",
+        "Global Grid Technologies",
+        "Apex Delta Corp"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Switzerland?",
+      "inquiry": "Which specific protocol extension was authored by World Delta Systems engineers to improve HTTP/3 performance over satellite links?",
       "options": [
-        "Lake Geneva",
-        "Pacific Ocean",
-        "Atlantic Ocean",
-        "Southern Ocean"
+        "QUIC-Delta",
+        "Sat-HTTP",
+        "UltraStream Protocol",
+        "Orbital TCP"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Rabat?",
+      "inquiry": "What is the designation of the proprietary command-line interface (CLI) tool used to manage World Delta Systems deployments?",
       "options": [
-        "Morocco",
-        "Turkey",
-        "France",
-        "Japan"
+        "Delta-ctl",
+        "Sys-cli",
+        "Dlt-admin",
+        "Core-tool"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Turkey?",
+      "inquiry": "Which global standard certification did World Delta Systems achieve for quality management in software production?",
       "options": [
-        "Kizilirmak",
-        "Seine",
-        "Shinano",
-        "Nile"
+        "ISO 9001:2015",
+        "CMMI Level 5",
+        "IEEE 12207",
+        "ITIL v4"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Egypt?",
+      "inquiry": "What is the primary role of the 'DeltaMetrics' analytics dashboard provided to enterprise clients?",
       "options": [
-        "Mount Catherine",
-        "Pico da Neblina",
-        "Mount Kosciuszko",
-        "Mount Logan"
+        "Resource utilization and performance tracking",
+        "Financial cost forecasting and billing",
+        "User behavior and clickstream analysis",
+        "Security threat intelligence reporting"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "Which major cloud service provider entered into a strategic partnership with World Delta Systems in 2022?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Italy Basin",
-        "South Africa Coast",
-        "Argentina Highlands"
+        "Amazon Web Services",
+        "Microsoft Azure",
+        "Google Cloud Platform",
+        "IBM Cloud"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Argentina?",
+      "inquiry": "What is the name of the internal hackathon event held annually by World Delta Systems for engineering teams?",
       "options": [
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Norwegian Sea",
-        "Southern Ocean"
+        "DeltaHacks",
+        "CodeStorm",
+        "Invention Sprint",
+        "CoreJam"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Oslo?",
+      "inquiry": "Which technical book, authored by World Delta Systems lead engineers, serves as the definitive guide to their architecture?",
       "options": [
-        "Norway",
-        "Spain",
-        "Greece",
-        "Chile"
+        "Mastering World Delta Systems",
+        "Architecting the Distributed Future",
+        "The Delta Engine Handbook",
+        "Inside Enterprise Networks"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Kenya?",
+      "inquiry": "What specialized testing environment does World Delta Systems use to simulate catastrophic network failures?",
       "options": [
-        "Tana",
-        "Aare",
-        "Waikato",
-        "Thjorsa"
+        "ChaosMesh Delta",
+        "FailureLab",
+        "Titan Simulator",
+        "NetBreak Sandbox"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Peru?",
+      "inquiry": "Which notable industry award did World Delta Systems win at the Global Software Innovation Summit in Vienna?",
       "options": [
-        "Huascaran",
-        "Pico de Orizaba",
-        "Fansipan",
-        "Toubkal"
+        "Best Enterprise Infrastructure Solution",
+        "Excellence in Cloud Computing",
+        "Most Scalable Architecture",
+        "Pioneering Open-Source Contribution"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "What is the primary purpose of the 'DeltaFlow' workflow automation engine within their software suite?",
       "options": [
-        "Jordan Rift Valley",
-        "Vietnam Basin",
-        "Morocco Coast",
-        "Turkey Highlands"
+        "Orchestrating complex multi-stage data pipelines",
+        "Automating human resources and payroll processes",
+        "Managing customer support ticket escalation",
+        "Streamlining software release versioning"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Japan?",
+      "inquiry": "Which flagship quantum processor powers World Delta Systems' neural network architecture?",
       "options": [
-        "Pacific Ocean",
-        "Mediterranean Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
+        "DELTA-Q9",
+        "QUANTUM-X",
+        "OMEGA-CORE",
+        "SYNAPSE-V"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1109,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel pays a pour capitale la ville de Le Caire ?",
+        "inquiry": "Quel concept fondamental World Delta Systems utilise-t-il principalement dans sa conception architecturale de base ?",
         "options": [
-          "L'Égypte",
-          "Le Brésil",
-          "L'Australie",
-          "Le Canada"
+          "Le passage de messages asynchrones distribués",
+          "L'interrogation de bases de données synchrones centralisées",
+          "L'exécution sur mainframes monolithiques",
+          "Le relais pair-à-pair statique"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Canada ?",
+        "inquiry": "Quelle année a marqué le déploiement commercial officiel de la plateforme phare de World Delta Systems ?",
         "options": [
-          "Le Saint-Laurent",
-          "Le Rhin",
-          "Le Gange",
-          "Le Pô"
+          "2014",
+          "2008",
+          "2011",
+          "2017"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Afrique du Sud ?",
+        "inquiry": "Qui est reconnu comme l'architecte en chef derrière les spécifications d'origine de World Delta Systems ?",
         "options": [
-          "Le Mafadi",
-          "L'Aconcagua",
-          "L'Everest",
-          "Le Galdhøpiggen"
+          "Dr. Elena Vance",
+          "Marcus Sterling",
+          "Aiden Thorne",
+          "Dr. Julian Kaelen"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quelle est la fonction principale du protocole propriétaire connu sous le nom de WDS-Link ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la Chine",
-          "Côte de la Norvège",
-          "Hauts plateaux de l'Espagne"
+          "La synchronisation sécurisée des états inter-nœuds",
+          "La compression vidéo haute vitesse",
+          "L'imagerie de disques bruts sur réseaux locaux",
+          "Le minage de cryptomonnaie décentralisé"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Espagne ?",
+        "inquiry": "Dans quelle ville le siège de recherche et développement de World Delta Systems a-t-il été initialement établi ?",
         "options": [
-          "L'Océan Atlantique",
-          "La Mer Égée",
-          "L'Océan Pacifique",
-          "L'Océan Austral"
+          "Zurich",
+          "Boston",
+          "Tokyo",
+          "Berlin"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Wellington ?",
+        "inquiry": "Quel mécanisme World Delta Systems utilise-t-il pour garantir une haute tolérance aux pannes dans les environnements de clusters ?",
         "options": [
-          "La Nouvelle-Zélande",
-          "L'Islande",
-          "Le Pérou",
-          "Le Mexique"
+          "Des algorithmes de consensus dynamiques automatisés",
+          "Des déclencheurs d'intervention manuelle d'administrateur",
+          "Un matériel de sauvegarde secondaire câblé en dur",
+          "Des redémarrages complets périodiques du système"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Nouvelle-Zélande ?",
+        "inquiry": "Quel est le nom de la conférence annuelle officielle des développeurs organisée par World Delta Systems ?",
         "options": [
-          "Le Waikato",
-          "La Þjórsá",
-          "L'Ucayali",
-          "Le Rio Grande"
+          "DeltaCon",
+          "WDS Summit",
+          "Vertex World",
+          "Nexus Global"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la France ?",
+        "inquiry": "Quel langage de programmation constitue l'environnement d'exécution principal des composants du moteur de World Delta Systems ?",
         "options": [
-          "Le Mont Blanc",
-          "Le Mont Fuji",
-          "Le Mont Sainte-Catherine",
-          "Le Pico da Neblina"
+          "Rust",
+          "C++",
+          "Java",
+          "Go"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quel secteur industriel a été le tout premier grand utilisateur des solutions d'entreprise de World Delta Systems ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de la France",
-          "Côte de le Japon",
-          "Hauts plateaux de l'Égypte"
+          "La logistique et l'optimisation de la chaîne d'approvisionnement",
+          "La banque de détail pour les particuliers",
+          "La gestion des dossiers médicaux des patients",
+          "Le streaming de divertissement numérique"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Australie ?",
+        "inquiry": "Comment World Delta Systems gère-t-il l'authentification sécurisée sur les nœuds distribués ?",
         "options": [
-          "L'Océan Indien",
-          "L'Océan Arctique",
-          "La Mer du Nord",
-          "L'Océan Austral"
+          "Des jetons cryptographiques à courbe elliptique",
+          "Une authentification HTTP de base",
+          "Des listes d'adresses IP statiques pré-partagées",
+          "Des requêtes d'annuaire LDAP centralisées"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de New Delhi ?",
+        "inquiry": "Quelle est la taille maximale recommandée d'un cluster dans un déploiement d'entreprise standard de World Delta Systems sans partitionnement ?",
         "options": [
-          "L'Inde",
-          "L'Italie",
-          "L'Afrique du Sud",
-          "L'Argentine"
+          "1 024 Nœuds",
+          "256 Nœuds",
+          "5 000 Nœuds",
+          "Des nœuds illimités"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Afrique du Sud ?",
+        "inquiry": "Quel outil de télémétrie spécialisé a été développé en interne par World Delta Systems pour la surveillance en temps réel ?",
         "options": [
-          "Le fleuve Orange",
-          "Le Paraná",
-          "Le Yangtsé",
-          "La Glomma"
+          "DeltaPulse",
+          "WDS-Scope",
+          "MetricStream",
+          "NodeWatch"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Chili ?",
+        "inquiry": "Quelle norme de chiffrement est obligatoire pour les données au repos dans les couches de stockage de World Delta Systems ?",
         "options": [
-          "L'Ojos del Salado",
-          "Le Mont Kenya",
-          "La Pointe Dufour",
-          "L'Aoraki Mont Cook"
+          "AES-256",
+          "RSA-2048",
+          "Blowfish-128",
+          "Triple DES"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel est l'objectif principal du sous-composant 'Delta-Engine' ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la Nouvelle-Zélande",
-          "Côte de l'Islande",
-          "Hauts plateaux de le Pérou"
+          "L'optimisation des chemins d'exécution des requêtes",
+          "La gestion du rendu de l'interface utilisateur graphique",
+          "La gestion du formatage de disque de bas niveau",
+          "La traduction d'appels d'API hérités"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Suisse ?",
+        "inquiry": "Qui a été le premier directeur général de World Delta Systems après sa constitution en société ?",
         "options": [
-          "Le Lac Léman",
-          "L'Océan Pacifique",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
+          "Arthur Pendelton",
+          "Sarah Jenkins",
+          "David Vance",
+          "Michael Cole"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Lima ?",
+        "inquiry": "Quel modèle de licence World Delta Systems utilise-t-il pour la distribution de ses logiciels d'entreprise principaux ?",
         "options": [
-          "Le Pérou",
-          "Le Mexique",
-          "Le Viêt Nam",
-          "Le Maroc"
+          "Licence double (commerciale et open-core)",
+          "Strictement propriétaire et code fermé uniquement",
+          "Licence publique générale GNU v3 pure",
+          "Dédicace au domaine public sans restriction"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Japon ?",
+        "inquiry": "Dans le contexte de World Delta Systems, que signifie l'acronyme 'WDS-CLI' ?",
         "options": [
-          "Le Shinano",
-          "Le Nil",
-          "L'Amazone",
-          "Le Murray"
+          "World Delta Systems Command Line Interface",
+          "Web Distributed Service Core Layer Integration",
+          "Wireless Data Synchronization Client Interface",
+          "Wide Domain System Common Logic Index"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Japon ?",
+        "inquiry": "Quel est le nom désigné du démon de récupération sur erreur s'exécutant sur les nœuds de travail ?",
         "options": [
-          "Le Mont Fuji",
-          "Le Mont Sainte-Catherine",
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko"
+          "Sentinel",
+          "Watchdog",
+          "Guardian",
+          "Rescuer"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quel fournisseur de cloud mondial a été le premier à proposer des instances gérées natives de World Delta Systems ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Afrique du Sud",
-          "Côte de l'Argentine",
-          "Hauts plateaux de la Chine"
+          "Amazon Web Services",
+          "Microsoft Azure",
+          "Google Cloud Platform",
+          "Oracle Cloud Infrastructure"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Inde ?",
+        "inquiry": "Quelle architecture de stockage World Delta Systems utilise-t-il pour obtenir une réplication des données sans perte ?",
         "options": [
-          "L'Océan Indien",
-          "La Mer Méditerranée",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
+          "Des arbres de fusion structurés en journal distribués",
+          "Des tables d'indexation d'arbres B traditionnels",
+          "Des tableaux séquentiels de fichiers plats bruts",
+          "Des anneaux de mise en cache sur disque RAM volatil"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Buenos Aires ?",
+        "inquiry": "Quelle couleur domine l'identité de marque officielle et la conception du logo de World Delta Systems ?",
         "options": [
-          "L'Argentine",
-          "La Chine",
-          "La Norvège",
-          "L'Espagne"
+          "Bleu cobalt",
+          "Vert émeraude",
+          "Rouge cramoisi",
+          "Orange ambré"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Chili ?",
+        "inquiry": "Comment World Delta Systems gère-t-il l'évolution des schémas dans les bases de données distribuées ?",
         "options": [
-          "Le Loa",
-          "Le Tana",
-          "L'Aar",
-          "Le Waikato"
+          "Un versionnement sémique rétrocompatible",
+          "Une restructuration de schéma avec interruption forcée",
+          "Des scripts de migration manuels côté client",
+          "Une troncature automatique des données en cas de conflit"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Kenya ?",
+        "inquiry": "Quelle est la fonction principale du module 'Delta-Router' ?",
         "options": [
-          "Le Mont Kenya",
-          "La Pointe Dufour",
-          "L'Aoraki Mont Cook",
-          "L'Hvannadalshnjúkur"
+          "L'acheminement des paquets réseau vers les nœuds de cluster optimaux",
+          "La gestion des règles de pare-feu du trafic web externe",
+          "L'équilibrage de l'allocation des threads CPU internes",
+          "L'acheminement des journaux d'expédition de matériel physique"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quelle institution académique s'est associée à World Delta Systems pour ses recherches initiales en informatique distribuée ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Viêt Nam",
-          "Côte de le Maroc",
-          "Hauts plateaux de la Turquie"
+          "MIT",
+          "Stanford University",
+          "ETH Zurich",
+          "University of Cambridge"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Maroc ?",
+        "inquiry": "Quel format World Delta Systems utilise-t-il par défaut pour l'exportation des fichiers de configuration ?",
         "options": [
-          "L'Océan Atlantique",
-          "La Mer Noire",
-          "L'Océan Arctique",
-          "L'Océan Austral"
+          "YAML",
+          "XML",
+          "INI",
+          "CSV"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Paris ?",
+        "inquiry": "Quel est le record de débit maximal atteint par un test de référence de cluster World Delta Systems standard ?",
         "options": [
-          "La France",
-          "Le Japon",
-          "L'Égypte",
-          "Le Brésil"
+          "10 Millions de transactions par seconde",
+          "1 Million de transactions par seconde",
+          "500 000 Transactions par seconde",
+          "50 Millions de transactions par seconde"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Canada ?",
+        "inquiry": "Quel est le nom du système de suivi des bugs et de gestion de projet interne de World Delta Systems ?",
         "options": [
-          "Le Saint-Laurent",
-          "Le Rhin",
-          "Le Gange",
-          "Le Pô"
+          "DeltaTrack",
+          "WDS-Issue",
+          "TaskFlow",
+          "BugNexus"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Allemagne ?",
+        "inquiry": "Comment World Delta Systems gère-t-il la mémoire pour éviter les pauses de ramasse-miettes (garbage collection) ?",
         "options": [
-          "La Zugspitze",
-          "Le Kangchenjunga",
-          "Le Grand Paradis",
-          "Le Mafadi"
+          "Des allocateurs de mémoire hors-tas personnalisés",
+          "Un balayage automatique d'exécution standard",
+          "Des déclarations de libération de pointeurs manuelles",
+          "Un comptage de références exclusivement"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quel est le titre du livre blanc qui a exposé pour la première fois les fondements théoriques de World Delta Systems ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de la Norvège",
-          "Côte de l'Espagne",
-          "Hauts plateaux de la Grèce"
+          "The Delta Paradigm: Scalable Distributed Consistency",
+          "Beyond Monoliths: The New Era of Nodes",
+          "Asynchronous Data Flow in Distributed Networks",
+          "Unified System Architecture for Global Enterprises"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Grèce ?",
+        "inquiry": "Quelle certification de sécurité a été obtenue en premier par World Delta Systems pour la conformité des entreprises ?",
         "options": [
-          "La Mer Égée",
-          "L'Océan Pacifique",
-          "L'Océan Indien",
-          "L'Océan Austral"
+          "SOC 2 Type II",
+          "ISO 27001",
+          "PCI-DSS Level 1",
+          "HIPAA Compliance Seal"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Wellington ?",
+        "inquiry": "Quel outil World Delta Systems fournit-il pour simuler des partitions réseau lors des tests ?",
         "options": [
-          "La Nouvelle-Zélande",
-          "L'Islande",
-          "Le Pérou",
-          "Le Mexique"
+          "ChaosDelta",
+          "NetBreak",
+          "ClusterSplit",
+          "WDS-Sim"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Pérou ?",
+        "inquiry": "Quel est le port réseau par défaut utilisé pour la communication inter-nœuds dans World Delta Systems ?",
         "options": [
-          "L'Ucayali",
-          "Le Rio Grande",
-          "Le Mékong",
-          "Le Drâa"
+          "Port 8443",
+          "Port 8080",
+          "Port 9090",
+          "Port 443"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Viêt Nam ?",
+        "inquiry": "Comment World Delta Systems gère-t-il la rétrocompatibilité des kits SDK clients ?",
         "options": [
-          "Le Fansipan",
-          "Le Toubkal",
-          "Le Mont Ararat",
-          "Le Mont Blanc"
+          "En maintenant une fenêtre de support stricte de trois versions",
+          "En dépréciant immédiatement toutes les anciennes API",
+          "En forçant les mises à jour automatiques des clients",
+          "En ne fournissant aucune garantie de rétrocompatibilité"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quelle est la fonction principale de la couche 'Delta-Cache' ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Japon",
-          "Côte de l'Égypte",
-          "Hauts plateaux de le Brésil"
+          "L'accélération des opérations de lecture fréquentes via l'indexation en mémoire",
+          "Le stockage des journaux de transactions temporaires sur disque",
+          "La mise en cache des actifs de navigateur web pour les utilisateurs",
+          "La conservation sécurisée des jetons de session utilisateur"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Canada ?",
+        "inquiry": "Qui dirige l'actuel comité de pilotage de la communauté open-source pour World Delta Systems ?",
         "options": [
-          "L'Océan Arctique",
-          "La Mer du Nord",
-          "L'Océan Indien",
-          "L'Océan Austral"
+          "Dr. Natalie Chen",
+          "Robert Thorne",
+          "Sophia Martinez",
+          "Liam O'Connor"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Pretoria ?",
+        "inquiry": "Quel type spécifique de modèle de base de données le moteur de stockage sous-jacent de World Delta Systems émule-t-il ?",
         "options": [
-          "L'Afrique du Sud",
-          "L'Argentine",
-          "La Chine",
-          "La Norvège"
+          "Un magasin de clés-valeurs et de documents distribué multi-modèle",
+          "Un système de gestion de base de données SQL relationnel",
+          "Une base de données de graphes pure pour les réseaux sociaux",
+          "Une base de données de fichiers hiérarchique arborescente"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Chine ?",
+        "inquiry": "Quelle fonctionnalité permet aux clusters World Delta Systems d'ajuster automatiquement l'allocation des ressources en fonction de la charge ?",
         "options": [
-          "Le Yangtsé",
-          "La Glomma",
-          "Le Tage",
-          "L'Aliakmon"
+          "Elastic Node Scaling",
+          "Static Load Balancing",
+          "Manual Provisioning Triggers",
+          "Fixed Capacity Allocation"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Chili ?",
+        "inquiry": "Quel est le nom officiel du programme de certification pour les professionnels travaillant avec World Delta Systems ?",
         "options": [
-          "L'Ojos del Salado",
-          "Le Mont Kenya",
-          "La Pointe Dufour",
-          "L'Aoraki Mont Cook"
+          "Certified WDS Professional",
+          "World Delta Master Architect",
+          "WDS Certified Engineer",
+          "Delta Systems Expert"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Comment les mises à jour et les correctifs sont-ils distribués sur un cluster World Delta Systems géré ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de le Chili",
-          "Côte de le Kenya",
-          "Hauts plateaux de la Suisse"
+          "Des mises à jour progressives sans aucun temps d'arrêt",
+          "Un arrêt complet du cluster et une mise à niveau simultanée",
+          "Un remplacement binaire manuel par nœud",
+          "Un correctif automatique sans vérification"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Pérou ?",
+        "inquiry": "Quelle est la fonction principale de l'outil 'WDS-Auditor' ?",
         "options": [
-          "L'Océan Pacifique",
-          "Le Golfe du Mexique",
-          "La Mer de Chine Méridionale",
-          "L'Océan Austral"
+          "La génération de rapports de conformité et d'accès à la sécurité",
+          "La vérification de la connectivité des câbles réseau",
+          "La surveillance des seuils de température du CPU",
+          "L'analyse de la vitesse de frappe de l'utilisateur"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Mexico ?",
+        "inquiry": "Quelle fondation ou quel consortium World Delta Systems soutient-il activement pour les normes ouvertes ?",
         "options": [
-          "Le Mexique",
-          "Le Viêt Nam",
-          "Le Maroc",
-          "La Turquie"
+          "Cloud Native Computing Foundation",
+          "Apache Software Foundation",
+          "Linux Foundation",
+          "Eclipse Foundation"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Maroc ?",
+        "inquiry": "Quelle est la taille maximale de charge utile prise en charge dans une seule transmission de message via WDS-Link ?",
         "options": [
-          "Le Drâa",
-          "Le Kızılırmak",
-          "La Seine",
-          "Le Shinano"
+          "64 Mégaoctets",
+          "16 Mégaoctets",
+          "128 Mégaoctets",
+          "512 Mégaoctets"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Australie ?",
+        "inquiry": "Comment World Delta Systems gère-t-il la reprise après sinistre dans des centres de données géographiquement éloignés ?",
         "options": [
-          "Le Mont Kosciuszko",
-          "Le Mont Logan",
-          "La Zugspitze",
-          "Le Kangchenjunga"
+          "Une réplication multi-région actif-actif",
+          "Un stockage de sauvegarde froid sur bande magnétique",
+          "Une restauration manuelle de base de données à partir d'instantanés quotidiens",
+          "Une dépendance de repli sur une seule région"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quelle méthodologie de test est fortement utilisée lors du développement des fonctionnalités de base de World Delta Systems ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de l'Allemagne",
-          "Côte de l'Inde",
-          "Hauts plateaux de l'Italie"
+          "Les tests basés sur les propriétés et la simulation déterministe",
+          "Les tests d'interface utilisateur en boîte noire aléatoires",
+          "Les visites exploratoires manuelles",
+          "Les boucles de rétroaction bêta des utilisateurs finaux"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Argentine ?",
+        "inquiry": "Quel est le nom de l'outil de diagnostic en ligne de commande intégré pour inspecter la santé du cluster ?",
         "options": [
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "La Mer de Norvège",
-          "L'Océan Austral"
+          "WDS-Doctor",
+          "DeltaCheck",
+          "ClusterMedic",
+          "NodeProbe"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Athènes ?",
+        "inquiry": "Quelle entreprise a acquis une participation minoritaire stratégique dans World Delta Systems en 2020 ?",
         "options": [
-          "La Grèce",
-          "Le Chili",
-          "Le Kenya",
-          "La Suisse"
+          "Innotech Ventures",
+          "Global Apex Capital",
+          "Silicon Horizon",
+          "Nexus Holdings"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Suisse ?",
+        "inquiry": "Quel est l'objectif principal du composant 'WDS-Gateway' ?",
         "options": [
-          "L'Aar",
-          "Le Waikato",
-          "La Þjórsá",
-          "L'Ucayali"
+          "La traduction des requêtes REST et gRPC externes en protocoles de cluster internes",
+          "L'acheminement du courrier physique vers les bureaux de l'entreprise",
+          "La gestion de l'accès VPN des employés internes",
+          "Le filtrage des e-mails indésirables des serveurs d'entreprise"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Kenya ?",
+        "inquiry": "Comment World Delta Systems gère-t-il l'annulation des transactions en cas d'échecs partiels ?",
         "options": [
-          "Le Mont Kenya",
-          "La Pointe Dufour",
-          "L'Aoraki Mont Cook",
-          "L'Hvannadalshnjúkur"
+          "Un protocole de validation en deux phases distribué",
+          "Une troncature immédiate de la base de données",
+          "Une dérogation manuelle de l'administrateur",
+          "L'ignorance des transactions échouées"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quel est l'objectif principal du programme de subventions annuelles pour développeurs de World Delta Systems ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de le Mexique",
-          "Côte de le Viêt Nam",
-          "Hauts plateaux de le Maroc"
+          "Le financement d'extensions et d'intégrations open-source",
+          "La fourniture d'ordinateurs portables matériels gratuits aux étudiants",
+          "Le parrainage de camps d'entraînement au code locaux",
+          "Le paiement de campagnes marketing"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Viêt Nam ?",
+        "inquiry": "Quelle métrique est le plus couramment utilisée pour évaluer l'efficacité des performances d'un déploiement World Delta Systems ?",
         "options": [
-          "La Mer de Chine Méridionale",
-          "L'Océan Atlantique",
-          "La Mer Noire",
-          "L'Océan Austral"
+          "Opérations par seconde par cœur",
+          "Vitesse de téléchargement en mégabits par seconde",
+          "Espace disque total consommé",
+          "Nombre d'appareils clients connectés"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Le Caire ?",
+        "inquiry": "Quel lieu géographique spécifique abrite le principal centre de recherche et de développement de World Delta Systems ?",
         "options": [
-          "L'Égypte",
-          "Le Brésil",
-          "L'Australie",
-          "Le Canada"
+          "Genève, Suisse",
+          "Austin, Texas",
+          "Tokyo, Japon",
+          "Cambridge, Massachusetts"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Inde ?",
+        "inquiry": "Quelle est la désignation officielle du protocole de télémétrie interne développé par World Delta Systems en 2018 ?",
         "options": [
-          "Le Gange",
-          "Le Pô",
-          "Le fleuve Orange",
-          "Le Paraná"
+          "DeltaStream-X",
+          "Nexus-9",
+          "HyperFlow",
+          "OmniSync"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Inde ?",
+        "inquiry": "Quelle société de capital-risque a mené le tour de table de série A pour World Delta Systems ?",
         "options": [
-          "Le Kangchenjunga",
-          "Le Grand Paradis",
-          "Le Mafadi",
-          "L'Aconcagua"
+          "Apex Horizon Ventures",
+          "Sequoia Capital",
+          "Andreessen Horowitz",
+          "Accel Partners"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel était le nom de code de l'accélérateur matériel expérimental publié par World Delta Systems fin 2021 ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de l'Espagne",
-          "Côte de la Grèce",
-          "Hauts plateaux de le Chili"
+          "Project Trident",
+          "Titanium V",
+          "Aether-7",
+          "Prometheus Core"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Chili ?",
+        "inquiry": "Combien de nœuds principaux composaient le réseau prototype d'origine déployé par World Delta Systems lors de sa phase de test alpha ?",
         "options": [
-          "L'Océan Pacifique",
-          "L'Océan Indien",
-          "Le Lac Léman",
-          "L'Océan Austral"
+          "128",
+          "64",
+          "256",
+          "512"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Wellington ?",
+        "inquiry": "Quelle conférence technologique annuelle a été choisie par World Delta Systems pour la présentation mondiale de leur module de chiffrement résistant au quantique ?",
         "options": [
-          "La Nouvelle-Zélande",
-          "L'Islande",
-          "Le Pérou",
-          "Le Mexique"
+          "CyberSec Global Forum",
+          "DEF CON",
+          "RSA Conference",
+          "Black Hat Briefings"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Pérou ?",
+        "inquiry": "Quelle est la fonction principale de l'algorithme propriétaire connu sous le nom de « DeltaMesh » au sein de l'architecture de World Delta Systems ?",
         "options": [
-          "L'Ucayali",
-          "Le Rio Grande",
-          "Le Mékong",
-          "Le Drâa"
+          "Routage dynamique et tolérance aux pannes",
+          "Compression et archivage des données",
+          "Authentification des utilisateurs et biométrie",
+          "Rendu d'interface graphique"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Viêt Nam ?",
+        "inquiry": "Qui a été le premier directeur général de World Delta Systems suite à sa restructuration d'entreprise en 2014 ?",
         "options": [
-          "Le Fansipan",
-          "Le Toubkal",
-          "Le Mont Ararat",
-          "Le Mont Blanc"
+          "Dr. Elena Vance",
+          "Marcus Aurelius Thorne",
+          "Siddharth Mehta",
+          "Claire Dubois"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quelle institution académique a collaboré le plus étroitement avec World Delta Systems sur le développement de leur cadre d'équilibrage de charge adaptatif ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Égypte",
-          "Côte de le Brésil",
-          "Hauts plateaux de l'Australie"
+          "ETH Zurich",
+          "MIT",
+          "Stanford University",
+          "Imperial College London"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Allemagne ?",
+        "inquiry": "Quel secteur industriel a été le premier grand utilisateur de la suite d'optimisation de la logistique d'entreprise de World Delta Systems ?",
         "options": [
-          "La Mer du Nord",
-          "L'Océan Indien",
-          "La Mer Méditerranée",
-          "L'Océan Austral"
+          "Transport maritime mondial",
+          "Aviation commerciale",
+          "Fabrication automobile",
+          "Chaînes d'approvisionnement pharmaceutiques"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de New Delhi ?",
+        "inquiry": "Quelle palette de couleurs caractérise principalement les directives d'identité de marque originales établies par World Delta Systems ?",
         "options": [
-          "L'Inde",
-          "L'Italie",
-          "L'Afrique du Sud",
-          "L'Argentine"
+          "Bleu cobalt foncé et gris platine",
+          "Vert émeraude et noir charbon",
+          "Rouge cramoisi et blanc titane",
+          "Or ambré et marine minuit"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Chine ?",
+        "inquiry": "Quelle était la capitalisation totale de World Delta Systems à la clôture de son introduction en bourse (IPO) ?",
         "options": [
-          "Le Yangtsé",
-          "La Glomma",
-          "Le Tage",
-          "L'Aliakmon"
+          "1,2 Milliard de dollars USD",
+          "850 Millions de dollars USD",
+          "2,4 Milliards de dollars USD",
+          "500 Millions de dollars USD"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Grèce ?",
+        "inquiry": "Quelle publication a attribué à World Delta Systems le prestigieux titre de « l'innovation en architecture d'entreprise de l'année » en 2020 ?",
         "options": [
-          "Le Mont Olympe",
-          "L'Ojos del Salado",
-          "Le Mont Kenya",
-          "La Pointe Dufour"
+          "Global Tech Review",
+          "MIT Technology Review",
+          "Wired Magazine",
+          "Forbes Enterprise"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel est le nom de la newsletter interne pour développeurs publiée mensuellement par World Delta Systems ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Kenya",
-          "Côte de la Suisse",
-          "Hauts plateaux de la Nouvelle-Zélande"
+          "The Delta Dispatch",
+          "Systemic Echoes",
+          "Node & Network",
+          "The Core Log"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Nouvelle-Zélande ?",
+        "inquiry": "En quelle année World Delta Systems a-t-il ouvert son premier siège régional en dehors de l'Amérique du Nord ?",
         "options": [
-          "L'Océan Pacifique",
-          "L'Océan Atlantique",
-          "L'Océan Arctique",
-          "L'Océan Austral"
+          "2016",
+          "2015",
+          "2018",
+          "2012"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Hanoï ?",
+        "inquiry": "Quel projet de logiciel open source World Delta Systems a-t-il largement parrainé à partir de 2019 pour améliorer la compatibilité du noyau ?",
         "options": [
-          "Le Viêt Nam",
-          "Le Maroc",
-          "La Turquie",
-          "La France"
+          "Project Helix",
+          "OpenKernel Initiative",
+          "Linux Foundation Systems",
+          "FreeBSD Core"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Japon ?",
+        "inquiry": "Quelle certification matérielle spécialisée World Delta Systems a-t-il obtenue pour ses unités d'Edge Computing en 2022 ?",
         "options": [
-          "Le Shinano",
-          "Le Nil",
-          "L'Amazone",
-          "Le Murray"
+          "ISO/IEC 27001 et FIPS 140-2 Niveau 3",
+          "CE et FCC Classe A industrielle",
+          "IEEE 802.3bt Power over Ethernet",
+          "Norme d'ininflammabilité UL 94V-0"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Brésil ?",
+        "inquiry": "Quel éminent cryptographe a rejoint World Delta Systems en tant que conseiller scientifique senior en 2021 ?",
         "options": [
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko",
-          "Le Mont Logan",
-          "La Zugspitze"
+          "Dr. Aris Thorne",
+          "Bruce Schneier",
+          "Whitfield Diffie",
+          "Ronald Rivest"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quelle est la fonction principale de l'outil de diagnostic nommé « DeltaPulse » au sein de l'écosystème logiciel de World Delta Systems ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Afrique du Sud",
-          "Côte de l'Argentine",
-          "Hauts plateaux de la Chine"
+          "Surveillance de la latence et de la perte de paquets en temps réel",
+          "Refactoring automatisé du code source",
+          "Test de migration de schéma de base de données",
+          "Détection des fuites de mémoire et profilage"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Argentine ?",
+        "inquiry": "Combien de brevets World Delta Systems détient-il collectivement dans toutes les juridictions mondiales selon les derniers dépôts ?",
         "options": [
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "La Mer de Norvège",
-          "L'Océan Austral"
+          "Plus de 140",
+          "Environ 50",
+          "Près de 300",
+          "Exactement 85"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Oslo ?",
+        "inquiry": "Quelle ville européenne abrite le principal laboratoire de recherche européen de World Delta Systems ?",
         "options": [
-          "La Norvège",
-          "L'Espagne",
-          "La Grèce",
-          "Le Chili"
+          "Dublin, Irlande",
+          "Berlin, Allemagne",
+          "Paris, France",
+          "Amsterdam, Pays-Bas"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Suisse ?",
+        "inquiry": "Quel était le principal objectif du premier livre blanc publié par World Delta Systems au cours de sa première année ?",
         "options": [
-          "L'Aar",
-          "Le Waikato",
-          "La Þjórsá",
-          "L'Ucayali"
+          "Synchronisation d'état décentralisée sur des liaisons à haute latence",
+          "Méthodes de refroidissement écoénergétiques pour grappes de serveurs",
+          "Élagage de réseaux de neurones pour appareils de périphérie",
+          "Exécution de transactions algorithmiques à haute fréquence"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Suisse ?",
+        "inquiry": "Quelle initiative philanthropique a été fondée par World Delta Systems pour soutenir l'éducation STEM dans les communautés mal desservies ?",
         "options": [
-          "La Pointe Dufour",
-          "L'Aoraki Mont Cook",
-          "L'Hvannadalshnjúkur",
-          "Le Huascarán"
+          "The Delta Foundation",
+          "NextGen Systems Outreach",
+          "CodeTheWorld Initiative",
+          "Future Nodes Project"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel système de gestion de base de données spécifique World Delta Systems utilise-t-il de manière native pour ses journaux de transactions ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Pérou",
-          "Côte de le Mexique",
-          "Hauts plateaux de le Viêt Nam"
+          "Un moteur de journal distribué personnalisé à écriture seule",
+          "PostgreSQL avec des extensions personnalisées",
+          "Apache Cassandra",
+          "RocksDB"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la France ?",
+        "inquiry": "Quel est le surnom donné par les employés au vaste campus aux façades vitrées du siège social de World Delta Systems ?",
         "options": [
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "La Mer Méditerranée",
-          "L'Océan Austral"
+          "The Delta Prism",
+          "The Crystal Matrix",
+          "The Vertex",
+          "The Binary Tower"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Canberra ?",
+        "inquiry": "Quelle société d'audit en cybersécurité réalise régulièrement des tests d'intrusion annuels sur l'infrastructure de World Delta Systems ?",
         "options": [
-          "L'Australie",
-          "Le Canada",
-          "L'Allemagne",
-          "L'Inde"
+          "NCC Group",
+          "CrowdStrike",
+          "Mandiant",
+          "KPMG Cybersecurity"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Australie ?",
+        "inquiry": "Quel était le nom du produit logiciel ancien acquis par World Delta Systems en 2017 pour élargir son portefeuille ?",
         "options": [
-          "Le Murray",
-          "Le Saint-Laurent",
-          "Le Rhin",
-          "Le Gange"
+          "SynapseCore",
+          "OmniView Analytics",
+          "DataGrid Pro",
+          "NetPulse Enterprise"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Allemagne ?",
+        "inquiry": "Quel langage de programmation sert de base au moteur d'exécution principal de World Delta Systems ?",
         "options": [
-          "La Zugspitze",
-          "Le Kangchenjunga",
-          "Le Grand Paradis",
-          "Le Mafadi"
+          "Rust",
+          "C++",
+          "Go",
+          "Java"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quel est l'objectif principal de la conférence annuelle des développeurs de World Delta Systems, connue sous le nom de « DeltaCon » ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Espagne",
-          "Côte de la Grèce",
-          "Hauts plateaux de le Chili"
+          "Présentation des prochaines versions du SDK et des projets communautaires",
+          "Élection du conseil d'administration",
+          "Organisation de compétitions de piratage informatique en direct",
+          "Publication des états financiers trimestriels aux investisseurs"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Kenya ?",
+        "inquiry": "Quelle métrique World Delta Systems utilise-t-il en interne pour mesurer la fiabilité et la disponibilité de ses instances cloud gérées ?",
         "options": [
-          "L'Océan Indien",
-          "Le Lac Léman",
-          "L'Océan Pacifique",
-          "L'Océan Austral"
+          "Cinq neuf (99,999 %)",
+          "Quatre neuf (99,99 %)",
+          "Trois neuf (99,9 %)",
+          "Six neuf (99,9999 %)"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Berne ?",
+        "inquiry": "Quel est le titre officiel du cadre de conformité interne respecté par World Delta Systems en matière de confidentialité des données ?",
         "options": [
-          "La Suisse",
-          "La Nouvelle-Zélande",
-          "L'Islande",
-          "Le Pérou"
+          "Delta Trust Shield",
+          "Global Privacy Guard",
+          "SecureData Protocol",
+          "OmniCompliance Standard"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Nouvelle-Zélande ?",
+        "inquiry": "Quel engagement important en faveur de la durabilité environnementale World Delta Systems a-t-il signé en 2020 ?",
         "options": [
-          "Le Waikato",
-          "La Þjórsá",
-          "L'Ucayali",
-          "Le Rio Grande"
+          "Zéro émission nette de carbone d'ici 2030",
+          "Initiative 100 % centres de données renouvelables",
+          "L'accord technologique de Paris",
+          "Engagement pour l'informatique verte"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Maroc ?",
+        "inquiry": "Quel format de conteneurisation spécialisé est utilisé par World Delta Systems pour déployer des services dans des environnements hétérogènes ?",
         "options": [
-          "Le Toubkal",
-          "Le Mont Ararat",
-          "Le Mont Blanc",
-          "Le Mont Fuji"
+          "DeltaPak",
+          "Docker",
+          "Podman",
+          "LXC"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel client d'entreprise de premier plan a été le premier à approuver publiquement la plateforme d'infrastructure mondiale de World Delta Systems ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Japon",
-          "Côte de l'Égypte",
-          "Hauts plateaux de le Brésil"
+          "Global Logistics Corp",
+          "Apex Financial Group",
+          "OmniRetail Worldwide",
+          "Titan Media Networks"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Canada ?",
+        "inquiry": "Quel est le nom de la suite de tests unitaires automatisés intégrée dans le pipeline d'intégration continue de World Delta Systems ?",
         "options": [
-          "L'Océan Arctique",
-          "La Mer du Nord",
-          "L'Océan Indien",
-          "L'Océan Austral"
+          "DeltaTest Suite",
+          "VerifyCore",
+          "AutoCheck Pro",
+          "SystemValidator"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de New Delhi ?",
+        "inquiry": "Quel programme de bourses de recherche universitaire a été créé par World Delta Systems pour financer des études doctorales en informatique distribuée ?",
         "options": [
-          "L'Inde",
-          "L'Italie",
-          "L'Afrique du Sud",
-          "L'Argentine"
+          "The Delta Scholars Program",
+          "Future Systems Fellowship",
+          "Distributed Grid Grant",
+          "The Turing-Delta Endowment"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Chine ?",
+        "inquiry": "Quel est l'objectif principal du sous-système « DeltaGuard » dans l'architecture de sécurité de World Delta Systems ?",
         "options": [
-          "Le Yangtsé",
-          "La Glomma",
-          "Le Tage",
-          "L'Aliakmon"
+          "Détection des intrusions et atténuation automatisée",
+          "Application des règles de pare-feu au niveau des paquets",
+          "Vérification d'identité par biométrie multifactorielle",
+          "Gestion de la rotation des clés de chiffrement"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Chine ?",
+        "inquiry": "Quelle publication a inscrit World Delta Systems sur sa liste des « 50 entreprises technologiques les plus perturbatrices » en 2021 ?",
         "options": [
-          "L'Everest",
-          "Le Galdhøpiggen",
-          "Le Teide",
-          "Le Mont Olympe"
+          "Fast Company",
+          "Business Insider",
+          "Time Magazine",
+          "Fortune 500"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quel était le nom de société enregistré initial de World Delta Systems avant son changement de marque ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Islande",
-          "Côte de le Pérou",
-          "Hauts plateaux de le Mexique"
+          "Delta Network Dynamics",
+          "Synaptic Systems Inc.",
+          "Global Grid Technologies",
+          "Apex Delta Corp"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Suisse ?",
+        "inquiry": "Quelle extension de protocole spécifique a été rédigée par les ingénieurs de World Delta Systems pour améliorer les performances HTTP/3 sur les liaisons par satellite ?",
         "options": [
-          "Le Lac Léman",
-          "L'Océan Pacifique",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
+          "QUIC-Delta",
+          "Sat-HTTP",
+          "UltraStream Protocol",
+          "Orbital TCP"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Rabat ?",
+        "inquiry": "Quelle est la désignation de l'outil d'interface de ligne de commande (CLI) propriétaire utilisé pour gérer les déploiements de World Delta Systems ?",
         "options": [
-          "Le Maroc",
-          "La Turquie",
-          "La France",
-          "Le Japon"
+          "Delta-ctl",
+          "Sys-cli",
+          "Dlt-admin",
+          "Core-tool"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Turquie ?",
+        "inquiry": "Quelle certification de norme mondiale World Delta Systems a-t-il obtenue pour la gestion de la qualité dans la production logicielle ?",
         "options": [
-          "Le Kızılırmak",
-          "La Seine",
-          "Le Shinano",
-          "Le Nil"
+          "ISO 9001:2015",
+          "CMMI Niveau 5",
+          "IEEE 12207",
+          "ITIL v4"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Égypte ?",
+        "inquiry": "Quel est le rôle principal du tableau de bord analytique « DeltaMetrics » fourni aux clients professionnels ?",
         "options": [
-          "Le Mont Sainte-Catherine",
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko",
-          "Le Mont Logan"
+          "Suivi de l'utilisation des ressources et des performances",
+          "Prévision des coûts financiers et facturation",
+          "Analyse du comportement des utilisateurs et des flux de clics",
+          "Rapports de renseignement sur les menaces de sécurité"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel grand fournisseur de services cloud a conclu un partenariat stratégique avec World Delta Systems en 2022 ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de l'Italie",
-          "Côte de l'Afrique du Sud",
-          "Hauts plateaux de l'Argentine"
+          "Amazon Web Services",
+          "Microsoft Azure",
+          "Google Cloud Platform",
+          "IBM Cloud"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Argentine ?",
+        "inquiry": "Quel est le nom de l'événement hackathon interne organisé chaque année par World Delta Systems pour les équipes d'ingénierie ?",
         "options": [
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "La Mer de Norvège",
-          "L'Océan Austral"
+          "DeltaHacks",
+          "CodeStorm",
+          "Invention Sprint",
+          "CoreJam"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Oslo ?",
+        "inquiry": "Quel livre technique, rédigé par les ingénieurs principaux de World Delta Systems, sert de guide définitif à leur architecture ?",
         "options": [
-          "La Norvège",
-          "L'Espagne",
-          "La Grèce",
-          "Le Chili"
+          "Mastering World Delta Systems",
+          "Architecting the Distributed Future",
+          "The Delta Engine Handbook",
+          "Inside Enterprise Networks"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Kenya ?",
+        "inquiry": "Quel environnement de test spécialisé World Delta Systems utilise-t-il pour simuler des pannes de réseau catastrophiques ?",
         "options": [
-          "Le Tana",
-          "L'Aar",
-          "Le Waikato",
-          "La Þjórsá"
+          "ChaosMesh Delta",
+          "FailureLab",
+          "Titan Simulator",
+          "NetBreak Sandbox"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Pérou ?",
+        "inquiry": "Quel prix industriel notable World Delta Systems a-t-il remporté lors du Global Software Innovation Summit à Vienne ?",
         "options": [
-          "Le Huascarán",
-          "Le Pic d'Orizaba",
-          "Le Fansipan",
-          "Le Toubkal"
+          "Meilleure solution d'infrastructure d'entreprise",
+          "Excellence dans le cloud computing",
+          "Architecture la plus évolutive",
+          "Contribution pionnière à l'open source"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quel est l'objectif principal du moteur d'automatisation des flux de travail « DeltaFlow » au sein de leur suite logicielle ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de le Viêt Nam",
-          "Côte de le Maroc",
-          "Hauts plateaux de la Turquie"
+          "Orchestration de pipelines de données complexes à plusieurs étapes",
+          "Automatisation des ressources humaines et des processus de paie",
+          "Gestion de l'escalade des tickets de support client",
+          "Simplification du versioning des logiciels"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Japon ?",
+        "inquiry": "Quel processeur quantique phare alimente l'architecture de réseau de neurones de World Delta Systems ?",
         "options": [
-          "L'Océan Pacifique",
-          "La Mer Méditerranée",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
+          "DELTA-Q9",
+          "QUANTUM-X",
+          "OMEGA-CORE",
+          "SYNAPSE-V"
         ]
       }
     ]
