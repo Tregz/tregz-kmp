@@ -22,6 +22,7 @@ import kotlinx.browser.window
 actual fun MediaSurface(player: PlayerMedia, modifier: Modifier) {
     var bounds by remember { mutableStateOf<Rect?>(null) }
     val overlayTop = LocalPlayerOverlayTop.current
+    val viewport = rememberMediaViewport()
 
     DisposableEffect(player) {
         val element = player.element
@@ -33,7 +34,7 @@ actual fun MediaSurface(player: PlayerMedia, modifier: Modifier) {
         }
     }
 
-    LaunchedEffect(bounds, overlayTop) {
+    LaunchedEffect(bounds, overlayTop, viewport) {
         val b = bounds ?: return@LaunchedEffect
         val dpr = window.devicePixelRatio.takeIf { it > 0 } ?: 1.0
         val element = player.element

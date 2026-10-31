@@ -461,7 +461,9 @@ actual fun MediaEmbedVideo(
 
     val overlayTop = LocalPlayerOverlayTop.current
 
-    LaunchedEffect(bounds, overlayTop) {
+    val viewport = rememberMediaViewport()
+
+    LaunchedEffect(bounds, overlayTop, viewport) {
         val b = bounds ?: return@LaunchedEffect
         val dpr = window.devicePixelRatio.takeIf { it > 0 } ?: 1.0
         val left = "${(b.left / dpr).toInt()}px"
@@ -544,6 +546,7 @@ private fun audioEmbedUrl(url: String?): String? {
 actual fun MediaEmbedAudio(url: String?, modifier: Modifier) {
     var bounds by remember { mutableStateOf<Rect?>(null) }
     val overlayTop = LocalPlayerOverlayTop.current
+    val viewport = rememberMediaViewport()
 
     val iframe = remember {
         (document.createElement("iframe") as HTMLIFrameElement).apply {
@@ -576,7 +579,7 @@ actual fun MediaEmbedAudio(url: String?, modifier: Modifier) {
         }
     }
 
-    LaunchedEffect(bounds, overlayTop) {
+    LaunchedEffect(bounds, overlayTop, viewport) {
         val b = bounds ?: return@LaunchedEffect
         val dpr = window.devicePixelRatio.takeIf { it > 0 } ?: 1.0
         val topPx = (b.top / dpr).toInt()
