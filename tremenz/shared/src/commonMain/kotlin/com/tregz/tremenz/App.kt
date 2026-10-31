@@ -556,7 +556,7 @@ fun App(
                                 modifier = Modifier
                                     .fillMaxWidth()
                                     .height(actualPlayerHeight)
-                                    .background(Color.Black),
+                                    .background(scheme.background),
                                 contentAlignment = Alignment.Center
                             ) {
                                 playerContent(Modifier.fillMaxHeight().aspectRatio(16f / 9f))

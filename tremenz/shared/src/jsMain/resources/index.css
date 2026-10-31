@@ -42,8 +42,14 @@ html, body, #root {
     overflow: hidden;
 }
 
-/* Night (TremenzBlack) is the default theme; match it so there is no white flash before Compose paints.
-   Main.kt then paints the body with the toolbar color, which Safari samples to tint its chrome. */
+/* Safari tints its toolbar with the background of a fixed element at the top edge and cannot see
+   into the canvas, so the root is fixed and Main.kt gives it the toolbar color. */
+#root {
+    position: fixed;
+    inset: 0;
+}
+
+/* The night background (TremenzBlack) shows until Compose paints, so loading never flashes white. */
 body.shell {
     background: #0B080A;
     color: #fff;

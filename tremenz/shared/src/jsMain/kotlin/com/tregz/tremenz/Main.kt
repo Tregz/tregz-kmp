@@ -30,14 +30,50 @@ import org.w3c.dom.events.EventListener
 fun main() {
     val container = (document.getElementById("root") as? HTMLElement) ?: document.body ?: return
     ComposeViewport(container) {
-        var isNight by remember { mutableStateOf(isNightSaved()) }
+        // Playback state sits above the theme: switching themes in Safari reloads the page only when
+        // nothing would be cut off.
+        var currentMedia by remember { mutableStateOf<ModelData.Media?>(null) }
+        var isVideoPlaying by remember { mutableStateOf(false) }
+        var isPreparingVideo by remember { mutableStateOf(false) }
+        var isSongPlaying by remember { mutableStateOf(false) }
+        var isPreparingSong by remember { mutableStateOf(false) }
+
+        // The theme follows the system day or night setting. Only a local build offers the toggle,
+        // for debugging, and its saved choice overrides the system there.
+        val isDebugHost = remember { isDebugHost() }
+        var isNight by remember {
+            mutableStateOf((if (isDebugHost) savedNight() else null) ?: systemNight.matches)
+        }
         // The browser chrome takes the toolbar color, so the toolbar reads as filling the window.
-        SideEffect { tintBrowser(isNight) }
+        SideEffect { tintBrowser(container, isNight) }
+
+        fun applyNight(night: Boolean) {
+            if (night == isNight) return
+            isNight = night
+            // The Audio embeds do not report whether they play, so a selected one counts as busy.
+            val isIdle = currentMedia !is ModelData.Audio &&
+                !isVideoPlaying && !isPreparingVideo && !isSongPlaying && !isPreparingSong
+            // Safari reads its toolbar color at page load only; the new theme applies on reload.
+            if (isIdle && isSafari()) window.location.reload()
+        }
+
+        DisposableEffect(Unit) {
+            val onSystemChange = EventListener {
+                if (!isDebugHost || savedNight() == null) applyNight(systemNight.matches)
+            }
+            systemNight.addEventListener("change", onSystemChange)
+            onDispose { systemNight.removeEventListener("change", onSystemChange) }
+        }
+
         TregzTheme(
             darkTheme = isNight,
-            onDarkThemeChange = {
-                isNight = it
-                saveNight(it)
+            onDarkThemeChange = if (isDebugHost) {
+                { night ->
+                    saveNight(night)
+                    applyNight(night)
+                }
+            } else {
+                null
             }
         ) {
             // The intro covers the page until Compose has drawn once, so a failed start is not blank.
@@ -45,11 +81,6 @@ fun main() {
                 withFrameNanos { }
                 document.getElementById("intro")?.remove()
             }
-            var currentMedia by remember { mutableStateOf<ModelData.Media?>(null) }
-            var isVideoPlaying by remember { mutableStateOf(false) }
-            var isPreparingVideo by remember { mutableStateOf(false) }
-            var isSongPlaying by remember { mutableStateOf(false) }
-            var isPreparingSong by remember { mutableStateOf(false) }
             var isContinuousMix by remember { mutableStateOf(true) }
             var hasAcceptedTerms by remember { mutableStateOf(isTermsAccepted()) }
 
@@ -307,12 +338,19 @@ private fun saveTermsAccepted() {
 private const val STORAGE_KEY_THEME = "theme"
 private const val THEME_DAY = "day"
 
-/** Night unless the visitor picked the day theme on an earlier visit. */
-private fun isNightSaved(): Boolean {
+private val systemNight by lazy { window.matchMedia("(prefers-color-scheme: dark)") }
+
+/** A local dev server, where the toolbar offers the day and night toggle for debugging. */
+private fun isDebugHost(): Boolean = window.location.hostname.let { host ->
+    host == "localhost" || host == "127.0.0.1" || host == "[::1]" || host.endsWith(".localhost")
+}
+
+/** The choice made with the debug toggle, or null to follow the system. */
+private fun savedNight(): Boolean? {
     return try {
-        window.localStorage.getItem(STORAGE_KEY_THEME) != THEME_DAY
+        window.localStorage.getItem(STORAGE_KEY_THEME)?.let { it != THEME_DAY }
     } catch (_: Throwable) {
-        true
+        null
     }
 }
 
@@ -325,15 +363,26 @@ private fun saveNight(isNight: Boolean) {
 }
 
 /**
- * Paints the browser around the canvas: `theme-color` tints the address bar where the browser
- * honours it, and the body background is what Safari samples, as it cannot see into the canvas.
+ * Paints the browser around the canvas. `theme-color` tints the address bar where it is honoured
+ * (Android, installed apps). Safari ignores it and copies the background of a fixed element at the
+ * top edge into its toolbar, as it did with the previous website's fixed nav: the Compose root is
+ * that element (see index.css), so it carries the toolbar color under the canvas.
  */
-private fun tintBrowser(isNight: Boolean) {
+private fun tintBrowser(container: HTMLElement, isNight: Boolean) {
     val hex = toolbarColor(isNight).toCssHex()
     (document.querySelector("meta[name=theme-color]") as? HTMLMetaElement)?.content = hex
     (document.querySelector("meta[name=color-scheme]") as? HTMLMetaElement)?.content =
         if (isNight) "dark" else "light"
-    document.body?.style?.background = hex
+    container.style.background = hex
+}
+
+/**
+ * WebKit's Safari, which ignores `theme-color` and samples its toolbar color once per load. Every
+ * iOS browser is WebKit too, so their tokens (CriOS, FxiOS) still count.
+ */
+private fun isSafari(): Boolean {
+    val agent = window.navigator.userAgent
+    return "Safari" in agent && listOf("Chrome", "Chromium", "Android", "Edg").none { it in agent }
 }
 
 private fun Color.toCssHex(): String = "#" + (toArgb() and 0xFFFFFF).toString(16).padStart(6, '0')

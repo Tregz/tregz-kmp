@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -53,9 +54,11 @@ fun ContainerPlayer(
     fsNotification: NotifyPlayback?,
     modifier: Modifier = Modifier
 ) {
+    // The page background, so the carousel's surround follows the day and night theme like the
+    // tab listing below it; the media surfaces keep their own black behind a playing video.
     Box(
         modifier = modifier
-            .background(Color.Black)
+            .background(MaterialTheme.colorScheme.background)
     ) {
         if (mediaItem is ModelData.Song) {
             MediaEmbedVideo(

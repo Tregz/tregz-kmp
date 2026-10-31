@@ -88,10 +88,10 @@ expect fun dynamicColorScheme(darkTheme: Boolean): ColorScheme?
 
 @Composable
 fun TregzTheme(
-    // Night is the Tremenz brand identity and the default on both targets rather than tracking the
-    // system setting; a host that offers the day theme passes the visitor's choice here.
+    // Night is the Tremenz brand identity and the Android app keeps it; the web host passes the
+    // system day or night setting instead.
     darkTheme: Boolean = true,
-    // Null keeps the theme fixed: the toolbar then shows no day and night toggle.
+    // Null hides the toolbar's day and night toggle, which only a local web build offers for debugging.
     onDarkThemeChange: ((Boolean) -> Unit)? = null,
     // Wallpaper-derived color pulls Android away from that shared identity, so it stays opt-in.
     dynamicColor: Boolean = false,
