@@ -2,12 +2,15 @@ package com.tregz.tremenz
 
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.ExperimentalComposeUiApi
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.window.ComposeViewport
 import com.tregz.tremenz.io.cloud.CloudSource
 import com.tregz.tremenz.io.model.ModelData
@@ -16,16 +19,27 @@ import com.tregz.tremenz.io.model.loadMixes
 import com.tregz.tremenz.io.model.loadSongs
 import com.tregz.tremenz.io.player.PlayerMedia
 import com.tregz.tremenz.ui.theme.TregzTheme
+import com.tregz.tremenz.ui.theme.toolbarColor
 import kotlinx.browser.document
 import kotlinx.browser.window
 import org.w3c.dom.HTMLElement
+import org.w3c.dom.HTMLMetaElement
 import org.w3c.dom.events.EventListener
 
 @OptIn(ExperimentalComposeUiApi::class)
 fun main() {
     val container = (document.getElementById("root") as? HTMLElement) ?: document.body ?: return
     ComposeViewport(container) {
-        TregzTheme {
+        var isNight by remember { mutableStateOf(isNightSaved()) }
+        // The browser chrome takes the toolbar color, so the toolbar reads as filling the window.
+        SideEffect { tintBrowser(isNight) }
+        TregzTheme(
+            darkTheme = isNight,
+            onDarkThemeChange = {
+                isNight = it
+                saveNight(it)
+            }
+        ) {
             // The intro covers the page until Compose has drawn once, so a failed start is not blank.
             LaunchedEffect(Unit) {
                 withFrameNanos { }
@@ -289,3 +303,38 @@ private fun saveTermsAccepted() {
         // Storage access may be blocked in some browser settings
     }
 }
+
+private const val STORAGE_KEY_THEME = "theme"
+private const val THEME_DAY = "day"
+
+/** Night unless the visitor picked the day theme on an earlier visit. */
+private fun isNightSaved(): Boolean {
+    return try {
+        window.localStorage.getItem(STORAGE_KEY_THEME) != THEME_DAY
+    } catch (_: Throwable) {
+        true
+    }
+}
+
+private fun saveNight(isNight: Boolean) {
+    try {
+        window.localStorage.setItem(STORAGE_KEY_THEME, if (isNight) "night" else THEME_DAY)
+    } catch (_: Throwable) {
+        // Storage access may be blocked in some browser settings
+    }
+}
+
+/**
+ * Paints the browser around the canvas: `theme-color` tints the address bar where the browser
+ * honours it, and the body background is what Safari samples, as it cannot see into the canvas.
+ */
+private fun tintBrowser(isNight: Boolean) {
+    val hex = toolbarColor(isNight).toCssHex()
+    (document.querySelector("meta[name=theme-color]") as? HTMLMetaElement)?.content = hex
+    (document.querySelector("meta[name=color-scheme]") as? HTMLMetaElement)?.content =
+        if (isNight) "dark" else "light"
+    document.body?.style?.background = hex
+}
+
+private fun Color.toCssHex(): String = "#" + (toArgb() and 0xFFFFFF).toString(16).padStart(6, '0')
+

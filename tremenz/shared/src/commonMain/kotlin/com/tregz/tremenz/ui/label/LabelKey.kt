@@ -84,7 +84,9 @@ enum class LabelKey {
     STATUS_FAILED,
     STATUS_LOADING,
     TERMS_MESSAGE,
-    TERMS_TITLE;
+    TERMS_TITLE,
+    THEME_DAY,
+    THEME_NIGHT;
 
     companion object {
         const val VERSION = 5
@@ -169,7 +171,9 @@ enum class LabelKey {
             STATUS_FAILED.name to "Could not load. Check your connection and try again.",
             STATUS_LOADING.name to "Loading",
             TERMS_MESSAGE.name to "You must first acknowledge and agree that these recordings are for private use only.",
-            TERMS_TITLE.name to "Terms and Conditions"
+            TERMS_TITLE.name to "Terms and Conditions",
+            THEME_DAY.name to "Switch to day theme",
+            THEME_NIGHT.name to "Switch to night theme"
         )
     }
 }

@@ -42,7 +42,8 @@ html, body, #root {
     overflow: hidden;
 }
 
-/* The app ships one dark brand identity (TremenzBlack); match it so there is no white flash before Compose paints. */
+/* Night (TremenzBlack) is the default theme; match it so there is no white flash before Compose paints.
+   Main.kt then paints the body with the toolbar color, which Safari samples to tint its chrome. */
 body.shell {
     background: #0B080A;
     color: #fff;

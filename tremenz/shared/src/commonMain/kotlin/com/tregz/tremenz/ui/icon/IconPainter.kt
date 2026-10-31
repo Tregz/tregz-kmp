@@ -9,10 +9,12 @@ import tregz.tremenz.shared.generated.resources.ic_beer
 import tregz.tremenz.shared.generated.resources.ic_cocktail
 import tregz.tremenz.shared.generated.resources.ic_collapse
 import tregz.tremenz.shared.generated.resources.ic_contact
+import tregz.tremenz.shared.generated.resources.ic_dark_mode
 import tregz.tremenz.shared.generated.resources.ic_expand
 import tregz.tremenz.shared.generated.resources.ic_info
 import tregz.tremenz.shared.generated.resources.ic_instant_mix
 import tregz.tremenz.shared.generated.resources.ic_library_video
+import tregz.tremenz.shared.generated.resources.ic_light_mode
 import tregz.tremenz.shared.generated.resources.ic_media_output
 import tregz.tremenz.shared.generated.resources.ic_news
 import tregz.tremenz.shared.generated.resources.ic_pause
@@ -32,11 +34,13 @@ fun iconPainter(key: IconKey): Painter = painterResource(
         IconKey.COCKTAIL -> Res.drawable.ic_cocktail
         IconKey.COLLAPSE -> Res.drawable.ic_collapse
         IconKey.CONTACT -> Res.drawable.ic_contact
+        IconKey.DAY -> Res.drawable.ic_light_mode
         IconKey.EXPAND -> Res.drawable.ic_expand
         IconKey.INFO -> Res.drawable.ic_info
         IconKey.INSTANT_MIX -> Res.drawable.ic_instant_mix
         IconKey.MUSIC -> Res.drawable.ic_queue_music
         IconKey.NEWS -> Res.drawable.ic_news
+        IconKey.NIGHT -> Res.drawable.ic_dark_mode
         IconKey.OUTPUT -> Res.drawable.ic_media_output
         IconKey.PAUSE -> Res.drawable.ic_pause
         IconKey.PHOTOS -> Res.drawable.ic_photos

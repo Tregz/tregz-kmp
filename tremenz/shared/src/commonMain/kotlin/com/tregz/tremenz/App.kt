@@ -78,6 +78,7 @@ import com.tregz.tremenz.ui.route.routeSet
 import com.tregz.tremenz.ui.screen.ScreenChannels
 import com.tregz.tremenz.ui.screen.ScreenSite
 import com.tregz.tremenz.ui.screen.ScreenLibrary
+import com.tregz.tremenz.ui.theme.LocalThemeSwitch
 import com.tregz.tremenz.ui.screen.ScreenTracks
 import com.tregz.tremenz.ui.display.isImmersiveLandscape
 import com.tregz.tremenz.ui.display.isLandscape
@@ -122,6 +123,7 @@ fun App(
     routes: List<RouteKey> = routeSet()
 ) {
     val scheme = MaterialTheme.colorScheme
+    val themeSwitch = LocalThemeSwitch.current
     val router = rememberAudioRouter()
 
     // The route is saved by name: an enum is not something every target's saved state can hold.
@@ -336,7 +338,7 @@ fun App(
                                 Icon(
                                     painter = iconPainter(IconKey.TREMENZ),
                                     contentDescription = labelText(LabelKey.ACTION_SHARE),
-                                    tint = Color.White,
+                                    tint = themeSwitch.onToolbarColor,
                                     modifier = Modifier.size(28.dp)
                                 )
                             }
@@ -345,7 +347,7 @@ fun App(
                             Icon(
                                 painter = iconPainter(IconKey.WORDMARK),
                                 contentDescription = "Tremenz",
-                                tint = scheme.primary,
+                                tint = themeSwitch.wordmarkColor,
                                 // Horizontal padding keeps the wordmark off the leading and trailing buttons;
                                 // the height cap lets it shrink to the slot width on small screens.
                                 modifier = Modifier
@@ -355,11 +357,23 @@ fun App(
                             )
                         },
                         colors = TopAppBarDefaults.topAppBarColors(
-                            containerColor = scheme.onPrimary,
-                            navigationIconContentColor = Color.White,
-                            actionIconContentColor = Color.White
+                            containerColor = themeSwitch.toolbarColor,
+                            navigationIconContentColor = themeSwitch.onToolbarColor,
+                            actionIconContentColor = themeSwitch.onToolbarColor
                         ),
                         actions = {
+                            val onThemeToggle = themeSwitch.onToggle
+                            if (onThemeToggle != null) {
+                                IconButton(onClick = onThemeToggle) {
+                                    Icon(
+                                        painter = iconPainter(if (themeSwitch.isNight) IconKey.DAY else IconKey.NIGHT),
+                                        contentDescription = labelText(
+                                            if (themeSwitch.isNight) LabelKey.THEME_DAY else LabelKey.THEME_NIGHT
+                                        )
+                                    )
+                                }
+                            }
+
                             MediaCast(
                                 isInfoOpen = isInfoOpen,
                                 onInfoToggle = { isInfoOpen = !isInfoOpen },
@@ -374,7 +388,7 @@ fun App(
                                     Icon(
                                         painter = iconPainter(IconKey.OUTPUT),
                                         contentDescription = labelText(LabelKey.OUTPUT_TITLE),
-                                        tint = Color.White
+                                        tint = themeSwitch.onToolbarColor
                                     )
                                 }
                             }
