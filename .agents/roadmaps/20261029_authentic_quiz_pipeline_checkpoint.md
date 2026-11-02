@@ -1,13 +1,13 @@
-# Authentic Quiz Pipeline Checkpoint (211 / 1,610)
+# Authentic Quiz Pipeline Checkpoint (215 / 1,610)
 
 ## Date & Session
-- **Date**: 2026-10-29
+- **Date**: 2026-11-01 (previous update 2026-10-29)
 - **Prior Conversation**: `d48613d0-c179-40ae-bea7-15d387d287e8` ([conversation link](conversation://d48613d0-c179-40ae-bea7-15d387d287e8))
 - **Artifact**: `authentic-quiz-pipeline.md`
 
 ## 1. Checkpoint Status
-- **Total Authentic Quizzes Checkpointed**: **211 / 1,610**
-- **Geography Checkpoint**: **206 / 230** (24 remaining in geography)
+- **Total Authentic Quizzes Checkpointed**: **215 / 1,610**
+- **Geography Checkpoint**: **210 / 230** (20 remaining in geography)
 - **Manifest Location**: `functions/scripts/seeds/.authentic-manifest.json`
 - **Catalog Source**: `functions/scripts/catalog-detailed.json`
 
@@ -20,17 +20,19 @@
 6. Execution Mode: Option A (in-session agent tokens, no external API calls to avoid 429 quota exhaustion).
 
 ## 3. Immediate Next Topics in Geography
-Completed in the latest batches (authoring scripts in `functions/scripts/authoring/`): Amazon basin, Pampas, Korean peninsula, Pennines & Yorkshire Dales, Black Forest & Upper Rhine Graben, Ardennes & Meuse, Hawaiian volcanic chain, Lesser Sunda Islands, Madagascar bioregions (Tsingy capped at 5 questions to leave #207 room), Icelandic plateau, Cyclades, Sicily & Etna, Balearic Islands, Fiji, Society & Tuamotu, Southern Alps & Fiordland (Milford Sound capped at 6 questions to leave #215 room), Cretan highlands, Bahamas carbonate platform, Jamaica Blue Mountains, Puerto Rico Cordillera, Vancouver Island, Canary Islands, Faroe Islands, Appalachians, Scandinavian Caledonides, Atlas Maghreb, Socotra, Patagonia (Torres del Paine capped at 2), Okavango, Kamchatka, Danakil (Dallol capped at 6), Gal Oya.
+Completed in the latest batches (authoring scripts in `functions/scripts/authoring/`): Amazon basin, Pampas, Korean peninsula, Pennines & Yorkshire Dales, Black Forest & Upper Rhine Graben, Ardennes & Meuse, Hawaiian volcanic chain, Lesser Sunda Islands, Madagascar bioregions (Tsingy capped at 5 questions to leave #207 room), Icelandic plateau, Cyclades, Sicily & Etna, Balearic Islands, Fiji, Society & Tuamotu, Southern Alps & Fiordland (Milford Sound capped at 6 questions to leave #215 room), Cretan highlands, Bahamas carbonate platform, Jamaica Blue Mountains, Puerto Rico Cordillera, Vancouver Island, Canary Islands, Faroe Islands, Appalachians, Scandinavian Caledonides, Atlas Maghreb, Socotra, Patagonia (Torres del Paine capped at 2), Okavango, Kamchatka, Danakil (Dallol capped at 6), Gal Oya, Tsingy de Bemaraha, Skeleton Coast, Altiplano Plateau (Titicaca kept to 2 questions: paleolake Ballivián and Puno's Candelaria; Atacama kept to 1: El Tatio), Roraima Tepui (Angel Falls kept to 5).
 
 Authoring rule added: the correct option (index 0) must be strictly the longest in roughly 15–30% of questions (near 0% is the reverse giveaway); scripts print this ratio and fail above 35%.
 
 Next batch (catalog-detailed.json geography order):
-1. `Tsingy de Bemaraha: Stone Forests & Limestone Pinnacles` (`tsingy-de-bemaraha-stone-forests-and-limestone-pinnacles`) — #207
-2. `Skeleton Coast: Shipwrecks, Dunes & Atlantic Desert Roar` (`skeleton-coast-shipwrecks-dunes-and-atlantic-desert-roar`) — #208
-3. `Altiplano Plateau: Andean Puna, Salt Flats & Flamingo Lagoons` (`altiplano-plateau-andean-puna-salt-flats-and-flamingo-lagoons`) — #209
-4. `Roraima Tepui: Tabletop Mountains, Endemic Flora & Lost Worlds` (`roraima-tepui-tabletop-mountains-endemic-flora-and-lost-worlds`) — #210
+1. `Dallol Hydrothermal Area: Acid Pools, Sulfur Springs & Afar Depression` (`dallol-hydrothermal-area-acid-pools-sulfur-springs-and-afar-depression`) — #211
+2. `Lencois Maranhenses: White Sand Dunes & Rainwater Lagoons` (`lencois-maranhenses-white-sand-dunes-and-rainwater-lagoons`) — #212
+3. `Lake Titicaca: Andean Sacred Waters, Uros Islands & Tiwanaku` (`lake-titicaca-andean-sacred-waters-uros-islands-and-tiwanaku`) — #213
+4. `Wadi Rum: Mars Landscapes, Red Sandstone & Bedouin Wilderness` (`wadi-rum-mars-landscapes-red-sandstone-and-bedouin-wilderness`) — #214
 
-Overlap notes for this batch: #207 Tsingy vs authentic Madagascar bioregions (Tsingy had 5 questions there); #210 Roraima vs any Guiana Shield / tepui coverage.
+Overlap notes for this batch: #211 Dallol vs authentic Danakil (6 Dallol questions there); #212 Lençóis vs Brazil/Amazon/deserts seeds; #213 Titicaca vs andes-mountains-and-high-altiplano, bolivian-altiplano-..., and altiplano-plateau-... (Ballivián paleolake, Candelaria, Sillustani, Puno and Juliaca already asked there); #214 Wadi Rum vs jordan-rift-valley-dead-sea-... and desert seeds.
+
+Independent validator used for this batch: checks invariants plus cross-seed inquiry similarity (word Jaccard >= 0.5, or >= 0.3 with the same correct answer) against related authentic seeds; it caught 4 Tsingy questions repeating the Madagascar seed (Avenue of the Baobabs species, endemic baobab count, fosa family, giant jumping rat); a manual pass found 7 more (Mozambique Channel, Ambohimanga, Tsiribihina ferry, fosa at Kirindy, sifaka hopping, mouse lemurs, fady). All 11 were replaced, so similarity scores alone miss reworded repeats.
 
 Legacy backlog: 58 authentic quizzes written before the length rule have the correct option strictly longest in >35% of questions (worst: Pantanal 82%, Galapagos 80%, Sichuan 79%); rebalance distractors in a dedicated pass.
 

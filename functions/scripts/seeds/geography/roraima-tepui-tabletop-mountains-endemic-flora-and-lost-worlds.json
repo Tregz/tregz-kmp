@@ -1,1106 +1,1112 @@
 {
   "name": "Roraima Tepui: Tabletop Mountains, Endemic Flora & Lost Worlds",
+  "nameFr": "Tepuy Roraima : Montagnes Tabulaires, Flore Endémique et Mondes Perdus",
   "slug": "roraima-tepui-tabletop-mountains-endemic-flora-and-lost-worlds",
   "category": "geography",
+  "tags": [
+    "tepui",
+    "venezuela",
+    "guyana"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T22:26:53.250Z",
+  "created_at": "2026-11-02T04:01:35.036Z",
   "questions": [
     {
-      "inquiry": "Which country is home to the capital city of Cairo?",
+      "inquiry": "Which three countries meet at a tri-point on the summit plateau of Mount Roraima?",
       "options": [
-        "Egypt",
+        "Venezuela, Brazil and Guyana",
+        "Venezuela, Colombia and Brazil",
+        "Guyana, Suriname and Brazil",
+        "Venezuela, Guyana and Suriname"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country holds the largest share of Mount Roraima's summit plateau?",
+      "options": [
+        "Venezuela",
+        "Guyana",
         "Brazil",
-        "Australia",
-        "Canada"
+        "French Guiana"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Canada?",
+      "inquiry": "What is the approximate elevation of Mount Roraima's highest point?",
       "options": [
-        "Saint Lawrence",
-        "Rhine",
-        "Ganges",
-        "Po"
+        "About 2,810 metres",
+        "About 1,950 metres",
+        "About 3,640 metres",
+        "About 4,220 metres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Italy?",
+      "inquiry": "What is the name of the rock formation that forms Mount Roraima's highest point, on the Venezuelan side?",
       "options": [
-        "Gran Paradiso",
-        "Mafadi",
-        "Aconcagua",
-        "Mount Everest"
+        "Maverick Rock",
+        "The Prow",
+        "La Ventana",
+        "The Valley of Crystals"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "For which country is Mount Roraima home to the highest point of its national territory?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "China Basin",
-        "Norway Coast",
-        "Spain Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Greece?",
-      "options": [
-        "Aegean Sea",
-        "Pacific Ocean",
-        "Indian Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Santiago?",
-      "options": [
-        "Chile",
-        "Kenya",
-        "Switzerland",
-        "New Zealand"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering New Zealand?",
-      "options": [
-        "Waikato",
-        "Thjorsa",
-        "Ucayali",
-        "Rio Grande"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Turkey?",
-      "options": [
-        "Mount Ararat",
-        "Mont Blanc",
-        "Mount Fuji",
-        "Mount Catherine"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Japan Basin",
-        "Egypt Coast",
-        "Brazil Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Germany?",
-      "options": [
-        "North Sea",
-        "Indian Ocean",
-        "Mediterranean Sea",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Pretoria?",
-      "options": [
-        "South Africa",
-        "Argentina",
-        "China",
-        "Norway"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering China?",
-      "options": [
-        "Yangtze",
-        "Glomma",
-        "Tagus",
-        "Aliakmon"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in China?",
-      "options": [
-        "Mount Everest",
-        "Galdhøpiggen",
-        "Teide",
-        "Mount Olympus"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "New Zealand Basin",
-        "Iceland Coast",
-        "Peru Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Mexico?",
-      "options": [
-        "Gulf of Mexico",
-        "South China Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Rabat?",
-      "options": [
-        "Morocco",
-        "Turkey",
-        "France",
-        "Japan"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering France?",
-      "options": [
-        "Seine",
-        "Shinano",
-        "Nile",
-        "Amazon"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Brazil?",
-      "options": [
-        "Pico da Neblina",
-        "Mount Kosciuszko",
-        "Mount Logan",
-        "Zugspitze"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
-      "options": [
-        "Jordan Rift Valley",
-        "Italy Basin",
-        "South Africa Coast",
-        "Argentina Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of China?",
-      "options": [
-        "Pacific Ocean",
-        "Norwegian Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Oslo?",
-      "options": [
-        "Norway",
-        "Spain",
-        "Greece",
-        "Chile"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the longest river flowing through or bordering Greece?",
-      "options": [
-        "Aliakmon",
-        "Loa",
-        "Tana",
-        "Aare"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the highest natural mountain peak located in Switzerland?",
-      "options": [
-        "Dufourspitze",
-        "Aoraki Mount Cook",
-        "Hvannadalshnukur",
-        "Huascaran"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
-      "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Peru Basin",
-        "Mexico Coast",
-        "Vietnam Highlands"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which ocean or major sea borders the coastline of Japan?",
-      "options": [
-        "Pacific Ocean",
-        "Mediterranean Sea",
-        "Atlantic Ocean",
-        "Southern Ocean"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the capital city of Cairo?",
-      "options": [
-        "Egypt",
+        "Guyana",
         "Brazil",
-        "Australia",
-        "Canada"
+        "Venezuela",
+        "Suriname"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Canada?",
+      "inquiry": "Mount Roraima is the highest peak of which mountain range that stretches across western Guyana?",
       "options": [
-        "Saint Lawrence",
-        "Rhine",
-        "Ganges",
-        "Po"
+        "The Pakaraima Mountains",
+        "The Kanuku Mountains",
+        "The Acarai Mountains",
+        "The Tumuk Humak Mountains"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Germany?",
+      "inquiry": "Which Brazilian state takes its name from the mountain?",
       "options": [
-        "Zugspitze",
-        "Kangchenjunga",
-        "Gran Paradiso",
-        "Mafadi"
+        "Roraima",
+        "Amapá",
+        "Amazonas",
+        "Pará"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "What is the capital of the Brazilian state named after the mountain?",
       "options": [
-        "Jordan Rift Valley",
-        "Spain Basin",
-        "Greece Coast",
-        "Chile Highlands"
+        "Boa Vista",
+        "Manaus",
+        "Macapá",
+        "Porto Velho"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Norway?",
+      "inquiry": "In which Venezuelan state does the Venezuelan part of Mount Roraima lie?",
       "options": [
-        "Norwegian Sea",
-        "Atlantic Ocean",
-        "Aegean Sea",
-        "Southern Ocean"
+        "Bolívar",
+        "Amazonas",
+        "Zulia",
+        "Delta Amacuro"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Bern?",
+      "inquiry": "Venezuela claims the Guyanese side of Roraima as part of the Guayana Esequiba, defined as the land west of which river?",
       "options": [
-        "Switzerland",
-        "New Zealand",
-        "Iceland",
-        "Peru"
+        "The Essequibo",
+        "The Demerara",
+        "The Berbice",
+        "The Courantyne"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Mexico?",
+      "inquiry": "Which nineteenth-century explorer, working for Britain, surveyed the boundary of British Guiana and reached the foot of Roraima in 1838?",
       "options": [
-        "Rio Grande",
-        "Mekong",
-        "Draa",
-        "Kizilirmak"
+        "Robert Schomburgk",
+        "Alexander von Humboldt",
+        "Henry Walter Bates",
+        "Alfred Russel Wallace"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Morocco?",
+      "inquiry": "What name is given to the boundary line of British Guiana drawn by the explorer who visited Roraima in 1838?",
       "options": [
-        "Toubkal",
-        "Mount Ararat",
-        "Mont Blanc",
-        "Mount Fuji"
+        "The Schomburgk Line",
+        "The Durand Line",
+        "The Mason-Dixon Line",
+        "The Tordesillas Line"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "Mount Roraima's slopes feed rivers flowing into how many major drainage basins?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Egypt Basin",
-        "Brazil Coast",
-        "Australia Highlands"
+        "Three: the Orinoco, Amazon and Essequibo",
+        "Two: the Orinoco and Amazon",
+        "One: the Orinoco alone",
+        "Four: the Orinoco, Amazon, Essequibo and Magdalena"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Australia?",
+      "inquiry": "What does the word \"tepui\" mean in the language of the Pemón people?",
       "options": [
-        "Indian Ocean",
-        "Arctic Ocean",
-        "North Sea",
-        "Southern Ocean"
+        "House of the gods",
+        "Mountain of fire",
+        "Land of the rain",
+        "Stone of the sun"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Ottawa?",
+      "inquiry": "What kind of landform is a tepui?",
       "options": [
-        "Canada",
-        "Germany",
-        "India",
-        "Italy"
+        "A sheer-sided sandstone table mountain",
+        "An extinct shield volcano",
+        "A granite dome left by glaciers",
+        "A limestone tower rising from a flooded karst plain"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering China?",
+      "inquiry": "Which ancient geological craton forms the foundation on which Roraima and the other tepuis stand?",
       "options": [
-        "Yangtze",
-        "Glomma",
-        "Tagus",
-        "Aliakmon"
+        "The Guiana Shield",
+        "The Brazilian Shield",
+        "The Canadian Shield",
+        "The Río de la Plata Craton"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Greece?",
+      "inquiry": "What name do geologists give to the thick sandstone and quartzite sequence that caps the tepuis?",
       "options": [
-        "Mount Olympus",
-        "Ojos del Salado",
-        "Mount Kenya",
-        "Dufourspitze"
+        "The Roraima Supergroup",
+        "The Pakaraima Basalts",
+        "The Orinoco Formation",
+        "The Andean Flysch"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "To which geological era do the sandstones of Mount Roraima belong?",
       "options": [
-        "Jordan Rift Valley",
-        "Iceland Basin",
-        "Peru Coast",
-        "Mexico Highlands"
+        "The Precambrian",
+        "The Jurassic",
+        "The Cretaceous",
+        "The Quaternary"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Switzerland?",
+      "inquiry": "Roughly how old are the sediments that make up the Roraima sandstone?",
       "options": [
-        "Lake Geneva",
-        "Pacific Ocean",
-        "Atlantic Ocean",
-        "Southern Ocean"
+        "Close to two billion years",
+        "About 65 million years",
+        "About 250 million years",
+        "Barely 10 million years"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Lima?",
+      "inquiry": "How did the tepuis acquire their isolated, table-like shape?",
       "options": [
-        "Peru",
-        "Mexico",
-        "Vietnam",
-        "Morocco"
+        "Erosion dissected a once-continuous sandstone plateau",
+        "Volcanic eruptions piled up lava platforms",
+        "Glaciers carved them during the last ice age",
+        "Coral reefs grew in a shallow sea and were later lifted high"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Japan?",
+      "inquiry": "What approximate height do the vertical cliffs encircling Roraima's summit reach?",
       "options": [
-        "Shinano",
-        "Nile",
-        "Amazon",
-        "Murray"
+        "About 400 metres",
+        "About 40 metres",
+        "About 1,800 metres",
+        "About 3,000 metres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Egypt?",
+      "inquiry": "Why do Roraima's rock surfaces look black even though the sandstone is pale pink?",
       "options": [
-        "Mount Catherine",
-        "Pico da Neblina",
-        "Mount Kosciuszko",
-        "Mount Logan"
+        "They are coated by cyanobacteria, algae and lichens",
+        "They are covered in dark basalt left by ancient lava flows",
+        "Lightning strikes have scorched the rock",
+        "Iron-rich volcanic ash settles on them"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "Which mineral forms the glittering crystals of Roraima's Valle de los Cristales?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "South Africa Basin",
-        "Argentina Coast",
-        "China Highlands"
+        "Quartz",
+        "Calcite",
+        "Gypsum",
+        "Fluorite"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Italy?",
+      "inquiry": "What process carves caves and sinkholes into tepuis despite the absence of limestone?",
       "options": [
-        "Mediterranean Sea",
-        "Atlantic Ocean",
-        "Atlantic Ocean (2)",
-        "Southern Ocean"
+        "Slow dissolution of quartz sandstone",
+        "Melting of ancient ice lenses",
+        "Collapse of underground lava tubes after eruptions",
+        "Burrowing by giant armadillos"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Beijing?",
+      "inquiry": "What name is given to the deep pit with a pool on Roraima's summit, a highlight for trekkers?",
       "options": [
-        "China",
-        "Norway",
-        "Spain",
-        "Greece"
+        "El Foso",
+        "El Hoyo Negro",
+        "La Cueva Verde",
+        "El Pozo Azul"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Chile?",
+      "inquiry": "Which tepui is famous for giant sinkholes such as the Sima Humboldt and Sima Martel?",
       "options": [
-        "Loa",
-        "Tana",
-        "Aare",
-        "Waikato"
+        "Sarisariñama",
+        "Kukenán",
+        "Ptari-tepui",
+        "Yuruaní-tepui"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in New Zealand?",
+      "inquiry": "Roughly how deep is the Sima Humboldt, the great sinkhole atop Sarisariñama?",
       "options": [
-        "Aoraki Mount Cook",
-        "Hvannadalshnukur",
-        "Huascaran",
-        "Pico de Orizaba"
+        "About 300 metres",
+        "About 30 metres",
+        "About 1,200 metres",
+        "About 2,000 metres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "Which tepui, crowned by a cave that pierces right through its summit, is sacred to the Piaroa people?",
       "options": [
-        "Jordan Rift Valley",
-        "Peru Basin",
-        "Mexico Coast",
-        "Vietnam Highlands"
+        "Cerro Autana",
+        "Auyán-tepui",
+        "Roraima",
+        "Kukenán"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Morocco?",
+      "inquiry": "Which tepui stands immediately northwest of Roraima, separated from it by a deep gap?",
       "options": [
-        "Atlantic Ocean",
-        "Black Sea",
-        "Arctic Ocean",
-        "Southern Ocean"
+        "Kukenán",
+        "Auyán-tepui",
+        "Sarisariñama",
+        "Autana"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Canberra?",
+      "inquiry": "What is the Pemón name of Kukenán tepui?",
       "options": [
-        "Australia",
-        "Canada",
-        "Germany",
-        "India"
+        "Matawi",
+        "Wadakapiapué",
+        "Ilú",
+        "Chimantá"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering India?",
+      "inquiry": "Angel Falls plunges from the edge of which tepui?",
       "options": [
-        "Ganges",
-        "Po",
-        "Orange",
-        "Paraná"
+        "Auyán-tepui",
+        "Roraima",
+        "Kukenán",
+        "Chimantá"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in India?",
+      "inquiry": "What is the Pemón name for Angel Falls, promoted officially in Venezuela from 2009?",
       "options": [
-        "Kangchenjunga",
-        "Gran Paradiso",
-        "Mafadi",
-        "Aconcagua"
+        "Kerepakupai Merú",
+        "Kamá Merú",
+        "Chinak Merú",
+        "Kaieteur"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "After whom is Angel Falls named in Spanish and English?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Greece Basin",
-        "Chile Coast",
-        "Kenya Highlands"
+        "The American aviator Jimmie Angel",
+        "A Spanish missionary called Ángel",
+        "A Pemón chief named Angel",
+        "The Venezuelan president Ángel Ruiz"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Chile?",
+      "inquiry": "What happened to Jimmie Angel's plane when he landed atop Auyán-tepui in 1937?",
       "options": [
-        "Pacific Ocean",
-        "Indian Ocean",
-        "Lake Geneva",
-        "Southern Ocean"
+        "It got stuck in the bog and could not take off again",
+        "It caught fire and was destroyed",
+        "It slid off the cliff into the canyon",
+        "It was dismantled piece by piece and carried down by mules"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Wellington?",
+      "inquiry": "Into which gorge does the water of Angel Falls drop?",
       "options": [
-        "New Zealand",
-        "Iceland",
-        "Peru",
-        "Mexico"
+        "Devil's Canyon",
+        "Colca Canyon",
+        "Sumidero Canyon",
+        "Copper Canyon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Iceland?",
+      "inquiry": "What is the total height of Angel Falls, including its cascades?",
       "options": [
-        "Thjorsa",
-        "Ucayali",
-        "Rio Grande",
-        "Mekong"
+        "About 979 metres",
+        "About 610 metres",
+        "About 1,450 metres",
+        "About 226 metres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in France?",
+      "inquiry": "Which Guyanese waterfall, a powerful single drop on the Potaro River, lies east of Roraima in the Pakaraima region?",
       "options": [
-        "Mont Blanc",
-        "Mount Fuji",
-        "Mount Catherine",
-        "Pico da Neblina"
+        "Kaieteur Falls",
+        "Orinduik Falls",
+        "Marshall Falls",
+        "King Edward VIII Falls"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "Which British geologist is credited with bringing Kaieteur Falls to European attention in 1870?",
       "options": [
-        "Jordan Rift Valley",
-        "France Basin",
-        "Japan Coast",
-        "Egypt Highlands"
+        "Charles Barrington Brown",
+        "Everard im Thurn",
+        "Robert Schomburgk",
+        "Henry Bates"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Brazil?",
+      "inquiry": "Which tiny golden frog of Kaieteur spends its whole life inside giant tank bromeliads?",
       "options": [
-        "Atlantic Ocean",
-        "Indian Ocean",
-        "Arctic Ocean",
-        "Southern Ocean"
+        "The golden rocket frog",
+        "The poison dart frog of Panama",
+        "The glass frog of Costa Rica",
+        "The goliath frog"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Berlin?",
+      "inquiry": "Which vast tepui massif in Bolívar state, larger in area than Auyán-tepui, is a cluster of joined plateaus?",
       "options": [
-        "Germany",
-        "India",
-        "Italy",
-        "South Africa"
+        "Chimantá",
+        "Roraima",
+        "Kukenán",
+        "Yuruaní"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering China?",
+      "inquiry": "Within which Venezuelan national park does the Venezuelan side of Mount Roraima lie?",
       "options": [
-        "Yangtze",
-        "Glomma",
-        "Tagus",
-        "Aliakmon"
+        "Canaima National Park",
+        "Henri Pittier National Park",
+        "Sierra Nevada National Park",
+        "Morrocoy National Park"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Norway?",
+      "inquiry": "In which year was Canaima National Park first established?",
       "options": [
-        "Galdhøpiggen",
-        "Teide",
-        "Mount Olympus",
-        "Ojos del Salado"
+        "In 1962",
+        "In 1937",
+        "In 1985",
+        "In 2001"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "In which year was Canaima National Park inscribed as a UNESCO World Heritage Site?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Switzerland Basin",
-        "New Zealand Coast",
-        "Iceland Highlands"
+        "In 1994",
+        "In 1972",
+        "In 1962",
+        "In 2010"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Peru?",
+      "inquiry": "Roughly what area does Canaima National Park cover since its 1975 expansion?",
       "options": [
-        "Pacific Ocean",
-        "Gulf of Mexico",
-        "South China Sea",
-        "Southern Ocean"
+        "About 30,000 square kilometres",
+        "About 3,000 square kilometres",
+        "About 300 square kilometres",
+        "About 300,000 square kilometres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Rabat?",
+      "inquiry": "Which Venezuelan agency manages national parks such as Canaima and controls trekkers descending Roraima?",
       "options": [
-        "Morocco",
-        "Turkey",
-        "France",
-        "Japan"
+        "Inparques",
+        "Petróleos de Venezuela",
+        "Corpoturismo",
+        "Edelca"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Turkey?",
+      "inquiry": "What protects the Brazilian side of Mount Roraima?",
       "options": [
-        "Kizilirmak",
-        "Seine",
-        "Shinano",
-        "Nile"
+        "Monte Roraima National Park",
+        "Jaú National Park",
+        "Pico da Neblina State Park",
+        "Chapada Diamantina National Park"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Canada?",
+      "inquiry": "The Brazilian Monte Roraima National Park overlaps with which large indigenous territory?",
       "options": [
-        "Mount Logan",
-        "Zugspitze",
-        "Kangchenjunga",
-        "Gran Paradiso"
+        "Raposa Serra do Sol",
+        "Yanomami",
+        "Xingu",
+        "Vale do Javari"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "Which lagoon at the Canaima camp is fed by the curtain-like falls of the Carrao River?",
       "options": [
-        "Jordan Rift Valley",
-        "India Basin",
-        "Italy Coast",
-        "South Africa Highlands"
+        "Canaima Lagoon",
+        "Lake Maracaibo",
+        "Lake Valencia",
+        "Guri Reservoir"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Italy?",
+      "inquiry": "Which waterfall near Canaima lets visitors walk along a path behind its curtain of water?",
       "options": [
-        "Mediterranean Sea",
-        "Atlantic Ocean",
-        "Atlantic Ocean (2)",
-        "Southern Ocean"
+        "Salto El Sapo",
+        "Salto Pará",
+        "Salto Llovizna",
+        "Salto Hacha Grande del Norte"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Oslo?",
+      "inquiry": "The Caroní River, draining much of the tepui country, powers which giant hydroelectric dam?",
       "options": [
-        "Norway",
-        "Spain",
-        "Greece",
-        "Chile"
+        "The Guri Dam",
+        "The Itaipú Dam",
+        "The Tucuruí Dam",
+        "The Yacyretá Dam"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Chile?",
+      "inquiry": "Which Venezuelan border town is the main gateway for expeditions to Roraima?",
       "options": [
-        "Loa",
-        "Tana",
-        "Aare",
-        "Waikato"
+        "Santa Elena de Uairén",
+        "Ciudad Bolívar",
+        "San Fernando de Atabapo",
+        "Tucupita"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Peru?",
+      "inquiry": "Which Brazilian town lies just across the border from Santa Elena de Uairén?",
       "options": [
-        "Huascaran",
-        "Pico de Orizaba",
-        "Fansipan",
-        "Toubkal"
+        "Pacaraima",
+        "Tabatinga",
+        "Oiapoque",
+        "Lethem"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "Which Pemón village is the usual starting point of the trek to Roraima?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Vietnam Basin",
-        "Morocco Coast",
-        "Turkey Highlands"
+        "Paraitepui",
+        "Kavanayén",
+        "Kamarata",
+        "Canaima"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of France?",
+      "inquiry": "Which village on the Gran Sabana highway serves as the turn-off toward Paraitepui?",
       "options": [
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Mediterranean Sea",
-        "Southern Ocean"
+        "San Francisco de Yuruaní",
+        "El Dorado",
+        "San Martín de Turumbán",
+        "Upata"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Paris?",
+      "inquiry": "Which two rivers must trekkers ford on the way from Paraitepui to Roraima's base camp?",
       "options": [
-        "France",
-        "Japan",
-        "Egypt",
-        "Brazil"
+        "The Tek and the Kukenán",
+        "The Caroní and the Carrao",
+        "The Potaro and the Mazaruni",
+        "The Orinoco and the Apure"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Brazil?",
+      "inquiry": "What is the natural ascent route up Roraima's cliffs, used since the first ascent, called in Spanish?",
       "options": [
-        "Amazon",
-        "Murray",
-        "Saint Lawrence",
-        "Rhine"
+        "La Rampa",
+        "La Escalera",
+        "El Cañón",
+        "La Chimenea"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in India?",
+      "inquiry": "Which section of the ramp, where a waterfall sprays climbers, is nicknamed the \"Pass of Tears\"?",
       "options": [
-        "Kangchenjunga",
-        "Gran Paradiso",
-        "Mafadi",
-        "Aconcagua"
+        "Paso de las Lágrimas",
+        "Paso de los Vientos",
+        "Paso del Diablo",
+        "Paso de las Nubes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "What do guides call the rock overhangs on the summit where trekkers pitch their tents?",
       "options": [
-        "Jordan Rift Valley",
-        "Greece Basin",
-        "Chile Coast",
-        "Kenya Highlands"
+        "Hotels",
+        "Chapels",
+        "Barracks",
+        "Ranchos"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Greece?",
+      "inquiry": "How long does a typical guided round trip from Paraitepui to Roraima's summit take?",
       "options": [
-        "Aegean Sea",
-        "Pacific Ocean",
-        "Indian Ocean",
-        "Southern Ocean"
+        "About six days",
+        "A single day",
+        "About three weeks",
+        "About two months"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Reykjavik?",
+      "inquiry": "What must trekkers carry back down from Roraima's fragile summit under park rules?",
       "options": [
-        "Iceland",
-        "Peru",
-        "Mexico",
-        "Vietnam"
+        "Their human waste",
+        "One rock as a souvenir",
+        "A sample of quartz",
+        "A pitcher plant"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Iceland?",
+      "inquiry": "What is strictly forbidden to take away from Roraima, with bags checked on the way down?",
       "options": [
-        "Thjorsa",
-        "Ucayali",
-        "Rio Grande",
-        "Mekong"
+        "Quartz crystals",
+        "Photographs",
+        "Rainwater",
+        "Empty food packaging"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Turkey?",
+      "inquiry": "Which summit spot is marked by a concrete obelisk where you can stand in three countries at once?",
       "options": [
-        "Mount Ararat",
-        "Mont Blanc",
-        "Mount Fuji",
-        "Mount Catherine"
+        "The Triple Point",
+        "The Prow",
+        "Maverick Rock",
+        "El Foso"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "Which summit lake on Roraima shares its name with the heroine of a 1912 adventure novel?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Egypt Basin",
-        "Brazil Coast",
-        "Australia Highlands"
+        "Lago Gladys",
+        "Lago Maple",
+        "Lago Challenger",
+        "Lago Summerlee"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Canada?",
+      "inquiry": "Which viewpoint on Roraima's rim looks straight down the cliff toward the forests of Guyana?",
       "options": [
-        "Arctic Ocean",
-        "North Sea",
-        "Indian Ocean",
-        "Southern Ocean"
+        "El Abismo",
+        "El Foso",
+        "La Rampa",
+        "Paso de las Lágrimas"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Pretoria?",
+      "inquiry": "Which famous creek in the Gran Sabana flows over beds of bright red jasper?",
       "options": [
-        "South Africa",
-        "Argentina",
-        "China",
-        "Norway"
+        "Quebrada de Jaspe",
+        "Quebrada Pacheco",
+        "Quebrada de Oro",
+        "Quebrada Roja"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Norway?",
+      "inquiry": "What steep road section climbs through the Sierra de Lema up onto the Gran Sabana plateau?",
       "options": [
-        "Glomma",
-        "Tagus",
-        "Aliakmon",
-        "Loa"
+        "La Escalera",
+        "La Rampa",
+        "El Paso Alto",
+        "La Cuesta Negra"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Chile?",
+      "inquiry": "Which kind of vegetation dominates the Gran Sabana around the base of the tepuis?",
       "options": [
-        "Ojos del Salado",
-        "Mount Kenya",
-        "Dufourspitze",
-        "Aoraki Mount Cook"
+        "Grassy savanna with gallery forests",
+        "Dense coniferous forest",
+        "Sandy desert dotted with columnar cacti",
+        "Alpine glacier and tundra"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "What is the most persistent feature of Roraima's summit weather?",
       "options": [
-        "Jordan Rift Valley",
-        "New Zealand Basin",
-        "Iceland Coast",
-        "Peru Highlands"
+        "Almost daily rain and fog",
+        "Long months of total drought",
+        "Regular heavy snowfall",
+        "Constant hot desert winds"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Iceland?",
+      "inquiry": "Why are the summit soils and pools of Roraima so poor in nutrients?",
       "options": [
-        "Atlantic Ocean",
-        "Pacific Ocean",
-        "Gulf of Mexico",
-        "Southern Ocean"
+        "Heavy rain leaches the bare quartz sandstone",
+        "Volcanic gases poison the ground",
+        "Permafrost locks up the soil",
+        "Salt spray blown in from the Atlantic Ocean sterilises it"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Ankara?",
+      "inquiry": "What name is given to the biogeographic region formed by the tepui summits?",
       "options": [
-        "Turkey",
-        "France",
-        "Japan",
-        "Egypt"
+        "Pantepui",
+        "Paramo",
+        "Puna",
+        "Cerrado"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Egypt?",
+      "inquiry": "Biologists often describe tepui summits as which kind of isolated habitat?",
       "options": [
-        "Nile",
-        "Amazon",
-        "Murray",
-        "Saint Lawrence"
+        "Sky islands",
+        "Oxbow lakes",
+        "Barrier islands",
+        "Coastal lagoons"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Egypt?",
+      "inquiry": "Which idea suggests that tepui summit species are ancient lineages isolated on the plateaus for millions of years?",
       "options": [
-        "Mount Catherine",
-        "Pico da Neblina",
-        "Mount Kosciuszko",
-        "Mount Logan"
+        "The lost world hypothesis",
+        "The island rule",
+        "The Red Queen hypothesis",
+        "The refugia of the Sahel"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Victoria Falls located?",
+      "inquiry": "Which rival explanation holds that many tepui species shifted up and down slopes with ice-age climate swings?",
       "options": [
-        "Zambezi River (Zambia/Zimbabwe)",
-        "Canada Basin",
-        "Germany Coast",
-        "India Highlands"
+        "The habitat-shifting hypothesis",
+        "The continental drift theory",
+        "The Gaia hypothesis",
+        "The out-of-Africa model"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of South Africa?",
+      "inquiry": "Which genus of carnivorous pitcher plants is emblematic of Roraima and the other tepuis?",
       "options": [
-        "Atlantic Ocean",
-        "Indian Ocean",
-        "Pacific Ocean",
-        "Southern Ocean"
+        "Heliamphora",
+        "Nepenthes",
+        "Sarracenia",
+        "Darlingtonia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country is home to the capital city of Madrid?",
+      "inquiry": "Heliamphora nutans, the first sun pitcher described by science, was collected on which mountain?",
       "options": [
-        "Spain",
-        "Greece",
-        "Chile",
-        "Kenya"
+        "Roraima",
+        "Auyán-tepui",
+        "Chimantá",
+        "Cerro Autana"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the longest river flowing through or bordering Greece?",
+      "inquiry": "Which tepui bromeliad is considered carnivorous, trapping insects in its waxy, water-filled tube?",
       "options": [
-        "Aliakmon",
-        "Loa",
-        "Tana",
-        "Aare"
+        "Brocchinia reducta",
+        "Tillandsia usneoides",
+        "Ananas comosus",
+        "Puya raimondii"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the highest natural mountain peak located in Iceland?",
+      "inquiry": "Which sticky-leaved carnivorous plant is named after the mountain?",
       "options": [
-        "Hvannadalshnukur",
-        "Huascaran",
-        "Pico de Orizaba",
-        "Fansipan"
+        "Drosera roraimae",
+        "Pinguicula moranensis",
+        "Dionaea muscipula",
+        "Byblis gigantea"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which geographical region or body of water is Dead Sea located?",
+      "inquiry": "Which bladderwort is known for living inside the water tanks of tepui bromeliads?",
       "options": [
-        "Jordan Rift Valley",
-        "Turkey Basin",
-        "France Coast",
-        "Japan Highlands"
+        "Utricularia humboldtii",
+        "Utricularia vulgaris",
+        "Aldrovanda vesiculosa",
+        "Genlisea aurea"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which ocean or major sea borders the coastline of Vietnam?",
+      "inquiry": "Why have carnivorous plants thrived on tepui summits?",
       "options": [
-        "South China Sea",
-        "Atlantic Ocean",
-        "Black Sea",
-        "Southern Ocean"
+        "Insects make up for the lack of nitrogen in the soil",
+        "Insects provide water during droughts",
+        "Traps protect them from frost",
+        "Their prey helps them spread their seeds across the plateau summits"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which endemic shrub with leathery leaves and pink flowers, named after the mountain, grows on Roraima's summit?",
+      "options": [
+        "Bonnetia roraimae",
+        "Espeletia grandiflora",
+        "Polylepis australis",
+        "Rhododendron ponticum"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Stegolepis, a characteristic tepui plant with stiff fan-shaped leaves, belongs to which family?",
+      "options": [
+        "Rapateaceae",
+        "Cactaceae",
+        "Pinaceae",
+        "Nymphaeaceae"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which plant genus of the heath family takes its very name from the table mountains?",
+      "options": [
+        "Tepuia",
+        "Erica",
+        "Calluna",
+        "Vaccinium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What makes the summit flora of the tepuis especially valuable to botanists?",
+      "options": [
+        "A high share of species found nowhere else",
+        "Its huge trees, the tallest in South America",
+        "Its crops domesticated by the Inca",
+        "The absence of any flowering plants"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which genus of tiny black toads lives on tepui summits, including Roraima?",
+      "options": [
+        "Oreophrynella",
+        "Atelopus",
+        "Rhinella",
+        "Dendrobates"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How do the pebble toads of the tepuis escape predators such as tarantulas?",
+      "options": [
+        "They curl into a ball and bounce down the rocks",
+        "They glide from tree to tree",
+        "They spray a burning liquid",
+        "They dive into deep underground lakes and hide under stones"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which unusual trait do the pebble toads of the tepuis show compared with most toads?",
+      "options": [
+        "They are poor swimmers and cannot hop well",
+        "They live only in salt water",
+        "They grow longer than one metre",
+        "They hibernate under snow"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Who made the first recorded ascent of Mount Roraima in 1884?",
+      "options": [
+        "Everard im Thurn and Harry Perkins",
+        "Robert and Richard Schomburgk",
+        "Jimmie Angel and Gustavo Heny",
+        "Charles Barrington Brown and John Quelch"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which institution did Everard im Thurn run in Georgetown before climbing Roraima?",
+      "options": [
+        "The British Guiana Museum",
+        "The Royal Botanic Gardens",
+        "The colonial police",
+        "The Demerara sugar company"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Pacific colony did Everard im Thurn later govern?",
+      "options": [
+        "Fiji",
+        "Samoa",
+        "Tonga",
+        "New Caledonia"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which overhanging northern buttress of Roraima, on the Guyanese side, was first climbed by a British team in 1973?",
+      "options": [
+        "The Prow",
+        "La Rampa",
+        "Maverick Rock",
+        "The Ramp of Tears"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The Pemón people who live around Roraima speak a language of which family?",
+      "options": [
+        "Cariban",
+        "Arawakan",
+        "Tupian",
+        "Quechuan"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which of these is a subgroup of the Pemón people of the Gran Sabana?",
+      "options": [
+        "Taurepán",
+        "Wayuu",
+        "Warao",
+        "Yanomami"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the name Roraima most often said to mean in Pemón?",
+      "options": [
+        "Great blue-green",
+        "Mother of waters",
+        "Mountain of the dead",
+        "Home of the jaguar"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which trickster hero of Pemón legend is linked to the origins of Roraima?",
+      "options": [
+        "Makunaima",
+        "Viracocha",
+        "Kukulkan",
+        "Bochica"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "According to Pemón legend, what is Mount Roraima?",
+      "options": [
+        "The stump of a giant tree that bore all fruits",
+        "The petrified body of a sleeping giant",
+        "A stone canoe left stranded there after the great flood receded",
+        "The throne of the sun god"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Brazilian author's 1928 novel draws its title character from the Pemón hero of Roraima?",
+      "options": [
+        "Mário de Andrade",
+        "Jorge Amado",
+        "Machado de Assis",
+        "Clarice Lispector"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In Arthur Conan Doyle's novel thought to be inspired by Roraima, which professor leads the expedition?",
+      "options": [
+        "Professor Challenger",
+        "Professor Moriarty",
+        "Professor Lidenbrock",
+        "Professor Aronnax"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What name does Conan Doyle's 1912 novel give to its dinosaur-haunted plateau?",
+      "options": [
+        "Maple White Land",
+        "Skull Island",
+        "Pellucidar",
+        "Caprona"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Who narrates Conan Doyle's The Lost World?",
+      "options": [
+        "The journalist Edward Malone",
+        "The big-game hunter Lord John Roxton",
+        "Professor Summerlee",
+        "Doctor Watson"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In Pixar's film Up, which fictional waterfall atop a tepui was inspired by the region?",
+      "options": [
+        "Paradise Falls",
+        "Pride Rock Falls",
+        "Tiana Falls",
+        "Mystic Falls"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1115,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel pays a pour capitale la ville de Le Caire ?",
+        "inquiry": "Quels trois pays se rejoignent en un tripoint sur le plateau sommital du mont Roraima ?",
         "options": [
-          "L'Égypte",
+          "Le Venezuela, le Brésil et le Guyana",
+          "Le Venezuela, la Colombie et le Brésil",
+          "Le Guyana, le Suriname et le Brésil",
+          "Le Venezuela, le Guyana et le Suriname"
+        ]
+      },
+      {
+        "inquiry": "Quel pays possède la plus grande part du plateau sommital du mont Roraima ?",
+        "options": [
+          "Le Venezuela",
+          "Le Guyana",
           "Le Brésil",
-          "L'Australie",
-          "Le Canada"
+          "La Guyane française"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Canada ?",
+        "inquiry": "Quelle est l'altitude approximative du point culminant du mont Roraima ?",
         "options": [
-          "Le Saint-Laurent",
-          "Le Rhin",
-          "Le Gange",
-          "Le Pô"
+          "Environ 2 810 mètres",
+          "Environ 1 950 mètres",
+          "Environ 3 640 mètres",
+          "Environ 4 220 mètres"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Italie ?",
+        "inquiry": "Comment s'appelle le rocher qui constitue le point culminant du mont Roraima, côté vénézuélien ?",
         "options": [
-          "Le Grand Paradis",
-          "Le Mafadi",
-          "L'Aconcagua",
-          "L'Everest"
+          "La Piedra Maverick",
+          "La Proue",
+          "La Ventana",
+          "La vallée des Cristaux"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Pour quel pays le mont Roraima abrite-t-il le point culminant du territoire national ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la Chine",
-          "Côte de la Norvège",
-          "Hauts plateaux de l'Espagne"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Grèce ?",
-        "options": [
-          "La Mer Égée",
-          "L'Océan Pacifique",
-          "L'Océan Indien",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Santiago ?",
-        "options": [
-          "Le Chili",
-          "Le Kenya",
-          "La Suisse",
-          "La Nouvelle-Zélande"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Nouvelle-Zélande ?",
-        "options": [
-          "Le Waikato",
-          "La Þjórsá",
-          "L'Ucayali",
-          "Le Rio Grande"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Turquie ?",
-        "options": [
-          "Le Mont Ararat",
-          "Le Mont Blanc",
-          "Le Mont Fuji",
-          "Le Mont Sainte-Catherine"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de le Japon",
-          "Côte de l'Égypte",
-          "Hauts plateaux de le Brésil"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Allemagne ?",
-        "options": [
-          "La Mer du Nord",
-          "L'Océan Indien",
-          "La Mer Méditerranée",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Pretoria ?",
-        "options": [
-          "L'Afrique du Sud",
-          "L'Argentine",
-          "La Chine",
-          "La Norvège"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Chine ?",
-        "options": [
-          "Le Yangtsé",
-          "La Glomma",
-          "Le Tage",
-          "L'Aliakmon"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Chine ?",
-        "options": [
-          "L'Everest",
-          "Le Galdhøpiggen",
-          "Le Teide",
-          "Le Mont Olympe"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la Nouvelle-Zélande",
-          "Côte de l'Islande",
-          "Hauts plateaux de le Pérou"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Mexique ?",
-        "options": [
-          "Le Golfe du Mexique",
-          "La Mer de Chine Méridionale",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Rabat ?",
-        "options": [
-          "Le Maroc",
-          "La Turquie",
-          "La France",
-          "Le Japon"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la France ?",
-        "options": [
-          "La Seine",
-          "Le Shinano",
-          "Le Nil",
-          "L'Amazone"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Brésil ?",
-        "options": [
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko",
-          "Le Mont Logan",
-          "La Zugspitze"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
-        "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Italie",
-          "Côte de l'Afrique du Sud",
-          "Hauts plateaux de l'Argentine"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Chine ?",
-        "options": [
-          "L'Océan Pacifique",
-          "La Mer de Norvège",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Oslo ?",
-        "options": [
-          "La Norvège",
-          "L'Espagne",
-          "La Grèce",
-          "Le Chili"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Grèce ?",
-        "options": [
-          "L'Aliakmon",
-          "Le Loa",
-          "Le Tana",
-          "L'Aar"
-        ]
-      },
-      {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Suisse ?",
-        "options": [
-          "La Pointe Dufour",
-          "L'Aoraki Mont Cook",
-          "L'Hvannadalshnjúkur",
-          "Le Huascarán"
-        ]
-      },
-      {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
-        "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Pérou",
-          "Côte de le Mexique",
-          "Hauts plateaux de le Viêt Nam"
-        ]
-      },
-      {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Japon ?",
-        "options": [
-          "L'Océan Pacifique",
-          "La Mer Méditerranée",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a pour capitale la ville de Le Caire ?",
-        "options": [
-          "L'Égypte",
+          "Le Guyana",
           "Le Brésil",
-          "L'Australie",
-          "Le Canada"
+          "Le Venezuela",
+          "Le Suriname"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Canada ?",
+        "inquiry": "Le mont Roraima est le plus haut sommet de quelle chaîne qui s'étire dans l'ouest du Guyana ?",
         "options": [
-          "Le Saint-Laurent",
-          "Le Rhin",
-          "Le Gange",
-          "Le Pô"
+          "Les monts Pakaraima",
+          "Les monts Kanuku",
+          "Les monts Acarai",
+          "Les monts Tumuc-Humac"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Allemagne ?",
+        "inquiry": "Quel État brésilien porte le nom de la montagne ?",
         "options": [
-          "La Zugspitze",
-          "Le Kangchenjunga",
-          "Le Grand Paradis",
-          "Le Mafadi"
+          "Le Roraima",
+          "L'Amapá",
+          "L'Amazonas",
+          "Le Pará"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quelle est la capitale de l'État brésilien qui porte le nom de la montagne ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Espagne",
-          "Côte de la Grèce",
-          "Hauts plateaux de le Chili"
+          "Boa Vista",
+          "Manaus",
+          "Macapá",
+          "Porto Velho"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Norvège ?",
+        "inquiry": "Dans quel État vénézuélien se trouve la partie vénézuélienne du mont Roraima ?",
         "options": [
-          "La Mer de Norvège",
-          "L'Océan Atlantique",
-          "La Mer Égée",
-          "L'Océan Austral"
+          "Bolívar",
+          "Amazonas",
+          "Zulia",
+          "Delta Amacuro"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Berne ?",
+        "inquiry": "Le Venezuela revendique le versant guyanien du Roraima au sein de la Guayana Esequiba, définie comme les terres à l'ouest de quel fleuve ?",
         "options": [
-          "La Suisse",
-          "La Nouvelle-Zélande",
-          "L'Islande",
-          "Le Pérou"
+          "L'Essequibo",
+          "Le Demerara",
+          "La Berbice",
+          "Le Courantyne"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Mexique ?",
+        "inquiry": "Quel explorateur du XIXe siècle, au service de la Grande-Bretagne, traça la frontière de la Guyane britannique et atteignit le pied du Roraima en 1838 ?",
         "options": [
-          "Le Rio Grande",
-          "Le Mékong",
-          "Le Drâa",
-          "Le Kızılırmak"
+          "Robert Schomburgk",
+          "Alexander von Humboldt",
+          "Henry Walter Bates",
+          "Alfred Russel Wallace"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Maroc ?",
+        "inquiry": "Quel nom porte la ligne frontière de la Guyane britannique tracée par l'explorateur venu au Roraima en 1838 ?",
         "options": [
-          "Le Toubkal",
-          "Le Mont Ararat",
-          "Le Mont Blanc",
-          "Le Mont Fuji"
+          "La ligne Schomburgk",
+          "La ligne Durand",
+          "La ligne Mason-Dixon",
+          "La ligne de Tordesillas"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Les versants du mont Roraima alimentent des rivières qui rejoignent combien de grands bassins versants ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de l'Égypte",
-          "Côte de le Brésil",
-          "Hauts plateaux de l'Australie"
+          "Trois : l'Orénoque, l'Amazone et l'Essequibo",
+          "Deux : l'Orénoque et l'Amazone",
+          "Un seul : l'Orénoque",
+          "Quatre : l'Orénoque, l'Amazone, l'Essequibo et le Magdalena"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Australie ?",
+        "inquiry": "Que signifie le mot « tepuy » dans la langue du peuple pemón ?",
         "options": [
-          "L'Océan Indien",
-          "L'Océan Arctique",
-          "La Mer du Nord",
-          "L'Océan Austral"
+          "La maison des dieux",
+          "La montagne de feu",
+          "La terre de la pluie",
+          "La pierre du soleil"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Ottawa ?",
+        "inquiry": "Quel type de relief est un tepuy ?",
         "options": [
-          "Le Canada",
-          "L'Allemagne",
-          "L'Inde",
-          "L'Italie"
+          "Une montagne tabulaire de grès aux parois abruptes",
+          "Un volcan bouclier éteint",
+          "Un dôme de granite façonné par les glaciers",
+          "Une tour calcaire dressée au milieu d'une plaine karstique inondée"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Chine ?",
+        "inquiry": "Quel ancien craton forme le socle sur lequel reposent le Roraima et les autres tepuys ?",
         "options": [
-          "Le Yangtsé",
-          "La Glomma",
-          "Le Tage",
-          "L'Aliakmon"
+          "Le bouclier guyanais",
+          "Le bouclier brésilien",
+          "Le bouclier canadien",
+          "Le craton du Río de la Plata"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Grèce ?",
+        "inquiry": "Quel nom les géologues donnent-ils à l'épaisse série de grès et de quartzites qui coiffe les tepuys ?",
         "options": [
-          "Le Mont Olympe",
-          "L'Ojos del Salado",
-          "Le Mont Kenya",
-          "La Pointe Dufour"
+          "Le supergroupe Roraima",
+          "Les basaltes de Pakaraima",
+          "La formation de l'Orénoque",
+          "Le flysch andin"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "À quelle ère géologique appartiennent les grès du mont Roraima ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Islande",
-          "Côte de le Pérou",
-          "Hauts plateaux de le Mexique"
+          "Au Précambrien",
+          "Au Jurassique",
+          "Au Crétacé",
+          "Au Quaternaire"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Suisse ?",
+        "inquiry": "Quel est l'âge approximatif des sédiments qui composent le grès du Roraima ?",
         "options": [
-          "Le Lac Léman",
-          "L'Océan Pacifique",
-          "L'Océan Atlantique",
-          "L'Océan Austral"
+          "Près de deux milliards d'années",
+          "Environ 65 millions d'années",
+          "Environ 250 millions d'années",
+          "À peine 10 millions d'années"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Lima ?",
+        "inquiry": "Comment les tepuys ont-ils acquis leur forme de table isolée ?",
         "options": [
-          "Le Pérou",
-          "Le Mexique",
-          "Le Viêt Nam",
-          "Le Maroc"
+          "L'érosion a morcelé un plateau de grès autrefois continu",
+          "Des éruptions ont empilé des plateaux de lave",
+          "Des glaciers les ont sculptés lors de la dernière glaciation",
+          "Des récifs coralliens ont été soulevés"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Japon ?",
+        "inquiry": "Quelle hauteur approximative atteignent les falaises verticales qui ceinturent le sommet du Roraima ?",
         "options": [
-          "Le Shinano",
-          "Le Nil",
-          "L'Amazone",
-          "Le Murray"
+          "Environ 400 mètres",
+          "Environ 40 mètres",
+          "Environ 1 800 mètres",
+          "Environ 3 000 mètres"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Égypte ?",
+        "inquiry": "Pourquoi les roches du Roraima paraissent-elles noires alors que le grès est rose pâle ?",
         "options": [
-          "Le Mont Sainte-Catherine",
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko",
-          "Le Mont Logan"
+          "Elles sont tapissées de cyanobactéries, d'algues et de lichens",
+          "Elles sont couvertes d'un basalte sombre issu d'anciennes coulées de lave",
+          "La foudre a calciné la roche",
+          "Des cendres volcaniques ferrugineuses s'y déposent"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel minéral forme les cristaux scintillants de la vallée des Cristaux (Valle de los Cristales) du Roraima ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de l'Afrique du Sud",
-          "Côte de l'Argentine",
-          "Hauts plateaux de la Chine"
+          "Le quartz",
+          "La calcite",
+          "Le gypse",
+          "La fluorine"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Italie ?",
+        "inquiry": "Quel processus creuse grottes et gouffres dans les tepuys malgré l'absence de calcaire ?",
         "options": [
-          "La Mer Méditerranée",
-          "L'Océan Atlantique",
-          "L'Océan Atlantique (2)",
-          "L'Océan Austral"
+          "La lente dissolution du grès quartzitique",
+          "La fonte d'anciennes lentilles de glace",
+          "L'effondrement de tunnels de lave après des éruptions",
+          "Le creusement par des tatous géants"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Pékin ?",
+        "inquiry": "Quel nom porte le puits profond abritant un bassin sur le sommet du Roraima, étape phare des randonneurs ?",
         "options": [
-          "La Chine",
-          "La Norvège",
-          "L'Espagne",
-          "La Grèce"
+          "El Foso",
+          "El Hoyo Negro",
+          "La Cueva Verde",
+          "El Pozo Azul"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Chili ?",
+        "inquiry": "Quel tepuy est célèbre pour ses gouffres géants comme la Sima Humboldt et la Sima Martel ?",
         "options": [
-          "Le Loa",
-          "Le Tana",
-          "L'Aar",
-          "Le Waikato"
+          "Le Sarisariñama",
+          "Le Kukenán",
+          "Le Ptari-tepui",
+          "Le Yuruaní-tepui"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Nouvelle-Zélande ?",
+        "inquiry": "Quelle est la profondeur approximative de la Sima Humboldt, le grand gouffre du Sarisariñama ?",
         "options": [
-          "L'Aoraki Mont Cook",
-          "L'Hvannadalshnjúkur",
-          "Le Huascarán",
-          "Le Pic d'Orizaba"
+          "Environ 300 mètres",
+          "Environ 30 mètres",
+          "Environ 1 200 mètres",
+          "Environ 2 000 mètres"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quel tepuy, couronné d'une grotte qui le traverse de part en part, est sacré pour le peuple piaroa ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de le Pérou",
-          "Côte de le Mexique",
-          "Hauts plateaux de le Viêt Nam"
+          "Le cerro Autana",
+          "L'Auyán-tepui",
+          "Le Roraima",
+          "Le Kukenán"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Maroc ?",
+        "inquiry": "Quel tepuy se dresse juste au nord-ouest du Roraima, dont il est séparé par une profonde brèche ?",
         "options": [
-          "L'Océan Atlantique",
-          "La Mer Noire",
-          "L'Océan Arctique",
-          "L'Océan Austral"
+          "Le Kukenán",
+          "L'Auyán-tepui",
+          "Le Sarisariñama",
+          "L'Autana"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Canberra ?",
+        "inquiry": "Quel est le nom pemón du tepuy Kukenán ?",
         "options": [
-          "L'Australie",
-          "Le Canada",
-          "L'Allemagne",
-          "L'Inde"
+          "Matawi",
+          "Wadakapiapué",
+          "Ilú",
+          "Chimantá"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Inde ?",
+        "inquiry": "Le salto Ángel se jette du rebord de quel tepuy ?",
         "options": [
-          "Le Gange",
-          "Le Pô",
-          "Le fleuve Orange",
-          "Le Paraná"
+          "L'Auyán-tepui",
+          "Le Roraima",
+          "Le Kukenán",
+          "Le Chimantá"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Inde ?",
+        "inquiry": "Quel est le nom pemón du salto Ángel, promu officiellement au Venezuela à partir de 2009 ?",
         "options": [
-          "Le Kangchenjunga",
-          "Le Grand Paradis",
-          "Le Mafadi",
-          "L'Aconcagua"
+          "Kerepakupai Merú",
+          "Kamá Merú",
+          "Chinak Merú",
+          "Kaieteur"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "D'après qui le salto Ángel tire-t-il son nom espagnol et anglais ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la Grèce",
-          "Côte de le Chili",
-          "Hauts plateaux de le Kenya"
+          "L'aviateur américain Jimmie Angel",
+          "Un missionnaire espagnol prénommé Ángel",
+          "Un chef pemón nommé Angel",
+          "Le président vénézuélien Ángel Ruiz"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Chili ?",
+        "inquiry": "Qu'arriva-t-il à l'avion de Jimmie Angel lorsqu'il se posa sur l'Auyán-tepui en 1937 ?",
         "options": [
-          "L'Océan Pacifique",
-          "L'Océan Indien",
-          "Le Lac Léman",
-          "L'Océan Austral"
+          "Il s'enlisa dans la tourbière et ne put redécoller",
+          "Il prit feu et fut détruit",
+          "Il glissa de la falaise dans le canyon",
+          "Il fut démonté pièce par pièce puis descendu à dos de mule"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Wellington ?",
+        "inquiry": "Dans quelle gorge se jette l'eau du salto Ángel ?",
         "options": [
-          "La Nouvelle-Zélande",
-          "L'Islande",
-          "Le Pérou",
-          "Le Mexique"
+          "Le canyon du Diable",
+          "Le canyon de Colca",
+          "Le canyon du Sumidero",
+          "Le canyon du Cuivre"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Islande ?",
+        "inquiry": "Quelle est la hauteur totale du salto Ángel, cascades comprises ?",
         "options": [
-          "La Þjórsá",
-          "L'Ucayali",
-          "Le Rio Grande",
-          "Le Mékong"
+          "Environ 979 mètres",
+          "Environ 610 mètres",
+          "Environ 1 450 mètres",
+          "Environ 226 mètres"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la France ?",
+        "inquiry": "Quelle chute guyanienne, puissant saut unique sur la Potaro, se trouve à l'est du Roraima dans la région des Pakaraima ?",
         "options": [
-          "Le Mont Blanc",
-          "Le Mont Fuji",
-          "Le Mont Sainte-Catherine",
-          "Le Pico da Neblina"
+          "Les chutes de Kaieteur",
+          "Les chutes d'Orinduik",
+          "Les chutes de Marshall",
+          "Les chutes du Roi-Édouard-VIII"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quel géologue britannique est crédité d'avoir révélé les chutes de Kaieteur aux Européens en 1870 ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de la France",
-          "Côte de le Japon",
-          "Hauts plateaux de l'Égypte"
+          "Charles Barrington Brown",
+          "Everard im Thurn",
+          "Robert Schomburgk",
+          "Henry Bates"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Brésil ?",
+        "inquiry": "Quelle minuscule grenouille dorée de Kaieteur passe toute sa vie dans des broméliacées géantes ?",
         "options": [
-          "L'Océan Atlantique",
-          "L'Océan Indien",
-          "L'Océan Arctique",
-          "L'Océan Austral"
+          "La grenouille-fusée dorée",
+          "La dendrobate du Panama",
+          "La grenouille de verre du Costa Rica",
+          "La grenouille goliath"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Berlin ?",
+        "inquiry": "Quel vaste massif tabulaire de l'État de Bolívar, plus étendu que l'Auyán-tepui, réunit plusieurs plateaux soudés ?",
         "options": [
-          "L'Allemagne",
-          "L'Inde",
-          "L'Italie",
-          "L'Afrique du Sud"
+          "Le Chimantá",
+          "Le Roraima",
+          "Le Kukenán",
+          "Le Yuruaní"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Chine ?",
+        "inquiry": "Dans quel parc national vénézuélien se trouve le versant vénézuélien du mont Roraima ?",
         "options": [
-          "Le Yangtsé",
-          "La Glomma",
-          "Le Tage",
-          "L'Aliakmon"
+          "Le parc national Canaima",
+          "Le parc national Henri Pittier",
+          "Le parc national Sierra Nevada",
+          "Le parc national Morrocoy"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Norvège ?",
+        "inquiry": "En quelle année le parc national Canaima a-t-il été créé ?",
         "options": [
-          "Le Galdhøpiggen",
-          "Le Teide",
-          "Le Mont Olympe",
-          "L'Ojos del Salado"
+          "En 1962",
+          "En 1937",
+          "En 1985",
+          "En 2001"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "En quelle année le parc national Canaima a-t-il été inscrit au patrimoine mondial de l'UNESCO ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de la Suisse",
-          "Côte de la Nouvelle-Zélande",
-          "Hauts plateaux de l'Islande"
+          "En 1994",
+          "En 1972",
+          "En 1962",
+          "En 2010"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Pérou ?",
+        "inquiry": "Quelle superficie approximative couvre le parc national Canaima depuis son agrandissement de 1975 ?",
         "options": [
-          "L'Océan Pacifique",
-          "Le Golfe du Mexique",
-          "La Mer de Chine Méridionale",
-          "L'Océan Austral"
+          "Environ 30 000 kilomètres carrés",
+          "Environ 3 000 kilomètres carrés",
+          "Environ 300 kilomètres carrés",
+          "Environ 300 000 kilomètres carrés"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Rabat ?",
+        "inquiry": "Quel organisme vénézuélien gère les parcs nationaux comme Canaima et contrôle les randonneurs qui redescendent du Roraima ?",
         "options": [
-          "Le Maroc",
-          "La Turquie",
-          "La France",
-          "Le Japon"
+          "Inparques",
+          "Petróleos de Venezuela",
+          "Corpoturismo",
+          "Edelca"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Turquie ?",
+        "inquiry": "Quelle aire protégée couvre le versant brésilien du mont Roraima ?",
         "options": [
-          "Le Kızılırmak",
-          "La Seine",
-          "Le Shinano",
-          "Le Nil"
+          "Le parc national du Monte Roraima",
+          "Le parc national de Jaú",
+          "Le parc d'État du Pico da Neblina",
+          "Le parc national de la Chapada Diamantina"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Canada ?",
+        "inquiry": "Le parc national brésilien du Monte Roraima chevauche quel grand territoire autochtone ?",
         "options": [
-          "Le Mont Logan",
-          "La Zugspitze",
-          "Le Kangchenjunga",
-          "Le Grand Paradis"
+          "Raposa Serra do Sol",
+          "Le territoire yanomami",
+          "Le parc du Xingu",
+          "La vallée du Javari"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quelle lagune du campement de Canaima est alimentée par les chutes en rideau de la rivière Carrao ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de l'Inde",
-          "Côte de l'Italie",
-          "Hauts plateaux de l'Afrique du Sud"
+          "La lagune de Canaima",
+          "Le lac de Maracaibo",
+          "Le lac de Valencia",
+          "Le réservoir de Guri"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Italie ?",
+        "inquiry": "Quelle chute proche de Canaima permet aux visiteurs de passer derrière son rideau d'eau ?",
         "options": [
-          "La Mer Méditerranée",
-          "L'Océan Atlantique",
-          "L'Océan Atlantique (2)",
-          "L'Océan Austral"
+          "Le salto El Sapo",
+          "Le salto Pará",
+          "Le salto Llovizna",
+          "Le salto Hacha Grande del Norte"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Oslo ?",
+        "inquiry": "Le Caroní, qui draine une grande partie du pays des tepuys, alimente quel barrage hydroélectrique géant ?",
         "options": [
-          "La Norvège",
-          "L'Espagne",
-          "La Grèce",
-          "Le Chili"
+          "Le barrage de Guri",
+          "Le barrage d'Itaipu",
+          "Le barrage de Tucuruí",
+          "Le barrage de Yacyretá"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Chili ?",
+        "inquiry": "Quelle ville frontalière vénézuélienne est la principale porte d'entrée des expéditions vers le Roraima ?",
         "options": [
-          "Le Loa",
-          "Le Tana",
-          "L'Aar",
-          "Le Waikato"
+          "Santa Elena de Uairén",
+          "Ciudad Bolívar",
+          "Puerto Ayacucho",
+          "Tucupita"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Pérou ?",
+        "inquiry": "Quelle ville brésilienne se trouve juste de l'autre côté de la frontière face à Santa Elena de Uairén ?",
         "options": [
-          "Le Huascarán",
-          "Le Pic d'Orizaba",
-          "Le Fansipan",
-          "Le Toubkal"
+          "Pacaraima",
+          "Tabatinga",
+          "Oiapoque",
+          "Lethem"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel village pemón est le point de départ habituel de la randonnée vers le Roraima ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Viêt Nam",
-          "Côte de le Maroc",
-          "Hauts plateaux de la Turquie"
+          "Paraitepui",
+          "Kavanayén",
+          "Kamarata",
+          "Canaima"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la France ?",
+        "inquiry": "Quel village sur la route de la Gran Sabana marque l'embranchement vers Paraitepui ?",
         "options": [
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "La Mer Méditerranée",
-          "L'Océan Austral"
+          "San Francisco de Yuruaní",
+          "El Dorado",
+          "Tumeremo",
+          "Upata"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Paris ?",
+        "inquiry": "Quelles deux rivières les randonneurs doivent-ils traverser à gué entre Paraitepui et le camp de base du Roraima ?",
         "options": [
-          "La France",
-          "Le Japon",
-          "L'Égypte",
-          "Le Brésil"
+          "Le Tek et le Kukenán",
+          "Le Caroní et le Carrao",
+          "La Potaro et la Mazaruni",
+          "L'Orénoque et l'Apure"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant le Brésil ?",
+        "inquiry": "Comment s'appelle en espagnol la voie naturelle qui gravit les falaises du Roraima, utilisée depuis la première ascension ?",
         "options": [
-          "L'Amazone",
-          "Le Murray",
-          "Le Saint-Laurent",
-          "Le Rhin"
+          "La Rampa",
+          "La Escalera",
+          "El Cañón",
+          "La Chimenea"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Inde ?",
+        "inquiry": "Quel passage de la rampe, où une cascade arrose les grimpeurs, est surnommé « le passage des larmes » ?",
         "options": [
-          "Le Kangchenjunga",
-          "Le Grand Paradis",
-          "Le Mafadi",
-          "L'Aconcagua"
+          "Paso de las Lágrimas",
+          "Paso de los Vientos",
+          "Paso del Diablo",
+          "Paso de las Nubes"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Comment les guides appellent-ils les surplombs rocheux du sommet sous lesquels les randonneurs plantent leurs tentes ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de la Grèce",
-          "Côte de le Chili",
-          "Hauts plateaux de le Kenya"
+          "Les hôtels",
+          "Les chapelles",
+          "Les casernes",
+          "Les ranchos"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de la Grèce ?",
+        "inquiry": "Combien de temps dure généralement un aller-retour guidé de Paraitepui au sommet du Roraima ?",
         "options": [
-          "La Mer Égée",
-          "L'Océan Pacifique",
-          "L'Océan Indien",
-          "L'Océan Austral"
+          "Environ six jours",
+          "Une seule journée",
+          "Environ trois semaines",
+          "Environ deux mois"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Reykjavik ?",
+        "inquiry": "Que les randonneurs doivent-ils redescendre du fragile sommet du Roraima selon le règlement du parc ?",
         "options": [
-          "L'Islande",
-          "Le Pérou",
-          "Le Mexique",
-          "Le Viêt Nam"
+          "Leurs excréments",
+          "Une pierre en souvenir",
+          "Un échantillon de quartz",
+          "Une plante carnivore"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Islande ?",
+        "inquiry": "Qu'est-il strictement interdit d'emporter du Roraima, les sacs étant fouillés à la descente ?",
         "options": [
-          "La Þjórsá",
-          "L'Ucayali",
-          "Le Rio Grande",
-          "Le Mékong"
+          "Les cristaux de quartz",
+          "Les photographies",
+          "L'eau de pluie",
+          "Les emballages vides"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en la Turquie ?",
+        "inquiry": "Quel lieu du sommet est marqué par un obélisque de béton où l'on peut se tenir dans trois pays à la fois ?",
         "options": [
-          "Le Mont Ararat",
-          "Le Mont Blanc",
-          "Le Mont Fuji",
-          "Le Mont Sainte-Catherine"
+          "Le Point triple",
+          "La Proue",
+          "La Piedra Maverick",
+          "El Foso"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quel lac du sommet du Roraima porte le nom d'une héroïne d'un roman d'aventures de 1912 ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de l'Égypte",
-          "Côte de le Brésil",
-          "Hauts plateaux de l'Australie"
+          "Le lac Gladys",
+          "Le lac Maple",
+          "Le lac Challenger",
+          "Le lac Summerlee"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Canada ?",
+        "inquiry": "Quel belvédère au bord du Roraima plonge directement vers les forêts du Guyana ?",
         "options": [
-          "L'Océan Arctique",
-          "La Mer du Nord",
-          "L'Océan Indien",
-          "L'Océan Austral"
+          "El Abismo",
+          "El Foso",
+          "La Rampa",
+          "Paso de las Lágrimas"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Pretoria ?",
+        "inquiry": "Quel célèbre ruisseau de la Gran Sabana coule sur des dalles de jaspe rouge vif ?",
         "options": [
-          "L'Afrique du Sud",
-          "L'Argentine",
-          "La Chine",
-          "La Norvège"
+          "La Quebrada de Jaspe",
+          "La Quebrada Pacheco",
+          "La Quebrada de Oro",
+          "La Quebrada Roja"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Norvège ?",
+        "inquiry": "Quel tronçon de route escarpé gravit la sierra de Lema pour atteindre le plateau de la Gran Sabana ?",
         "options": [
-          "La Glomma",
-          "Le Tage",
-          "L'Aliakmon",
-          "Le Loa"
+          "La Escalera",
+          "La Rampa",
+          "El Paso Alto",
+          "La Cuesta Negra"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en le Chili ?",
+        "inquiry": "Quel type de végétation domine la Gran Sabana au pied des tepuys ?",
         "options": [
-          "L'Ojos del Salado",
-          "Le Mont Kenya",
-          "La Pointe Dufour",
-          "L'Aoraki Mont Cook"
+          "Une savane herbeuse et des forêts-galeries",
+          "Une forêt dense de conifères",
+          "Un désert de sable parsemé de grands cactus en colonne",
+          "Des glaciers et une toundra alpine"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quelle est la caractéristique la plus constante de la météo au sommet du Roraima ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de la Nouvelle-Zélande",
-          "Côte de l'Islande",
-          "Hauts plateaux de le Pérou"
+          "La pluie et le brouillard presque quotidiens",
+          "De longs mois de sécheresse totale",
+          "De fortes chutes de neige régulières",
+          "Des vents chauds et secs constants"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Islande ?",
+        "inquiry": "Pourquoi les sols et les mares du sommet du Roraima sont-ils si pauvres en nutriments ?",
         "options": [
-          "L'Océan Atlantique",
-          "L'Océan Pacifique",
-          "Le Golfe du Mexique",
-          "L'Océan Austral"
+          "Les pluies abondantes lessivent le grès quartzitique nu",
+          "Des gaz volcaniques empoisonnent le sol",
+          "Le pergélisol emprisonne la terre",
+          "Les embruns salés venus de l'océan Atlantique la stérilisent"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Ankara ?",
+        "inquiry": "Quel nom donne-t-on à la région biogéographique formée par les sommets des tepuys ?",
         "options": [
-          "La Turquie",
-          "La France",
-          "Le Japon",
-          "L'Égypte"
+          "Le Pantepui",
+          "Le páramo",
+          "La puna",
+          "Le cerrado"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant l'Égypte ?",
+        "inquiry": "Comment les biologistes décrivent-ils souvent les sommets des tepuys, en tant qu'habitats isolés ?",
         "options": [
-          "Le Nil",
-          "L'Amazone",
-          "Le Murray",
-          "Le Saint-Laurent"
+          "Des îles célestes",
+          "Des bras morts",
+          "Des îles-barrières",
+          "Des lagunes côtières"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Égypte ?",
+        "inquiry": "Quelle idée suppose que les espèces des sommets des tepuys sont d'anciennes lignées isolées sur les plateaux depuis des millions d'années ?",
         "options": [
-          "Le Mont Sainte-Catherine",
-          "Le Pico da Neblina",
-          "Le Mont Kosciuszko",
-          "Le Mont Logan"
+          "L'hypothèse du monde perdu",
+          "La règle insulaire",
+          "L'hypothèse de la Reine rouge",
+          "Les refuges du Sahel"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve les Chutes Victoria ?",
+        "inquiry": "Quelle explication concurrente soutient que de nombreuses espèces des tepuys ont migré le long des pentes au gré des glaciations ?",
         "options": [
-          "Le fleuve Zambèze (Zambie/Zimbabwe)",
-          "Bassin de le Canada",
-          "Côte de l'Allemagne",
-          "Hauts plateaux de l'Inde"
+          "L'hypothèse du déplacement des habitats",
+          "La théorie de la dérive des continents",
+          "L'hypothèse Gaïa",
+          "Le modèle de sortie d'Afrique"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de l'Afrique du Sud ?",
+        "inquiry": "Quel genre de plantes carnivores à urnes est emblématique du Roraima et des autres tepuys ?",
         "options": [
-          "L'Océan Atlantique",
-          "L'Océan Indien",
-          "L'Océan Pacifique",
-          "L'Océan Austral"
+          "Heliamphora",
+          "Nepenthes",
+          "Sarracenia",
+          "Darlingtonia"
         ]
       },
       {
-        "inquiry": "Quel pays a pour capitale la ville de Madrid ?",
+        "inquiry": "Heliamphora nutans, première héliamphore décrite par la science, fut récoltée sur quelle montagne ?",
         "options": [
-          "L'Espagne",
-          "La Grèce",
-          "Le Chili",
-          "Le Kenya"
+          "Le Roraima",
+          "L'Auyán-tepui",
+          "Le Chimantá",
+          "Le cerro Autana"
         ]
       },
       {
-        "inquiry": "Quel est le plus grand fleuve traversant ou bordant la Grèce ?",
+        "inquiry": "Quelle broméliacée des tepuys est considérée comme carnivore, piégeant les insectes dans son tube cireux rempli d'eau ?",
         "options": [
-          "L'Aliakmon",
-          "Le Loa",
-          "Le Tana",
-          "L'Aar"
+          "Brocchinia reducta",
+          "Tillandsia usneoides",
+          "Ananas comosus",
+          "Puya raimondii"
         ]
       },
       {
-        "inquiry": "Quel est le plus haut sommet naturel situé en l'Islande ?",
+        "inquiry": "Quelle plante carnivore aux feuilles collantes porte le nom de la montagne ?",
         "options": [
-          "L'Hvannadalshnjúkur",
-          "Le Huascarán",
-          "Le Pic d'Orizaba",
-          "Le Fansipan"
+          "Drosera roraimae",
+          "Pinguicula moranensis",
+          "Dionaea muscipula",
+          "Byblis gigantea"
         ]
       },
       {
-        "inquiry": "Dans quelle région géographique ou étendue d'eau se trouve la Mer Morte ?",
+        "inquiry": "Quelle utriculaire est connue pour vivre dans les réservoirs d'eau des broméliacées des tepuys ?",
         "options": [
-          "La Vallée du Rift Jordanien",
-          "Bassin de la Turquie",
-          "Côte de la France",
-          "Hauts plateaux de le Japon"
+          "Utricularia humboldtii",
+          "Utricularia vulgaris",
+          "Aldrovanda vesiculosa",
+          "Genlisea aurea"
         ]
       },
       {
-        "inquiry": "Quel océan ou mer principale borde les côtes de le Viêt Nam ?",
+        "inquiry": "Pourquoi les plantes carnivores prospèrent-elles sur les sommets des tepuys ?",
         "options": [
-          "La Mer de Chine Méridionale",
-          "L'Océan Atlantique",
-          "La Mer Noire",
-          "L'Océan Austral"
+          "Les insectes compensent le manque d'azote du sol",
+          "Les insectes leur fournissent de l'eau en saison sèche",
+          "Leurs pièges les protègent du gel",
+          "Leurs proies dispersent leurs graines"
+        ]
+      },
+      {
+        "inquiry": "Quel arbuste endémique aux feuilles coriaces et aux fleurs roses, nommé d'après la montagne, pousse au sommet du Roraima ?",
+        "options": [
+          "Bonnetia roraimae",
+          "Espeletia grandiflora",
+          "Polylepis australis",
+          "Rhododendron ponticum"
+        ]
+      },
+      {
+        "inquiry": "Stegolepis, plante caractéristique des tepuys aux feuilles raides en éventail, appartient à quelle famille ?",
+        "options": [
+          "Les Rapateaceae",
+          "Les Cactaceae",
+          "Les Pinaceae",
+          "Les Nymphaeaceae"
+        ]
+      },
+      {
+        "inquiry": "Quel genre de la famille des bruyères tire son nom même des montagnes tabulaires ?",
+        "options": [
+          "Tepuia",
+          "Erica",
+          "Calluna",
+          "Vaccinium"
+        ]
+      },
+      {
+        "inquiry": "Qu'est-ce qui rend la flore sommitale des tepuys si précieuse pour les botanistes ?",
+        "options": [
+          "Une forte proportion d'espèces introuvables ailleurs",
+          "Ses arbres géants, les plus hauts d'Amérique du Sud",
+          "Ses cultures domestiquées par les Incas",
+          "L'absence de toute plante à fleurs"
+        ]
+      },
+      {
+        "inquiry": "Quel genre de minuscules crapauds noirs vit sur les sommets des tepuys, dont le Roraima ?",
+        "options": [
+          "Oreophrynella",
+          "Atelopus",
+          "Rhinella",
+          "Dendrobates"
+        ]
+      },
+      {
+        "inquiry": "Comment les crapauds-cailloux des tepuys échappent-ils à des prédateurs comme les mygales ?",
+        "options": [
+          "Ils se roulent en boule et rebondissent sur les rochers",
+          "Ils planent d'arbre en arbre",
+          "Ils projettent un liquide brûlant",
+          "Ils plongent dans des lacs souterrains et se cachent sous les pierres"
+        ]
+      },
+      {
+        "inquiry": "Quel trait inhabituel présentent les crapauds-cailloux des tepuys par rapport à la plupart des crapauds ?",
+        "options": [
+          "Ils nagent mal et sautent à peine",
+          "Ils vivent uniquement en eau salée",
+          "Ils dépassent un mètre de long",
+          "Ils hibernent sous la neige"
+        ]
+      },
+      {
+        "inquiry": "Qui réalisa la première ascension connue du mont Roraima en 1884 ?",
+        "options": [
+          "Everard im Thurn et Harry Perkins",
+          "Robert et Richard Schomburgk",
+          "Jimmie Angel et Gustavo Heny",
+          "Charles Barrington Brown et John Quelch"
+        ]
+      },
+      {
+        "inquiry": "Quelle institution Everard im Thurn dirigeait-il à Georgetown avant de gravir le Roraima ?",
+        "options": [
+          "Le musée de la Guyane britannique",
+          "Les jardins botaniques royaux",
+          "La police coloniale",
+          "La compagnie sucrière de Demerara"
+        ]
+      },
+      {
+        "inquiry": "Quelle colonie du Pacifique Everard im Thurn gouverna-t-il plus tard ?",
+        "options": [
+          "Les Fidji",
+          "Les Samoa",
+          "Les Tonga",
+          "La Nouvelle-Calédonie"
+        ]
+      },
+      {
+        "inquiry": "Quel éperon nord en surplomb du Roraima, côté guyanien, fut gravi pour la première fois par une équipe britannique en 1973 ?",
+        "options": [
+          "La Proue",
+          "La Rampa",
+          "La Piedra Maverick",
+          "La Rampe des larmes"
+        ]
+      },
+      {
+        "inquiry": "La langue des Pemón, qui vivent autour du Roraima, appartient à quelle famille ?",
+        "options": [
+          "La famille caribe",
+          "La famille arawak",
+          "La famille tupi",
+          "La famille quechua"
+        ]
+      },
+      {
+        "inquiry": "Lequel de ces groupes fait partie du peuple pemón de la Gran Sabana ?",
+        "options": [
+          "Les Taurepán",
+          "Les Wayuu",
+          "Les Warao",
+          "Les Yanomami"
+        ]
+      },
+      {
+        "inquiry": "Que signifierait le nom Roraima en langue pemón, selon l'interprétation la plus répandue ?",
+        "options": [
+          "Le grand bleu-vert",
+          "La mère des eaux",
+          "La montagne des morts",
+          "La maison du jaguar"
+        ]
+      },
+      {
+        "inquiry": "Quel héros farceur des légendes pemón est associé aux origines du Roraima ?",
+        "options": [
+          "Makunaima",
+          "Viracocha",
+          "Kukulkan",
+          "Bochica"
+        ]
+      },
+      {
+        "inquiry": "Selon la légende pemón, qu'est-ce que le mont Roraima ?",
+        "options": [
+          "La souche d'un arbre géant qui portait tous les fruits",
+          "Le corps pétrifié d'un géant endormi",
+          "Une pirogue de pierre restée échouée là après le grand déluge",
+          "Le trône du dieu soleil"
+        ]
+      },
+      {
+        "inquiry": "Quel auteur brésilien a tiré le héros éponyme de son roman de 1928 du personnage pemón du Roraima ?",
+        "options": [
+          "Mário de Andrade",
+          "Jorge Amado",
+          "Machado de Assis",
+          "Clarice Lispector"
+        ]
+      },
+      {
+        "inquiry": "Dans le roman d'Arthur Conan Doyle qu'aurait inspiré le Roraima, quel professeur mène l'expédition ?",
+        "options": [
+          "Le professeur Challenger",
+          "Le professeur Moriarty",
+          "Le professeur Lidenbrock",
+          "Le professeur Aronnax"
+        ]
+      },
+      {
+        "inquiry": "Quel nom le roman de Conan Doyle de 1912 donne-t-il à son plateau peuplé de dinosaures ?",
+        "options": [
+          "La terre de Maple White",
+          "L'île du Crâne",
+          "Pellucidar",
+          "Caprona"
+        ]
+      },
+      {
+        "inquiry": "Qui est le narrateur du Monde perdu de Conan Doyle ?",
+        "options": [
+          "Le journaliste Edward Malone",
+          "Le chasseur lord John Roxton",
+          "Le professeur Summerlee",
+          "Le docteur Watson"
+        ]
+      },
+      {
+        "inquiry": "Dans le film Là-haut de Pixar, quelle chute fictive au sommet d'un tepuy fut inspirée par la région ?",
+        "options": [
+          "Les chutes du Paradis",
+          "Les chutes de la Terre des Lions",
+          "Les chutes de Tiana",
+          "Les chutes Mystiques"
         ]
       }
     ]
