@@ -159,6 +159,6 @@ When generating comprehensive, authoritative, non-synthetic quizzes across scien
 ### 4. Authoring Script Pattern (current practice)
 - `assemble-quiz.js` does not exist; each authentic quiz is a self-contained script in `functions/scripts/authoring/<topic>.js` (reference: `authoring/lesser-sunda-islands.js`).
 - Each script holds `Q = [[enInquiry, enOptions, frInquiry, frOptions], ...]`, enforces the invariants (100 entries, capitalized options, no prefixes, « » only in French, straight quotes only in English), calls `validateQuiz`, writes `seeds/<category>/<slug>.json`, and sets the slug in `seeds/.authentic-manifest.json`.
-- **Answer-length bias**: the correct option must be strictly the longest in at most ~30% of questions; scripts print the ratio and fail above 35%.
+- **Answer-length bias**: the correct option must be strictly the longest in roughly 15–30% of questions (near 0% is the reverse giveaway); scripts print the ratio and fail above 35%.
 - **Overlapping catalog topics**: cap shared sub-topics (e.g. Tsingy in Madagascar, Milford Sound in Southern Alps) so the dedicated quiz keeps its scope, and skim related authentic seeds to avoid repeated inquiries.
 - **Parallel agents**: give each agent its own scratch subfolder; re-run a script if a concurrent manifest write dropped its slug.
