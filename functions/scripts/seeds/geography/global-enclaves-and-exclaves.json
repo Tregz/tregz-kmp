@@ -1,375 +1,645 @@
 {
   "name": "Global Enclaves & Exclaves",
+  "nameFr": "Enclaves et exclaves du monde",
   "slug": "global-enclaves-and-exclaves",
   "category": "geography",
+  "tags": [
+    "enclaves",
+    "exclaves",
+    "borders"
+  ],
   "popular": true,
   "created_at": "2026-10-27T07:45:56.291Z",
   "questions": [
     {
-      "inquiry": "Which Spanish town is entirely surrounded by French territory, specifically within the Pyrénées-Orientales department?",
+      "inquiry": "What term describes a part of a state that is cut off from its main territory by foreign land?",
       "options": [
-        "Llívia",
-        "Ceuta",
-        "Melilla",
-        "Gibraltar"
+        "An exclave",
+        "A protectorate",
+        "A condominium",
+        "A buffer zone"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "The Italian municipality of Campione d'Italia is geographically an exclave entirely surrounded by which country?",
+      "inquiry": "The word enclave ultimately derives from a Latin word meaning what?",
+      "options": [
+        "Key",
+        "Wall",
+        "Island",
+        "Field"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What do geographers call a territory reachable by land only through another state even though it is not fully surrounded by it?",
+      "options": [
+        "A pene-exclave",
+        "A counter-enclave",
+        "A microstate",
+        "A free port"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What term describes a territory over which two or more states share sovereignty?",
+      "options": [
+        "A condominium",
+        "A mandate",
+        "A dominion",
+        "A trust territory"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which river island is a condominium whose administration alternates between France and Spain every six months?",
+      "options": [
+        "Pheasant Island",
+        "Reichenau Island",
+        "Mainau Island",
+        "Lindau Island"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which 1659 peace treaty between France and Spain was signed on Pheasant Island?",
+      "options": [
+        "The Treaty of the Pyrenees",
+        "The Treaty of Utrecht",
+        "The Peace of Westphalia",
+        "The Treaty of Nijmegen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which river does the condominium of Pheasant Island lie?",
+      "options": [
+        "The Bidasoa",
+        "The Adour",
+        "The Charente",
+        "The Nivelle"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What do geographers call the Dutch pockets of land lying inside the Belgian enclaves of Baarle-Hertog?",
+      "options": [
+        "Counter-enclaves",
+        "Pene-enclaves",
+        "Salients",
+        "Corridors"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why is Russia's Kaliningrad Oblast an exclave but not an enclave?",
+      "options": [
+        "It borders two countries and the sea",
+        "It is administered jointly with the EU",
+        "It has no permanent population",
+        "It is leased rather than owned"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country is completely surrounded by South Africa?",
+      "options": [
+        "Lesotho",
+        "Eswatini",
+        "Botswana",
+        "Namibia"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of Lesotho, the largest of the world's fully enclaved countries?",
+      "options": [
+        "Maseru",
+        "Mbabane",
+        "Gaborone",
+        "Windhoek"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Under which name was Lesotho known as a British protectorate before 1966?",
+      "options": [
+        "Basutoland",
+        "Bechuanaland",
+        "Nyasaland",
+        "Swaziland"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Vatican City and San Marino are both entirely surrounded by which country?",
+      "options": [
+        "Italy",
+        "Switzerland",
+        "Austria",
+        "France"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which 1929 agreement created Vatican City as an independent state within Rome?",
+      "options": [
+        "The Lateran Treaty",
+        "The Treaty of Rome",
+        "The Concordat of Worms",
+        "The Treaty of Rapallo"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which two Italian regions border San Marino?",
+      "options": [
+        "Emilia-Romagna and Marche",
+        "Tuscany and Umbria",
+        "Lazio and Abruzzo",
+        "Friuli-Venezia Giulia and Veneto"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which African country is surrounded by Senegal except for its short Atlantic coastline?",
+      "options": [
+        "The Gambia",
+        "Guinea-Bissau",
+        "Sierra Leone",
+        "Liberia"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Dutch municipality surrounds most of the Belgian enclaves of Baarle-Hertog?",
+      "options": [
+        "Baarle-Nassau",
+        "Tilburg",
+        "Breda",
+        "Eindhoven"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In Baarle, which feature traditionally decides whether a house is Belgian or Dutch?",
+      "options": [
+        "The location of its front door",
+        "The citizenship of its owner",
+        "The position of its chimney",
+        "The side of its garden"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Baarle's patchwork border goes back to medieval land deals between the Lords of Breda and the dukes of which territory?",
+      "options": [
+        "Brabant",
+        "Burgundy",
+        "Lorraine",
+        "Guelders"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In 1918, residents of the German exclave of Büsingen voted overwhelmingly, but in vain, to join which country?",
       "options": [
         "Switzerland",
         "Austria",
         "France",
-        "Slovenia"
+        "Liechtenstein"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Büsingen am Hochrhein is a German exclave that is completely surrounded by which canton of Switzerland?",
+      "inquiry": "Which three Swiss cantons border the German exclave of Büsingen am Hochrhein?",
       "options": [
-        "Schaffhausen",
-        "Zurich",
-        "Thurgau",
-        "Basel-Landschaft"
+        "Schaffhausen, Zürich and Thurgau",
+        "Basel-Stadt, Aargau and Solothurn",
+        "Geneva, Vaud and Valais",
+        "Ticino, Graubünden and Uri"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the name of the Azerbaijani exclave situated between Armenia, Iran, and Turkey?",
+      "inquiry": "Which currency dominates everyday transactions in Büsingen, even though the euro is official there?",
       "options": [
-        "Nakhchivan",
-        "Nagorno-Karabakh",
-        "Ganja",
-        "Shirvan"
+        "The Swiss franc",
+        "The pound sterling",
+        "The Danish krone",
+        "The Czech koruna"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Point Roberts, Washington is a US exclave that can only be reached by land by driving through which Canadian province?",
+      "inquiry": "Although it is German territory, Büsingen lies outside the customs territory of which bloc?",
       "options": [
-        "British Columbia",
-        "Alberta",
-        "Saskatchewan",
-        "Newfoundland and Labrador"
+        "The European Union",
+        "The Eurasian Economic Union",
+        "The Mercosur bloc",
+        "The African Union"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which Russian exclave on the Baltic Sea is sandwiched between Poland and Lithuania?",
+      "inquiry": "On the shore of which lake does the Italian exclave of Campione d'Italia lie?",
       "options": [
-        "Kaliningrad",
-        "Murmansk",
-        "St. Petersburg",
-        "Vladivostok"
+        "Lake Lugano",
+        "Lake Como",
+        "Lake Maggiore",
+        "Lake Garda"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Baarle-Hertog is a Belgian municipality known for its complex system of exclaves within which country?",
+      "inquiry": "Which Swiss canton surrounds the Italian exclave of Campione d'Italia?",
       "options": [
-        "Netherlands",
-        "Germany",
-        "France",
-        "Luxembourg"
+        "Ticino",
+        "Graubünden",
+        "Valais",
+        "Uri"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Oecusse is an exclave of which Southeast Asian nation, located within the western part of the island of Timor?",
+      "inquiry": "Campione d'Italia stayed Italian largely because, from the eighth century, it belonged to a monastery of which city?",
       "options": [
-        "East Timor",
-        "Indonesia",
-        "The Philippines",
-        "Malaysia"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "The Northwest Angle is an exclave of which US state, separated from the rest of the state by Lake of the Woods?",
-      "options": [
-        "Minnesota",
-        "Maine",
-        "Michigan",
-        "Washington"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which small nation completely surrounds the independent city-state of the Vatican City?",
-      "options": [
-        "Italy",
-        "San Marino",
-        "Malta",
-        "Monaco"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Madinah and Makkah are provinces of Saudi Arabia, but what term describes a sovereign state completely surrounded by another, such as Lesotho?",
-      "options": [
-        "Enclave",
-        "Peneplaine",
-        "Archipelago",
-        "Isthmus"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country completely surrounds the Republic of San Marino?",
-      "options": [
-        "Italy",
-        "France",
-        "Switzerland",
-        "Spain"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "The district of Temburong is a physical exclave separated from the rest of which country by a bay and Malaysian territory?",
-      "options": [
-        "Brunei",
-        "Singapore",
-        "Timor-Leste",
-        "Oman"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Madang is a province in Papua New Guinea, but Musandam is a dramatic exclave of which country, separated by the United Arab Emirates?",
-      "options": [
-        "Oman",
-        "Yemen",
-        "Saudi Arabia",
-        "Qatar"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which African nation completely surrounds the sovereign enclave of Lesotho?",
-      "options": [
-        "South Africa",
-        "Botswana",
-        "Namibia",
-        "Mozambique"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the name of the Spanish autonomous city located on the northern coast of Africa, bordering Morocco?",
-      "options": [
-        "Ceuta",
-        "Cartagena",
-        "Valencia",
-        "Algeciras"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Melilla is another Spanish enclave on the Mediterranean coast of North Africa, bordered on the landward side by which country?",
-      "options": [
-        "Morocco",
-        "Algeria",
-        "Tunisia",
-        "Libya"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which US state features the elaborate exclave known as the 'Kentucky Bend' or New Madrid Bend?",
-      "options": [
-        "Kentucky",
-        "Tennessee",
-        "Missouri",
-        "Arkansas"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "The town of Saseno was historically tied to Italy, but which Italian village is a tiny exclave on Lake Lugano surrounded by Switzerland?",
-      "options": [
-        "Campione d'Italia",
-        "Livigno",
-        "San Leo",
-        "Predappio"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country possesses the exclave of Cabinda, separated from the rest of the country by the Democratic Republic of the Congo?",
-      "options": [
-        "Angola",
-        "Namibia",
-        "Gabon",
-        "Cameroon"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "The village of Vennbahn railway track was once a German exclave within Belgium, created due to the routing of which type of infrastructure?",
-      "options": [
-        "A railway",
-        "A canal",
-        "An oil pipeline",
-        "A highway"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What term is used when an exclave is completely surrounded by a single foreign country, such as Büsingen am Hochrhein?",
-      "options": [
-        "Pene-enclave",
-        "True enclave",
-        "Practical enclave",
-        "Maritime enclave"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What term describes a territory that is separated from the main body of a country by land or water, but can still be reached via territorial waters without entering another country?",
-      "options": [
-        "Pene-enclave",
-        "True enclave",
-        "Exclave",
-        "Condominium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Point Roberts is considered a pene-enclave because it can be accessed by sea from the rest of which country?",
-      "options": [
-        "United States",
-        "Canada",
-        "Mexico",
-        "Russia"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which European microstate completely surrounds the Italian enclave of San Leo? (Hint: San Leo is near, but San Marino surrounds a different area. Wait, San Marino is surrounded by Italy. Which country completely surrounds San Marino?)",
-      "options": [
-        "Italy",
-        "Vatican City",
-        "France",
-        "Switzerland"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which of the following is a famous US city that acts as an administrative exclave because it is completely surrounded by water and another county, or rather, which US county has a famous exclave?",
-      "options": [
-        "West Point, Kentucky",
-        "Marble Hill, Manhattan",
-        "El Paso, Texas",
-        "Anchorage, Alaska"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Marble Hill was originally part of Manhattan Island until the construction of which canal severed it in 1895?",
-      "options": [
-        "Harlem River Ship Canal",
-        "Erie Canal",
-        "Gowanus Canal",
-        "Chesapeake and Delaware Canal"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which Italian town, known for duty-free shopping, is an exclave completely surrounded by Swiss territory and towering Alps?",
-      "options": [
-        "Livigno",
-        "Domodossola",
+        "Milan",
         "Como",
-        "Aosta"
+        "Venice",
+        "Turin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "The Baarle governance anomaly involves dozens of tiny exclaves and counter-enclaves between Belgium and which other nation?",
+      "inquiry": "Since January 2020, Campione d'Italia has been part of which customs territory?",
       "options": [
-        "Netherlands",
-        "Germany",
+        "That of the European Union",
+        "That of Switzerland",
+        "That of Liechtenstein",
+        "That of Monaco"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The Spanish exclave of Llívia is entirely surrounded by which country?",
+      "options": [
         "France",
-        "Luxembourg"
+        "Andorra",
+        "Portugal",
+        "Italy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "How many exclaves of Baarle-Hertog (Belgium) exist within Dutch territory (Baarle-Nassau)?",
+      "inquiry": "Llívia escaped transfer to France under the Treaty of the Pyrenees because it was classed as what rather than a village?",
       "options": [
-        "22",
-        "12",
-        "5",
-        "34"
+        "A town",
+        "A fortress",
+        "A monastery",
+        "A harbour"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the term for an enclave that is located *within* another enclave? (e.g., a Belgian exclave inside a Dutch exclave which is inside Belgium)",
+      "inquiry": "Which Spanish border town is linked to Llívia by a road crossing a short stretch of French territory?",
       "options": [
-        "Counter-enclave",
-        "Super-enclave",
-        "Mega-exclave",
-        "Sub-enclave"
+        "Puigcerdà",
+        "Figueres",
+        "La Seu d'Urgell",
+        "Ripoll"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which former Russian imperial territory became an exclave of the Soviet Union and later independent post-WWII before being split?",
+      "inquiry": "How is the Tyrolean village of Jungholz physically connected to the rest of Austria?",
       "options": [
-        "East Prussia",
-        "Bessarabia",
-        "Transnistria",
-        "Crimea"
+        "By a single point on a mountain summit",
+        "By a narrow tunnel under the Alps",
+        "By a cable car over a valley",
+        "By a strip of land along a river"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which Central Asian country contains the complex system of Fergana Valley exclaves such as Sokh and Shahimardan?",
+      "inquiry": "The Austrian valley of Kleinwalsertal can be reached by road only from which country?",
       "options": [
-        "Uzbekistan",
-        "Tajikistan",
-        "Kyrgyzstan",
-        "Turkmenistan"
+        "Germany",
+        "Switzerland",
+        "Italy",
+        "Liechtenstein"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Sokh is an exclave belonging to Uzbekistan, but it is completely surrounded by which country?",
+      "inquiry": "The road-isolated Kleinwalsertal belongs to which Austrian state?",
+      "options": [
+        "Vorarlberg",
+        "Tyrol",
+        "Salzburg",
+        "Carinthia"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Before 1946, Russia's Kaliningrad was known by which German name?",
+      "options": [
+        "Königsberg",
+        "Danzig",
+        "Memel",
+        "Marienburg"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Besides Lithuania, which country shares a land border with Russia's Kaliningrad exclave?",
+      "options": [
+        "Poland",
+        "Belarus",
+        "Latvia",
+        "Ukraine"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What name is given to the short Polish–Lithuanian border strip separating Kaliningrad from Belarus?",
+      "options": [
+        "The Suwałki Gap",
+        "The Fulda Gap",
+        "The Wakhan Corridor",
+        "The Siliguri Corridor"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The Kaliningrad exclave holds most of the world's known reserves of which material?",
+      "options": [
+        "Amber",
+        "Jade",
+        "Opal",
+        "Lapis lazuli"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Russian naval fleet has its headquarters in the Kaliningrad exclave?",
+      "options": [
+        "The Baltic Fleet",
+        "The Northern Fleet",
+        "The Pacific Fleet",
+        "The Black Sea Fleet"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The Vennbahn rail trail, whose strip of land belongs to one country, cuts off several small exclaves of which other country?",
+      "options": [
+        "Germany",
+        "The Netherlands",
+        "Luxembourg",
+        "France"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The Vennbahn railway takes its name from which upland moor region?",
+      "options": [
+        "The High Fens",
+        "The Ardennes",
+        "The Black Forest",
+        "The Hunsrück"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The tiny Bosnian village of Sastavci forms an exclave surrounded by which country?",
+      "options": [
+        "Serbia",
+        "Montenegro",
+        "Croatia",
+        "Albania"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Russian exclave of Bryansk Oblast is entirely surrounded by Belarus?",
+      "options": [
+        "Sankovo-Medvezhye",
+        "Ivangorod",
+        "Pechory",
+        "Kingisepp"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Drivers crossing the Saatse Boot, a strip of Russian territory on an Estonian road, have long been forbidden to do what?",
+      "options": [
+        "Stop or leave their vehicle",
+        "Drive with their headlights off",
+        "Carry more than two passengers",
+        "Use the road after nightfall"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which British Sovereign Base Area on Cyprus surrounds Cypriot enclaves such as Ormideia and Xylotymbou?",
+      "options": [
+        "Dhekelia",
+        "Akrotiri",
+        "Episkopi",
+        "Limassol"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The coastal village of Kokkina in north-western Cyprus is an exclave of which entity?",
+      "options": [
+        "The Turkish Republic of Northern Cyprus",
+        "The Republic of Cyprus",
+        "The British Sovereign Base Areas",
+        "The Hellenic Republic"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Bosnia and Herzegovina's short Adriatic coastline is centred on which town?",
+      "options": [
+        "Neum",
+        "Ploče",
+        "Makarska",
+        "Kotor"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which city-state ceded the Neum strip to the Ottomans in 1699 as a buffer against Venice?",
+      "options": [
+        "The Republic of Ragusa",
+        "The Republic of Genoa",
+        "The Republic of Pisa",
+        "The Republic of Florence"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Since the Pelješac Bridge opened, road traffic to which Croatian city no longer has to cross Bosnian territory?",
+      "options": [
+        "Dubrovnik",
+        "Split",
+        "Slavonski Brod",
+        "Šibenik"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which tiny Spanish islet off Morocco was the scene of a military standoff between the two countries in 2002?",
+      "options": [
+        "Perejil Island",
+        "Alboran Island",
+        "Tabarca Island",
+        "Columbretes Islands"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Spanish rock off Morocco has been joined to the African mainland by a sandy isthmus since a storm in 1934?",
+      "options": [
+        "Peñón de Vélez de la Gomera",
+        "Peñón de Alhucemas",
+        "The Chafarinas Islands",
+        "Perejil Island"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Moroccan city lies just south of the Spanish city of Melilla?",
+      "options": [
+        "Nador",
+        "Tangier",
+        "Tétouan",
+        "Oujda"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Ceuta's Monte Hacho is one candidate for the southern half of which mythical pair?",
+      "options": [
+        "The Pillars of Hercules",
+        "The Gates of Hades",
+        "The Horns of Poseidon",
+        "The Twin Towers of Atlas"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What constitutional status have Ceuta and Melilla held within Spain since 1995?",
+      "options": [
+        "Autonomous cities",
+        "Overseas territories",
+        "Crown dependencies",
+        "Military districts"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country shares only a very short border, little more than ten kilometres, with Azerbaijan's Nakhchivan exclave?",
+      "options": [
+        "Turkey",
+        "Iran",
+        "Armenia",
+        "Georgia"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which southern Armenian province separates Nakhchivan from mainland Azerbaijan?",
+      "options": [
+        "Syunik",
+        "Lori",
+        "Shirak",
+        "Tavush"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which future president of Azerbaijan led Nakhchivan's parliament in the early 1990s?",
+      "options": [
+        "Heydar Aliyev",
+        "Ilham Aliyev",
+        "Abulfaz Elchibey",
+        "Ayaz Mutallibov"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What name is given to the proposed transport route across southern Armenia linking mainland Azerbaijan with Nakhchivan?",
+      "options": [
+        "The Zangezur corridor",
+        "The Lachin corridor",
+        "The Wakhan corridor",
+        "The Danzig corridor"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Sokh, the largest exclave of Uzbekistan, is surrounded by which country?",
       "options": [
         "Kyrgyzstan",
         "Tajikistan",
@@ -380,18 +650,29 @@
       "total": 0
     },
     {
-      "inquiry": "Which country surrounds the Tajik exclave of Vorukh?",
+      "inquiry": "Most inhabitants of the Uzbek exclave of Sokh belong to which ethnic group?",
       "options": [
-        "Kyrgyzstan",
+        "Tajiks",
+        "Uzbeks",
+        "Kyrgyz",
+        "Kazakhs"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Vorukh, a populous exclave inside Kyrgyzstan's Batken Region, belongs to which country?",
+      "options": [
+        "Tajikistan",
         "Uzbekistan",
-        "China",
+        "Kazakhstan",
         "Afghanistan"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Barak is a tiny Kyrgyz village that forms an exclave entirely surrounded by which nation?",
+      "inquiry": "The tiny village of Barak was long a Kyrgyz exclave surrounded by which country?",
       "options": [
         "Uzbekistan",
         "Tajikistan",
@@ -402,131 +683,76 @@
       "total": 0
     },
     {
-      "inquiry": "What is the primary geographical feature defining the Fergana Valley border anomalies among Uzbekistan, Kyrgyzstan, and Tajikistan?",
+      "inquiry": "In 2025, Kyrgyzstan signed a border treaty ending years of deadly clashes with which neighbour?",
       "options": [
-        "Mountain ridges and Soviet-era mapping",
-        "Major river shifts",
-        "Colonial railway lines",
-        "Ancient Silk Road caravan trade routes"
+        "Tajikistan",
+        "Uzbekistan",
+        "Kazakhstan",
+        "China"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Alaska is the largest exclave of the United States. Which country separates it from the contiguous United States?",
+      "inquiry": "The Armenian exclave of Artsvashen is surrounded by the territory of which country?",
       "options": [
-        "Canada",
-        "Mexico",
-        "Russia",
-        "Cuba"
+        "Azerbaijan",
+        "Georgia",
+        "Turkey",
+        "Iran"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "The district of Tansen is in Nepal, but what is the name of the tiny peninsula-like exclave of Croatia separated from the rest of the country by a sliver of Bosnia and Herzegovina?",
+      "inquiry": "The Azerbaijani exclave of Karki lies inside which country, near its main southern highway?",
       "options": [
-        "Dubrovnik region (specifically Neum corridor split)",
-        "Istria peninsula",
-        "Krk island",
-        "Zadar archipelago"
+        "Armenia",
+        "Georgia",
+        "Iran",
+        "Turkey"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Neum is a coastal town in Bosnia and Herzegovina that creates a maritime corridor, effectively turning southern Croatia into what geographical status?",
+      "inquiry": "The Musandam Peninsula is an exclave of which country?",
       "options": [
-        "A practical exclave",
-        "An island nation",
-        "A landlocked territory",
-        "A demilitarized zone"
+        "Oman",
+        "The United Arab Emirates",
+        "Yemen",
+        "Qatar"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which bridge was opened in 2022 to connect mainland Croatia to the Dubrovnik exclave without passing through Bosnia and Herzegovina's Neum corridor?",
+      "inquiry": "The Musandam Peninsula juts into which strategic waterway?",
       "options": [
-        "Pelješac Bridge",
-        "Krk Bridge",
-        "Mostar Bridge",
-        "Pag Bridge"
+        "The Strait of Hormuz",
+        "The Bab-el-Mandeb",
+        "The Gulf of Aden",
+        "The Strait of Tiran"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which African nation completely surrounds the independent kingdom of Eswatini?",
+      "inquiry": "Which town is the administrative capital of Oman's Musandam exclave?",
       "options": [
-        "South Africa and Mozambique",
-        "South Africa only",
-        "Mozambique only",
-        "Botswana, Zimbabwe and Mozambique"
+        "Khasab",
+        "Sohar",
+        "Nizwa",
+        "Salalah"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Wait, Eswatini is bordered by both South Africa and Mozambique. Which sovereign nation is completely and solely surrounded by South Africa?",
+      "inquiry": "Madha, a small exclave of Oman, is entirely surrounded by which country?",
       "options": [
-        "Lesotho",
-        "Eswatini",
-        "Botswana",
-        "Zimbabwe"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the term for a country that is completely enclosed within another country, making it both an enclave and a sovereign state?",
-      "options": [
-        "Enclaved sovereign state",
-        "Micro-republic",
-        "Dependent overseas territory",
-        "Buffer state"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "How many entirely land-locked sovereign enclave nations exist in the world today?",
-      "options": [
-        "3 (Vatican City, San Marino, Lesotho)",
-        "5 (Including Andorra, Liechtenstein)",
-        "2 (Vatican City, San Marino)",
-        "7 (Including Monaco, Singapore)"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which famous French enclave/exclave town is completely surrounded by Switzerland, known for its unique postal agreements?",
-      "options": [
-        "Ferney-Voltaire",
-        "Geneva (not French)",
-        "There is no French town entirely surrounded by Switzerland (though surrounding areas exist, Büsingen is German, Campione is Italian)",
-        "Chamonix"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the name of the exclave of the United Arab Emirates located entirely within the Hajar Mountains, separate from the main federation?",
-      "options": [
-        "Madha",
-        "Buraimi",
-        "Musandam",
-        "Liwa"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "The Omani exclave of Madha contains within it a counter-enclave belonging to which country?",
-      "options": [
-        "United Arab Emirates",
-        "Kingdom of Saudi Arabia",
+        "The United Arab Emirates",
+        "Saudi Arabia",
         "Qatar",
         "Yemen"
       ],
@@ -534,573 +760,353 @@
       "total": 0
     },
     {
-      "inquiry": "What is the name of the tiny counter-enclave belonging to the UAE located inside the Omani exclave of Madha?",
+      "inquiry": "The village of Nahwa, a counter-enclave lying inside Oman's Madha, belongs to which emirate?",
       "options": [
-        "Nahwa",
-        "Hatta",
-        "Khor Fakkan",
-        "Kalba"
+        "Sharjah",
+        "Dubai",
+        "Abu Dhabi",
+        "Ajman"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which historical region of India was famous for a bewildering array of over 100 Indian and Bangladeshi exclaves and counter-enclaves until a major land swap in 2015?",
+      "inquiry": "Which tomb inside Syria was long treated as Turkish territory, guarded by Turkish soldiers?",
       "options": [
-        "Cooch Behar",
-        "Kashmir",
-        "Goa",
-        "Pondicherry"
+        "The Tomb of Suleyman Shah",
+        "The Mausoleum of Saladin",
+        "The Tomb of Cyrus",
+        "The Mausoleum of Rumi"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In what year did India and Bangladesh officially resolve their decades-old enclave puzzle by exchanging 162 enclaves?",
+      "inquiry": "Cabinda is an oil-rich exclave of which country?",
       "options": [
-        "2015",
-        "1991",
-        "2001",
-        "2008"
+        "Angola",
+        "Gabon",
+        "Cameroon",
+        "Namibia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which Uzbekistani exclave is completely surrounded by Kyrgyz territory in the Fergana Valley?",
+      "inquiry": "Which country's narrow strip of land along the Congo River separates Cabinda from the rest of Angola?",
       "options": [
-        "Sokh",
-        "Shahimardan",
-        "Qal'a",
-        "Vorukh"
+        "The Democratic Republic of the Congo",
+        "The Republic of the Congo",
+        "Gabon",
+        "Zambia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "The Armenian village of Artsvashen is currently controlled by which country, operating as a de facto exclave/enclave?",
+      "inquiry": "Which 1885 treaty placed Cabinda under Portuguese protection?",
       "options": [
-        "Azerbaijan",
-        "Georgia",
-        "Iran",
-        "Russia"
+        "The Treaty of Simulambuco",
+        "The Treaty of Tordesillas",
+        "The Treaty of Zaragoza",
+        "The Treaty of Lisbon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the name of the tiny Croatian exclave separated from the rest of the country by a small strip of Bosnia and Herzegovina near Neum?",
+      "inquiry": "Which separatist movement has long campaigned for Cabinda's independence from Angola?",
       "options": [
-        "Dubrovnik exclave",
-        "Pelješac peninsula",
-        "Konavle",
-        "Mljet"
+        "FLEC",
+        "UNITA",
+        "RENAMO",
+        "SWAPO"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country completely surrounds the Italian municipality of San Marino?",
+      "inquiry": "Which Namibian port remained a South African exclave after Namibia's independence?",
       "options": [
-        "Italy",
-        "Vatican City",
-        "Switzerland",
-        "France"
+        "Walvis Bay",
+        "Lüderitz",
+        "Swakopmund",
+        "Oranjemund"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the term for a piece of territory that is completely surrounded by the territory of one other state?",
+      "inquiry": "On land, the East Timorese exclave of Oecusse is surrounded by the territory of which country?",
       "options": [
-        "Enclave",
-        "Exclave",
-        "Pene-enclave",
-        "Corridor"
+        "Indonesia",
+        "Australia",
+        "Papua New Guinea",
+        "Malaysia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Point Roberts, Washington is a US exclave accessible by land only by traveling through which Canadian province?",
+      "inquiry": "Lifau, in Oecusse, is remembered as the first settlement on Timor of which colonial power?",
       "options": [
-        "British Columbia",
-        "Alberta",
-        "Saskatchewan",
-        "Newfoundland and Labrador"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which African nation completely surrounds the independent kingdom of Lesotho?",
-      "options": [
-        "South Africa",
-        "Botswana",
-        "Namibia",
-        "Eswatini"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country surrounds the tiny sovereign city-state of Vatican City?",
-      "options": [
-        "Italy",
-        "San Marino",
-        "France",
-        "Spain"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which Spanish enclave on the northern coast of Africa shares a border with Morocco?",
-      "options": [
-        "Ceuta",
-        "Canary Islands",
-        "Balearic Islands",
-        "Gibraltar"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Baarle-Hertog consists of 22 distinct Belgian exclaves located within which country?",
-      "options": [
-        "Netherlands",
-        "Germany",
-        "United Kingdom",
-        "Luxembourg"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which Russian oblast is a prominent exclave sandwiched between Poland and Lithuania on the Baltic Sea?",
-      "options": [
-        "Kaliningrad",
-        "Leningrad",
-        "Murmansk",
-        "Arkhangelsk"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "The exclave of Musandam belongs to which Middle Eastern country and overlooks the Strait of Hormuz?",
-      "options": [
-        "Oman",
-        "United Arab Emirates",
-        "Saudi Arabia",
-        "Yemen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country completely surrounds the Kingdom of Eswatini on all sides except its eastern border with Mozambique?",
-      "options": [
-        "South Africa",
-        "Zimbabwe",
-        "Zambia",
-        "Botswana"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the term for a territory that is not an exclave by definition because it has a coastline, but is still separated from the mainland by land of other states?",
-      "options": [
-        "Pene-enclave",
-        "Semi-exclave",
-        "Enclaved enclave",
-        "Pseudo-exclave"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which Spanish exclave on the Mediterranean coast of North Africa is smaller than Ceuta?",
-      "options": [
-        "Melilla",
-        "Alhucemas",
-        "Chafarinas",
-        "Perejil"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "The district of Oecusse is an exclave of which Southeast Asian country located inside Indonesian West Timor?",
-      "options": [
-        "East Timor",
-        "Brunei",
-        "Malaysia",
-        "Philippines"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which U.S. state is technically a semi-exclave because it shares no land borders with the rest of the country?",
-      "options": [
-        "Alaska",
-        "Hawaii",
-        "Florida",
-        "Washington"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which small nation is entirely enveloped by the country of Senegal?",
-      "options": [
-        "The Gambia",
-        "Guinea-Bissau",
-        "Mali",
-        "Mauritania"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What name is given to the small territory of Temburong, which is physically separated from the rest of Brunei by Malaysia?",
-      "options": [
-        "Brunei exclave",
-        "Muara enclave",
-        "Tutong corridor",
-        "Belait strip"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which European microstate is completely landlocked and surrounded entirely by France?",
-      "options": [
-        "None (There is no such microstate)",
-        "Andorra",
-        "Monaco",
-        "Liechtenstein"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "The town of Jungholz is an Austrian exclave that can only be reached by land from which country?",
-      "options": [
-        "Germany",
-        "Switzerland",
-        "Italy",
-        "Liechtenstein"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which Italian town is an enclave entirely situated within Swiss territory in the canton of Ticino?",
-      "options": [
-        "Campione d'Italia",
-        "Santa Maria Maggiore",
-        "Livigno",
-        "Domodossola"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Point Roberts belongs to which U.S. county, despite being physically detached from it by water and Canadian land?",
-      "options": [
-        "Whatcom County",
-        "King County",
-        "Snohomish County",
-        "Skagit County"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which disputed region between India and Pakistan functions as a heavily militarized territorial dispute involving multiple enclaved areas historically?",
-      "options": [
-        "Kashmir",
-        "Punjab",
-        "Sindh",
-        "Balochistan"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the unique geographical status of Baarle-Nassau and Baarle-Hertog?",
-      "options": [
-        "A complex web of intersecting Belgian and Dutch enclaves and exclaves",
-        "A demilitarized zone between France and Germany",
-        "A condominium jointly ruled by Spain and Portugal since the Middle Ages",
-        "An unrecognised breakaway republic in Eastern Europe"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which French commune is a famous exclave completely surrounded by Spain in the Pyrenees?",
-      "options": [
-        "Llivia",
-        "Perpignan",
-        "Andorra la Vella",
-        "Hendaye"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the classification of an exclave that is separated from the mainland only by territorial waters?",
-      "options": [
-        "Semi-exclave",
-        "Pene-exclave",
-        "Micro-exclave",
-        "Virtual enclave"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country completely surrounds the independent city-state of Monaco on its land borders?",
-      "options": [
-        "France",
-        "Italy",
+        "Portugal",
+        "The Netherlands",
         "Spain",
-        "Switzerland"
+        "Britain"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the name of the Russian exclave island/peninsula area connected to Lake Ladoga contextually, though Kaliningrad is the main one?",
+      "inquiry": "Brunei's Temburong district is separated from the rest of the sultanate by the territory of which country?",
       "options": [
-        "Dubki (near Estonia)",
-        "Sankt Peterburg",
-        "Novaya Zemlya",
-        "Franz Josef Land"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which German exclave is entirely surrounded by Switzerland and the Rhine River?",
-      "options": [
-        "Büsingen am Hochrhein",
-        "Constance",
-        "Kehl",
-        "Lörrach"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country contains the exclave of Kuchi, surrounded by Armenia?",
-      "options": [
-        "Azerbaijan",
-        "Georgia",
-        "Iran",
-        "Turkmenistan"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the term for a part of a country's territory that is geographically separated from the main part by foreign territory?",
-      "options": [
-        "Exclave",
-        "Enclave",
-        "Districts",
-        "Outlier"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "The enclave of Madang is associated with which complex historical border region between India and Bangladesh before the 2015 border agreement?",
-      "options": [
-        "Cooch Behar",
-        "Assam",
-        "Tripura",
-        "West Bengal mainland"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What was unique about the India-Bangladesh border before the 2015 land boundary agreement regarding enclaves?",
-      "options": [
-        "It included counter-enclaves (enclaves within enclaves, and even a third-order enclave)",
-        "It was completely unmarked by any rivers or pillars",
-        "It was the only border in the world patrolled by the United Nations",
-        "It prohibited all citizens from crossing even with passports"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country is home to the exclave of Barak, which was entirely surrounded by Kyrgyzstan?",
-      "options": [
-        "Uzbekistan",
-        "Tajikistan",
-        "Turkmenistan",
-        "Kazakhstan"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the primary reason why an exclave like Ceuta exists on the Mediterranean coast of Africa?",
-      "options": [
-        "Historical conquest and retention by the Spanish crown dating back to the Portuguese succession and Reconquista era",
-        "A United Nations mandate established after World War II",
-        "A lease agreement signed with the Ottoman Empire in the 18th century",
-        "A referendum held by local residents in the 1990s"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which European country contains the village of Sassnitz and the island of Rügen, neither of which are exclaves, but often confused due to exclave history in Pomerania?",
-      "options": [
-        "Germany",
-        "Poland",
-        "Denmark",
-        "Sweden"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What term describes a territory that is completely surrounded by water rather than land, though not fitting the traditional landlocked enclave definition?",
-      "options": [
-        "Maritime enclave",
-        "Insular enclave",
-        "Submerged exclave",
-        "Aquatic pene-enclave"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "The peninsula of Musandam separates the Persian Gulf from which body of water?",
-      "options": [
-        "Gulf of Oman",
-        "Red Sea",
-        "Arabian Sea",
-        "Caspian Sea"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country completely surrounds the enclave of Vorukh, which belongs to Tajikistan?",
-      "options": [
-        "Kyrgyzstan",
-        "Uzbekistan",
-        "Kazakhstan",
-        "China"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the status of Gibraltar in relation to the United Kingdom and Spain?",
-      "options": [
-        "A British Overseas Territory bordering Spain",
-        "An autonomous community of Spain governed jointly with the UK",
-        "A sovereign microstate recognized by the United Nations",
-        "An exclave of mainland Portugal"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which US exclave is created by the meandering of the Mississippi River, making it accessible by land only through Tennessee?",
-      "options": [
-        "The Kentucky Bend",
-        "The Delmarva Peninsula",
-        "The Upper Peninsula",
-        "The Point Roberts strip"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the definition of a 'pene-enclave' (or quasi-enclave)?",
-      "options": [
-        "A territory that would be an enclave but for its access to the sea",
-        "An enclave that changes its borders seasonally due to flooding",
-        "A territory completely surrounded by mountains rather than political borders",
-        "An island nation that claims sovereignty over another country's ports"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country features the exclave of Temburong, completely separated from its capital district by a bay and foreign territory?",
-      "options": [
-        "Brunei",
         "Malaysia",
         "Indonesia",
+        "The Philippines",
         "Singapore"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What distinguishes an enclave from an exclave?",
+      "inquiry": "Which Malaysian district in Sarawak lies between Temburong and the rest of Brunei?",
       "options": [
-        "An enclave must be entirely surrounded by a single foreign territory, while an exclave must simply be geographically detached from the main body of its own country",
-        "An enclave is always an island, while an exclave is always landlocked",
-        "Enclaves are recognized by the UN, whereas exclaves are illegal under international law",
-        "There is no difference; the terms are exact synonyms"
+        "Limbang",
+        "Miri",
+        "Sibu",
+        "Kuching"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which African enclave city was historically part of Morocco, transferred to Spain, and remains a major subject of territorial discussion?",
+      "inquiry": "Which crossing opened in 2020 to give Temburong a direct road link with the rest of Brunei?",
       "options": [
-        "Ceuta (and Melilla)",
-        "Tangier",
-        "Casablanca",
-        "Marrakesh"
+        "The Temburong Bridge",
+        "The Penang Bridge",
+        "The Sultan Abdul Halim Muadzam Shah Bridge",
+        "The Padas Bridge"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which Canadian province nearly creates an exclave situation for parts of Quebec or Labrador due to historical boundary demarcations?",
+      "inquiry": "Before 2015, Dahala Khagrabari was famous as the world's only example of what?",
       "options": [
-        "Newfoundland and Labrador",
-        "Ontario",
+        "A third-order enclave",
+        "A floating condominium",
+        "A tidal pene-exclave",
+        "A shared quadripoint"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Dahala Khagrabari was an Indian enclave inside a Bangladeshi enclave inside an Indian enclave inside which country?",
+      "options": [
+        "Bangladesh",
+        "India",
+        "Nepal",
+        "Bhutan"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which agreement, implemented in 2015, swapped the enclaves along the India–Bangladesh border?",
+      "options": [
+        "The Land Boundary Agreement",
+        "The Ganges Water Sharing Treaty",
+        "The Indus Waters Treaty",
+        "The Tashkent Declaration"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What were residents of the exchanged India–Bangladesh enclaves allowed to do in 2015?",
+      "options": [
+        "Choose which country's citizenship to take",
+        "Vote in the elections of both countries at once",
+        "Live tax-free for a decade",
+        "Keep a separate local currency"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "According to popular legend, the Cooch Behar enclaves were won and lost through which pastime?",
+      "options": [
+        "Games of chess",
+        "Horse races",
+        "Archery contests",
+        "Elephant fights"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which densely packed Hong Kong settlement remained a de jure Chinese enclave in British territory until its demolition in the 1990s?",
+      "options": [
+        "Kowloon Walled City",
+        "Stanley Village",
+        "Kat Hing Wai walled village",
+        "Lei Yue Mun"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The US exclave of Point Roberts lies at the tip of a peninsula attached to which Canadian province?",
+      "options": [
+        "British Columbia",
+        "Alberta",
         "Manitoba",
-        "British Columbia"
+        "Ontario"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the status of Landmålsøya or similar Arctic geographic oddities regarding political exclaves?",
+      "inquiry": "Which 1846 treaty, extending the border along the forty-ninth parallel to the Pacific, cut Point Roberts off from the US mainland?",
       "options": [
-        "Uninhabited coastal features, not political exclaves",
-        "They represent secret Soviet-era military exclaves",
-        "They are joint condominiums governed by Norway and Russia",
-        "They are independent micro-nations recognized by the Arctic Council"
+        "The Oregon Treaty",
+        "The Treaty of Ghent",
+        "The Webster–Ashburton Treaty",
+        "The Rush–Bagot Agreement"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which Spanish enclave is located on the northern coast of Africa, sharing a border with Morocco?",
+      "inquiry": "Older pupils from Point Roberts cross Canada each school day to attend classes in which Washington town?",
       "options": [
-        "CEUTA",
-        "MELILLA",
-        "GIBRALTAR",
-        "TANGIER"
+        "Blaine",
+        "Seattle",
+        "Tacoma",
+        "Spokane"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The Northwest Angle, reachable by land only through Canada, belongs to which US state?",
+      "options": [
+        "Minnesota",
+        "North Dakota",
+        "Michigan",
+        "Wisconsin"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The Northwest Angle traces back to a map error embedded in which 1783 treaty?",
+      "options": [
+        "The Treaty of Paris",
+        "The Treaty of Ghent",
+        "The Jay Treaty",
+        "The Treaty of Versailles"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How do drivers entering the Northwest Angle from Canada report to US customs at Jim's Corner?",
+      "options": [
+        "Through a videophone kiosk",
+        "Through a staffed border booth",
+        "Through a mailed paper form",
+        "Through a ranger at the dock"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Kentucky Bend, a Kentucky exclave in a river meander, is bordered by Tennessee and which state across the water?",
+      "options": [
+        "Missouri",
+        "Arkansas",
+        "Illinois",
+        "Indiana"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Kentucky Bend sits inside a loop of which river?",
+      "options": [
+        "The Mississippi",
+        "The Ohio",
+        "The Tennessee",
+        "The Cumberland"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Marble Hill legally belongs to Manhattan but is physically attached to which New York City borough?",
+      "options": [
+        "The Bronx",
+        "Queens",
+        "Brooklyn",
+        "Staten Island"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which waterway, cut in 1895, first separated Marble Hill from the rest of Manhattan Island?",
+      "options": [
+        "The Harlem River Ship Canal",
+        "The Erie Canal",
+        "The Gowanus Canal",
+        "The Cape Cod Canal"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "After a 1998 Supreme Court ruling, which harbour island is mostly in New Jersey while its original core remains part of New York?",
+      "options": [
+        "Ellis Island",
+        "Liberty Island",
+        "Governors Island",
+        "Roosevelt Island"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Canadian province and territory separate Alaska from the contiguous United States?",
+      "options": [
+        "British Columbia and Yukon",
+        "Alberta and the Northwest Territories",
+        "Manitoba and Nunavut",
+        "Saskatchewan and Yukon"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "From which country did the United States purchase the exclave of Alaska in 1867?",
+      "options": [
+        "Russia",
+        "Britain",
+        "Spain",
+        "France"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which state capital on the North American mainland cannot be reached by road from the rest of the continent?",
+      "options": [
+        "Juneau",
+        "Helena",
+        "Anchorage",
+        "Fairbanks"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1115,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quelle ville espagnole est entièrement entourée par le territoire français, plus précisément dans le département des Pyrénées-Orientales ?",
+        "inquiry": "Quel terme désigne une partie d'un État séparée de son territoire principal par un territoire étranger ?",
         "options": [
-          "Llívia",
-          "Ceuta",
-          "Melilla",
-          "Gibraltar"
+          "Une exclave",
+          "Un protectorat",
+          "Un condominium",
+          "Une zone tampon"
         ]
       },
       {
-        "inquiry": "La municipalité italienne de Campione d'Italia est géographiquement une exclave entièrement entourée par quel pays ?",
+        "inquiry": "Le mot enclave dérive en dernier ressort d'un mot latin signifiant quoi ?",
         "options": [
-          "Suisse",
-          "Autriche",
-          "France",
-          "Slovénie"
+          "Clé",
+          "Mur",
+          "Île",
+          "Champ"
         ]
       },
       {
-        "inquiry": "Büsingen am Hochrhein est une exclave allemande qui est complètement entourée par quel canton suisse ?",
+        "inquiry": "Comment les géographes appellent-ils un territoire accessible par voie terrestre uniquement via un autre État, sans en être totalement entouré ?",
         "options": [
-          "Schaffhausen",
-          "Zurich",
-          "Thurgau",
-          "Bâle-Campagne"
+          "Une pène-exclave",
+          "Une contre-enclave",
+          "Un micro-État",
+          "Un port franc"
         ]
       },
       {
-        "inquiry": "Quel est le nom de l'exclave azerbaïdjanaise située entre l'Arménie, l'Iran et la Turquie ?",
+        "inquiry": "Quel terme désigne un territoire sur lequel deux États ou plus exercent conjointement leur souveraineté ?",
         "options": [
-          "Nakhitchevan",
-          "Haut-Karabagh",
-          "Gandja",
-          "Shirvan"
+          "Un condominium",
+          "Un mandat",
+          "Un dominion",
+          "Un territoire sous tutelle"
         ]
       },
       {
-        "inquiry": "Point Roberts, dans l'État de Washington, est une exclave américaine qu'on ne peut atteindre par la route qu'en traversant quelle province canadienne ?",
+        "inquiry": "Quelle île fluviale est un condominium dont l'administration alterne entre la France et l'Espagne tous les six mois ?",
         "options": [
-          "Colombie-Britannique",
-          "Alberta",
-          "Saskatchewan",
-          "Terre-Neuve-et-Labrador"
+          "L'île des Faisans",
+          "L'île de Reichenau",
+          "L'île de Mainau",
+          "L'île de Lindau"
         ]
       },
       {
-        "inquiry": "Quelle exclave russe située sur la mer Baltique est prise en sandwich entre la Pologne et la Lituanie ?",
+        "inquiry": "Quel traité de paix de 1659 entre la France et l'Espagne fut signé sur l'île des Faisans ?",
         "options": [
-          "Kaliningrad",
-          "Mourmansk",
-          "Saint-Pétersbourg",
-          "Vladivostok"
+          "Le traité des Pyrénées",
+          "Le traité d'Utrecht",
+          "Les traités de Westphalie",
+          "Le traité de Nimègue"
         ]
       },
       {
-        "inquiry": "Baarle-Hertog est une municipalité belge connue pour son système complexe d'exclaves à l'intérieur de quel pays ?",
+        "inquiry": "Dans quel cours d'eau se trouve le condominium de l'île des Faisans ?",
         "options": [
-          "Pays-Bas",
-          "Allemagne",
-          "France",
-          "Luxembourg"
+          "La Bidassoa",
+          "L'Adour",
+          "La Charente",
+          "La Nivelle"
         ]
       },
       {
-        "inquiry": "Oecusse est une exclave de quelle nation d'Asie du Sud-Est, située dans la partie occidentale de l'île de Timor ?",
+        "inquiry": "Comment les géographes appellent-ils les parcelles néerlandaises situées à l'intérieur des enclaves belges de Baerle-Duc ?",
         "options": [
-          "Timor oriental",
-          "Indonésie",
-          "Les Philippines",
-          "Malaisie"
+          "Des contre-enclaves",
+          "Des pène-enclaves",
+          "Des saillants",
+          "Des corridors"
         ]
       },
       {
-        "inquiry": "Le Northwest Angle est une exclave de quel État américain, séparée du reste de l'État par le lac des Bois ?",
+        "inquiry": "Pourquoi l'oblast russe de Kaliningrad est-il une exclave mais pas une enclave ?",
         "options": [
-          "Minnesota",
-          "Maine",
-          "Michigan",
-          "Washington"
+          "Il touche deux pays et la mer",
+          "Il est administré avec l'UE",
+          "Il n'a aucune population permanente",
+          "Il est loué et non possédé"
         ]
       },
       {
-        "inquiry": "Quel petit pays entoure complètement la cité-État indépendante du Vatican ?",
+        "inquiry": "Quel pays est entièrement entouré par l'Afrique du Sud ?",
         "options": [
-          "Italie",
-          "Saint-Marin",
-          "Malte",
-          "Monaco"
+          "Le Lesotho",
+          "L'Eswatini",
+          "Le Botswana",
+          "La Namibie"
         ]
       },
       {
-        "inquiry": "Madinah et Makkah sont des provinces d'Arabie saoudite, mais quel terme qualifie un État souverain entièrement entouré par un autre, tel que le Lesotho ?",
+        "inquiry": "Quelle est la capitale du Lesotho, le plus vaste des pays entièrement enclavés dans un seul autre ?",
         "options": [
-          "Enclave",
-          "Pénéplaine",
-          "Archipel",
-          "Isthme"
+          "Maseru",
+          "Mbabane",
+          "Gaborone",
+          "Windhoek"
         ]
       },
       {
-        "inquiry": "Quel pays entoure complètement la République de Saint-Marin ?",
+        "inquiry": "Sous quel nom le Lesotho était-il connu comme protectorat britannique avant 1966 ?",
         "options": [
-          "Italie",
-          "France",
-          "Suisse",
-          "Espagne"
+          "Le Basutoland",
+          "Le Bechuanaland",
+          "Le Nyassaland",
+          "Le Swaziland"
         ]
       },
       {
-        "inquiry": "Le district de Temburong est une exclave physique séparée du reste de quel pays par une baignade et le territoire malaisien ?",
+        "inquiry": "La Cité du Vatican et Saint-Marin sont toutes deux entièrement entourées par quel pays ?",
         "options": [
-          "Brunéi",
-          "Singapour",
-          "Timor oriental",
-          "Oman"
+          "L'Italie",
+          "La Suisse",
+          "L'Autriche",
+          "La France"
         ]
       },
       {
-        "inquiry": "Madang est une province de Papouasie-Nouvelle-Guinée, mais Musandam est une exclave spectaculaire de quel pays, séparée par les Émirats arabes unis ?",
+        "inquiry": "Quel accord de 1929 a créé la Cité du Vatican comme État indépendant au sein de Rome ?",
         "options": [
-          "Oman",
-          "Yémen",
-          "Arabie saoudite",
-          "Qatar"
+          "Les accords du Latran",
+          "Le traité de Rome",
+          "Le concordat de Worms",
+          "Le traité de Rapallo"
         ]
       },
       {
-        "inquiry": "Quelle nation africaine entoure complètement l'enclave souveraine du Lesotho ?",
+        "inquiry": "Quelles deux régions italiennes bordent Saint-Marin ?",
         "options": [
-          "Afrique du Sud",
-          "Botswana",
-          "Namibie",
-          "Mozambique"
+          "L'Émilie-Romagne et les Marches",
+          "La Toscane et l'Ombrie",
+          "Le Latium et les Abruzzes",
+          "Le Frioul-Vénétie Julienne et la Vénétie"
         ]
       },
       {
-        "inquiry": "Quel est le nom de la ville autonome espagnole située sur la côte nord de l'Afrique, bordant le Maroc ?",
+        "inquiry": "Quel pays africain est entouré par le Sénégal, à l'exception de sa courte façade atlantique ?",
         "options": [
-          "Ceuta",
-          "Carthagène",
-          "Valence",
-          "Algésiras"
+          "La Gambie",
+          "La Guinée-Bissau",
+          "La Sierra Leone",
+          "Le Liberia"
         ]
       },
       {
-        "inquiry": "Melilla est une autre enclave espagnole sur la côte méditerranéenne de l'Afrique du Nord, bordée côté terre par quel pays ?",
+        "inquiry": "Quelle commune néerlandaise entoure la plupart des enclaves belges de Baerle-Duc ?",
         "options": [
-          "Maroc",
-          "Algérie",
-          "Tunisie",
-          "Libye"
+          "Baerle-Nassau",
+          "Tilbourg",
+          "Bréda",
+          "Eindhoven"
         ]
       },
       {
-        "inquiry": "Quel État américain présente l'exclave complexe connue sous le nom de « Kentucky Bend » ou New Madrid Bend ?",
+        "inquiry": "À Baerle, quel élément détermine traditionnellement si une maison est belge ou néerlandaise ?",
         "options": [
-          "Kentucky",
-          "Tennessee",
-          "Missouri",
-          "Arkansas"
+          "L'emplacement de sa porte d'entrée",
+          "La nationalité de son propriétaire",
+          "La position de sa cheminée",
+          "Le côté de son jardin"
         ]
       },
       {
-        "inquiry": "La ville de Saseno était historiquement liée à l'Italie, mais quel village italien est une minuscule exclave sur le lac de Lugano entourée par la Suisse ?",
+        "inquiry": "La frontière en patchwork de Baerle remonte à des partages médiévaux entre les seigneurs de Bréda et les ducs de quel territoire ?",
         "options": [
-          "Campione d'Italia",
-          "Livigno",
-          "San Leo",
-          "Predappio"
+          "Le Brabant",
+          "La Bourgogne",
+          "La Lorraine",
+          "La Gueldre"
         ]
       },
       {
-        "inquiry": "Quel pays possède l'exclave de Cabinda, séparée du reste du pays par la République démocratique du Congo ?",
+        "inquiry": "En 1918, les habitants de l'exclave allemande de Büsingen ont voté massivement, mais en vain, pour rejoindre quel pays ?",
         "options": [
-          "Angola",
-          "Namibie",
-          "Gabon",
-          "Cameroun"
+          "La Suisse",
+          "L'Autriche",
+          "La France",
+          "Le Liechtenstein"
         ]
       },
       {
-        "inquiry": "Le village de la voie ferrée Vennbahn était autrefois une exclave allemande en Belgique, créée en raison du tracé de quel type d'infrastructure ?",
+        "inquiry": "Quels trois cantons suisses bordent l'exclave allemande de Büsingen am Hochrhein ?",
         "options": [
-          "Une voie ferrée",
-          "Un canal",
-          "Un oléoduc",
-          "Une autoroute"
+          "Schaffhouse, Zurich et Thurgovie",
+          "Bâle-Ville, Argovie et Soleure",
+          "Genève, Vaud et Valais",
+          "Tessin, Grisons et Uri"
         ]
       },
       {
-        "inquiry": "Quel terme utilise-t-on lorsqu'une exclave est complètement entourée par un seul pays étranger, comme Büsingen am Hochrhein ?",
+        "inquiry": "Quelle monnaie domine les transactions quotidiennes à Büsingen, bien que l'euro y soit officiel ?",
         "options": [
-          "Péné-enclave",
-          "Vraie enclave",
-          "Enclave pratique",
-          "Enclave maritime"
+          "Le franc suisse",
+          "La livre sterling",
+          "La couronne danoise",
+          "La couronne tchèque"
         ]
       },
       {
-        "inquiry": "Quel terme décrit un territoire séparé du corps principal d'un pays par la terre ou l'eau, mais accessible par les eaux territoriales sans entrer dans un autre pays ?",
+        "inquiry": "Bien qu'elle soit un territoire allemand, Büsingen se trouve hors du territoire douanier de quel bloc ?",
         "options": [
-          "Péné-enclave",
-          "Vraie enclave",
-          "Exclave",
-          "Condonium"
+          "L'Union européenne",
+          "L'Union économique eurasiatique",
+          "Le bloc du Mercosur",
+          "L'Union africaine"
         ]
       },
       {
-        "inquiry": "Point Roberts est considéré comme une péné-enclave car il est accessible par la mer depuis le reste de quel pays ?",
+        "inquiry": "Sur la rive de quel lac se trouve l'exclave italienne de Campione d'Italia ?",
         "options": [
-          "États-Unis",
-          "Canada",
-          "Mexique",
-          "Russie"
+          "Le lac de Lugano",
+          "Le lac de Côme",
+          "Le lac Majeur",
+          "Le lac de Garde"
         ]
       },
       {
-        "inquiry": "Quel micro-État européen entoure complètement l'enclave italienne de Saint-Marin ?",
+        "inquiry": "Quel canton suisse entoure l'exclave italienne de Campione d'Italia ?",
         "options": [
-          "Italie",
-          "Cité du Vatican",
-          "France",
-          "Suisse"
+          "Le Tessin",
+          "Les Grisons",
+          "Le Valais",
+          "Uri"
         ]
       },
       {
-        "inquiry": "Parmi les suivants, quel endroit est une célèbre exclave américaine ou possède une histoire d'exclave insulaire ?",
+        "inquiry": "Campione d'Italia est restée italienne surtout parce qu'elle appartenait depuis le VIIIe siècle à un monastère de quelle ville ?",
         "options": [
-          "Marble Hill, Manhattan",
-          "Key West, Floride",
-          "Long Island, New York",
-          "Cape Cod, Massachusetts"
-        ]
-      },
-      {
-        "inquiry": "Marble Hill faisait initialement partie de l'île de Manhattan jusqu'à ce que la construction de quel canal le sépare en 1895 ?",
-        "options": [
-          "Canal maritime de Harlem",
-          "Canal Érié",
-          "Canal Gowanus",
-          "Canal de Chesapeake et Delaware"
-        ]
-      },
-      {
-        "inquiry": "Quelle ville italienne, connue pour ses achats hors taxe, est une exclave entièrement entourée par le territoire suisse et des Alpes imposantes ?",
-        "options": [
-          "Livigno",
-          "Domodossola",
+          "Milan",
           "Côme",
-          "Aoste"
+          "Venise",
+          "Turin"
         ]
       },
       {
-        "inquiry": "L'anomalie de gouvernance de Baarle implique des dizaines de minuscules exclaves et contre-exclaves entre la Belgique et quelle autre nation ?",
+        "inquiry": "Depuis janvier 2020, Campione d'Italia fait partie de quel territoire douanier ?",
         "options": [
-          "Pays-Bas",
-          "Allemagne",
-          "France",
-          "Luxembourg"
+          "Celui de l'Union européenne",
+          "Celui de la Suisse",
+          "Celui du Liechtenstein",
+          "Celui de Monaco"
         ]
       },
       {
-        "inquiry": "Combien d'exclaves de Baarle-Hertog (Belgique) existent sur le territoire néerlandais (Baarle-Nassau) ?",
+        "inquiry": "L'exclave espagnole de Llívia est entièrement entourée par quel pays ?",
         "options": [
-          "22",
-          "12",
-          "5",
-          "34"
+          "La France",
+          "L'Andorre",
+          "Le Portugal",
+          "L'Italie"
         ]
       },
       {
-        "inquiry": "Quel est le terme désignant une enclave située *à l'intérieur* d'une autre enclave ? (par exemple, une exclave belge à l'intérieur d'une exclave néerlandaise elle-même en Belgique)",
+        "inquiry": "Llívia a échappé au transfert à la France lors du traité des Pyrénées parce qu'elle était classée comme quoi plutôt qu'un village ?",
         "options": [
-          "Contre-enclave",
-          "Super-enclave",
-          "Méga-exclave",
-          "Sous-enclave"
+          "Une ville",
+          "Une forteresse",
+          "Un monastère",
+          "Un port"
         ]
       },
       {
-        "inquiry": "Quel ancien territoire de l'Empire russe est devenu une exclave de l'Union soviétique puis indépendant après la Seconde Guerre mondiale avant d'être divisé ?",
+        "inquiry": "Quelle ville frontalière espagnole est reliée à Llívia par une route traversant un court tronçon de territoire français ?",
         "options": [
-          "Prusse-Orientale",
-          "Bessarabie",
-          "Transnistrie",
-          "Crimée"
+          "Puigcerda",
+          "Figueras",
+          "La Seu d'Urgell",
+          "Ripoll"
         ]
       },
       {
-        "inquiry": "Quel pays d'Asie centrale abrite le système complexe d'exclaves de la vallée de Ferghana telles que Sokh et Shahimardan ?",
+        "inquiry": "Comment le village tyrolien de Jungholz est-il physiquement relié au reste de l'Autriche ?",
         "options": [
-          "Ouzbékistan",
-          "Tadjikistan",
-          "Kirghizistan",
-          "Turkménistan"
+          "Par un point unique au sommet d'une montagne",
+          "Par un étroit tunnel sous les Alpes",
+          "Par un téléphérique au-dessus d'une vallée",
+          "Par une bande de terre le long d'une rivière"
         ]
       },
       {
-        "inquiry": "Sokh est une exclave appartenant à l'Ouzbékistan, mais elle est complètement entourée par quel pays ?",
+        "inquiry": "La vallée autrichienne du Kleinwalsertal n'est accessible par la route que depuis quel pays ?",
         "options": [
-          "Kirghizistan",
-          "Tadjikistan",
-          "Kazakhstan",
-          "Turkménistan"
+          "L'Allemagne",
+          "La Suisse",
+          "L'Italie",
+          "Le Liechtenstein"
         ]
       },
       {
-        "inquiry": "Quel pays entoure l'exclave tadjike de Vorukh ?",
+        "inquiry": "À quel Land autrichien appartient le Kleinwalsertal, isolé par la route ?",
         "options": [
-          "Kirghizistan",
-          "Ouzbékistan",
-          "Chine",
-          "Afghanistan"
+          "Le Vorarlberg",
+          "Le Tyrol",
+          "Le Land de Salzbourg",
+          "La Carinthie"
         ]
       },
       {
-        "inquiry": "Barak est un minuscule village kirghize qui forme une exclave entièrement entourée par quelle nation ?",
+        "inquiry": "Avant 1946, la ville russe de Kaliningrad était connue sous quel nom allemand ?",
         "options": [
-          "Ouzbékistan",
-          "Tadjikistan",
-          "Kazakhstan",
-          "Chine"
+          "Königsberg",
+          "Dantzig",
+          "Memel",
+          "Marienburg"
         ]
       },
       {
-        "inquiry": "Quelle est la principale caractéristique géographique définissant les anomalies frontalières de la vallée de Ferghana entre l'Ouzbékistan, le Kirghizistan et le Tadjikistan ?",
+        "inquiry": "Outre la Lituanie, quel pays partage une frontière terrestre avec l'exclave russe de Kaliningrad ?",
         "options": [
-          "Crêtes montagneuses et cartographie soviétique",
-          "Changements majeurs de rivières",
-          "Lignes de chemin de fer coloniales",
-          "Anciennes routes commerciales caravanières de la soie"
+          "La Pologne",
+          "La Biélorussie",
+          "La Lettonie",
+          "L'Ukraine"
         ]
       },
       {
-        "inquiry": "L'Alaska est la plus grande exclave des États-Unis. Quel pays la sépare des États-Unis contigus ?",
+        "inquiry": "Quel nom donne-t-on à la courte bande frontalière polono-lituanienne qui sépare Kaliningrad de la Biélorussie ?",
         "options": [
-          "Canada",
-          "Mexique",
-          "Russie",
-          "Cuba"
+          "Le corridor de Suwałki",
+          "La trouée de Fulda",
+          "Le corridor du Wakhan",
+          "Le corridor de Siliguri"
         ]
       },
       {
-        "inquiry": "Quel nom donne-t-on à la région croate séparée du reste du pays par le corridor de Neum en Bosnie-Herzégovine ?",
+        "inquiry": "L'exclave de Kaliningrad détient la majeure partie des réserves mondiales connues de quelle matière ?",
         "options": [
-          "Région de Dubrovnik",
-          "Péninsule d'Istrie",
-          "Île de Krk",
-          "L'archipel de Zadar"
+          "L'ambre",
+          "Le jade",
+          "L'opale",
+          "Le lapis-lazuli"
         ]
       },
       {
-        "inquiry": "Neum est une ville côtière de Bosnie-Herzégovine qui crée un corridor maritime, transformant de fait le sud de la Croatie en quel statut géographique ?",
+        "inquiry": "Quelle flotte de la marine russe a son quartier général dans l'exclave de Kaliningrad ?",
         "options": [
-          "Une exclave pratique",
-          "Une nation insulaire",
-          "Un territoire enclavé",
-          "Une zone démilitarisée"
+          "La flotte de la Baltique",
+          "La flotte du Nord",
+          "La flotte du Pacifique",
+          "La flotte de la mer Noire"
         ]
       },
       {
-        "inquiry": "Quel pont a été inauguré en 2022 pour relier la Croatie continentale à l'exclave de Dubrovnik sans passer par le corridor de Neum en Bosnie-Herzégovine ?",
+        "inquiry": "La voie verte de la Vennbahn, dont l'emprise appartient à un pays, isole plusieurs petites exclaves de quel autre pays ?",
         "options": [
-          "Pont de Pelješac",
-          "Pont de Krk",
-          "Pont de Mostar",
-          "Pont de Pag"
+          "L'Allemagne",
+          "Les Pays-Bas",
+          "Le Luxembourg",
+          "La France"
         ]
       },
       {
-        "inquiry": "Quelle nation africaine entoure complètement le royaume indépendant d'Eswatini ?",
+        "inquiry": "Le chemin de fer de la Vennbahn tire son nom de quelle région de landes d'altitude ?",
         "options": [
-          "Afrique du Sud et Mozambique",
-          "Afrique du Sud seulement",
-          "Mozambique seulement",
-          "Botswana, Zimbabwe et Mozambique"
+          "Les Hautes Fagnes",
+          "Les Ardennes",
+          "La Forêt-Noire",
+          "Le plateau du Hunsrück"
         ]
       },
       {
-        "inquiry": "Attendez, l'Eswatini est frontalier de l'Afrique du Sud et du Mozambique. Quelle nation souveraine est entièrement et uniquement entourée par l'Afrique du Sud ?",
+        "inquiry": "Le minuscule village bosnien de Sastavci forme une exclave entourée par quel pays ?",
         "options": [
-          "Lesotho",
-          "Eswatini",
-          "Botswana",
-          "Zimbabwe"
+          "La Serbie",
+          "Le Monténégro",
+          "La Croatie",
+          "L'Albanie"
         ]
       },
       {
-        "inquiry": "Quel est le terme désignant un pays entièrement enfermé dans un autre pays, ce qui en fait à la fois une enclave et un État souverain ?",
+        "inquiry": "Quelle exclave russe de l'oblast de Briansk est entièrement entourée par la Biélorussie ?",
         "options": [
-          "État souverain enclavé",
-          "Micro-république",
-          "Territoire dépendant d'outre-mer",
-          "État tampon"
+          "Sankovo-Medvejié",
+          "Ivangorod",
+          "Petchory",
+          "Kinguissepp"
         ]
       },
       {
-        "inquiry": "Combien de nations enclavées souveraines existe-t-il dans le monde aujourd'hui ?",
+        "inquiry": "Que les conducteurs traversant la Botte de Saatse, bande de territoire russe sur une route estonienne, ont-ils longtemps eu interdiction de faire ?",
         "options": [
-          "3 (Cité du Vatican, Saint-Marin, Lesotho)",
-          "5 (Y compris Andorre, Liechtenstein)",
-          "2 (Cité du Vatican, Saint-Marin)",
-          "7 (Y compris Monaco, Singapour)"
+          "S'arrêter ou quitter leur véhicule",
+          "Rouler les phares éteints",
+          "Transporter plus de deux passagers",
+          "Emprunter la route de nuit"
         ]
       },
       {
-        "inquiry": "Quelle célèbre ville française est une enclave/exclave complètement entourée par la Suisse, connue pour ses accords postaux uniques ? (Note : piège, la France n'a pas d'enclave complète en Suisse)",
+        "inquiry": "Quelle zone de souveraineté britannique à Chypre entoure des enclaves chypriotes comme Ormideia et Xylotymbou ?",
         "options": [
-          "Il n'y a pas de ville française entièrement entourée par la Suisse",
-          "Ferney-Voltaire",
-          "Annemasse",
-          "Saint-Gingolph"
+          "Dhekelia",
+          "Akrotiri",
+          "Episkopi",
+          "Limassol"
         ]
       },
       {
-        "inquiry": "Quelle enclave omanaise se trouve entièrement à l'intérieur des Émirats arabes unis, et possède elle-même une contre-enclave émiratie appelée Nahfa ?",
+        "inquiry": "Le village côtier de Kokkina, dans le nord-ouest de Chypre, est une exclave de quelle entité ?",
         "options": [
-          "Madha",
-          "Buraimi",
-          "Musandam",
-          "Liwa"
+          "La République turque de Chypre du Nord",
+          "La République de Chypre",
+          "Les zones de souveraineté britanniques",
+          "La République hellénique"
         ]
       },
       {
-        "inquiry": "L'exclave omanaise de Madha contient en son sein une contre-enclave appartenant à quel pays ?",
+        "inquiry": "Le court littoral adriatique de la Bosnie-Herzégovine est centré sur quelle ville ?",
         "options": [
-          "Émirats arabes unis",
-          "Royaume d'Arabie saoudite",
-          "Qatar",
-          "Yémen"
+          "Neum",
+          "Ploče",
+          "Makarska",
+          "Kotor"
         ]
       },
       {
-        "inquiry": "Quel est le nom de la minuscule contre-enclave appartenant aux Émirats arabes unis située à l'intérieur de l'exclave omanaise de Madha ?",
+        "inquiry": "Quelle cité-État céda la bande de Neum aux Ottomans en 1699 comme tampon face à Venise ?",
         "options": [
-          "Nahwa",
-          "Hatta",
-          "Khor Fakkan",
-          "Kalba"
+          "La république de Raguse",
+          "La république de Gênes",
+          "La république de Pise",
+          "La république de Florence"
         ]
       },
       {
-        "inquiry": "Quelle région historique de l'Inde était célèbre pour un ensemble déconcertant de plus de 100 exclaves et contre-enclaves indiennes et bangladaises jusqu'à un échange de terres majeur en 2015 ?",
+        "inquiry": "Depuis l'ouverture du pont de Pelješac, la circulation routière vers quelle ville croate n'a plus à traverser le territoire bosnien ?",
         "options": [
-          "Cooch Behar",
-          "Cachemire",
-          "Goa",
-          "Pondichéry"
+          "Dubrovnik",
+          "Split",
+          "Slavonski Brod",
+          "Šibenik"
         ]
       },
       {
-        "inquiry": "En quelle année l'Inde et le Bangladesh ont-ils officiellement résolu leur énigme d'enclaves vieille de plusieurs décennies en échangeant 162 exclaves ?",
+        "inquiry": "Quel minuscule îlot espagnol au large du Maroc fut le théâtre d'une crise militaire entre les deux pays en 2002 ?",
         "options": [
-          "2015",
-          "1991",
-          "2001",
-          "2008"
+          "L'île Persil",
+          "L'île d'Alboran",
+          "L'île de Tabarca",
+          "Les îles Columbretes"
         ]
       },
       {
-        "inquiry": "Quelle enclave ouzbèke est entièrement entourée par le territoire kirghiz dans la vallée de Ferghana ?",
+        "inquiry": "Quel rocher espagnol au large du Maroc est relié au continent africain par un isthme de sable depuis une tempête de 1934 ?",
         "options": [
-          "Sokh",
-          "Shahimardan",
-          "Qal'a",
-          "Vorukh"
+          "Le Peñón de Vélez de la Gomera",
+          "Le Peñón d'Alhucemas",
+          "Les îles Zaffarines",
+          "L'île Persil"
         ]
       },
       {
-        "inquiry": "Le village arménien d'Artsvashen est actuellement contrôlé par quel pays, fonctionnant comme une enclave de facto ?",
+        "inquiry": "Quelle ville marocaine se trouve juste au sud de la ville espagnole de Melilla ?",
         "options": [
-          "Azerbaïdjan",
-          "Géorgie",
-          "Iran",
-          "Russie"
+          "Nador",
+          "Tanger",
+          "Tétouan",
+          "Oujda"
         ]
       },
       {
-        "inquiry": "Quel est le nom de la minuscule enclave croate séparée du reste du pays par une petite bande de Bosnie-Herzégovine près de Neum ?",
+        "inquiry": "Le mont Hacho, à Ceuta, est l'un des candidats pour la moitié sud de quel couple mythique ?",
         "options": [
-          "Enclave de Dubrovnik",
-          "Péninsule de Pelješac",
-          "Konavle",
-          "Mljet"
+          "Les colonnes d'Hercule",
+          "Les portes d'Hadès",
+          "Les cornes de Poséidon",
+          "Les tours jumelles d'Atlas"
         ]
       },
       {
-        "inquiry": "Quel pays entoure complètement la commune italienne de Saint-Marin ?",
+        "inquiry": "Quel statut constitutionnel Ceuta et Melilla détiennent-elles au sein de l'Espagne depuis 1995 ?",
         "options": [
-          "Italie",
-          "Cité du Vatican",
-          "Suisse",
-          "France"
+          "Villes autonomes",
+          "Territoires d'outre-mer",
+          "Dépendances de la Couronne",
+          "Districts militaires"
         ]
       },
       {
-        "inquiry": "Quel terme désigne un territoire entièrement entouré par le territoire d'un seul autre État ?",
+        "inquiry": "Quel pays ne partage qu'une très courte frontière, d'à peine plus de dix kilomètres, avec l'exclave azerbaïdjanaise du Nakhitchevan ?",
         "options": [
-          "Enclave",
-          "Exclave",
-          "Péné-enclave",
-          "Corridor"
+          "La Turquie",
+          "L'Iran",
+          "L'Arménie",
+          "La Géorgie"
         ]
       },
       {
-        "inquiry": "Point Roberts, dans l'État de Washington, est une exclave américaine accessible par la route uniquement en traversant quelle province canadienne ?",
+        "inquiry": "Quelle province du sud de l'Arménie sépare le Nakhitchevan du reste de l'Azerbaïdjan ?",
         "options": [
-          "Colombie-Britannique",
-          "Alberta",
-          "Saskatchewan",
-          "Terre-Neuve-et-Labrador"
+          "Le Syunik",
+          "Le Lorri",
+          "Le Chirak",
+          "Le Tavush"
         ]
       },
       {
-        "inquiry": "Quelle nation africaine entoure complètement le royaume indépendant du Lesotho ?",
+        "inquiry": "Quel futur président de l'Azerbaïdjan dirigea le parlement du Nakhitchevan au début des années 1990 ?",
         "options": [
-          "Afrique du Sud",
-          "Botswana",
-          "Namibie",
-          "Eswatini"
+          "Heydar Aliyev",
+          "Ilham Aliyev",
+          "Aboulfaz Eltchibeï",
+          "Ayaz Moutalibov"
         ]
       },
       {
-        "inquiry": "Quel pays entoure la minuscule cité-État souveraine du Vatican ?",
+        "inquiry": "Quel nom donne-t-on au projet de voie de transport traversant le sud de l'Arménie pour relier l'Azerbaïdjan au Nakhitchevan ?",
         "options": [
-          "Italie",
-          "Saint-Marin",
-          "France",
-          "Espagne"
+          "Le corridor du Zanguezour",
+          "Le corridor de Latchine",
+          "Le corridor du Wakhan",
+          "Le corridor de Dantzig"
         ]
       },
       {
-        "inquiry": "Quelle enclave espagnole sur la côte nord de l'Afrique partage une frontière avec le Maroc ?",
+        "inquiry": "Sokh, la plus grande exclave de l'Ouzbékistan, est entourée par quel pays ?",
         "options": [
-          "Ceuta",
-          "Îles Canaries",
-          "Îles Baléares",
-          "Gibraltar"
+          "Le Kirghizistan",
+          "Le Tadjikistan",
+          "Le Kazakhstan",
+          "Le Turkménistan"
         ]
       },
       {
-        "inquiry": "Baarle-Hertog est composé de 22 exclaves belges distinctes situées dans quel pays ?",
+        "inquiry": "La plupart des habitants de l'exclave ouzbèke de Sokh appartiennent à quel groupe ethnique ?",
         "options": [
-          "Pays-Bas",
-          "Allemagne",
-          "Royaume-Uni",
-          "Luxembourg"
+          "Les Tadjiks",
+          "Les Ouzbeks",
+          "Les Kirghizes",
+          "Les Kazakhs"
         ]
       },
       {
-        "inquiry": "Quelle oblast russe est une exclave importante prise en sandwich entre la Pologne et la Lituanie sur la mer Baltique ?",
+        "inquiry": "Vorukh, exclave peuplée située dans la région kirghize de Batken, appartient à quel pays ?",
         "options": [
-          "Kaliningrad",
-          "Leningrad",
-          "Mourmansk",
-          "Arkhangelsk"
+          "Le Tadjikistan",
+          "L'Ouzbékistan",
+          "Le Kazakhstan",
+          "L'Afghanistan"
         ]
       },
       {
-        "inquiry": "L'exclave de Musandam appartient à quel pays du Moyen-Orient et surplombe le détroit d'Ormuz ?",
+        "inquiry": "Le minuscule village de Barak fut longtemps une exclave kirghize entourée par quel pays ?",
+        "options": [
+          "L'Ouzbékistan",
+          "Le Tadjikistan",
+          "Le Kazakhstan",
+          "La Chine"
+        ]
+      },
+      {
+        "inquiry": "En 2025, le Kirghizistan a signé un traité frontalier mettant fin à des années d'affrontements meurtriers avec quel voisin ?",
+        "options": [
+          "Le Tadjikistan",
+          "L'Ouzbékistan",
+          "Le Kazakhstan",
+          "La Chine"
+        ]
+      },
+      {
+        "inquiry": "L'exclave arménienne d'Artsvashen est entourée par le territoire de quel pays ?",
+        "options": [
+          "L'Azerbaïdjan",
+          "La Géorgie",
+          "La Turquie",
+          "L'Iran"
+        ]
+      },
+      {
+        "inquiry": "L'exclave azerbaïdjanaise de Karki se trouve dans quel pays, près de sa principale route du sud ?",
+        "options": [
+          "L'Arménie",
+          "La Géorgie",
+          "L'Iran",
+          "La Turquie"
+        ]
+      },
+      {
+        "inquiry": "La péninsule de Musandam est une exclave de quel pays ?",
         "options": [
           "Oman",
-          "Émirats arabes unis",
-          "Arabie saoudite",
-          "Yémen"
+          "Les Émirats arabes unis",
+          "Le Yémen",
+          "Le Qatar"
         ]
       },
       {
-        "inquiry": "Quel pays entoure complètement le Royaume d'Eswatini de tous côtés, excepté sa frontière orientale avec le Mozambique ?",
+        "inquiry": "La péninsule de Musandam s'avance dans quelle voie d'eau stratégique ?",
         "options": [
-          "Afrique du Sud",
-          "Zimbabwe",
-          "Zambie",
-          "Botswana"
+          "Le détroit d'Ormuz",
+          "Le Bab-el-Mandeb",
+          "Le golfe d'Aden",
+          "Le détroit de Tiran"
         ]
       },
       {
-        "inquiry": "Quel terme désigne un territoire qui n'est pas une exclave par définition car il possède un littoral, mais qui reste séparé de la terre ferme par les terres d'autres États ?",
+        "inquiry": "Quelle ville est la capitale administrative de l'exclave omanaise de Musandam ?",
         "options": [
-          "Péné-enclave",
-          "Semi-exclave",
-          "Enclave enclavée",
-          "Pseudo-exclave"
+          "Khasab",
+          "Sohar",
+          "Nizwa",
+          "Salalah"
         ]
       },
       {
-        "inquiry": "Quelle enclave espagnole sur la côte méditerranéenne de l'Afrique du Nord est plus petite que Ceuta ?",
+        "inquiry": "Madha, petite exclave d'Oman, est entièrement entourée par quel pays ?",
         "options": [
-          "Melilla",
-          "Alhucemas",
-          "Zaffarines",
-          "Leila"
+          "Les Émirats arabes unis",
+          "L'Arabie saoudite",
+          "Le Qatar",
+          "Le Yémen"
         ]
       },
       {
-        "inquiry": "Le district d'Oecusse est une exclave de quel pays d'Asie du Sud-Est située dans le Timor occidental indonésien ?",
+        "inquiry": "Le village de Nahwa, contre-enclave située à l'intérieur de Madha, appartient à quel émirat ?",
         "options": [
-          "Timor oriental",
-          "Brunéi",
-          "Malaisie",
-          "Philippines"
+          "Charjah",
+          "Dubaï",
+          "Abou Dabi",
+          "Ajman"
         ]
       },
       {
-        "inquiry": "Quel État américain est techniquement une semi-exclave car il ne partage aucune frontière terrestre avec le reste du pays ?",
+        "inquiry": "Quel tombeau situé en Syrie fut longtemps considéré comme un territoire turc, gardé par des soldats turcs ?",
         "options": [
-          "Alaska",
-          "Hawaï",
-          "Floride",
-          "Washington"
+          "Le tombeau de Suleyman Shah",
+          "Le mausolée de Saladin",
+          "Le tombeau de Cyrus",
+          "Le mausolée de Rûmî"
         ]
       },
       {
-        "inquiry": "Quelle petite nation est entièrement enveloppée par le pays du Sénégal ?",
+        "inquiry": "Cabinda est une exclave riche en pétrole de quel pays ?",
         "options": [
-          "Gambie",
-          "Guinée-Bissau",
-          "Mali",
-          "Mauritanie"
+          "L'Angola",
+          "Le Gabon",
+          "Le Cameroun",
+          "La Namibie"
         ]
       },
       {
-        "inquiry": "Quel nom donne-t-on au petit territoire de Temburong, qui est physiquement séparé du reste du Brunei par la Malaisie ?",
+        "inquiry": "La mince bande de terre de quel pays, le long du fleuve Congo, sépare Cabinda du reste de l'Angola ?",
         "options": [
-          "Exclave de Brunei",
-          "Enclave de Muara",
-          "Couloir de Tutong",
-          "Bande de Belait"
+          "La république démocratique du Congo",
+          "La république du Congo",
+          "Le Gabon",
+          "La Zambie"
         ]
       },
       {
-        "inquiry": "Quel micro-État européen est totalement enclavé et entièrement entouré par la France ?",
+        "inquiry": "Quel traité de 1885 plaça Cabinda sous protectorat portugais ?",
         "options": [
-          "Aucun (Un tel micro-État n'existe pas)",
-          "Andorre",
-          "Monaco",
-          "Liechtenstein"
+          "Le traité de Simulambuco",
+          "Le traité de Tordesillas",
+          "Le traité de Saragosse",
+          "Le traité de Lisbonne"
         ]
       },
       {
-        "inquiry": "La ville de Jungholz est une exclave autrichienne qui ne peut être rejointe par la terre que depuis quel pays ?",
+        "inquiry": "Quel mouvement séparatiste milite depuis longtemps pour l'indépendance de Cabinda vis-à-vis de l'Angola ?",
         "options": [
-          "Allemagne",
-          "Suisse",
-          "Italie",
-          "Liechtenstein"
+          "Le FLEC",
+          "L'UNITA",
+          "La RENAMO",
+          "La SWAPO"
         ]
       },
       {
-        "inquiry": "Quelle ville italienne est une enclave entièrement située en territoire suisse dans le canton du Tessin ?",
+        "inquiry": "Quel port namibien est resté une exclave sud-africaine après l'indépendance de la Namibie ?",
         "options": [
-          "Campione d'Italia",
-          "Santa Maria Maggiore",
-          "Livigno",
-          "Domodossola"
+          "Walvis Bay",
+          "Lüderitz",
+          "Swakopmund",
+          "Oranjemund"
         ]
       },
       {
-        "inquiry": "Point Roberts appartient à quel comté américain, bien qu'il en soit physiquement détaché par l'eau et par des terres canadiennes ?",
+        "inquiry": "Sur terre, l'exclave est-timoraise d'Oecusse est entourée par le territoire de quel pays ?",
         "options": [
-          "Comté de Whatcom",
-          "Comté de King",
-          "Comté de Snohomish",
-          "Comté de Skagit"
+          "L'Indonésie",
+          "L'Australie",
+          "La Papouasie-Nouvelle-Guinée",
+          "La Malaisie"
         ]
       },
       {
-        "inquiry": "Quelle région contestée entre l'Inde et le Pakistan fonctionne comme un différend territorial lourdement militariser impliquant historiquement plusieurs zones enclavées ?",
+        "inquiry": "Lifau, à Oecusse, est connue comme le premier établissement sur Timor de quelle puissance coloniale ?",
         "options": [
-          "Cachemire",
-          "Pendjab",
-          "Sindh",
-          "Baloutchistan"
+          "Le Portugal",
+          "Les Pays-Bas",
+          "L'Espagne",
+          "La Grande-Bretagne"
         ]
       },
       {
-        "inquiry": "Quel est le statut géographique unique de Baarle-Nassau et Baarle-Hertog ?",
+        "inquiry": "Le district brunéien de Temburong est séparé du reste du sultanat par le territoire de quel pays ?",
         "options": [
-          "Un réseau complexe d'enclaves et d'exclaves belges et néerlandaises imbriquées",
-          "Une zone démilitarisée entre la France et l'Allemagne",
-          "Un condominium gouverné conjointement par l'Espagne et le Portugal depuis le Moyen Âge",
-          "Une république séparatiste non reconnue en Europe de l'Est"
-        ]
-      },
-      {
-        "inquiry": "Quelle commune française est une célèbre exclave entièrement entourée par l'Espagne dans les Pyrénées ?",
-        "options": [
-          "Llívia",
-          "Perpignan",
-          "Andorre-la-Vieille",
-          "Hendaye"
-        ]
-      },
-      {
-        "inquiry": "Quelle est la classification d'une exclave séparée de la terre ferme uniquement par des eaux territoriales ?",
-        "options": [
-          "Semi-exclave",
-          "Péné-exclave",
-          "Micro-exclave",
-          "Enclave virtuelle"
-        ]
-      },
-      {
-        "inquiry": "Quel pays entoure complètement la cité-État indépendante de Monaco sur ses frontières terrestres ?",
-        "options": [
-          "France",
-          "Italie",
-          "Espagne",
-          "Suisse"
-        ]
-      },
-      {
-        "inquiry": "Quel est le nom de la zone insulaire/péninsulaire exclave russe liée contextuellement au lac Ladoga, bien que Kaliningrad soit la principale ?",
-        "options": [
-          "Dubki (près de l'Estonie)",
-          "Saint-Pétersbourg",
-          "Novaya Zemlya",
-          "Terre François-Josèphe"
-        ]
-      },
-      {
-        "inquiry": "Quelle exclave allemande est entièrement entourée par la Suisse et le Rhin ?",
-        "options": [
-          "Büsingen am Hochrhein",
-          "Constance",
-          "Kehl",
-          "Lörrach"
-        ]
-      },
-      {
-        "inquiry": "Quel pays contient l'exclave de Kuchi, entourée par l'Arménie ?",
-        "options": [
-          "Azerbaïdjan",
-          "Géorgie",
-          "Iran",
-          "Turkménistan"
-        ]
-      },
-      {
-        "inquiry": "Quel terme désigne une partie du territoire d'un pays géographiquement séparée de la partie principale par un territoire étranger ?",
-        "options": [
-          "Exclave",
-          "Enclave",
-          "District",
-          "Hors-sol"
-        ]
-      },
-      {
-        "inquiry": "L'enclave de Madang est associée à quelle région frontalière historique complexe entre l'Inde et le Bangladesh avant l'accord frontalier de 2015 ?",
-        "options": [
-          "Cooch Behar",
-          "Assam",
-          "Tripura",
-          "Bengale-Occidental continental"
-        ]
-      },
-      {
-        "inquiry": "Quelle était la particularité de la frontière entre l'Inde et le Bangladesh avant l'accord sur les frontières terrestres de 2015 concernant les enclaves ?",
-        "options": [
-          "Elle comprenait des contre-enclaves (des enclaves dans des enclaves, et même une enclave de troisième ordre)",
-          "Elle était totalement dépourvue de rivières ou de bornes",
-          "C'était la seule frontière au monde patrouillée par les Nations Unies",
-          "Elle interdisait à tous les citoyens de la traverser, même avec un passeport"
-        ]
-      },
-      {
-        "inquiry": "Quel pays abrite l'exclave de Barak, qui était entièrement entourée par le Kirghizistan ?",
-        "options": [
-          "Ouzbékistan",
-          "Tadjikistan",
-          "Turkménistan",
-          "Kazakhstan"
-        ]
-      },
-      {
-        "inquiry": "Quelle est la raison principale pour laquelle une exclave comme Ceuta existe sur la côte méditerranéenne de l'Afrique ?",
-        "options": [
-          "Conquête historique et conservation par la couronne espagnole remontant à la succession portugaise et à l'ère de la Reconquista",
-          "Un mandat des Nations Unies établi après la Seconde Guerre mondiale",
-          "Un accord de location signé avec l'Empire ottoman au XVIIIe siècle",
-          "Un référendum organisé par les résidents locaux dans les années 1990"
-        ]
-      },
-      {
-        "inquiry": "Quel pays abrite le village de Sassnitz et l'île de Rügen, qui ne sont ni l'un ni l'autre des exclaves, mais sont souvent confondues en raison de l'histoire des exclaves en Poméranie ?",
-        "options": [
-          "Allemagne",
-          "Pologne",
-          "Danemark",
-          "Suède"
-        ]
-      },
-      {
-        "inquiry": "Quel terme décrit un territoire entièrement entouré d'eau plutôt que de terres, bien qu'il ne corresponde pas à la définition traditionnelle de l'enclave terrestre ?",
-        "options": [
-          "Enclave maritime",
-          "Enclave insulaire",
-          "Exclave submergée",
-          "Péné-enclave aquatique"
-        ]
-      },
-      {
-        "inquiry": "La péninsule de Musandam sépare le golfe Persique de quelle étendue d'eau ?",
-        "options": [
-          "Golfe d'Oman",
-          "Mer Rouge",
-          "Mer d'Arabie",
-          "Mer Caspienne"
-        ]
-      },
-      {
-        "inquiry": "Quel pays entoure complètement l'enclave de Vorukh, qui appartient au Tadjikistan ?",
-        "options": [
-          "Kirghizistan",
-          "Ouzbékistan",
-          "Kazakhstan",
-          "Chine"
-        ]
-      },
-      {
-        "inquiry": "Quel est le statut de Gibraltar par rapport au Royaume-Uni et à l'Espagne ?",
-        "options": [
-          "Un territoire britannique d'outre-mer limitrophe de l'Espagne",
-          "Une communauté autonome d'Espagne gouvernée conjointement avec le Royaume-Uni",
-          "Un micro-État souverain reconnu par les Nations Unies",
-          "Une exclave du Portugal continental"
-        ]
-      },
-      {
-        "inquiry": "Quelle exclave américaine est créée par les méandres du fleuve Mississippi, ce qui la rend accessible par la terre uniquement par le Tennessee ?",
-        "options": [
-          "Le Kentucky Bend",
-          "La péninsule Delmarva",
-          "La péninsule supérieure",
-          "La bande de Point Roberts"
-        ]
-      },
-      {
-        "inquiry": "Quelle est la définition d'une « péné-enclave » (ou quasi-enclave) ?",
-        "options": [
-          "Un territoire qui serait une enclave s'il n'avait pas d'accès à la mer",
-          "Une enclave dont les frontières changent au gré des saisons en raison d'inondations",
-          "Un territoire entièrement entouré de montagnes plutôt que de frontières politiques",
-          "Une nation insulaire qui revendique la souveraineté sur les ports d'un autre pays"
-        ]
-      },
-      {
-        "inquiry": "Quel pays possède l'exclave de Temburong, complètement séparée de son district capital par une baie et un territoire étranger ?",
-        "options": [
-          "Brunéi",
-          "Malaisie",
-          "Indonésie",
+          "La Malaisie",
+          "L'Indonésie",
+          "Les Philippines",
           "Singapour"
         ]
       },
       {
-        "inquiry": "Qu'est qui distingue une enclave d'une exclave ?",
+        "inquiry": "Quel district malaisien du Sarawak s'étend entre Temburong et le reste du Brunei ?",
         "options": [
-          "Une enclave doit être entièrement entourée d'un seul territoire étranger, tandis qu'une exclave doit simplement être géographiquement détachée du corps principal de son propre pays",
-          "Une enclave est toujours une île, tandis qu'une exclave est toujours enclavée",
-          "Les enclaves sont reconnues par l'ONU, tandis que les exclaves sont illégales en droit international",
-          "Il n'y a aucune différence ; les termes sont des synonymes exacts"
+          "Limbang",
+          "Miri",
+          "Sibu",
+          "Kuching"
         ]
       },
       {
-        "inquiry": "Quelle ville enclave africaine faisait historiquement partie du Maroc, a été cédée à l'Espagne et reste un sujet majeur de discussion territoriale ?",
+        "inquiry": "Quel ouvrage ouvert en 2020 offre à Temburong une liaison routière directe avec le reste du Brunei ?",
         "options": [
-          "Ceuta (et Melilla)",
-          "Tanger",
-          "Casablanca",
-          "Marrakech"
+          "Le pont de Temburong",
+          "Le pont de Penang",
+          "Le pont Sultan Abdul Halim Muadzam Shah",
+          "Le pont de Padas"
         ]
       },
       {
-        "inquiry": "Quelle province canadienne crée presque une situation d'exclave pour certaines parties du Québec ou du Labrador en raison de délimitations frontalières historiques ?",
+        "inquiry": "Avant 2015, Dahala Khagrabari était célèbre comme le seul exemple au monde de quoi ?",
         "options": [
-          "Terre-Neuve-et-Labrador",
-          "Ontario",
-          "Manitoba",
-          "Colombie-Britannique"
+          "Une enclave de troisième ordre",
+          "Un condominium flottant",
+          "Une pène-exclave à marée",
+          "Un quadripoint partagé"
         ]
       },
       {
-        "inquiry": "Quel est le statut de Landmålsøya ou d'autres curiosités géographiques arctiques en matière d'exclaves politiques ?",
+        "inquiry": "Dahala Khagrabari était une enclave indienne dans une enclave bangladaise, elle-même dans une enclave indienne, située dans quel pays ?",
         "options": [
-          "Des reliefs côtiers inhabités, pas des exclaves politiques",
-          "Ils représentent des exclaves militaires secrètes de l'ère soviétique",
-          "Ce sont des condominiums conjoints régis par la Norvège et la Russie",
-          "Ce sont des micro-nations indépendantes reconnues par le Conseil de l'Arctique"
+          "Le Bangladesh",
+          "L'Inde",
+          "Le Népal",
+          "Le Bhoutan"
         ]
       },
       {
-        "inquiry": "Quelle enclave espagnole est située sur la côte nord de l'Afrique et partage une frontière avec le Maroc ?",
+        "inquiry": "Quel accord, appliqué en 2015, a permis l'échange des enclaves le long de la frontière indo-bangladaise ?",
         "options": [
-          "CEUTA",
-          "MELILLA",
-          "GIBRALTAR",
-          "TANGER"
+          "L'accord sur la frontière terrestre",
+          "Le traité de partage des eaux du Gange",
+          "Le traité des eaux de l'Indus",
+          "La déclaration de Tachkent"
+        ]
+      },
+      {
+        "inquiry": "Qu'ont pu faire en 2015 les habitants des enclaves échangées entre l'Inde et le Bangladesh ?",
+        "options": [
+          "Choisir la nationalité de l'un des deux pays",
+          "Voter simultanément aux élections des deux pays",
+          "Vivre sans impôts pendant dix ans",
+          "Garder une monnaie locale distincte"
+        ]
+      },
+      {
+        "inquiry": "Selon une légende populaire, les enclaves de Cooch Behar furent gagnées et perdues au cours de quel passe-temps ?",
+        "options": [
+          "Des parties d'échecs",
+          "Des courses de chevaux",
+          "Des concours de tir à l'arc",
+          "Des combats d'éléphants"
+        ]
+      },
+      {
+        "inquiry": "Quelle cité surpeuplée de Hong Kong est restée de jure une enclave chinoise en territoire britannique jusqu'à sa démolition dans les années 1990 ?",
+        "options": [
+          "La citadelle de Kowloon",
+          "Le village de Stanley",
+          "Le village fortifié de Kat Hing Wai",
+          "Lei Yue Mun"
+        ]
+      },
+      {
+        "inquiry": "L'exclave américaine de Point Roberts se trouve à l'extrémité d'une péninsule rattachée à quelle province canadienne ?",
+        "options": [
+          "La Colombie-Britannique",
+          "L'Alberta",
+          "Le Manitoba",
+          "L'Ontario"
+        ]
+      },
+      {
+        "inquiry": "Quel traité de 1846, prolongeant la frontière le long du 49e parallèle jusqu'au Pacifique, a coupé Point Roberts du reste des États-Unis ?",
+        "options": [
+          "Le traité de l'Oregon",
+          "Le traité de Gand",
+          "Le traité Webster-Ashburton",
+          "L'accord Rush-Bagot"
+        ]
+      },
+      {
+        "inquiry": "Les élèves plus âgés de Point Roberts traversent le Canada chaque jour d'école pour suivre les cours dans quelle ville de l'État de Washington ?",
+        "options": [
+          "Blaine",
+          "Seattle",
+          "Tacoma",
+          "Spokane"
+        ]
+      },
+      {
+        "inquiry": "L'Angle nord-ouest, accessible par voie terrestre uniquement via le Canada, appartient à quel État américain ?",
+        "options": [
+          "Le Minnesota",
+          "Le Dakota du Nord",
+          "Le Michigan",
+          "Le Wisconsin"
+        ]
+      },
+      {
+        "inquiry": "L'Angle nord-ouest remonte à une erreur cartographique inscrite dans quel traité de 1783 ?",
+        "options": [
+          "Le traité de Paris",
+          "Le traité de Gand",
+          "Le traité de Jay",
+          "Le traité de Versailles"
+        ]
+      },
+      {
+        "inquiry": "Comment les conducteurs entrant dans l'Angle nord-ouest depuis le Canada se déclarent-ils aux douanes américaines à Jim's Corner ?",
+        "options": [
+          "Par une borne de visiophonie",
+          "Par un poste-frontière tenu par des agents",
+          "Par un formulaire papier envoyé par courrier",
+          "Par un garde forestier au quai"
+        ]
+      },
+      {
+        "inquiry": "Le Kentucky Bend, exclave du Kentucky dans un méandre, est bordé par le Tennessee et par quel État de l'autre côté du fleuve ?",
+        "options": [
+          "Le Missouri",
+          "L'Arkansas",
+          "L'Illinois",
+          "L'Indiana"
+        ]
+      },
+      {
+        "inquiry": "Le Kentucky Bend se trouve dans une boucle de quel fleuve ?",
+        "options": [
+          "Le Mississippi",
+          "L'Ohio",
+          "Le Tennessee",
+          "Le Cumberland"
+        ]
+      },
+      {
+        "inquiry": "Marble Hill appartient légalement à Manhattan mais est physiquement rattaché à quel arrondissement de New York ?",
+        "options": [
+          "Le Bronx",
+          "Queens",
+          "Brooklyn",
+          "Staten Island"
+        ]
+      },
+      {
+        "inquiry": "Quelle voie d'eau, creusée en 1895, a d'abord séparé Marble Hill du reste de l'île de Manhattan ?",
+        "options": [
+          "Le canal maritime de la rivière Harlem",
+          "Le canal Érié",
+          "Le canal Gowanus",
+          "Le canal du cap Cod"
+        ]
+      },
+      {
+        "inquiry": "Après un arrêt de la Cour suprême de 1998, quelle île du port est surtout au New Jersey tandis que son noyau d'origine reste à New York ?",
+        "options": [
+          "Ellis Island",
+          "Liberty Island",
+          "Governors Island",
+          "Roosevelt Island"
+        ]
+      },
+      {
+        "inquiry": "Quelle province et quel territoire canadiens séparent l'Alaska des États-Unis contigus ?",
+        "options": [
+          "La Colombie-Britannique et le Yukon",
+          "L'Alberta et les Territoires du Nord-Ouest",
+          "Le Manitoba et le Nunavut",
+          "La Saskatchewan et le Yukon"
+        ]
+      },
+      {
+        "inquiry": "À quel pays les États-Unis ont-ils acheté l'exclave de l'Alaska en 1867 ?",
+        "options": [
+          "La Russie",
+          "La Grande-Bretagne",
+          "L'Espagne",
+          "La France"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale d'État américain sur le continent ne peut être atteinte par la route depuis le reste de l'Amérique du Nord ?",
+        "options": [
+          "Juneau",
+          "Helena",
+          "Anchorage",
+          "Fairbanks"
         ]
       }
     ]
