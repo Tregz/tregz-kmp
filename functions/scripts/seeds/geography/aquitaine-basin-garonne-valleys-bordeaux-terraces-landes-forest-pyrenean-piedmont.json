@@ -41,10 +41,10 @@
     {
       "inquiry": "What is the Gironde Estuary considered in terms of size among Western European river estuaries?",
       "options": [
-        "Largest estuary in Western Europe",
-        "Second largest",
-        "Third largest",
-        "Fifth largest"
+        "The largest",
+        "The second largest",
+        "The third largest",
+        "The fifth largest"
       ],
       "score": 0,
       "total": 0
@@ -118,7 +118,7 @@
     {
       "inquiry": "What is the largest man-made cultivated pine forest in Western Europe, covering nearly one million hectares in Aquitaine?",
       "options": [
-        "Landes Forest (Forêt des Landes)",
+        "Landes Forest",
         "Fontainebleau Forest",
         "Black Forest",
         "Sologne Forest"
@@ -129,7 +129,7 @@
     {
       "inquiry": "Which tree species dominates the plantations of the Landes Forest, chosen for drainage and resin extraction in the 19th century?",
       "options": [
-        "Maritime pine (Pinus pinaster)",
+        "Maritime pine",
         "Scots pine",
         "Aleppo pine",
         "Corsican pine"
@@ -162,7 +162,7 @@
     {
       "inquiry": "What is the tallest sand dune in Europe, located at the entrance to Arcachon Bay on the Atlantic coast of Aquitaine?",
       "options": [
-        "Dune of Pilat (Dune du Pilat)",
+        "Dune of Pilat",
         "Dune of Ammothines",
         "Dune of Bolonia",
         "Rubjerg Knude"
@@ -173,7 +173,7 @@
     {
       "inquiry": "What tidal triangular inland sea opening into the Atlantic is celebrated for oyster farming and the Île aux Oiseaux?",
       "options": [
-        "Arcachon Bay (Bassin d'Arcachon)",
+        "Arcachon Bay",
         "Morbihan Gulf",
         "Marennes-Oléron",
         "Bay of Bourgneuf"
@@ -239,7 +239,7 @@
     {
       "inquiry": "What gravelly soil formations along the left bank of the Gironde provide optimal heat retention and drainage for Cabernet Sauvignon?",
       "options": [
-        "Graves (Gravel terraces)",
+        "Graves",
         "Argilo-calcaire clays",
         "Alluvial silts",
         "Volcanic basalts"
@@ -250,7 +250,7 @@
     {
       "inquiry": "Which famous official wine classification was established at the request of Emperor Napoleon III for the Paris Exposition Universelle of 1855?",
       "options": [
-        "1855 Bordeaux Wine Classification",
+        "Classification of 1855",
         "Saint-Émilion Classification",
         "Graves Classification",
         "Crus Bourgeois"
@@ -305,8 +305,8 @@
     {
       "inquiry": "What microclimatic phenomenon creates the noble rot (Botrytis cinerea) necessary for Sauternes production?",
       "options": [
-        "Cold Ciron waters meeting the warmer Garonne producing autumn morning mists",
-        "Mediterranean sea breezes",
+        "Autumn mists where the cold Ciron meets the Garonne",
+        "Warm Mediterranean sea breezes funneled up the Garonne valley",
         "Pyrenean föhn winds",
         "Atlantic salt sprays"
       ],
@@ -371,7 +371,7 @@
     {
       "inquiry": "What historic lighthouse standing in the open sea at the entrance to the Gironde Estuary is known as the Versailles of the Sea?",
       "options": [
-        "Cordouan Lighthouse (Phare de Cordouan)",
+        "Phare de Cordouan",
         "Phare de la Coubre",
         "Phare de Grave",
         "Phare des Baleines"
@@ -459,7 +459,7 @@
     {
       "inquiry": "Which monumental red-brick fortified cathedral dominates the skyline of Albi on the Tarn River?",
       "options": [
-        "Cathedral of Saint Cecilia (Sainte-Cécile)",
+        "Cathedral of Sainte-Cécile",
         "Cathedral of Saint-Étienne",
         "Cathedral of Saint-Caprais",
         "Cathedral of Auch"
@@ -536,7 +536,7 @@
     {
       "inquiry": "What 19th-century canal was built alongside the Garonne from Toulouse to Castets-en-Dorthe to complete the Canal des Deux Mers?",
       "options": [
-        "Canal de Garonne (Canal latéral à la Garonne)",
+        "Canal de Garonne",
         "Canal du Midi",
         "Canal de Brienne",
         "Canal de Montech"
@@ -965,7 +965,7 @@
     {
       "inquiry": "What hot geothermal spring fountain in the center of Dax yields mineral-rich water at 64 degrees Celsius?",
       "options": [
-        "Fontaine Chaude (Source de la Néhe)",
+        "Fontaine Chaude",
         "Source des Yeux",
         "Bains du Rocher",
         "Thermes de César"
@@ -1053,7 +1053,7 @@
     {
       "inquiry": "What historic moniker is given to Toulouse due to the distinctive warm terracotta brick used across its monuments and mansions?",
       "options": [
-        "The Pink City (La Ville Rose)",
+        "The Pink City",
         "The Golden City",
         "The Crimson Citadel",
         "The Ochre Capital"
@@ -1075,9 +1075,9 @@
     {
       "inquiry": "What natural geological strait between the Pyrenean foothills and the Massif Central connects the Aquitaine Basin to the Mediterranean?",
       "options": [
-        "Lauragais Gap (Seuil de Naurouze)",
+        "Lauragais Gap",
         "Roncevaux Pass",
-        "Belfort Gap",
+        "Belfort Gap (Burgundian Gate)",
         "Poitou Gap"
       ],
       "score": 0,
@@ -1138,10 +1138,10 @@
       {
         "inquiry": "Quel rang occupe l'estuaire de la Gironde en superficie parmi les estuaires d'Europe occidentale ?",
         "options": [
-          "Plus grand estuaire d'Europe occidentale",
-          "Deuxième plus grand",
-          "Troisième plus grand",
-          "Cinquième plus grand"
+          "Le plus grand",
+          "Le deuxième plus grand",
+          "Le troisième plus grand",
+          "Le cinquième plus grand"
         ]
       },
       {
@@ -1210,7 +1210,7 @@
       {
         "inquiry": "Quelle essence de résineux domine les plantations des Landes, plantée au XIXe siècle pour assainir les marécages ?",
         "options": [
-          "Pin maritime (Pinus pinaster)",
+          "Pin maritime",
           "Pin sylvestre",
           "Pin d'Alep",
           "Pin laricio"
@@ -1354,8 +1354,8 @@
       {
         "inquiry": "Quel phénomène microclimatique favorise la pourriture noble (Botrytis cinerea) indispensable au Sauternes ?",
         "options": [
-          "La rencontre du Ciron froid et de la Garonne tiède créant des brumes matinales",
-          "Les brises marines méditerranéennes",
+          "Les brumes d'automne nées de la rencontre du Ciron et de la Garonne",
+          "Les brises marines méditerranéennes chaudes remontant la vallée de la Garonne",
           "Le vent de fœhn pyrénéen",
           "Les embruns atlantiques"
         ]
@@ -1543,7 +1543,7 @@
       {
         "inquiry": "Quel canal latéral creusé au XIXe siècle relie Toulouse à Castets-en-Dorthe pour achever la liaison fluviale des Deux-Mers ?",
         "options": [
-          "Canal de Garonne (Canal latéral à la Garonne)",
+          "Canal de Garonne",
           "Canal du Midi",
           "Canal de Brienne",
           "Canal de Montech"
@@ -1894,7 +1894,7 @@
       {
         "inquiry": "Quelle fontaine chaude au centre de Dax jaillit naturellement à une température de 64 °C depuis l'époque gallo-romaine ?",
         "options": [
-          "Fontaine Chaude (Source de la Néhe)",
+          "Fontaine Chaude",
           "Source des Yeux",
           "Bains du Rocher",
           "Thermes de César"
@@ -1986,7 +1986,7 @@
         "options": [
           "Seuil de Naurouze (Lauragais)",
           "Col de Roncevaux",
-          "Trouée de Belfort",
+          "Trouée de Belfort (Porte de Bourgogne)",
           "Seuil du Poitou"
         ]
       },

@@ -316,7 +316,7 @@
     {
       "inquiry": "What agricultural crop is internationally famous for thriving in the Thung Kula Ronghai saline plains across the Khorat Plateau?",
       "options": [
-        "Jasmine Rice (Hom Mali)",
+        "Jasmine Rice",
         "Robusta Coffee",
         "Durian Fruit",
         "Sugarcane"
@@ -426,9 +426,9 @@
     {
       "inquiry": "What mountain pass in Nakhon Ratchasima provides the primary highway and rail crossing between Bangkok and the Khorat Plateau?",
       "options": [
-        "Mittraphap Corridor (Dong Phaya Yen Pass)",
+        "Mittraphap Corridor",
         "Three Pagodas Pass",
-        "Khao San Pass",
+        "Khao San Mountain Pass",
         "Malepun Pass"
       ],
       "score": 0,
@@ -448,8 +448,8 @@
     {
       "inquiry": "What distinct seasonal wetland ecosystem along the Songkhram River is submerged annually during the monsoon and dries during the dry season?",
       "options": [
-        "Pa Bung Pa Tham Flooded Forests",
-        "Mangrove Swamps",
+        "Pa Bung Pa Tham Forests",
+        "Brackish Coastal Mangrove Swamps",
         "Peat Bogs",
         "Alpine Tundra"
       ],
@@ -470,10 +470,10 @@
     {
       "inquiry": "What unique geological feature at Sam Phan Bok in Ubon Ratchathani is revealed during the dry season along the Mekong River bed?",
       "options": [
-        "Grand Canyon of Thailand (3,000 Rock Holes)",
+        "Grand Canyon of Thailand",
         "Salt Flats",
         "Submerged Coral Reefs",
-        "Active Geysers"
+        "Active Hot Spring Geysers"
       ],
       "score": 0,
       "total": 0
@@ -492,7 +492,7 @@
     {
       "inquiry": "What traditional festival in Yasothon province celebrates the onset of the monsoon season with massive homemade gunpowder rockets?",
       "options": [
-        "Bun Bang Fai Rocket Festival",
+        "Bun Bang Fai",
         "Songkran Water Festival",
         "Yi Peng Lantern Festival",
         "Loi Krathong"
@@ -536,7 +536,7 @@
     {
       "inquiry": "What natural barrier makes navigation on the Mekong hazardous between Mukdahan and Ubon Ratchathani?",
       "options": [
-        "Rocky Rapids and Islets (Kaeng)",
+        "Rocky Rapids (Kaeng)",
         "Glacial Moraines",
         "Coral Atolls",
         "Mangrove Entanglements"
@@ -657,7 +657,7 @@
     {
       "inquiry": "What is the primary factor causing high seasonal water deficits and drought vulnerability on the Khorat Plateau?",
       "options": [
-        "Sandy Porous Soils With Low Moisture Retention",
+        "Sandy Porous Soils",
         "Lack of Any Monsoon Rain",
         "Excessive Glacial Melt",
         "Subterranean Magma Heat"
@@ -712,8 +712,8 @@
     {
       "inquiry": "What staple grain serves as the carbohydrate basis for everyday meals across the rural Khorat Plateau?",
       "options": [
-        "Sticky Glutinous Rice (Khao Niao)",
-        "Basmati Rice",
+        "Glutinous Rice",
+        "Long-grain Basmati Rice",
         "Millet",
         "Wheat Bread"
       ],
@@ -723,10 +723,10 @@
     {
       "inquiry": "What natural seasonal event causes dramatic fish migrations from Lake Tonle Sap up the Mekong and into the Mun River?",
       "options": [
-        "Monsoon Hydrological Flow Reversal",
+        "Monsoon Flow Reversal",
         "Oceanic Tsunami Waves",
         "Glacial Calving",
-        "Tectonic Uplift"
+        "Regional Tectonic Uplift"
       ],
       "score": 0,
       "total": 0
@@ -778,7 +778,7 @@
     {
       "inquiry": "What is the primary source of groundwater salinity in the Sakon Nakhon and Khorat basins?",
       "options": [
-        "Dissolution of Cretaceous Maha Sarakham Rock Salt Beds",
+        "Dissolution of Maha Sarakham Rock Salt",
         "Seawater Intrusion From the Gulf of Thailand",
         "Geothermal Brine Venting",
         "Agricultural Chemical Fertilizers"
@@ -800,10 +800,10 @@
     {
       "inquiry": "What mountain pass along the Thai-Lao border connects Mukdahan with the interior of Laos and Savannakhet province?",
       "options": [
-        "Mukdahan Friendship Bridge Crossing",
+        "Mukdahan Friendship Bridge",
         "Bokeo Pass",
         "Ban Houayxay Pass",
-        "Thakhek Crossing"
+        "Thakhek River Ferry Crossing"
       ],
       "score": 0,
       "total": 0
@@ -888,8 +888,8 @@
     {
       "inquiry": "Which mountain in Loei province features sharp limestone crags reminiscent of Guilin in China?",
       "options": [
-        "Suan Hin Pha Ngam (Kunming of Loei)",
-        "Phu Kradueng",
+        "Suan Hin Pha Ngam",
+        "Phu Kradueng Plateau",
         "Phu Ruea",
         "Phu Luang"
       ],
@@ -932,10 +932,10 @@
     {
       "inquiry": "Which mountain range acts as a rain shadow barrier to the Khorat Plateau during the southwest monsoon?",
       "options": [
-        "Dong Phaya Yen and Sankamphaeng Ranges",
+        "Dong Phaya Yen Range",
         "Himalayas",
         "Annamite Range",
-        "Barisan Mountains"
+        "Barisan Mountains of Sumatra"
       ],
       "score": 0,
       "total": 0
@@ -976,8 +976,8 @@
     {
       "inquiry": "What distinctive traditional weaving craft using mud-fermented indigo dye thrives in Sakon Nakhon?",
       "options": [
-        "Kram Indigo-Dyed Cotton",
-        "Golden Brocade",
+        "Kram Indigo Cotton",
+        "Golden Silk Brocade",
         "Pashmina Wool",
         "Batik Wax-Print"
       ],
@@ -1031,8 +1031,8 @@
     {
       "inquiry": "What type of rock strata forms the distinctive white and pink sandstone cliffs along the Mekong in Pha Taem?",
       "options": [
-        "Phu Phan and Sao Khua Sandstone Formations",
-        "Volcanic Basalt Columns",
+        "Phu Phan and Sao Khua Sandstones",
+        "Volcanic Basalt Columns of Cenozoic Age",
         "Precambrian Slate",
         "Travertine Terraces"
       ],
@@ -1363,7 +1363,7 @@
       {
         "inquiry": "Quelle culture agricole est renommee mondialement pour prospérer dans la plaine saline de Thung Kula Ronghai ?",
         "options": [
-          "Le Riz Jasmin (Hom Mali)",
+          "Le Riz Jasmin",
           "Le Cafe Robusta",
           "Le Durian",
           "La Canne a Sucre"
@@ -1453,9 +1453,9 @@
       {
         "inquiry": "Quel col de Nakhon Ratchasima assure le principal franchissement routier et ferroviaire entre Bangkok et le plateau de Khorat ?",
         "options": [
-          "Le Couloir de Mittraphap (Col de Dong Phaya Yen)",
+          "Le Couloir de Mittraphap",
           "Le Col des Trois Pagodes",
-          "Le Col de Khao San",
+          "Le Col de Montagne de Khao San",
           "Le Col de Malepun"
         ]
       },
@@ -1471,8 +1471,8 @@
       {
         "inquiry": "Quel ecosysteme humide saisonnier le long de la Songkhram est inonde lors de la mousson puis asseche en saison seche ?",
         "options": [
-          "Les Forets Inondees Pa Bung Pa Tham",
-          "Les Mangroves Cotieres",
+          "Les Forets Pa Bung Pa Tham",
+          "Les Mangroves Cotieres Saumatres",
           "Les Tourbieres Tourbeuses",
           "La Toundra Alpine"
         ]
@@ -1489,10 +1489,10 @@
       {
         "inquiry": "Quelle formation geologique a Sam Phan Bok a Ubon Ratchathani est devoilee a sec le long du lit du Mekong ?",
         "options": [
-          "Le Grand Canyon de Thailande (3 000 Cuvettes)",
+          "Le Grand Canyon de Thailande",
           "Des Salars Blancs",
           "Des Recifs Coralliens Immerges",
-          "Des Geysers Actifs"
+          "Des Geysers et Sources Chaudes Actifs"
         ]
       },
       {
@@ -1507,7 +1507,7 @@
       {
         "inquiry": "Quel festival traditionnel a Yasothon celebre l'arrivee de la mousson par le tir de fusees artisanales geantes ?",
         "options": [
-          "Le Festival des Fusees Bun Bang Fai",
+          "Bun Bang Fai",
           "La Fete de l'Eau Songkran",
           "Le Festival des Lanternes Yi Peng",
           "Loi Krathong"
@@ -1543,7 +1543,7 @@
       {
         "inquiry": "Quel obstacle naturel rend la navigation perilleuse sur le Mekong entre Mukdahan et Ubon Ratchathani ?",
         "options": [
-          "Les Rapides Rocheux et Ilots (Kaeng)",
+          "Les Rapides Rocheux (Kaeng)",
           "Les Moraines Glaciaires",
           "Les Atolls de Corail",
           "Les Enchevetrements de Mangroves"
@@ -1642,7 +1642,7 @@
       {
         "inquiry": "Quel facteur principal cause les deficits hydriques saisonniers et la vulnerabilite a la secheresse du plateau de Khorat ?",
         "options": [
-          "Des Sols Sableux Poreux a Faible Retention d'Eau",
+          "Des Sols Sableux Poreux",
           "L'absence Totale de Pluies de Mousson",
           "La Fonte Glaciaire Excessive",
           "La Chaleur Magmatique Souterraine"
@@ -1687,8 +1687,8 @@
       {
         "inquiry": "Quelle cereale de base sert de fondement glucidique aux repas quotidiens a travers le plateau de Khorat ?",
         "options": [
-          "Le Riz Gluant (Khao Niao)",
-          "Le Riz Basmati",
+          "Le Riz Gluant",
+          "Le Riz Basmati a Grain Long",
           "Le Millet",
           "Le Pain de Ble"
         ]
@@ -1696,10 +1696,10 @@
       {
         "inquiry": "Quel phenomene hydrologique saisonnier declenche des migrations de poissons du lac Tonle Sap vers le Mekong et la Mun ?",
         "options": [
-          "L'inversion Hydrologique de la Mousson",
+          "L'inversion du Courant de Mousson",
           "Les Vagues de Tsunami",
           "Le Velage Glaciaire",
-          "Le Soulevement Tectonique"
+          "Le Soulevement Tectonique Regional"
         ]
       },
       {
@@ -1741,7 +1741,7 @@
       {
         "inquiry": "Quelle est la source principale de salinite des nappes phreatiques dans les bassins de Sakon Nakhon et de Khorat ?",
         "options": [
-          "La Dissolution des Couches de Sel de Maha Sarakham",
+          "La Dissolution du Sel de Maha Sarakham",
           "L'intrusion Marine du Golfe de Thailande",
           "Les Sources Thermales Salines",
           "Les Engrais Chimiques Agricoles"
@@ -1762,7 +1762,7 @@
           "Le Pont de l'Amitie de Mukdahan",
           "Le Col de Bokeo",
           "Le Col de Ban Houayxay",
-          "Le Franchissement de Thakhek"
+          "Le Franchissement en Bac de Thakhek"
         ]
       },
       {
@@ -1831,8 +1831,8 @@
       {
         "inquiry": "Quel site karstique de la province de Loei presente des pitons calcaires rappelant Guilin en Chine ?",
         "options": [
-          "Suan Hin Pha Ngam (Le Kunming de Loei)",
-          "Phu Kradueng",
+          "Suan Hin Pha Ngam",
+          "Le Plateau de Phu Kradueng",
           "Phu Ruea",
           "Phu Luang"
         ]
@@ -1867,10 +1867,10 @@
       {
         "inquiry": "Quelle barriere montagneuse cree une ombre pluviometrique sur le plateau pendant la mousson du sud-ouest ?",
         "options": [
-          "Les Chaines de Dong Phaya Yen et Sankamphaeng",
+          "La Chaine de Dong Phaya Yen",
           "L'Himalaya",
           "La Chaine Annamitique",
-          "Les Monts Barisan"
+          "Les Monts Barisan de Sumatra"
         ]
       },
       {
@@ -1903,8 +1903,8 @@
       {
         "inquiry": "Quel artisanat de tissage traditionnel a la teinture d'indigo fermente prosperer a Sakon Nakhon ?",
         "options": [
-          "Le Coton Teint a l'Indigo Kram",
-          "Le Brocart Dore",
+          "Le Coton Indigo Kram",
+          "Le Brocart de Soie Dore",
           "La Laine Pashmina",
           "Le Batik a la Cire"
         ]
@@ -1948,8 +1948,8 @@
       {
         "inquiry": "Quelle strate rocheuse forme les falaises de gres blanc et rose le long du Mekong a Pha Taem ?",
         "options": [
-          "Les Formations de Gres de Phu Phan et Sao Khua",
-          "Les Colonnes de Basalte Volcanique",
+          "Les Gres de Phu Phan et Sao Khua",
+          "Les Colonnes de Basalte Volcanique Cenozoique",
           "L'ardoise Precambrienne",
           "Les Terrasses de Travertin"
         ]

@@ -41,9 +41,9 @@
     {
       "inquiry": "Which nearly circular, 3.4-kilometer-wide lake in northern Quebec's Ungava Peninsula fills an extraordinarily well-preserved meteorite impact crater formed 1.4 million years ago?",
       "options": [
-        "Pingualuit Crater Lake",
+        "Pingualuit Crater",
         "Manicouagan Reservoir",
-        "Couture Crater",
+        "Couture Crater Lake",
         "Mistastin Lake"
       ],
       "score": 0,
@@ -121,7 +121,7 @@
         "Lake Guatavita",
         "Lake Tota",
         "Lake Iguaque",
-        "Lake Fúquene"
+        "Laguna de Ubaque"
       ],
       "score": 0,
       "total": 0
@@ -132,7 +132,7 @@
         "Licancabur Crater Lake",
         "Laguna Verde",
         "Laguna Colorada",
-        "Ojos del Salado Lake"
+        "Ojos del Salado summit pool"
       ],
       "score": 0,
       "total": 0
@@ -141,7 +141,7 @@
       "inquiry": "At an altitude of 6,390 meters on the slopes of the world's highest active volcano, which permanent pool in the Andes is the highest body of water on Earth?",
       "options": [
         "Ojos del Salado pool",
-        "Licancabur lake",
+        "Licancabur summit lake",
         "Lake Titicaca",
         "Laguna Blanca"
       ],
@@ -217,7 +217,7 @@
     {
       "inquiry": "What famous twin caldera lakes on São Miguel Island in the Azores occupy the floor of a massive volcanic caldera, visually distinguished as Green and Blue lakes?",
       "options": [
-        "Sete Cidades (Lagoa Verde and Lagoa Azul)",
+        "Sete Cidades",
         "Lagoa do Fogo",
         "Lagoa das Furnas",
         "Lagoa do Congro"
@@ -228,7 +228,7 @@
     {
       "inquiry": "Which deep, protected crater lake in central São Miguel, Azores, occupies the summit of the Água de Pau stratovolcano, surrounded by endemic laurel cloud forests?",
       "options": [
-        "Lagoa do Fogo (Fire Lake)",
+        "Lagoa do Fogo",
         "Lagoa das Sete Cidades",
         "Lagoa das Furnas",
         "Lagoa do Canário"
@@ -305,7 +305,7 @@
     {
       "inquiry": "What is the name of the vast, shallow soda crater lake located inside the world's largest unbroken volcanic caldera in northern Tanzania?",
       "options": [
-        "Lake Magadi (Ngorongoro)",
+        "Lake Magadi",
         "Lake Natron",
         "Lake Eyasi",
         "Lake Manyara"
@@ -349,7 +349,7 @@
     {
       "inquiry": "Which scenic crater lake in the Oromia region of central Ethiopia sits at 3,000 meters elevation inside an extinct caldera, surrounded by hot springs and an ancient Orthodox monastery?",
       "options": [
-        "Lake Wenchi (Wonchi)",
+        "Lake Wenchi",
         "Lake Dendi",
         "Lake Bishoftu",
         "Lake Hayq"
@@ -395,7 +395,7 @@
       "options": [
         "Mount Kelimutu",
         "Mount Rinjani",
-        "Mount Bromo",
+        "Mount Lewotobi",
         "Mount Tambora"
       ],
       "score": 0,
@@ -481,7 +481,7 @@
     {
       "inquiry": "What famous deep crater lake atop sacred Paektu (Changbai) Mountain straddles the international border between China and North Korea?",
       "options": [
-        "Heaven Lake (Tianchi / Chonji)",
+        "Heaven Lake",
         "Lake Jingpo",
         "Lake Khasan",
         "Songhua Lake"
@@ -624,7 +624,7 @@
     {
       "inquiry": "What dramatic event occurred in 1996 at Kamchatka's Karymsky Lake when a submarine volcanic eruption wiped out all aquatic life and transformed the freshwater lake into a warm acidic cauldron?",
       "options": [
-        "A phreatomagmatic underwater eruption",
+        "A phreatomagmatic eruption",
         "A meteorite impact",
         "A massive limnic CO2 release",
         "A glacial dam failure"
@@ -646,9 +646,9 @@
     {
       "inquiry": "Which volcanic explosion craters along New Zealand's Tongariro Alpine Crossing feature brilliant, otherworldly turquoise-green pools colored by dissolved volcanic minerals?",
       "options": [
-        "Emerald Lakes (Ngarunui)",
+        "Emerald Lakes",
         "Blue Lake",
-        "Tama Lakes",
+        "Upper Tama Lake",
         "Red Crater"
       ],
       "score": 0,
@@ -712,7 +712,7 @@
     {
       "inquiry": "What two high-altitude crater lakes inside the dormant volcano Nevado de Toluca in Mexico sit at 4,200 meters, known as the Lakes of the Sun and Moon?",
       "options": [
-        "Laguna del Sol and Laguna de la Luna",
+        "Laguna del Sol and de la Luna",
         "Laguna Verde and Laguna Azul",
         "Laguna de Alchichica and Atexcac",
         "Laguna de Zempoala"
@@ -734,7 +734,7 @@
     {
       "inquiry": "The colossal 74,000-year-old supervolcanic eruption that created Lake Toba in Sumatra ejected roughly 2,800 cubic kilometers of magma, sparking which famous scientific theory?",
       "options": [
-        "The Toba catastrophe theory of a human genetic bottleneck",
+        "The Toba catastrophe theory",
         "The continental drift hypothesis",
         "The asteroid impact extinction theory",
         "The snowball Earth hypothesis"
@@ -756,8 +756,8 @@
     {
       "inquiry": "Which 7-kilometer-wide, 1-kilometer-deep caldera on Sumbawa Island, Indonesia, was formed by the cataclysmic April 1815 eruption that caused the global 'Year Without a Summer'?",
       "options": [
-        "Mount Tambora Caldera",
-        "Mount Krakatoa",
+        "Tambora caldera",
+        "Krakatoa caldera",
         "Mount Merapi",
         "Mount Galunggung"
       ],
@@ -767,7 +767,7 @@
     {
       "inquiry": "What vast circular lake system in Dalarna, central Sweden, was formed 377 million years ago by Europe's largest recognized meteorite impact?",
       "options": [
-        "The Siljan Ring (Lake Siljan)",
+        "Lake Siljan",
         "Lake Vättern",
         "Lake Vänern",
         "Lake Mälaren"
@@ -965,7 +965,7 @@
     {
       "inquiry": "Which crater lake in the Canary Islands, located at El Golfo on the island of Lanzarote, is a bright emerald-green lagoon nestled in a collapsed volcanic amphitheater?",
       "options": [
-        "Charco de los Clicos (Charco Verde)",
+        "Charco de los Clicos",
         "Jameos del Agua",
         "Cueva de los Verdes",
         "Caldera de Taburiente"
@@ -1138,9 +1138,9 @@
       {
         "inquiry": "Quel lac presque parfaitement circulaire du nord du Québec occupe un cratère d'impact météoritique remarquable formé il y a 1,4 million d'années ?",
         "options": [
-          "Le lac du cratère des Pingualuit",
+          "Le cratère des Pingualuit",
           "Le réservoir Manicouagan",
-          "Le cratère Couture",
+          "Le lac du cratère Couture",
           "Le lac Mistastin"
         ]
       },
@@ -1201,10 +1201,10 @@
       {
         "inquiry": "Quel lac de montagne circulaire sacré de Colombie a été le théâtre de la cérémonie d'intronisation muisca couverte d'or qui a inspiré le mythe de l'Eldorado ?",
         "options": [
-          "Le lac de Guatavita",
+          "Le lac Guatavita",
           "Le lac de Tota",
           "Le lac d'Iguaque",
-          "Le lac de Fúquene"
+          "La lagune d'Ubaque"
         ]
       },
       {
@@ -1213,14 +1213,14 @@
           "Le lac de cratère du Licancabur",
           "La laguna Verde",
           "La laguna Colorada",
-          "Le lac de l'Ojos del Salado"
+          "Le plan d'eau sommital de l'Ojos del Salado"
         ]
       },
       {
         "inquiry": "À une altitude de 6 390 mètres sur les flancs du plus haut volcan actif du monde, quel plan d'eau permanent des Andes est le plus élevé de la Terre ?",
         "options": [
-          "Le plan d'eau de l'Ojos del Salado",
-          "Le lac du Licancabur",
+          "La mare de l'Ojos del Salado",
+          "Le lac sommital du Licancabur",
           "Le lac Titicaca",
           "La laguna Blanca"
         ]
@@ -1282,7 +1282,7 @@
       {
         "inquiry": "Quels célèbres lacs jumeaux de l'île de São Miguel aux Açores occupent le fond d'une caldeira géante, distingués par leurs reflets vert et bleu ?",
         "options": [
-          "Sete Cidades (Lagoa Verde et Lagoa Azul)",
+          "Sete Cidades",
           "La Lagoa do Fogo",
           "La Lagoa das Furnas",
           "La Lagoa do Congro"
@@ -1291,7 +1291,7 @@
       {
         "inquiry": "Quel lac de cratère préservé du centre de São Miguel aux Açores occupe le sommet du stratovolcan Água de Pau au cœur d'une forêt de lauriers sauvages ?",
         "options": [
-          "La Lagoa do Fogo (lac de Feu)",
+          "La Lagoa do Fogo",
           "La Lagoa das Sete Cidades",
           "La Lagoa das Furnas",
           "La Lagoa do Canário"
@@ -1354,7 +1354,7 @@
       {
         "inquiry": "Quel est le nom du vaste lac de soude peu profond situé au fond de la plus grande caldeira volcanique intacte au monde dans le nord de la Tanzanie ?",
         "options": [
-          "Le lac Magadi (Ngorongoro)",
+          "Le lac Magadi",
           "Le lac Natron",
           "Le lac Eyasi",
           "Le lac Manyara"
@@ -1390,7 +1390,7 @@
       {
         "inquiry": "Quel pittoresque lac de cratère d'Éthiopie centrale se situe à 3 000 mètres au fond d'une caldeira éteinte abritant des sources chaudes et un monastère orthodoxe ?",
         "options": [
-          "Le lac Wenchi (Wonchi)",
+          "Le lac Wenchi",
           "Le lac Dendi",
           "Le lac Bishoftu",
           "Le lac Hayq"
@@ -1428,7 +1428,7 @@
         "options": [
           "Le mont Kelimutu",
           "Le mont Rinjani",
-          "Le mont Bromo",
+          "Le mont Lewotobi",
           "Le mont Tambora"
         ]
       },
@@ -1498,7 +1498,7 @@
       {
         "inquiry": "Quel célèbre lac de cratère profond au sommet du mont sacré Paektu (Changbai) chevauche la frontière entre la Chine et la Corée du Nord ?",
         "options": [
-          "Le lac Paradis (Tianchi / Chonji)",
+          "Le lac Paradis",
           "Le lac Jingpo",
           "Le lac Khasan",
           "Le lac Songhua"
@@ -1615,9 +1615,9 @@
       {
         "inquiry": "Quel événement spectaculaire s'est produit en 1996 au lac Karymski au Kamtchatka lorsqu'une éruption volcanique sous-lacustre a détruit toute vie aquatique ?",
         "options": [
-          "Une éruption phréatomagmatique sous-lacustre",
+          "Une éruption phréatomagmatique",
           "Un impact de météorite",
-          "Une éruption limnique de CO2",
+          "Une libération massive de CO2 limnique",
           "La rupture d'un barrage glaciaire"
         ]
       },
@@ -1633,9 +1633,9 @@
       {
         "inquiry": "Quels cratères d'explosion volcanique sur le Tongariro Alpine Crossing en Nouvelle-Zélande abritent des vasques d'un vert turquoise éclatant dues aux minéraux dissous ?",
         "options": [
-          "Les lacs Émeraude (Ngarunui)",
+          "Les lacs Émeraude",
           "Le lac Bleu",
-          "Les lacs Tama",
+          "Le lac supérieur de Tama",
           "Le Cratère rouge"
         ]
       },
@@ -1687,7 +1687,7 @@
       {
         "inquiry": "Quels deux lacs de cratère d'altitude dans le volcan endormi Nevado de Toluca au Mexique se trouvent à 4 200 mètres, appelés lagunes du Soleil et de la Lune ?",
         "options": [
-          "La lagune du Soleil et la lagune de la Lune",
+          "Les lagunes du Soleil et de la Lune",
           "La lagune Verte et la lagune Bleue",
           "La lagune d'Alchichica et d'Atexcac",
           "La lagune de Zempoala"
@@ -1705,7 +1705,7 @@
       {
         "inquiry": "La super-éruption volcanique survenue il y a 74 000 ans ayant formé le lac Toba à Sumatra a donné naissance à quelle célèbre hypothèse scientifique ?",
         "options": [
-          "La théorie de la catastrophe de Toba d'un goulot d'étranglement génétique humain",
+          "La théorie de la catastrophe de Toba",
           "L'hypothèse de la dérive des continents",
           "La théorie de l'extinction par astéroïde",
           "L'hypothèse de la Terre boule de neige"
@@ -1723,8 +1723,8 @@
       {
         "inquiry": "Quelle caldeira de 7 km de large sur l'île de Sumbawa en Indonésie a été formée par l'éruption d'avril 1815 qui a causé 'l'année sans été' dans le monde ?",
         "options": [
-          "La caldeira du mont Tambora",
-          "Le mont Krakatoa",
+          "La caldeira du Tambora",
+          "La caldeira du Krakatoa",
           "Le mont Merapi",
           "Le mont Galunggung"
         ]
@@ -1732,7 +1732,7 @@
       {
         "inquiry": "Quel vaste ensemble lacustre circulaire de Dalécarlie en Suède centrale a été formé il y a 377 millions d'années par le plus grand impact météoritique reconnu d'Europe ?",
         "options": [
-          "L'anneau de Siljan (lac Siljan)",
+          "Le lac Siljan",
           "Le lac Vättern",
           "Le lac Vänern",
           "Le lac Mälaren"
@@ -1894,7 +1894,7 @@
       {
         "inquiry": "Quel lac de cratère des îles Canaries, situé à El Golfo sur l'île de Lanzarote, est une lagune vert émeraude nichée dans un amphithéâtre volcanique effondré ?",
         "options": [
-          "Le Charco de los Clicos (Charco Verde)",
+          "Le Charco de los Clicos",
           "Les Jameos del Agua",
           "La Cueva de los Verdes",
           "La caldeira de Taburiente"

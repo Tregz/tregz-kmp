@@ -152,7 +152,7 @@
       "inquiry": "What is the name of the massive offshore natural gas reservoir shared between Qatar and Iran beneath the Persian Gulf?",
       "options": [
         "North Dome / South Pars",
-        "Ghawar Field",
+        "Ghawar Oil and Gas Field",
         "Safaniya Field",
         "Kish Gas Field"
       ],
@@ -239,7 +239,7 @@
     {
       "inquiry": "Which natural harbor and tidal inlet historically formed the commercial heart of Dubai, dividing Deira from Bur Dubai?",
       "options": [
-        "Dubai Creek (Khor Dubai)",
+        "Dubai Creek",
         "Kuwait Bay",
         "Khor Fakkan",
         "Muscat Bay"
@@ -294,10 +294,10 @@
     {
       "inquiry": "What distinctive geomorphological feature consists of hard, polished pebbles and gravel left behind after wind removes all fine sand in desert plains?",
       "options": [
-        "Desert pavement (reg)",
-        "Playa",
-        "Yardang",
-        "Ventifact"
+        "Desert pavement",
+        "Playa lake bed",
+        "Yardang ridges",
+        "Ventifact field"
       ],
       "score": 0,
       "total": 0
@@ -374,7 +374,7 @@
         "Stromatolites and microbial mats",
         "Ooids and pisolites",
         "Varves and dropstones",
-        "Banded iron formations"
+        "Banded iron formations and cherts"
       ],
       "score": 0,
       "total": 0
@@ -462,7 +462,7 @@
         "Wadi Al-Batin",
         "Wadi Rum",
         "Wadi Hanifa",
-        "Wadi Draa"
+        "Wadi Hadramawt"
       ],
       "score": 0,
       "total": 0
@@ -481,9 +481,9 @@
     {
       "inquiry": "What critical physiological adaptation enables Persian Gulf reef-building corals to survive summer sea surface temperatures exceeding 35 degrees Celsius?",
       "options": [
-        "Symbiosis with thermotolerant Symbiodiniaceae algae",
+        "Symbiosis with heat-tolerant algae",
         "Complete loss of calcification skeleton",
-        "Burrowing into mud sediments",
+        "Burrowing into muddy bottom sediments",
         "Nocturnal polyp dormancy"
       ],
       "score": 0,
@@ -503,7 +503,7 @@
     {
       "inquiry": "What term describes the massive linear sand ridges, often stretching unbroken for tens of kilometers, oriented parallel to the prevailing winds in the Rub' al Khali?",
       "options": [
-        "Seif dunes (linear dunes)",
+        "Seif dunes",
         "Parabolic dunes",
         "Transverse barchans",
         "Dome dunes"
@@ -536,7 +536,7 @@
     {
       "inquiry": "What is the primary water supply source for municipal and domestic consumption in coastal Persian Gulf cities such as Dubai, Doha, and Kuwait City?",
       "options": [
-        "Thermal and reverse osmosis seawater desalination",
+        "Seawater desalination",
         "Glacial meltwater pipelines",
         "Rainwater catchment reservoirs",
         "Deep perennial freshwater lakes"
@@ -558,7 +558,7 @@
     {
       "inquiry": "What is the name of the colossal sand dune near Liwa Oasis in the UAE, rising over 300 meters, famous for desert hill climbs?",
       "options": [
-        "Moreeb Dune (Tal Moreeb)",
+        "Moreeb Dune",
         "Dune 45",
         "Big Red",
         "Star Dune of Hassi"
@@ -602,7 +602,7 @@
     {
       "inquiry": "What famous 400-year-old solitary tree thrives in the barren heart of Bahrain's desert without any apparent water source?",
       "options": [
-        "Tree of Life (Shajarat-al-Hayah)",
+        "Tree of Life",
         "Arbre du Ténéré",
         "Lone Cypress",
         "Hyperion"
@@ -613,8 +613,8 @@
     {
       "inquiry": "What is the highest natural elevation in Bahrain, reaching an altitude of roughly 134 meters above sea level?",
       "options": [
-        "Jabal ad Dukhan (Mountain of Smoke)",
-        "Jabal Hafeet",
+        "Jabal ad Dukhan",
+        "Jabal Hafeet of Al Ain",
         "Jebel Jais",
         "Jabal Sawda"
       ],
@@ -679,10 +679,10 @@
     {
       "inquiry": "Which small island in the Strait of Hormuz housed a mid-19th-century British telegraph repeater station, giving rise to the idiom 'go round the bend'?",
       "options": [
-        "Telegraph Island (Jazirat al Maqlab)",
+        "Telegraph Island",
         "Kish Island",
         "Larak Island",
-        "Hengam Island"
+        "Greater Tunb Island"
       ],
       "score": 0,
       "total": 0
@@ -712,10 +712,10 @@
     {
       "inquiry": "What is the primary migratory feeding ground for thousands of greater flamingos along the coastal shoreline of Dubai?",
       "options": [
-        "Ras Al Khor Wildlife Sanctuary",
+        "Ras Al Khor Sanctuary",
         "Sir Bani Yas Reserve",
         "Wasit Wetland Centre",
-        "Al Wathba Wetland"
+        "Al Wathba Wetland Reserve"
       ],
       "score": 0,
       "total": 0
@@ -800,7 +800,7 @@
     {
       "inquiry": "Which sand-dwelling gazelle species is native to the dune environments of the Rub' al Khali and Arabian deserts?",
       "options": [
-        "Sand gazelle (Gazella marica)",
+        "Sand gazelle",
         "Dorcas gazelle",
         "Thomson's gazelle",
         "Springbok"
@@ -833,7 +833,7 @@
     {
       "inquiry": "What is the name of the desert cat species native to the rocky and sandy terrains of the Arabian Peninsula, recognizable by its tufted ears?",
       "options": [
-        "Caracal (Caracal caracal schmitzi)",
+        "Caracal",
         "Sand cat (Felis margarita)",
         "Serval",
         "Cheetah"
@@ -844,7 +844,7 @@
     {
       "inquiry": "Which tiny feline species specifically adapted to soft sand dunes features thick foot pads covered in fur to traverse scorching desert sand?",
       "options": [
-        "Sand cat (Felis margarita)",
+        "Sand cat",
         "Wildcat",
         "Ocelot",
         "Geoffroy's cat"
@@ -921,7 +921,7 @@
     {
       "inquiry": "Which bird of prey is culturally celebrated across the Arabian Gulf, traditionally used for hunting houbara bustards and desert hares?",
       "options": [
-        "Saker falcon and Peregrine falcon",
+        "Saker falcon",
         "Golden eagle",
         "Barn owl",
         "Red-tailed hawk"
@@ -954,7 +954,7 @@
     {
       "inquiry": "Which shallow coastal embayment between the UAE and Qatar is an essential nursery ground for shrimp and commercial fish species?",
       "options": [
-        "Gulf of Salwa and coastal shoals",
+        "Gulf of Salwa",
         "Kuwait Bay",
         "Khor Fakkan",
         "Strait of Hormuz"
@@ -976,7 +976,7 @@
     {
       "inquiry": "Which modern city in Qatar is the epicenter of the nation's massive offshore liquefied natural gas processing industry?",
       "options": [
-        "Ras Laffan Industrial City",
+        "Ras Laffan",
         "Doha",
         "Al Wakrah",
         "Mesaieed"
@@ -1020,7 +1020,7 @@
     {
       "inquiry": "What unique geological feature on Sir Bani Yas island and other Gulf islands is responsible for piercing overlying sediments and creating localized hills?",
       "options": [
-        "Hormuz salt diapirs (salt plugs)",
+        "Hormuz salt diapirs",
         "Basaltic cinder cones",
         "Kimberlite pipes",
         "Granitic inselbergs"
@@ -1031,7 +1031,7 @@
     {
       "inquiry": "Which marine mammal species, known for visiting Persian Gulf waters during migration, is the largest living fish in the world?",
       "options": [
-        "Whale shark (Rhincodon typus)",
+        "Whale shark",
         "Basking shark",
         "Great white shark",
         "Manta ray"
@@ -1053,10 +1053,10 @@
     {
       "inquiry": "Which large wetland marsh system located in southern Iraq at the head of the Persian Gulf is recognized as a UNESCO World Heritage site?",
       "options": [
-        "Mesopotamian Marshes (Hawizeh and Hammar marshes)",
+        "Mesopotamian Marshes",
         "Pantanal",
         "Everglades",
-        "Okavango Delta"
+        "Okavango Delta of Botswana"
       ],
       "score": 0,
       "total": 0
@@ -1075,10 +1075,10 @@
     {
       "inquiry": "Which venomous viper with horn-like scales above its eyes is a master of sidewinding locomotion across the hot sand dunes of eastern Arabia?",
       "options": [
-        "Arabian horned viper (Cerastes gasperettii)",
+        "Arabian horned viper",
         "Saw-scaled viper",
         "Puff adder",
-        "Desert black cobra"
+        "Arabian desert black cobra"
       ],
       "score": 0,
       "total": 0
@@ -1229,7 +1229,7 @@
         "inquiry": "Quel est le nom de l'immense gisement de gaz naturel sous-marin partagé entre le Qatar et l'Iran sous le golfe Persique ?",
         "options": [
           "North Dome / South Pars",
-          "Champ de Ghawar",
+          "Champ pétrolier et gazier de Ghawar",
           "Champ de Safaniya",
           "Champ gazier de Kish"
         ]
@@ -1300,7 +1300,7 @@
       {
         "inquiry": "Quel port naturel et bras de mer historique constituait le cœur commercial de Dubaï, séparant Deira de Bur Dubaï ?",
         "options": [
-          "Dubaï Creek (Khor Dubaï)",
+          "Dubaï Creek",
           "Baie de Koweït",
           "Khor Fakkan",
           "Baie de Mascate"
@@ -1345,10 +1345,10 @@
       {
         "inquiry": "Quelle formation géomorphologique consiste en un pavage de cailloux et graviers polis résiduels après l'érosion éolienne du sable fin ?",
         "options": [
-          "Reg (pavement désertique)",
-          "Playa",
-          "Yardang",
-          "Ventifact"
+          "Reg désertique",
+          "Lit de playa",
+          "Crêtes de yardangs",
+          "Champ de ventifacts"
         ]
       },
       {
@@ -1411,7 +1411,7 @@
           "Stromatolithes et tapis microbiens",
           "Ooïdes et pisolithes",
           "Varves et dropstones",
-          "Formations de fer rubané"
+          "Formations de fer rubané et cherts"
         ]
       },
       {
@@ -1483,7 +1483,7 @@
           "Oued Al-Batin",
           "Oued Rum",
           "Oued Hanifa",
-          "Oued Draa"
+          "Oued Hadramaout"
         ]
       },
       {
@@ -1498,9 +1498,9 @@
       {
         "inquiry": "Quelle adaptation physiologique essentielle permet aux coraux du golfe Persique de survivre à des températures de surface estivales dépassant 35 °C ?",
         "options": [
-          "Symbiose avec des algues Symbiodiniaceae thermotolérantes",
+          "Symbiose avec des algues thermotolérantes",
           "Perte totale du squelette calcaire",
-          "Enfouissement dans les sédiments vaseux",
+          "Enfouissement dans les sédiments vaseux du fond",
           "Dormance nocturne des polypes"
         ]
       },
@@ -1516,7 +1516,7 @@
       {
         "inquiry": "Quel terme désigne les vastes crêtes de sable linéaires, s'étendant souvent sur des dizaines de kilomètres parallèlement aux vents dominants dans le Rub al-Khali ?",
         "options": [
-          "Dunes seif (dunes linéaires)",
+          "Dunes seif",
           "Dunes paraboliques",
           "Barkhanes transversales",
           "Dunes en dôme"
@@ -1543,7 +1543,7 @@
       {
         "inquiry": "Quelle est la principale source d'approvisionnement en eau pour la consommation municipale et domestique dans les villes côtières du golfe Persique ?",
         "options": [
-          "Dessalement d'eau de mer thermique et par osmose inverse",
+          "Dessalement de l'eau de mer",
           "Aqueducs d'eau de fonte glaciaire",
           "Réservoirs de captage d'eau de pluie",
           "Lacs d'eau douce profonds pérennes"
@@ -1561,7 +1561,7 @@
       {
         "inquiry": "Quel est le nom de la dune géante près de l'oasis de Liwa aux Émirats, haute de plus de 300 mètres, réputée pour ses courses d'ascension ?",
         "options": [
-          "Dune de Moreeb (Tal Moreeb)",
+          "Dune de Moreeb",
           "Dune 45",
           "Big Red",
           "Dune étoilée d'Hassi"
@@ -1597,7 +1597,7 @@
       {
         "inquiry": "Quel célèbre arbre solitaire vieux de 400 ans prospère dans le cœur aride du désert de Bahreïn sans source d'eau apparente ?",
         "options": [
-          "Arbre de Vie (Shajarat-al-Hayah)",
+          "Arbre de Vie",
           "Arbre du Ténéré",
           "Cyprès solitaire",
           "Hyperion"
@@ -1606,8 +1606,8 @@
       {
         "inquiry": "Quel est le point culminant naturel de Bahreïn, atteignant une altitude d'environ 134 mètres au-dessus du niveau de la mer ?",
         "options": [
-          "Jabal ad Dukhan (Montagne de fumée)",
-          "Jabal Hafeet",
+          "Jabal ad Dukhan",
+          "Jabal Hafeet d'Al Ain",
           "Jebel Jais",
           "Jabal Sawda"
         ]
@@ -1660,10 +1660,10 @@
       {
         "inquiry": "Quelle petite île du détroit d'Ormuz abritait au XIXe siècle une station télégraphique britannique réputée éprouvante pour les opérateurs ?",
         "options": [
-          "Île du Télégraphe (Jazirat al Maqlab)",
+          "Île du Télégraphe",
           "Île de Kish",
           "Île de Larak",
-          "Île de Hengam"
+          "Île de la Grande Tunb"
         ]
       },
       {
@@ -1687,7 +1687,7 @@
       {
         "inquiry": "Quel est le principal site d'hivernage et d'alimentation pour des milliers de flamants roses le long de la côte de Dubaï ?",
         "options": [
-          "Sanctuaire faunique de Ras Al Khor",
+          "Sanctuaire de Ras Al Khor",
           "Réserve de Sir Bani Yas",
           "Centre des zones humides de Wasit",
           "Zone humide d'Al Wathba"
@@ -1759,7 +1759,7 @@
       {
         "inquiry": "Quelle espèce de gazelle inféodée au sable est indigène des milieux dunaires du Rub al-Khali et des déserts arabiques ?",
         "options": [
-          "Gazelle des sables (Gazella marica)",
+          "Gazelle des sables",
           "Gazelle dorcas",
           "Gazelle de Thomson",
           "Springbok"
@@ -1786,7 +1786,7 @@
       {
         "inquiry": "Quel félin sauvage indigène des terrains rocailleux et sablonneux de la péninsule Arabique est reconnaissable à ses oreilles surmontées d'un pinceau ?",
         "options": [
-          "Caracal (Caracal caracal schmitzi)",
+          "Caracal",
           "Chat des sables (Felis margarita)",
           "Serval",
           "Guépard"
@@ -1795,7 +1795,7 @@
       {
         "inquiry": "Quel petit félin parfaitement adapté aux dunes de sable possède des coussinets recouverts d'une épaisse fourrure isolante thermique ?",
         "options": [
-          "Chat des sables (Felis margarita)",
+          "Chat des sables",
           "Chat sauvage",
           "Ocelot",
           "Chat de Geoffroy"
@@ -1858,7 +1858,7 @@
       {
         "inquiry": "Quel rapace est célébré culturellement dans le golfe Persique, traditionnellement dressé pour chasser l'outarde houbara et le lièvre du désert ?",
         "options": [
-          "Faucon sacre et faucon pèlerin",
+          "Faucon sacre",
           "Aigle royal",
           "Chouette effraie",
           "Buse à queue rousse"
@@ -1885,7 +1885,7 @@
       {
         "inquiry": "Quelle baie côtière peu profonde entre les Émirats et le Qatar constitue une zone de nourricerie essentielle pour les crevettes et poissons ?",
         "options": [
-          "Golfe de Salwa et hauts-fonds côtiers",
+          "Golfe de Salwa",
           "Baie de Koweït",
           "Khor Fakkan",
           "Détroit d'Ormuz"
@@ -1903,7 +1903,7 @@
       {
         "inquiry": "Quelle ville moderne du Qatar est le cœur industriel du traitement et de l'exportation massive du gaz naturel liquéfié ?",
         "options": [
-          "Cité industrielle de Ras Laffan",
+          "Ras Laffan",
           "Doha",
           "Al Wakrah",
           "Mesaieed"
@@ -1939,7 +1939,7 @@
       {
         "inquiry": "Quelle formation géologique particulière sur l'île de Sir Bani Yas perce les sédiments sus-jacents pour créer des collines isolées ?",
         "options": [
-          "Diapirs de sel de la série d'Ormuz (dômes de sel)",
+          "Diapirs de sel d'Ormuz",
           "Cônes de scories basaltiques",
           "Cheminées de kimberlite",
           "Inselbergs granitiques"
@@ -1948,7 +1948,7 @@
       {
         "inquiry": "Quelle espèce de poisson pélagique, le plus grand poisson vivant au monde, fréquente régulièrement les eaux du golfe Persique lors de ses migrations ?",
         "options": [
-          "Requin-baleine (Rhincodon typus)",
+          "Requin-baleine",
           "Requin pèlerin",
           "Grand requin blanc",
           "Raie manta"
@@ -1966,10 +1966,10 @@
       {
         "inquiry": "Quel grand système de marais situé dans le sud de l'Irak à la tête du golfe Persique est inscrit au patrimoine mondial de l'UNESCO ?",
         "options": [
-          "Marais de Mésopotamie (marais de Hawizeh et Hammar)",
+          "Marais de Mésopotamie",
           "Pantanal",
           "Everglades",
-          "Delta de l'Okavango"
+          "Delta de l'Okavango au Botswana"
         ]
       },
       {
@@ -1984,10 +1984,10 @@
       {
         "inquiry": "Quelle vipère venimeuse dotée d'écailles en forme de cornes au-dessus des yeux se déplace par déroulement latéral sur les dunes d'Arabie ?",
         "options": [
-          "Vipère à cornes d'Arabie (Cerastes gasperettii)",
+          "Vipère à cornes d'Arabie",
           "Échide carénée",
           "Vipère heurtante",
-          "Cobra noir du désert"
+          "Cobra noir du désert d'Arabie"
         ]
       },
       {

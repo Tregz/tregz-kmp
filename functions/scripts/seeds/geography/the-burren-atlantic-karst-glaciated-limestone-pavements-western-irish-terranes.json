@@ -9,9 +9,9 @@
       "inquiry": "What type of bedrock forms the exposed glaciated pavement landscape of the Burren in western Ireland?",
       "options": [
         "Carboniferous limestone",
-        "Cretaceous chalk",
+        "Cretaceous chalk and flint",
         "Precambrian gneiss",
-        "Silurian slate"
+        "Silurian slate and greywacke"
       ],
       "score": 0,
       "total": 0
@@ -30,7 +30,7 @@
     {
       "inquiry": "What geological term refers to the deep, narrow vertical dissolution fissures that separate limestone clints?",
       "options": [
-        "Griikes (grikes)",
+        "Grikes",
         "Clints",
         "Sinkholes",
         "Poljes"
@@ -42,9 +42,9 @@
       "inquiry": "What unique Irish geological feature consists of a seasonal, disappearing lake in limestone hollows fed and drained by subterranean conduits?",
       "options": [
         "Turlough",
-        "Loch",
+        "Lough",
         "Tarn",
-        "Corrie"
+        "Corrie lake"
       ],
       "score": 0,
       "total": 0
@@ -55,7 +55,7 @@
         "Poulnabrone Dolmen",
         "Lanyon Quoit",
         "Brownshill Dolmen",
-        "Legananny Dolmen"
+        "Proleek Portal Dolmen"
       ],
       "score": 0,
       "total": 0
@@ -85,8 +85,8 @@
     {
       "inquiry": "What famous botanical paradox characterizes the Burren, where plants from divergent climatic zones flourish side by side?",
       "options": [
-        "Coexistence of Arctic-alpine and Mediterranean plant species",
-        "Dominance of tropical palm species in peat bogs",
+        "Arctic-alpine and Mediterranean plants side by side",
+        "Dominance of tropical palm species in the upland peat bogs",
         "Growth of desert cacti on permafrost soils",
         "Absence of all vascular plant life"
       ],
@@ -107,9 +107,9 @@
     {
       "inquiry": "Which Arctic-alpine dwarf shrub with creamy white eight-petaled blossoms forms extensive mats across the exposed limestone pavement?",
       "options": [
-        "Mountain avens (Dryas octopetala)",
+        "Mountain avens",
         "Bearberry",
-        "Bog bilberry",
+        "Purple saxifrage",
         "Moss campion"
       ],
       "score": 0,
@@ -118,7 +118,7 @@
     {
       "inquiry": "Which Mediterranean fern species finds a humid, frost-free sanctuary within the sheltered, microclimatic depths of the Burren's grikes?",
       "options": [
-        "Maidenhair fern (Adiantum capillus-veneris)",
+        "Maidenhair fern",
         "Bracken fern",
         "Hart's-tongue fern",
         "Royal fern"
@@ -162,7 +162,7 @@
     {
       "inquiry": "Which sea cave system near Doolin boasts the Great Stalactite, one of the longest free-hanging stalactites in the world at 7.3 meters?",
       "options": [
-        "Doolin Cave (Pol an Ionain)",
+        "Doolin Cave",
         "Aillwee Cave",
         "Pollnagollum",
         "Mitchelstown Cave"
@@ -173,10 +173,10 @@
     {
       "inquiry": "What is the longest explored cave system in Ireland, extending over 16 kilometers beneath the slopes of Slieve Elva?",
       "options": [
-        "Pollnagollum-Poulelva system",
+        "Pollnagollum-Poulelva",
         "Marble Arch Caves",
         "Aillwee Cave",
-        "Crag Cave"
+        "Mitchelstown Cave system"
       ],
       "score": 0,
       "total": 0
@@ -185,7 +185,7 @@
       "inquiry": "Which world-famous sea cliffs, rising 214 meters above the crashing Atlantic ocean, lie on the southwestern edge of the Burren region?",
       "options": [
         "Cliffs of Moher",
-        "Slieve League",
+        "Slieve League Cliffs",
         "Horn Head",
         "Achill Head"
       ],
@@ -195,9 +195,9 @@
     {
       "inquiry": "What type of sedimentary rock strata, rich in fossilized trace trackways of crawling organisms, form the sheer vertical face of the Cliffs of Moher?",
       "options": [
-        "Namurian flagstones, siltstones, and shales (Moher Flags)",
+        "Namurian flagstones, siltstones and shales",
         "Carboniferous limestone only",
-        "Tertiary flood basalt",
+        "Tertiary flood basalt lavas and red laterites",
         "Old Red Sandstone"
       ],
       "score": 0,
@@ -206,7 +206,7 @@
     {
       "inquiry": "Which group of three rocky limestone islands in Galway Bay forms a direct seaward geological continuation of the Burren plateau?",
       "options": [
-        "Aran Islands (Inis Mór, Inis Meáin, Inis Oírr)",
+        "Aran Islands",
         "Blasket Islands",
         "Skellig Islands",
         "Tory Islands"
@@ -217,7 +217,7 @@
     {
       "inquiry": "Which monumental semi-circular prehistoric drystone hillfort perches on the edge of a 100-meter sheer cliff on Inis Mór in the Aran Islands?",
       "options": [
-        "Dún Aonghasa (Dun Aengus)",
+        "Dún Aonghasa",
         "Dún Chonchúir",
         "Caherconnell",
         "Staigue Fort"
@@ -228,10 +228,10 @@
     {
       "inquiry": "Which exceptionally well-preserved circular stone ringfort (cashel) in the Burren dates from the 10th to 12th century and is open to visitors?",
       "options": [
-        "Caherconnell Stone Fort",
+        "Caherconnell Fort",
         "Cahermacnaghten",
         "Grianan of Aileach",
-        "Dunbeg Fort"
+        "Dunbeg Promontory Fort"
       ],
       "score": 0,
       "total": 0
@@ -264,7 +264,7 @@
         "Lisdoonvarna",
         "Ennistymon",
         "Doolin",
-        "Lahinch"
+        "Ballyvaughan"
       ],
       "score": 0,
       "total": 0
@@ -274,7 +274,7 @@
       "options": [
         "Kilfenora",
         "Kinvara",
-        "Gort",
+        "Ennistymon",
         "Corofin"
       ],
       "score": 0,
@@ -319,7 +319,7 @@
         "Dunguaire Castle",
         "Oranmore Castle",
         "Aughty Castle",
-        "Arkin's Castle"
+        "Ballyportry Castle"
       ],
       "score": 0,
       "total": 0
@@ -338,10 +338,10 @@
     {
       "inquiry": "What type of rare limestone dissolution feature forms shallow, saucer-like circular rock basins on exposed horizontal clints?",
       "options": [
-        "Kamenitzas (solution pans)",
+        "Kamenitzas",
         "Sinkholes",
         "Grikes",
-        "Cockpits"
+        "Rinnenkarren"
       ],
       "score": 0,
       "total": 0
@@ -360,10 +360,10 @@
     {
       "inquiry": "Which rare, pale orchid species of Mediterranean origin grows in the Burren, producing dense spikes of tiny greenish-white blossoms?",
       "options": [
-        "Dense-flowered orchid (Neotinea maculata)",
+        "Dense-flowered orchid",
         "Fly orchid",
         "Bee orchid",
-        "Frog orchid"
+        "Lesser butterfly-orchid"
       ],
       "score": 0,
       "total": 0
@@ -371,7 +371,7 @@
     {
       "inquiry": "Which delicate pink orchid species blooms in limestone pastures and scrub margins in the Burren from May to July?",
       "options": [
-        "Early purple orchid (Orchis mascula)",
+        "Early purple orchid",
         "Heath spotted-orchid",
         "Marsh helleborine",
         "Bog orchid"
@@ -437,8 +437,8 @@
     {
       "inquiry": "What type of traditional stone wall, built without mortar with deliberate open spaces between boulders to withstand Atlantic gales, ribbons the Burren?",
       "options": [
-        "Drystone walls (single-stone lace walls)",
-        "Mortared ashlar walls",
+        "Single-stone lace drystone walls",
+        "Mortared ashlar walls with lime render",
         "Turf-faced earthen banks",
         "Brick walls"
       ],
@@ -449,7 +449,7 @@
       "inquiry": "Which ancient school of traditional Gaelic Brehon law operated inside the circular stone ringfort of Cahermacnaghten until the 17th century?",
       "options": [
         "O'Davoren Law School",
-        "O'Flaherty Academy",
+        "O'Flaherty Bardic Academy",
         "MacNamara College",
         "O'Brien Law Clan"
       ],
@@ -459,7 +459,7 @@
     {
       "inquiry": "Which historic medieval monastic site in south Galway just north of the Burren features the tallest ancient round tower in Ireland, standing over 34 meters high?",
       "options": [
-        "Kilmacduagh Monastery",
+        "Kilmacduagh",
         "Clonmacnoise",
         "Glendalough",
         "Monasterboice"
@@ -525,7 +525,7 @@
     {
       "inquiry": "Which tiny green, purple, and yellow predatory insect, the Burren green moth, is found in the British Isles uniquely on the limestone of the Burren?",
       "options": [
-        "Burren green moth (Calamia tridens)",
+        "Burren green moth",
         "Wood white butterfly",
         "Pearl-bordered fritillary",
         "Burnet moth"
@@ -536,7 +536,7 @@
     {
       "inquiry": "What is the Irish Gaelic origin of the word 'Burren' (Boireann), which accurately describes its physical geomorphology?",
       "options": [
-        "A rocky place / great rock",
+        "A rocky place",
         "The valley of water",
         "The green meadow",
         "The windy mountain"
@@ -569,7 +569,7 @@
     {
       "inquiry": "What rare, primitive freshwater crustacean, adapted to temporary pools, thrives in the seasonal floodwaters of Burren turloughs?",
       "options": [
-        "Fairy shrimp (Tanymastix stagnalis)",
+        "Fairy shrimp",
         "Triops cancriformis",
         "Daphnia pulex",
         "Gammarus duebeni"
@@ -580,7 +580,7 @@
     {
       "inquiry": "Where do most underground drainage waters from the central Burren limestone conduits eventually discharge into the sea?",
       "options": [
-        "Submarine freshwater karst springs in Galway Bay near Kinvara",
+        "Submarine karst springs in Galway Bay",
         "Surface waterfalls plunging into Liscannor Bay",
         "Estuarine mudflats of the Shannon",
         "Direct outflow at the Cliffs of Moher"
@@ -592,7 +592,7 @@
       "inquiry": "Which magnificent Late Bronze Age gold collar, discovered by a turf-cutter in 1932, is named after the Burren townland where it lay buried?",
       "options": [
         "Gleninsheen Gorget",
-        "Broighter Collar",
+        "Broighter Gold Collar",
         "Clonmacnoise Torc",
         "Mooghaun Collar"
       ],
@@ -613,7 +613,7 @@
     {
       "inquiry": "Which impressive Iron Age ringfort in the Burren is defended by a formidable outer ring of jagged upright limestone slabs known as a 'chevaux-de-frise'?",
       "options": [
-        "Ballykinvarga Stone Fort",
+        "Ballykinvarga",
         "Caherconnell",
         "Cahermacnaghten",
         "Dún Formna"
@@ -657,7 +657,7 @@
     {
       "inquiry": "Which wild animal herds, with long twisted horns and shaggy coats, roam freely across the inaccessible rocky terraces of the Burren uplands?",
       "options": [
-        "Feral Old Irish goats",
+        "Feral goats",
         "Wild boar",
         "Fallow deer",
         "Mouflon"
@@ -670,7 +670,7 @@
       "options": [
         "Corkscrew Hill",
         "Moll's Gap",
-        "Healy Pass",
+        "Ballaghbeama Gap",
         "Priest's Leap"
       ],
       "score": 0,
@@ -715,7 +715,7 @@
         "Cappanawalla",
         "Mullaghmore",
         "Slieve Elva",
-        "Abbey Hill"
+        "Knockauns Mountain"
       ],
       "score": 0,
       "total": 0
@@ -723,7 +723,7 @@
     {
       "inquiry": "Which small yellow-flowered rock-rose subspecies is found in the British Isles almost exclusively on the sunlit limestone terraces of the Burren?",
       "options": [
-        "Hoary rock-rose (Helianthemum oelandicum subsp. piloselloides)",
+        "Hoary rock-rose",
         "Common rock-rose",
         "Spotted rock-rose",
         "White rock-rose"
@@ -778,10 +778,10 @@
     {
       "inquiry": "What type of fossilized marine organisms, resembling miniature stone coins or gears, are found by the thousands embedded in Burren limestone slabs?",
       "options": [
-        "Crinoid stem ossicles (sea lilies)",
+        "Crinoid ossicles",
         "Ammonites",
         "Trilobites",
-        "Belemnites"
+        "Belemnite guards"
       ],
       "score": 0,
       "total": 0
@@ -800,9 +800,9 @@
     {
       "inquiry": "What is the name of the distinct botanical microclimate created deep inside limestone grikes, where temperature remains constant and relative humidity exceeds 90%?",
       "options": [
-        "Micro-refugium (humid micro-chasm)",
+        "Humid micro-refugium",
         "Tundra microclimate",
-        "Arid rainshadow",
+        "Arid rainshadow pocket",
         "Föhn trough"
       ],
       "score": 0,
@@ -833,10 +833,10 @@
     {
       "inquiry": "What ancient Bronze Age cooking site consisting of a stone-lined pit filled with heat-fractured stones is frequently discovered beside Burren turloughs?",
       "options": [
-        "Fulacht fiadh (burnt mound)",
+        "Fulacht fiadh",
         "Crannog",
         "Kistvaen",
-        "Cairn"
+        "Souterrain passage"
       ],
       "score": 0,
       "total": 0
@@ -866,7 +866,7 @@
     {
       "inquiry": "Which large annual traditional festival in Kinvara celebrates the historic wooden-hulled sailing cargo boats known as Galway Hookers?",
       "options": [
-        "Cruinniú na mBád (Gathering of the Boats)",
+        "Cruinniú na mBád",
         "Féile na Bealtaine",
         "Ould Lammas Fair",
         "Puck Fair"
@@ -888,10 +888,10 @@
     {
       "inquiry": "What lightweight traditional canvas-or-tar-covered wooden frame boat is historically used by islanders across Galway Bay and the Aran Islands?",
       "options": [
-        "Currach (Curragh)",
-        "Piráguassu",
+        "Currach",
+        "Dugout canoe",
         "Coracle",
-        "Kayaks"
+        "Kayak"
       ],
       "score": 0,
       "total": 0
@@ -900,7 +900,7 @@
       "inquiry": "Which 15th-century fortified tower house near Corofin stands on an ancient monastic site founded by Saint Tola?",
       "options": [
         "Dysert O'Dea Castle",
-        "Ballyportry Castle",
+        "Gleninagh Tower House",
         "Inchiquin Castle",
         "Lemaneagh Castle"
       ],
@@ -910,9 +910,9 @@
     {
       "inquiry": "What famous carved Romanesque doorway depicting human faces and animal motifs is preserved at Dysert O'Dea Church near Corofin?",
       "options": [
-        "The Romanesque Doorway of Dysert O'Dea",
+        "Dysert O'Dea doorway",
         "The Clonfert Portal",
-        "The Corcomroe Chancel",
+        "Corcomroe Abbey Chancel",
         "The Kilfenora Arch"
       ],
       "score": 0,
@@ -924,7 +924,7 @@
         "Battle of Dysert O'Dea",
         "Battle of Clontarf",
         "Battle of the Boyne",
-        "Battle of Athenry"
+        "Second Battle of Athenry"
       ],
       "score": 0,
       "total": 0
@@ -932,7 +932,7 @@
     {
       "inquiry": "Which scenic valley in the eastern Burren, overlooked by Mullaghmore, is named after the ancient church of Saint Colman mac Duagh?",
       "options": [
-        "Keelhilla (Hermitage of St. Colman)",
+        "Keelhilla",
         "Oughtmama",
         "Gleninagh",
         "Glencolmcille"
@@ -943,8 +943,8 @@
     {
       "inquiry": "What type of traditional hazel scrub woodland covers the lower sheltered limestone slopes of the eastern Burren?",
       "options": [
-        "Atlantic hazel woodland (Corylus avellana)",
-        "Beech plantation",
+        "Atlantic hazel woodland",
+        "Planted lowland beech forest",
         "Scots pine taiga",
         "Eucalyptus grove"
       ],
@@ -954,7 +954,7 @@
     {
       "inquiry": "Which distinctive crustose lichen species coats the exposed limestone surfaces in black patches, feeding on rainwater cyanobacteria?",
       "options": [
-        "Verrucaria maura and related epiliths",
+        "Verrucaria maura",
         "Reindeer lichen",
         "Xanthoria parietina",
         "Beard lichen"
@@ -987,10 +987,10 @@
     {
       "inquiry": "What is the approximate geological age of the Carboniferous limestone formation comprising the Burren terranes?",
       "options": [
-        "Approximately 330 to 350 million years ago",
+        "Some 330 to 350 million years",
         "Roughly 65 million years ago",
         "Over 1.2 billion years ago",
-        "Less than 10 million years ago"
+        "Less than ten million years ago"
       ],
       "score": 0,
       "total": 0
@@ -1009,10 +1009,10 @@
     {
       "inquiry": "Which spring-flowering woodland plant with bright yellow star-like petals is commonly found in damp shady grikes throughout the Burren?",
       "options": [
-        "Lesser celandine (Ficaria verna)",
+        "Lesser celandine",
         "Wood anemone",
         "Bluebell",
-        "Columbine"
+        "Yellow pimpernel"
       ],
       "score": 0,
       "total": 0
@@ -1066,7 +1066,7 @@
       "options": [
         "Burren Winterage Weekend",
         "Feile na Bealtaine",
-        "Matchmaking Festival",
+        "Lisdoonvarna Matchmaking Festival",
         "Pan Celtic Festival"
       ],
       "score": 0,
@@ -1112,9 +1112,9 @@
         "inquiry": "Quel type de roche sédimentaire constitue le paysage de dalles dénudées du Burren dans l'ouest de l'Irlande ?",
         "options": [
           "Calcaire carbonifère",
-          "Craie crétacée",
+          "Craie crétacée à silex",
           "Gneiss précambrien",
-          "Schiste silurien"
+          "Schiste et grauwacke siluriens"
         ]
       },
       {
@@ -1129,7 +1129,7 @@
       {
         "inquiry": "Quel terme géologique désigne les fentes ou cannelures verticales profondes qui séparent les clints ?",
         "options": [
-          "Grikes (fissures de dissolution)",
+          "Grikes",
           "Clints",
           "Dolines",
           "Poljés"
@@ -1138,10 +1138,10 @@
       {
         "inquiry": "Quel phénomène karstique unique d'Irlande consiste en un lac temporaire qui se vide et se remplit par le réseau souterrain ?",
         "options": [
-          "Turlough (lac temporaire)",
+          "Turlough",
           "Loch",
           "Tarn",
-          "Cirque glaciaire"
+          "Lac de cirque glaciaire"
         ]
       },
       {
@@ -1150,7 +1150,7 @@
           "Dolmen de Poulnabrone",
           "Lanyon Quoit",
           "Dolmen de Brownshill",
-          "Dolmen de Legananny"
+          "Dolmen à portail de Proleek"
         ]
       },
       {
@@ -1174,8 +1174,8 @@
       {
         "inquiry": "Quel paradoxe botanique célèbre caractérise le Burren, où des plantes de zones climatiques opposées poussent côte à côte ?",
         "options": [
-          "Coexistence d'espèces végétales arctico-alpines et méditerranéennes",
-          "Dominance de palmiers tropicaux dans la tourbe",
+          "Plantes arctico-alpines et méditerranéennes côte à côte",
+          "Dominance de palmiers tropicaux dans les tourbières d'altitude",
           "Croissance de cactus désertiques sur sol gelé",
           "Absence totale de plantes vasculaires"
         ]
@@ -1192,18 +1192,18 @@
       {
         "inquiry": "Quel sous-arbrisseau arctico-alpin rampant aux fleurs blanches à huit pétales forme de vastes tapis sur le lapiez calcaire ?",
         "options": [
-          "Dryade à huit pétales (Dryas octopetala)",
+          "Dryade à huit pétales",
           "Busserole",
-          "Myrtille des marais",
+          "Saxifrage à feuilles opposées",
           "Silène acaule"
         ]
       },
       {
         "inquiry": "Quelle fougère d'origine méditerranéenne trouve un abri humide et hors gel dans les profondeurs des fissures (grikes) du Burren ?",
         "options": [
-          "Capillaire de Vénus (Adiantum capillus-veneris)",
+          "Capillaire de Vénus",
           "Fougère-aigle",
-          "Scolopendre",
+          "Scolopendre officinale",
           "Fougère royale"
         ]
       },
@@ -1237,7 +1237,7 @@
       {
         "inquiry": "Quelle cavité souterraine près de Doolin abrite la Grande Stalactite, l'une des plus longues stalactites suspendues au monde (7,3 mètres) ?",
         "options": [
-          "Grotte de Doolin (Pol an Ionain)",
+          "Grotte de Doolin",
           "Grotte d'Aillwee",
           "Pollnagollum",
           "Grotte de Mitchelstown"
@@ -1249,14 +1249,14 @@
           "Réseau Pollnagollum-Poulelva",
           "Grottes de Marble Arch",
           "Grotte d'Aillwee",
-          "Grotte de Crag"
+          "Réseau de la grotte de Mitchelstown"
         ]
       },
       {
         "inquiry": "Quelles falaises maritimes célèbres dans le monde entier, dominant l'Atlantique de 214 mètres, bordent le sud-ouest du Burren ?",
         "options": [
           "Falaises de Moher",
-          "Slieve League",
+          "Falaises de Slieve League",
           "Horn Head",
           "Achill Head"
         ]
@@ -1264,16 +1264,16 @@
       {
         "inquiry": "Quelle formation sédimentaire riche en traces fossiles d'organismes fouisseurs forme les parois verticales des falaises de Moher ?",
         "options": [
-          "Dalles, siltites et schistes namuriens (dalles de Moher)",
+          "Dalles, siltites et schistes namuriens",
           "Calcaire carbonifère pur",
-          "Basalte de trapp tertiaire",
+          "Basaltes de trapp tertiaires et latérites rouges",
           "Vieux grès rouge"
         ]
       },
       {
         "inquiry": "Quel archipel de trois îles calcaires dans la baie de Galway constitue le prolongement géologique direct en mer du Burren ?",
         "options": [
-          "Îles d'Aran (Inis Mór, Inis Meáin, Inis Oírr)",
+          "Îles d'Aran",
           "Îles Blasket",
           "Îles Skellig",
           "Îles Tory"
@@ -1282,7 +1282,7 @@
       {
         "inquiry": "Quel fort préhistorique monumental en pierre sèche est perché au bord d'un précipice de 100 mètres sur Inis Mór aux îles d'Aran ?",
         "options": [
-          "Dún Aonghasa (Dun Aengus)",
+          "Dún Aonghasa",
           "Dún Chonchúir",
           "Caherconnell",
           "Fort de Staigue"
@@ -1291,10 +1291,10 @@
       {
         "inquiry": "Quel fort circulaire en pierre sèche (cashel) remarquablement conservé dans le Burren date du Xe au XIIe siècle et accueille les visiteurs ?",
         "options": [
-          "Fort en pierre de Caherconnell",
+          "Fort de Caherconnell",
           "Cahermacnaghten",
           "Grianan d'Aileach",
-          "Fort de Dunbeg"
+          "Fort de promontoire de Dunbeg"
         ]
       },
       {
@@ -1321,7 +1321,7 @@
           "Lisdoonvarna",
           "Ennistymon",
           "Doolin",
-          "Lahinch"
+          "Ballyvaughan"
         ]
       },
       {
@@ -1329,7 +1329,7 @@
         "options": [
           "Kilfenora",
           "Kinvara",
-          "Gort",
+          "Ennistymon",
           "Corofin"
         ]
       },
@@ -1366,7 +1366,7 @@
           "Château de Dunguaire",
           "Château d'Oranmore",
           "Château d'Aughty",
-          "Château d'Arkin"
+          "Château de Ballyportry"
         ]
       },
       {
@@ -1381,10 +1381,10 @@
       {
         "inquiry": "Quelle petite dépression circulaire en forme de soucoupe creusée par l'eau sur les dalles de calcaire horizontal porte le nom de kamenitza ?",
         "options": [
-          "Kamenitzas (vasques de dissolution)",
+          "Kamenitzas",
           "Dolines",
           "Grikes",
-          "Cockpits"
+          "Rinnenkarren"
         ]
       },
       {
@@ -1399,16 +1399,16 @@
       {
         "inquiry": "Quelle orchidée rare d'origine méditerranéenne pousse dans le Burren, produisant un épi dense de petites fleurs blanc-verdâtre ?",
         "options": [
-          "Orchis intact (Neotinea maculata)",
+          "Orchis intact",
           "Orchis mouche",
           "Orchis abeille",
-          "Orchis grenouille"
+          "Platanthère à deux feuilles"
         ]
       },
       {
         "inquiry": "Quelle orchidée délicate aux fleurs roses fleurit dans les pâturages calcaires et broussailles du Burren de mai à juillet ?",
         "options": [
-          "Orchis mâle (Orchis mascula)",
+          "Orchis mâle",
           "Orchis tacheté",
           "Épipactis des marais",
           "Malaxis des tourbières"
@@ -1463,7 +1463,7 @@
         "inquiry": "Quel type de muret traditionnel en pierre sèche sans mortier, ajouré pour laisser passer les tempêtes atlantiques, quadrille le Burren ?",
         "options": [
           "Murs en pierre sèche ajourés",
-          "Murs de pierre de taille au mortier",
+          "Murs en pierre de taille enduits à la chaux",
           "Talus de terre tourbeuse",
           "Murs de briques"
         ]
@@ -1472,7 +1472,7 @@
         "inquiry": "Quelle célèbre école de droit gaélique traditionnel (lois des Brehons) a fonctionné dans le fort de Cahermacnaghten jusqu'au XVIIe siècle ?",
         "options": [
           "École de droit des O'Davoren",
-          "Académie des O'Flaherty",
+          "Académie bardique des O'Flaherty",
           "Collège MacNamara",
           "Clan des lois O'Brien"
         ]
@@ -1480,7 +1480,7 @@
       {
         "inquiry": "Quel site monastique médiéval au nord du Burren possède la plus haute tour ronde ancienne d'Irlande, haute de plus de 34 mètres et penchée ?",
         "options": [
-          "Monastère de Kilmacduagh",
+          "Kilmacduagh",
           "Clonmacnoise",
           "Glendalough",
           "Monasterboice"
@@ -1534,7 +1534,7 @@
       {
         "inquiry": "Quel papillon nocturne vert émeraude singulier, la calamie verdoyante, ne se trouve dans les îles Britanniques que sur le calcaire du Burren ?",
         "options": [
-          "Calamie verdoyante (Calamia tridens)",
+          "Calamie verdoyante",
           "Piéride de la moutarde",
           "Petite violette",
           "Zygène de la filipendule"
@@ -1543,7 +1543,7 @@
       {
         "inquiry": "Quelle est la signification en gaélique irlandais du toponyme « Burren » (Boireann), décrivant parfaitement sa géomorphologie ?",
         "options": [
-          "Un endroit rocailleux / un grand rocher",
+          "Un endroit rocailleux",
           "La vallée des eaux",
           "La prairie verdoyante",
           "La montagne venteuse"
@@ -1570,7 +1570,7 @@
       {
         "inquiry": "Quel crustacé d'eau douce primitif rare, adapté aux mares temporaires, prolifère dans les eaux de crue saisonnières des turloughs ?",
         "options": [
-          "Chirocéphale printanier (Tanymastix stagnalis)",
+          "Chirocéphale",
           "Triops cancriformis",
           "Daphnie pulex",
           "Gammare de Dueben"
@@ -1579,7 +1579,7 @@
       {
         "inquiry": "Où la majorité des eaux souterraines drainant le massif calcaire du Burren débouchent-elles en mer sous forme d'émergences sous-marines ?",
         "options": [
-          "Sources sous-marines karstiques dans la baie de Galway près de Kinvara",
+          "Sources karstiques sous-marines de la baie de Galway",
           "Cascades de surface se jetant dans la baie de Liscannor",
           "Vasières estuariennes du Shannon",
           "Résurgences directes au pied des falaises de Moher"
@@ -1589,7 +1589,7 @@
         "inquiry": "Quel magnifique gorgerin en or de l'âge du bronze final, découvert en 1932 dans une fissure rocheuse, porte le nom d'un lieu-dit du Burren ?",
         "options": [
           "Gorgerin de Gleninsheen",
-          "Collier de Broighter",
+          "Collier en or de Broighter",
           "Torque de Clonmacnoise",
           "Collier de Mooghaun"
         ]
@@ -1597,7 +1597,7 @@
       {
         "inquiry": "Quel type de sépulture mégalithique de l'âge du bronze, dont la chambre funéraire rétrécie vers l'arrière forme un coin, compte plus de 70 exemples au Burren ?",
         "options": [
-          "Tombe en coin (wedge tomb)",
+          "Tombe en coin",
           "Tombe à couloir",
           "Tombe à cour",
           "Dolmen à portail"
@@ -1606,7 +1606,7 @@
       {
         "inquiry": "Quel fort remarquable de l'âge du fer dans le Burren est protégé par une redoutable ceinture de dalles calcaires dressées (chevaux de frise) ?",
         "options": [
-          "Fort en pierre de Ballykinvarga",
+          "Ballykinvarga",
           "Caherconnell",
           "Cahermacnaghten",
           "Dún Formna"
@@ -1642,7 +1642,7 @@
       {
         "inquiry": "Quels troupeaux d'animaux redevenus sauvages, dotés de cornes torsadées et d'un pelage épais, parcourent les gradins escarpés du Burren ?",
         "options": [
-          "Chèvres férales irlandaises anciennes",
+          "Chèvres sauvages",
           "Sangliers sauvages",
           "Daims",
           "Mouflons"
@@ -1651,9 +1651,9 @@
       {
         "inquiry": "Quelle route panoramique en lacets escalade l'escarpement calcaire abrupt entre Ballyvaughan et Lisdoonvarna avec des virages spectaculaires ?",
         "options": [
-          "Corkscrew Hill (colline en tire-bouchon)",
+          "Corkscrew Hill",
           "Moll's Gap",
-          "Col de Healy",
+          "Col de Ballaghbeama",
           "Saut du Prêtre"
         ]
       },
@@ -1690,13 +1690,13 @@
           "Cappanawalla",
           "Mullaghmore",
           "Slieve Elva",
-          "Abbey Hill"
+          "Mont Knockauns"
         ]
       },
       {
         "inquiry": "Quelle petite sous-espèce d'hélianthème à fleurs jaunes ne se trouve dans les îles Britanniques presque exclusivement que sur le calcaire du Burren ?",
         "options": [
-          "Hélianthème blanc de l'Öland (Helianthemum oelandicum subsp. piloselloides)",
+          "Hélianthème d'Öland",
           "Hélianthème commun",
           "Hélianthème tacheté",
           "Hélianthème blanc"
@@ -1741,10 +1741,10 @@
       {
         "inquiry": "Quels organismes marins fossilisés ressemblant à de petits boutons ou engrenages de pierre parsèment les dalles calcaires du Burren par milliers ?",
         "options": [
-          "Articles de tiges de crinoïdes (lys de mer)",
+          "Articles de crinoïdes",
           "Ammonites",
           "Trilobites",
-          "Bélemnites"
+          "Rostres de bélemnites"
         ]
       },
       {
@@ -1759,9 +1759,9 @@
       {
         "inquiry": "Comment nomme-t-on le microclimat protégé régnant au fond des fissures (grikes), où l'humidité dépasse 90 % à l'abri du vent marin ?",
         "options": [
-          "Micro-refuge humide (micro-chasm)",
+          "Micro-refuge humide",
           "Microclimat de toundra",
-          "Ombre pluviométrique aride",
+          "Poche d'ombre pluviométrique aride",
           "Couloir de fœhn"
         ]
       },
@@ -1786,10 +1786,10 @@
       {
         "inquiry": "Quel site culinaire préhistorique à pierres chauffées dans une fosse en bois et pierre est fréquemment identifié près des turloughs ?",
         "options": [
-          "Fulacht fiadh (marmite gaélique)",
+          "Fulacht fiadh",
           "Crannog",
           "Ciste funéraire",
-          "Cairn"
+          "Souterrain-refuge"
         ]
       },
       {
@@ -1813,7 +1813,7 @@
       {
         "inquiry": "Quel grand festival maritime traditionnel à Kinvara célèbre les anciens voiliers de charge traditionnels en bois appelés Galway Hookers ?",
         "options": [
-          "Cruinniú na mBád (rassemblement des bateaux)",
+          "Cruinniú na mBád",
           "Féile na Bealtaine",
           "Foire d'Ould Lammas",
           "Foire de Puck"
@@ -1831,8 +1831,8 @@
       {
         "inquiry": "Quelle embarcation légère traditionnelle en lattes de bois entoilées et goudronnées est utilisée par les pêcheurs des îles d'Aran ?",
         "options": [
-          "Currach (Curragh)",
-          "Pirogue",
+          "Currach",
+          "Pirogue monoxyle",
           "Coracle",
           "Kayak"
         ]
@@ -1841,7 +1841,7 @@
         "inquiry": "Quelle maison-tour du XVe siècle près de Corofin s'élève sur un ancien site monastique fondé par saint Tola ?",
         "options": [
           "Château de Dysert O'Dea",
-          "Château de Ballyportry",
+          "Maison-tour de Gleninagh",
           "Château d'Inchiquin",
           "Château de Lemaneagh"
         ]
@@ -1849,9 +1849,9 @@
       {
         "inquiry": "Quel célèbre portail roman sculpté représentant des visages humains et des motifs animaliers est conservé à l'église de Dysert O'Dea ?",
         "options": [
-          "Portail roman de Dysert O'Dea",
+          "Portail de Dysert O'Dea",
           "Portail de Clonfert",
-          "Chœur de Corcomroe",
+          "Chœur de l'abbaye de Corcomroe",
           "Arche de Kilfenora"
         ]
       },
@@ -1861,13 +1861,13 @@
           "Bataille de Dysert O'Dea",
           "Bataille de Clontarf",
           "Bataille de la Boyne",
-          "Bataille d'Athenry"
+          "Seconde bataille d'Athenry"
         ]
       },
       {
         "inquiry": "Quelle vallée pittoresque de l'est du Burren, dominée par Mullaghmore, abrite l'ermitage rupestre de saint Colman mac Duagh ?",
         "options": [
-          "Keelhilla (ermitage de saint Colman)",
+          "Keelhilla",
           "Oughtmama",
           "Gleninagh",
           "Glencolmcille"
@@ -1876,8 +1876,8 @@
       {
         "inquiry": "Quelle formation forestière d'arbrisseaux couvre les pentes calcaires abritées de l'est du Burren ?",
         "options": [
-          "Boisement atlantique de noisetiers (Corylus avellana)",
-          "Hêtraie de plaine",
+          "Boisement atlantique de noisetiers",
+          "Hêtraie de plaine issue de plantations",
           "Taïga de pins sylvestres",
           "Bosquet d'eucalyptus"
         ]
@@ -1885,7 +1885,7 @@
       {
         "inquiry": "Quel lichen incrustant recouvre les dalles de calcaire dénudées de taches noires caractéristiques en symbiose avec des cyanobactéries ?",
         "options": [
-          "Verrucaria maura et épilithes associés",
+          "Verrucaria maura",
           "Lichen des rennes",
           "Xanthoria parietina",
           "Usnée barbue"
@@ -1915,7 +1915,7 @@
           "Environ 330 à 350 millions d'années",
           "Environ 65 millions d'années",
           "Plus de 1,2 milliard d'années",
-          "Moins de 10 millions d'années"
+          "Il y a moins de dix millions d'années"
         ]
       },
       {
@@ -1930,10 +1930,10 @@
       {
         "inquiry": "Quelle plante forestière printanière aux fleurs étoilées jaune vif pousse dans les fissures ombragées et humides du Burren ?",
         "options": [
-          "Ficaire fausse-renoncule (Ficaria verna)",
+          "Ficaire",
           "Anémone sylvie",
           "Jacinthe des bois",
-          "Ancolie commune"
+          "Lysimaque des bois"
         ]
       },
       {
@@ -1977,7 +1977,7 @@
         "options": [
           "Week-end du Winterage du Burren",
           "Feile na Bealtaine",
-          "Festival des rencontres",
+          "Festival des rencontres de Lisdoonvarna",
           "Festival pan-celtique"
         ]
       },

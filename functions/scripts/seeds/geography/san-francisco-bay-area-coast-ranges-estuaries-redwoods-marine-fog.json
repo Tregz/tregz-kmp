@@ -195,7 +195,7 @@
     {
       "inquiry": "Which endemic endangered rodent species is uniquely adapted to living exclusively in the saline pickleweed marshes of San Francisco Bay?",
       "options": [
-        "Salt marsh harvest mouse (Reithrodontomys raviventris)",
+        "Salt marsh harvest mouse",
         "San Joaquin kit fox",
         "Point Reyes mountain beaver",
         "Santa Cruz kangaroo rat"
@@ -228,7 +228,7 @@
     {
       "inquiry": "What famous oceanographic phenomenon brings icy, nutrient-rich bottom water to the surface along the San Francisco coast during spring and early summer?",
       "options": [
-        "Coastal upwelling (Ekman transport)",
+        "Coastal upwelling",
         "Langmuir circulation",
         "Tidal bore surges",
         "Downwelling convergence"
@@ -294,8 +294,8 @@
     {
       "inquiry": "Which coastal valley parallel to Napa Valley is drained by the Russian River and known for its cool-climate Pinot Noir and fog-cooled vineyards?",
       "options": [
-        "Russian River Valley (Sonoma County)",
-        "Livermore Valley",
+        "Russian River Valley",
+        "Livermore Valley (Alameda County)",
         "Santa Clara Valley",
         "Carmel Valley"
       ],
@@ -371,7 +371,7 @@
     {
       "inquiry": "Which native wild ungulate was brought back from the brink of extinction and now roams freely in a protected wilderness reserve at Tomales Point?",
       "options": [
-        "Tule elk (Cervus canadensis nannodes)",
+        "Tule elk",
         "Roosevelt elk",
         "Pronghorn antelope",
         "Bighorn sheep"
@@ -415,7 +415,7 @@
     {
       "inquiry": "What small endangered butterfly species, endemic to coastal grasslands with lupine host plants, survives on San Bruno Mountain and the Twin Peaks?",
       "options": [
-        "Mission blue butterfly (Aricia icarioides missionensis)",
+        "Mission blue butterfly",
         "Monarch butterfly",
         "Bay checkerspot butterfly",
         "San Bruno elfin butterfly"
@@ -448,10 +448,10 @@
     {
       "inquiry": "Which iconic marine pinniped species famously colonized the floating docks of Pier 39 along San Francisco's Fisherman's Wharf in early 1990?",
       "options": [
-        "California sea lion (Zalophus californianus)",
+        "California sea lion",
         "Steller sea lion",
         "Harbor seal",
-        "Northern fur seal"
+        "Northern elephant seal"
       ],
       "score": 0,
       "total": 0
@@ -470,9 +470,9 @@
     {
       "inquiry": "Which historic reservoir system located in the Sierra Nevada supplies pristine mountain tap water to the city of San Francisco via a 269-kilometer gravity aqueduct?",
       "options": [
-        "Hetch Hetchy Reservoir (O'Shaughnessy Dam)",
+        "Hetch Hetchy Reservoir",
         "Lake Oroville",
-        "Shasta Lake",
+        "Shasta Lake (Shasta Dam)",
         "Folsom Lake"
       ],
       "score": 0,
@@ -481,7 +481,7 @@
     {
       "inquiry": "Which bird species, an endangered seabird that nests exclusively in the canopy of old-growth coastal redwoods, relies on the Santa Cruz Mountains?",
       "options": [
-        "Marbled murrelet (Brachyramphus marmoratus)",
+        "Marbled murrelet",
         "Tufted puffin",
         "Pigeon guillemot",
         "Common murre"
@@ -525,7 +525,7 @@
     {
       "inquiry": "What iconic coastal flora, recognizable by its fiery orange petals, carpets coastal bluffs and hillsides across the Bay Area every spring?",
       "options": [
-        "California poppy (Eschscholzia californica)",
+        "California poppy",
         "Douglas iris",
         "California buttercup",
         "Wild lilac"
@@ -536,7 +536,7 @@
     {
       "inquiry": "Which coastal promontory in Pacifica south of San Francisco is renowned among big-wave surfers for its colossal winter surf break?",
       "options": [
-        "Mavericks (Pillar Point)",
+        "Mavericks",
         "Steamer Lane",
         "Rincon Point",
         "Trestles"
@@ -591,7 +591,7 @@
     {
       "inquiry": "What famous bright yellow gastropod mollusk, thriving on the damp forest floor of coast redwood groves, is the official mascot of UC Santa Cruz?",
       "options": [
-        "Banana slug (Ariolimax dolichophallus)",
+        "Banana slug",
         "Leopard slug",
         "Roman snail",
         "Black slug"
@@ -646,7 +646,7 @@
     {
       "inquiry": "Which toxic amphibian, native to the Coast Ranges, secretes deadly tetrodotoxin and prompts annual road closures in Tilden Regional Park during mating migrations?",
       "options": [
-        "California newt (Taricha torosa)",
+        "California newt",
         "Ensatina salamander",
         "Tiger salamander",
         "Pacific tree frog"
@@ -668,8 +668,8 @@
     {
       "inquiry": "Which endemic deciduous tree of the California foothills is famous for dropping its large leaves in midsummer to conserve water before flowering in spring?",
       "options": [
-        "California buckeye (Aesculus californica)",
-        "Bigleaf maple",
+        "California buckeye",
+        "Oregon bigleaf maple",
         "Valley oak",
         "White alder"
       ],
@@ -745,9 +745,9 @@
     {
       "inquiry": "What native plant, containing the allergen urushiol, is ubiquitous across the Coast Ranges, often climbing oak trees as a woody vine?",
       "options": [
-        "Western poison oak (Toxicodendron diversilobum)",
+        "Western poison oak",
         "Stinging nettle",
-        "Poison hemlock",
+        "Spotted poison hemlock",
         "Giant hogweed"
       ],
       "score": 0,
@@ -866,7 +866,7 @@
     {
       "inquiry": "What large apex predatory feline maintains healthy breeding populations throughout the rugged wilderness of the Santa Cruz and Diablo ranges?",
       "options": [
-        "Cougar (Puma concolor)",
+        "Cougar",
         "Bobcat",
         "Jaguar",
         "Ocelot"
@@ -877,7 +877,7 @@
     {
       "inquiry": "Which distinctive marine mammal species, once thought extinct, has recolonized kelp forests along the central California coast south of Half Moon Bay?",
       "options": [
-        "Southern sea otter (Enhydra lutris nereis)",
+        "Southern sea otter",
         "River otter",
         "Hawaiian monk seal",
         "Walrus"
@@ -888,7 +888,7 @@
     {
       "inquiry": "What is the name of the tidal inlet and harbor on the San Mateo coast that serves as the home port for commercial Dungeness crab fishing boats?",
       "options": [
-        "Pillar Point Harbor (Half Moon Bay)",
+        "Pillar Point Harbor",
         "Bodega Harbor",
         "Santa Cruz Harbor",
         "Moss Landing Harbor"
@@ -899,7 +899,7 @@
     {
       "inquiry": "Which salt-tolerant succulent plant dominates the intertidal marsh plains of San Francisco Bay, turning brilliant crimson red in autumn?",
       "options": [
-        "Pickleweed (Salicornia pacifica)",
+        "Pickleweed",
         "Cordgrass (Spartina)",
         "Cattail (Typha)",
         "Saltgrass (Distichlis)"
@@ -976,7 +976,7 @@
     {
       "inquiry": "Which native salmonid species migrates through the Golden Gate to spawn in small coastal creeks such as Lagunitas Creek in Marin County?",
       "options": [
-        "Coho salmon (Oncorhynchus kisutch)",
+        "Coho salmon",
         "Atlantic salmon",
         "Sockeye salmon",
         "Pink salmon"
@@ -1009,7 +1009,7 @@
     {
       "inquiry": "Which seabird species, known for its bright orange beak and striking white head plumes during breeding, nests on the Farallon Islands?",
       "options": [
-        "Tufted puffin (Fratercula cirrhata)",
+        "Tufted puffin",
         "Atlantic puffin",
         "Ancient murrelet",
         "Rhinoceros auklet"
@@ -1264,9 +1264,9 @@
       {
         "inquiry": "Quel petit rongeur menacé endémique est adapté pour vivre exclusivement dans les marais salés à salicornes de la baie de San Francisco ?",
         "options": [
-          "Souris des moissons des marais salés (Reithrodontomys raviventris)",
+          "Souris des moissons des marais salés",
           "Renard nain de San Joaquin",
-          "Castor de montagne de Point Reyes",
+          "Castor de montagne de la pointe Reyes",
           "Rat-kangourou de Santa Cruz"
         ]
       },
@@ -1291,7 +1291,7 @@
       {
         "inquiry": "Quel phénomène océanographique amène des eaux de fond glaciales et riches en nutriments à la surface le long de la côte californienne au printemps ?",
         "options": [
-          "Remontée d'eau côtière (upwelling d'Ekman)",
+          "Remontée d'eau côtière",
           "Circulation de Langmuir",
           "Mascaret de marée",
           "Plongée d'eau de convergence"
@@ -1345,8 +1345,8 @@
       {
         "inquiry": "Quelle vallée côtière parallèle à la vallée de Napa est drainée par la rivière Russian et réputée pour son pinot noir et ses vignobles brumeux ?",
         "options": [
-          "Vallée de la Russian River (comté de Sonoma)",
-          "Vallée de Livermore",
+          "Vallée de la Russian River",
+          "Vallée de Livermore (comté d'Alameda)",
           "Vallée de Santa Clara",
           "Vallée de Carmel"
         ]
@@ -1408,7 +1408,7 @@
       {
         "inquiry": "Quel ongulé sauvage indigène a été sauvé de l'extinction et vit désormais en liberté dans une réserve naturelle protégée à Tomales Point ?",
         "options": [
-          "Wapiti de Tule (Cervus canadensis nannodes)",
+          "Wapiti de Tule",
           "Wapiti de Roosevelt",
           "Antilope pronghorn",
           "Mouflon canadien"
@@ -1444,10 +1444,10 @@
       {
         "inquiry": "Quel petit papillon menacé, inféodé aux prairies côtières abritant des lupins, survit sur la montagne San Bruno et à Twin Peaks ?",
         "options": [
-          "Azuré de la Mission (Aricia icarioides missionensis)",
+          "Azuré de la Mission",
           "Papillon monarque",
           "Damier de la baie",
-          "Lutin de San Bruno"
+          "Papillon lutin de San Bruno"
         ]
       },
       {
@@ -1471,10 +1471,10 @@
       {
         "inquiry": "Quelle espèce de pinnipède marin a colonisé de façon spectaculaire les pontons du Pier 39 à Fisherman's Wharf à San Francisco début 1990 ?",
         "options": [
-          "Otarie de Californie (Zalophus californianus)",
+          "Otarie de Californie",
           "Otarie de Steller",
           "Phoque commun",
-          "Otarie à fourrure du Nord"
+          "Éléphant de mer du Nord"
         ]
       },
       {
@@ -1489,16 +1489,16 @@
       {
         "inquiry": "Quel réservoir historique de la Sierra Nevada alimente en eau potable pure San Francisco via un aqueduc gravitaire de 269 kilomètres ?",
         "options": [
-          "Réservoir d'Hetch Hetchy (barrage O'Shaughnessy)",
+          "Réservoir d'Hetch Hetchy",
           "Lac d'Oroville",
-          "Lac Shasta",
+          "Lac Shasta (barrage de Shasta)",
           "Lac Folsom"
         ]
       },
       {
         "inquiry": "Quel oiseau marin menacé, nichant exclusivement dans la canopée des vieux séquoias côtiers, dépend des montagnes de Santa Cruz ?",
         "options": [
-          "Guillemot marbré (Brachyramphus marmoratus)",
+          "Guillemot marbré",
           "Macareux huppé",
           "Guillemot colombin",
           "Guillemot marmette"
@@ -1534,7 +1534,7 @@
       {
         "inquiry": "Quelle fleur côtière emblématique aux pétales orange vif tapisse les falaises et collines de la région de la baie chaque printemps ?",
         "options": [
-          "Pavot de Californie (Eschscholzia californica)",
+          "Pavot de Californie",
           "Iris de Douglas",
           "Renoncule de Californie",
           "Lilas de Californie"
@@ -1543,7 +1543,7 @@
       {
         "inquiry": "Quel promontoire côtier à Pacifica au sud de San Francisco est réputé parmi les surfeurs de grosses vagues pour ses déferlantes hivernales ?",
         "options": [
-          "Mavericks (Pillar Point)",
+          "Mavericks",
           "Steamer Lane",
           "Rincon Point",
           "Trestles"
@@ -1588,7 +1588,7 @@
       {
         "inquiry": "Quel gastéropode jaune vif, prospérant sur l'humus humide des forêts de séquoias côtiers, est la mascotte officielle de l'université UC Santa Cruz ?",
         "options": [
-          "Limace banane (Ariolimax dolichophallus)",
+          "Limace banane",
           "Limace léopard",
           "Escargot de Bourgogne",
           "Arion noir"
@@ -1633,7 +1633,7 @@
       {
         "inquiry": "Quel triton toxique des chaînes côtières sécrète de la tétrodotoxine mortelle et motive la fermeture annuelle d'une route dans le parc de Tilden ?",
         "options": [
-          "Triton de Californie (Taricha torosa)",
+          "Triton de Californie",
           "Salamandre ensatina",
           "Salamandre tigrée",
           "Rainette du Pacifique"
@@ -1651,8 +1651,8 @@
       {
         "inquiry": "Quel arbre endémique des collines californiennes perd ses grandes feuilles en plein été pour économiser l'eau avant de refleurir au printemps ?",
         "options": [
-          "Marronnier de Californie (Aesculus californica)",
-          "Érable à grandes feuilles",
+          "Marronnier de Californie",
+          "Érable à grandes feuilles de l'Oregon",
           "Chêne des vallées",
           "Aulne blanc"
         ]
@@ -1714,7 +1714,7 @@
       {
         "inquiry": "Quelle plante indigène, contenant l'allergène urushiol, est omniprésente dans les chaînes côtières et grimpe souvent sur les chênes ?",
         "options": [
-          "Sumac de l'Ouest (Toxicodendron diversilobum)",
+          "Sumac de l'Ouest",
           "Grande ortie",
           "Ciguë tachetée",
           "Berce du Caucase"
@@ -1813,7 +1813,7 @@
       {
         "inquiry": "Quel grand félin prédateur au sommet de la chaîne alimentaire maintient des populations reproductrices dans les monts de Santa Cruz et Diablo ?",
         "options": [
-          "Puma (Puma concolor)",
+          "Puma",
           "Lynx roux",
           "Jaguar",
           "Ocelot"
@@ -1822,7 +1822,7 @@
       {
         "inquiry": "Quel mammifère marin emblématique a recolonisé les forêts de kelp le long de la côte centrale de Californie au sud de Half Moon Bay ?",
         "options": [
-          "Loutre de mer du Sud (Enhydra lutris nereis)",
+          "Loutre de mer du Sud",
           "Loutre de rivière",
           "Phoque moine d'Hawaï",
           "Morse"
@@ -1831,7 +1831,7 @@
       {
         "inquiry": "Quel port de pêche et havre côtier du comté de San Mateo sert de port d'attache à la flottille de pêche au crabe dormeur du Pacifique ?",
         "options": [
-          "Port de Pillar Point (Half Moon Bay)",
+          "Port de Pillar Point",
           "Port de Bodega",
           "Port de Santa Cruz",
           "Port de Moss Landing"
@@ -1840,7 +1840,7 @@
       {
         "inquiry": "Quelle plante succulente halophile domine les marais intertidaux de la baie de San Francisco, prenant une teinte pourpre éclatante en automne ?",
         "options": [
-          "Salicorne du Pacifique (Salicornia pacifica)",
+          "Salicorne du Pacifique",
           "Spartine (Spartina)",
           "Massette (Typha)",
           "Herbe à sel (Distichlis)"
@@ -1903,7 +1903,7 @@
       {
         "inquiry": "Quelle espèce de saumon indigène traverse le Golden Gate pour frayer dans de petits ruisseaux côtiers comme le ruisseau Lagunitas ?",
         "options": [
-          "Saumon coho (Oncorhynchus kisutch)",
+          "Saumon coho",
           "Saumon atlantique",
           "Saumon rouge",
           "Saumon rose"
@@ -1930,7 +1930,7 @@
       {
         "inquiry": "Quel oiseau marin, reconnaissable à son bec orange vif et ses touffes de plumes blanches en période nuptiale, niche aux îles Farallon ?",
         "options": [
-          "Macareux huppé (Fratercula cirrhata)",
+          "Macareux huppé",
           "Macareux moine",
           "Guillemot ancien",
           "Macareux rhinocéros"

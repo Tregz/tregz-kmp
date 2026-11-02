@@ -42,7 +42,7 @@
       "inquiry": "In karst geomorphology, what is a polje?",
       "options": [
         "A large flat-floored closed depression with steep margins",
-        "A narrow dry canyon cut by a glacier",
+        "A narrow dry canyon cut by a retreating Pleistocene glacier",
         "A coastal sandbar enclosing a lagoon",
         "A volcanic crater lake"
       ],
@@ -74,8 +74,8 @@
     {
       "inquiry": "In Dinaric karst terminology, what is a ponor?",
       "options": [
-        "A swallow hole where surface water sinks underground",
-        "A residual limestone hill",
+        "A swallow hole where water sinks underground",
+        "A residual limestone hill standing above a polje",
         "A seasonal salt marsh",
         "A terrace of red soil"
       ],
@@ -96,9 +96,9 @@
     {
       "inquiry": "What is a \"hum\" in karst landscapes of Herzegovina?",
       "options": [
-        "A residual limestone hill rising above a polje floor",
+        "A residual limestone hill above a polje floor",
         "A cold katabatic wind",
-        "A type of underground lake",
+        "A type of underground lake fed by a karst spring",
         "A fossil coral reef"
       ],
       "score": 0,
@@ -151,7 +151,7 @@
     {
       "inquiry": "What name is given to coasts whose ridges run parallel to the shoreline, as along the Dalmatian coast?",
       "options": [
-        "Concordant (Dalmatian-type) coast",
+        "Concordant coast",
         "Discordant (Atlantic-type) coast",
         "Delta coast",
         "Barrier-island coast"
@@ -162,9 +162,9 @@
     {
       "inquiry": "Which process drowned former ridges and valleys to create the Dalmatian islands and channels?",
       "options": [
-        "Postglacial sea-level rise (Holocene transgression)",
+        "Postglacial sea-level rise",
         "Volcanic subsidence",
-        "Glacial scouring by ice sheets",
+        "Glacial scouring by large ice sheets",
         "Tidal erosion by large tides"
       ],
       "score": 0,
@@ -197,7 +197,7 @@
       "options": [
         "A drowned river canyon (ria) in Montenegro",
         "A glacial fjord in Albania",
-        "A volcanic caldera in Greece",
+        "A collapsed volcanic caldera in northern Greece",
         "A tidal estuary in Croatia"
       ],
       "score": 0,
@@ -217,8 +217,8 @@
     {
       "inquiry": "Near Perast, the islet Our Lady of the Rocks was built up artificially by doing what?",
       "options": [
-        "Sinking rocks and old ships over a reef",
-        "Dredging sand from the Neretva",
+        "Sinking rocks and old ships",
+        "Dredging sand from the Neretva delta",
         "Piling volcanic ash",
         "Draining a lagoon"
       ],
@@ -261,7 +261,7 @@
     {
       "inquiry": "What process builds the natural dams that separate the terraced lakes of Plitvice?",
       "options": [
-        "Tufa (travertine) deposition around mosses and algae",
+        "Tufa deposition on mosses",
         "Glacial moraine damming",
         "Lava flows",
         "Landslides from earthquakes"
@@ -338,10 +338,10 @@
     {
       "inquiry": "What is the bura, the famous Adriatic wind?",
       "options": [
-        "A cold, dry, gusty northeasterly katabatic wind",
+        "A cold, dry northeasterly katabatic wind",
         "A warm humid southeasterly wind",
         "A gentle afternoon sea breeze",
-        "A hot dusty wind from the Sahara"
+        "A hot dusty southerly wind carried from the Sahara"
       ],
       "score": 0,
       "total": 0
@@ -360,7 +360,7 @@
     {
       "inquiry": "The maestral is best described as what kind of wind?",
       "options": [
-        "A summer afternoon sea breeze from the northwest",
+        "A northwesterly summer sea breeze",
         "A winter blizzard wind",
         "A volcanic ash wind",
         "A nocturnal land breeze from the east"
@@ -394,7 +394,7 @@
       "inquiry": "What are the \"Krune\" of the Kornati?",
       "options": [
         "Sheer cliffs on the seaward side of Kornat",
-        "Medieval watchtowers",
+        "Medieval Venetian watchtowers on the ridges",
         "Salt pans",
         "Underwater caves"
       ],
@@ -440,7 +440,7 @@
         "Diocletian's Palace and the White House",
         "The Colosseum and the Pantheon",
         "Notre-Dame and the Louvre",
-        "The Alhambra and the Escorial"
+        "The Alhambra in Granada and the Escorial Monastery"
       ],
       "score": 0,
       "total": 0
@@ -460,7 +460,7 @@
       "inquiry": "The Stari Grad Plain on Hvar is a UNESCO site preserving the land division of which ancient people?",
       "options": [
         "Ancient Greek colonists",
-        "Phoenician traders",
+        "Phoenician traders from Tyre",
         "Venetian nobles",
         "Ottoman settlers"
       ],
@@ -504,7 +504,7 @@
       "inquiry": "Why was Vis closed to foreign visitors from 1950 to 1989?",
       "options": [
         "It was a Yugoslav military base",
-        "It was a quarantine island",
+        "It was a quarantine island for cholera",
         "It was a nuclear test site",
         "It was a prison colony only"
       ],
@@ -536,7 +536,7 @@
     {
       "inquiry": "In 2022 the Pelješac Bridge opened to link the Croatian mainland with Pelješac, bypassing what?",
       "options": [
-        "The Bosnian coastal strip at Neum",
+        "The Neum coastal strip",
         "The Montenegrin border",
         "The Kvarner Gulf",
         "The Albanian coast"
@@ -789,10 +789,10 @@
     {
       "inquiry": "The Cathedral of St James in Šibenik, a UNESCO site, is notable for being built entirely of what?",
       "options": [
-        "Stone, without bricks or wooden supports",
-        "Brick",
+        "Stone, without bricks or wood",
+        "Brick and terracotta tiles",
         "Timber",
-        "Reinforced concrete"
+        "Reinforced concrete and steel"
       ],
       "score": 0,
       "total": 0
@@ -855,10 +855,10 @@
     {
       "inquiry": "Telašćica Nature Park, on Dugi Otok, is known for which features?",
       "options": [
-        "Sea cliffs and the saltwater lake Mir",
+        "Sea cliffs and saltwater Lake Mir",
         "Active geysers",
         "Glaciers",
-        "Ice caves"
+        "Ice caves and permanent snowfields"
       ],
       "score": 0,
       "total": 0
@@ -866,8 +866,8 @@
     {
       "inquiry": "Lastovo Nature Park is particularly valued for what?",
       "options": [
-        "Its dark night skies and remote archipelago",
-        "Its active volcano",
+        "Its dark night skies",
+        "Its active volcanic vents",
         "Its sand dunes",
         "Its tidal flats"
       ],
@@ -888,7 +888,7 @@
     {
       "inquiry": "Which blind cave salamander, the \"human fish\", lives in Dinaric underground waters?",
       "options": [
-        "Olm (Proteus anguinus)",
+        "Olm",
         "Axolotl",
         "Hellbender",
         "Fire salamander"
@@ -1000,7 +1000,7 @@
       "options": [
         "Extremely high rainfall",
         "Active volcanism",
-        "Permanent glaciers",
+        "Permanent valley glaciers",
         "Desert climate"
       ],
       "score": 0,
@@ -1139,7 +1139,7 @@
         "inquiry": "En géomorphologie karstique, qu'est-ce qu'un polje ?",
         "options": [
           "Une grande dépression fermée à fond plat et bords abrupts",
-          "Un canyon sec et étroit creusé par un glacier",
+          "Un canyon sec et étroit creusé par un glacier pléistocène en retrait",
           "Un cordon littoral fermant une lagune",
           "Un lac de cratère volcanique"
         ]
@@ -1165,8 +1165,8 @@
       {
         "inquiry": "Dans la terminologie du karst dinarique, qu'est-ce qu'un ponor ?",
         "options": [
-          "Un gouffre d'absorption où l'eau de surface disparaît sous terre",
-          "Une colline calcaire résiduelle",
+          "Un gouffre où l'eau de surface disparaît",
+          "Une colline calcaire résiduelle dominant un polje",
           "Un marais salé saisonnier",
           "Une terrasse de sol rouge"
         ]
@@ -1183,9 +1183,9 @@
       {
         "inquiry": "Que désigne un « hum » dans les paysages karstiques d'Herzégovine ?",
         "options": [
-          "Une colline calcaire résiduelle dominant le fond d'un polje",
+          "Une colline calcaire résiduelle au-dessus d'un polje",
           "Un vent catabatique froid",
-          "Un type de lac souterrain",
+          "Un type de lac souterrain alimenté par une source karstique",
           "Un récif corallien fossile"
         ]
       },
@@ -1228,7 +1228,7 @@
       {
         "inquiry": "Comment nomme-t-on les côtes dont les chaînons sont parallèles au rivage, comme en Dalmatie ?",
         "options": [
-          "Côte concordante (de type dalmate)",
+          "Côte concordante",
           "Côte discordante (de type atlantique)",
           "Côte de delta",
           "Côte à îles-barrières"
@@ -1237,9 +1237,9 @@
       {
         "inquiry": "Quel processus a noyé anciens chaînons et vallées pour former îles et chenaux dalmates ?",
         "options": [
-          "La remontée postglaciaire du niveau marin (transgression holocène)",
+          "La remontée postglaciaire du niveau marin",
           "Un affaissement volcanique",
-          "Le surcreusement par des inlandsis",
+          "Le surcreusement glaciaire par de grands inlandsis",
           "L'érosion par de fortes marées"
         ]
       },
@@ -1266,7 +1266,7 @@
         "options": [
           "Un canyon fluvial noyé (ria) au Monténégro",
           "Un fjord glaciaire en Albanie",
-          "Une caldeira volcanique en Grèce",
+          "Une caldeira volcanique effondrée dans le nord de la Grèce",
           "Un estuaire à marée en Croatie"
         ]
       },
@@ -1282,8 +1282,8 @@
       {
         "inquiry": "Près de Perast, l'îlot Notre-Dame-du-Rocher a été édifié artificiellement en faisant quoi ?",
         "options": [
-          "En immergeant des pierres et de vieux navires sur un récif",
-          "En draguant du sable de la Neretva",
+          "En immergeant pierres et vieux navires",
+          "En draguant du sable du delta de la Neretva",
           "En amassant des cendres volcaniques",
           "En asséchant une lagune"
         ]
@@ -1318,7 +1318,7 @@
       {
         "inquiry": "Quel processus édifie les barrages naturels séparant les lacs en terrasses de Plitvice ?",
         "options": [
-          "Le dépôt de tuf (travertin) autour de mousses et d'algues",
+          "Le dépôt de tuf sur les mousses",
           "Les barrages de moraines glaciaires",
           "Les coulées de lave",
           "Les glissements de terrain sismiques"
@@ -1381,10 +1381,10 @@
       {
         "inquiry": "Qu'est-ce que la bora, célèbre vent de l'Adriatique ?",
         "options": [
-          "Un vent catabatique de nord-est, froid, sec et rafaleux",
+          "Un vent catabatique froid et sec de nord-est",
           "Un vent chaud et humide de sud-est",
           "Une douce brise de mer de l'après-midi",
-          "Un vent chaud et poussiéreux venu du Sahara"
+          "Un vent chaud et poussiéreux de sud venu du Sahara"
         ]
       },
       {
@@ -1399,7 +1399,7 @@
       {
         "inquiry": "Comment décrire au mieux le maestral ?",
         "options": [
-          "Une brise de mer estivale de l'après-midi venant du nord-ouest",
+          "Une brise de mer estivale du nord-ouest",
           "Un vent de blizzard hivernal",
           "Un vent chargé de cendres volcaniques",
           "Une brise de terre nocturne venant de l'est"
@@ -1427,7 +1427,7 @@
         "inquiry": "Que sont les « Krune » des Kornati ?",
         "options": [
           "De hautes falaises abruptes sur le côté large de Kornat",
-          "Des tours de guet médiévales",
+          "Des tours de guet vénitiennes médiévales sur les crêtes",
           "Des marais salants",
           "Des grottes sous-marines"
         ]
@@ -1465,7 +1465,7 @@
           "Le palais de Dioclétien et la Maison-Blanche",
           "Le Colisée et le Panthéon",
           "Notre-Dame et le Louvre",
-          "L'Alhambra et l'Escurial"
+          "L'Alhambra de Grenade et le monastère de l'Escurial"
         ]
       },
       {
@@ -1481,7 +1481,7 @@
         "inquiry": "La plaine de Stari Grad à Hvar, site de l'UNESCO, conserve le parcellaire de quel peuple antique ?",
         "options": [
           "Les colons grecs antiques",
-          "Les marchands phéniciens",
+          "Les marchands phéniciens de Tyr",
           "Les nobles vénitiens",
           "Les colons ottomans"
         ]
@@ -1517,7 +1517,7 @@
         "inquiry": "Pourquoi Vis fut-elle fermée aux étrangers de 1950 à 1989 ?",
         "options": [
           "C'était une base militaire yougoslave",
-          "C'était une île de quarantaine",
+          "C'était une île de quarantaine contre le choléra",
           "C'était un site d'essais nucléaires",
           "C'était seulement une colonie pénitentiaire"
         ]
@@ -1543,7 +1543,7 @@
       {
         "inquiry": "En 2022, le pont de Pelješac a relié le continent croate à Pelješac en contournant quoi ?",
         "options": [
-          "Le corridor côtier bosnien de Neum",
+          "Le corridor de Neum",
           "La frontière monténégrine",
           "Le golfe du Kvarner",
           "La côte albanaise"
@@ -1750,10 +1750,10 @@
       {
         "inquiry": "La cathédrale Saint-Jacques de Šibenik, site de l'UNESCO, est remarquable car entièrement bâtie en quoi ?",
         "options": [
-          "Pierre, sans briques ni charpente en bois",
-          "Brique",
+          "Pierre, sans briques ni bois",
+          "Brique et tuiles en terre cuite",
           "Bois",
-          "Béton armé"
+          "Béton armé et acier"
         ]
       },
       {
@@ -1807,14 +1807,14 @@
           "Des falaises marines et le lac salé de Mir",
           "Des geysers actifs",
           "Des glaciers",
-          "Des grottes de glace"
+          "Des grottes de glace et des névés permanents"
         ]
       },
       {
         "inquiry": "Le parc naturel de Lastovo est particulièrement apprécié pour quoi ?",
         "options": [
-          "Son ciel nocturne très sombre et son archipel isolé",
-          "Son volcan actif",
+          "Son ciel nocturne sombre",
+          "Ses évents volcaniques actifs",
           "Ses dunes de sable",
           "Ses estrans"
         ]
@@ -1831,7 +1831,7 @@
       {
         "inquiry": "Quelle salamandre aveugle des grottes, le « poisson humain », vit dans les eaux souterraines dinariques ?",
         "options": [
-          "Le protée (Proteus anguinus)",
+          "Le protée",
           "L'axolotl",
           "L'amphiume",
           "La salamandre tachetée"
@@ -1921,9 +1921,9 @@
       {
         "inquiry": "Le mont Orjen, au-dessus de Kotor, est remarquable en Europe pour quoi ?",
         "options": [
-          "Des précipitations extrêmement abondantes",
+          "Des pluies extrêmement abondantes",
           "Un volcanisme actif",
-          "Des glaciers permanents",
+          "Des glaciers de vallée permanents",
           "Un climat désertique"
         ]
       },

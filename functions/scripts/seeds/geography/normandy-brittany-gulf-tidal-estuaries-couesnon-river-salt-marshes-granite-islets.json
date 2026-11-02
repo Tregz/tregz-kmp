@@ -52,7 +52,7 @@
     {
       "inquiry": "What was the main purpose of the dam built on the Couesnon and inaugurated in 2009?",
       "options": [
-        "Flushing sediment away from the Mont using stored river and tidal water",
+        "Flushing sediment away from the Mont",
         "Producing hydroelectric power",
         "Preventing floods in Fougères",
         "Supplying drinking water to Saint-Malo"
@@ -184,10 +184,10 @@
     {
       "inquiry": "Which edible halophyte, nicknamed sea asparagus, grows on the bay's salt marshes?",
       "options": [
-        "Glasswort (Salicornia)",
+        "Glasswort",
         "Marram grass",
         "Sea buckthorn",
-        "Heather"
+        "Bell heather"
       ],
       "score": 0,
       "total": 0
@@ -217,8 +217,8 @@
     {
       "inquiry": "What is \"tangue\", traditionally spread on fields around the bay?",
       "options": [
-        "A fine calcareous marine silt rich in shell fragments",
-        "Burnt seaweed ash",
+        "A fine, shell-rich marine silt",
+        "Ash of seaweed burnt in coastal kilns",
         "Crushed granite",
         "Dried peat"
       ],
@@ -327,7 +327,7 @@
     {
       "inquiry": "Chausey granite was quarried to build which monument?",
       "options": [
-        "Mont-Saint-Michel abbey",
+        "Mont-Saint-Michel",
         "Reims Cathedral",
         "Chartres Cathedral",
         "Palace of Versailles"
@@ -360,8 +360,8 @@
     {
       "inquiry": "In 1953 the International Court of Justice awarded which islet groups to the United Kingdom?",
       "options": [
-        "The Minquiers and the Écréhous",
-        "Chausey and Cézembre",
+        "The Minquiers and Écréhous",
+        "The Chausey Islands and Cézembre",
         "Sark and Herm",
         "Tombelaine and Les Landes"
       ],
@@ -405,7 +405,7 @@
       "inquiry": "Who fortified the upper town of Granville in 1439 during the Hundred Years' War?",
       "options": [
         "The English under Lord Scales",
-        "The Dukes of Brittany",
+        "The Montfort Dukes of Brittany",
         "Vauban",
         "Richard I of Normandy"
       ],
@@ -547,7 +547,7 @@
     {
       "inquiry": "What happened to most of Saint-Malo's walled town in August 1944?",
       "options": [
-        "It was destroyed in fighting and fire, then rebuilt",
+        "It was destroyed, then rebuilt",
         "It was evacuated but untouched",
         "It was flooded by a storm surge",
         "It was moved inland"
@@ -580,8 +580,8 @@
     {
       "inquiry": "What are \"malouinières\"?",
       "options": [
-        "Country mansions built by wealthy Saint-Malo shipowners",
-        "Fishing smacks of the Rance",
+        "Shipowners' country mansions",
+        "Fishing smacks of the Rance estuary",
         "Salt warehouses",
         "Tidal mills"
       ],
@@ -756,8 +756,8 @@
     {
       "inquiry": "What did the causeway built in 1879 do to the bay?",
       "options": [
-        "It accelerated silting around the Mont",
-        "It deepened the channels",
+        "It sped up silting around the Mont",
+        "It deepened the navigation channels",
         "It stopped all tides",
         "It drained the polders"
       ],
@@ -998,9 +998,9 @@
     {
       "inquiry": "Why are the tides of the Gulf so extreme?",
       "options": [
-        "The funnel-shaped basin nearly resonates with the Atlantic tide",
+        "Resonance of the funnel-shaped bay",
         "The Moon is closer here",
-        "Winds push the water",
+        "Prevailing westerly winds push the water in",
         "The Couesnon drives them"
       ],
       "score": 0,
@@ -1020,10 +1020,10 @@
     {
       "inquiry": "What are the two main hazards for unguided walkers crossing the bay?",
       "options": [
-        "Fast-rising tides and quicksand",
+        "Fast tides and quicksand",
         "Jellyfish and sharks",
         "Volcanic gas and ash",
-        "Ice floes and storms"
+        "Drifting ice floes and winter storms"
       ],
       "score": 0,
       "total": 0
@@ -1055,7 +1055,7 @@
       "options": [
         "The European flat oyster",
         "The pearl oyster",
-        "The giant clam",
+        "The Portuguese cupped oyster",
         "The queen scallop"
       ],
       "score": 0,
@@ -1147,7 +1147,7 @@
       {
         "inquiry": "Quel était l'objectif principal du barrage construit sur le Couesnon et inauguré en 2009 ?",
         "options": [
-          "Chasser les sédiments loin du Mont grâce à l'eau stockée du fleuve et de la marée",
+          "Chasser les sédiments loin du Mont",
           "Produire de l'hydroélectricité",
           "Prévenir les crues à Fougères",
           "Alimenter Saint-Malo en eau potable"
@@ -1258,7 +1258,7 @@
           "La salicorne",
           "L'oyat",
           "L'argousier",
-          "La bruyère"
+          "La bruyère cendrée"
         ]
       },
       {
@@ -1282,8 +1282,8 @@
       {
         "inquiry": "Qu'est-ce que la « tangue », traditionnellement épandue sur les champs autour de la baie ?",
         "options": [
-          "Un sédiment marin fin et calcaire riche en débris de coquillages",
-          "Des cendres d'algues brûlées",
+          "Un limon marin fin riche en coquillages",
+          "Des cendres d'algues brûlées dans des fours côtiers",
           "Du granite concassé",
           "De la tourbe séchée"
         ]
@@ -1372,7 +1372,7 @@
       {
         "inquiry": "Le granite de Chausey a été extrait pour bâtir quel monument ?",
         "options": [
-          "L'abbaye du Mont-Saint-Michel",
+          "Le Mont-Saint-Michel",
           "La cathédrale de Reims",
           "La cathédrale de Chartres",
           "Le château de Versailles"
@@ -1399,8 +1399,8 @@
       {
         "inquiry": "En 1953, la Cour internationale de justice a attribué quels groupes d'îlots au Royaume-Uni ?",
         "options": [
-          "Les Minquiers et les Écréhous",
-          "Chausey et Cézembre",
+          "Les Minquiers et Écréhous",
+          "Les îles Chausey et Cézembre",
           "Sercq et Herm",
           "Tombelaine et Les Landes"
         ]
@@ -1436,7 +1436,7 @@
         "inquiry": "Qui a fortifié la Haute-Ville de Granville en 1439 pendant la guerre de Cent Ans ?",
         "options": [
           "Les Anglais sous Lord Scales",
-          "Les ducs de Bretagne",
+          "Les ducs de Bretagne de la maison de Montfort",
           "Vauban",
           "Richard Ier de Normandie"
         ]
@@ -1552,7 +1552,7 @@
       {
         "inquiry": "Qu'est-il arrivé à la majeure partie de la ville intra-muros de Saint-Malo en août 1944 ?",
         "options": [
-          "Elle a été détruite par les combats et les incendies, puis reconstruite",
+          "Elle a été détruite puis reconstruite",
           "Elle a été évacuée sans dommage",
           "Elle a été noyée par une onde de tempête",
           "Elle a été déplacée à l'intérieur des terres"
@@ -1579,8 +1579,8 @@
       {
         "inquiry": "Que sont les « malouinières » ?",
         "options": [
-          "Des demeures de campagne bâties par de riches armateurs malouins",
-          "Des bateaux de pêche de la Rance",
+          "Des demeures d'armateurs malouins",
+          "Des bateaux de pêche de l'estuaire de la Rance",
           "Des entrepôts à sel",
           "Des moulins à marée"
         ]
@@ -1723,8 +1723,8 @@
       {
         "inquiry": "Quel effet la digue-route construite en 1879 a-t-elle eu sur la baie ?",
         "options": [
-          "Elle a accéléré l'ensablement autour du Mont",
-          "Elle a creusé les chenaux",
+          "Elle a accéléré l'ensablement du Mont",
+          "Elle a approfondi les chenaux de navigation",
           "Elle a stoppé toutes les marées",
           "Elle a asséché les polders"
         ]
@@ -1921,9 +1921,9 @@
       {
         "inquiry": "Pourquoi les marées du golfe sont-elles si extrêmes ?",
         "options": [
-          "Le bassin en entonnoir entre presque en résonance avec la marée atlantique",
+          "La résonance du bassin en entonnoir",
           "La Lune y est plus proche",
-          "Les vents poussent l'eau",
+          "Les vents d'ouest dominants y poussent l'eau",
           "Le Couesnon les provoque"
         ]
       },
@@ -1942,7 +1942,7 @@
           "Les marées rapides et les sables mouvants",
           "Les méduses et les requins",
           "Les gaz volcaniques et les cendres",
-          "Les glaces flottantes et les tempêtes"
+          "Des glaces dérivantes et des tempêtes d'hiver"
         ]
       },
       {
@@ -1968,7 +1968,7 @@
         "options": [
           "L'huître plate européenne",
           "L'huître perlière",
-          "Le bénitier géant",
+          "L'huître creuse portugaise",
           "Le pétoncle"
         ]
       },

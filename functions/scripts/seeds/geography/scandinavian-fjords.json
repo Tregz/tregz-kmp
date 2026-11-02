@@ -41,7 +41,7 @@
     {
       "inquiry": "Geirangerfjord, recognized as a UNESCO World Heritage site, is world-famous for which iconic cascading waterfalls?",
       "options": [
-        "Seven Sisters (De Syv Søstre)",
+        "Seven Sisters",
         "Vøringsfossen",
         "Kjosfossen",
         "Latefossen"
@@ -85,7 +85,7 @@
     {
       "inquiry": "What is the primary geological mechanism that carved the deep, steep-walled valleys of Scandinavian fjords?",
       "options": [
-        "Glacial Erosion and Ocean Flooding",
+        "Glacial Erosion",
         "Tectonic Faulting",
         "Volcanic Rift Collapse",
         "Fluvial River Gorge Erosion"
@@ -96,7 +96,7 @@
     {
       "inquiry": "What shallow underwater ridge at the mouth of a fjord was deposited as a terminal moraine by retreating glaciers?",
       "options": [
-        "Fjord Sill (Threshold)",
+        "Fjord Sill",
         "Fjord Trench",
         "Glacial Cirque",
         "Arête"
@@ -250,7 +250,7 @@
     {
       "inquiry": "In 1890, the Battle of Trollfjord was fought in the Lofoten Islands between which two groups of fishermen over modern steam fishing rights?",
       "options": [
-        "Traditional Rowboat Fishermen and Steam-Powered Purse Seiners",
+        "Rowboat Fishermen and Steam Seiners",
         "Norwegian and British Whalers",
         "Cod Fishermen and Herring Traders",
         "Commercial Fleets and Indigenous Sami"
@@ -283,7 +283,7 @@
     {
       "inquiry": "Which legendary whirlpool off the southern tip of Moskenesøya in Lofoten inspired famous stories by Edgar Allan Poe and Jules Verne?",
       "options": [
-        "Moskstraumen (The Maelstrom)",
+        "Moskstraumen",
         "Saltstraumen",
         "Charybdis",
         "Straumur"
@@ -415,10 +415,10 @@
     {
       "inquiry": "Which fjord located on the Swedish coast north of Gothenburg is famous for granite skerries and the Gullmarn marine nature reserve?",
       "options": [
-        "Gullmarn Fjord (Gullmarsfjorden)",
+        "Gullmarn Fjord",
         "Byfjorden",
         "Ångermanälven",
-        "Idefjorden"
+        "Idefjorden (Iddefjord)"
       ],
       "score": 0,
       "total": 0
@@ -426,7 +426,7 @@
     {
       "inquiry": "What distinguishes Gullmarn Fjord in Bohuslän, Sweden, as a true geological fjord?",
       "options": [
-        "It Possesses a Deep Basin Flanked by a Shallow Marine Threshold Sill",
+        "It Has a Deep Basin Behind a Shallow Sill",
         "It Has Tidal Geysers",
         "It Sits in an Active Volcanic Caldera",
         "It Contains Boiling Geothermal Vents"
@@ -448,7 +448,7 @@
     {
       "inquiry": "Roskilde Fjord on the Danish island of Zealand is internationally famous for the excavation of five 11th-century Viking ships at which museum?",
       "options": [
-        "Viking Ship Museum in Roskilde",
+        "Viking Ship Museum",
         "National Museum of Denmark",
         "Moesgaard Museum",
         "Ladby Viking Museum"
@@ -514,7 +514,7 @@
     {
       "inquiry": "What unique psychological lighting feature was incorporated inside the 24.5-kilometer Lærdal Tunnel to prevent driver fatigue and claustrophobia?",
       "options": [
-        "Simulated Blue Sunrise Mountain Caverns",
+        "Simulated Blue Sunrise Caverns",
         "Continuous Rainbow LED Strips",
         "Flashing White Strobe Guidance",
         "Monochrome Red Emergency Lamps"
@@ -657,7 +657,7 @@
     {
       "inquiry": "The tiny fjord village of Undredal on the Aurlandsfjord is famous for producing which traditional Norwegian goat cheese?",
       "options": [
-        "Brown Goat Cheese (Brunost)",
+        "Brunost",
         "Gjetost White",
         "Jarlsberg",
         "Gamalost"
@@ -690,7 +690,7 @@
     {
       "inquiry": "Why was the port of Narvik on the Ofotfjord of supreme strategic importance to Nazi Germany during World War II?",
       "options": [
-        "Ice-Free Winter Export Port for Swedish Iron Ore",
+        "Ice-Free Port for Swedish Iron Ore",
         "Refueling Base for Baltic U-Boats",
         "Heavy Water Processing Center",
         "Primary Oil Refinery Gateway"
@@ -789,7 +789,7 @@
     {
       "inquiry": "Which coastal road in western Norway is renowned for eight curved bridges leaping across archipelago skerries exposed to the Norwegian Sea?",
       "options": [
-        "Atlantic Ocean Road (Atlanterhavsveien)",
+        "Atlantic Ocean Road",
         "Kystriksveien",
         "Helgeland Coastal Road",
         "Fjord Motorway"
@@ -822,7 +822,7 @@
     {
       "inquiry": "What type of aquaculture is extensively conducted in the sheltered, cold, oxygen-rich waters of Norwegian fjords?",
       "options": [
-        "Atlantic Salmon Farming",
+        "Salmon Farming",
         "Tuna Ranching",
         "Shrimp Mariculture",
         "Oyster Seeding"
@@ -910,7 +910,7 @@
     {
       "inquiry": "The Lyngen Alps surrounding Lyngenfjorden are globally renowned as a premier destination for what extreme winter sport?",
       "options": [
-        "Ski Touring from Summit to Sea",
+        "Ski Touring",
         "Bobsledding",
         "Nordic Ice Skating",
         "Ice Yachting"
@@ -1042,7 +1042,7 @@
     {
       "inquiry": "What geological rock composition makes the sheer walls of western Norwegian fjords highly resistant to rapid erosion, maintaining their vertical cliffs for millennia?",
       "options": [
-        "Crystalline Gneiss and Granite Bedrock",
+        "Gneiss and Granite Bedrock",
         "Soft Sedimentary Sandstone",
         "Porous Volcanic Tuff",
         "Layered Limestone Karst"
@@ -1064,7 +1064,7 @@
     {
       "inquiry": "In Norse mythology, which serpent was cast into the deep ocean by Odin, growing so immense that it encircled the Earth and grasped its own tail?",
       "options": [
-        "Jörmungandr (Midgard Serpent)",
+        "Jörmungandr",
         "Níðhöggr",
         "Fafnir",
         "Ormen Lange"
@@ -1097,9 +1097,9 @@
     {
       "inquiry": "Which ecological regulation enacted by Norway requires that cruise ships entering UNESCO heritage fjords like Geirangerfjord and Nærøyfjord produce zero emissions?",
       "options": [
-        "Zero-Emission Fjord Mandate (by 2026)",
+        "Zero-Emission Fjord Mandate",
         "Clean Seas Protocol",
-        "Nordic Carbon Tax",
+        "Nordic Carbon Tax for Cruise Lines",
         "Arctic Sulphur Cap"
       ],
       "score": 0,
@@ -1138,7 +1138,7 @@
       {
         "inquiry": "Le Geirangerfjord, classé au patrimoine mondial de l'UNESCO, est mondialement célèbre pour quelles cascades emblématiques ?",
         "options": [
-          "Les Sept Sœurs (De Syv Søstre)",
+          "Les Sept Sœurs",
           "Vøringsfossen",
           "Kjosfossen",
           "Latefossen"
@@ -1174,7 +1174,7 @@
       {
         "inquiry": "Quel est le principal mécanisme géologique qui a creusé les vallées profondes aux parois abruptes des fjords scandinaves ?",
         "options": [
-          "L'Érosion glaciaire et la transgression marine",
+          "L'Érosion glaciaire",
           "La Faille tectonique",
           "L'Effondrement volcanique de rift",
           "L'Érosion fluviale des gorges"
@@ -1183,7 +1183,7 @@
       {
         "inquiry": "Quel haut-fond sous-marin situé à l'embouchure d'un fjord a été déposé comme moraine frontale par le recul des glaciers ?",
         "options": [
-          "Le Verrou de fjord (seuil)",
+          "Le Seuil de fjord",
           "La Fosse de fjord",
           "Le Cirque glaciaire",
           "L'Arête"
@@ -1309,7 +1309,7 @@
       {
         "inquiry": "En 1890, la bataille du Trollfjord dans les Lofoten a opposé quels deux groupes de pêcheurs pour les droits de pêche à la morue ?",
         "options": [
-          "Les Pêcheurs traditionnels en barques et les senneurs à vapeur",
+          "Les Pêcheurs en barques et senneurs à vapeur",
           "Les Baleiniers norvégiens et britanniques",
           "Les Pêcheurs de morue et marchands de harengs",
           "Les Flottes commerciales et les Samis"
@@ -1336,7 +1336,7 @@
       {
         "inquiry": "Quel tourbillon légendaire au sud de Moskenesøya dans les Lofoten a inspiré les nouvelles célèbres d'Edgar Allan Poe et Jules Verne ?",
         "options": [
-          "Le Moskstraumen (Le Maelström)",
+          "Le Moskstraumen",
           "Le Saltstraumen",
           "Charybde",
           "Straumur"
@@ -1444,16 +1444,16 @@
       {
         "inquiry": "Quel fjord situé sur la côte suédoise au nord de Göteborg est réputé pour ses récifs de granit et la réserve marine de Gullmarn ?",
         "options": [
-          "Le Fjord de Gullmarn (Gullmarsfjorden)",
+          "Le Fjord de Gullmarn",
           "Le Byfjorden",
           "L'Ångermanälven",
-          "L'Idefjorden"
+          "L'Idefjorden (Iddefjord)"
         ]
       },
       {
         "inquiry": "Qu'est-ce qui caractérise le fjord de Gullmarn dans le Bohuslän en Suède comme un véritable fjord géologique ?",
         "options": [
-          "Il Possède un bassin profond précédé d'un seuil sous-marin peu profond",
+          "Il Possède un bassin profond derrière un seuil",
           "Il Comporte des geysers de marée",
           "Il Repose dans une caldeira volcanique",
           "Il Contient des évents géothermiques bouillants"
@@ -1471,7 +1471,7 @@
       {
         "inquiry": "Le fjord de Roskilde sur l'île danoise de Seeland est célèbre pour la mise au jour de cinq bateaux vikings du XIe siècle exposés dans quel musée ?",
         "options": [
-          "Le Musée des navires vikings de Roskilde",
+          "Le Musée des navires vikings",
           "Le Musée national du Danemark",
           "Le Musée Moesgaard",
           "Le Musée viking de Ladby"
@@ -1525,7 +1525,7 @@
       {
         "inquiry": "Quel aménagement lumineux psychologique a été intégré dans le tunnel de Lærdal pour lutter contre la fatigue et la claustrophobie des conducteurs ?",
         "options": [
-          "Des Grottes lumineuses simulant un lever de soleil bleu",
+          "Des Grottes au lever de soleil bleu simulé",
           "Des Rubans LED arc-en-ciel continus",
           "Des Éclats stroboscopiques blancs de guidage",
           "Des Lampes de secours rouges monochromes"
@@ -1642,7 +1642,7 @@
       {
         "inquiry": "Le petit village d'Undredal sur l'Aurlandsfjord est célèbre pour sa production artisanale de quel fromage de chèvre traditionnel norvégien ?",
         "options": [
-          "Le Brunost (fromage brun de chèvre)",
+          "Le Brunost",
           "Le Gjetost blanc",
           "Le Jarlsberg",
           "Le Gamalost"
@@ -1669,7 +1669,7 @@
       {
         "inquiry": "Pourquoi le port de Narvik sur l'Ofotfjord revêtait-il une importance stratégique suprême pour l'Allemagne nazie durant la Seconde Guerre mondiale ?",
         "options": [
-          "Port libre de glaces pour l'exportation du minerai de fer suédois",
+          "Port libre de glaces pour le fer suédois",
           "Base de ravitaillement pour les U-boots de la Baltique",
           "Centre de production d'eau lourde",
           "Principal terminal de raffinage pétrolier"
@@ -1750,7 +1750,7 @@
       {
         "inquiry": "Quelle route côtière de l'ouest de la Norvège est célèbre pour ses huit ponts ondulants reliant des îlots exposés aux vagues de la mer de Norvège ?",
         "options": [
-          "La Route de l'Atlantique (Atlanterhavsveien)",
+          "La Route de l'Atlantique",
           "La Kystriksveien",
           "La Route côtière du Helgeland",
           "L'Autoroute des fjords"
@@ -1777,7 +1777,7 @@
       {
         "inquiry": "Quel type d'aquaculture est massivement pratiqué dans les eaux froides, abritées et oxygénées des fjords norvégiens ?",
         "options": [
-          "L'Élevage du saumon atlantique",
+          "L'Élevage du saumon",
           "L'Engraissement du thon",
           "La Crevetticulture",
           "L'Ostréiculture"
@@ -1849,7 +1849,7 @@
       {
         "inquiry": "Les Alpes de Lyngen autour du Lyngenfjord sont mondialement réputées comme destination de choix pour quel sport d'hiver extrême ?",
         "options": [
-          "Le Ski de randonnée du sommet à la mer",
+          "Le Ski de randonnée",
           "Le Bobsleigh",
           "Le Patinage sur glace de lac",
           "Le Char à glace"
@@ -1957,7 +1957,7 @@
       {
         "inquiry": "Quelle composition géologique rend les parois des fjords de l'ouest norvégien si résistantes à l'érosion, maintenant leurs falaises verticales depuis des millénaires ?",
         "options": [
-          "Le Socle de gneiss cristallin et de granit",
+          "Le Socle de gneiss et granit",
           "Le Grès sédimentaire tendre",
           "Le Tuf volcanique poreux",
           "Le Calcaire karstique friable"
@@ -1975,7 +1975,7 @@
       {
         "inquiry": "Dans la mythologie nordique, quel serpent géant a été jeté dans l'océan par Odin, grandissant au point d'entourer la Terre et de se mordre la queue ?",
         "options": [
-          "Jörmungandr (le serpent de Midgard)",
+          "Jörmungandr",
           "Níðhöggr",
           "Fáfnir",
           "Ormen Lange"
@@ -2002,9 +2002,9 @@
       {
         "inquiry": "Quelle réglementation écologique adoptée par la Norvège impose aux navires de croisière naviguant dans les fjords classés à l'UNESCO d'être à zéro émission d'ici 2026 ?",
         "options": [
-          "Le Mandat fjords zéro émission (d'ici 2026)",
+          "Le Mandat fjords zéro émission",
           "Le Protocole mers propres",
-          "La Taxe carbone nordique",
+          "La Taxe carbone nordique sur les croisières",
           "Le Plafond soufre arctique"
         ]
       }

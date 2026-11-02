@@ -30,8 +30,8 @@
     {
       "inquiry": "What geological landform best describes Sydney Harbour (Port Jackson)?",
       "options": [
-        "Drowned river valley (ria)",
-        "Glacial fjord",
+        "Drowned river valley",
+        "Glacially carved fjord",
         "Tectonic graben",
         "Barrier reef lagoon"
       ],
@@ -66,7 +66,7 @@
         "Lake Burragorang",
         "Lake Eucumbene",
         "Lake Jindabyne",
-        "Lake Argyle"
+        "Prospect Reservoir"
       ],
       "score": 0,
       "total": 0
@@ -74,7 +74,7 @@
     {
       "inquiry": "What gives the Blue Mountains their characteristic blue atmospheric haze?",
       "options": [
-        "Volatile eucalyptus oil droplets scattering light",
+        "Eucalyptus oil droplets scattering light",
         "Suspended sea salt aerosols from the Pacific",
         "Industrial coal dust particulates",
         "Methane emissions from peat bogs"
@@ -241,7 +241,7 @@
       "options": [
         "Mount Solitary",
         "Castle Rock",
-        "Mount Hay",
+        "Narrow Neck Plateau",
         "Mount Banks"
       ],
       "score": 0,
@@ -470,7 +470,7 @@
     {
       "inquiry": "Which river valley west of Sydney contains fertile floodplains that served as the primary colonial breadbasket in the 1790s?",
       "options": [
-        "Hawkesbury Lowlands",
+        "Hawkesbury Flats",
         "Hunter Valley",
         "Illawarra Flats",
         "Shoalhaven Plain"
@@ -481,7 +481,7 @@
     {
       "inquiry": "What type of hanging wetland ecosystem develops on Hawkesbury Sandstone shelves, filtering water into mountain waterfalls?",
       "options": [
-        "Blue Mountains Swamps",
+        "Hanging swamps",
         "Mangrove Mudflats",
         "Sphagnum Peat Bogs",
         "Saltmarsh Flats"
@@ -492,7 +492,7 @@
     {
       "inquiry": "Which volcanic intrusion forms prominent basalt-capped summits with rich chocolate soils in Mount Wilson and Mount Tomah?",
       "options": [
-        "Tertiary Basalt Cappings",
+        "Tertiary basalt caps",
         "Granodiorite Plutons",
         "Rhyolite Domes",
         "Kimberlite Pipes"
@@ -517,7 +517,7 @@
         "Prince Henry Cliff Walk",
         "Six Foot Track",
         "National Pass",
-        "Overland Track"
+        "Grand Canyon Walking Track"
       ],
       "score": 0,
       "total": 0
@@ -537,7 +537,7 @@
       "inquiry": "Which endemic endangered skink species is strictly confined to the alpine and montane peat swamps of the Blue Mountains?",
       "options": [
         "Blue Mountains Water Skink",
-        "Cunningham Skink",
+        "Cunningham's Spiny-tailed Skink",
         "Broad-headed Snake",
         "Corroboree Frog"
       ],
@@ -571,7 +571,7 @@
       "options": [
         "Kanangra-Boyd National Park",
         "Nattai National Park",
-        "Morton National Park",
+        "Abercrombie River National Park",
         "Budderoo National Park"
       ],
       "score": 0,
@@ -701,7 +701,7 @@
     {
       "inquiry": "What mineral banding phenomenon forms reddish-brown concentric rings and ribbons inside weathered Hawkesbury Sandstone?",
       "options": [
-        "Liesegang rings (ironstone bands)",
+        "Liesegang rings",
         "Stromatolite banding",
         "Varve laminae",
         "Oolitic concretions"
@@ -712,7 +712,7 @@
     {
       "inquiry": "What type of dramatic weather event known as a 'Southerly Buster' frequently impacts the Sydney coastal basin during summer?",
       "options": [
-        "Intense shallow cold front with gale-force southerly winds",
+        "Cold front with gale-force southerly winds",
         "Tropical cyclone making landfall",
         "Desert sandstorm blown from Lake Eyre",
         "Monsoonal depression with prolonged drizzle"
@@ -723,10 +723,10 @@
     {
       "inquiry": "Which iconic bridge spanning Port Jackson, completed in 1932, is affectionately known by locals as 'The Coathanger'?",
       "options": [
-        "Sydney Harbour Bridge",
+        "Harbour Bridge",
         "Anzac Bridge",
         "Gladesville Bridge",
-        "Iron Cove Bridge"
+        "Glebe Island Bridge"
       ],
       "score": 0,
       "total": 0
@@ -779,7 +779,7 @@
       "inquiry": "What coastal national park encompasses North Head, South Head, Middle Head, and Dobroyd Head around the harbor mouth?",
       "options": [
         "Sydney Harbour National Park",
-        "Royal National Park",
+        "Ku-ring-gai Chase National Park",
         "Garigal National Park",
         "Lane Cove National Park"
       ],
@@ -833,9 +833,9 @@
     {
       "inquiry": "Which scenic natural pool carved into the ocean rock shelf is situated at the southern tip of Bondi Beach?",
       "options": [
-        "Bondi Icebergs Pool",
+        "Bondi Icebergs",
         "Bronte Baths",
-        "Mahon Pool",
+        "McIver's Ladies Baths",
         "Wylie's Baths"
       ],
       "score": 0,
@@ -878,7 +878,7 @@
       "inquiry": "What marine mammal species commonly migrates north past the headlands of the Sydney Basin between May and November?",
       "options": [
         "Humpback Whale",
-        "Blue Whale",
+        "Australian Sea Lion",
         "Dugong",
         "Leopard Seal"
       ],
@@ -1009,7 +1009,7 @@
     {
       "inquiry": "What is the primary factor limiting agricultural development on the Hawkesbury Sandstone plateaus of the Sydney Basin?",
       "options": [
-        "Extremely leached, phosphorus-deficient acidic sandy soils",
+        "Leached, phosphorus-deficient sandy soils",
         "High soil salinity from marine incursions",
         "Permafrost underlying shallow humus",
         "Thick layers of impermeable heavy vertisol clay"
@@ -1097,7 +1097,7 @@
     {
       "inquiry": "Which marine ecological community thrives in the sheltered sandy embayments of Sydney Harbour, supporting seahorses and juvenile fish?",
       "options": [
-        "Posidonia australis seagrass meadows",
+        "Posidonia seagrass meadows",
         "Kelp forests of Macrocystis",
         "Deep-sea glass sponge reefs",
         "Stromatolite colonies"
@@ -1129,8 +1129,8 @@
       {
         "inquiry": "Quel relief géologique décrit le mieux le port de Sydney (Port Jackson) ?",
         "options": [
-          "Ria (vallée fluviale ennoyée)",
-          "Fjord glaciaire",
+          "Vallée fluviale ennoyée",
+          "Fjord creusé par les glaciers",
           "Graben tectonique",
           "Lagon de récif barrière"
         ]
@@ -1159,13 +1159,13 @@
           "Lac Burragorang",
           "Lac Eucumbene",
           "Lac Jindabyne",
-          "Lac Argyle"
+          "Réservoir de Prospect"
         ]
       },
       {
         "inquiry": "Qu'est-ce qui donne aux Blue Mountains leur brume atmosphérique bleue caractéristique ?",
         "options": [
-          "Gouttelettes d'huile d'eucalyptus diffusant la lumière",
+          "Huile d'eucalyptus diffusant la lumière",
           "Aérosols de sel marin du Pacifique en suspension",
           "Poussières industrielles de charbon",
           "Émissions de méthane issues des tourbières"
@@ -1302,7 +1302,7 @@
         "options": [
           "Mont Solitary",
           "Castle Rock",
-          "Mont Hay",
+          "Plateau de Narrow Neck",
           "Mont Banks"
         ]
       },
@@ -1489,7 +1489,7 @@
       {
         "inquiry": "Quelle plaine alluviale à l'ouest de Sydney a servi de premier grenier agricole colonial dans les années 1790 ?",
         "options": [
-          "Basses terres de l'Hawkesbury",
+          "Plaines de l'Hawkesbury",
           "Vallée de la Hunter",
           "Plaine de l'Illawarra",
           "Plaine de la Shoalhaven"
@@ -1498,7 +1498,7 @@
       {
         "inquiry": "Quel type d'écosystème de zone humide suspendue se développe sur les corniches de grès, filtrant l'eau des cascades ?",
         "options": [
-          "Marais suspendus des Blue Mountains",
+          "Marais suspendus",
           "Vasières à mangroves",
           "Tourbières à sphaignes",
           "Marais salants côtiers"
@@ -1507,7 +1507,7 @@
       {
         "inquiry": "Quelle intrusion volcanique forme des sommets couronnés de basalte aux sols fertiles à Mount Wilson et Mount Tomah ?",
         "options": [
-          "Chapeaux de basalte tertiaire",
+          "Chapeaux basaltiques",
           "Plutons de granodiorite",
           "Dômes de rhyolite",
           "Pipes de kimberlite"
@@ -1528,7 +1528,7 @@
           "Prince Henry Cliff Walk",
           "Six Foot Track",
           "National Pass",
-          "Overland Track"
+          "Grand Canyon Walking Track"
         ]
       },
       {
@@ -1544,7 +1544,7 @@
         "inquiry": "Quelle espèce endémique et menacée de lézard est strictement inféodée aux tourbières d'altitude des Blue Mountains ?",
         "options": [
           "Scinque d'eau des Blue Mountains",
-          "Scinque de Cunningham",
+          "Scinque à queue épineuse de Cunningham",
           "Serpent à tête large",
           "Grenouille corroboree"
         ]
@@ -1572,7 +1572,7 @@
         "options": [
           "Parc national Kanangra-Boyd",
           "Parc national Nattai",
-          "Parc national Morton",
+          "Parc national d'Abercrombie River",
           "Parc national de Budderoo"
         ]
       },
@@ -1678,7 +1678,7 @@
       {
         "inquiry": "Quel phénomène de minéralisation forme des rubans et anneaux concentriques brun-rouge dans le grès altéré de Hawkesbury ?",
         "options": [
-          "Anneaux de Liesegang (bandes de fer)",
+          "Anneaux de Liesegang",
           "Bandes stromatolitiques",
           "Feuillets de varves",
           "Concrétions oolithiques"
@@ -1687,7 +1687,7 @@
       {
         "inquiry": "Quel événement météorologique estival appelé « Southerly Buster » frappe fréquemment le bassin côtier de Sydney ?",
         "options": [
-          "Front froid intense de basse altitude avec vents violents du sud",
+          "Front froid avec vents violents du sud",
           "Cyclone tropical touchant terre",
           "Tempête de sable du désert venue du lac Eyre",
           "Dépression de mousson avec bruine prolongée"
@@ -1696,10 +1696,10 @@
       {
         "inquiry": "Quel pont emblématique franchissant Port Jackson, achevé en 1932, est affectueusement surnommé « Le Cintre » ?",
         "options": [
-          "Pont de Sydney Harbour",
+          "Pont du Harbour",
           "Pont Anzac",
           "Pont de Gladesville",
-          "Pont d'Iron Cove"
+          "Pont de Glebe Island"
         ]
       },
       {
@@ -1742,7 +1742,7 @@
         "inquiry": "Quel parc national côtier englobe North Head, South Head, Middle Head et Dobroyd Head autour de l'embouchure du port ?",
         "options": [
           "Parc national de Sydney Harbour",
-          "Parc national Royal",
+          "Parc national Ku-ring-gai Chase",
           "Parc national de Garigal",
           "Parc national de Lane Cove"
         ]
@@ -1788,7 +1788,7 @@
         "options": [
           "Piscine Bondi Icebergs",
           "Bains de Bronte",
-          "Piscine Mahon",
+          "Bains pour dames McIver",
           "Bains de Wylie"
         ]
       },
@@ -1823,7 +1823,7 @@
         "inquiry": "Quelle espèce de mammifère marin migre communément vers le nord devant les caps du bassin de Sydney entre mai et novembre ?",
         "options": [
           "Baleine à bosse",
-          "Baleine bleue",
+          "Otarie australienne",
           "Dugong",
           "Léopard de mer"
         ]
@@ -1930,7 +1930,7 @@
       {
         "inquiry": "Quel est le principal facteur limitant le développement agricole sur les plateaux de grès de Hawkesbury du bassin de Sydney ?",
         "options": [
-          "Sols sableux acides extrêmement lessivés et carencés en phosphore",
+          "Sols sableux lessivés et pauvres en phosphore",
           "Salinité excessive due aux incursions marines",
           "Pergélisol sous-jacent à un humus mince",
           "Épaisses couches d'argiles imperméables de type vertisol"
@@ -2002,7 +2002,7 @@
       {
         "inquiry": "Quelle communauté marine s'épanouit dans les anses sableuses abritées de Port Jackson, abritant hippocampes et alevins ?",
         "options": [
-          "Herbiers marins de Posidonia australis",
+          "Herbiers de posidonies",
           "Forêts de kelp à Macrocystis",
           "Récifs profonds d'éponges de verre",
           "Colonies de stromatolites"

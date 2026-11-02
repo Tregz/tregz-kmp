@@ -8,9 +8,9 @@
     {
       "inquiry": "Which ancient Chinese imperial capital during the Han and Tang dynasties served as the eastern terminus of the overland Silk Road?",
       "options": [
-        "Chang'an (Xi'an)",
+        "Chang'an",
         "Luoyang",
-        "Beijing",
+        "Hangzhou",
         "Nanjing"
       ],
       "score": 0,
@@ -63,7 +63,7 @@
     {
       "inquiry": "Which narrow mountain passage in modern Gansu served for centuries as China's primary gateway to the Western Regions along the Silk Road?",
       "options": [
-        "Hexi Corridor (Gansu Corridor)",
+        "Hexi Corridor",
         "Dzungarian Gate",
         "Khyber Pass",
         "Torugart Pass"
@@ -85,7 +85,7 @@
     {
       "inquiry": "Yumen Guan, or the Jade Gate, got its historic name because it was the customs entry point for jade imported from which oasis city?",
       "options": [
-        "Khotan (Hotan)",
+        "Khotan",
         "Kashgar",
         "Turpan",
         "Yarkand"
@@ -195,9 +195,9 @@
     {
       "inquiry": "Which historic oasis city in Xinjiang served as the western hub of Chinese Silk Road trade where northern and southern routes converged before crossing the Pamirs?",
       "options": [
-        "Kashgar (Kashi)",
+        "Kashgar",
         "Urumqi",
-        "Korla",
+        "Yarkand",
         "Aksu"
       ],
       "score": 0,
@@ -261,7 +261,7 @@
     {
       "inquiry": "What famous desiccated Bronze Age human remains, displaying striking Caucasoid features and woolen textiles, were unearthed in the Tarim Basin?",
       "options": [
-        "Tarim Mummies (Beauty of Loulan)",
+        "Tarim Mummies",
         "Siberian Ice Maiden",
         "Bog Bodies",
         "Ötzi Iceman"
@@ -305,10 +305,10 @@
     {
       "inquiry": "What is the highest mountain peak in the Tian Shan range at 7,439 meters, situated on the Kyrgyzstan-China border?",
       "options": [
-        "Jengish Chokusu (Pik Pobedy)",
+        "Jengish Chokusu",
         "Khan Tengri",
         "Pik Lenin",
-        "Pik Kommunizma"
+        "Ismoil Somoni Peak"
       ],
       "score": 0,
       "total": 0
@@ -316,7 +316,7 @@
     {
       "inquiry": "Khan Tengri, a prominent 7,010-meter marble pyramid in the central Tian Shan, glows burning red at sunset, earning what local Turkic name?",
       "options": [
-        "Blood Mountain (Kan Too)",
+        "Blood Mountain",
         "Lord of the Spirits",
         "White Giant",
         "Golden Crown"
@@ -481,9 +481,9 @@
     {
       "inquiry": "Which historic fortress city on the Silk Road in southern Kazakhstan was the site of the Mausoleum of Khoja Ahmed Yasawi?",
       "options": [
-        "Turkistan (Yasi)",
+        "Turkistan",
         "Otrar",
-        "Taraz",
+        "Kyzylorda",
         "Sayram"
       ],
       "score": 0,
@@ -613,7 +613,7 @@
     {
       "inquiry": "Which hyper-arid salt desert in central Iran was a treacherous barrier skirted by Silk Road caravans traveling between Rayy and Khorasan?",
       "options": [
-        "Dasht-e Kavir (Great Salt Desert)",
+        "Dasht-e Kavir",
         "Dasht-e Lut",
         "Karakum Desert",
         "Nafud Desert"
@@ -624,7 +624,7 @@
     {
       "inquiry": "What traditional Iranian passive architectural feature, common in Silk Road desert cities like Yazd, captures desert breezes to cool buildings?",
       "options": [
-        "Windcatcher (Badgir)",
+        "Windcatcher",
         "Yakhchal",
         "Qanat",
         "Caravanserai"
@@ -646,7 +646,7 @@
     {
       "inquiry": "Which ancient underground aqueduct system, invented in Persia around the 1st millennium BCE, carried snowmelt water across arid Silk Road basins?",
       "options": [
-        "Qanat (Kariz)",
+        "Qanat",
         "Noria",
         "Falaj",
         "Acequia"
@@ -657,7 +657,7 @@
     {
       "inquiry": "Which strategic mountain pass through the Zagros Mountains linked Mesopotamia with the Iranian plateau along the Royal Road and Silk Road?",
       "options": [
-        "Zagros Gate (Caspian Gates / Hulwan)",
+        "Zagros Gates",
         "Cilician Gates",
         "Iron Gate",
         "Bolor Pass"
@@ -668,7 +668,7 @@
     {
       "inquiry": "Which ruined caravan city in the Syrian Desert, ruled famously in the 3rd century by Queen Zenobia, was an opulent Silk Road oasis?",
       "options": [
-        "Palmyra (Tadmor)",
+        "Palmyra",
         "Petra",
         "Dura-Europos",
         "Bosra"
@@ -701,9 +701,9 @@
     {
       "inquiry": "Which ancient Mediterranean port city near the mouth of the Orontes River served as a Roman gateway to the Silk Road?",
       "options": [
-        "Antioch (Antakya)",
+        "Antioch",
         "Tyre",
-        "Sidon",
+        "Laodicea",
         "Tripoli"
       ],
       "score": 0,
@@ -712,7 +712,7 @@
     {
       "inquiry": "Which mountain pass through the Taurus Mountains of southern Turkey has historically connected the Anatolian plateau with the plains of Cilicia and Syria?",
       "options": [
-        "Cilician Gates (Gülek Pass)",
+        "Cilician Gates",
         "Belén Pass",
         "Pylae Caucasiae",
         "Iron Gates"
@@ -877,7 +877,7 @@
     {
       "inquiry": "Which Chinese insect species produces the raw fibroin protein filaments harvested for silk production along the Silk Road?",
       "options": [
-        "Bombyx Mori (Silkworm)",
+        "Bombyx Mori",
         "Antheraea Mylitta",
         "Samia Cynthia",
         "Attacus Atlas"
@@ -888,7 +888,7 @@
     {
       "inquiry": "Which tree species provides the sole food source required by domesticated silkworms for silk production?",
       "options": [
-        "White Mulberry (Morus Alba)",
+        "White Mulberry",
         "Paper Mulberry",
         "Black Poplar",
         "Weeping Willow"
@@ -910,8 +910,8 @@
     {
       "inquiry": "Which ancient route, a mountainous feeder network of the Silk Road, transported Chinese tea to Tibet and Himalayan salt to China via pack mules?",
       "options": [
-        "Tea Horse Road (Chamagudao)",
-        "Amber Road",
+        "Tea Horse Road",
+        "Baltic Amber Road",
         "Incense Route",
         "Grand Trunk Road"
       ],
@@ -954,10 +954,10 @@
     {
       "inquiry": "Which coastal city in southeastern China was the site of the earliest foreign merchant quarter and the 627 CE Huaisheng Mosque along the Maritime Silk Road?",
       "options": [
-        "Guangzhou (Canton)",
+        "Guangzhou",
         "Fuzhou",
         "Hangzhou",
-        "Shanghai"
+        "Zhangzhou"
       ],
       "score": 0,
       "total": 0
@@ -987,8 +987,8 @@
     {
       "inquiry": "Which ancient port on the Malabar Coast of southern India was celebrated as the 'City of Spices' and a central hub for Silk Road black pepper trade?",
       "options": [
-        "Calicut (Kozhikode)",
-        "Cochin (Kochi)",
+        "Calicut",
+        "Cochin",
         "Goa",
         "Muziris"
       ],
@@ -1031,7 +1031,7 @@
     {
       "inquiry": "What valuable fine woolen undercoat spun from Himalayan Capra hircus goats was a prized luxury trade export of the Silk Road in Kashmir?",
       "options": [
-        "Pashmina (Cashmere)",
+        "Pashmina",
         "Mohair",
         "Angora",
         "Shahtoosh"
@@ -1053,7 +1053,7 @@
     {
       "inquiry": "The strategic diplomatic and espionage rivalry between the British Empire and the Russian Empire across Central Asia in the 19th century was known by what name?",
       "options": [
-        "The Great Game (Tournament of Shadows)",
+        "The Great Game",
         "The Cold War",
         "The Scramble for Asia",
         "The Eastern Question"
@@ -1086,7 +1086,7 @@
     {
       "inquiry": "Which Iranian port on the Gulf of Oman is being developed jointly with India as an alternative trade transit gateway to Central Asia and Afghanistan?",
       "options": [
-        "Chabahar Port",
+        "Chabahar",
         "Bandar Abbas",
         "Bushehr",
         "Khorramshahr"
@@ -1111,9 +1111,9 @@
       {
         "inquiry": "Quelle ancienne capitale impériale chinoise sous les dynasties Han et Tang servait de point de départ oriental de la route de la soie ?",
         "options": [
-          "Chang'an (Xi'an)",
+          "Chang'an",
           "Luoyang",
-          "Pékin",
+          "Hangzhou",
           "Nankin"
         ]
       },
@@ -1156,7 +1156,7 @@
       {
         "inquiry": "Quel étroit couloir montagneux dans le Gansu moderne a servi pendant des siècles de passage principal de la Chine vers les contrées occidentales ?",
         "options": [
-          "Le Couloir du Hexi (couloir du Gansu)",
+          "Le Couloir du Hexi",
           "La Porte de Dzoungarie",
           "La Passe de Khyber",
           "Le Col de Torougart"
@@ -1174,7 +1174,7 @@
       {
         "inquiry": "La porte de Jade (Yumen Guan) doit son nom historique au fait qu'elle était le point de douane du jade importé depuis quelle ville-oasis ?",
         "options": [
-          "Khotan (Hotan)",
+          "Khotan",
           "Cachgar",
           "Tourfan",
           "Yarkand"
@@ -1264,9 +1264,9 @@
       {
         "inquiry": "Quelle ville-oasis historique du Xinjiang servait de carrefour occidental du commerce de la soie où se rejoignaient les routes nord et sud avant le Pamir ?",
         "options": [
-          "Cachgar (Kashi)",
+          "Cachgar",
           "Urumqi",
-          "Korla",
+          "Yarkand",
           "Aksu"
         ]
       },
@@ -1318,7 +1318,7 @@
       {
         "inquiry": "Quels célèbres corps desséchés de l'âge du bronze aux traits caucasiens et vêtements de laine ont été exhumés dans le bassin du Tarim ?",
         "options": [
-          "Les Momies du Tarim (la Beauté de Loulan)",
+          "Les Momies du Tarim",
           "La Dame de glace de Sibérie",
           "Les Hommes des tourbières",
           "Ötzi l'homme des glaces"
@@ -1354,7 +1354,7 @@
       {
         "inquiry": "Quel est le point culminant de la chaîne du Tian Shan à 7 439 mètres, situé à la frontière entre le Kirghizistan et la Chine ?",
         "options": [
-          "Le Jengish Chokusu (Pic Pobedy)",
+          "Le Jengish Chokusu",
           "Le Khan Tengri",
           "Le Pic Lénine",
           "Le Pic Ismail Samani"
@@ -1363,7 +1363,7 @@
       {
         "inquiry": "Le Khan Tengri, pyramide de marbre de 7 010 mètres dans le Tian Shan, flamboie au coucher du soleil, ce qui lui vaut quel nom local ?",
         "options": [
-          "La Montagne de sang (Kan Too)",
+          "La Montagne de sang",
           "Le Seigneur des esprits",
           "Le Géant blanc",
           "La Couronne dorée"
@@ -1454,7 +1454,7 @@
         "inquiry": "Merv était située sur le delta intérieur de quelle rivière qui se perd dans les sables du Karakoum, fournissant l'eau vitale d'irrigation ?",
         "options": [
           "La Rivière Murghab",
-          "La Rivière Tedjen",
+          "La Rivière Tedzhen",
           "L'Amou-Daria",
           "La Rivière Hari"
         ]
@@ -1465,7 +1465,7 @@
           "Le Désert du Kyzylkoum",
           "Le Désert du Karakoum",
           "Le Betpak-Dala",
-          "Le Désert de Muyunkum"
+          "Le Désert de Moïynkoum"
         ]
       },
       {
@@ -1498,9 +1498,9 @@
       {
         "inquiry": "Quelle cité fortifiée historique de la route de la soie dans le sud du Kazakhstan abrite le mausolée de Khoja Ahmed Yasawi ?",
         "options": [
-          "Turkestan (Yasi)",
+          "Turkestan",
           "Otrar",
-          "Taraz",
+          "Kyzylorda",
           "Sayram"
         ]
       },
@@ -1546,7 +1546,7 @@
           "La Passe de Khyber",
           "La Passe de Bolan",
           "Le Col de Salang",
-          "Le Col de Khojak"
+          "La Passe de Khojak"
         ]
       },
       {
@@ -1606,7 +1606,7 @@
       {
         "inquiry": "Quel désert de sel hyperaride du centre de l'Iran représentait une barrière redoutable contournée par les caravanes de la route de la soie ?",
         "options": [
-          "Le Dacht-e Kavir (Grand Désert de Sel)",
+          "Le Dacht-e Kavir",
           "Le Dacht-e Lut",
           "Le Désert du Karakoum",
           "Le Désert du Néfoud"
@@ -1615,7 +1615,7 @@
       {
         "inquiry": "Quel élément d'architecture bioclimatique iranienne, courant dans les oasis de la route de la soie comme Yazd, capte les brises pour rafraîchir l'intérieur ?",
         "options": [
-          "Le Badgir (tour du vent)",
+          "La Tour à vent",
           "Le Yakhchal",
           "Le Qanat",
           "Le Caravansérail"
@@ -1633,7 +1633,7 @@
       {
         "inquiry": "Quel système d'aqueducs souterrains inventé en Perse au Ier millénaire av. J.-C. acheminait l'eau de fonte à travers les bassins arides de la route de la soie ?",
         "options": [
-          "Le Qanat (Kariz)",
+          "Le Qanat",
           "La Noria",
           "Le Falaj",
           "L'Acequia"
@@ -1642,7 +1642,7 @@
       {
         "inquiry": "Quel défilé montagneux stratégique à travers les monts Zagros reliait la Mésopotamie au plateau iranien le long de la Voie Royale et de la route de la soie ?",
         "options": [
-          "Les Portes des Zagros (portes d'Hulwan)",
+          "Les Portes des Zagros",
           "Les Portes de Cilicie",
           "Les Portes de Fer",
           "La Passe de Bolor"
@@ -1651,7 +1651,7 @@
       {
         "inquiry": "Quelle cité caravanière en ruines du désert syrien, gouvernée au IIIe siècle par la reine Zénobie, était une riche oasis de la route de la soie ?",
         "options": [
-          "Palmyre (Tadmor)",
+          "Palmyre",
           "Pétra",
           "Doura Europos",
           "Bosra"
@@ -1678,16 +1678,16 @@
       {
         "inquiry": "Quelle cité portuaire antique de Méditerranée près de l'embouchure de l'Oronte servait de porte d'entrée romaine vers la route de la soie ?",
         "options": [
-          "Antioche (Antakya)",
+          "Antioche",
           "Tyr",
-          "Sidon",
+          "Laodicée",
           "Tripoli"
         ]
       },
       {
         "inquiry": "Quel défilé à travers les monts Taurus dans le sud de la Turquie reliait historiquement le plateau anatolien aux plaines de Cilicie et de Syrie ?",
         "options": [
-          "Les Portes de Cilicie (col de Gülek)",
+          "Les Portes de Cilicie",
           "Le Col de Belén",
           "Les Portes du Caucase",
           "Les Portes de Fer"
@@ -1714,7 +1714,7 @@
       {
         "inquiry": "Quelle ville du nord-ouest de la Turquie, première capitale ottomane, était le grand centre de tissage et de négoce de la soie au XVe siècle ?",
         "options": [
-          "Bourse (Bursa)",
+          "Bursa",
           "Edirne",
           "Iznik",
           "Konya"
@@ -1813,7 +1813,7 @@
       {
         "inquiry": "Comment les chameaux de Bactriane survivaient-ils naturellement aux hivers glaciaux des steppes et déserts d'Asie centrale jusqu'à -40 degrés Celsius ?",
         "options": [
-          "Une Épaisse toison de laine hivernale",
+          "Une Épaisse toison hivernale",
           "L'Hibernation",
           "Une Simple couche de graisse",
           "Des Enzymes antigel internes"
@@ -1822,7 +1822,7 @@
       {
         "inquiry": "Quelle espèce de chenille produit les filaments de fibroïne récoltés pour la sériciculture et la fabrication de la soie le long de la route de la soie ?",
         "options": [
-          "Le Bombyx du mûrier (Bombyx mori)",
+          "Le Bombyx du mûrier",
           "L'Antheraea mylitta",
           "Le Samia cynthia",
           "L'Attacus atlas"
@@ -1831,7 +1831,7 @@
       {
         "inquiry": "Quelle espèce d'arbre fournit l'unique nourriture nécessaire aux vers à soie domestiques pour produire la soie ?",
         "options": [
-          "Le Mûrier blanc (Morus alba)",
+          "Le Mûrier blanc",
           "Le Mûrier à papier",
           "Le Peuplier noir",
           "Le Saule pleureur"
@@ -1849,8 +1849,8 @@
       {
         "inquiry": "Quelle ancienne route de montagne, embranchement de la route de la soie, transportait le thé chinois vers le Tibet contre des chevaux et du sel ?",
         "options": [
-          "L'Ancienne route du thé et des chevaux (Chamagudao)",
-          "La Route de l'ambre",
+          "La Route du thé et des chevaux",
+          "La Route de l'ambre de la Baltique",
           "La Route de l'encens",
           "La Grand Trunk Road"
         ]
@@ -1885,10 +1885,10 @@
       {
         "inquiry": "Quelle ville côtière du sud-est de la Chine abritait le plus ancien quartier marchand étranger et la mosquée Huaisheng de 627 sur la route maritime de la soie ?",
         "options": [
-          "Canton (Guangzhou)",
+          "Canton",
           "Fuzhou",
           "Hangzhou",
-          "Shanghai"
+          "Zhangzhou"
         ]
       },
       {
@@ -1912,8 +1912,8 @@
       {
         "inquiry": "Quel port antique de la côte de Malabar dans le sud de l'Inde était surnommé la 'cité des épices' et une plaque tournante du commerce du poivre noir ?",
         "options": [
-          "Calicut (Kozhikode)",
-          "Cochin (Kochi)",
+          "Calicut",
+          "Cochin",
           "Goa",
           "Muziris"
         ]
@@ -1948,7 +1948,7 @@
       {
         "inquiry": "Quel précieux duvet de chèvre himalayenne Capra hircus était un textile de luxe très convoité exporté sur la route de la soie depuis le Cachemire ?",
         "options": [
-          "Le Pashmînâ (cachemire)",
+          "Le Pashmina",
           "Le Mohair",
           "L'Angora",
           "Le Shahtoosh"
@@ -1966,7 +1966,7 @@
       {
         "inquiry": "La rivalité stratégique et d'espionnage entre l'Empire britannique et l'Empire russe en Asie centrale au XIXe siècle était appelée comment ?",
         "options": [
-          "Le Grand Jeu (Le Tournoi des Ombres)",
+          "Le Grand Jeu",
           "La Guerre froide",
           "Le Partage de l'Asie",
           "La Question d'Orient"
@@ -1993,7 +1993,7 @@
       {
         "inquiry": "Quel port iranien sur le golfe d'Oman est développé conjointement avec l'Inde comme porte d'accès commerciale alternative vers l'Asie centrale ?",
         "options": [
-          "Le Port de Chabahar",
+          "Chabahar",
           "Bandar Abbas",
           "Bouchehr",
           "Khorramshahr"

@@ -30,7 +30,7 @@
     {
       "inquiry": "What fertile intermontane rift valley lies between the Mount Lebanon Range to the west and the Anti-Lebanon Range to the east?",
       "options": [
-        "Beqaa Valley (Wādī al-Biqā')",
+        "Beqaa Valley",
         "Jordan Rift Valley",
         "Hula Valley",
         "Ghab Plain"
@@ -52,7 +52,7 @@
     {
       "inquiry": "Which famous mountain peak in the southern Anti-Lebanon range rises to 2,814 meters on the border of Lebanon and Syria?",
       "options": [
-        "Mount Hermon (Jabal ash-Shaykh)",
+        "Mount Hermon",
         "Qurnat as Sawda'",
         "Jabal Sannine",
         "Jabal Marra"
@@ -63,9 +63,9 @@
     {
       "inquiry": "What iconic native conifer species, depicted on the national flag of Lebanon, has been celebrated since biblical antiquity for its fragrant, durable timber?",
       "options": [
-        "Lebanon Cedar (Cedrus Libani)",
+        "Lebanon Cedar",
         "Aleppo Pine",
-        "Stone Pine",
+        "Italian Stone Pine",
         "Cilician Fir"
       ],
       "score": 0,
@@ -74,7 +74,7 @@
     {
       "inquiry": "Which ancient grove of Lebanon cedars in the Kadisha Valley above Bcharre is recognized as a UNESCO World Heritage site?",
       "options": [
-        "Cedars of God (Horsh Arz el-Rab)",
+        "Cedars of God",
         "Tannourine Cedar Forest",
         "Chouf Cedar Reserve",
         "Jaj Cedar Grove"
@@ -87,7 +87,7 @@
       "options": [
         "Al Shouf Cedar Nature Reserve",
         "Horsh Ehden Nature Reserve",
-        "Tannourine Nature Reserve",
+        "Tannourine Cedars Forest Nature Reserve",
         "Bentael Nature Reserve"
       ],
       "score": 0,
@@ -96,7 +96,7 @@
     {
       "inquiry": "Which deep gorge in the Mount Lebanon range is celebrated as the 'Holy Valley', sheltering Maronite monastic hermitages for over a millennium?",
       "options": [
-        "Kadisha Valley (Ouadi Qadisha)",
+        "Kadisha Valley",
         "Nahr Ibrahim Gorge",
         "Litani Gorge",
         "Wadi Qelt"
@@ -107,7 +107,7 @@
     {
       "inquiry": "Which ancient Maronite monastery carved into a rocky cliffside in the Kadisha Valley houses the Middle East's oldest printing press (1610)?",
       "options": [
-        "Monastery of Saint Anthony of Qozhaya",
+        "Monastery of Qozhaya",
         "Monastery of Our Lady of Hawqa",
         "Monastery of Saint Elisha",
         "Deir Mar Semaan"
@@ -140,9 +140,9 @@
     {
       "inquiry": "What natural sinkhole chasm in Tannourine features a 255-meter seasonal waterfall plunging behind three natural limestone bridges?",
       "options": [
-        "Baatara Gorge Waterfall (Balou' Bala'a)",
+        "Baatara Gorge Waterfall",
         "Jeita Chasm",
-        "Afqa Falls",
+        "Afqa Grotto Spring Waterfall",
         "Nahr Ibrahim Chasm"
       ],
       "score": 0,
@@ -162,10 +162,10 @@
     {
       "inquiry": "Why did ancient observers believe the waters of the Adonis River ran red each spring?",
       "options": [
-        "Iron-Rich Red Terra Rossa Silt Washed Down by Spring Rains",
-        "Algal Bloom",
-        "Sacrificial Blood",
-        "Copper Mine Runoff"
+        "Iron-Rich Red Soil Washed Down by Rain",
+        "Seasonal Bloom of Red Algae in the River",
+        "Blood From Sacrifices at the Afqa Temple",
+        "Runoff From Ancient Copper Mines Upstream"
       ],
       "score": 0,
       "total": 0
@@ -195,10 +195,10 @@
     {
       "inquiry": "Which massive quarried monolithic block in Baalbek, weighing over 1,000 tons, was left partially detached in the quarry where it was cut?",
       "options": [
-        "Stone of the Pregnant Woman (Hajar al-Hibla)",
+        "Stone of the Pregnant Woman",
         "Stele of Hammurabi",
         "Rosetta Stone",
-        "Obelisk of Axum"
+        "Unfinished Obelisk of Aswan"
       ],
       "score": 0,
       "total": 0
@@ -250,10 +250,10 @@
     {
       "inquiry": "Why was the Orontes River dubbed 'Nahr al-Asi' (The Rebel River) by ancient local peoples?",
       "options": [
-        "Because It Flows Northward, Opposite to the Southward Flow of Most Regional Rivers",
-        "Because It Flooded Randomly Without Rain",
-        "Because It Dries Up Every Ten Years",
-        "Because It Boils With Geothermal Heat"
+        "Because It Flows North, Unlike Most Rivers of the Region",
+        "Because It Flooded Suddenly and Violently Without Any Rain",
+        "Because Its Bed Dried Up Completely Every Ten Years",
+        "Because Its Waters Boiled With Volcanic Geothermal Heat"
       ],
       "score": 0,
       "total": 0
@@ -330,7 +330,7 @@
         "Phoenician Sea Wall",
         "Giant's Causeway",
         "Pigeon Rocks",
-        "Jeita Wall"
+        "Tabarja Natural Breakwater"
       ],
       "score": 0,
       "total": 0
@@ -338,7 +338,7 @@
     {
       "inquiry": "What is the name of the two iconic 60-meter-tall offshore limestone karst arch sea stacks standing in the Mediterranean off the Raouché district of Beirut?",
       "options": [
-        "Pigeon Rocks (Raouché Rocks)",
+        "Pigeon Rocks",
         "Aphrodite's Rock",
         "Old Harry Rocks",
         "Rosh HaNikra Grottoes"
@@ -352,7 +352,7 @@
         "Dahr el Baidar Pass",
         "Mdairej Pass",
         "Cilician Gates",
-        "Barouk Pass"
+        "Ain Zhalta-Barouk Pass"
       ],
       "score": 0,
       "total": 0
@@ -415,10 +415,10 @@
     {
       "inquiry": "What is the primary bedrock rock type that comprises over 70% of the Mount Lebanon and Anti-Lebanon ranges?",
       "options": [
-        "Jurassic and Cretaceous Karstic Limestone and Dolomite",
-        "Precambrian Granite",
-        "Tertiary Basalt",
-        "Silurian Slate"
+        "Karstic Limestone and Dolomite",
+        "Precambrian Granite and Gneiss",
+        "Tertiary Volcanic Basalt Flows",
+        "Silurian Slate and Phyllite Schist"
       ],
       "score": 0,
       "total": 0
@@ -426,7 +426,7 @@
     {
       "inquiry": "What geological fault system created the steep depression of the Beqaa Valley, as the African and Arabian plates slide past each other?",
       "options": [
-        "Yammouneh Fault (Dead Sea Transform Zone)",
+        "Yammouneh Fault",
         "North Anatolian Fault",
         "San Andreas Fault",
         "East African Rift"
@@ -448,7 +448,7 @@
     {
       "inquiry": "Which mountain resort village in the Keserwan district is renowned as Lebanon's premier ski destination, situated near Mount Mzar?",
       "options": [
-        "Kfardebian (Faraya Mzaar)",
+        "Kfardebian",
         "The Cedars (Arz)",
         "Laqlouq",
         "Faqra"
@@ -459,7 +459,7 @@
     {
       "inquiry": "What striking natural feature at Kfardebian consists of a natural limestone rock bridge spanning 38 meters across a mountain gorge?",
       "options": [
-        "Jisr al-Hajar (Natural Bridge of Kfardebian)",
+        "Jisr al-Hajar",
         "Baatara Bridge",
         "Afqa Bridge",
         "Nahr al-Kalb Bridge"
@@ -492,8 +492,8 @@
     {
       "inquiry": "What group of small uninhabited islands off the coast of Tripoli forms Lebanon's only marine nature reserve, protecting nesting green sea turtles?",
       "options": [
-        "Palm Islands Nature Reserve (Rabbit Island)",
-        "Tyre Coast Reserve",
+        "Palm Islands Reserve",
+        "Tyre Coast Nature Reserve",
         "Pigeon Rocks",
         "Batroun Isles"
       ],
@@ -536,7 +536,7 @@
     {
       "inquiry": "What mountain pass along the Litani River gorge connects the southern Beqaa with the Nabatieh plateau near Beaufort Castle?",
       "options": [
-        "Khardali Pass (Khardali Bridge Corridor)",
+        "Khardali Pass",
         "Dahr el Baidar",
         "Mdairej Pass",
         "Bifurcation of Hasbaya"
@@ -558,10 +558,10 @@
     {
       "inquiry": "What is the average elevation of the floor of the Beqaa Valley above sea level?",
       "options": [
-        "900 To 1,000 Meters",
+        "Roughly 1,000 Meters",
         "Below Sea Level",
-        "2,200 Meters",
-        "200 Meters"
+        "About 2,200 Meters",
+        "Only About 200 Meters"
       ],
       "score": 0,
       "total": 0
@@ -591,10 +591,10 @@
     {
       "inquiry": "What is the height of the six remaining giant columns of the Temple of Jupiter at Baalbek, including their bases and capitals?",
       "options": [
-        "Over 20 Meters (65 Feet)",
-        "10 Meters",
-        "35 Meters",
-        "15 Meters"
+        "Over 20 Meters",
+        "About 10 Meters",
+        "Over 35 Meters",
+        "About 15 Meters"
       ],
       "score": 0,
       "total": 0
@@ -613,10 +613,10 @@
     {
       "inquiry": "Which fortress town in the western foothills of Mount Hermon was where Lebanese leaders were imprisoned before declaring national independence in 1943?",
       "options": [
-        "Rashaya al-Wadi (Rashaya Citadel)",
+        "Rashaya Citadel",
         "Beaufort Castle",
         "Hasbaya Citadel",
-        "Beiteddine"
+        "Beiteddine Palace"
       ],
       "score": 0,
       "total": 0
@@ -624,7 +624,7 @@
     {
       "inquiry": "Which mountain massif in the Mount Lebanon range is renowned for Horsh Ehden Nature Reserve, sheltering rich coniferous and broadleaf forest biodiversity?",
       "options": [
-        "Jabal Ehden (Horsh Ehden)",
+        "Jabal Ehden",
         "Jabal Sannine",
         "Jabal Barouk",
         "Jabal Makmel"
@@ -638,7 +638,7 @@
         "Cyclamen Libanoticum",
         "Lebanon Tulip",
         "Damask Rose",
-        "Alpine Edelweiss"
+        "Himalayan Blue Poppy"
       ],
       "score": 0,
       "total": 0
@@ -646,7 +646,7 @@
     {
       "inquiry": "What is the primary export crop of the fertile alluvial soils of the southern Beqaa Valley around Zahle and Chtaura?",
       "options": [
-        "Wine Grapes, Table Grapes, and Apples",
+        "Grapes and Apples",
         "Cotton and Rice",
         "Sugarcane and Bananas",
         "Coffee and Cocoa"
@@ -668,10 +668,10 @@
     {
       "inquiry": "Which scenic natural gorge along the Nahr Ibrahim river is popular for hiking and leads to a turquoise mountain swimming reservoir?",
       "options": [
-        "Jannat Chouwen (Chouwen Lake)",
+        "Jannat Chouwen",
         "Kadisha Gorge",
         "Litani Gorge",
-        "Jeita Ravine"
+        "Afqa Grotto Ravine"
       ],
       "score": 0,
       "total": 0
@@ -723,8 +723,8 @@
     {
       "inquiry": "Which coastal cape in northern Lebanon features dramatic vertical white chalk and limestone sea cliffs near Chekka?",
       "options": [
-        "Ras ash-Shaq'a (Theoprosopon / Cape of the Divine Face)",
-        "Cape Beirut",
+        "Ras ash-Shaq'a",
+        "Cape of Ras Beirut",
         "Cape Madfoun",
         "Cape Tyre"
       ],
@@ -734,8 +734,8 @@
     {
       "inquiry": "Which historic monastery crowning the cliffs of Ras ash-Shaq'a overlooks the sea near Enfeh?",
       "options": [
-        "Deir Saydet el Nourieh (Our Lady of Light)",
-        "Deir Mar Antonios",
+        "Deir Saydet el Nourieh",
+        "Deir Mar Antonios Qozhaya",
         "Deir el Qamar",
         "Deir Balamand"
       ],
@@ -756,9 +756,9 @@
     {
       "inquiry": "Which 12th-century Cistercian abbey near Tripoli was converted into an Antiochian Orthodox monastic and academic center?",
       "options": [
-        "Balamand Monastery (Belmont Abbey)",
+        "Balamand Monastery",
         "Saydet el Nourieh",
-        "Qozhaya",
+        "Monastery of Saint Anthony of Qozhaya",
         "Deir Mar Maroun"
       ],
       "score": 0,
@@ -779,9 +779,9 @@
       "inquiry": "Which coastal cliff monastery in northern Mount Lebanon is dedicated to Saint Rafqa (Boutroussieh Ar-Rayes)?",
       "options": [
         "Monastery of Saint Joseph at Jrabta",
-        "Annaya",
-        "Kfifan",
-        "Balamand"
+        "Monastery of Saint Maron at Annaya",
+        "Monastery of Saints Cyprian and Justina at Kfifan",
+        "Monastery of Our Lady of Balamand"
       ],
       "score": 0,
       "total": 0
@@ -789,7 +789,7 @@
     {
       "inquiry": "Which historic monastery in Kfifan houses the tomb of Saint Nimatullah Kassab Al-Hardini?",
       "options": [
-        "Monastery of Saints Cyprian and Justina at Kfifan",
+        "Monastery of Kfifan",
         "Monastery of Saint Anthony at Qozhaya",
         "Monastery of Balamand",
         "Deir el Qamar"
@@ -800,7 +800,7 @@
     {
       "inquiry": "Which spring in the Chouf Mountains is celebrated for providing pure mineral drinking water bottled nationally as Sohat?",
       "options": [
-        "Ain Sohat (Falougha Spring)",
+        "Ain Sohat",
         "Afqa Spring",
         "Nahr al-Kalb Spring",
         "Barouk Spring"
@@ -811,10 +811,10 @@
     {
       "inquiry": "Which river in southern Lebanon marks the historical northern border of the Phoenician kingdom of Tyre?",
       "options": [
-        "Qasimiyeh River (Lower Litani)",
+        "Qasimiyeh River",
         "Zahrani River",
         "Awali River",
-        "Damour River"
+        "Nahr al-Kabir River"
       ],
       "score": 0,
       "total": 0
@@ -855,10 +855,10 @@
     {
       "inquiry": "What ancient hydraulic irrigation aqueduct system conveyed mountain spring water from Mount Lebanon to Roman Berytus (Beirut)?",
       "options": [
-        "Nahr al-Kalb Aqueduct and Zubaida Arches",
+        "Zubaida Arches Aqueduct",
         "Pont du Gard",
-        "Valens Aqueduct",
-        "Cesarea Aqueduct"
+        "Valens Aqueduct of Constantinople",
+        "Caesarea Maritima Aqueduct"
       ],
       "score": 0,
       "total": 0
@@ -866,8 +866,8 @@
     {
       "inquiry": "Which Roman mountain temple complex in the Metn district features rock carvings of Roman emperors and forest boundary stelae of Hadrian?",
       "options": [
-        "Hadrian Forest Inscriptions at Mrouj and Baskinta",
-        "Faqra",
+        "Hadrian Forest Inscriptions",
+        "Ruins of the Roman Temple at Qalaat Faqra",
         "Baalbek",
         "Niha"
       ],
@@ -888,7 +888,7 @@
     {
       "inquiry": "What mountain pass road links Tripoli with the Syrian city of Homs across the gap between Mount Lebanon and the Syrian coastal ranges?",
       "options": [
-        "Homs Gap (Akkar Gateway / Tripoli-Homs Pass)",
+        "Homs Gap",
         "Dahr el Baidar",
         "Cilician Gates",
         "Khardali Pass"
@@ -899,10 +899,10 @@
     {
       "inquiry": "Which colossal 12th-century crusader castle stands at the eastern exit of the Homs Gap, considered the archetype of medieval military architecture?",
       "options": [
-        "Krak des Chevaliers (Qal'at al-Hosn)",
+        "Krak des Chevaliers",
         "Beaufort Castle",
         "Chastel Blanc",
-        "Margat Castle"
+        "Margat Castle (Marqab)"
       ],
       "score": 0,
       "total": 0
@@ -935,7 +935,7 @@
         "Masnaa Border Pass",
         "Dahr el Baidar",
         "Khardali Pass",
-        "Ovit Pass"
+        "Qaa-Jousieh Border Crossing"
       ],
       "score": 0,
       "total": 0
@@ -954,10 +954,10 @@
     {
       "inquiry": "What large evergreen oak species dominates the lower to mid-elevation Mediterranean maquis slopes of Mount Lebanon?",
       "options": [
-        "Quercus Calliprinos (Palestine Oak)",
-        "Quercus Robur",
-        "Quercus Alba",
-        "Quercus Petraea"
+        "Palestine Oak",
+        "English Oak",
+        "American White Oak",
+        "Sessile Oak"
       ],
       "score": 0,
       "total": 0
@@ -987,10 +987,10 @@
     {
       "inquiry": "Which mountain pass road leads from Bcharre across the crest of Mount Lebanon to Ainata in the Beqaa Valley, open only in summer due to snow?",
       "options": [
-        "Bcharre-Ainata Pass (Highest Paved Pass in Lebanon)",
+        "Bcharre-Ainata Pass",
         "Dahr el Baidar",
         "Mdairej Pass",
-        "Khardali Pass"
+        "Khardali Bridge Pass"
       ],
       "score": 0,
       "total": 0
@@ -1009,7 +1009,7 @@
     {
       "inquiry": "Which Roman temple in the Beqaa foothills at Niha features an exceptionally preserved stone staircase and underground crypt?",
       "options": [
-        "Upper and Lower Temples of Niha",
+        "Temples of Niha",
         "Temples of Baalbek",
         "Temple of Eshmun",
         "Temple of Faqra"
@@ -1020,7 +1020,7 @@
     {
       "inquiry": "Which cave fortress in the Chouf cliffs above Niha was used as a hideout by Druze leader Emir Fakhreddine II when fleeing Ottoman troops in 1633?",
       "options": [
-        "Cave of Tyron (Niha Fortress / Chqif Tayroun)",
+        "Cave of Tyron",
         "Beaufort Castle",
         "Byblos Castle",
         "Hasbaya Citadel"
@@ -1042,7 +1042,7 @@
     {
       "inquiry": "Which Lebanese mountain village is celebrated as the home of Lebanese author and statesman Amin Maalouf's family estate in Ain el Qabou?",
       "options": [
-        "Ain el Qabou (Baskinta)",
+        "Ain el Qabou",
         "Bcharre",
         "Ehden",
         "Deir el Qamar"
@@ -1053,9 +1053,9 @@
     {
       "inquiry": "What ancient hydraulic water storage technology carved into sandstone rocks supported early dryland mountain farming on Mount Lebanon?",
       "options": [
-        "Rock-Cut Rainwater Cisterns (Bi'r)",
-        "Qanats",
-        "Falaj",
+        "Rock-Cut Cisterns",
+        "Underground Qanat Tunnels",
+        "Falaj Channels",
         "Norias"
       ],
       "score": 0,
@@ -1064,9 +1064,9 @@
     {
       "inquiry": "What UNESCO Biosphere Reserve in southern Mount Lebanon encompasses the Jabal Moussa mountain ridge and the Adonis River valley?",
       "options": [
-        "Jabal Moussa UNESCO Biosphere Reserve",
+        "Jabal Moussa Biosphere Reserve",
         "Shouf Biosphere Reserve",
-        "Ehden Reserve",
+        "Horsh Ehden Forest Nature Reserve",
         "Tannourine Reserve"
       ],
       "score": 0,
@@ -1075,7 +1075,7 @@
     {
       "inquiry": "What striking architectural stone feature characterizes the traditional heritage houses of Mount Lebanon built during the Ottoman period?",
       "options": [
-        "Triple-Arched Window Facade (Central Hall House)",
+        "Triple-Arched Facade",
         "Stucco Minarets",
         "Gabled Timber Half-Timbering",
         "Flat Adobe Roofs"
@@ -1086,7 +1086,7 @@
     {
       "inquiry": "What red clay roof tile imported in massive quantities from Marseille in the 19th century became the ubiquitous crown of Mount Lebanon mountain homes?",
       "options": [
-        "Marseille Red Clay Tiles (Tuiles de Marseille)",
+        "Marseille Tiles",
         "Slate Shingles",
         "Corrugated Zinc",
         "Thatch"
@@ -1097,10 +1097,10 @@
     {
       "inquiry": "Which sacred mountain monastery perched atop a rocky promontory in the Kadisha Valley was the historical see of the Maronite patriarchs from 1440 to 1823?",
       "options": [
-        "Monastery of Our Lady of Qannoubine",
+        "Monastery of Qannoubine",
         "Monastery of Qozhaya",
         "Monastery of Bkerke",
-        "Monastery of Saint Maron"
+        "Monastery of Saint Maron at Annaya"
       ],
       "score": 0,
       "total": 0
@@ -1129,7 +1129,7 @@
       {
         "inquiry": "Quelle vallee d'effondrement fertile s'etend entre le mont Liban a l'ouest et l'Anti-Liban a l'est ?",
         "options": [
-          "La Vallee de la Bekaa (Wadi al-Biqa')",
+          "La Vallee de la Bekaa",
           "La Vallee du Jourdain",
           "La Vallee de la Houla",
           "La Plaine du Ghab"
@@ -1147,7 +1147,7 @@
       {
         "inquiry": "Quel sommet celebre du sud de l'Anti-Liban culmine a 2 814 m a la frontiere du Liban et de la Syrie ?",
         "options": [
-          "Le Mont Hermon (Jabal ash-Shaykh)",
+          "Le Mont Hermon",
           "Qurnat as Sawda'",
           "Le Mont Sannine",
           "Le Mont Marra"
@@ -1156,16 +1156,16 @@
       {
         "inquiry": "Quel conifere emblematique represente sur le drapeau libanais est celebre depuis l'Antiquite pour son bois precieux et imputrescible ?",
         "options": [
-          "Le Cedre du Liban (Cedrus Libani)",
+          "Le Cedre du Liban",
           "Le Pin d'Alep",
-          "Le Pin Parasol",
+          "Le Pin Parasol d'Italie",
           "Le Sapin de Cilicie"
         ]
       },
       {
         "inquiry": "Quelle foret millenaire de cedres du Liban dans la vallee de la Qadisha au-dessus de Becharre est classee a l'UNESCO ?",
         "options": [
-          "Les Cedres de Dieu (Horsh Arz el-Rab)",
+          "Les Cedres de Dieu",
           "La Foret de Tannourine",
           "La Reserve du Chouf",
           "La Cedraie de Jaj"
@@ -1176,14 +1176,14 @@
         "options": [
           "La Reserve Naturelle des Cedres du Chouf",
           "La Reserve de Horsh Ehden",
-          "La Reserve de Tannourine",
+          "La Reserve Naturelle de la Foret des Cedres de Tannourine",
           "La Reserve de Bentael"
         ]
       },
       {
         "inquiry": "Quelle gorge profonde du mont Liban est veneree sous le nom de 'Vallee Sainte', refuge des ermites maronites depuis des siecles ?",
         "options": [
-          "La Vallee de la Qadisha (Ouadi Qadisha)",
+          "La Vallee de la Qadisha",
           "Les Gorges du Nahr Ibrahim",
           "Les Gorges du Litani",
           "Le Wadi Qelt"
@@ -1192,7 +1192,7 @@
       {
         "inquiry": "Quel monastere maronite adosse a la falaise dans la Qadisha abritait la premiere imprimerie du Moyen-Orient (1610) ?",
         "options": [
-          "Le Monastere Saint-Antoine de Qozhaya",
+          "Le Monastere de Qozhaya",
           "Le Monastere Notre-Dame de Hawqa",
           "Le Monastere Saint-Elisee",
           "Deir Mar Semaan"
@@ -1201,7 +1201,7 @@
       {
         "inquiry": "Quelle bourgade perchee au-dessus de la Qadisha fut la ville natale du poete et philosophe Khalil Gibran ?",
         "options": [
-          "Becharre (Bcharre)",
+          "Becharre",
           "Ehden",
           "Zgharta",
           "Hasroun"
@@ -1219,9 +1219,9 @@
       {
         "inquiry": "Quel gouffre naturel a Tannourine voit une cascade de 255 m chuter derriere trois ponts de calcaire superposes ?",
         "options": [
-          "Le Gouffre de Baatara (Balou' Bala'a)",
+          "Le Gouffre de Baatara",
           "L'Abime de Jeita",
-          "Les Chutes d'Afqa",
+          "La Cascade de la Grotte d'Afqa",
           "Le Gouffre du Nahr Ibrahim"
         ]
       },
@@ -1237,10 +1237,10 @@
       {
         "inquiry": "Pour quelle raison geologique reelle les eaux du fleuve Adonis se teintaient-elles de rouge au printemps selon le mythe ?",
         "options": [
-          "Le Lavage des Terres Rouges Riches en Fer (Terra Rossa) par les Pluies",
-          "Une Proliferation d'Algues",
-          "Le Sang de Sacrifices",
-          "Des Residus Minieres"
+          "La Terre Rouge Ferrugineuse Lessivee par les Pluies",
+          "Une Proliferation Saisonniere d'Algues Rouges dans le Fleuve",
+          "Le Sang des Sacrifices du Temple d'Afqa",
+          "Les Residus des Anciennes Mines de Cuivre en Amont"
         ]
       },
       {
@@ -1264,10 +1264,10 @@
       {
         "inquiry": "Quel monolithe de plus de 1 000 tonnes est reste inacheve dans la carriere antique de Baalbek ?",
         "options": [
-          "La Pierre de la Femme Enceinte (Hajar al-Hibla)",
+          "La Pierre de la Femme Enceinte",
           "La Stele d'Hammourabi",
           "La Pierre de Rosette",
-          "L'Obelisque d'Axoum"
+          "L'Obelisque Inacheve d'Assouan"
         ]
       },
       {
@@ -1309,10 +1309,10 @@
       {
         "inquiry": "Pourquoi l'Oronte a-t-il ete baptise 'Nahr al-Asi' (le fleuve rebelle) par les peuples anciens ?",
         "options": [
-          "Parce Qu'il Coule vers le Nord, a l'Inverse des Fleuves de la Region",
-          "Parce Qu'il Debordait sans Pluie",
-          "Parce Qu'il s'Assechait Tous les Dix Ans",
-          "Parce Que Ses Eaux Bouillaient"
+          "Parce Qu'il Coule vers le Nord, Contrairement aux Fleuves Voisins",
+          "Parce Qu'il Debordait Soudain et Violemment sans Aucune Pluie",
+          "Parce Que Son Lit s'Assechait Completement Tous les Dix Ans",
+          "Parce Que Ses Eaux Bouillaient d'une Chaleur Geothermique Volcanique"
         ]
       },
       {
@@ -1375,16 +1375,16 @@
           "Le Mur Phenicien de Batroun",
           "La Chaussee des Geants",
           "Les Rochers des Pigeons",
-          "Le Mur de Jeita"
+          "Le Brise-Lames Naturel de Tabarja"
         ]
       },
       {
         "inquiry": "Quel est le nom des deux falaises et arches calcaires monumentales de 60 m dans la mer face au quartier de Raouche a Beyrouth ?",
         "options": [
-          "La Grotte aux Pigeons (Rochers de Raouche)",
+          "La Grotte aux Pigeons",
           "Le Rocher d'Aphrodite",
           "Old Harry Rocks",
-          "Les Falaises de Rosh HaNikra"
+          "Les Grottes de Rosh HaNikra"
         ]
       },
       {
@@ -1393,7 +1393,7 @@
           "Le Col de Dahr el Baidar",
           "Le Col de Mdairej",
           "Les Portes de Cilicie",
-          "Le Col du Barouk"
+          "Le Col d'Ain Zhalta-Barouk"
         ]
       },
       {
@@ -1444,16 +1444,16 @@
       {
         "inquiry": "Quel type de roche compose plus de 70 % des massifs du mont Liban et de l'Anti-Liban ?",
         "options": [
-          "Le Calcaire et la Dolomie Karstiques du Jurassique et Cretace",
-          "Le Granite Precambrien",
-          "Le Basalte Tertiaire",
-          "L'ardoise Silurienne"
+          "Le Calcaire et la Dolomie Karstiques",
+          "Le Granite et le Gneiss Precambriens",
+          "Les Coulees de Basalte Volcanique Tertiaire",
+          "L'ardoise et le Phyllade Siluriens"
         ]
       },
       {
         "inquiry": "Quelle faille geologique majeure a cree l'effondrement de la vallee de la Bekaa entre les plaques arabe et africaine ?",
         "options": [
-          "La Faille de Yammouneh (Faille du Levant)",
+          "La Faille de Yammouneh",
           "La Faille Nord-Anatolienne",
           "La Faille de San Andreas",
           "Le Rift Est-Africain"
@@ -1471,7 +1471,7 @@
       {
         "inquiry": "Quelle station de villégiature et de sports d'hiver du Kesrouan est le domaine skiable le plus etendu du Liban ?",
         "options": [
-          "Kfardebian (Faraya Mzaar)",
+          "Kfardebian",
           "Les Cedres (Arz)",
           "Laqlouq",
           "Faqra"
@@ -1480,7 +1480,7 @@
       {
         "inquiry": "Quelle curiosite geologique a Kfardebian consiste en un pont naturel calcaire d'une portee de 38 m au-dessus d'une gorge ?",
         "options": [
-          "Jisr al-Hajar (Le Pont Naturel de Kfardebian)",
+          "Jisr al-Hajar",
           "Le Pont de Baatara",
           "Le Pont d'Afqa",
           "Le Pont du Nahr al-Kalb"
@@ -1507,8 +1507,8 @@
       {
         "inquiry": "Quel archipel inhabite au large de Tripoli constitue la seule reserve marine du Liban, refuge des tortues vertes ?",
         "options": [
-          "La Reserve Naturelle des Iles du Palmier (Ile aux Lapins)",
-          "La Reserve Cotiere de Tyr",
+          "La Reserve des Iles du Palmier",
+          "La Reserve Naturelle de la Cote de Tyr",
           "Les Rochers des Pigeons",
           "Les Iles de Batroun"
         ]
@@ -1543,7 +1543,7 @@
       {
         "inquiry": "Quel passage au fond des gorges du Litani relie la Bekaa meridionale au plateau de Nabatieh au pont de Khardali ?",
         "options": [
-          "Le Passage du Pont de Khardali",
+          "Le Passage de Khardali",
           "Dahr el Baidar",
           "Le Col de Mdairej",
           "La Bifurcation d'Hasbaya"
@@ -1561,10 +1561,10 @@
       {
         "inquiry": "Quelle est l'altitude moyenne du fond de la vallee de la Bekaa au-dessus du niveau de la mer ?",
         "options": [
-          "900 A 1 000 Metres",
+          "Environ 1 000 Metres",
           "Sous le Niveau de la Mer",
-          "2 200 Metres",
-          "200 Metres"
+          "Environ 2 200 Metres",
+          "Seulement Environ 200 Metres"
         ]
       },
       {
@@ -1588,10 +1588,10 @@
       {
         "inquiry": "Quelle est la hauteur des six colonnes geantes subsistantes du temple de Jupiter a Baalbek avec leurs chapiteaux ?",
         "options": [
-          "Plus de 20 Metres (65 Pieds)",
-          "10 Metres",
-          "35 Metres",
-          "15 Metres"
+          "Plus de 20 Metres",
+          "Environ 10 Metres",
+          "Plus de 35 Metres",
+          "Environ 15 Metres"
         ]
       },
       {
@@ -1606,16 +1606,16 @@
       {
         "inquiry": "Dans quelle citadelle perchee au pied de l'Hermon les peres de l'independance libanaise furent-ils emprisonnes en 1943 ?",
         "options": [
-          "La Citadelle de Rachaya (Rachaya al-Wadi)",
+          "La Citadelle de Rachaya",
           "Le Chateau de Beaufort",
           "La Citadelle d'Hasbaya",
-          "Beiteddine"
+          "Le Palais de Beiteddine"
         ]
       },
       {
         "inquiry": "Quel massif du nord du mont Liban abrite la reserve de Horsh Ehden, carrefour de biodiversite forestiere ?",
         "options": [
-          "Le Mont Ehden (Horsh Ehden)",
+          "Le Mont Ehden",
           "Le Mont Sannine",
           "Le Mont Barouk",
           "Le Mont Makmel"
@@ -1624,16 +1624,16 @@
       {
         "inquiry": "Quelle fleur endemique des falaises calcaires du mont Liban s'epanouit en corolles roses au debut du printemps ?",
         "options": [
-          "Le Cyclamen du Liban (Cyclamen Libanoticum)",
+          "Le Cyclamen du Liban",
           "La Tulipe du Liban",
           "La Rose de Damas",
-          "L'edelweiss"
+          "Le Pavot Bleu de l'Himalaya"
         ]
       },
       {
         "inquiry": "Quelles sont les cultures d'exportation majeures des sols alluviaux de la Bekaa autour de Zahle et Chtaura ?",
         "options": [
-          "Le Raisin de Cuve, le Raisin de Table et les Pommes",
+          "Le Raisin et les Pommes",
           "Le Coton et le Riz",
           "La Canne a Sucre et les Bananes",
           "Le Cafe et le Cacao"
@@ -1651,10 +1651,10 @@
       {
         "inquiry": "Quel vallon sauvage le long du Nahr Ibrahim est prise des randonneurs pour son lac turquoise aux allures de paradis terrestre ?",
         "options": [
-          "Jannat Chouwen (Le Lac de Chouwen)",
+          "Jannat Chouwen",
           "Les Gorges de la Qadisha",
           "Les Gorges du Litani",
-          "Le Ravin de Jeita"
+          "Le Ravin de la Grotte d'Afqa"
         ]
       },
       {
@@ -1696,8 +1696,8 @@
       {
         "inquiry": "Quel promontoire calcaire blanc au nord de Batroun etait appele 'Theoprosopon' (Visage de Dieu) par les marins antiques ?",
         "options": [
-          "Ras ash-Shaq'a (Le Theoprosopon)",
-          "Le Cap de Beyrouth",
+          "Ras ash-Shaq'a",
+          "Le Cap de Ras Beyrouth",
           "Le Cap Madfoun",
           "Le Cap de Tyr"
         ]
@@ -1705,8 +1705,8 @@
       {
         "inquiry": "Quel monastere perche sur les falaises de Ras ash-Shaq'a surplombe la mer pres d'Enfeh ?",
         "options": [
-          "Deir Saydet el Nourieh (Notre-Dame de la Lumiere)",
-          "Deir Mar Antonios",
+          "Deir Saydet el Nourieh",
+          "Deir Mar Antonios Qozhaya",
           "Deir el Qamar",
           "Deir Balamand"
         ]
@@ -1723,9 +1723,9 @@
       {
         "inquiry": "Quelle ancienne abbaye cistercienne du XIIe siecle pres de Tripoli est devenue un centre universitaire et patriarcal orthodoxe ?",
         "options": [
-          "Le Monastere de Balamand (Abbaye de Belmont)",
+          "Le Monastere de Balamand",
           "Saydet el Nourieh",
-          "Qozhaya",
+          "Le Monastere Saint-Antoine de Qozhaya",
           "Deir Mar Maroun"
         ]
       },
@@ -1742,15 +1742,15 @@
         "inquiry": "Quel monastere situe a Jrabta dans le caza de Batroun abrite la tombe de sainte Rafqa ?",
         "options": [
           "Le Monastere Saint-Joseph de Jrabta",
-          "Annaya",
-          "Kfifan",
-          "Balamand"
+          "Le Monastere Saint-Maron d'Annaya",
+          "Le Monastere Saint-Cyprien et Sainte-Justine de Kfifan",
+          "Le Monastere Notre-Dame de Balamand"
         ]
       },
       {
         "inquiry": "Quel monastere historique a Kfifan abrite le tombeau de saint Nimatullah Kassab Al-Hardini ?",
         "options": [
-          "Le Monastere Saint-Cyprien et Sainte-Justine a Kfifan",
+          "Le Monastere de Kfifan",
           "Le Monastere Saint-Antoine a Qozhaya",
           "Le Monastere de Balamand",
           "Deir el Qamar"
@@ -1759,7 +1759,7 @@
       {
         "inquiry": "Quelle source montagnarde reputee a Falougha produit la celebre eau minerale embouteillee Sohat ?",
         "options": [
-          "Ain Sohat (Source de Falougha)",
+          "Ain Sohat",
           "La Source d'Afqa",
           "La Source du Nahr al-Kalb",
           "La Source du Barouk"
@@ -1768,10 +1768,10 @@
       {
         "inquiry": "Quel est le nom donne au cours inferieur du fleuve Litani lorsqu'il se jette dans la mer au nord de Tyr ?",
         "options": [
-          "La Riviere Qasimiyeh (Bas-Litani)",
+          "La Riviere Qasimiyeh",
           "La Riviere Zahrani",
           "La Riviere Awali",
-          "Le Nahr Damour"
+          "Le Fleuve Nahr al-Kabir"
         ]
       },
       {
@@ -1804,17 +1804,17 @@
       {
         "inquiry": "Quel aqueduc romain a arcades acheminait l'eau des sources du mont Liban vers l'antique Beryte (Beyrouth) ?",
         "options": [
-          "L'Aqueduc du Nahr al-Kalb (Arcades de Zobeide)",
+          "L'Aqueduc des Arcades de Zobeide",
           "Le Pont du Gard",
-          "L'Aqueduc de Valens",
-          "L'Aqueduc de Cesaree"
+          "L'Aqueduc de Valens a Constantinople",
+          "L'Aqueduc de Cesaree Maritime"
         ]
       },
       {
         "inquiry": "Quelles steles antiques protegeaient les forets imperiales de cedres du mont Liban sous l'empereur Hadrien ?",
         "options": [
-          "Les Inscriptions Forestieres d'Hadrien a Mrouj et Baskinta",
-          "Faqra",
+          "Les Inscriptions Forestieres d'Hadrien",
+          "Les Ruines du Temple Romain de Qalaat Faqra",
           "Baalbek",
           "Niha"
         ]
@@ -1831,7 +1831,7 @@
       {
         "inquiry": "Quel couloir geographique entre le mont Liban et les monts an-Nusayriyah relie Tripoli a la ville syrienne de Homs ?",
         "options": [
-          "La Trouee de Homs (Couloir du Akkar)",
+          "La Trouee de Homs",
           "Dahr el Baidar",
           "Les Portes de Cilicie",
           "Le Passage de Khardali"
@@ -1840,10 +1840,10 @@
       {
         "inquiry": "Quelle forteresse croisee celebre domine la trouee de Homs a proximite de la frontiere libanaise ?",
         "options": [
-          "Le Krak des Chevaliers (Qal'at al-Hosn)",
+          "Le Krak des Chevaliers",
           "Le Chateau de Beaufort",
           "Le Chastel Blanc",
-          "Le Chateau de Margat"
+          "Le Chateau de Margat (Marqab)"
         ]
       },
       {
@@ -1870,7 +1870,7 @@
           "Le Passage Frontalier de Masnaa",
           "Dahr el Baidar",
           "Le Col de Khardali",
-          "Le Col d'Ovit"
+          "Le Poste Frontalier de Qaa-Jousieh"
         ]
       },
       {
@@ -1885,9 +1885,9 @@
       {
         "inquiry": "Quelle espece de chene persistant domine le maquis mediterraneen de basse et moyenne altitude au mont Liban ?",
         "options": [
-          "Le Chene de Palestine (Quercus Calliprinos)",
+          "Le Chene de Palestine",
           "Le Chene Pedoncule",
-          "Le Chene Blanc",
+          "Le Chene Blanc d'Amerique",
           "Le Chene Sessile"
         ]
       },
@@ -1912,10 +1912,10 @@
       {
         "inquiry": "Quel col a plus de 2 500 m relie Becharre a Ainata dans la Bekaa, praticable uniquement en ete en raison des neiges ?",
         "options": [
-          "Le Col de Becharre-Ainata (Plus Haut Col Pave du Liban)",
+          "Le Col de Becharre-Ainata",
           "Dahr el Baidar",
           "Le Col de Mdairej",
-          "Le Col de Khardali"
+          "Le Col du Pont de Khardali"
         ]
       },
       {
@@ -1930,7 +1930,7 @@
       {
         "inquiry": "Quels temples romains remarquablement conserves s'elevent a Niha dans les contreforts de la Bekaa avec crypte voutee ?",
         "options": [
-          "Les Temples de Niha (Haut et Bas)",
+          "Les Temples de Niha",
           "Les Temples de Baalbek",
           "Le Temple d'Eshmoun",
           "Le Temple de Faqra"
@@ -1939,7 +1939,7 @@
       {
         "inquiry": "Quelle forteresse troglodytique dans la falaise de Niha servit de refuge a l'emir Fakhr al-Din II face aux Ottomans en 1633 ?",
         "options": [
-          "La Forteresse de Niha (Grotte de Tyron / Chqif Tayroun)",
+          "La Grotte de Tyron",
           "Le Chateau de Beaufort",
           "Le Chateau de Byblos",
           "La Citadelle d'Hasbaya"
@@ -1957,7 +1957,7 @@
       {
         "inquiry": "Quel village du mont Liban pres du mont Sannine est le berceau familial de l'ecrivain et academicien Amin Maalouf ?",
         "options": [
-          "Ain el Qabou (Baskinta)",
+          "Ain el Qabou",
           "Becharre",
           "Ehden",
           "Deir el Qamar"
@@ -1966,9 +1966,9 @@
       {
         "inquiry": "Quel type d'ouvrage hydraulique antique creuse dans la roche assurait le stockage de l'eau sur les terrasses du mont Liban ?",
         "options": [
-          "Les Citernes Rupestres a Eau de Pluie (Bi'r)",
-          "Les Qanats",
-          "Les Falaj",
+          "Les Citernes Rupestres",
+          "Les Tunnels Souterrains de Qanats",
+          "Les Canaux de Falaj",
           "Les Norias"
         ]
       },
@@ -1977,24 +1977,24 @@
         "options": [
           "La Reserve de Biosphere de Jabal Moussa",
           "La Reserve du Chouf",
-          "La Reserve d'Ehden",
+          "La Reserve Naturelle de la Foret de Horsh Ehden",
           "La Reserve de Tannourine"
         ]
       },
       {
         "inquiry": "Quel element architectural emblematique caracterise les demeures traditionnelles du mont Liban a l'epoque ottomane ?",
         "options": [
-          "La Facade a Triple Arcade (Maison a Hall Central)",
+          "La Facade a Triple Arcade",
           "Les Minarets en Stuc",
-          "Les Colombages en Bois",
+          "Les Colombages en Bois a Pignon",
           "Les Toits Plats en Pisé"
         ]
       },
       {
         "inquiry": "Quelle tuile en terre cuite rouge importee de France au XIXe siecle couronne les maisons traditionnelles du mont Liban ?",
         "options": [
-          "La Tuile Rouge de Marseille",
-          "L'ardoise Naturelle",
+          "La Tuile de Marseille",
+          "Les Bardeaux d'Ardoise Naturelle",
           "La Tôle Ondulee",
           "Le Chaume"
         ]
@@ -2002,10 +2002,10 @@
       {
         "inquiry": "Quel monastere suspendu dans la gorge de la Qadisha fut le siege du patriarcat maronite de 1440 a 1823 ?",
         "options": [
-          "Le Monastere Notre-Dame de Qannoubine",
+          "Le Monastere de Qannoubine",
           "Le Monastere de Qozhaya",
           "Le Monastere de Bkerke",
-          "Le Monastere Saint-Maron"
+          "Le Monastere Saint-Maron d'Annaya"
         ]
       }
     ]

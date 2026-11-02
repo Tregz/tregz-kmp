@@ -74,7 +74,7 @@
     {
       "inquiry": "What iconic 14th-century stone bridge spans the Vltava River in the historic heart of Prague?",
       "options": [
-        "Charles Bridge (Karlův most)",
+        "Charles Bridge",
         "Mánes Bridge",
         "Palacký Bridge",
         "Legion Bridge"
@@ -96,7 +96,7 @@
     {
       "inquiry": "What earlier Romanesque stone bridge crossing the Vltava was destroyed by a flood in 1342 before Charles Bridge was built?",
       "options": [
-        "Judith Bridge (Juditin most)",
+        "Judith Bridge",
         "Svatopluk Bridge",
         "Wenceslas Bridge",
         "Vyšehrad Bridge"
@@ -151,7 +151,7 @@
     {
       "inquiry": "What is the collective name for the system of nine dams and hydroelectric stations along the Vltava River?",
       "options": [
-        "Vltava Cascade (Vltavská kaskáda)",
+        "Vltava Cascade",
         "Elbe Lock Steps",
         "Bohemian Hydro Corridor",
         "Sumava Power Gate"
@@ -316,9 +316,9 @@
     {
       "inquiry": "Which high plateau and public park overlooking the Vltava River in Prague once featured a colossal monument to Joseph Stalin?",
       "options": [
-        "Letná Plain (Letenské sady)",
+        "Letná Plain",
         "Kampa Island",
-        "Stromovka",
+        "Stromovka Park",
         "Riegrovy sady"
       ],
       "score": 0,
@@ -360,7 +360,7 @@
     {
       "inquiry": "Which river island in the Vltava houses the neo-Renaissance Žofín Palace, a major cultural ballroom in Prague?",
       "options": [
-        "Slavonic Island (Slovanský ostrov)",
+        "Slavonic Island",
         "Kampa Island",
         "Rohan Island",
         "Střelecký ostrov"
@@ -371,7 +371,7 @@
     {
       "inquiry": "What is the striking deconstructivist building on the Vltava embankment designed by Vlado Milunić and Frank Gehry?",
       "options": [
-        "Dancing House (Tančící dům)",
+        "Dancing House",
         "Rudolfinum",
         "National Theatre",
         "Manes Exhibition Hall"
@@ -382,10 +382,10 @@
     {
       "inquiry": "Which historic theater facing the Vltava was built from public donations and crowned with the golden inscription 'Národ sobě'?",
       "options": [
-        "National Theatre (Národní divadlo)",
+        "National Theatre",
         "Estates Theatre",
         "State Opera",
-        "Karlín Theatre"
+        "Karlín Musical Theatre"
       ],
       "score": 0,
       "total": 0
@@ -459,8 +459,8 @@
     {
       "inquiry": "What unique geological sandstone towers and rock cities are found northeast of the Vltava Basin in Bohemia?",
       "options": [
-        "Bohemian Paradise (Český ráj)",
-        "Moravian Karst",
+        "Bohemian Paradise",
+        "Moravian Karst caverns",
         "Pannonian Basin",
         "High Tatras"
       ],
@@ -470,9 +470,9 @@
     {
       "inquiry": "Which national park protects the canyon of the Elbe River downstream from the Vltava confluence near the German border?",
       "options": [
-        "Bohemian Switzerland (České Švýcarsko)",
+        "Bohemian Switzerland",
         "Krkonoše National Park",
-        "ŠUmava National Park",
+        "Šumava National Park",
         "Podyjí National Park"
       ],
       "score": 0,
@@ -492,10 +492,10 @@
     {
       "inquiry": "Which volcanic mountain region northwest of the Vltava Basin is formed of distinct phonolite cones and basalt plugs?",
       "options": [
-        "Central Bohemian Uplands (České středohoří)",
+        "Central Bohemian Uplands",
         "Ore Mountains",
         "Giant Mountains",
-        "Lusatian Mountains"
+        "Lusatian and Jizera Mountains"
       ],
       "score": 0,
       "total": 0
@@ -525,7 +525,7 @@
     {
       "inquiry": "Which Romanesque rotunda dedicated to St. George crowns the summit of Mount Říp?",
       "options": [
-        "Rotunda of St. George and St. Adalbert",
+        "Rotunda of St. George",
         "Rotunda of the Holy Cross",
         "St. Longin Rotunda",
         "St. Martin Rotunda"
@@ -690,7 +690,7 @@
     {
       "inquiry": "Which fish species is traditionally harvested from the Třeboň ponds and served as the centerpiece of Czech Christmas Eve dinner?",
       "options": [
-        "Common carp (Třeboň carp)",
+        "Common carp",
         "Pikeperch",
         "Brown trout",
         "Atlantic salmon"
@@ -811,7 +811,7 @@
     {
       "inquiry": "Which granite gorge section below the Lipno Dam features huge boulder fields known as the Devil's Wall?",
       "options": [
-        "Devil's Wall (Čertova stěna)",
+        "Devil's Wall",
         "Křivoklát Narrows",
         "St. John's Rapids",
         "Zvíkov Gorges"
@@ -822,10 +822,10 @@
     {
       "inquiry": "What historic wild rapids on the Vltava south of Prague were flooded by the construction of the Štěchovice and Slapy dams?",
       "options": [
-        "St. John's Rapids (Svatojánské proudy)",
+        "St. John's Rapids",
         "Lipno Rapids",
         "Devín Rapids",
-        "Mělník Churn"
+        "Mělník Confluence Churn"
       ],
       "score": 0,
       "total": 0
@@ -855,9 +855,9 @@
     {
       "inquiry": "What massive stadium on Petřín Hill in Prague is the largest sports stadium ever built by surface area?",
       "options": [
-        "Great Strahov Stadium (Velký strahovský stadion)",
+        "Great Strahov Stadium",
         "Eden Arena",
-        "Generali Arena",
+        "Generali Česká pojišťovna Arena",
         "Juliska Stadium"
       ],
       "score": 0,
@@ -866,7 +866,7 @@
     {
       "inquiry": "Which historic Premonstratensian monastery located near Prague Castle houses a famous theological and philosophical library?",
       "options": [
-        "Strahov Monastery (Strahovský klášter)",
+        "Strahov Monastery",
         "Břevnov Monastery",
         "Emauzy Monastery",
         "St. George Convent"
@@ -943,7 +943,7 @@
     {
       "inquiry": "What military innovation utilized heavily by Jan Žižka in the Hussite Wars transformed medieval European warfare?",
       "options": [
-        "Wagon fort (Wagenburg)",
+        "Wagon fort",
         "Longbow line",
         "Greek fire siphon",
         "Phalanx formation"
@@ -965,7 +965,7 @@
     {
       "inquiry": "Which Prague chapel where Jan Hus preached his reforming sermons in Czech was reconstructed in the 20th century?",
       "options": [
-        "Bethlehem Chapel (Betlémská kaple)",
+        "Bethlehem Chapel",
         "St. Martin Chapel",
         "Chapel of the Holy Rood",
         "St. Longin Chapel"
@@ -976,9 +976,9 @@
     {
       "inquiry": "What is the name of the oldest astronomical clock in the world still operating, mounted on Prague's Old Town Hall near the Vltava?",
       "options": [
-        "Prague Astronomical Clock (Pražský orloj)",
+        "Prague Astronomical Clock",
         "Olomouc Orloj",
-        "Strasbourg Clock",
+        "Strasbourg Cathedral Astronomical Clock",
         "Rostocker Orloj"
       ],
       "score": 0,
@@ -998,10 +998,10 @@
     {
       "inquiry": "Which 16th-century rabbi in Prague is celebrated in folklore for creating the mythical clay Golem to protect his community?",
       "options": [
-        "Rabbi Judah Loew ben Bezalel (Maharal)",
+        "Rabbi Judah Loew ben Bezalel",
         "Rabbi David Oppenheim",
         "Rabbi Moses Sofer",
-        "Rabbi Israel Baal Shem Tov"
+        "Rabbi Israel ben Eliezer Baal Shem Tov"
       ],
       "score": 0,
       "total": 0
@@ -1064,10 +1064,10 @@
     {
       "inquiry": "Which 1620 battle fought west of Prague ended the Bohemian Revolt and marked the subjugation of the Czech lands to the Habsburgs?",
       "options": [
-        "Battle of White Mountain (Bílá hora)",
+        "Battle of White Mountain",
         "Battle of Jankau",
         "Battle of Nördlingen",
-        "Battle of Breitenfeld"
+        "First Battle of Breitenfeld"
       ],
       "score": 0,
       "total": 0
@@ -1111,7 +1111,7 @@
       {
         "inquiry": "Quel est le plus long cours d'eau s'écoulant entièrement à l'intérieur des frontières de la République tchèque ?",
         "options": [
-          "Vltava (Moldau)",
+          "Vltava",
           "Elbe (Labe)",
           "Morava",
           "Oder (Odra)"
@@ -1165,7 +1165,7 @@
       {
         "inquiry": "Quel pont gothique en pierre du XIVe siècle franchit la Vltava au cœur de Prague ?",
         "options": [
-          "Pont Charles (Karlův most)",
+          "Pont Charles",
           "Pont Mánes",
           "Pont Palacký",
           "Pont de la Légion"
@@ -1183,7 +1183,7 @@
       {
         "inquiry": "Quel pont roman en pierre détruit par une crue en 1342 précédait le pont Charles sur la Vltava ?",
         "options": [
-          "Pont Judith (Juditin most)",
+          "Pont Judith",
           "Pont Svatopluk",
           "Pont Venceslas",
           "Pont de Vyšehrad"
@@ -1228,7 +1228,7 @@
       {
         "inquiry": "Quel est le nom de l'aménagement hydroélectrique étagé comprenant neuf barrages sur la Vltava ?",
         "options": [
-          "Cascade de la Vltava (Vltavská kaskáda)",
+          "Cascade de la Vltava",
           "Écluses de l'Elbe",
           "Corridor hydroélectrique de Bohême",
           "Vanne de Šumava"
@@ -1363,9 +1363,9 @@
       {
         "inquiry": "Quel plateau et parc public surplombant la Vltava à Prague a abrité un monument colossal à Joseph Staline ?",
         "options": [
-          "Plaine de Letná (Letenské sady)",
+          "Plaine de Letná",
           "Île Kampa",
-          "Stromovka",
+          "Parc de Stromovka",
           "Riegrovy sady"
         ]
       },
@@ -1399,7 +1399,7 @@
       {
         "inquiry": "Quelle île fluviale abrite le palais néo-Renaissance de Žofín, haut lieu de bals et concerts au cœur de Prague ?",
         "options": [
-          "Île slave (Slovanský ostrov)",
+          "Île slave",
           "Île Kampa",
           "Île Rohan",
           "Střelecký ostrov"
@@ -1408,7 +1408,7 @@
       {
         "inquiry": "Quel édifice déconstructiviste sur les quais de la Vltava a été conçu par Vlado Milunić et Frank Gehry ?",
         "options": [
-          "Maison dansante (Tančící dům)",
+          "Maison dansante",
           "Rudolfinum",
           "Théâtre national",
           "Galerie Mánes"
@@ -1417,10 +1417,10 @@
       {
         "inquiry": "Quel théâtre prestigieux sur la Vltava a été édifié par souscription populaire et porte la devise 'Národ sobě' ?",
         "options": [
-          "Théâtre national (Národní divadlo)",
+          "Théâtre national",
           "Théâtre des États",
           "Opéra d’État",
-          "Théâtre de Karlín"
+          "Théâtre musical de Karlín"
         ]
       },
       {
@@ -1480,8 +1480,8 @@
       {
         "inquiry": "Quelles cités de rochers et pitons de grès remarquables s'élèvent au nord-est du bassin de la Vltava en Bohême ?",
         "options": [
-          "Paradis de Bohême (Český ráj)",
-          "Karst morave",
+          "Paradis de Bohême",
+          "Grottes du karst morave",
           "Bassin pannonien",
           "Hautes Tatras"
         ]
@@ -1489,7 +1489,7 @@
       {
         "inquiry": "Quel parc national protège les gorges rocheuses de l'Elbe en aval du confluent vers la frontière allemande ?",
         "options": [
-          "Suisse bohémienne (České Švýcarsko)",
+          "Suisse bohémienne",
           "Parc national des Krkonoše",
           "Parc national de Šumava",
           "Parc national de Podyjí"
@@ -1507,10 +1507,10 @@
       {
         "inquiry": "Quel massif volcanique au nord-ouest du bassin est constitué de cônes phonolitiques et de necks basaltiques ?",
         "options": [
-          "Moyenne montagne de Bohême (České středohoří)",
+          "Moyenne montagne de Bohême",
           "Monts Métallifères",
           "Monts des Géants",
-          "Monts de Lusace"
+          "Monts de Lusace et de Jizera"
         ]
       },
       {
@@ -1534,8 +1534,8 @@
       {
         "inquiry": "Quelle rotonde romane dédiée à saint Georges et saint Adalbert coiffe le sommet du mont Říp ?",
         "options": [
-          "Rotonde Saint-Georges et Saint-Adalbert",
-          "Rotonde Sainte-Croix",
+          "Rotonde Saint-Georges",
+          "Rotonde de la Sainte-Croix",
           "Rotonde Saint-Longin",
           "Rotonde Saint-Martin"
         ]
@@ -1669,7 +1669,7 @@
       {
         "inquiry": "Quel poisson élevé dans les étangs de Třeboň constitue le plat traditionnel incontournable du réveillon de Noël tchèque ?",
         "options": [
-          "Carpe commune (carpe de Třeboň)",
+          "Carpe commune",
           "Sandre",
           "Truite fario",
           "Saumon atlantique"
@@ -1768,7 +1768,7 @@
       {
         "inquiry": "Quel chaos rocheux granitique en aval du barrage de Lipno forme un champ de blocs spectaculaire appelé le Mur du Diable ?",
         "options": [
-          "Mur du Diable (Čertova stěna)",
+          "Mur du Diable",
           "Défilé de Křivoklát",
           "Rapides Saint-Jean",
           "Gorges de Zvíkov"
@@ -1777,10 +1777,10 @@
       {
         "inquiry": "Quels célèbres rapides tumultueux de la Vltava au sud de Prague ont été noyés sous les retenues de Štěchovice et Slapy ?",
         "options": [
-          "Rapides Saint-Jean (Svatojánské proudy)",
+          "Rapides Saint-Jean",
           "Rapides de Lipno",
           "Rapides de Devín",
-          "Gouffre de Mělník"
+          "Remous du confluent de Mělník"
         ]
       },
       {
@@ -1804,16 +1804,16 @@
       {
         "inquiry": "Quel stade gigantesque sur la colline de Petřín à Prague est le plus vaste stade jamais construit en superficie ?",
         "options": [
-          "Grand stade de Strahov (Velký strahovský stadion)",
+          "Grand stade de Strahov",
           "Eden Arena",
-          "Generali Arena",
+          "Generali Česká pojišťovna Arena",
           "Stade Juliska"
         ]
       },
       {
         "inquiry": "Quel monastère prémontré historique près du château de Prague abrite de magnifiques salles de bibliothèque baroque ?",
         "options": [
-          "Monastère de Strahov (Strahovský klášter)",
+          "Monastère de Strahov",
           "Monastère de Břevnov",
           "Monastère d'Emauzy",
           "Couvent Saint-Georges"
@@ -1876,7 +1876,7 @@
       {
         "inquiry": "Quelle tactique militaire novatrice utilisée par Jan Žižka consistait à former des remparts mobiles de chariots renforcés ?",
         "options": [
-          "Fort de chariots (Wagenburg)",
+          "Fort de chariots",
           "Ligne d'archers longs",
           "Siphon à feu grégeois",
           "Formation en phalange"
@@ -1894,7 +1894,7 @@
       {
         "inquiry": "Quelle chapelle de Prague où Jan Hus prêchait en langue tchèque a été reconstruite au XXe siècle ?",
         "options": [
-          "Chapelle de Bethléem (Betlémská kaple)",
+          "Chapelle de Bethléem",
           "Chapelle Saint-Martin",
           "Chapelle de la Sainte-Croix",
           "Chapelle Saint-Longin"
@@ -1903,9 +1903,9 @@
       {
         "inquiry": "Quel est le nom de la plus ancienne horloge astronomique au monde toujours en fonctionnement, sur la place de la Vieille-Ville ?",
         "options": [
-          "Horloge astronomique de Prague (Pražský orloj)",
+          "Horloge astronomique de Prague",
           "Orloj d'Olomouc",
-          "Horloge de Strasbourg",
+          "Horloge astronomique de la cathédrale de Strasbourg",
           "Orloj de Rostock"
         ]
       },
@@ -1921,10 +1921,10 @@
       {
         "inquiry": "Quel rabbin du XVIe siècle à Prague est légendaire pour avoir créé le Golem d'argile afin de protéger sa communauté ?",
         "options": [
-          "Rabbin Judah Loew ben Bezalel (Maharal)",
+          "Rabbin Judah Loew ben Bezalel",
           "Rabbin David Oppenheim",
           "Rabbin Moses Sofer",
-          "Rabbin Israël Baal Shem Tov"
+          "Rabbin Israël ben Eliezer Baal Shem Tov"
         ]
       },
       {
@@ -1975,10 +1975,10 @@
       {
         "inquiry": "Quelle bataille de 1620 disputée aux portes de Prague a scellé l'assujettissement de la Bohême à la dynastie des Habsbourg ?",
         "options": [
-          "Bataille de la Montagne-Blanche (Bílá hora)",
+          "Bataille de la Montagne-Blanche",
           "Bataille de Jankau",
           "Bataille de Nördlingen",
-          "Bataille de Breitenfeld"
+          "Première bataille de Breitenfeld"
         ]
       },
       {

@@ -33,7 +33,7 @@
         "Eastern and Western Ghats",
         "Himalayas and Karakoram",
         "Vindhya and Satpura",
-        "Aravalli and Patkai"
+        "Aravalli and Patkai ranges"
       ],
       "score": 0,
       "total": 0
@@ -55,7 +55,7 @@
         "Endorheic basins and arid deserts",
         "Dense tropical rainforests",
         "Vast freshwater mega-lakes",
-        "Extensive glacial fjords"
+        "Extensive glacial fjords and ice fields"
       ],
       "score": 0,
       "total": 0
@@ -195,8 +195,8 @@
     {
       "inquiry": "Which plateau in central Vietnam is known for its coffee plantations, cool climate, and ethnic minority communities?",
       "options": [
-        "Central Highlands (Tay Nguyen)",
-        "Annamite Plateau",
+        "Central Highlands",
+        "Annamite Range plateau",
         "Da Lat Plateau",
         "Mekong Plateau"
       ],
@@ -217,7 +217,7 @@
     {
       "inquiry": "What desert basin plateau lies between the Tian Shan and Kunlun mountains in northwestern China?",
       "options": [
-        "Tarim Basin / Plateau",
+        "Tarim Basin",
         "Qaidam Basin",
         "Junggar Basin",
         "Turpan Depression"
@@ -272,7 +272,7 @@
     {
       "inquiry": "Often called the 'Roof of the World' alongside Tibet, which high mountain knot and plateau region spans Tajikistan, Afghanistan, and China?",
       "options": [
-        "Pamir Mountains / Plateau",
+        "Pamir Mountains",
         "Tian Shan Plateau",
         "Altai Plateau",
         "Zagros Highlands"
@@ -294,7 +294,7 @@
     {
       "inquiry": "The Malwa Plateau in west-central India is composed largely of what type of geological formation?",
       "options": [
-        "Volcanic lava traps (Deccan Traps)",
+        "Deccan Traps basalt",
         "Granite shield rocks",
         "Sedimentary limestone beds",
         "Alluvial river silt deposits"
@@ -349,7 +349,7 @@
     {
       "inquiry": "Which plateau region forms the core of the landmass of Kazakhstan, characterized by rolling hills and ancient mineral deposits?",
       "options": [
-        "Kazakh Uplands (Saryarka)",
+        "Kazakh Uplands",
         "Ustyurt Plateau",
         "West Siberian Plateau",
         "Pamir Plateau"
@@ -437,7 +437,7 @@
     {
       "inquiry": "Which high plateau region in northwestern Mongolia is known for its pristine lakes, alpine forests, and nomadic horse culture?",
       "options": [
-        "Khangai Mountains and Plateau",
+        "Khangai Mountains",
         "Gobi Altai Plateau",
         "Uvs Nuur Basin",
         "Darkhad Depression"
@@ -525,7 +525,7 @@
     {
       "inquiry": "The Qinling Mountains separate the Loess Plateau to the north from which major river valley and basin to the south?",
       "options": [
-        "Han River Valley / Sichuan Basin",
+        "Han River Valley",
         "Pearl River Delta",
         "Mekong River Valley",
         "Red River Delta"
@@ -536,7 +536,7 @@
     {
       "inquiry": "Which plateau region in the Russian Far East features extreme subarctic conditions and permafrost formations?",
       "options": [
-        "Kolyma Highlands / Plateau",
+        "Kolyma Highlands",
         "Central Siberian Plateau",
         "West Siberian Plain",
         "Ural Plateau"
@@ -726,7 +726,7 @@
         "Jordan Rift Valley",
         "Bekaa Valley",
         "Aras Valley",
-        "Emirates Valley"
+        "Wadi Hadramawt valley"
       ],
       "score": 0,
       "total": 0
@@ -888,7 +888,7 @@
     {
       "inquiry": "The Bolan Pass is a vital mountain pass and valley route connecting which two regions?",
       "options": [
-        "Quetta and the Indus Plains",
+        "Quetta and Sibi",
         "Kabul and Peshawar",
         "Kashmir and Tibet",
         "Xinjiang and Gilgit"
@@ -921,9 +921,9 @@
     {
       "inquiry": "Which plateau forms the interior of the island of Madagascar, though geographically associated with Africa, it represents a distinct ancient geological shield?",
       "options": [
-        "High Plateau (Haute Terre)",
+        "High Plateau",
         "Banjaw Plateau",
-        "Anatolia",
+        "Anatolian Plateau",
         "Bié Plateau"
       ],
       "score": 0,
@@ -1064,7 +1064,7 @@
     {
       "inquiry": "Which plateau region forms the central part of the island of Honshu in Japan, often called the roof of Japan?",
       "options": [
-        "Hida Mountains / Japanese Alps region",
+        "Japanese Alps",
         "Kanto Plain",
         "Nobi Plain",
         "Echigo Plateau"
@@ -1129,10 +1129,10 @@
       {
         "inquiry": "Le plateau du Deccan est principalement délimité par quelles deux chaînes de montagnes en Inde ?",
         "options": [
-          "Gattes orientaux et occidentaux",
+          "Ghâts orientaux et occidentaux",
           "Himalaya et Karakoram",
           "Vindhya et Satpura",
-          "Aravalli et Patkai"
+          "Chaînes de l'Aravalli et des Patkai"
         ]
       },
       {
@@ -1150,7 +1150,7 @@
           "Bassins endoréiques et déserts arides",
           "Forêts tropicales denses",
           "Vastes méga-lacs d'eau douce",
-          "Fjords glaciaires étendus"
+          "Fjords glaciaires et vastes champs de glace"
         ]
       },
       {
@@ -1264,8 +1264,8 @@
       {
         "inquiry": "Quel plateau du centre du Vietnam est connu pour ses plantations de café, son climat frais et ses communautés de minorités ethniques ?",
         "options": [
-          "Hauts plateaux du Centre (Tay Nguyen)",
-          "Plateau annamitique",
+          "Hauts plateaux du Centre",
+          "Plateau de la cordillère annamitique",
           "Plateau de Da Lat",
           "Plateau du Mékong"
         ]
@@ -1282,7 +1282,7 @@
       {
         "inquiry": "Quel plateau de bassin désertique se trouve entre les montagnes du Tien Shan et du Kunlun dans le nord-ouest de la Chine ?",
         "options": [
-          "Bassin / Plateau du Tarim",
+          "Bassin du Tarim",
           "Bassin du Qaidam",
           "Bassin de Djoungarie",
           "Dépression de Tourfan"
@@ -1327,7 +1327,7 @@
       {
         "inquiry": "Souvent appelé le « Toit du Monde » aux côtés du Tibet, quel nœud de haute montagne et région de plateau s'étend sur le Tadjikistan, l'Afghanistan et la Chine ?",
         "options": [
-          "Montagnes / Plateau du Pamir",
+          "Monts du Pamir",
           "Plateau du Tien Shan",
           "Plateau de l'Altaï",
           "Hauts plateaux du Zagros"
@@ -1345,7 +1345,7 @@
       {
         "inquiry": "Le plateau de Malwa, dans le centre-ouest de l'Inde, est composé en grande partie de quel type de formation géologique ?",
         "options": [
-          "Traps de lave volcanique (Traps du Deccan)",
+          "Basaltes des traps du Deccan",
           "Roches boucliers granitiques",
           "Couches de calcaire sédimentaire",
           "Dépôts de limon fluvial alluvionnaire"
@@ -1390,7 +1390,7 @@
       {
         "inquiry": "Quelle région de plateau forme le noyau de la masse terrestre du Kazakhstan, caractérisée par des collines douces et d'anciens gisements minéraux ?",
         "options": [
-          "Hautes terres kazakhes (Saryarka)",
+          "Hautes terres kazakhes",
           "Plateau d'Oust-Ourte",
           "Plateau de Sibérie occidentale",
           "Plateau du Pamir"
@@ -1462,7 +1462,7 @@
       {
         "inquiry": "Quelle région de hauts plateaux dans le nord-ouest de la Mongolie est connue pour ses lacs immaculés, ses forêts alpines et sa culture équestre nomade ?",
         "options": [
-          "Montagnes et plateau du Khangaï",
+          "Monts Khangaï",
           "Plateau de l'Altai de Gobi",
           "Bassin d'Uvs Nuur",
           "Dépression de Darkhad"
@@ -1534,7 +1534,7 @@
       {
         "inquiry": "Les montagnes de Qinling séparent le plateau de Loess au nord de quelle vallée fluviale et de quel bassin majeurs au sud ?",
         "options": [
-          "Vallée de la rivière Han / Bassin du Sichuan",
+          "Vallée de la Han",
           "Delta de la Rivière des Perles",
           "Vallée du Mékong",
           "Delta du Fleuve Rouge"
@@ -1543,7 +1543,7 @@
       {
         "inquiry": "Quelle région de plateau dans l'Extrême-Orient russe présente des conditions subarctiques extrêmes et des formations de pergélisol ?",
         "options": [
-          "Hautes terres / Plateau de la Kolyma",
+          "Hautes terres de la Kolyma",
           "Plateau de Sibérie centrale",
           "Plaine de Sibérie occidentale",
           "Plateau de l'Oural"
@@ -1696,10 +1696,10 @@
       {
         "inquiry": "Quel est le nom de la vallée tectonique qui contient la mer Morte, la plus basse élévation terrestre sur Terre ?",
         "options": [
-          "Vallée du Rift du Jourdain",
+          "Rift du Jourdain",
           "Vallée de la Beqa",
           "Vallée de l'Aras",
-          "Vallée des Émirats"
+          "Vallée de l'Hadramaout"
         ]
       },
       {
@@ -1831,7 +1831,7 @@
       {
         "inquiry": "Le col de Bolan est un col de montagne vital et une route de vallée reliant quelles deux régions ?",
         "options": [
-          "Quetta et les plaines de l'Indus",
+          "Quetta et Sibi",
           "Kaboul et Peshawar",
           "Le Cachemire et le Tibet",
           "Le Xinjiang et Gilgit"
@@ -1858,9 +1858,9 @@
       {
         "inquiry": "Quel plateau forme l'intérieur de l'île de Madagascar, bien qu'associé géographiquement à l'Afrique, il représente un ancien bouclier géologique distinct ?",
         "options": [
-          "Hautes Terres malgaches",
+          "Hautes Terres",
           "Plateau de Banjaw",
-          "Anatolie",
+          "Plateau anatolien",
           "Plateau du Bié"
         ]
       },
@@ -1975,7 +1975,7 @@
       {
         "inquiry": "Quelle région de plateau forme la partie centrale de l'île de Honshu au Japon, souvent appelée le toit du Japon ?",
         "options": [
-          "Région des monts Hida / Alpes japonaises",
+          "Alpes japonaises",
           "Plaine de Kantō",
           "Plaine de Nobi",
           "Plateau d'Echigo"

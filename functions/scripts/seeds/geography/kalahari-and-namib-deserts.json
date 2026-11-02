@@ -229,7 +229,7 @@
       "inquiry": "Which semi-desert sandy depression covers over 900,000 square kilometers across Botswana, eastern Namibia, and northern South Africa?",
       "options": [
         "The Kalahari Desert",
-        "The Karoo",
+        "The Great Karoo Desert",
         "The Danakil Desert",
         "The Chalbi Desert"
       ],
@@ -360,7 +360,7 @@
     {
       "inquiry": "Which large desert antelope with dramatic black-and-white facial markings and long straight rapier horns is the national animal of Namibia, perfectly adapted to live without drinking water?",
       "options": [
-        "Gemsbok (Oryx gazella)",
+        "Gemsbok",
         "Kudu",
         "Eland",
         "Roan antelope"
@@ -371,7 +371,7 @@
     {
       "inquiry": "Which medium-sized gazelle of the Kalahari and Karoo is famous for its acrobatic high-leaping display known as 'pronking'?",
       "options": [
-        "Springbok (Antidorcas marsupialis)",
+        "Springbok",
         "Thomson's gazelle",
         "Grant's gazelle",
         "Dibatag"
@@ -382,7 +382,7 @@
     {
       "inquiry": "What magnificent predatory bird of the arid savanna builds massive communal stick nests that can house hundreds of sociable weavers for generations?",
       "options": [
-        "Sociable weaver (Philetairus socius)",
+        "Sociable weaver",
         "Red-billed quelea",
         "Secretary bird",
         "Martial eagle"
@@ -393,7 +393,7 @@
     {
       "inquiry": "Which iconic tree of the Kalahari, Vachellia erioloba, possesses deep taproots reaching over 60 meters to access subterranean water and bears nutritious ear-shaped pods?",
       "options": [
-        "Camel thorn tree",
+        "Camel thorn",
         "Shepherd's tree",
         "Baobab",
         "Mopane tree"
@@ -426,7 +426,7 @@
     {
       "inquiry": "Which nocturnal predator, also known as the strandwolf, patrols the Skeleton Coast beaches of the Namib to scavenge Cape fur seal carcasses and marine refuse?",
       "options": [
-        "Brown hyena (Parahyaena brunnea)",
+        "Brown hyena",
         "Spotted hyena",
         "Striped hyena",
         "Aardwolf"
@@ -437,7 +437,7 @@
     {
       "inquiry": "Which insectivorous carnivore, a specialized member of the hyena family with a delicate skull, feeds almost exclusively on snouted harvester termites in the Kalahari?",
       "options": [
-        "Aardwolf (Proteles cristata)",
+        "Aardwolf",
         "Aardvark",
         "Pangolin",
         "Bat-eared fox"
@@ -448,7 +448,7 @@
     {
       "inquiry": "Which small canid of the Kalahari and Namib plains has extraordinarily large ears, measuring over 13 centimeters, used to detect underground beetle and termite larvae?",
       "options": [
-        "Bat-eared fox (Otocyon megalotis)",
+        "Bat-eared fox",
         "Cape fox",
         "Black-backed jackal",
         "Side-striped jackal"
@@ -459,7 +459,7 @@
     {
       "inquiry": "Which iconic tree of the succulent Karoo and Namib margins, Aloe dichotoma, was traditionally hollowed out by San hunters to make hunting quivers?",
       "options": [
-        "Quiver tree (kokerboom)",
+        "Quiver tree",
         "Halfmens",
         "Bottle tree",
         "Elephant trunk"
@@ -483,7 +483,7 @@
       "options": [
         "Mukurob (Finger of God)",
         "Spitzkoppe",
-        "Vingerklip",
+        "Vingerklip (Rock Finger)",
         "Kavango Stone"
       ],
       "score": 0,
@@ -514,10 +514,10 @@
     {
       "inquiry": "What distinctive adaptation enables desert-dwelling African elephants in Namibia's Damaraland and Kaokoveld to survive long journeys between distant ephemeral rivers?",
       "options": [
-        "Wider footpads to distribute weight on soft sand and extraordinary memory of subterranean waterholes",
+        "Wide footpads for soft sand and a remarkable memory of distant waterholes",
         "Thicker coats of insulating fur",
         "Hollow tusks for storing drinking water",
-        "The ability to enter torpor during daylight heat"
+        "The ability to enter a torpor-like state through the hottest hours of the day"
       ],
       "score": 0,
       "total": 0
@@ -537,9 +537,9 @@
       "inquiry": "Which extensive prehistoric meteorite shower in southern Namibia, scattered across a 275-kilometer debris field, produced over 25 tons of iron octahedrite meteorites?",
       "options": [
         "Gibeon meteorite field",
-        "Hoba field",
-        "Allende field",
-        "Murchison field"
+        "Hoba meteorite field",
+        "Allende meteorite field",
+        "Murchison meteorite field"
       ],
       "score": 0,
       "total": 0
@@ -572,7 +572,7 @@
         "Sandwich Harbour",
         "Pelican Point",
         "Cape Cross",
-        "Bogenfels"
+        "Bogenfels Rock Arch"
       ],
       "score": 0,
       "total": 0
@@ -613,7 +613,7 @@
     {
       "inquiry": "What eroded badland valley near Swakopmund, carved into ancient granite and schists by the Swakop River, is famously called the 'Moon Landscape'?",
       "options": [
-        "Mondlandschaft (Moon Landscape)",
+        "The Moon Landscape",
         "Valley of the Moon",
         "Skeleton Gorge",
         "Dead Canyon"
@@ -635,7 +635,7 @@
     {
       "inquiry": "What striking succulent columnar plant (Pachypodium namaquanum) in the Richtersveld desert leans perpetually north toward the sun, earning the Afrikaans name 'halfmens'?",
       "options": [
-        "Halfmens (Elephant's trunk)",
+        "Halfmens",
         "Quiver tree",
         "Baobab",
         "Saguaro"
@@ -657,7 +657,7 @@
     {
       "inquiry": "Which 2,200-kilometer river forms the southern border of Namibia with South Africa, cascading 56 meters over Augrabies Falls before reaching the Atlantic?",
       "options": [
-        "Orange River (Gariep)",
+        "Orange River",
         "Vaal River",
         "Limpopo River",
         "Olifants River"
@@ -668,7 +668,7 @@
     {
       "inquiry": "During the 1904–1908 colonial genocide by German Imperial forces under General Lothar von Trotha, thousands of Herero and Nama people were driven to perish in which waterless desert region?",
       "options": [
-        "Omaheke Desert (eastern Kalahari sandveld)",
+        "Omaheke Desert",
         "Namib Sand Sea",
         "Skeleton Coast",
         "Richtersveld"
@@ -769,7 +769,7 @@
       "options": [
         "Rössing Uranium Mine",
         "Husab Uranium Mine",
-        "Langer Heinrich Mine",
+        "Langer Heinrich Uranium Mine",
         "Trekkopje Mine"
       ],
       "score": 0,
@@ -781,7 +781,7 @@
         "Waterberg Plateau",
         "Etjo Mountain",
         "Erongo Plateau",
-        "Gamsberg"
+        "Gamsberg Table Mountain"
       ],
       "score": 0,
       "total": 0
@@ -800,8 +800,8 @@
     {
       "inquiry": "In which remote Namibian region does the world's only thriving population of free-roaming desert-adapted black rhinoceros (Diceros bicornis occidentalis) survive outside protected national parks?",
       "options": [
-        "Damaraland and Kaokoveld (Kunene Region)",
-        "Caprivi Strip",
+        "Damaraland and Kaokoveld",
+        "Caprivi Strip (Zambezi Region)",
         "Kavango East",
         "Hardap Region"
       ],
@@ -814,7 +814,7 @@
         "Grant's golden mole",
         "Naked mole-rat",
         "Star-nosed mole",
-        "Cape dune mole-rat"
+        "Namaqua dune mole-rat"
       ],
       "score": 0,
       "total": 0
@@ -846,7 +846,7 @@
       "options": [
         "Péringuey's adder",
         "Puff adder",
-        "Horned adder",
+        "Many-horned adder",
         "Gaboon viper"
       ],
       "score": 0,
@@ -855,7 +855,7 @@
     {
       "inquiry": "Which small viper of the Kalahari and Namib deserts is recognized by the distinct upright, horn-like supraocular scale above each of its eyes?",
       "options": [
-        "Horned adder (Bitis caudalis)",
+        "Horned adder",
         "Namaqua dwarf adder",
         "Desert sidewinder",
         "Saw-scaled viper"
@@ -866,7 +866,7 @@
     {
       "inquiry": "Which heavily armored, scaly mammal (Smutsia temminckii) roams the sandy soils of the Kalahari, rolling into an impenetrable ball when threatened?",
       "options": [
-        "Temminck's ground pangolin",
+        "Ground pangolin",
         "Giant armadillo",
         "Cape porcupine",
         "Hedgehog"
@@ -910,7 +910,7 @@
     {
       "inquiry": "What is the smallest wild cat species in Africa, native to the arid grasslands and dunes of the Kalahari, weighing under two kilograms?",
       "options": [
-        "Black-footed cat (Felis nigripes)",
+        "Black-footed cat",
         "Sand cat",
         "African wildcat",
         "Rusty-spotted cat"
@@ -921,7 +921,7 @@
     {
       "inquiry": "Which tall, terrestrial bird of prey of the Kalahari strides across grasslands on stilt-like legs, killing snakes and rodents with precise, forceful stomping kicks?",
       "options": [
-        "Secretary bird (Sagittarius serpentarius)",
+        "Secretary bird",
         "Kori bustard",
         "Southern ground hornbill",
         "Martial eagle"
@@ -932,7 +932,7 @@
     {
       "inquiry": "What is the heaviest flying bird native to the Kalahari and African savannas, with males weighing up to 19 kilograms?",
       "options": [
-        "Kori bustard (Ardeotis kori)",
+        "Kori bustard",
         "Great bustard",
         "Ostrich",
         "Marabou stork"
@@ -954,7 +954,7 @@
     {
       "inquiry": "Which narrow panhandle strip of land in northeastern Namibia, bounded by the Zambezi, Chobe, and Okavango rivers, provides a green corridor between desert biomes?",
       "options": [
-        "Caprivi Strip (Zambezi Region)",
+        "Caprivi Strip",
         "Otjozondjupa Strip",
         "Oshikoto Corridor",
         "Hardap Strip"
@@ -1020,7 +1020,7 @@
     {
       "inquiry": "Which ancient geological formation of basaltic lava columns in Namibia's Damaraland resembles a massive stack of vertical church organ pipes?",
       "options": [
-        "Organ Pipes (Orgelpfeifen)",
+        "Organ Pipes",
         "Burnt Mountain",
         "Vingerklip",
         "Spitzkoppe"
@@ -1100,7 +1100,7 @@
         "Namib-Naukluft National Park",
         "Etosha National Park",
         "Khaudum National Park",
-        "Bwabwata National Park"
+        "Skeleton Coast National Park"
       ],
       "score": 0,
       "total": 0
@@ -1292,7 +1292,7 @@
         "inquiry": "Quel vaste bassin sablonneux semi-désertique couvre plus de 900 000 kilomètres carrés à travers le Botswana, l'est de la Namibie et le nord de l'Afrique du Sud ?",
         "options": [
           "Le désert du Kalahari",
-          "Le Karoo",
+          "Le désert du Grand Karoo",
           "Le désert de Danakil",
           "Le désert de Chalbi"
         ]
@@ -1399,7 +1399,7 @@
       {
         "inquiry": "Quelle grande antilope du désert aux cornes longues et droites et au masque facial noir et blanc est l'animal national de la Namibie, capable de vivre sans boire ?",
         "options": [
-          "L'oryx gazelle (Gemsbok)",
+          "L'oryx gazelle",
           "Le koudou",
           "L'éland",
           "L'antilope rouanne"
@@ -1408,7 +1408,7 @@
       {
         "inquiry": "Quelle gazelle emblématique du Kalahari et du Karoo est réputée pour ses bonds vertigineux à pattes tendues appelés 'pronking' ?",
         "options": [
-          "Le springbok (Antidorcas marsupialis)",
+          "Le springbok",
           "La gazelle de Thomson",
           "La gazelle de Grant",
           "Le dibatag"
@@ -1417,7 +1417,7 @@
       {
         "inquiry": "Quel petit passereau tisse dans les acacias du Kalahari de gigantesques nids communautaires pesant jusqu'à une tonne et abritant des centaines d'oiseaux sur des générations ?",
         "options": [
-          "Le républicain social (Philetairus socius)",
+          "Le républicain social",
           "Le travailleur à bec rouge",
           "Le messager sagittaire",
           "L'aigle martial"
@@ -1426,7 +1426,7 @@
       {
         "inquiry": "Quel arbre emblématique du Kalahari, Vachellia erioloba, possède des racines pivotantes plongeant à plus de 60 mètres et produit des gousses en forme d'oreille ?",
         "options": [
-          "L'acacia à girafe (épine de chameau)",
+          "L'acacia à girafe",
           "L'arbre des bergers",
           "Le baobab",
           "Le mopane"
@@ -1453,7 +1453,7 @@
       {
         "inquiry": "Quel carnivore nocturne, également appelé strandwolf, patrouille sur les plages de la côte des Squelettes pour se nourrir de carcasses d'otaries et de débris marins ?",
         "options": [
-          "La hyène brune (Parahyaena brunnea)",
+          "La hyène brune",
           "La hyène tachetée",
           "La hyène rayée",
           "Le protèle"
@@ -1462,7 +1462,7 @@
       {
         "inquiry": "Quel carnivore insectivore de la famille des hyènes se nourrit presque exclusivement de termites moissonneuses dans le Kalahari ?",
         "options": [
-          "Le protèle (Proteles cristata)",
+          "Le protèle",
           "L'oryctérope",
           "Le pangolin",
           "L'otocyon"
@@ -1471,7 +1471,7 @@
       {
         "inquiry": "Quel petit canidé des plaines du Kalahari et du Namib possède de grandes oreilles de 13 cm lui permettant de repérer les larves d'insectes sous terre ?",
         "options": [
-          "L'otocyon (Otocyon megalotis)",
+          "L'otocyon",
           "Le renard du Cap",
           "Le chacal à chabraque",
           "Le chacal à flancs rayés"
@@ -1480,7 +1480,7 @@
       {
         "inquiry": "Quel arbre emblématique des marges du Namib et du Karoo, Aloe dichotoma, était traditionnellement évidé par les chasseurs sans pour fabriquer des carquois à flèches ?",
         "options": [
-          "L'arbre à carquois (kokerboom)",
+          "L'arbre à carquois",
           "Le halfmens",
           "L'arbre bouteille",
           "La trompe d'éléphant"
@@ -1500,7 +1500,7 @@
         "options": [
           "Mukurob (le Doigt de Dieu)",
           "Le Spitzkoppe",
-          "Le Vingerklip",
+          "Le Vingerklip (rocher-doigt)",
           "La pierre de Kavango"
         ]
       },
@@ -1525,10 +1525,10 @@
       {
         "inquiry": "Quelle adaptation distinctive permet aux éléphants du désert du Damaraland en Namibie de survivre à de longues marches entre rivières éphémères ?",
         "options": [
-          "Des coussinets plantaires plus larges sur le sable mou et une mémoire exceptionnelle des points d'eau souterrains",
+          "Des coussinets larges pour le sable mou et une mémoire hors pair des points d'eau",
           "Un pelage épais isolant",
           "Des défenses creuses pour stocker de l'eau",
-          "La capacité d'entrer en léthargie aux heures chaudes"
+          "La capacité d'entrer dans un état de torpeur pendant les heures les plus chaudes"
         ]
       },
       {
@@ -1544,9 +1544,9 @@
         "inquiry": "Quel champ météoritique du sud de la Namibie, dispersé sur 275 kilomètres, a produit plus de 25 tonnes de fragments de météorites de fer octaédrite ?",
         "options": [
           "Le champ météoritique de Gibeon",
-          "Le champ d'Hoba",
-          "Le champ d'Allende",
-          "Le champ de Murchison"
+          "Le champ météoritique d'Hoba",
+          "Le champ météoritique d'Allende",
+          "Le champ météoritique de Murchison"
         ]
       },
       {
@@ -1573,7 +1573,7 @@
           "Sandwich Harbour",
           "Pelican Point",
           "Le cap Cross",
-          "Bogenfels"
+          "L'arche rocheuse de Bogenfels"
         ]
       },
       {
@@ -1606,7 +1606,7 @@
       {
         "inquiry": "Quel paysage de ravins arides près de Swakopmund, sculpté dans le granite ancien par la rivière Swakop, est appelé le 'Paysage lunaire' (Mondlandschaft) ?",
         "options": [
-          "Le paysage lunaire (Mondlandschaft)",
+          "Le paysage lunaire",
           "La vallée de la Lune",
           "La gorge des Squelettes",
           "Le canyon Mort"
@@ -1624,7 +1624,7 @@
       {
         "inquiry": "Quelle singulière plante succulente du Richtersveld (Pachypodium namaquanum) penche son sommet vers le nord, lui valant le nom afrikaans de 'halfmens' (demi-homme) ?",
         "options": [
-          "Le halfmens (trompe d'éléphant)",
+          "Le halfmens",
           "L'arbre à carquois",
           "Le baobab",
           "Le saguaro"
@@ -1642,7 +1642,7 @@
       {
         "inquiry": "Quel fleuve de 2 200 kilomètres forme la frontière sud de la Namibie avec l'Afrique du Sud, franchissant les chutes d'Augrabies avant l'Atlantique ?",
         "options": [
-          "Le fleuve Orange (Gariep)",
+          "Le fleuve Orange",
           "La rivière Vaal",
           "Le fleuve Limpopo",
           "Le fleuve Olifants"
@@ -1651,7 +1651,7 @@
       {
         "inquiry": "Lors du génocide colonial de 1904-1908 par les forces allemandes, des milliers d'Héréros et de Namas ont été acculés à périr dans quelle région désertique sans eau ?",
         "options": [
-          "Le désert d'Omaheke (sandveld oriental)",
+          "Le désert d'Omaheke",
           "La mer de sable du Namib",
           "La côte des Squelettes",
           "Le Richtersveld"
@@ -1672,7 +1672,7 @@
           "La migration des zèbres de Makgadikgadi",
           "La migration du Serengeti",
           "La migration de Loita",
-          "La migration des plaines de Liuwa"
+          "La migration des gnous des plaines de Liuwa"
         ]
       },
       {
@@ -1734,7 +1734,7 @@
         "options": [
           "La mine d'uranium de Rössing",
           "La mine d'uranium de Husab",
-          "La mine de Langer Heinrich",
+          "La mine d'uranium de Langer Heinrich",
           "La mine de Trekkopje"
         ]
       },
@@ -1744,7 +1744,7 @@
           "Le plateau du Waterberg",
           "Le mont Etjo",
           "Le plateau de l'Erongo",
-          "Le Gamsberg"
+          "La montagne tabulaire du Gamsberg"
         ]
       },
       {
@@ -1759,8 +1759,8 @@
       {
         "inquiry": "Dans quelle région isolée de Namibie survit la seule population prospère de rhinocéros noirs adaptés au désert en dehors des parcs nationaux clôturés ?",
         "options": [
-          "Le Damaraland et le Kaokoveld (région de Kunene)",
-          "La bande de Caprivi",
+          "Le Damaraland et le Kaokoveld",
+          "La bande de Caprivi (région du Zambèze)",
           "Le Kavango oriental",
           "La région de Hardap"
         ]
@@ -1771,7 +1771,7 @@
           "La taupe dorée de Grant",
           "Le rat-taupe nu",
           "Le condylure étoilé",
-          "Le rat-taupe du Cap"
+          "Le rat-taupe des dunes du Namaqualand"
         ]
       },
       {
@@ -1797,14 +1797,14 @@
         "options": [
           "La vipère de Péringuey",
           "La vipère heurtante",
-          "La vipère à cornes",
+          "La vipère à cornes multiples",
           "La vipère du Gabon"
         ]
       },
       {
         "inquiry": "Quelle petite vipère des déserts du Kalahari et du Namib se reconnaît à l'écaille dressée en forme de corne située au-dessus de chacun de ses yeux ?",
         "options": [
-          "La vipère à cornes d'Afrique (Bitis caudalis)",
+          "La vipère à cornes",
           "La vipère naine du Namaqualand",
           "Le crotale des sables",
           "L'échide carénée"
@@ -1813,7 +1813,7 @@
       {
         "inquiry": "Quel mammifère recouvert d'écailles de kératine (Smutsia temminckii) parcourt les sables du Kalahari et s'enroule en boule hermétique en cas de danger ?",
         "options": [
-          "Le pangolin terrestre du Cap (Temminck)",
+          "Le pangolin terrestre",
           "Le tatou géant",
           "Le porc-épic du Cap",
           "Le hérisson d'Afrique centrale"
@@ -1833,7 +1833,7 @@
         "options": [
           "Le ratel (blaireau à miel)",
           "Le glouton",
-          "Le zorille du Cap",
+          "Le zorille commun (putois rayé)",
           "Le chat sauvage d'Afrique"
         ]
       },
@@ -1849,7 +1849,7 @@
       {
         "inquiry": "Quelle est la plus petite espèce de félin sauvage d'Afrique, originaire des steppes et dunes du Kalahari, pesant moins de deux kilogrammes ?",
         "options": [
-          "Le chat à pieds noirs (Felis nigripes)",
+          "Le chat à pieds noirs",
           "Le chat des sables",
           "Le chat sauvage d'Afrique",
           "Le chat rubigineux"
@@ -1858,7 +1858,7 @@
       {
         "inquiry": "Quel grand rapace terrestre du Kalahari arpente les savanes sur de hautes pattes échassières, tuant les serpents à coups de serres d'une force foudroyante ?",
         "options": [
-          "Le messager sagittaire (Sagittarius serpentarius)",
+          "Le messager sagittaire",
           "L'outarde kori",
           "Le calao terrestre du Sud",
           "L'aigle martial"
@@ -1867,7 +1867,7 @@
       {
         "inquiry": "Quel est le plus lourd oiseau volant indigène du Kalahari et des savanes africaines, dont les mâles peuvent peser jusqu'à 19 kilogrammes ?",
         "options": [
-          "L'outarde kori (Ardeotis kori)",
+          "L'outarde kori",
           "La grande outarde",
           "L'autruche",
           "Le marabout d'Afrique"
@@ -1885,7 +1885,7 @@
       {
         "inquiry": "Quelle étroite bande de terre dans le nord-est de la Namibie, bordée par le Zambèze, le Chobe et l'Okavango, forme un couloir verdoyant au nord des déserts ?",
         "options": [
-          "La bande de Caprivi (région du Zambèze)",
+          "La bande de Caprivi",
           "La bande d'Otjozondjupa",
           "Le couloir d'Oshikoto",
           "La bande de Hardap"
@@ -1939,7 +1939,7 @@
       {
         "inquiry": "Quelle formation géologique de colonnes basaltiques au Damaraland en Namibie évoque un monumental buffet d'orgues d'église ?",
         "options": [
-          "Les Orgues (Orgelpfeifen)",
+          "Les tuyaux d'orgue",
           "La Montagne brûlée",
           "Le Vingerklip",
           "Le Spitzkoppe"
@@ -2005,7 +2005,7 @@
           "Le parc national de Namib-Naukluft",
           "Le parc national d'Etosha",
           "Le parc national de Khaudum",
-          "Le parc national de Bwabwata"
+          "Le parc national de la côte des Squelettes"
         ]
       }
     ]

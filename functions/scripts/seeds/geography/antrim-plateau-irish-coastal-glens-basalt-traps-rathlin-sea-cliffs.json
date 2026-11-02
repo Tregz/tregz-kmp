@@ -30,7 +30,7 @@
     {
       "inquiry": "What geological process is directly responsible for the geometric hexagonal column joints seen at the Giant's Causeway?",
       "options": [
-        "Thermal contraction and tensile stress during slow lava cooling",
+        "Thermal contraction as lava slowly cooled",
         "Glacial ice scoring and gouging",
         "Tectonic fault compression",
         "Hydraulic wave erosion along bedding planes"
@@ -41,7 +41,7 @@
     {
       "inquiry": "Which distinctive red interbasaltic laterite layer represents a prolonged period of tropical weathering between successive lava flows in Antrim?",
       "options": [
-        "Red bole layer (interbasaltic zone)",
+        "Red bole layer",
         "Terra rossa horizon",
         "Banded iron bed",
         "Greensand marker"
@@ -195,7 +195,7 @@
     {
       "inquiry": "Which Antrim river, world-renowned for wild Atlantic salmon fishing, supplies water to the oldest licensed whiskey distillery in the world?",
       "options": [
-        "River Bush (Old Bushmills)",
+        "River Bush",
         "River Lagan",
         "River Bann",
         "River Main"
@@ -206,7 +206,7 @@
     {
       "inquiry": "What mythical Celtic giant is famously credited in Irish folklore with building the causeway of stepping stones across to Scotland?",
       "options": [
-        "Fionn mac Cumhaill (Finn McCool)",
+        "Finn McCool",
         "Cú Chulainn",
         "Brian Boru",
         "Benandonner"
@@ -360,7 +360,7 @@
     {
       "inquiry": "Which mountain overlooking the city of Belfast forms the prominent 'Napoleon's Nose' basalt profile on Cave Hill?",
       "options": [
-        "Cave Hill (Ben Madigan)",
+        "Cave Hill",
         "Divis Mountain",
         "Black Mountain",
         "Scrabo Hill"
@@ -404,7 +404,7 @@
     {
       "inquiry": "What dried, purple edible seaweed harvested along Antrim's rocky coastlines is traditionally sold as a salty snack at local fairs?",
       "options": [
-        "Dulse (Palmaria palmata)",
+        "Dulse",
         "Kelp",
         "Carrageen moss",
         "Sea lettuce"
@@ -459,7 +459,7 @@
     {
       "inquiry": "Which native rodent species has found a protected refuge in the coniferous woodlands of the Glens of Antrim against invasive grey squirrels?",
       "options": [
-        "Red squirrel (Sciurus vulgaris)",
+        "Red squirrel",
         "Pine marten",
         "Hazel dormouse",
         "Wood mouse"
@@ -492,7 +492,7 @@
     {
       "inquiry": "What is the ancient name of the kingdom that spanned the North Channel during the early Middle Ages, uniting Antrim and western Scotland?",
       "options": [
-        "Dál Riata (Dalriada)",
+        "Dál Riata",
         "Ulaid",
         "Strathclyde",
         "Pictland"
@@ -536,7 +536,7 @@
     {
       "inquiry": "What narrow ocean strait between the north coast of County Antrim and the Mull of Kintyre links the Irish Sea to the Atlantic Ocean?",
       "options": [
-        "North Channel (Straits of Moyle)",
+        "North Channel",
         "St George's Channel",
         "Minch",
         "Firth of Clyde"
@@ -547,7 +547,7 @@
     {
       "inquiry": "Which tragic Celtic legend tells of four royal children transformed into swans and condemned to spend 300 years on the stormy Sea of Moyle?",
       "options": [
-        "The Children of Lir (Oidheadh Chloinne Lir)",
+        "The Children of Lir",
         "Táin Bó Cúailnge",
         "The Pursuit of Diarmuid and Gráinne",
         "The Voyage of Bran"
@@ -580,7 +580,7 @@
     {
       "inquiry": "Which scenic natural arch and coastal limestone formation in north Antrim is known as the 'White Rocks' near Portrush?",
       "options": [
-        "White Rocks Cliffs (Portrush)",
+        "White Rocks Cliffs",
         "White Park Bay",
         "Dunluce Sea Arches",
         "Ballintoy Skerries"
@@ -602,7 +602,7 @@
     {
       "inquiry": "Which famous inland beech tree avenue near Armoy, planted in the 18th century, formed the iconic 'Kingsroad' in television productions?",
       "options": [
-        "The Dark Hedges (Bregagh Road)",
+        "The Dark Hedges",
         "Tollymore Forest Lane",
         "Glenarm Beech Way",
         "Clandeboye Avenue"
@@ -646,10 +646,10 @@
     {
       "inquiry": "What famous freshwater fish species found in Lough Neagh is a glacial relict related to Arctic cisco, surviving since the last Ice Age?",
       "options": [
-        "Lough Neagh pollan (Coregonus autumnalis)",
-        "Char",
+        "Lough Neagh pollan",
+        "Arctic char",
         "Ferox trout",
-        "Gillaroo"
+        "Lough Melvin gillaroo"
       ],
       "score": 0,
       "total": 0
@@ -657,8 +657,8 @@
     {
       "inquiry": "Which protected food delicacy from Lough Neagh holds Protected Geographical Indication (PGI) status as Europe's largest wild commercial fishery of its kind?",
       "options": [
-        "Lough Neagh wild eel (Anguilla anguilla)",
-        "Smoked Lough Neagh salmon",
+        "Lough Neagh wild eel",
+        "Smoked wild Lough Neagh salmon",
         "Antrim brown trout",
         "Bann perch"
       ],
@@ -668,7 +668,7 @@
     {
       "inquiry": "What geological coastal phenomenon at Cushendun and Red Bay resulted from post-glacial isostatic rebound lifting old shorelines above sea level?",
       "options": [
-        "Raised marine beaches and fossil sea caves",
+        "Raised beaches",
         "Barrier islands",
         "Ria submergence",
         "Tectonic rift scarps"
@@ -679,8 +679,8 @@
     {
       "inquiry": "Which red-billed, red-legged corvid species inhabits the precipitous sea cliffs of Rathlin Island and Fair Head?",
       "options": [
-        "Red-billed chough (Pyrrhocorax pyrrhocorax)",
-        "Alpine chough",
+        "Red-billed chough",
+        "Yellow-billed alpine chough",
         "Jackdaw",
         "Raven"
       ],
@@ -734,7 +734,7 @@
     {
       "inquiry": "What famous vanishing lake on the Antrim Plateau regularly empties and refills through a chalk sinkhole depending on underground water pressure?",
       "options": [
-        "Loughareema (The Vanishing Lake)",
+        "Loughareema",
         "Lough Beg",
         "Dungonnell Reservoir",
         "Ushet Lough"
@@ -778,8 +778,8 @@
     {
       "inquiry": "Which ancient Gaelic chieftain of the MacDonnell clan ruled the Route and the Glens of Antrim from Dunluce Castle during Elizabethan conflicts?",
       "options": [
-        "Sorley Boy MacDonnell (Somhairle Buidhe)",
-        "Hugh O'Neill",
+        "Sorley Boy MacDonnell",
+        "Hugh O'Neill, Earl of Tyrone",
         "Shane O'Neill",
         "Red Hugh O'Donnell"
       ],
@@ -910,7 +910,7 @@
     {
       "inquiry": "What historic stone cross, an 18th-century wayside penal cross, stands in a secluded hazel grove in Glenaan?",
       "options": [
-        "Oisin's Grave (Ossian's Grave)",
+        "Ossian's Grave",
         "Layde Cross",
         "St. Patrick's Marker",
         "Ballycastle Cross"
@@ -932,9 +932,9 @@
     {
       "inquiry": "What marine mammal species commonly hauls out on the sheltered shingle beaches and kelp-covered rocks of Rathlin Island's Church Bay?",
       "options": [
-        "Harbor seal (Phoca vitulina) and grey seal (Halichoerus grypus)",
+        "Harbor and grey seals",
         "Walrus",
-        "Bearded seal",
+        "Bearded and hooded seals",
         "Ringed seal"
       ],
       "score": 0,
@@ -998,10 +998,10 @@
     {
       "inquiry": "What striking geological feature at Fair Head is a natural cleft through the cliff top, choked with a huge fallen dolerite boulder?",
       "options": [
-        "The Grey Man's Path (Casan an Fhir Léith)",
+        "The Grey Man's Path",
         "The Devil's Chasm",
         "Fingal's Notch",
-        "The Giant's Step"
+        "The Giant's Stepping Stone"
       ],
       "score": 0,
       "total": 0
@@ -1042,10 +1042,10 @@
     {
       "inquiry": "Which plant with tiny white four-petaled flowers, known as scurvy grass, thrives on sea-spray-drenched basalt cliffs along the Antrim coast?",
       "options": [
-        "Common scurvygrass (Cochlearia officinalis)",
+        "Common scurvygrass",
         "Sea thrift",
         "Sea campion",
-        "Rock spurrey"
+        "Greater sea spurrey"
       ],
       "score": 0,
       "total": 0
@@ -1053,7 +1053,7 @@
     {
       "inquiry": "Which town in County Antrim is home to Northern Ireland's main international commercial airport, situated west of Belfast near Lough Neagh?",
       "options": [
-        "Aldergrove (Belfast International Airport)",
+        "Aldergrove",
         "Larne",
         "Ballymena",
         "Carrickfergus"
@@ -1086,9 +1086,9 @@
     {
       "inquiry": "What is the primary conservation threat facing the unique blanket bog ecosystems on the high summits of the Antrim Plateau?",
       "options": [
-        "Peat cutting, artificial drainage, and commercial forestry plantations",
+        "Peat cutting, drainage and conifer forestry",
         "Urban industrial sprawling",
-        "Agricultural pesticide spraying",
+        "Agricultural pesticide spraying from lowland farms",
         "Severe salinization"
       ],
       "score": 0,
@@ -1129,16 +1129,16 @@
       {
         "inquiry": "Quel processus géologique est directement responsable des prismes polygonaux géométriques de la Chaussée des Géants ?",
         "options": [
-          "Contraction thermique et contraintes de traction lors du refroidissement lent",
+          "Contraction thermique de la lave en refroidissement",
           "Rabotage et surcreusement glaciaire",
           "Compression par failles tectoniques",
-          "Érosion hydraulique par le ressac marin"
+          "Érosion hydraulique par le ressac le long des plans de stratification"
         ]
       },
       {
         "inquiry": "Quelle couche rouge d'altérite latéritique témoigne d'une longue période d'altération tropicale entre deux coulées volcaniques en Antrim ?",
         "options": [
-          "Couche de terre rouge (zone interbasaltique / bole)",
+          "Couche de bole rouge",
           "Horizon de terra rossa",
           "Lit de fer rubané",
           "Niveau repère de sables verts"
@@ -1264,7 +1264,7 @@
       {
         "inquiry": "Quelle rivière d'Antrim, réputée pour le saumon atlantique, alimente en eau la plus ancienne distillerie de whisky enregistrée au monde ?",
         "options": [
-          "Rivière Bush (Old Bushmills)",
+          "Rivière Bush",
           "Rivière Lagan",
           "Rivière Bann",
           "Rivière Main"
@@ -1273,7 +1273,7 @@
       {
         "inquiry": "Quel géant légendaire de la mythologie celtique irlandaise aurait bâti la chaussée de dalles de pierre pour rejoindre l'Écosse ?",
         "options": [
-          "Fionn mac Cumhaill (Finn McCool)",
+          "Finn McCool",
           "Cú Chulainn",
           "Brian Boru",
           "Benandonner"
@@ -1399,7 +1399,7 @@
       {
         "inquiry": "Quelle montagne dominant la ville de Belfast forme le célèbre profil basaltique du « Nez de Napoléon » sur Cave Hill ?",
         "options": [
-          "Cave Hill (Ben Madigan)",
+          "Cave Hill",
           "Mont Divis",
           "Montagne Noire",
           "Colline de Scrabo"
@@ -1435,7 +1435,7 @@
       {
         "inquiry": "Quelle algue rouge comestible séchée récoltée sur les rochers d'Antrim est traditionnellement vendue comme en-cas salé ?",
         "options": [
-          "Dulse (Palmaria palmata)",
+          "Dulse",
           "Kelp",
           "Mousse d'Irlande",
           "Laitue de mer"
@@ -1480,7 +1480,7 @@
       {
         "inquiry": "Quel rongeur indigène trouve un sanctuaire dans les forêts de conifères des Glens d'Antrim face à l'écureuil gris invasif ?",
         "options": [
-          "Écureuil roux (Sciurus vulgaris)",
+          "Écureuil roux",
           "Martre des pins",
           "Muscardin",
           "Mulot sylvestre"
@@ -1507,7 +1507,7 @@
       {
         "inquiry": "Quel est le nom de l'ancien royaume gaélique du haut Moyen Âge qui enjambait le canal du Nord, unissant Antrim et l'ouest écossais ?",
         "options": [
-          "Dál Riata (Dalriada)",
+          "Dál Riata",
           "Ulaid",
           "Strathclyde",
           "Royaume des Pictes"
@@ -1543,7 +1543,7 @@
       {
         "inquiry": "Quel détroit maritime entre le nord du comté d'Antrim et le Mull of Kintyre relie la mer d'Irlande à l'océan Atlantique ?",
         "options": [
-          "Canal du Nord (détroit de Moyle)",
+          "Canal du Nord",
           "Canal Saint-Georges",
           "Le Minch",
           "Firth of Clyde"
@@ -1552,7 +1552,7 @@
       {
         "inquiry": "Quelle tragique légende celtique raconte la métamorphose de quatre enfants royaux en cygnes condamnés à errer sur la mer de Moyle ?",
         "options": [
-          "Les Enfants de Lir (Oidheadh Chloinne Lir)",
+          "Les Enfants de Lir",
           "Táin Bó Cúailnge",
           "La Poursuite de Diarmuid et Gráinne",
           "La Navigation de Bran"
@@ -1579,7 +1579,7 @@
       {
         "inquiry": "Quelle falaise côtière de craie percée d'arches naturelles et de grottes marines près de Portrush est nommée « White Rocks » ?",
         "options": [
-          "Falaises de White Rocks (Portrush)",
+          "Falaises de White Rocks",
           "White Park Bay",
           "Arches marines de Dunluce",
           "Skerries de Ballintoy"
@@ -1597,7 +1597,7 @@
       {
         "inquiry": "Quelle célèbre allée de hêtres plantée au XVIIIe siècle près d'Armoy formait la « Route Royale » dans la série Game of Thrones ?",
         "options": [
-          "The Dark Hedges (route de Bregagh)",
+          "The Dark Hedges",
           "Allée de Tollymore",
           "Allée des Hêtres de Glenarm",
           "Avenue de Clandeboye"
@@ -1633,17 +1633,17 @@
       {
         "inquiry": "Quel poisson d'eau douce du Lough Neagh est un vestige glaciaire apparenté au corégone arctique, survivant depuis la dernière glaciation ?",
         "options": [
-          "Pollan du Lough Neagh (Coregonus autumnalis)",
+          "Pollan du Lough Neagh",
           "Omble chevalier",
           "Truite féroce",
-          "Gillaroo"
+          "Gillaroo du Lough Melvin"
         ]
       },
       {
         "inquiry": "Quel produit d'eau douce du Lough Neagh bénéficie d'une Indication géographique protégée (IGP) comme plus grande pêcherie sauvage d'Europe ?",
         "options": [
-          "Anguille sauvage du Lough Neagh (Anguilla anguilla)",
-          "Saumon fumé du Lough Neagh",
+          "Anguille sauvage du Lough Neagh",
+          "Saumon fumé sauvage du Lough Neagh",
           "Truite fario d'Antrim",
           "Perche de la Bann"
         ]
@@ -1651,7 +1651,7 @@
       {
         "inquiry": "Quel phénomène côtier géologique à Cushendun et Red Bay résulte du rebond isostatique post-glaciaire soulevant d'anciens rivages ?",
         "options": [
-          "Plages surélevées et grottes marines fossiles",
+          "Plages surélevées",
           "Îles-barrières",
           "Submersion en ria",
           "Escarpements de rift tectonique"
@@ -1660,7 +1660,7 @@
       {
         "inquiry": "Quel corvidé côtier rare au bec et aux pattes rouge vif niche sur les falaises maritimes abruptes de l'île de Rathlin et Fair Head ?",
         "options": [
-          "Crave à bec rouge (Pyrrhocorax pyrrhocorax)",
+          "Crave à bec rouge",
           "Chocard à bec jaune",
           "Choucas des tours",
           "Grand corbeau"
@@ -1705,7 +1705,7 @@
       {
         "inquiry": "Quel lac éphémère légendaire du plateau d'Antrim se vide et se remplit spontanément par une perte crayeuse sous-jacente ?",
         "options": [
-          "Loughareema (le lac qui disparaît)",
+          "Loughareema",
           "Lough Beg",
           "Réservoir de Dungonnell",
           "Lac d'Ushet"
@@ -1741,8 +1741,8 @@
       {
         "inquiry": "Quel chef gaélique du clan MacDonnell régnait sur la Route et les Glens d'Antrim depuis le château de Dunluce au XVIe siècle ?",
         "options": [
-          "Sorley Boy MacDonnell (Somhairle Buidhe)",
-          "Hugh O'Neill",
+          "Sorley Boy MacDonnell",
+          "Hugh O'Neill, comte de Tyrone",
           "Shane O'Neill",
           "Red Hugh O'Donnell"
         ]
@@ -1849,7 +1849,7 @@
       {
         "inquiry": "Quelle croix en pierre historique, croix clandestine de l'époque des lois pénales, se dresse dans un bois de noisetiers à Glenaan ?",
         "options": [
-          "Tombeau d'Ossian (Oisin's Grave)",
+          "Tombeau d'Ossian",
           "Croix de Layde",
           "Borne Saint-Patrick",
           "Croix de Ballycastle"
@@ -1867,9 +1867,9 @@
       {
         "inquiry": "Quelle espèce de mammifère marin se prélasse couramment sur les grèves de galets et les récifs de l'île de Rathlin ?",
         "options": [
-          "Phoque veau-marin (Phoca vitulina) et phoque gris (Halichoerus grypus)",
+          "Phoques veaux-marins et gris",
           "Morse",
-          "Phoque barbu",
+          "Phoques barbus et à capuchon",
           "Phoque marbré"
         ]
       },
@@ -1921,10 +1921,10 @@
       {
         "inquiry": "Quelle brèche rocheuse naturelle au sommet de Fair Head est encombrée d'un énorme bloc de dolérite suspendu au-dessus du vide ?",
         "options": [
-          "The Grey Man's Path (Casan an Fhir Léith)",
+          "The Grey Man's Path",
           "Le Gouffre du Diable",
           "La Brèche de Fingal",
-          "Le Pas du Géant"
+          "Le Marchepied du Géant"
         ]
       },
       {
@@ -1957,16 +1957,16 @@
       {
         "inquiry": "Quelle plante côtière à petites fleurs blanches, le cranson officiel (herbe aux scorbutiques), abonde sur les falaises d'Antrim ?",
         "options": [
-          "Cranson officinal (Cochlearia officinalis)",
+          "Cranson officinal",
           "Armérie maritime",
           "Silène maritime",
-          "Spargoute des rochers"
+          "Spergulaire marginée"
         ]
       },
       {
         "inquiry": "Quelle ville du comté d'Antrim abrite le principal aéroport international d'Irlande du Nord, à l'ouest de Belfast près du Lough Neagh ?",
         "options": [
-          "Aldergrove (aéroport international de Belfast)",
+          "Aldergrove",
           "Larne",
           "Ballymena",
           "Carrickfergus"
@@ -1993,9 +1993,9 @@
       {
         "inquiry": "Quelle est la principale menace écologique pesant sur les tourbières de couverture des sommets du plateau d'Antrim ?",
         "options": [
-          "Extraction de tourbe, drainage artificiel et plantations forestières",
+          "Extraction de tourbe, drainage et plantations de conifères",
           "Étalement urbain industriel",
-          "Épandage intensif de pesticides",
+          "Épandage intensif de pesticides par les fermes de plaine",
           "Salinisation sévère"
         ]
       },

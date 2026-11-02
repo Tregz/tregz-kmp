@@ -103,7 +103,7 @@
     {
       "inquiry": "Laguna Colorada lies inside which protected area?",
       "options": [
-        "Eduardo Avaroa Andean Fauna National Reserve",
+        "Eduardo Avaroa National Reserve",
         "Sajama National Park",
         "Madidi National Park",
         "Noel Kempff Mercado National Park"
@@ -204,7 +204,7 @@
       "options": [
         "Ramsar Convention",
         "Kyoto Protocol",
-        "CITES",
+        "World Heritage Convention",
         "Bonn Convention"
       ],
       "score": 0,
@@ -213,7 +213,7 @@
     {
       "inquiry": "What forms the white islands floating in the red water of Laguna Colorada?",
       "options": [
-        "Borax and other evaporite minerals",
+        "Borax deposits",
         "Pumice rafts",
         "Guano deposits",
         "Floating ice"
@@ -238,7 +238,7 @@
         "Licancabur",
         "Sajama",
         "Illimani",
-        "Uturuncu"
+        "Parinacota"
       ],
       "score": 0,
       "total": 0
@@ -257,9 +257,9 @@
     {
       "inquiry": "What gives Laguna Verde its green-turquoise colour?",
       "options": [
-        "Suspended sediments rich in lead, arsenic, sulfur and calcium carbonate",
+        "Suspended sediments rich in lead, arsenic and sulfur",
         "Chlorophyll-rich algal blooms",
-        "Dissolved chromium oxide",
+        "Dissolved chromium oxide leached from volcanic rock",
         "Reflections of pampas grass"
       ],
       "score": 0,
@@ -290,10 +290,10 @@
     {
       "inquiry": "Why is the Desierto de Salvador Dalí so named?",
       "options": [
-        "Its dreamlike, surreal landscape recalls his paintings",
+        "Its surreal landscape recalls his paintings",
         "The painter once lived there",
         "He bought its mines",
-        "He filmed a documentary there"
+        "He filmed a documentary about the desert there"
       ],
       "score": 0,
       "total": 0
@@ -312,7 +312,7 @@
     {
       "inquiry": "What process sculpted the Árbol de Piedra?",
       "options": [
-        "Wind erosion by sand-laden gusts",
+        "Wind erosion",
         "River incision",
         "Glacial plucking",
         "Lava flow cooling"
@@ -389,7 +389,7 @@
     {
       "inquiry": "Why were locomotives abandoned at the Uyuni train cemetery?",
       "options": [
-        "Mining collapsed and the rail network lost its purpose",
+        "The mining industry collapsed",
         "A flood swept the depot",
         "A war destroyed the line",
         "They were staged for tourists"
@@ -411,9 +411,9 @@
     {
       "inquiry": "In Aymara legend, what created the salt flat?",
       "options": [
-        "The milk and tears of the goddess Tunupa",
+        "The milk and tears of Tunupa",
         "A meteorite impact",
-        "The footprints of Viracocha",
+        "The footprints of the god Viracocha",
         "A burst glacier"
       ],
       "score": 0,
@@ -477,7 +477,7 @@
     {
       "inquiry": "Which two Andean ranges flank the Bolivian Altiplano?",
       "options": [
-        "Cordillera Occidental and Cordillera Oriental",
+        "Western and Eastern Cordilleras",
         "Cordillera Blanca and Cordillera Negra",
         "Sierra Nevada and Sierra Madre",
         "Cordillera Darwin and Patagonian Andes"
@@ -532,7 +532,7 @@
     {
       "inquiry": "Which tree forms some of the world's highest forests on the slopes of Sajama?",
       "options": [
-        "Queñua (Polylepis tarapacana)",
+        "Queñua tree",
         "Eucalyptus",
         "Scots pine",
         "Alder"
@@ -565,10 +565,10 @@
     {
       "inquiry": "What lies deep beneath the Altiplano–Puna volcanic complex?",
       "options": [
-        "A vast partially molten magma body",
+        "A partially molten magma body",
         "A buried impact crater",
         "A continental rift valley",
-        "A subducted oceanic ridge"
+        "A subducted fragment of oceanic ridge"
       ],
       "score": 0,
       "total": 0
@@ -600,7 +600,7 @@
       "options": [
         "Johan August Arfwedson",
         "Humphry Davy",
-        "Marie Curie",
+        "Martin Heinrich Klaproth",
         "Dmitri Mendeleev"
       ],
       "score": 0,
@@ -666,7 +666,7 @@
       "options": [
         "Yacimientos de Litio Bolivianos (YLB)",
         "Comibol",
-        "YPFB",
+        "Yacimientos Petrolíferos Fiscales Bolivianos",
         "Empresa Minera Huanuni"
       ],
       "score": 0,
@@ -686,8 +686,8 @@
     {
       "inquiry": "Which brine characteristic makes Uyuni lithium harder to extract than in Chile's Atacama?",
       "options": [
-        "A high magnesium-to-lithium ratio",
-        "An excess of radioactive uranium",
+        "A high magnesium/lithium ratio",
+        "An excess of radioactive uranium and thorium",
         "Too little salt content",
         "Very high temperatures"
       ],
@@ -697,9 +697,9 @@
     {
       "inquiry": "Which climatic factor hampers solar evaporation of Uyuni brines?",
       "options": [
-        "Summer rains and lower evaporation rates",
+        "Summer rains and lower evaporation",
         "Permanent snow cover",
-        "Constant fog from the Pacific",
+        "Constant fog drifting in from the Pacific",
         "Volcanic ash fall"
       ],
       "score": 0,
@@ -743,7 +743,7 @@
       "options": [
         "Salar del Hombre Muerto",
         "Salinas Grandes",
-        "Salar de Arizaro",
+        "Salar de Olaroz-Cauchari",
         "Salar de Pocitos"
       ],
       "score": 0,
@@ -763,7 +763,7 @@
     {
       "inquiry": "What is the Puna?",
       "options": [
-        "A high, arid plateau of the central Andes",
+        "A high, arid Andean plateau",
         "A tropical lowland basin",
         "A coastal fog desert",
         "A glacier-fed valley in Patagonia"
@@ -829,7 +829,7 @@
     {
       "inquiry": "Which natural process is used in Atacama-style operations to concentrate lithium brine?",
       "options": [
-        "Solar evaporation in ponds",
+        "Solar evaporation",
         "Electrolysis",
         "Blast-furnace smelting",
         "Cryogenic distillation"
@@ -939,7 +939,7 @@
     {
       "inquiry": "Which cushion plant, slow-growing and once used as fuel, thrives on the high Altiplano?",
       "options": [
-        "Llareta (Azorella compacta)",
+        "Llareta",
         "Totora reed",
         "Quinoa",
         "Eucalyptus"
@@ -950,9 +950,9 @@
     {
       "inquiry": "Which flightless bird, called suri locally, roams the Altiplano?",
       "options": [
-        "Lesser (Darwin's) rhea",
+        "Lesser rhea",
         "Ostrich",
-        "Emu",
+        "Greater rhea",
         "Cassowary"
       ],
       "score": 0,
@@ -983,10 +983,10 @@
     {
       "inquiry": "Why is the Salar de Uyuni used to calibrate satellite altimeters?",
       "options": [
-        "Its surface is exceptionally flat and reflective",
+        "Its surface is extremely flat and reflective",
         "It is perfectly circular",
         "It lies exactly on the equator",
-        "It is permanently covered in water"
+        "It stays permanently covered in a thin layer of water"
       ],
       "score": 0,
       "total": 0
@@ -1052,7 +1052,7 @@
         "War of the Pacific",
         "Chaco War",
         "Acre War",
-        "Federal War"
+        "War of the Confederation"
       ],
       "score": 0,
       "total": 0
@@ -1190,7 +1190,7 @@
       {
         "inquiry": "Dans quelle aire protégée se trouve la Laguna Colorada ?",
         "options": [
-          "La réserve nationale de faune andine Eduardo Avaroa",
+          "La réserve nationale Eduardo Avaroa",
           "Le parc national Sajama",
           "Le parc national Madidi",
           "Le parc national Noel Kempff Mercado"
@@ -1273,14 +1273,14 @@
         "options": [
           "La convention de Ramsar",
           "Le protocole de Kyoto",
-          "La CITES",
+          "La convention du patrimoine mondial",
           "La convention de Bonn"
         ]
       },
       {
         "inquiry": "De quoi sont faites les îlots blancs qui parsèment l'eau rouge de la Laguna Colorada ?",
         "options": [
-          "De borax et d'autres minéraux évaporitiques",
+          "Des dépôts de borax",
           "Des radeaux de pierre ponce",
           "Des dépôts de guano",
           "De la glace flottante"
@@ -1301,7 +1301,7 @@
           "Le Licancabur",
           "Le Sajama",
           "L'Illimani",
-          "L'Uturuncu"
+          "Le Parinacota"
         ]
       },
       {
@@ -1316,9 +1316,9 @@
       {
         "inquiry": "Qu'est-ce qui donne sa couleur vert turquoise à la Laguna Verde ?",
         "options": [
-          "Des sédiments en suspension riches en plomb, arsenic, soufre et carbonate de calcium",
+          "Des sédiments riches en plomb, arsenic et soufre",
           "Des proliférations d'algues riches en chlorophylle",
-          "De l'oxyde de chrome dissous",
+          "De l'oxyde de chrome dissous lessivé des roches volcaniques",
           "Le reflet de l'herbe des pampas"
         ]
       },
@@ -1343,10 +1343,10 @@
       {
         "inquiry": "Pourquoi le désert de Salvador Dalí porte-t-il ce nom ?",
         "options": [
-          "Son paysage onirique et surréaliste évoque les toiles du peintre",
+          "Son paysage surréaliste évoque ses toiles",
           "Le peintre y a vécu",
           "Il en a acheté les mines",
-          "Il y a tourné un documentaire"
+          "Il y a tourné un documentaire consacré au désert"
         ]
       },
       {
@@ -1361,7 +1361,7 @@
       {
         "inquiry": "Quel processus a sculpté l'Árbol de Piedra ?",
         "options": [
-          "L'érosion éolienne par des rafales chargées de sable",
+          "L'érosion éolienne",
           "L'incision d'un cours d'eau",
           "L'arrachement glaciaire",
           "Le refroidissement d'une coulée de lave"
@@ -1424,7 +1424,7 @@
       {
         "inquiry": "Pourquoi des locomotives ont-elles été abandonnées au cimetière de trains d'Uyuni ?",
         "options": [
-          "L'effondrement minier a rendu le réseau ferré inutile",
+          "L'industrie minière s'est effondrée",
           "Une crue a emporté le dépôt",
           "Une guerre a détruit la ligne",
           "Elles ont été mises en scène pour les touristes"
@@ -1442,9 +1442,9 @@
       {
         "inquiry": "Selon la légende aymara, qu'est-ce qui a créé le désert de sel ?",
         "options": [
-          "Le lait et les larmes de la déesse Tunupa",
+          "Le lait et les larmes de Tunupa",
           "L'impact d'une météorite",
-          "Les pas de Viracocha",
+          "Les empreintes de pas du dieu Viracocha",
           "L'éclatement d'un glacier"
         ]
       },
@@ -1496,7 +1496,7 @@
       {
         "inquiry": "Quelles deux chaînes andines encadrent l'Altiplano bolivien ?",
         "options": [
-          "La Cordillère occidentale et la Cordillère orientale",
+          "Les Cordillères occidentale et orientale",
           "La Cordillère blanche et la Cordillère noire",
           "La Sierra Nevada et la Sierra Madre",
           "La Cordillère Darwin et les Andes patagoniennes"
@@ -1541,7 +1541,7 @@
       {
         "inquiry": "Quel arbre forme certaines des plus hautes forêts du monde sur les pentes du Sajama ?",
         "options": [
-          "Le queñua (Polylepis tarapacana)",
+          "Le queñua",
           "L'eucalyptus",
           "Le pin sylvestre",
           "L'aulne"
@@ -1568,10 +1568,10 @@
       {
         "inquiry": "Que trouve-t-on en profondeur sous le complexe volcanique Altiplano-Puna ?",
         "options": [
-          "Un vaste corps magmatique partiellement fondu",
+          "Un corps magmatique partiellement fondu",
           "Un cratère d'impact enfoui",
           "Un rift continental",
-          "Une dorsale océanique subduite"
+          "Un fragment de dorsale océanique subduite"
         ]
       },
       {
@@ -1597,7 +1597,7 @@
         "options": [
           "Johan August Arfwedson",
           "Humphry Davy",
-          "Marie Curie",
+          "Martin Heinrich Klaproth",
           "Dmitri Mendeleïev"
         ]
       },
@@ -1651,7 +1651,7 @@
         "options": [
           "Yacimientos de Litio Bolivianos (YLB)",
           "Comibol",
-          "YPFB",
+          "Yacimientos Petrolíferos Fiscales Bolivianos",
           "Empresa Minera Huanuni"
         ]
       },
@@ -1668,7 +1668,7 @@
         "inquiry": "Quelle caractéristique de la saumure rend le lithium d'Uyuni plus difficile à extraire que celui de l'Atacama chilien ?",
         "options": [
           "Un rapport magnésium/lithium élevé",
-          "Un excès d'uranium radioactif",
+          "Un excès d'uranium et de thorium radioactifs",
           "Une teneur en sel trop faible",
           "Des températures très élevées"
         ]
@@ -1676,9 +1676,9 @@
       {
         "inquiry": "Quel facteur climatique entrave l'évaporation solaire des saumures d'Uyuni ?",
         "options": [
-          "Les pluies d'été et des taux d'évaporation plus faibles",
+          "Les pluies d'été et une évaporation plus faible",
           "Un enneigement permanent",
-          "Un brouillard constant venu du Pacifique",
+          "Un brouillard constant venu de l'océan Pacifique",
           "Des chutes de cendres volcaniques"
         ]
       },
@@ -1714,7 +1714,7 @@
         "options": [
           "Le Salar del Hombre Muerto",
           "Les Salinas Grandes",
-          "Le Salar de Arizaro",
+          "Le Salar d'Olaroz-Cauchari",
           "Le Salar de Pocitos"
         ]
       },
@@ -1730,7 +1730,7 @@
       {
         "inquiry": "Qu'est-ce que la Puna ?",
         "options": [
-          "Un haut plateau aride des Andes centrales",
+          "Un haut plateau andin aride",
           "Un bassin tropical de basse altitude",
           "Un désert côtier de brouillard",
           "Une vallée glaciaire de Patagonie"
@@ -1784,7 +1784,7 @@
       {
         "inquiry": "Quel processus naturel sert à concentrer la saumure de lithium dans les exploitations de type Atacama ?",
         "options": [
-          "L'évaporation solaire en bassins",
+          "L'évaporation solaire",
           "L'électrolyse",
           "La fusion en haut fourneau",
           "La distillation cryogénique"
@@ -1874,7 +1874,7 @@
       {
         "inquiry": "Quelle plante en coussin, à croissance lente et jadis utilisée comme combustible, prospère sur l'Altiplano ?",
         "options": [
-          "La llareta (Azorella compacta)",
+          "La llareta",
           "Le roseau totora",
           "Le quinoa",
           "L'eucalyptus"
@@ -1885,7 +1885,7 @@
         "options": [
           "Le nandou de Darwin",
           "L'autruche",
-          "L'émeu",
+          "Le nandou d'Amérique",
           "Le casoar"
         ]
       },
@@ -1910,10 +1910,10 @@
       {
         "inquiry": "Pourquoi le Salar d'Uyuni sert-il à étalonner les altimètres de satellites ?",
         "options": [
-          "Sa surface est exceptionnellement plane et réfléchissante",
+          "Sa surface est extrêmement plane et réfléchissante",
           "Il est parfaitement circulaire",
           "Il se trouve exactement sur l'équateur",
-          "Il est recouvert d'eau en permanence"
+          "Il reste recouvert en permanence d'une fine couche d'eau"
         ]
       },
       {
@@ -1967,7 +1967,7 @@
           "La guerre du Pacifique",
           "La guerre du Chaco",
           "La guerre de l'Acre",
-          "La guerre fédérale"
+          "La guerre de la Confédération"
         ]
       },
       {

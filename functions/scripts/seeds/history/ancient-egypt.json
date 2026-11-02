@@ -184,7 +184,7 @@
     {
       "inquiry": "Which Nubian king from Kush conquered Egypt and founded the 25th Dynasty?",
       "options": [
-        "Piye (Piankhi)",
+        "Piye",
         "Taharqa",
         "Shabaka",
         "Kashta"
@@ -297,7 +297,7 @@
         "Sekhmet",
         "Bastet",
         "Tefnut",
-        "Mut"
+        "Nekhbet"
       ],
       "score": 0,
       "total": 0
@@ -327,7 +327,7 @@
     {
       "inquiry": "Which god represented chaos, desert storms, and disorder, and slew his brother Osiris?",
       "options": [
-        "Set (Seth)",
+        "Set",
         "Anubis",
         "Apep",
         "Horus"
@@ -493,7 +493,7 @@
       "inquiry": "Where were pharaohs of the New Kingdom buried in hidden rock-cut tombs?",
       "options": [
         "Valley of the Kings",
-        "Giza Plateau",
+        "Giza Plateau necropolis",
         "Saqqara",
         "Dahshur"
       ],
@@ -602,7 +602,7 @@
     {
       "inquiry": "What avenue flanked by sphinxes connected the temples of Luxor and Karnak?",
       "options": [
-        "Avenue of Sphinxes (Dromos)",
+        "Avenue of Sphinxes",
         "Royal Canal",
         "Way of Horus",
         "Processional Colonnade"
@@ -701,9 +701,9 @@
     {
       "inquiry": "What oval loop enclosing hieroglyphs signified a royal name?",
       "options": [
-        "Cartouche (Shen ring)",
+        "Cartouche",
         "Serekh",
-        "Scarab",
+        "Scarab seal",
         "Ankh"
       ],
       "score": 0,
@@ -756,7 +756,7 @@
     {
       "inquiry": "What protective amulet symbolized the restored eye of the god Horus?",
       "options": [
-        "Eye of Horus (Wedjat)",
+        "Eye of Horus",
         "Scarab",
         "Tyet (Isis knot)",
         "Uraeus"
@@ -800,7 +800,7 @@
     {
       "inquiry": "What two royal regalia symbols represented the shepherd's care and the ruler's punishment?",
       "options": [
-        "Crook and Flail (Heka and Nekhakha)",
+        "Crook and Flail",
         "Bow and Arrow",
         "Sword and Shield",
         "Orb and Scepter"
@@ -822,10 +822,10 @@
     {
       "inquiry": "What mineral was used by scribes and artists to produce rich Egyptian blue pigment?",
       "options": [
-        "Cuprorivaite (calcium copper silicate)",
-        "Lapis lazuli",
-        "Cobalt oxide",
-        "Turquoise dust"
+        "Calcium copper silicate",
+        "Crushed lapis lazuli",
+        "Cobalt aluminate oxide",
+        "Powdered Sinai turquoise"
       ],
       "score": 0,
       "total": 0
@@ -833,7 +833,7 @@
     {
       "inquiry": "What annual natural event brought fertile black silt essential for Egyptian agriculture?",
       "options": [
-        "The Inundation of the Nile (Flooding)",
+        "The Inundation of the Nile",
         "The Mediterranean Monsoons",
         "Desert sandstorms",
         "Red Sea tides"
@@ -888,7 +888,7 @@
     {
       "inquiry": "What funerary figurines placed in tombs were meant to answer and perform labor for the deceased?",
       "options": [
-        "Ushabti (Shabti)",
+        "Ushabti",
         "Amulets",
         "Ba birds",
         "Scarab seals"
@@ -901,7 +901,7 @@
       "options": [
         "The Book of the Dead",
         "The Pyramid Texts",
-        "The Amduat",
+        "The Book of the Heavenly Cow",
         "The Coffin Texts"
       ],
       "score": 0,
@@ -921,7 +921,7 @@
     {
       "inquiry": "What black cosmetic mineral powder was applied around the eyes for protection against the sun's glare?",
       "options": [
-        "Kohl (galena)",
+        "Kohl",
         "Henna",
         "Ochre",
         "Malachite"
@@ -943,9 +943,9 @@
     {
       "inquiry": "What staple grain was used to brew the primary daily beverage of Ancient Egypt: beer?",
       "options": [
-        "Barley (and Emmer wheat)",
-        "Corn",
-        "Rye",
+        "Barley",
+        "Maize",
+        "Buckwheat",
         "Rice"
       ],
       "score": 0,
@@ -976,7 +976,7 @@
     {
       "inquiry": "Which bright star's heliacal rising signaled the imminent flooding of the Nile?",
       "options": [
-        "Sirius (Sothis)",
+        "Sirius",
         "Polaris",
         "Betelgeuse",
         "Rigel"
@@ -1000,7 +1000,7 @@
       "options": [
         "Edwin Smith Papyrus",
         "Ebers Papyrus",
-        "Kahun Papyrus",
+        "Kahun Gynaecological Papyrus",
         "Hearst Papyrus"
       ],
       "score": 0,
@@ -1291,7 +1291,7 @@
       {
         "inquiry": "Qui était le dieu égyptien du soleil, souvent représenté à tête de faucon surmontée d'un disque solaire ?",
         "options": [
-          "Rê (Râ)",
+          "Rê",
           "Osiris",
           "Anubis",
           "Thot"
@@ -1348,7 +1348,7 @@
           "Sekhmet",
           "Bastet",
           "Tefnout",
-          "Mout"
+          "Nekhbet"
         ]
       },
       {
@@ -1399,7 +1399,7 @@
       {
         "inquiry": "Quel monstre hybride (lion, hippopotame, crocodile) dévorait le cœur des défunts indignes ?",
         "options": [
-          "Âmmout (la dévoreuse)",
+          "Âmmout",
           "Apophis",
           "Le Sphinx",
           "Le serpopard"
@@ -1508,7 +1508,7 @@
         "inquiry": "Où les pharaons du Nouvel Empire se faisaient-ils inhumer dans des tombes creusées dans la roche ?",
         "options": [
           "La Vallée des Rois",
-          "Le plateau de Gizeh",
+          "La nécropole du plateau de Gizeh",
           "Saqqarah",
           "Dahchour"
         ]
@@ -1597,7 +1597,7 @@
       {
         "inquiry": "Quelle allée cérémonielle bordée de centaines de sphinx reliait les temples de Louxor et Karnak ?",
         "options": [
-          "L'allée des sphinx (dromos)",
+          "L'allée des sphinx",
           "Le canal royal",
           "La voie d'Horus",
           "La colonnade processionnelle"
@@ -1678,9 +1678,9 @@
       {
         "inquiry": "Quel encadrement ovale entourant des hiéroglyphes protégeait et signalait le nom d'un pharaon ?",
         "options": [
-          "Un cartouche (boucle chen)",
+          "Un cartouche",
           "Un serekh",
-          "Un scarabée",
+          "Un sceau scarabée",
           "Un ânkh"
         ]
       },
@@ -1714,7 +1714,7 @@
       {
         "inquiry": "Quel symbole en forme de croix ansée représentait la « vie » et le souffle vital ?",
         "options": [
-          "L'ânkh (croix de vie)",
+          "L'ânkh",
           "Le pilier djed",
           "Le sceptre ouas",
           "L'œil Oudjat"
@@ -1759,7 +1759,7 @@
       {
         "inquiry": "Quels insignes royaux croisés sur la poitrine symbolisaient le guidage pastoral et l'autorité souveraine ?",
         "options": [
-          "La crosse et le fouet (héqa et nékhekh)",
+          "La crosse et le fouet",
           "L'arc et la flèche",
           "Le glaive et le bouclier",
           "L'orbe et le sceptre"
@@ -1777,10 +1777,10 @@
       {
         "inquiry": "Quel premier pigment synthétique de l'histoire donnait le célèbre bleu égyptien vibrant ?",
         "options": [
-          "Le silicate de cuivre et calcium (cuprorivaïte)",
+          "Le silicate de cuivre calcique",
           "Le lapis-lazuli broyé",
-          "L'oxyde de cobalt",
-          "La poudre de turquoise"
+          "L'aluminate de cobalt",
+          "La turquoise du Sinaï en poudre"
         ]
       },
       {
@@ -1831,7 +1831,7 @@
       {
         "inquiry": "Quelles petites statuettes funéraires devaient répondre à l'appel et travailler à la place du défunt ?",
         "options": [
-          "Les ouchebtis (chaouabtis)",
+          "Les ouchebtis",
           "Les amulettes",
           "Les oiseaux-bâ",
           "Les sceaux scarabées"
@@ -1842,7 +1842,7 @@
         "options": [
           "Le Livre des Morts",
           "Les Textes des Pyramides",
-          "L'Amdouat",
+          "Le Livre de la Vache céleste",
           "Les Textes des Sarcophages"
         ]
       },
@@ -1876,9 +1876,9 @@
       {
         "inquiry": "Quelle céréale essentielle servait de base à la bière, boisson quotidienne universelle en Égypte ?",
         "options": [
-          "L'orge (et le blé amidonnier)",
+          "L'orge",
           "Le maïs",
-          "Le seigle",
+          "Le sarrasin",
           "Le riz"
         ]
       },
@@ -1903,7 +1903,7 @@
       {
         "inquiry": "Quel lever héliaque d'étoile brillante annonçait aux prêtres l'arrivée imminente de la crue du Nil ?",
         "options": [
-          "Sirius (Sothis)",
+          "Sirius",
           "L'étoile polaire",
           "Bételgeuse",
           "Rigel"
@@ -1923,7 +1923,7 @@
         "options": [
           "Le papyrus Edwin Smith",
           "Le papyrus Ebers",
-          "Le papyrus de Kahun",
+          "Le papyrus gynécologique de Kahun",
           "Le papyrus Hearst"
         ]
       },

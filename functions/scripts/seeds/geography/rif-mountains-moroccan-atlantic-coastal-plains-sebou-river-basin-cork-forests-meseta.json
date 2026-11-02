@@ -33,7 +33,7 @@
         "Look at the Horns",
         "Blue Mountain",
         "Clear Spring",
-        "High Fortress"
+        "High Fort"
       ],
       "score": 0,
       "total": 0
@@ -52,7 +52,7 @@
     {
       "inquiry": "Which river in northern Morocco has the greatest water discharge volume in the country, flowing through the Gharb Plain to the Atlantic?",
       "options": [
-        "Sebou River (Oued Sebou)",
+        "Sebou River",
         "Oum Er-Rbia",
         "Moulouya River",
         "Bou Regreg"
@@ -63,7 +63,7 @@
     {
       "inquiry": "What vast fertile alluvial plain in northwestern Morocco, formed by the lower Sebou River, is Morocco's primary citrus and sugar beet belt?",
       "options": [
-        "Gharb Plain (Plaine du Gharb)",
+        "Gharb Plain",
         "Saïss Plain",
         "Chaouia Plain",
         "Souss Plain"
@@ -74,7 +74,7 @@
     {
       "inquiry": "What fertile upland plain between the Rif and the Middle Atlas is home to the imperial cities of Fez and Meknes?",
       "options": [
-        "Saïss Plain (Plaine du Saïs)",
+        "Saïss Plain",
         "Gharb Plain",
         "Haouz Plain",
         "Doukkala Plain"
@@ -97,9 +97,9 @@
       "inquiry": "Which holy mountain town near Volubilis was founded in 789 CE by Moulay Idriss I, the founder of the Idrisid dynasty?",
       "options": [
         "Moulay Idriss Zerhoun",
-        "Chefchaouen",
+        "Moulay Yacoub",
         "Ouezzane",
-        "Sefrou"
+        "Sidi Ali Ben Hamdouche"
       ],
       "score": 0,
       "total": 0
@@ -107,7 +107,7 @@
     {
       "inquiry": "What is the world's largest contiguous cork oak forest (Quercus suber), spanning over 130,000 hectares along the Atlantic plain near Kenitra and Rabat?",
       "options": [
-        "Maâmora Forest (Forêt de la Maâmora)",
+        "Maâmora Forest",
         "Benslimane Forest",
         "Cedar Forest of Azrou",
         "Talassemtane Forest"
@@ -121,7 +121,7 @@
         "Talassemtane National Park",
         "Al Hoceima National Park",
         "Ifrane National Park",
-        "Toubkal National Park"
+        "Eastern High Atlas National Park"
       ],
       "score": 0,
       "total": 0
@@ -140,7 +140,7 @@
     {
       "inquiry": "What famous sea caves located just south of Cape Spartel are celebrated in mythology as the resting place of Hercules before his labors?",
       "options": [
-        "Caves of Hercules (Grottes d'Hercule)",
+        "Caves of Hercules",
         "Caves of Neptune",
         "Fingal's Cave",
         "Blue Grotto"
@@ -151,7 +151,7 @@
     {
       "inquiry": "Which prominent mountain overlooking the Strait of Gibraltar near Ceuta is traditionally identified as the southern Pillar of Hercules?",
       "options": [
-        "Jbel Musa (Monte Hacho)",
+        "Jbel Musa",
         "Rock of Gibraltar",
         "Jbel Tidirhine",
         "Jbel Zerhoun"
@@ -184,7 +184,7 @@
     {
       "inquiry": "Which river separates the sister cities of Rabat and Salé before entering the Atlantic Ocean at the Kasbah of the Udayas?",
       "options": [
-        "Bou Regreg River (Oued Bou Regreg)",
+        "Bou Regreg",
         "Sebou River",
         "Oum Er-Rbia",
         "Loukkos River"
@@ -195,7 +195,7 @@
     {
       "inquiry": "Which monumental 12th-century Almohad minaret commissioned by Sultan Yacoub al-Mansour stands unfinished above the Bou Regreg estuary in Rabat?",
       "options": [
-        "Hassan Tower (Tour Hassan)",
+        "Hassan Tower",
         "Koutoubia Minaret",
         "Giralda",
         "Kasbah Minaret"
@@ -206,7 +206,7 @@
     {
       "inquiry": "Which ancient archaeological site on the Bou Regreg in Rabat features Phoenician, Roman, and Merinid royal necropolis ruins surrounded by stone walls?",
       "options": [
-        "Chellah (Sala Colonia)",
+        "Chellah",
         "Volubilis",
         "Lixus",
         "Banasa"
@@ -217,7 +217,7 @@
     {
       "inquiry": "Which river flowing past the town of Larache into the Atlantic is associated with the ancient Phoenician and Roman city of Lixus?",
       "options": [
-        "Loukkos River (Oued Loukkos)",
+        "Loukkos River",
         "Sebou River",
         "Bou Regreg",
         "Moulouya River"
@@ -272,7 +272,7 @@
     {
       "inquiry": "What geological region of central-western Morocco, consisting of ancient Hercynian basement rocks, contains the world's largest phosphate reserves?",
       "options": [
-        "Moroccan Meseta (Plateau des Phosphates)",
+        "Moroccan Meseta",
         "Rif Belt",
         "Anti-Atlas Range",
         "High Atlas Fold"
@@ -316,10 +316,10 @@
     {
       "inquiry": "What rare primate species native to the Atlas and Rif cedar and oak forests is the only wild macaque in Africa?",
       "options": [
-        "Barbary Macaque (Macaca Sylvanus)",
+        "Barbary Macaque",
         "Olive Baboon",
         "Chimpanzee",
-        "Patas Monkey"
+        "Hamadryas Baboon"
       ],
       "score": 0,
       "total": 0
@@ -338,7 +338,7 @@
     {
       "inquiry": "Which river forms the primary northern tributary of the Sebou River, flowing down from the rugged central Rif highlands?",
       "options": [
-        "Ouergha River (Oued Ouergha)",
+        "Ouergha River",
         "Inaouen River",
         "Mikkes River",
         "Fes River"
@@ -349,7 +349,7 @@
     {
       "inquiry": "What mountain pass corridor connects the Saïss plain and Fez with the eastern Mediterranean plains around Oujda?",
       "options": [
-        "Taza Gap (Trouée de Taza)",
+        "Taza Gap",
         "Tizi n'Tichka",
         "Tizi n'Test",
         "Cilician Gates"
@@ -360,10 +360,10 @@
     {
       "inquiry": "Which scenic natural cave near Taza in the foothills of the Rif extends for over 3,000 meters with underground lakes and waterfalls?",
       "options": [
-        "Friouato Cave (Gouffre de Friouato)",
+        "Friouato Cave",
         "Hercules Caves",
         "Jeita Grotto",
-        "Win-Timdouine"
+        "Win-Timdouine Cave System"
       ],
       "score": 0,
       "total": 0
@@ -385,7 +385,7 @@
         "University of Al-Qarawiyyin",
         "Al-Azhar University",
         "University of Bologna",
-        "Sorbonne"
+        "University of Sankore in Timbuktu"
       ],
       "score": 0,
       "total": 0
@@ -415,7 +415,7 @@
     {
       "inquiry": "What massive 17th-century granary and royal horse stable complex in Meknes housed up to 12,000 royal horses of Sultan Moulay Ismail?",
       "options": [
-        "Heri es-Souani (Royal Stables and Granaries)",
+        "Heri es-Souani",
         "Dar el-Makhzen",
         "Kasbah Cherarda",
         "Borj Nord"
@@ -437,7 +437,7 @@
     {
       "inquiry": "Which large coastal lagoon along the Atlantic plain of northern Morocco near Kenitra is a world-class wintering ground for greater flamingos?",
       "options": [
-        "Merja Zerga (Blue Lagoon / Moulay Bousselham)",
+        "Merja Zerga",
         "Oualidia Lagoon",
         "Marchica Lagoon",
         "Sidi Boughaba"
@@ -448,9 +448,9 @@
     {
       "inquiry": "Which freshwater lake reserve near Mehdya at the mouth of the Sebou River protects one of the last permanent coastal freshwater lakes in Morocco?",
       "options": [
-        "Sidi Boughaba National Biological Reserve",
-        "Merja Zerga",
-        "Lake Dayet Aoua",
+        "Sidi Boughaba Reserve",
+        "Merja Zerga Lagoon",
+        "Dayet Aoua Lake Reserve",
         "Lake Afennourir"
       ],
       "score": 0,
@@ -459,7 +459,7 @@
     {
       "inquiry": "What is the primary industrial port city at the mouth of the Sebou River, serving as an inland river port and regional manufacturing hub?",
       "options": [
-        "Kenitra (formerly Port-Lyautey)",
+        "Kenitra",
         "Mohammedia",
         "Safi",
         "Jorf Lasfar"
@@ -492,7 +492,7 @@
     {
       "inquiry": "What extraordinary vaulted underground reservoir in El Jadida was constructed by the Portuguese in 1514 to store water inside the citadel?",
       "options": [
-        "Portuguese Cistern of El Jadida",
+        "Portuguese Cistern",
         "Basilica Cistern",
         "Yerebatan Cistern",
         "Cistern of Theodosius"
@@ -514,7 +514,7 @@
     {
       "inquiry": "Which river, often described as Morocco's longest permanently flowing river, runs about 555 kilometers from the Middle Atlas through the Tadla Plain to the Atlantic at Azemmour?",
       "options": [
-        "Oum Er-Rbia River",
+        "Oum Er-Rbia",
         "Sebou River",
         "Moulouya River",
         "Draa River"
@@ -569,7 +569,7 @@
     {
       "inquiry": "Which mountainous region in the Rif was the scene of the 1921 Battle of Annual and the establishment of the Republic of the Rif under Abd el-Krim?",
       "options": [
-        "Central Rif (Annual and Ajdir)",
+        "Central Rif",
         "Western Rif",
         "Taza Corridor",
         "Saïss Plain"
@@ -580,7 +580,7 @@
     {
       "inquiry": "What is the primary language family spoken by indigenous Riffian communities throughout the Rif Mountains?",
       "options": [
-        "Tarifit (Riffian Berber / Tamazight)",
+        "Tarifit (Riffian)",
         "Tashelhit",
         "Central Atlas Tamazight",
         "Tuareg"
@@ -602,7 +602,7 @@
     {
       "inquiry": "What striking rock outcrop feature in the Talassemtane National Park forms a natural limestone bridge arching over the Farda River gorge?",
       "options": [
-        "God's Bridge (Pont de Dieu / Qantara D'Ibbadene)",
+        "God's Bridge",
         "Natural Bridge of Arkansas",
         "Pigeon Rocks",
         "Jisr al-Hajar"
@@ -613,7 +613,7 @@
     {
       "inquiry": "Which mountain stream cascading through limestone boulders in the Rif near Chefchaouen leads to the famous Akchour waterfalls?",
       "options": [
-        "Farda River (Oued Kelaa / Akchour)",
+        "Farda River",
         "Sebou River",
         "Loukkos River",
         "Bou Regreg"
@@ -635,7 +635,7 @@
     {
       "inquiry": "Which tiny uninhabited rocky islet located 200 meters off the coast of Morocco near Ceuta was the center of a military standoff in July 2002?",
       "options": [
-        "Perejil Island (Jazirat Layla)",
+        "Perejil Island",
         "Peñón de Vélez de la Gomera",
         "Alboran Island",
         "Chafarinas Islands"
@@ -646,7 +646,7 @@
     {
       "inquiry": "Which mountain town in the southern Rif foothills is historically revered as a sanctuary of spiritual Sufism and olive cultivation?",
       "options": [
-        "Ouezzane (Dar Dmana)",
+        "Ouezzane",
         "Chefchaouen",
         "Taounate",
         "Taza"
@@ -690,10 +690,10 @@
     {
       "inquiry": "What is the primary mineral fertilizer component mined and exported from the Moroccan Atlantic Meseta ports?",
       "options": [
-        "Sedimentary Rock Phosphate (Tricalcium Phosphate)",
-        "Bauxite",
-        "Potash",
-        "Sulfur"
+        "Rock Phosphate",
+        "Potash (Sylvinite)",
+        "Elemental Sulfur",
+        "Bauxite"
       ],
       "score": 0,
       "total": 0
@@ -701,10 +701,10 @@
     {
       "inquiry": "Which state-owned Moroccan company manages the mining, processing, and global export of phosphates from the Meseta?",
       "options": [
-        "OCP Group (Office Chérifien des Phosphates)",
+        "OCP Group",
         "Sonatrach",
         "Aramco",
-        "Vale"
+        "Managem Group"
       ],
       "score": 0,
       "total": 0
@@ -712,7 +712,7 @@
     {
       "inquiry": "Which river joins the Sebou River near Fez, providing historical water distribution across the medieval medina through centuries-old canals?",
       "options": [
-        "Fez River (Oued Fès)",
+        "Fez River",
         "Oued Ouergha",
         "Oued Inaouen",
         "Oued Mikkes"
@@ -724,9 +724,9 @@
       "inquiry": "What is the ancient water distribution system of underground terracotta pipes and stone sluices in the medina of Fez called?",
       "options": [
         "Al-Qanawat Water Network",
-        "Foggara",
-        "Seguia",
-        "Karez"
+        "Foggara Tunnel System",
+        "Seguia Irrigation Channels",
+        "Karez Canal Network"
       ],
       "score": 0,
       "total": 0
@@ -734,10 +734,10 @@
     {
       "inquiry": "Which monumental gate built in 1913 serves as the primary western entrance into the bustling medieval medina of Fez el-Bali?",
       "options": [
-        "Bab Bou Jeloud (The Blue Gate)",
+        "Bab Bou Jeloud",
         "Bab Mansour",
         "Bab Agnaou",
-        "Bab er-Robb"
+        "Bab el-Mahrouk"
       ],
       "score": 0,
       "total": 0
@@ -822,7 +822,7 @@
     {
       "inquiry": "Which prominent hill fortress in Safi overlooks the Atlantic coast, built by Portuguese colonizers in the early 16th century?",
       "options": [
-        "Qasr al-Bahr (Sea Castle of Safi)",
+        "Qasr al-Bahr",
         "Kasbah of the Udayas",
         "Borj Nord",
         "Bab Mansour"
@@ -833,10 +833,10 @@
     {
       "inquiry": "What distinctive ceramic pottery style of Safi features intricate blue, green, and ochre geometric patterns on fired white enamel?",
       "options": [
-        "Safi Polychrome Pottery (Céramique de Safi)",
+        "Safi Polychrome Pottery",
         "Celadon",
         "Majolica",
-        "Delftware"
+        "Fez Cobalt Blue Pottery"
       ],
       "score": 0,
       "total": 0
@@ -844,7 +844,7 @@
     {
       "inquiry": "Which historic garden and palace in Casablanca was designed in the 1920s by French landscape architect Albert Laprade?",
       "options": [
-        "Habous Quarter (Nouvelle Medina)",
+        "Habous Quarter",
         "Majorelle Garden",
         "Jardin d'Essais",
         "Parc de la Ligue Arabe"
@@ -855,7 +855,7 @@
     {
       "inquiry": "What is the primary tree species that yields natural commercial cork harvested every 9 to 12 years in the Maâmora Forest?",
       "options": [
-        "Cork Oak (Quercus Suber)",
+        "Cork Oak",
         "Holm Oak",
         "Cedar of Lebanon",
         "Stone Pine"
@@ -866,7 +866,7 @@
     {
       "inquiry": "What traditional process is used to harvest cork bark without harming the living tree in the Maâmora Forest?",
       "options": [
-        "Manual Stripping of the Outer Phellem (Debarking)",
+        "Manual Debarking",
         "Logging the Entire Trunk",
         "Chemical Dissolution",
         "Root Extraction"
@@ -877,10 +877,10 @@
     {
       "inquiry": "Which wetland Ramsar site at the mouth of the Tahaddart River south of Tangier is a critical coastal estuary for migratory avifauna?",
       "options": [
-        "Tahaddart Estuary (Oued Tahaddart)",
+        "Tahaddart Estuary",
         "Oualidia Lagoon",
         "Merja Zerga",
-        "Sidi Boughaba"
+        "Sidi Boughaba Lake"
       ],
       "score": 0,
       "total": 0
@@ -888,9 +888,9 @@
     {
       "inquiry": "Which coastal pass highway crosses the Mediterranean cliffs of the Rif between Tetouan and Al Hoceima?",
       "options": [
-        "Rocade Méditerranéenne (National Route 16)",
+        "Rocade Méditerranéenne",
         "Autoroute A1",
-        "Route du Tichka",
+        "Tizi n'Tichka Mountain Road",
         "Trans-Sahara Highway"
       ],
       "score": 0,
@@ -899,7 +899,7 @@
     {
       "inquiry": "Which seaside resort at the easternmost point of the Moroccan Mediterranean coast sits on the Algerian border near the mouth of the Kiss River?",
       "options": [
-        "Saïdia (The Blue Pearl of the Mediterranean)",
+        "Saïdia",
         "Al Hoceima",
         "Nador",
         "Cala Iris"
@@ -921,8 +921,8 @@
     {
       "inquiry": "What Ramsar-protected wetland is formed where the Moulouya River empties into the Mediterranean near Saïdia?",
       "options": [
-        "Moulouya River Estuary Reserve",
-        "Marchica Lagoon",
+        "Moulouya Estuary",
+        "Marchica Lagoon of Nador",
         "Merja Zerga",
         "Oualidia"
       ],
@@ -932,8 +932,8 @@
     {
       "inquiry": "Which high mountain plateau in the central Rif range is notorious for extensive traditional cannabis cultivation in terraced valleys?",
       "options": [
-        "Ketama (Issaguen) Plateau",
-        "Taza Basin",
+        "Ketama Plateau",
+        "Beni Snassen Plateau",
         "Gharb Plain",
         "Saïss Plain"
       ],
@@ -943,7 +943,7 @@
     {
       "inquiry": "Which legislation enacted by Morocco in 2021 legalized cannabis cultivation strictly for medical, cosmetic, and industrial uses in the Rif?",
       "options": [
-        "Law 13-21 on the Legal Uses of Cannabis",
+        "Law No. 13-21 on Cannabis",
         "Agricultural Reform Act 1975",
         "Green Morocco Plan",
         "Forestry Code of 1917"
@@ -965,7 +965,7 @@
     {
       "inquiry": "What wide-brimmed straw hat adorned with multicolored woolen pompons is uniquely characteristic of peasant dress in the Chefchaouen Rif region?",
       "options": [
-        "Taraza (Riffian Straw Hat)",
+        "Taraza",
         "Fez Cap",
         "Tagelmust",
         "Sombrero"
@@ -987,10 +987,10 @@
     {
       "inquiry": "What devastating tectonic earthquake struck the coastal Rif city of Al Hoceima on February 24, 2004?",
       "options": [
-        "2004 Al Hoceima Earthquake (Magnitude 6.3)",
-        "Agadir Earthquake 1960",
-        "Lisbon Earthquake 1755",
-        "Boumerdes Earthquake"
+        "Al Hoceima Earthquake",
+        "Agadir Earthquake of 1960",
+        "Lisbon Earthquake of 1755",
+        "Boumerdes Earthquake of 2003"
       ],
       "score": 0,
       "total": 0
@@ -998,10 +998,10 @@
     {
       "inquiry": "What major plate boundary interaction causes regular seismic tremors throughout the Rif and Alboran Sea basin?",
       "options": [
-        "Convergence Between the African and Eurasian Tectonic Plates",
-        "Pacific Plate Strike-Slip",
+        "African-Eurasian Plate Convergence",
+        "Pacific Plate Strike-Slip Faulting",
         "Indian Ocean Subduction",
-        "Mid-Atlantic Spreading Center"
+        "Mid-Atlantic Ridge Spreading Center"
       ],
       "score": 0,
       "total": 0
@@ -1009,7 +1009,7 @@
     {
       "inquiry": "Which river in the western Rif flows past the historic city of Tétouan into the Mediterranean Sea at Martil?",
       "options": [
-        "Martil River (Oued Martil)",
+        "Martil River",
         "Sebou River",
         "Loukkos River",
         "Moulouya River"
@@ -1077,7 +1077,7 @@
       "options": [
         "Beni Snassen Mountains",
         "Rif Mountains",
-        "Middle Atlas",
+        "Middle Atlas Mountains",
         "High Atlas"
       ],
       "score": 0,
@@ -1097,10 +1097,10 @@
     {
       "inquiry": "What is the primary export fruit produced on the fertile Triffa Plain around Berkane and exported globally under geographical indication?",
       "options": [
-        "Berkane Clementine (Clementine de Berkane)",
+        "Berkane Clementine",
         "Medjool Date",
         "Argan Oil",
-        "Prickly Pear"
+        "Ait Baamrane Prickly Pear"
       ],
       "score": 0,
       "total": 0
@@ -1132,7 +1132,7 @@
           "Regarde les Cornes",
           "La Montagne Bleue",
           "La Source Claire",
-          "La Haute Forteresse"
+          "Le Haut Fort"
         ]
       },
       {
@@ -1184,9 +1184,9 @@
         "inquiry": "Quelle ville sainte montagnarde fondee en 789 par Moulay Idriss Ier abrite le mausolee du fondateur de la premiere dynastie marocaine ?",
         "options": [
           "Moulay Idriss Zerhoun",
-          "Chefchaouen",
+          "Moulay Yacoub",
           "Ouezzane",
-          "Sefrou"
+          "Sidi Ali Ben Hamdouche"
         ]
       },
       {
@@ -1204,7 +1204,7 @@
           "Le Parc National de Talassemtane",
           "Le Parc National d'Al Hoceima",
           "Le Parc National d'Ifrane",
-          "Le Parc National de Toubkal"
+          "Le Parc National du Haut Atlas Oriental"
         ]
       },
       {
@@ -1228,7 +1228,7 @@
       {
         "inquiry": "Quel sommet surplombant le detroit de Gibraltar pres de Ceuta est considere comme la colonne herculeenne meridionale ?",
         "options": [
-          "Le Djebel Moussa (Monte Hacho)",
+          "Le Djebel Moussa",
           "Le Rocher de Gibraltar",
           "Le Djebel Tidirhine",
           "Le Djebel Zerhoun"
@@ -1255,7 +1255,7 @@
       {
         "inquiry": "Quel fleuve cotier separe les villes jumelles de Rabat et Sale avant de se jeter dans l'Atlantique sous la kasbah des Oudayas ?",
         "options": [
-          "L'Oued Bou Regreg",
+          "Le Bou Regreg",
           "Le Sebou",
           "L'Oum Er-Rbia",
           "Le Loukkos"
@@ -1273,7 +1273,7 @@
       {
         "inquiry": "Quel site archeologique sur le Bou Regreg a Rabat abrite les vestiges de Sala Colonia et la necropole merinide ?",
         "options": [
-          "Le Chellah (Sala Colonia)",
+          "Chellah",
           "Volubilis",
           "Lixus",
           "Banasa"
@@ -1282,7 +1282,7 @@
       {
         "inquiry": "Quel fleuve cotier baignant Larache est associe a l'antique cite de Lixus et au mythe du jardin des Hesperides ?",
         "options": [
-          "L'Oued Loukkos",
+          "Le Loukkos",
           "Le Sebou",
           "Le Bou Regreg",
           "La Moulouya"
@@ -1293,7 +1293,7 @@
         "options": [
           "Le Jardin des Hesperides",
           "Les Champs Elysees",
-          "Les Iles des Bienheureux",
+          "Les Iles Bienheureuses",
           "Les Jardins Suspendus"
         ]
       },
@@ -1327,10 +1327,10 @@
       {
         "inquiry": "Quel ensemble geologique de socle hercynien dans le centre-ouest marocain renferme les plus grands gisements de phosphates au monde ?",
         "options": [
-          "La Meseta Marocaine (Plateau des Phosphates)",
+          "La Meseta Marocaine",
           "La Chaine Rifaine",
           "L'Anti-Atlas",
-          "Le Haut Atlas"
+          "Le Pli du Haut Atlas"
         ]
       },
       {
@@ -1363,10 +1363,10 @@
       {
         "inquiry": "Quel primate indigene des cedraies du Rif et de l'Atlas est le seul macaque vivant a l'etat sauvage en Afrique ?",
         "options": [
-          "Le Magot (Macaque de Barbarie / Macaca Sylvanus)",
+          "Le Magot",
           "Le Babouin Olive",
           "Le Chimpanze",
-          "Le Patas"
+          "Le Babouin Hamadryas"
         ]
       },
       {
@@ -1390,7 +1390,7 @@
       {
         "inquiry": "Quel couloir strategique etroit entre le Rif et le Moyen Atlas relie la plaine du Saiss a la plaine orientale d'Oujda ?",
         "options": [
-          "La Trouee de Taza (Couloir de Taza)",
+          "La Trouee de Taza",
           "Le Col du Tizi n'Tichka",
           "Le Col du Tizi n'Test",
           "Les Portes de Cilicie"
@@ -1402,7 +1402,7 @@
           "Le Gouffre de Friouato",
           "Les Grottes d'Hercule",
           "La Grotte de Jeita",
-          "Win-Timdouine"
+          "Le Reseau Win-Timdouine"
         ]
       },
       {
@@ -1420,7 +1420,7 @@
           "L'Universite Al Quaraouiyine",
           "L'Universite Al-Azhar",
           "L'Universite de Bologne",
-          "La Sorbonne"
+          "L'Universite de Sankore a Tombouctou"
         ]
       },
       {
@@ -1444,7 +1444,7 @@
       {
         "inquiry": "Quel ensemble monumental a Meknes comprenait d'immenses greniers et des ecuries pouvant accueillir 12 000 chevaux royaux ?",
         "options": [
-          "Heri es-Souani (Les Greniers et Ecuries Royales)",
+          "Heri es-Souani",
           "Le Dar el-Makhzen",
           "La Kasbah Cherarda",
           "Le Borj Nord"
@@ -1462,7 +1462,7 @@
       {
         "inquiry": "Quelle lagune cotiere (Merja Zerga) pres de Moulay Bousselham est une halte d'hivernage majeure pour les flamants roses ?",
         "options": [
-          "La Merja Zerga (Moulay Bousselham)",
+          "La Merja Zerga",
           "La Lagune d'Oualidia",
           "La Lagune de Marchica",
           "Le Lac de Sidi Boughaba"
@@ -1471,16 +1471,16 @@
       {
         "inquiry": "Quelle reserve biologique pres de l'embouchure du Sebou protege l'un des derniers lacs cotiers d'eau douce naturels du Maroc ?",
         "options": [
-          "La Reserve Biologique de Sidi Boughaba",
+          "La Reserve de Sidi Boughaba",
           "La Merja Zerga",
-          "Le Lac Dayet Aoua",
+          "La Reserve du Lac Dayet Aoua",
           "Le Lac Afennourir"
         ]
       },
       {
         "inquiry": "Quelle ville portuaire a l'embouchure de l'Oued Sebou (anciennement Port-Lyautey) est le premier port fluvial du Maroc ?",
         "options": [
-          "Kenitra (Port-Lyautey)",
+          "Kenitra",
           "Mohammedia",
           "Safi",
           "Jorf Lasfar"
@@ -1507,7 +1507,7 @@
       {
         "inquiry": "Quelle citerne voutee a colonnes dans les remparts d'El Jadida a servi de decor au film 'Othello' d'Orson Welles en 1951 ?",
         "options": [
-          "La Citerne Portugaise d'El Jadida",
+          "La Citerne Portugaise",
           "La Citerne Basilique",
           "La Citerne Yerebatan",
           "La Citerne de Theodose"
@@ -1526,8 +1526,8 @@
         "inquiry": "Quel fleuve, souvent décrit comme le plus long cours d'eau permanent du Maroc, coule sur environ 555 km depuis le Moyen Atlas vers Azemmour ?",
         "options": [
           "L'Oum Er-Rbia",
-          "Le Sebou",
-          "La Moulouya",
+          "L'Oued Sebou",
+          "L'Oued Moulouya",
           "L'Oued Draa"
         ]
       },
@@ -1570,7 +1570,7 @@
       {
         "inquiry": "Quelle region du Rif a ete le theatre de la bataille d'Anoual en 1921 et de la republique du Rif d'Abdelkrim al-Khattabi ?",
         "options": [
-          "Le Rif Central (Anoual et Ajdir)",
+          "Le Rif Central",
           "Le Rif Occidental",
           "Le Couloir de Taza",
           "La Plaine du Saiss"
@@ -1597,7 +1597,7 @@
       {
         "inquiry": "Quelle spectaculaire arche calcaire naturelle enjambe la gorge de l'oued Farda a Akchour dans le parc de Talassemtane ?",
         "options": [
-          "Le Pont de Dieu (Qantara d'Ibbadene)",
+          "Le Pont de Dieu",
           "Le Pont Naturel de l'Arkansas",
           "Les Rochers des Pigeons",
           "Le Jisr al-Hajar"
@@ -1606,7 +1606,7 @@
       {
         "inquiry": "Quel torrent de montagne franchissant des cascades d'eau turquoise attire les randonneurs a Akchour pres de Chefchaouen ?",
         "options": [
-          "L'Oued Farda (Cascades d'Akchour)",
+          "L'Oued Farda",
           "L'Oued Sebou",
           "L'Oued Loukkos",
           "Le Bou Regreg"
@@ -1624,7 +1624,7 @@
       {
         "inquiry": "Quel îlot rocheux inhabite a 200 m de la cote marocaine pres de Ceuta a fait l'objet d'une crise militaire en juillet 2002 ?",
         "options": [
-          "L'Ilot Persil (Jazirat Layla)",
+          "L'Ilot Persil",
           "Le Penon de Velez de la Gomera",
           "L'Ile d'Alboran",
           "Les Iles Zaffarines"
@@ -1633,7 +1633,7 @@
       {
         "inquiry": "Quelle cite des contreforts sud du Rif est reconnue comme un centre spirituel soufi veneré (Dar Dmana) et de culture d'oliviers ?",
         "options": [
-          "Ouezzane (Dar Dmana)",
+          "Ouezzane",
           "Chefchaouen",
           "Taounate",
           "Taza"
@@ -1669,19 +1669,19 @@
       {
         "inquiry": "Quel minerai fertilisant majeur est extrait de la Meseta atlantique marocaine et exporte par Jorf Lasfar et Casablanca ?",
         "options": [
-          "Le Phosphate Naturel Sedimentaire",
-          "La Bauxite",
-          "La Potasse",
-          "Le Soufre"
+          "Le Phosphate Naturel",
+          "La Potasse (Sylvinite)",
+          "Le Soufre Natif",
+          "La Bauxite"
         ]
       },
       {
         "inquiry": "Quelle grande entreprise d'Etat marocaine gere l'extraction et l'exportation mondiale des phosphates de la Meseta ?",
         "options": [
-          "Le Groupe OCP (Office Cherifien des Phosphates)",
+          "Le Groupe OCP",
           "La Sonatrach",
           "Aramco",
-          "Vale"
+          "Le Groupe Managem"
         ]
       },
       {
@@ -1696,19 +1696,19 @@
       {
         "inquiry": "Quel nom porte le reseau hydraulique historique de canalisations et canaux regulateurs dans la medina de Fes ?",
         "options": [
-          "Le Reseau Hydraulique Al-Qanawat",
-          "La Foggara",
-          "La Seguia",
-          "Le Karez"
+          "Le Reseau Al-Qanawat",
+          "Le Systeme de Foggaras",
+          "Les Canaux d'Irrigation Seguia",
+          "Le Reseau de Karez"
         ]
       },
       {
         "inquiry": "Quelle porte monumentale aux faiences bleues et vertes erigee en 1913 est l'entree principale de Fes el-Bali ?",
         "options": [
-          "Bab Bou Jeloud (La Porte Bleue)",
+          "Bab Bou Jeloud",
           "Bab Mansour",
           "Bab Agnaou",
-          "Bab er-Robb"
+          "Bab el-Mahrouk"
         ]
       },
       {
@@ -1777,7 +1777,7 @@
       {
         "inquiry": "Quelle forteresse portugaise du debut du XVIe siecle dresse ses canons au-dessus des deferlantes atlantiques a Safi ?",
         "options": [
-          "Qasr al-Bahr (Le Chateau de la Mer a Safi)",
+          "Qasr al-Bahr",
           "La Kasbah des Oudayas",
           "Le Borj Nord",
           "Bab Mansour"
@@ -1786,16 +1786,16 @@
       {
         "inquiry": "Quel style de poterie emblematique de Safi se distingue par ses decors geometriques emaille aux tons bleus et verts ?",
         "options": [
-          "La Ceramique Polychrome de Safi",
+          "La Poterie Polychrome de Safi",
           "Le Celadon",
           "La Majolique",
-          "La Faience de Delft"
+          "La Poterie Bleue Cobalt de Fes"
         ]
       },
       {
         "inquiry": "Quel quartier historique de Casablanca bati a partir des annees 1920 associe urbanisme neo-mauresque et cours traditionnelles ?",
         "options": [
-          "Le Quartier des Habous (Nouvelle Medina)",
+          "Le Quartier des Habous",
           "Le Jardin Majorelle",
           "Le Jardin d'Essais",
           "Le Parc de la Ligue Arabe"
@@ -1804,7 +1804,7 @@
       {
         "inquiry": "Quelle est l'espece d'arbre qui fournit le liege naturel recolte par ecorcage tous les 9 a 12 ans dans la Maamora ?",
         "options": [
-          "Le Chene-Liege (Quercus Suber)",
+          "Le Chene-Liege",
           "Le Chene Vert",
           "Le Cedre du Liban",
           "Le Pin Parasol"
@@ -1813,7 +1813,7 @@
       {
         "inquiry": "Quel procede manuel traditionnel permet d'extraire l'ecorce de liege sans blesser le cambium vivant du chene-liege ?",
         "options": [
-          "Le Debasclage / Ecorcage Manuel de l'Ecorce Externe",
+          "L'Ecorcage Manuel",
           "L'abattage du Tronc",
           "La Dissolution Chimique",
           "L'arrachage des Racines"
@@ -1822,25 +1822,25 @@
       {
         "inquiry": "Quel estuaire marin classe Ramsar au sud de Tanger sur l'oued Tahaddart est une halte migratoire essentielle pour les oiseaux ?",
         "options": [
-          "L'Estuaire de l'Oued Tahaddart",
+          "L'Estuaire du Tahaddart",
           "La Lagune d'Oualidia",
           "La Merja Zerga",
-          "Sidi Boughaba"
+          "Le Lac de Sidi Boughaba"
         ]
       },
       {
         "inquiry": "Quelle route cotiere panoramique (Route Nationale 16) longe les falaises de la Mediterranee entre Tanger et Saïdia ?",
         "options": [
-          "La Rocade Mediterraneenne (Route Nationale 16)",
+          "La Rocade Mediterraneenne",
           "L'Autoroute A1",
-          "La Route du Tichka",
+          "La Route de Montagne du Tichka",
           "La Transsaharienne"
         ]
       },
       {
         "inquiry": "Quelle station balneaire a la frontiere algerienne a l'embouchure de l'oued Kiss est surnommee la 'Perle Bleue de l'Oriental' ?",
         "options": [
-          "Saïdia (La Perle Bleue de l'Oriental)",
+          "Saïdia",
           "Al Hoceima",
           "Nador",
           "Cala Iris"
@@ -1858,8 +1858,8 @@
       {
         "inquiry": "Quelle reserve biologique classee Ramsar est formee a l'embouchure de la Moulouya sur la Mediterranee pres de Saidia ?",
         "options": [
-          "La Reserve de l'Embouchure de la Moulouya",
-          "La Lagune de Marchica",
+          "L'Embouchure de la Moulouya",
+          "La Lagune de Marchica a Nador",
           "La Merja Zerga",
           "Oualidia"
         ]
@@ -1867,8 +1867,8 @@
       {
         "inquiry": "Quelle cuvette d'altitude du Rif central autour d'Issaguen est historiquement connue pour la culture du cannabis sur terrasses ?",
         "options": [
-          "Le Plateau de Ketama (Issaguen)",
-          "Le Bassin de Taza",
+          "Le Plateau de Ketama",
+          "Le Plateau des Beni Snassen",
           "La Plaine du Gharb",
           "La Plaine du Saiss"
         ]
@@ -1876,7 +1876,7 @@
       {
         "inquiry": "Quelle loi adoptee par le Maroc en 2021 reglemente la culture du cannabis a des fins medicales et industrielles dans le Rif ?",
         "options": [
-          "La Loi 13-21 sur les Usages Licites du Cannabis",
+          "La Loi 13-21 sur le Cannabis",
           "La Loi de Reforme Agricole de 1975",
           "Le Plan Maroc Vert",
           "Le Code Forestier de 1917"
@@ -1894,7 +1894,7 @@
       {
         "inquiry": "Quel chapeau de paille a larges bords orne de pompons multicolores est emblematique des femmes du Rif de Chefchaouen ?",
         "options": [
-          "La Taraza (Chapeau de Paille Rifain)",
+          "La Taraza",
           "Le Chapeau Fes",
           "Le Tagelmust",
           "Le Sombrero"
@@ -1912,25 +1912,25 @@
       {
         "inquiry": "Quel seisme meurtrier de magnitude 6,3 a frappe la ville rifaine d'Al Hoceima le 24 fevrier 2004 ?",
         "options": [
-          "Le Seisme d'Al Hoceima de 2004 (Magnitude 6,3)",
+          "Le Seisme d'Al Hoceima",
           "Le Seisme d'Agadir de 1960",
           "Le Seisme de Lisbonne de 1755",
-          "Le Seisme de Boumerdes"
+          "Le Seisme de Boumerdes de 2003"
         ]
       },
       {
         "inquiry": "Quelle collision tectonique majeure genere l'activite sismique recurrente dans le Rif et la mer d'Alboran ?",
         "options": [
-          "La Convergence entre les Plaques Africaine et Eurasienne",
-          "Le Decrochement du Pacifique",
+          "La Convergence Afrique-Eurasie",
+          "Le Decrochement de la Plaque Pacifique",
           "La Subduction de l'Ocean Indien",
-          "La Dorsale Atlantique"
+          "La Dorsale Medio-Atlantique"
         ]
       },
       {
         "inquiry": "Quel fleuve cotier du Rif occidental traverse la vallee de Tetouan avant de rejoindre la Mediterranee a Martil ?",
         "options": [
-          "L'Oued Martil",
+          "Le Martil",
           "Le Sebou",
           "Le Loukkos",
           "La Moulouya"
@@ -1986,7 +1986,7 @@
         "options": [
           "Les Monts des Beni Snassen",
           "Les Monts du Rif",
-          "Le Moyen Atlas",
+          "Les Montagnes du Moyen Atlas",
           "Le Haut Atlas"
         ]
       },
@@ -2005,7 +2005,7 @@
           "La Clementine de Berkane",
           "La Datte Medjool",
           "L'huile d'Argan",
-          "La Figue de Barbarie"
+          "La Figue de Barbarie d'Ait Baamrane"
         ]
       }
     ]

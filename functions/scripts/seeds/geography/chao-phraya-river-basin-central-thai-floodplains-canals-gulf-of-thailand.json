@@ -58,7 +58,7 @@
       "inquiry": "Into which body of water does the Chao Phraya empty?",
       "options": [
         "The Upper Gulf of Thailand",
-        "The Andaman Sea",
+        "The Andaman Sea off Myanmar",
         "The Gulf of Tonkin",
         "The Strait of Malacca"
       ],
@@ -321,9 +321,9 @@
     {
       "inquiry": "Khlong Bangkok Noi and Khlong Bangkok Yai are the remnants of what?",
       "options": [
-        "The river's old bend bypassed by a 16th-century shortcut canal",
+        "An old river bend bypassed by a canal",
         "A moat dug around Thonburi",
-        "A railway cutting filled with water",
+        "A railway cutting later filled with water",
         "A tidal creek of the Bang Pakong"
       ],
       "score": 0,
@@ -343,7 +343,7 @@
     {
       "inquiry": "Why was Khlong Saen Saep originally dug in the 1830s?",
       "options": [
-        "To move troops and supplies eastward toward Vietnam",
+        "To move troops toward Vietnam",
         "To irrigate the Rangsit rice fields",
         "To supply Bangkok with drinking water",
         "To drain the Ayutthaya floodplain"
@@ -357,7 +357,7 @@
         "The Siam Canals, Land and Irrigation Company",
         "The Borneo Company",
         "The East Asiatic Company",
-        "The Bombay Burmah Trading Corporation"
+        "The Bombay Burmah Trading Corporation Limited"
       ],
       "score": 0,
       "total": 0
@@ -421,7 +421,7 @@
       "inquiry": "In Thai geography, what does the word \"thung\" describe?",
       "options": [
         "An open plain or field",
-        "A mountain pass",
+        "A mountain pass or saddle",
         "A canal lock",
         "A tidal flat"
       ],
@@ -533,7 +533,7 @@
         "Phra Chulachomklao Fort",
         "Phra Sumen Fort",
         "Mahakan Fort",
-        "Wichaiprasit Fort"
+        "Wichai Prasit Fort of Thonburi"
       ],
       "score": 0,
       "total": 0
@@ -554,7 +554,7 @@
       "options": [
         "A shortcut canal across a river bend",
         "A dam at Chai Nat",
-        "A tidal barrier at Samut Prakan",
+        "A tidal barrier at the Samut Prakan river mouth",
         "A flood retention channel"
       ],
       "score": 0,
@@ -577,7 +577,7 @@
         "Excessive groundwater pumping",
         "Dam construction upstream",
         "Deforestation of the north",
-        "Dredging of the river mouth"
+        "Sand dredging of the river mouth"
       ],
       "score": 0,
       "total": 0
@@ -618,8 +618,8 @@
     {
       "inquiry": "What are the royal \"Kaem Ling\" (\"monkey cheek\") projects?",
       "options": [
-        "Retention ponds that hold floodwater",
-        "Rice mill cooperatives",
+        "Retention ponds for floodwater",
+        "Village rice mill cooperatives",
         "Mangrove nurseries",
         "Fish ladders"
       ],
@@ -662,10 +662,10 @@
     {
       "inquiry": "What threatens freshwater intakes on the lower Chao Phraya in the dry season?",
       "options": [
-        "Saltwater intrusion from the Gulf",
+        "Saltwater intrusion",
         "Glacial meltwater",
         "Volcanic ash",
-        "Oil spills"
+        "Oil spills from river barges"
       ],
       "score": 0,
       "total": 0
@@ -674,7 +674,7 @@
       "inquiry": "Thailand's Central Plains are often nicknamed what?",
       "options": [
         "The rice bowl of Thailand",
-        "The spice garden of Siam",
+        "The spice garden of old Siam",
         "The teak forest",
         "The tin belt"
       ],
@@ -706,9 +706,9 @@
     {
       "inquiry": "How does traditional floating rice cope with rising flood waters?",
       "options": [
-        "Its stems elongate rapidly as the water rises",
+        "Its stems elongate as the water rises",
         "It grows on floating mats",
-        "It is planted only after floods recede",
+        "It is planted only after the floodwaters recede",
         "Its roots are tied to the canal bed"
       ],
       "score": 0,
@@ -717,8 +717,8 @@
     {
       "inquiry": "Before roads and railways, how did teak from northern forests reach Bangkok sawmills?",
       "options": [
-        "Floated down the Ping, Nan and Yom as log rafts",
-        "Hauled by ox cart along the coast",
+        "Floated down the rivers as log rafts",
+        "Hauled by elephant and ox cart along the coast",
         "Shipped by sea from Phuket",
         "Carried by cable lines"
       ],
@@ -741,7 +741,7 @@
       "options": [
         "Siamese fighting fish",
         "Neon tetra",
-        "Discus",
+        "Amazonian discus fish",
         "Goldfish"
       ],
       "score": 0,
@@ -794,8 +794,8 @@
     {
       "inquiry": "The village temple of Wat Khun Samut Chin in Samut Prakan is known for what?",
       "options": [
-        "Standing amid the sea as coastal erosion advances",
-        "Housing a giant reclining Buddha",
+        "Standing amid the sea due to erosion",
+        "Housing a giant gilded reclining Buddha statue",
         "Marking the river's source",
         "Sitting atop a floating raft"
       ],
@@ -805,7 +805,7 @@
     {
       "inquiry": "Which Samut Prakan open-air museum reproduces Thailand's famous monuments in miniature?",
       "options": [
-        "Ancient City (Mueang Boran)",
+        "Ancient City",
         "Dream World",
         "Safari World",
         "Siam Niramit"
@@ -893,7 +893,7 @@
     {
       "inquiry": "Which small fish, traditionally steamed in baskets, is an iconic catch of the Upper Gulf?",
       "options": [
-        "Short mackerel (pla thu)",
+        "Short mackerel",
         "Giant trevally",
         "Bluefin tuna",
         "Barramundi"
@@ -904,7 +904,7 @@
     {
       "inquiry": "What happens at the Maeklong Railway Market in Samut Songkhram when a train approaches?",
       "options": [
-        "Vendors fold back their awnings to let it pass",
+        "Vendors fold back their awnings",
         "The market closes for the day",
         "The tracks are flooded deliberately",
         "Stalls are loaded onto the train"
@@ -961,7 +961,7 @@
       "options": [
         "Phra Prang Sam Yot",
         "Prasat Hin Phimai",
-        "Phanom Rung",
+        "Prasat Phanom Rung",
         "Wat Phra Kaew"
       ],
       "score": 0,
@@ -1103,7 +1103,7 @@
       "inquiry": "How many rice crops per year do the irrigated parts of the delta commonly grow?",
       "options": [
         "Two or three",
-        "Exactly one",
+        "Only a single one",
         "Six",
         "None"
       ],
@@ -1153,7 +1153,7 @@
         "inquiry": "Dans quelle étendue d'eau le Chao Phraya se jette-t-il ?",
         "options": [
           "Le haut golfe de Thaïlande",
-          "La mer d'Andaman",
+          "La mer d'Andaman au large du Myanmar",
           "Le golfe du Tonkin",
           "Le détroit de Malacca"
         ]
@@ -1368,9 +1368,9 @@
       {
         "inquiry": "Khlong Bangkok Noi et Khlong Bangkok Yai sont les vestiges de quoi ?",
         "options": [
-          "L'ancien méandre du fleuve contourné par un canal de dérivation du XVIe siècle",
+          "Un ancien méandre contourné par un canal",
           "Des douves creusées autour de Thonburi",
-          "Une tranchée ferroviaire remplie d'eau",
+          "Une tranchée ferroviaire remplie d'eau par la suite",
           "Un chenal de marée du Bang Pakong"
         ]
       },
@@ -1386,7 +1386,7 @@
       {
         "inquiry": "Pourquoi Khlong Saen Saep a-t-il été creusé à l'origine dans les années 1830 ?",
         "options": [
-          "Pour acheminer troupes et vivres vers l'est en direction du Vietnam",
+          "Pour acheminer des troupes vers le Vietnam",
           "Pour irriguer les rizières de Rangsit",
           "Pour alimenter Bangkok en eau potable",
           "Pour drainer la plaine inondable d'Ayutthaya"
@@ -1398,7 +1398,7 @@
           "La Siam Canals, Land and Irrigation Company",
           "La Borneo Company",
           "L'East Asiatic Company",
-          "La Bombay Burmah Trading Corporation"
+          "La Bombay Burmah Trading Corporation Limited"
         ]
       },
       {
@@ -1450,7 +1450,7 @@
         "inquiry": "En géographie thaïe, que décrit le mot « thung » ?",
         "options": [
           "Une plaine ouverte ou un champ",
-          "Un col de montagne",
+          "Un col ou une selle de montagne",
           "Une écluse de canal",
           "Une vasière"
         ]
@@ -1542,7 +1542,7 @@
           "Le fort Phra Chulachomklao",
           "Le fort Phra Sumen",
           "Le fort Mahakan",
-          "Le fort Wichaiprasit"
+          "Le fort Wichai Prasit de Thonburi"
         ]
       },
       {
@@ -1559,7 +1559,7 @@
         "options": [
           "Un canal de dérivation à travers un méandre",
           "Un barrage à Chai Nat",
-          "Une barrière de marée à Samut Prakan",
+          "Une barrière de marée à l'embouchure, à Samut Prakan",
           "Un canal de rétention des crues"
         ]
       },
@@ -1575,10 +1575,10 @@
       {
         "inquiry": "Quelle est la principale cause humaine de l'affaissement du sol à Bangkok ?",
         "options": [
-          "Le pompage excessif des eaux souterraines",
+          "Le pompage excessif des nappes",
           "La construction de barrages en amont",
           "La déforestation du nord",
-          "Le dragage de l'embouchure"
+          "Le dragage de sable à l'embouchure"
         ]
       },
       {
@@ -1611,8 +1611,8 @@
       {
         "inquiry": "Que sont les projets royaux « Kaem Ling » (« joue de singe ») ?",
         "options": [
-          "Des bassins de rétention qui retiennent les crues",
-          "Des coopératives de rizeries",
+          "Des bassins de rétention des crues",
+          "Des coopératives villageoises de rizeries",
           "Des pépinières de mangrove",
           "Des passes à poissons"
         ]
@@ -1647,17 +1647,17 @@
       {
         "inquiry": "Qu'est-ce qui menace les prises d'eau douce du bas Chao Phraya en saison sèche ?",
         "options": [
-          "L'intrusion d'eau salée venue du golfe",
+          "L'intrusion d'eau salée",
           "L'eau de fonte glaciaire",
           "Les cendres volcaniques",
-          "Les marées noires"
+          "Les marées noires des barges fluviales"
         ]
       },
       {
         "inquiry": "Comment surnomme-t-on souvent les plaines centrales de la Thaïlande ?",
         "options": [
           "Le grenier à riz de la Thaïlande",
-          "Le jardin d'épices du Siam",
+          "Le jardin d'épices du vieux Siam",
           "La forêt de teck",
           "La ceinture d'étain"
         ]
@@ -1683,17 +1683,17 @@
       {
         "inquiry": "Comment le riz flottant traditionnel s'adapte-t-il à la montée des eaux ?",
         "options": [
-          "Ses tiges s'allongent rapidement avec la montée de l'eau",
+          "Ses tiges s'allongent avec la montée de l'eau",
           "Il pousse sur des tapis flottants",
-          "Il n'est planté qu'après le retrait des crues",
+          "Il n'est planté qu'après le retrait des eaux de crue",
           "Ses racines sont attachées au fond du canal"
         ]
       },
       {
         "inquiry": "Avant les routes et les chemins de fer, comment le teck des forêts du nord arrivait-il aux scieries de Bangkok ?",
         "options": [
-          "Flotté sur le Ping, la Nan et le Yom en radeaux de grumes",
-          "Tiré par des chars à bœufs le long de la côte",
+          "Flotté sur les rivières en radeaux de grumes",
+          "Tiré par des éléphants et des chars à bœufs le long de la côte",
           "Expédié par mer depuis Phuket",
           "Transporté par des câbles aériens"
         ]
@@ -1712,7 +1712,7 @@
         "options": [
           "Le combattant du Siam",
           "Le tétra néon",
-          "Le discus",
+          "Le poisson-disque d'Amazonie",
           "Le poisson rouge"
         ]
       },
@@ -1755,8 +1755,8 @@
       {
         "inquiry": "Le temple villageois de Wat Khun Samut Chin à Samut Prakan est connu pour quoi ?",
         "options": [
-          "Se dresser au milieu de la mer à mesure que l'érosion côtière progresse",
-          "Abriter un bouddha couché géant",
+          "Être cerné par la mer à cause de l'érosion",
+          "Abriter une immense statue dorée de bouddha couché",
           "Marquer la source du fleuve",
           "Reposer sur un radeau flottant"
         ]
@@ -1764,7 +1764,7 @@
       {
         "inquiry": "Quel musée de plein air de Samut Prakan reproduit en miniature les monuments célèbres de Thaïlande ?",
         "options": [
-          "Ancient City (Mueang Boran)",
+          "Ancient City",
           "Dream World",
           "Safari World",
           "Siam Niramit"
@@ -1836,7 +1836,7 @@
       {
         "inquiry": "Quel petit poisson, traditionnellement cuit à la vapeur dans des paniers, est une prise emblématique du haut golfe ?",
         "options": [
-          "Le maquereau court (pla thu)",
+          "Le maquereau court",
           "La carangue géante",
           "Le thon rouge",
           "Le barramundi"
@@ -1845,7 +1845,7 @@
       {
         "inquiry": "Que se passe-t-il au marché ferroviaire de Maeklong à Samut Songkhram à l'approche d'un train ?",
         "options": [
-          "Les marchands replient leurs auvents pour le laisser passer",
+          "Les marchands replient leurs auvents",
           "Le marché ferme pour la journée",
           "Les voies sont volontairement inondées",
           "Les étals sont chargés dans le train"
@@ -1892,7 +1892,7 @@
         "options": [
           "Phra Prang Sam Yot",
           "Prasat Hin Phimai",
-          "Phanom Rung",
+          "Prasat Phanom Rung",
           "Wat Phra Kaew"
         ]
       },
@@ -2008,7 +2008,7 @@
         "inquiry": "Combien de récoltes de riz par an les zones irriguées du delta produisent-elles couramment ?",
         "options": [
           "Deux ou trois",
-          "Une seule",
+          "Une seule et unique",
           "Six",
           "Aucune"
         ]

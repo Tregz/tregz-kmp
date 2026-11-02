@@ -63,7 +63,7 @@
     {
       "inquiry": "Which floral kingdom is the smallest yet richest in plant diversity per unit area, encompassing the Cape Peninsula?",
       "options": [
-        "Cape Floral Kingdom (Capensis)",
+        "Cape Floral Kingdom",
         "Holarctic Kingdom",
         "Neotropical Kingdom",
         "Paleotropical Kingdom"
@@ -74,7 +74,7 @@
     {
       "inquiry": "Which flower genus is the national flower of South Africa and a prominent component of the fynbos biome?",
       "options": [
-        "King protea (Protea cynaroides)",
+        "King protea",
         "Strelitzia reginae",
         "Erica coccinea",
         "Disa uniflora"
@@ -143,7 +143,7 @@
         "Table Mountain Sandstone",
         "Malmesbury Group",
         "Karoo Supergroup",
-        "Drakensberg Basalt"
+        "Drakensberg Basalt Group"
       ],
       "score": 0,
       "total": 0
@@ -184,7 +184,7 @@
     {
       "inquiry": "Which world-famous botanical garden sits on the eastern slopes of Table Mountain, founded in 1913?",
       "options": [
-        "Kirstenbosch National Botanical Garden",
+        "Kirstenbosch Garden",
         "Harold Porter Botanical Garden",
         "Karoo Desert Garden",
         "Walter Sisulu Botanical Garden"
@@ -382,7 +382,7 @@
     {
       "inquiry": "What passenger cable car system with rotating floor cabins has carried visitors up Table Mountain since 1929?",
       "options": [
-        "Table Mountain Aerial Cableway",
+        "Table Mountain Cableway",
         "Cape Town Tramway",
         "Signal Hill Funicular",
         "Twelve Apostles Gondola"
@@ -404,7 +404,7 @@
     {
       "inquiry": "What original name did Bartolomeu Dias give to the Cape before King John II renamed it the Cape of Good Hope?",
       "options": [
-        "Cape of Storms (Cabo das Tormentas)",
+        "Cape of Storms",
         "Cape of Crosses",
         "Cape of Currents",
         "Cape of Thorns"
@@ -459,9 +459,9 @@
     {
       "inquiry": "Which indigenous pastoralist people inhabited the Cape Peninsula prior to European colonial contact?",
       "options": [
-        "Khoekhoe (Khoikhoi)",
+        "Khoekhoe",
         "Zulu",
-        "Xhosa",
+        "Xhosa (amaXhosa)",
         "Sotho"
       ],
       "score": 0,
@@ -470,7 +470,7 @@
     {
       "inquiry": "What rare red orchid species grows almost exclusively in the streams and waterfalls atop Table Mountain?",
       "options": [
-        "Pride of Table Mountain (Disa uniflora)",
+        "Disa uniflora",
         "King protea",
         "Silver tree",
         "Watsonia borbonica"
@@ -481,8 +481,8 @@
     {
       "inquiry": "Which iconic tree species with shimmering foliage is endemic to the granite slopes of Table Mountain?",
       "options": [
-        "Silver tree (Leucadendron argenteum)",
-        "Yellowwood",
+        "Silver tree",
+        "Real yellowwood",
         "Cape beech",
         "Wild peach"
       ],
@@ -602,7 +602,7 @@
     {
       "inquiry": "Which prominent peak on the western side of Hout Bay forms the dramatic Sentinel guarding the harbour entrance?",
       "options": [
-        "The Sentinel (Karbonkelberg)",
+        "The Sentinel",
         "Chapman's Peak",
         "Devil's Peak",
         "Lion's Head"
@@ -724,7 +724,7 @@
       "inquiry": "Which large baleen whale species migrates annually to False Bay and the Cape south coast to calve between June and November?",
       "options": [
         "Southern right whale",
-        "Humpback whale",
+        "Southern humpback whale",
         "Blue whale",
         "Fin whale"
       ],
@@ -811,7 +811,7 @@
     {
       "inquiry": "What is the premier waterfront shopping, dining, and working harbour basin destination in Cape Town?",
       "options": [
-        "Victoria & Alfred Waterfront",
+        "V&A Waterfront",
         "Foreshore Pier",
         "Camps Bay Promenade",
         "Sea Point Pavillion"
@@ -846,7 +846,7 @@
       "options": [
         "Green Point Lighthouse",
         "Cape Point Lighthouse",
-        "Slangkop Lighthouse",
+        "Slangkop Point Lighthouse",
         "Roman Rock Lighthouse"
       ],
       "score": 0,
@@ -911,7 +911,7 @@
       "inquiry": "What historic public company gardens in central Cape Town were established by Jan van Riebeeck to grow fresh produce for passing ships?",
       "options": [
         "The Company's Garden",
-        "Arderne Gardens",
+        "Arderne Gardens of Claremont",
         "Kirstenbosch",
         "De Waal Park"
       ],
@@ -965,7 +965,7 @@
     {
       "inquiry": "What mountain pass road in Fish Hoek valley connects the Atlantic coast at Noordhoek to False Bay?",
       "options": [
-        "Silvermine Pass (Ou Kaapse Weg)",
+        "Silvermine Pass",
         "Constantia Pass",
         "Red Hill Road",
         "Clovelly Pass"
@@ -988,7 +988,7 @@
       "inquiry": "Which five historic reservoirs were constructed atop Table Mountain in the late 19th and early 20th centuries to supply Cape Town with water?",
       "options": [
         "Table Mountain Reservoirs",
-        "Steenbras Dams",
+        "Steenbras Upper and Lower Dams",
         "Theewaterskloof Dams",
         "Berg River Dams"
       ],
@@ -1031,7 +1031,7 @@
     {
       "inquiry": "What type of environmental fire regime is essential for the natural regeneration of the fynbos vegetation?",
       "options": [
-        "Periodic wildfire cycles (every 10-25 years)",
+        "Periodic wildfire cycles",
         "Complete fire exclusion",
         "Annual controlled burns",
         "Flooding without fire"
@@ -1064,8 +1064,8 @@
     {
       "inquiry": "What endangered amphibian species found on the Cape Peninsula breeds exclusively in acidic blackwater streams atop Table Mountain?",
       "options": [
-        "Table Mountain ghost frog (Heleophryne rosei)",
-        "Cape caco",
+        "Table Mountain ghost frog",
+        "Cape caco (Cacosternum capense)",
         "Arum frog",
         "Micro frog"
       ],
@@ -1077,7 +1077,7 @@
       "options": [
         "Table Mountain National Park",
         "Kruger National Park",
-        "Garden Route National Park",
+        "Garden Route (Tsitsikamma) National Park",
         "Agulhas National Park"
       ],
       "score": 0,
@@ -1156,7 +1156,7 @@
       {
         "inquiry": "Quel royaume floral est le plus petit mais le plus diversifié en espèces végétales par unité de surface ?",
         "options": [
-          "Royaume floral du Cap (Capensis)",
+          "Royaume floral du Cap",
           "Royaume holarctique",
           "Royaume néotropical",
           "Royaume paléotropical"
@@ -1165,7 +1165,7 @@
       {
         "inquiry": "Quel genre floral fournit la fleur nationale de l'Afrique du Sud et constitue un élément majeur du fynbos ?",
         "options": [
-          "Protée royale (Protea cynaroides)",
+          "Protée royale",
           "Strelitzia reginae",
           "Erica coccinea",
           "Disa uniflora"
@@ -1222,7 +1222,7 @@
           "Grès de la Table Mountain",
           "Groupe de Malmesbury",
           "Supergroupe du Karoo",
-          "Basaltes du Drakensberg"
+          "Basaltes du groupe du Drakensberg"
         ]
       },
       {
@@ -1255,7 +1255,7 @@
       {
         "inquiry": "Quel jardin botanique de renommée mondiale s'étend sur le versant oriental de la montagne de la Table, fondé en 1913 ?",
         "options": [
-          "Jardin botanique national de Kirstenbosch",
+          "Jardin de Kirstenbosch",
           "Jardin de Harold Porter",
           "Jardin du Karoo",
           "Jardin Walter Sisulu"
@@ -1417,7 +1417,7 @@
       {
         "inquiry": "Quel téléphérique à cabines rotatives transporte des passagers vers le sommet de la Table depuis 1929 ?",
         "options": [
-          "Téléphérique de Table Mountain",
+          "Téléphérique de la Table",
           "Tramway du Cap",
           "Funiculaire de Signal Hill",
           "Télécabine des Douze Apôtres"
@@ -1435,7 +1435,7 @@
       {
         "inquiry": "Quel nom Bartolomeu Dias avait-il initialement donné à ce cap avant que le roi Jean II ne le rebaptise cap de Bonne-Espérance ?",
         "options": [
-          "Cap des Tempêtes (Cabo das Tormentas)",
+          "Cap des Tempêtes",
           "Cap des Croix",
           "Cap des Courants",
           "Cap des Épines"
@@ -1480,16 +1480,16 @@
       {
         "inquiry": "Quel peuple pastoral autochtone occupait la péninsule du Cap avant l'arrivée des colons européens ?",
         "options": [
-          "Khoekhoe (Khoïkhoï)",
+          "Khoekhoe",
           "Zoulou",
-          "Xhosa",
+          "Xhosa (amaXhosa)",
           "Sotho"
         ]
       },
       {
         "inquiry": "Quelle rare orchidée rouge grandit presque exclusivement au bord des cascades et ruisseaux du sommet de la Table ?",
         "options": [
-          "Fierté de Table Mountain (Disa uniflora)",
+          "Disa uniflora",
           "Protée royale",
           "Arbre d'argent",
           "Watsonia borbonica"
@@ -1498,8 +1498,8 @@
       {
         "inquiry": "Quel arbre emblématique au feuillage soyeux et argenté est endémique des pentes granitiques de la Table ?",
         "options": [
-          "Arbre d'argent (Leucadendron argenteum)",
-          "Bois jaune (Yellowwood)",
+          "Arbre d'argent",
+          "Bois jaune véritable",
           "Hêtre du Cap",
           "Pêcher sauvage"
         ]
@@ -1597,7 +1597,7 @@
       {
         "inquiry": "Quel pic remarquable à l'ouest de Hout Bay forme la falaise de 'La Sentinelle' gardant l'entrée du port ?",
         "options": [
-          "La Sentinelle (Karbonkelberg)",
+          "La Sentinelle",
           "Chapman's Peak",
           "Devil's Peak",
           "Lion's Head"
@@ -1697,7 +1697,7 @@
         "inquiry": "Quelle grande baleine migre chaque année dans False Bay et les baies du Cap pour mettre bas entre juin et novembre ?",
         "options": [
           "Baleine franche australe",
-          "Baleine à bosse",
+          "Baleine à bosse australe",
           "Baleine bleue",
           "Rorqual commun"
         ]
@@ -1768,7 +1768,7 @@
       {
         "inquiry": "Quel front de mer historique et bassin portuaire réaménagé est le site touristique majeur du centre du Cap ?",
         "options": [
-          "Victoria & Alfred Waterfront",
+          "V&A Waterfront",
           "Foreshore Pier",
           "Promenade de Camps Bay",
           "Pavillon de Sea Point"
@@ -1797,7 +1797,7 @@
         "options": [
           "Phare de Green Point",
           "Phare de Cape Point",
-          "Phare de Slangkop",
+          "Phare de la pointe Slangkop",
           "Phare de Roman Rock"
         ]
       },
@@ -1850,7 +1850,7 @@
         "inquiry": "Quel jardin public historique au centre du Cap a été créé par Jan van Riebeeck pour cultiver des légumes frais pour les navires ?",
         "options": [
           "The Company's Garden",
-          "Jardins d'Arderne",
+          "Jardins d'Arderne de Claremont",
           "Kirstenbosch",
           "Parc De Waal"
         ]
@@ -1894,7 +1894,7 @@
       {
         "inquiry": "Quelle trouée géologique relie la côte atlantique à Noordhoek et False Bay à travers la vallée de Fish Hoek ?",
         "options": [
-          "Col de Silvermine (Ou Kaapse Weg)",
+          "Col de Silvermine",
           "Col de Constantia",
           "Route de Red Hill",
           "Col de Clovelly"
@@ -1913,7 +1913,7 @@
         "inquiry": "Quel ensemble de cinq réservoirs historiques a été construit au sommet de la Table pour alimenter Le Cap en eau potable ?",
         "options": [
           "Réservoirs de Table Mountain",
-          "Barrages de Steenbras",
+          "Barrages supérieur et inférieur de Steenbras",
           "Barrages de Theewaterskloof",
           "Barrages de la Berg River"
         ]
@@ -1948,7 +1948,7 @@
       {
         "inquiry": "Quel régime d'incendies naturels est indispensable à la régénération et à la survie des graines du fynbos ?",
         "options": [
-          "Cycles de feux périodiques (tous les 10 à 25 ans)",
+          "Cycles de feux périodiques",
           "Exclusion totale du feu",
           "Brûlages pastoraux annuels",
           "Inondations sans feu"
@@ -1975,8 +1975,8 @@
       {
         "inquiry": "Quel amphibien menacé endémique de la péninsule se reproduit exclusivement dans les ruisseaux acides de Table Mountain ?",
         "options": [
-          "Grenouille fantôme de la Table (Heleophryne rosei)",
-          "Caco du Cap",
+          "Grenouille fantôme de la Table",
+          "Caco du Cap (Cacosternum capense)",
           "Rainette des arums",
           "Micro-grenouille"
         ]
@@ -1986,7 +1986,7 @@
         "options": [
           "Parc national de Table Mountain",
           "Parc national Kruger",
-          "Parc national de Garden Route",
+          "Parc national de Garden Route (Tsitsikamma)",
           "Parc national des Aiguilles"
         ]
       },

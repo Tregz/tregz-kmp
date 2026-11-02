@@ -52,8 +52,8 @@
     {
       "inquiry": "What do the five stars on the flag of China represent?",
       "options": [
-        "The Communist Party and the four social classes",
-        "The five largest ethnic groups",
+        "The Party and four social classes",
+        "The five largest ethnic groups of China",
         "The five autonomous regions",
         "The five ancient dynasties"
       ],
@@ -142,7 +142,7 @@
       "options": [
         "Red, green, white, and black",
         "Red, white, and blue",
-        "Green, yellow, and red",
+        "Green, yellow, red, and blue",
         "Black, gold, and red"
       ],
       "score": 0,
@@ -184,7 +184,7 @@
     {
       "inquiry": "What shape is prominently featured in the center of the flag of Greenland?",
       "options": [
-        "A circle (representing the sun)",
+        "A circle",
         "A cross",
         "A star",
         "A crescent"
@@ -250,10 +250,10 @@
     {
       "inquiry": "Which oceanic country's flag features a stylized blue koru (fern frond) design?",
       "options": [
-        "New Zealand (Proposed flag design)",
+        "New Zealand",
         "Fiji",
         "Tuvalu",
-        "Vanuatu"
+        "Papua New Guinea"
       ],
       "score": 0,
       "total": 0
@@ -261,9 +261,9 @@
     {
       "inquiry": "What unique feature appears on the flag of Belize that makes it stand out from almost all other national flags?",
       "options": [
-        "It features detailed human figures in its coat of arms",
+        "It shows human figures in its arms",
         "It is neon pink",
-        "It has circular stripes",
+        "It has concentric circular stripes",
         "It is triangular"
       ],
       "score": 0,
@@ -283,7 +283,7 @@
     {
       "inquiry": "Which European country's flag features the Cross of Burgundy (a red saltire resembling crossed rustic branches)?",
       "options": [
-        "Spain (Historically and used by military)",
+        "Spain",
         "France",
         "Italy",
         "Austria"
@@ -319,7 +319,7 @@
         "Mozambique",
         "Angola",
         "Zimbabwe",
-        "Uganda"
+        "South Sudan"
       ],
       "score": 0,
       "total": 0
@@ -360,8 +360,8 @@
     {
       "inquiry": "What unique geographic feature is stylized on the blue and white flag of the United Nations?",
       "options": [
-        "A map of the world centered on the North Pole",
-        "A globe showing only the Americas",
+        "A world map centered on the North Pole",
+        "A globe showing only the Americas and Europe",
         "A Mercator projection of Africa",
         "A satellite view of the equator"
       ],
@@ -374,7 +374,7 @@
         "Bangladesh",
         "Japan",
         "Palau",
-        "Laos"
+        "Kyrgyzstan"
       ],
       "score": 0,
       "total": 0
@@ -404,10 +404,10 @@
     {
       "inquiry": "What does the large blue triangle on the flag of the Philippines represent?",
       "options": [
-        "Liberty, equality, and fraternity / patriotism",
+        "Liberty, equality, and fraternity",
         "The Pacific Ocean",
         "The sky and freedom",
-        "The ruling government"
+        "The ruling government and its president"
       ],
       "score": 0,
       "total": 0
@@ -437,7 +437,7 @@
     {
       "inquiry": "What prominent symbol appears in the center of the flag of India, replacing Gandhi's spinning wheel on the final official version?",
       "options": [
-        "Ashoka Chakra (24-spoke wheel)",
+        "Ashoka Chakra",
         "Lotus flower",
         "Tiger silhouette",
         "Om symbol"
@@ -461,7 +461,7 @@
       "options": [
         "Saint Kitts and Nevis",
         "Antigua and Barbuda",
-        "Dominica",
+        "Saint Vincent and the Grenadines",
         "Saint Lucia"
       ],
       "score": 0,
@@ -473,7 +473,7 @@
         "Green, white, and orange",
         "Green, yellow, and red",
         "Blue, white, and red",
-        "Green, white, and gold"
+        "Green, white, and golden yellow"
       ],
       "score": 0,
       "total": 0
@@ -481,10 +481,10 @@
     {
       "inquiry": "Which country features a flag with a blue hoist side bearing a yellow triangle and nine yellow five-pointed stars?",
       "options": [
-        "Bosnia and Herzegovina",
+        "Bosnia-Herzegovina",
         "Kosovo",
         "Montenegro",
-        "Albania"
+        "Serbia and Montenegro"
       ],
       "score": 0,
       "total": 0
@@ -660,7 +660,7 @@
         "MOZAMBIQUE",
         "ANGOLA",
         "RWANDA",
-        "KENYA"
+        "SOUTH AFRICA"
       ],
       "score": 0,
       "total": 0
@@ -988,7 +988,7 @@
       "inquiry": "Which country's flag features the Islamic declaration of faith, the Shahada, written in Arabic script?",
       "options": [
         "SAUDI ARABIA",
-        "IRAN",
+        "UNITED ARAB EMIRATES",
         "AFGHANISTAN",
         "IRAQ"
       ],
@@ -1147,8 +1147,8 @@
       {
         "inquiry": "Que représentent les cinq étoiles sur le drapeau de la Chine ?",
         "options": [
-          "Le Parti communiste et les quatre classes sociales",
-          "Les cinq plus grands groupes ethniques",
+          "Le Parti et quatre classes sociales",
+          "Les cinq plus grands groupes ethniques de Chine",
           "Les cinq régions autonomes",
           "Les cinq dynasties anciennes"
         ]
@@ -1221,7 +1221,7 @@
         "options": [
           "Rouge, vert, blanc et noir",
           "Rouge, blanc et bleu",
-          "Vert, jaune et rouge",
+          "Vert, jaune, rouge et bleu",
           "Noir, or et rouge"
         ]
       },
@@ -1255,7 +1255,7 @@
       {
         "inquiry": "Quelle forme occupe une place importante au centre du drapeau du Groenland ?",
         "options": [
-          "Un cercle (représentant le soleil)",
+          "Un cercle",
           "Une croix",
           "Une étoile",
           "Un croissant"
@@ -1309,18 +1309,18 @@
       {
         "inquiry": "Le drapeau de quel pays océanien présente un motif de koru (fronde de fougère) bleu stylisé ?",
         "options": [
-          "Nouvelle-Zélande (Proposition de design de drapeau)",
+          "Nouvelle-Zélande",
           "Fidji",
           "Tuvalu",
-          "Vanuatu"
+          "Papouasie-Nouvelle-Guinée"
         ]
       },
       {
         "inquiry": "Quelle caractéristique unique apparaît sur le drapeau du Belize qui le distingue de presque tous les autres drapeaux nationaux ?",
         "options": [
-          "Il présente des figures humaines détaillées dans ses armoiries",
+          "Il montre des figures humaines",
           "Il est rose néon",
-          "Il a des rayures circulaires",
+          "Il a des rayures circulaires concentriques",
           "Il est triangulaire"
         ]
       },
@@ -1336,7 +1336,7 @@
       {
         "inquiry": "Le drapeau de quel pays européen comporte la Croix de Bourgogne (un sautoir rouge ressemblant à des branches rustiques croisées) ?",
         "options": [
-          "Espagne (Historiquement et utilisé par l'armée)",
+          "Espagne",
           "France",
           "Italie",
           "Autriche"
@@ -1366,7 +1366,7 @@
           "Mozambique",
           "Angola",
           "Zimbabwe",
-          "Ouganda"
+          "Soudan du Sud"
         ]
       },
       {
@@ -1400,7 +1400,7 @@
         "inquiry": "Quelle caractéristique géographique unique est stylisée sur le drapeau bleu et blanc des Nations Unies ?",
         "options": [
           "Une carte du monde centrée sur le pôle Nord",
-          "Un globe montrant uniquement les Amériques",
+          "Un globe montrant uniquement les Amériques et l'Europe",
           "Une projection de Mercator de l'Afrique",
           "Une vue satellite de l'équateur"
         ]
@@ -1411,7 +1411,7 @@
           "Bangladesh",
           "Japon",
           "Palaos",
-          "Laos"
+          "Kirghizistan"
         ]
       },
       {
@@ -1435,10 +1435,10 @@
       {
         "inquiry": "Que représente le grand triangle bleu sur le drapeau des Philippines ?",
         "options": [
-          "La liberté, l'égalité et la fraternité / le patriotisme",
+          "La liberté, l'égalité et la fraternité",
           "L'océan Pacifique",
           "Le ciel et la liberté",
-          "Le gouvernement en place"
+          "Le gouvernement en place et son président"
         ]
       },
       {
@@ -1462,7 +1462,7 @@
       {
         "inquiry": "Quel symbole important apparaît au centre du drapeau de l'Inde, remplaçant le rouet de Gandhi sur la version officielle finale ?",
         "options": [
-          "Ashoka Chakra (roue à 24 rayons)",
+          "Ashoka Chakra",
           "Fleur de lotus",
           "Silhouette de tigre",
           "Symbole Om"
@@ -1482,7 +1482,7 @@
         "options": [
           "Saint-Christophe-et-Niévès",
           "Antigua-et-Barbuda",
-          "Dominique",
+          "Saint-Vincent-et-les-Grenadines",
           "Sainte-Lucie"
         ]
       },
@@ -1492,7 +1492,7 @@
           "Vert, blanc et orange",
           "Vert, jaune et rouge",
           "Bleu, blanc et rouge",
-          "Vert, blanc et or"
+          "Vert, blanc et jaune doré"
         ]
       },
       {
@@ -1501,7 +1501,7 @@
           "Bosnie-Herzégovine",
           "Kosovo",
           "Monténégro",
-          "Albanie"
+          "Serbie-et-Monténégro"
         ]
       },
       {
@@ -1645,7 +1645,7 @@
           "MOZAMBIQUE",
           "ANGOLA",
           "RWANDA",
-          "KENYA"
+          "AFRIQUE DU SUD"
         ]
       },
       {
@@ -1913,7 +1913,7 @@
         "inquiry": "Quel drapeau arbore la profession de foi islamique, la Chahada, écrite en caractères arabes ?",
         "options": [
           "ARABIE SAOUDITE",
-          "IRAN",
+          "ÉMIRATS ARABES UNIS",
           "AFGHANISTAN",
           "IRAK"
         ]

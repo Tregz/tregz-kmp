@@ -63,7 +63,7 @@
     {
       "inquiry": "Which critically endangered bovid, often called the 'Asian Unicorn', was discovered in the Annamite forests of Vũ Quang in 1992?",
       "options": [
-        "Saola (Pseudoryx Nghetinhensis)",
+        "Saola",
         "Kouprey",
         "Takin",
         "Serow"
@@ -118,7 +118,7 @@
     {
       "inquiry": "What hot, dry wind descends from the Annamite Range onto the Central Vietnamese coastal plains during the summer?",
       "options": [
-        "Lao Foehn Wind (Gió Lào)",
+        "Lao Wind",
         "Bora Wind",
         "Mistral",
         "Harmattan"
@@ -129,10 +129,10 @@
     {
       "inquiry": "Which coastal pass historically demarcated the border between ancient Đại Việt and the Kingdom of Champa?",
       "options": [
-        "ĐÈo Ngang (Ngang Pass)",
-        "ĐÈo Cù Mông",
-        "ĐÈo Hải Vân",
-        "ĐÈo An Khê"
+        "Đèo Ngang",
+        "Đèo Cù Mông",
+        "Đèo Hải Vân",
+        "Đèo An Khê"
       ],
       "score": 0,
       "total": 0
@@ -140,10 +140,10 @@
     {
       "inquiry": "What valuable wild medicinal plant, endemic to the high elevations of Mount Ngọc Linh, is highly prized in Vietnam?",
       "options": [
-        "Ngọc Linh Ginseng (Panax Vietnamensis)",
+        "Ngọc Linh Ginseng",
         "Ginkgo Biloba",
         "Maca Root",
-        "Licorice"
+        "Chinese Licorice Root"
       ],
       "score": 0,
       "total": 0
@@ -173,7 +173,7 @@
     {
       "inquiry": "What group of five marble and limestone hills south of Đà Nẵng are named after the five elements of Eastern philosophy?",
       "options": [
-        "Marble Mountains (Ngũ Hành Sơn)",
+        "Marble Mountains",
         "Ba Na Hills",
         "Cam Ly Hills",
         "Ngu Binh Mountain"
@@ -228,7 +228,7 @@
     {
       "inquiry": "What river system flowing through Nghệ An province is the largest river in the northern Annamite watershed of Vietnam?",
       "options": [
-        "Cả River (Sông Lam)",
+        "Cả River",
         "Mã River",
         "Gianh River",
         "Hương River"
@@ -272,10 +272,10 @@
     {
       "inquiry": "Which striped mammal, related to the Sumatran striped rabbit, was discovered in the Annamite Range in the late 1990s?",
       "options": [
-        "Annamite Striped Rabbit (Nesolagus Timminsi)",
+        "Annamite Striped Rabbit",
         "European Hare",
         "Amami Rabbit",
-        "Hispid Hare"
+        "Sumatran Striped Rabbit"
       ],
       "score": 0,
       "total": 0
@@ -283,7 +283,7 @@
     {
       "inquiry": "What is the primary geological age of the karstic limestone massifs of the Phong Nha-Kẻ Bàng formation?",
       "options": [
-        "Paleozoic (Over 400 Million Years Old)",
+        "Paleozoic",
         "Quaternary",
         "Cretaceous",
         "Neogene"
@@ -305,7 +305,7 @@
     {
       "inquiry": "Which Central Highlands plateau is world-renowned as the coffee cultivation heartland of Vietnam?",
       "options": [
-        "ĐắK Lắk (Buôn Ma Thuột Plateau)",
+        "Đắk Lắk Plateau",
         "Lâm Viên Plateau",
         "Kon Tum Plateau",
         "Di Linh Plateau"
@@ -316,7 +316,7 @@
     {
       "inquiry": "What prominent volcanic lake in Pleiku occupies a collapsed crater surrounded by pine-covered hills?",
       "options": [
-        "Biển Hồ (Sea Lake / T'Nưng Lake)",
+        "Biển Hồ",
         "Hồ Lắk",
         "Hồ Xuân Hương",
         "Hồ Tuyền Lâm"
@@ -349,10 +349,10 @@
     {
       "inquiry": "What unique basalt cliff formation in Phú Yên features thousands of interlocking vertical hexagonal basalt columns?",
       "options": [
-        "Ghềnh Đá Đĩa (The Giant's Causeway of Vietnam)",
+        "Ghềnh Đá Đĩa",
         "Hòn Chồng",
         "Mũi Né Dunes",
-        "Pha Taem"
+        "Pha Taem Cliffs"
       ],
       "score": 0,
       "total": 0
@@ -360,7 +360,7 @@
     {
       "inquiry": "Which pass in the Truong Son connects Hà Tĩnh province with Bolikhamsai province in Laos?",
       "options": [
-        "Keo Nưa Pass (Cau Treo Border)",
+        "Keo Nưa Pass",
         "Mụ Già Pass",
         "Lao Bảo Pass",
         "A Pa Chải"
@@ -393,8 +393,8 @@
     {
       "inquiry": "Which archipelago off the coast of Hội An is a UNESCO Biosphere Reserve renowned for coral reefs and nesting swiftlets?",
       "options": [
-        "Cù Lao Chàm (Cham Islands)",
-        "Côn Đảo",
+        "Cù Lao Chàm",
+        "Côn Đảo Islands",
         "Phú Quốc",
         "Thổ Chu"
       ],
@@ -404,7 +404,7 @@
     {
       "inquiry": "Which scenic dry cave in Phong Nha-Kẻ Bàng stretches over 31 kilometers and features cathedral-sized chambers with stalactites?",
       "options": [
-        "Thiên Đường Cave (Paradise Cave)",
+        "Paradise Cave",
         "Phong Nha Cave",
         "Hang Én",
         "Hang Va"
@@ -426,7 +426,7 @@
     {
       "inquiry": "Which river basin drains the western slopes of the Annamites in the Central Highlands into the Mekong River in Cambodia?",
       "options": [
-        "Srepok River (Sêrêpôk)",
+        "Srepok River",
         "Perfume River",
         "Thu Bồn River",
         "Trà Khúc River"
@@ -437,10 +437,10 @@
     {
       "inquiry": "What mountain pass marks the southern end of the Annamite range, descending from the Da Lat Plateau toward Phan Thiết?",
       "options": [
-        "Ngoạn Mục Pass (Sông Pha Pass)",
+        "Ngoạn Mục Pass",
         "Hải Vân Pass",
         "Mụ Già Pass",
-        "Pha Din Pass"
+        "Phượng Hoàng Pass"
       ],
       "score": 0,
       "total": 0
@@ -448,7 +448,7 @@
     {
       "inquiry": "Which promontory on the coast of Phú Yên province represents the easternmost point of mainland Vietnam?",
       "options": [
-        "Mũi Điện (Cape Đại Lãnh)",
+        "Mũi Điện",
         "Mũi Cà Mau",
         "Mũi Né",
         "Mũi Sa Vĩ"
@@ -459,10 +459,10 @@
     {
       "inquiry": "Which lake is the largest natural freshwater lake in the Central Highlands of Vietnam, situated in Đắk Lắk province?",
       "options": [
-        "Lắk Lake (Hồ Lắk)",
+        "Lắk Lake",
         "Biển Hồ",
         "Tuyền Lâm Lake",
-        "ĐơN Dương Lake"
+        "Đơn Dương Lake"
       ],
       "score": 0,
       "total": 0
@@ -470,10 +470,10 @@
     {
       "inquiry": "What endemic coniferous tree species is strictly native to the misty cloud forests of the southern Truong Son mountains?",
       "options": [
-        "Fokienia Hodginsii (Pơmu)",
+        "Fokienia Hodginsii",
         "Coast Redwood",
         "Scots Pine",
-        "Norway Spruce"
+        "Himalayan Blue Pine"
       ],
       "score": 0,
       "total": 0
@@ -492,7 +492,7 @@
     {
       "inquiry": "What mountain pass connects Bình Định province with Gia Lai province, linking coastal Quy Nhơn to the Central Highlands?",
       "options": [
-        "An Khê Pass (Đèo An Khê)",
+        "An Khê Pass",
         "Hải Vân Pass",
         "Cù Mông Pass",
         "Ngang Pass"
@@ -514,9 +514,9 @@
     {
       "inquiry": "What is the dominant natural vegetation type across the windward eastern slopes of the Annamite Range?",
       "options": [
-        "Tropical Wet Evergreen Rainforest",
+        "Tropical Evergreen Rainforest",
         "Boreal Taiga",
-        "Temperate Deciduous Woodland",
+        "Temperate Broadleaf Deciduous Woodland",
         "Mediterranean Scrub"
       ],
       "score": 0,
@@ -547,10 +547,10 @@
     {
       "inquiry": "What mountain pass connects Quảng Bình with Hà Tĩnh along National Route 1A, celebrated by 19th-century poet Bà Huyện Thanh Quan?",
       "options": [
-        "ĐÈo Ngang (Ngang Pass)",
-        "ĐÈo Hải Vân",
-        "ĐÈo Cả",
-        "ĐÈo Prenn"
+        "Đèo Ngang",
+        "Đèo Hải Vân",
+        "Đèo Cả",
+        "Đèo Prenn"
       ],
       "score": 0,
       "total": 0
@@ -558,10 +558,10 @@
     {
       "inquiry": "What mountain pass along Highway 1 crosses the rocky spur where the Annamite Range meets the sea between Phú Yên and Khánh Hòa?",
       "options": [
-        "ĐÈo Cả (Ca Pass)",
-        "ĐÈo Hải Vân",
-        "ĐÈo Ngang",
-        "ĐÈo Cù Mông"
+        "Đèo Cả",
+        "Đèo Hải Vân",
+        "Đèo Ngang",
+        "Đèo Cù Mông"
       ],
       "score": 0,
       "total": 0
@@ -679,7 +679,7 @@
     {
       "inquiry": "What is the longest river basin in Central Vietnam draining directly eastward into the South China Sea at Tuy Hòa?",
       "options": [
-        "Ba River (Đà Rằng River)",
+        "Đà Rằng River",
         "Perfume River",
         "Thu Bồn River",
         "Gianh River"
@@ -767,9 +767,9 @@
     {
       "inquiry": "Which high mountain plateau in the northern Truong Son range extends across the border into Xiangkhouang Province in Laos?",
       "options": [
-        "Trấn Ninh Plateau (Plain of Jars Plateau)",
+        "Trấn Ninh Plateau",
         "Bolaven Plateau",
-        "Khorat Plateau",
+        "Đồng Văn Karst Plateau",
         "Kon Tum Plateau"
       ],
       "score": 0,
@@ -800,7 +800,7 @@
     {
       "inquiry": "What crop is Lý Sơn Island famously dubbed the kingdom of due to its unique mineral-rich volcanic sand soil?",
       "options": [
-        "Garlic and Purple Shallots",
+        "Garlic",
         "Black Pepper",
         "Wasabi",
         "Cardamom"
@@ -835,7 +835,7 @@
       "options": [
         "Son River (Sông Son)",
         "Perfume River",
-        "Gianh River",
+        "Gianh River (Sông Gianh)",
         "Ben Hai River"
       ],
       "score": 0,
@@ -844,7 +844,7 @@
     {
       "inquiry": "What color do the waters of the Son River notoriously turn following seasonal tropical rainfall in the Truong Son karst?",
       "options": [
-        "Ochre Red (Hence 'Son' Meaning Carmine Red)",
+        "Ochre Red",
         "Milky White",
         "Jet Black",
         "Emerald Green"
@@ -855,7 +855,7 @@
     {
       "inquiry": "What is the botanical term for the rare golden-flowered camellia endemic to the misty valleys of the northern Annamite Range?",
       "options": [
-        "Camellia Chrysantha (Golden Camellia)",
+        "Camellia Chrysantha",
         "Camellia Sinensis",
         "Camellia Japonica",
         "Magnolia Grandiflora"
@@ -888,10 +888,10 @@
     {
       "inquiry": "Which indigenous ethnic group of the Central Highlands is renowned for building massive wooden communal stilt houses called 'Nhà Rông'?",
       "options": [
-        "Ba Na (Bahnar) and Gia Rai (Jarai)",
-        "Hmong",
-        "Tay",
-        "Kinh"
+        "Bahnar and Jarai",
+        "Hmong and Dao",
+        "Tày and Nùng",
+        "Chăm and Khmer Krom"
       ],
       "score": 0,
       "total": 0
@@ -899,9 +899,9 @@
     {
       "inquiry": "What intangible cultural heritage recognized by UNESCO belongs to the ethnic communities of the Central Highlands across the Truong Son?",
       "options": [
-        "Space of Gong Culture (Không Gian Văn Hóa Cồng Chiêng)",
+        "Space of Gong Culture",
         "Water Puppetry",
-        "Quan Họ Singing",
+        "Quan Họ Bắc Ninh Folk Songs",
         "Ca Trù Singing"
       ],
       "score": 0,
@@ -921,10 +921,10 @@
     {
       "inquiry": "Which major pass over the Truong Son connects the coastal city of Nha Trang with the highland city of Đà Lạt?",
       "options": [
-        "Khánh Lê Pass (Đèo Khánh Lê / Omega Pass)",
+        "Khánh Lê Pass",
         "Hải Vân Pass",
-        "ĐÈo Cả",
-        "ĐÈo Ngang"
+        "Đèo Cả",
+        "Phượng Hoàng Pass"
       ],
       "score": 0,
       "total": 0
@@ -954,10 +954,10 @@
     {
       "inquiry": "Which pass in Ninh Thuận province connects the coastal dry plains of Phan Rang with the high Di Linh plateau?",
       "options": [
-        "Ngoạn Mục Pass (Bellevue Pass)",
+        "Ngoạn Mục Pass",
         "Hải Vân Pass",
-        "ĐÈo Cù Mông",
-        "ĐÈo Lò Xo"
+        "Cù Mông Pass",
+        "Phượng Hoàng Pass"
       ],
       "score": 0,
       "total": 0
@@ -965,10 +965,10 @@
     {
       "inquiry": "Which region of Central Vietnam has the lowest annual rainfall in the country, characterized by semi-arid scrub and cactus vegetation?",
       "options": [
-        "Ninh Thuận and Bình Thuận Coastal Plains",
+        "Ninh Thuận and Bình Thuận",
         "Thừa Thiên Huế Plains",
         "Quảng Bình Coast",
-        "Nghệ An Coastal Lowlands"
+        "Nghệ An and Hà Tĩnh Lowlands"
       ],
       "score": 0,
       "total": 0
@@ -976,10 +976,10 @@
     {
       "inquiry": "What agricultural fruit thrives in the arid sandy plains of Bình Thuận and Ninh Thuận, often illuminated by night lamps?",
       "options": [
-        "Dragon Fruit (Pitaya)",
+        "Dragon Fruit",
         "Apples",
         "Cherries",
-        "Olives"
+        "Kalamata Olives"
       ],
       "score": 0,
       "total": 0
@@ -998,7 +998,7 @@
     {
       "inquiry": "What is the primary export mineral extracted from extensive red bauxite deposits in the southern Annamite Highlands of Đắk Nông?",
       "options": [
-        "Bauxite (Aluminum Ore)",
+        "Bauxite",
         "Iron Ore",
         "Coal",
         "Uranium"
@@ -1064,7 +1064,7 @@
     {
       "inquiry": "Which scenic road follows the Truong Son mountain spine inland as an alternative to the crowded coastal Highway 1?",
       "options": [
-        "Hồ Chí Minh Highway (Đường Hồ Chí Minh)",
+        "Hồ Chí Minh Highway",
         "National Route 1A",
         "Trans-Indochina Railway",
         "Coastal Highway 29"
@@ -1097,9 +1097,9 @@
     {
       "inquiry": "Which mountain ridge overlooking Huế was historically described as the protective front screen (Tiền Án) of the Imperial Citadel?",
       "options": [
-        "Ngự Bình Mountain (Royal Screen Mountain)",
+        "Ngự Bình Mountain",
         "Bạch Mã Ridge",
-        "Hai Van Ridge",
+        "Kim Phụng Mountain",
         "Ba Na Summit"
       ],
       "score": 0,
@@ -1156,7 +1156,7 @@
       {
         "inquiry": "Quel bovide en danger critique, surnomme la 'licorne asiatique', a ete decouvert dans les forets de Vu Quang en 1992 ?",
         "options": [
-          "Le Saola (Pseudoryx Nghetinhensis)",
+          "Le Saola",
           "Le Kouprey",
           "Le Takin",
           "Le Serow"
@@ -1201,8 +1201,8 @@
       {
         "inquiry": "Quel vent chaud et sec descend de la chaine annamitique vers les plaines cotieres du centre en ete ?",
         "options": [
-          "Le Vent de Foehn du Laos (Gio Lao)",
-          "Le Bora",
+          "Le Vent du Laos",
+          "Le Vent de Bora",
           "Le Mistral",
           "L'harmattan"
         ]
@@ -1210,7 +1210,7 @@
       {
         "inquiry": "Quel col cotier marquait historiquement la frontiere entre le Dai Viet antique et le royaume de Champa ?",
         "options": [
-          "Le Col de Ngang (Deo Ngang)",
+          "Le Col de Ngang",
           "Le Col de Cu Mong",
           "Le Col de Hai Van",
           "Le Col d'An Khe"
@@ -1219,10 +1219,10 @@
       {
         "inquiry": "Quelle plante medicinale endemique des hautes altitudes du mont Ngoc Linh est tres recherchee au Vietnam ?",
         "options": [
-          "Le Ginseng de Ngoc Linh (Panax Vietnamensis)",
+          "Le Ginseng de Ngoc Linh",
           "Le Ginkgo Biloba",
           "La Racine de Maca",
-          "La Reglisse"
+          "La Racine de Reglisse Chinoise"
         ]
       },
       {
@@ -1246,10 +1246,10 @@
       {
         "inquiry": "Quel groupe de cinq collines de marbre et calcaire au sud de Da Nang porte le nom des cinq elements orientaux ?",
         "options": [
-          "Les Montagnes de Marbre (Ngu Hanh Son)",
+          "Les Montagnes de Marbre",
           "Les Collines de Ba Na",
           "Les Collines de Cam Ly",
-          "La Montagne Ngu Binh"
+          "La Montagne de Ngu Binh"
         ]
       },
       {
@@ -1291,7 +1291,7 @@
       {
         "inquiry": "Quel cours d'eau traversant Nghe An est le plus grand fleuve du bassin versant nord-annamitique au Vietnam ?",
         "options": [
-          "Le Fleuve Ca (Song Lam)",
+          "Le Fleuve Ca",
           "La Riviere Ma",
           "La Riviere Gianh",
           "La Riviere Huong"
@@ -1327,16 +1327,16 @@
       {
         "inquiry": "Quel lagomorphe raye, apparente au lapin de Sumatra, a ete decouvert dans la cordillere a la fin des annees 1990 ?",
         "options": [
-          "Le Lapin Raye d'Annam (Nesolagus Timminsi)",
+          "Le Lapin Raye d'Annam",
           "Le Lievre d'Europe",
           "Le Lapin des Iles Amami",
-          "Le Lievre Rude"
+          "Le Lapin Raye de Sumatra"
         ]
       },
       {
         "inquiry": "Quel est l'age geologique principal des massifs karstiques de la formation de Phong Nha-Ke Bang ?",
         "options": [
-          "Le Paleozoique (Plus de 400 Millions d'Annees)",
+          "Le Paleozoique",
           "Le Quaternaire",
           "Le Cretace",
           "Le Neogene"
@@ -1354,7 +1354,7 @@
       {
         "inquiry": "Quel plateau des Hauts Plateaux du Centre est renomme comme le coeur de la culture du cafe au Vietnam ?",
         "options": [
-          "Le Plateau de Dak Lak (Buon Ma Thuot)",
+          "Le Plateau du Dak Lak",
           "Le Plateau du Lam Vien",
           "Le Plateau de Kon Tum",
           "Le Plateau de Di Linh"
@@ -1363,7 +1363,7 @@
       {
         "inquiry": "Quel celebre lac volcanique de Pleiku occupe un cratere effondre entoure de collines de pins ?",
         "options": [
-          "Bien Ho (Le Lac T'Nung)",
+          "Le Lac Bien Ho",
           "Le Lac Lak",
           "Le Lac Xuan Huong",
           "Le Lac Tuyen Lam"
@@ -1390,16 +1390,16 @@
       {
         "inquiry": "Quelle falaise basaltique a Phu Yen presente des milliers de colonnes hexagonales imbriquees ?",
         "options": [
-          "Ghenh Da Dia (La Chaussee des Geants du Vietnam)",
+          "Ghenh Da Dia",
           "Hon Chong",
           "Les Dunes de Mui Ne",
-          "Pha Taem"
+          "Les Falaises de Pha Taem"
         ]
       },
       {
         "inquiry": "Quel col de la cordillere relie la province de Ha Tinh a celle de Bolikhamsai au Laos ?",
         "options": [
-          "Le Col de Keo Nua (Poste de Cau Treo)",
+          "Le Col de Keo Nua",
           "Le Col de Mu Gia",
           "Le Col de Lao Bao",
           "A Pa Chai"
@@ -1426,8 +1426,8 @@
       {
         "inquiry": "Quel archipel au large de Hoi An est une reserve de biosphere UNESCO celebre pour ses recifs et ses salanganes ?",
         "options": [
-          "Cu Lao Cham (Les Iles Cham)",
-          "Con Dao",
+          "Cu Lao Cham",
+          "Les Iles Con Dao",
           "Phu Quoc",
           "Tho Chu"
         ]
@@ -1435,7 +1435,7 @@
       {
         "inquiry": "Quelle grotte seche spectaculaire de Phong Nha-Ke Bang s'etend sur 31 km avec des salles cathedrales et stalactites ?",
         "options": [
-          "La Grotte de Thien Duong (Grotte du Paradis)",
+          "La Grotte du Paradis",
           "La Grotte de Phong Nha",
           "Hang En",
           "Hang Va"
@@ -1453,7 +1453,7 @@
       {
         "inquiry": "Quel bassin fluvial draine les versants ouest des Annamites vers le fleuve Mekong au Cambodge ?",
         "options": [
-          "La Riviere Srepok (Serepok)",
+          "La Riviere Srepok",
           "La Riviere des Parfums",
           "La Riviere Thu Bon",
           "La Riviere Tra Khuc"
@@ -1462,16 +1462,16 @@
       {
         "inquiry": "Quel col marque l'extremite sud des Annamites, descendant du plateau de Da Lat vers Phan Thiet ?",
         "options": [
-          "Le Col de Ngoan Muc (Col de Song Pha)",
+          "Le Col de Ngoan Muc",
           "Le Col de Hai Van",
           "Le Col de Mu Gia",
-          "Le Col de Pha Din"
+          "Le Col de Phuong Hoang"
         ]
       },
       {
         "inquiry": "Quel promontoire sur la cote de Phu Yen represente le point le plus oriental du Vietnam continental ?",
         "options": [
-          "Mui Dien (Cap Dai Lanh)",
+          "Mui Dien",
           "Mui Ca Mau",
           "Mui Ne",
           "Mui Sa Vi"
@@ -1480,7 +1480,7 @@
       {
         "inquiry": "Quel est le plus grand lac naturel d'eau douce des Hauts Plateaux du Centre, situe a Dak Lak ?",
         "options": [
-          "Le Lac Lak (Ho Lak)",
+          "Le Lac Lak",
           "Bien Ho",
           "Le Lac Tuyen Lam",
           "Le Lac Don Duong"
@@ -1489,10 +1489,10 @@
       {
         "inquiry": "Quel conifere endemique est strictement indigene des forets de nuages brumeuses du sud des monts Truong Son ?",
         "options": [
-          "Le Fokienia Hodginsii (Pomu)",
+          "Le Fokienia Hodginsii",
           "Le Sequoia Cotier",
           "Le Pin Sylvestre",
-          "L'epicea Commun"
+          "Le Pin Bleu de l'Himalaya"
         ]
       },
       {
@@ -1507,7 +1507,7 @@
       {
         "inquiry": "Quel col relie la province de Binh Dinh a celle de Gia Lai, unissant Quy Nhon aux Hauts Plateaux ?",
         "options": [
-          "Le Col d'An Khe (Deo An Khe)",
+          "Le Col d'An Khe",
           "Le Col de Hai Van",
           "Le Col de Cu Mong",
           "Le Col de Ngang"
@@ -1525,9 +1525,9 @@
       {
         "inquiry": "Quel est le type de vegetation dominante sur les versants orientaux au vent de la cordillere annamitique ?",
         "options": [
-          "La Foret Tropicale Humide Sempervirente",
+          "La Foret Tropicale Sempervirente",
           "La Taiga Boreale",
-          "La Foret Temperee a Feuilles Caduques",
+          "La Foret Temperee de Feuillus Caducs",
           "Le Maquis Mediterraneen"
         ]
       },
@@ -1552,7 +1552,7 @@
       {
         "inquiry": "Quel col relie Quang Binh a Ha Tinh sur la route 1A, immortalise par la poétesse du XIXe siecle Ba Huyen Thanh Quan ?",
         "options": [
-          "Le Col de Ngang (Deo Ngang)",
+          "Le Col de Ngang",
           "Le Col de Hai Van",
           "Le Col de Ca",
           "Le Col de Prenn"
@@ -1561,7 +1561,7 @@
       {
         "inquiry": "Quel col de la route 1 franchit l'eperon rocheux ou les Annamites rencontrent la mer entre Phu Yen et Khanh Hoa ?",
         "options": [
-          "Le Col de Ca (Deo Ca)",
+          "Le Col de Ca",
           "Le Col de Hai Van",
           "Le Col de Ngang",
           "Le Col de Cu Mong"
@@ -1660,7 +1660,7 @@
       {
         "inquiry": "Quel est le plus long fleuve du centre du Vietnam se jetant directement vers l'est a Tuy Hoa ?",
         "options": [
-          "Le Fleuve Ba (Riviere Da Rang)",
+          "La Riviere Da Rang",
           "La Riviere des Parfums",
           "La Riviere Thu Bon",
           "La Riviere Gianh"
@@ -1732,9 +1732,9 @@
       {
         "inquiry": "Quel plateau d'altitude du nord des monts Truong Son s'etend vers la province de Xiangkhouang au Laos ?",
         "options": [
-          "Le Plateau de Tran Ninh (Plaine des Jarres)",
+          "Le Plateau de Tran Ninh",
           "Le Plateau des Bolavens",
-          "Le Plateau de Khorat",
+          "Le Plateau Karstique de Dong Van",
           "Le Plateau de Kon Tum"
         ]
       },
@@ -1759,7 +1759,7 @@
       {
         "inquiry": "De quelle culture l'ile de Ly Son est-elle surnommee le royaume grâce a ses sols sableux volcaniques ?",
         "options": [
-          "L'ail et les Echalotes Pourpres",
+          "L'ail",
           "Le Poivre Noir",
           "Le Wasabi",
           "La Cardamome"
@@ -1788,14 +1788,14 @@
         "options": [
           "La Riviere Son (Song Son)",
           "La Riviere des Parfums",
-          "Le Fleuve Gianh",
+          "Le Fleuve Gianh (Song Gianh)",
           "La Riviere Ben Hai"
         ]
       },
       {
         "inquiry": "Quelle couleur prennent les eaux de la riviere Son apres les pluies de mousson dans le karst ?",
         "options": [
-          "Rouge Ocre (D'ou 'Son' Signifiant Rouge Carmin)",
+          "Rouge Ocre",
           "Blanc Laiteux",
           "Noir de Jais",
           "Vert Emeraude"
@@ -1804,7 +1804,7 @@
       {
         "inquiry": "Quel est le nom botanique du rare camelia a fleurs d'or endemique des vallees brumeuses du nord des Annamites ?",
         "options": [
-          "Camellia Chrysantha (Camelia Dore)",
+          "Camellia Chrysantha",
           "Camellia Sinensis",
           "Camellia Japonica",
           "Magnolia Grandiflora"
@@ -1831,10 +1831,10 @@
       {
         "inquiry": "Quel groupe autochtone des Hauts Plateaux est renomme pour ses hautes maisons communes sur pilotis dites 'Nha Rong' ?",
         "options": [
-          "Les Ba Na (Bahnar) et Gia Rai (Jarai)",
-          "Les Hmong",
-          "Les Tay",
-          "Les Kinh"
+          "Les Bahnar et les Jarai",
+          "Les Hmong et les Dao",
+          "Les Tay et les Nung",
+          "Les Cham et les Khmers Krom"
         ]
       },
       {
@@ -1842,7 +1842,7 @@
         "options": [
           "L'espace de la Culture des Gongs",
           "Les Marionnettes sur l'Eau",
-          "Le Chant Quan Ho",
+          "Les Chants Populaires Quan Ho de Bac Ninh",
           "Le Chant Ca Tru"
         ]
       },
@@ -1858,10 +1858,10 @@
       {
         "inquiry": "Quel col majeur a travers la cordillere relie la cite cotiere de Nha Trang a celle de Da Lat en altitude ?",
         "options": [
-          "Le Col de Khanh Le (Deo Khanh Le / Col Omega)",
+          "Le Col de Khanh Le",
           "Le Col de Hai Van",
           "Le Col de Ca",
-          "Le Col de Ngang"
+          "Le Col de Phuong Hoang"
         ]
       },
       {
@@ -1885,28 +1885,28 @@
       {
         "inquiry": "Quel col relie les plaines arides cotieres de Phan Rang au haut plateau de Di Linh a Ninh Thuan ?",
         "options": [
-          "Le Col de Ngoan Muc (Col Bellevue)",
+          "Le Col de Ngoan Muc",
           "Le Col de Hai Van",
           "Le Col de Cu Mong",
-          "Le Col de Lo Xo"
+          "Le Col de Phuong Hoang"
         ]
       },
       {
         "inquiry": "Quelle region cotiere du centre a la plus faible pluviometrie du Vietnam, avec maquis et cactus ?",
         "options": [
-          "Les Plaines Cotieres de Ninh Thuan et Binh Thuan",
+          "Le Ninh Thuan et le Binh Thuan",
           "Les Plaines de Thua Thien Hue",
           "Le Littoral de Quang Binh",
-          "Les Basses Terres de Nghe An"
+          "Les Basses Terres de Nghe An et Ha Tinh"
         ]
       },
       {
         "inquiry": "Quel fruit exotique prospere dans les plaines sablonneuses arides de Binh Thuan, eclairees de lampes la nuit ?",
         "options": [
-          "Le Fruit du Dragon (Pitaya)",
+          "Le Fruit du Dragon",
           "La Pomme",
           "La Cerise",
-          "L'olive"
+          "Les Olives de Kalamata"
         ]
       },
       {
@@ -1921,7 +1921,7 @@
       {
         "inquiry": "Quel minerai est extrait des vastes gisements de laterite rouge dans les hauts plateaux de Dak Nong ?",
         "options": [
-          "La Bauxite (Minerai d'Aluminium)",
+          "La Bauxite",
           "Le Minerai de Fer",
           "Le Charbon",
           "L'uranium"
@@ -1975,7 +1975,7 @@
       {
         "inquiry": "Quelle route panoramique longe l'interieur de la cordillere comme alternative a la route cotiere 1A ?",
         "options": [
-          "La Route Ho Chi Minh (Duong Ho Chi Minh)",
+          "La Route Ho Chi Minh",
           "La Route Nationale 1A",
           "Le Chemin de Fer Transindochinois",
           "La Route Cotiere 29"
@@ -2004,7 +2004,7 @@
         "options": [
           "La Montagne Ngu Binh",
           "La Crete de Bach Ma",
-          "La Crete de Hai Van",
+          "La Montagne Kim Phung",
           "Le Sommet de Ba Na"
         ]
       }

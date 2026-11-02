@@ -96,7 +96,7 @@
     {
       "inquiry": "What geological process primarily formed the Atlas Mountains?",
       "options": [
-        "Tectonic collision between the African and Eurasian plates",
+        "Collision of the African and Eurasian plates",
         "Volcanic hotspots breaking through the continental crust",
         "Glacial scouring during the last Ice Age",
         "Cenozoic rifting and crustal extension"
@@ -110,7 +110,7 @@
         "Barbary macaque",
         "Chimpanzee",
         "Olive baboon",
-        "Patas monkey"
+        "Hamadryas baboon"
       ],
       "score": 0,
       "total": 0
@@ -143,7 +143,7 @@
         "Carthaginians",
         "Romans",
         "Greeks",
-        "Phoenicians"
+        "Ptolemaic Egyptians"
       ],
       "score": 0,
       "total": 0
@@ -175,7 +175,7 @@
       "options": [
         "Moulouya River",
         "Tensift River",
-        "Souss River",
+        "Oum Er-Rbia River",
         "Sebou River"
       ],
       "score": 0,
@@ -217,7 +217,7 @@
     {
       "inquiry": "Which endangered wild sheep species is native to the craggy, rocky terrain of the Atlas Mountains?",
       "options": [
-        "Barbary sheep (Aoudad)",
+        "Barbary sheep",
         "Bighorn sheep",
         "Dall sheep",
         "Mouflon"
@@ -250,7 +250,7 @@
     {
       "inquiry": "Which popular winter ski resort is located in the Middle Atlas mountains of Morocco?",
       "options": [
-        "Ifrane (Michlifen)",
+        "Michlifen",
         "Oukaïmeden",
         "Tikjda",
         "Chréa"
@@ -327,7 +327,7 @@
     {
       "inquiry": "What is the primary climate type experienced at high elevations in the Atlas Mountains?",
       "options": [
-        "Alpine climate with heavy winter snowfall",
+        "Snowy alpine climate",
         "Tropical monsoon climate",
         "Hyper-arid desert climate",
         "Equatorial rainforest climate"
@@ -470,7 +470,7 @@
     {
       "inquiry": "What famous valley in the High Atlas is celebrated for the annual Festival des Roses and the massive production of rosewater?",
       "options": [
-        "Valley of the Roses (Dades Valley)",
+        "Valley of the Roses",
         "Ourika Valley",
         "Imlil Valley",
         "Aït Bougemez Valley"
@@ -558,7 +558,7 @@
     {
       "inquiry": "What is the primary geological origin of the Atlas Mountains?",
       "options": [
-        "Collision between the African and Eurasian plates",
+        "African-Eurasian plate collision",
         "Volcanic hotspot activity beneath the Sahara",
         "Rifting and separation of the African continent",
         "Subduction of the Atlantic oceanic crust"
@@ -668,7 +668,7 @@
     {
       "inquiry": "In Greek mythology, after whom were the Atlas Mountains supposedly named?",
       "options": [
-        "Atlas, the Titan condemned to hold up the celestial heavens",
+        "The Titan Atlas",
         "Atlantis, the mythical sunken continent",
         "Atalanta, the swift-footed huntress",
         "Atum, the Egyptian creator deity"
@@ -690,7 +690,7 @@
     {
       "inquiry": "What major engineering project utilizes the rivers of the Atlas Mountains to generate hydroelectric power and supply water to cities?",
       "options": [
-        "Dam construction and watershed management",
+        "Dams and watershed management",
         "Trans-Sahara aqueduct pipeline",
         "Deep underground aquifer tapping",
         "Desalination plant network"
@@ -712,7 +712,7 @@
     {
       "inquiry": "What is the traditional building material used for houses in many High Atlas villages?",
       "options": [
-        "Pisé (rammed earth and stone)",
+        "Rammed earth (pisé)",
         "Red fired brick",
         "Corrugated iron sheets",
         "Carved granite blocks"
@@ -734,7 +734,7 @@
     {
       "inquiry": "What is the primary language spoken by the majority of indigenous mountain dwellers in the Moroccan Atlas?",
       "options": [
-        "Tamazight (Berber languages)",
+        "Tamazight",
         "Standard Arabic",
         "French",
         "Spanish"
@@ -745,7 +745,7 @@
     {
       "inquiry": "Which rare wild sheep species, adapted to rocky mountainous terrain, is native to the Atlas Mountains?",
       "options": [
-        "Barbary sheep (Aoudad)",
+        "Barbary sheep",
         "Bighorn sheep",
         "Dall sheep",
         "Mouflon"
@@ -768,7 +768,7 @@
       "inquiry": "Which mineral resource has historically been mined in various parts of the Anti-Atlas range?",
       "options": [
         "Silver, cobalt, and copper",
-        "Anthracite coal",
+        "Anthracite coal and lignite",
         "Bauxite",
         "Diamonds"
       ],
@@ -800,7 +800,7 @@
     {
       "inquiry": "What type of climate characterizes the lower zones and southern foothills of the Atlas range?",
       "options": [
-        "Arid and semi-arid desert climate",
+        "Arid and semi-arid climate",
         "Tropical rainforest climate",
         "Tundra climate",
         "Equatorial climate"
@@ -899,7 +899,7 @@
     {
       "inquiry": "What major prehistoric heritage can be found carved into rocks across various sites in the Atlas Mountains?",
       "options": [
-        "Neolithic rock engravings and petroglyphs",
+        "Neolithic rock engravings",
         "Roman military inscriptions",
         "Phoenician trade markers",
         "Medieval Islamic calligraphy"
@@ -932,7 +932,7 @@
     {
       "inquiry": "Which European city is closest in geographic proximity to the northern foothills of the Atlas Mountains across the Mediterranean?",
       "options": [
-        "Gibraltar / Southern Spain",
+        "Gibraltar",
         "Rome",
         "Athens",
         "Marseille"
@@ -954,7 +954,7 @@
     {
       "inquiry": "Which large artificial reservoir in Morocco is fed by rivers originating in the Middle Atlas mountains?",
       "options": [
-        "Bin el Ouidane Dam reservoir",
+        "Bin el Ouidane",
         "Aswan High Dam lake",
         "Kariba Dam reservoir",
         "Lake Volta"
@@ -1064,10 +1064,10 @@
     {
       "inquiry": "Which major plateau forms the eastern continuation of the Atlas mountain structures into Tunisia?",
       "options": [
-        "Tunisian Ridge (Dorsale tunisienne)",
+        "Tunisian Dorsal",
         "Anatolian Plateau",
         "Hamada of El Biod",
-        "Tassili n'Ajjer"
+        "Tassili n'Ajjer plateau"
       ],
       "score": 0,
       "total": 0
@@ -1086,9 +1086,9 @@
     {
       "inquiry": "Which historical trade route crossed the Atlas Mountains to link Mediterranean ports with Timbuktu and West African empires?",
       "options": [
-        "Trans-Saharan trade route",
+        "Trans-Saharan route",
         "The Silk Road",
-        "The Amber Road",
+        "The Baltic Amber Road",
         "The Incense Route"
       ],
       "score": 0,
@@ -1183,7 +1183,7 @@
       {
         "inquiry": "Quel processus géologique a principalement formé les montagnes de l'Atlas ?",
         "options": [
-          "La collision tectonique entre les plaques africaine et eurasienne",
+          "La collision des plaques africaine et eurasienne",
           "Des points chauds volcaniques perçant la croûte continentale",
           "L'érosion glaciaire pendant la dernière période glaciaire",
           "Le rifting cénozoïque et l'extension crustale"
@@ -1192,10 +1192,10 @@
       {
         "inquiry": "Quelle espèce de primate emblématique et menacée d'extinction est originaire des forêts du Moyen Atlas ?",
         "options": [
-          "Le macaque de Barbarie",
+          "Le magot",
           "Le chimpanzé",
           "Le babouin olive",
-          "Le singe patas"
+          "Le babouin hamadryas"
         ]
       },
       {
@@ -1222,7 +1222,7 @@
           "Les Carthaginois",
           "Les Romains",
           "Les Grecs",
-          "Les Phéniciens"
+          "Les Égyptiens ptolémaïques"
         ]
       },
       {
@@ -1248,7 +1248,7 @@
         "options": [
           "L'oued Moulouya",
           "L'oued Tensift",
-          "L'oued Souss",
+          "L'oued Oum Er-Rbia",
           "L'oued Sebou"
         ]
       },
@@ -1282,7 +1282,7 @@
       {
         "inquiry": "Quelle espèce de mouton sauvage menacée est originaire des terrains rocheux et escarpés des montagnes de l'Atlas ?",
         "options": [
-          "Le mouflon à manchette (Aoudad)",
+          "Le mouflon à manchettes",
           "Le mouflon canadien",
           "Le mouflon de Dall",
           "Le mouflon méditerranéen"
@@ -1309,7 +1309,7 @@
       {
         "inquiry": "Quelle station de ski hivernale populaire est située dans les montagnes du Moyen Atlas au Maroc ?",
         "options": [
-          "Ifrane (Michlifen)",
+          "Michlifen",
           "L'Oukaïmeden",
           "Tikjda",
           "Chréa"
@@ -1372,7 +1372,7 @@
       {
         "inquiry": "Quel est le type de climat principal observé en haute altitude dans les montagnes de l'Atlas ?",
         "options": [
-          "Un climat alpin avec de fortes chutes de neige hivernales",
+          "Un climat alpin enneigé",
           "Un climat de mousson tropicale",
           "Un climat désertique hyper-aride",
           "Un climat de forêt tropicale équatoriale"
@@ -1489,7 +1489,7 @@
       {
         "inquiry": "Quelle célèbre vallée du Haut Atlas est célébrée pour son Festival des roses annuel et la production massive d'eau de rose ?",
         "options": [
-          "La vallée des Roses (vallée du Dadès)",
+          "La vallée des Roses",
           "La vallée de l'Ourika",
           "La vallée d'Imlil",
           "La vallée des Aït Bougemez"
@@ -1561,7 +1561,7 @@
       {
         "inquiry": "Quelle est l'origine géologique principale des montagnes de l'Atlas ?",
         "options": [
-          "Collision entre les plaques africaine et eurasienne",
+          "Collision des plaques africaine et eurasienne",
           "Activité de point chaud volcanique sous le Sahara",
           "Rifting et séparation du continent africain",
           "Subduction de la croûte océanique atlantique"
@@ -1651,9 +1651,9 @@
       {
         "inquiry": "Dans la mythologie grecque, d'après qui les montagnes de l'Atlas auraient-elles été nommées ?",
         "options": [
-          "Atlas, le Titan condamné à soutenir la voûte céleste",
+          "Le Titan Atlas",
           "Atlantide, le continent mythique englouti",
-          "Atalante, la chassatrice rapide",
+          "Atalante, la chasseresse aux pieds agiles",
           "Atoum, la divinité créatrice égyptienne"
         ]
       },
@@ -1669,10 +1669,10 @@
       {
         "inquiry": "Quel grand projet d'ingénierie utilise les rivières des montagnes de l'Atlas pour produire de l'énergie hydroélectrique et approvisionner les villes en eau ?",
         "options": [
-          "Construction de barrages et gestion des bassins versants",
+          "Barrages et gestion des bassins versants",
           "Aqueduc transsaharien",
           "Captage de nappes souterraines profondes",
-          "Réseau d'usines de déssalination"
+          "Réseau d'usines de dessalement"
         ]
       },
       {
@@ -1687,7 +1687,7 @@
       {
         "inquiry": "Quel est le matériau de construction traditionnel utilisé pour les maisons dans de nombreux villages du Haut Atlas ?",
         "options": [
-          "Pisé (terre battue et pierre)",
+          "Pisé (terre battue)",
           "Brique rouge cuite",
           "Tôles ondulées",
           "Blocs de granit taillé"
@@ -1705,7 +1705,7 @@
       {
         "inquiry": "Quelle est la langue principale parlée par la majorité des habitants autochtones des montagnes de l'Atlas marocain ?",
         "options": [
-          "Tamazight (langues berbères)",
+          "Tamazight",
           "Arabe standard",
           "Français",
           "Espagnol"
@@ -1714,7 +1714,7 @@
       {
         "inquiry": "Quelle espèce rare de mouton sauvage, adaptée aux terrains rocheux de montagne, est indigène aux montagnes de l'Atlas ?",
         "options": [
-          "Mouton de Barbarie (Aoudad)",
+          "Mouton de Barbarie",
           "Mouflon canadien",
           "Mouflon Dall",
           "Mouflon méditerranéen"
@@ -1733,7 +1733,7 @@
         "inquiry": "Quelle ressource minérale a historiquement été exploitée dans diverses parties de la chaîne de l'Anti-Atlas ?",
         "options": [
           "Argent, cobalt et cuivre",
-          "Charbon anthracite",
+          "Charbon anthracite et lignite",
           "Bauxite",
           "Diamants"
         ]
@@ -1759,7 +1759,7 @@
       {
         "inquiry": "Quel type de climat caractérise les zones inférieures et les contreforts méridionaux de la chaîne de l'Atlas ?",
         "options": [
-          "Climat aride et semi-aride désertique",
+          "Climat aride et semi-aride",
           "Climat de forêt tropicale humide",
           "Climat de toundra",
           "Climat équatorial"
@@ -1840,7 +1840,7 @@
       {
         "inquiry": "Quel important patrimoine préhistorique peut-être trouvé gravé sur les roches de divers sites des montagnes de l'Atlas ?",
         "options": [
-          "Gravures rupestres et pétroglyphes néolithiques",
+          "Gravures rupestres néolithiques",
           "Inscriptions militaires romaines",
           "Marqueurs commerciaux phéniciens",
           "Calligraphie islamique médiévale"
@@ -1867,7 +1867,7 @@
       {
         "inquiry": "Quelle ville européenne est la plus proche géographiquement des contreforts septentrionaux des montagnes de l'Atlas de l'autre côté de la Méditerranée ?",
         "options": [
-          "Gibraltar / Sud de l'Espagne",
+          "Gibraltar",
           "Rome",
           "Athènes",
           "Marseille"
@@ -1885,7 +1885,7 @@
       {
         "inquiry": "Quel grand réservoir artificiel au Maroc est alimenté par des rivières prenant leur source dans les montagnes du Moyen Atlas ?",
         "options": [
-          "Réservoir du barrage de Bin el Ouidane",
+          "Bin el Ouidane",
           "Lac du haut barrage d'Assouan",
           "Réservoir du barrage de Kariba",
           "Lac Volta"
@@ -1978,7 +1978,7 @@
           "Dorsale tunisienne",
           "Plateau anatolien",
           "Hamada d'El Biod",
-          "Tassili n'Ajjer"
+          "Plateau du Tassili n'Ajjer"
         ]
       },
       {
@@ -1993,9 +1993,9 @@
       {
         "inquiry": "Quelle route commerciale historique traversait les montagnes de l'Atlas pour relier les ports méditerranéens à Tombouctou et aux empires d'Afrique de l'Ouest ?",
         "options": [
-          "Route commerciale transsaharienne",
+          "Route transsaharienne",
           "La Route de la Soie",
-          "La Route de l'Ambre",
+          "La Route baltique de l'ambre",
           "La Route de l'Encens"
         ]
       },

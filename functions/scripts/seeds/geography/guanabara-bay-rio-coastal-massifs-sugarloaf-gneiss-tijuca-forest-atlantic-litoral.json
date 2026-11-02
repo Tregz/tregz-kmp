@@ -178,7 +178,7 @@
     {
       "inquiry": "What mainly caused the deforestation of the Tijuca massif before the 1861 replanting?",
       "options": [
-        "Coffee plantations and charcoal production",
+        "Coffee plantations and charcoal",
         "Sugar mills fuelled by mangrove timber",
         "Gold mining in the slopes",
         "Railway construction"
@@ -200,10 +200,10 @@
     {
       "inquiry": "Which Brazilian biome do the Tijuca Forest and the Rio coastal massifs belong to?",
       "options": [
-        "Atlantic Forest (Mata Atlântica)",
+        "Atlantic Forest",
         "Cerrado",
         "Caatinga",
-        "Pantanal"
+        "Pantanal wetlands"
       ],
       "score": 0,
       "total": 0
@@ -233,8 +233,8 @@
     {
       "inquiry": "What name do geomorphologists give to steep, isolated domes of bare rock such as the Sugarloaf?",
       "options": [
-        "Inselberg (bornhardt)",
-        "Drumlin",
+        "Inselberg",
+        "Glacial drumlin",
         "Cuesta",
         "Moraine"
       ],
@@ -266,7 +266,7 @@
     {
       "inquiry": "Guanabara Bay occupies a depression of which tectonic origin?",
       "options": [
-        "A Cenozoic rift basin (graben)",
+        "A Cenozoic rift basin",
         "A meteorite impact crater",
         "A glacial fjord",
         "A volcanic caldera"
@@ -288,7 +288,7 @@
     {
       "inquiry": "What is the official name of the bridge that links Rio de Janeiro and Niterói across Guanabara Bay?",
       "options": [
-        "Presidente Costa e Silva Bridge",
+        "Costa e Silva Bridge",
         "Ponte Juscelino Kubitschek",
         "Ponte Rio Branco",
         "Ponte Getúlio Vargas"
@@ -409,8 +409,8 @@
     {
       "inquiry": "Which Portuguese prince regent founded Rio’s Botanical Garden in 1808?",
       "options": [
-        "João (the future King João VI)",
-        "Pedro I",
+        "João, later King João VI",
+        "Pedro I, later Emperor of Brazil",
         "Pedro II",
         "Manuel I"
       ],
@@ -486,7 +486,7 @@
     {
       "inquiry": "Which mangrove tree, with prominent stilt roots, is common in Guanabara Bay?",
       "options": [
-        "Red mangrove (Rhizophora mangle)",
+        "Red mangrove",
         "Brazil nut tree",
         "Jacaranda",
         "Imperial palm"
@@ -497,7 +497,7 @@
     {
       "inquiry": "Which small cetacean has a resident population in Guanabara Bay?",
       "options": [
-        "Guiana dolphin (Sotalia guianensis)",
+        "Guiana dolphin",
         "Orca",
         "Amazon river dolphin",
         "Sperm whale"
@@ -530,9 +530,9 @@
     {
       "inquiry": "Which Atlantic Forest tree, valued for its red dye, gave Brazil its name?",
       "options": [
-        "Brazilwood (pau-brasil)",
+        "Brazilwood",
         "Mahogany",
-        "Rosewood",
+        "Brazilian rosewood",
         "Jequitibá"
       ],
       "score": 0,
@@ -728,9 +728,9 @@
     {
       "inquiry": "Which Köppen climate type best describes the city of Rio de Janeiro?",
       "options": [
-        "Tropical wet and dry (Aw)",
+        "Tropical savanna (Aw)",
         "Mediterranean (Csa)",
-        "Cold desert (BWk)",
+        "Humid subtropical (Cfa)",
         "Oceanic (Cfb)"
       ],
       "score": 0,
@@ -740,7 +740,7 @@
       "inquiry": "What process explains the heavy rainfall on the seaward slopes of the Serra do Mar and Tijuca?",
       "options": [
         "Orographic lift of moist Atlantic air",
-        "Monsoon reversal over the Andes",
+        "Seasonal monsoon reversal over the Andes",
         "Katabatic winds from glaciers",
         "Volcanic steam condensation"
       ],
@@ -794,9 +794,9 @@
     {
       "inquiry": "Whom is Rio’s Santos Dumont Airport, built partly on landfill beside the bay, named after?",
       "options": [
-        "Alberto Santos-Dumont, the aviation pioneer",
+        "Alberto Santos-Dumont",
         "Dom Pedro II",
-        "Juscelino Kubitschek",
+        "Juscelino Kubitschek de Oliveira",
         "Antonio Carlos Jobim"
       ],
       "score": 0,
@@ -816,10 +816,10 @@
     {
       "inquiry": "Ilha do Fundão, home to the Federal University of Rio de Janeiro campus, was created by doing what?",
       "options": [
-        "Joining several small islands with landfill",
+        "Joining small islands with landfill",
         "Dredging a volcanic cone",
         "Damming a river",
-        "Building a coral reef"
+        "Building up an artificial coral reef"
       ],
       "score": 0,
       "total": 0
@@ -882,7 +882,7 @@
     {
       "inquiry": "What is a \"gávea\", from which the Pedra da Gávea takes its name?",
       "options": [
-        "A ship’s maintop or crow’s nest",
+        "A ship’s maintop",
         "A coastal lagoon",
         "A type of palm",
         "A bay-side fort"
@@ -951,7 +951,7 @@
         "Lens-shaped feldspar crystals",
         "Glassy volcanic bubbles",
         "Fossil shell fragments",
-        "Parallel quartz veins"
+        "Parallel veins of milky quartz"
       ],
       "score": 0,
       "total": 0
@@ -1251,7 +1251,7 @@
       {
         "inquiry": "Quelle cause principale a déboisé le massif de la Tijuca avant le reboisement de 1861 ?",
         "options": [
-          "Les plantations de café et la production de charbon de bois",
+          "Les plantations de café et le charbon de bois",
           "Les moulins à sucre alimentés par le bois de mangrove",
           "L'extraction d'or sur les pentes",
           "La construction de chemins de fer"
@@ -1269,10 +1269,10 @@
       {
         "inquiry": "À quel biome brésilien appartiennent la forêt de la Tijuca et les massifs côtiers de Rio ?",
         "options": [
-          "La forêt atlantique (Mata Atlântica)",
+          "La forêt atlantique",
           "Le Cerrado",
           "La Caatinga",
-          "Le Pantanal"
+          "Les zones humides du Pantanal"
         ]
       },
       {
@@ -1296,8 +1296,8 @@
       {
         "inquiry": "Quel nom les géomorphologues donnent-ils aux dômes rocheux isolés et abrupts comme le Pain de Sucre ?",
         "options": [
-          "Inselberg (bornhardt)",
-          "Drumlin",
+          "Inselberg",
+          "Drumlin glaciaire",
           "Cuesta",
           "Moraine"
         ]
@@ -1323,7 +1323,7 @@
       {
         "inquiry": "Quelle est l’origine tectonique de la dépression qu’occupe la baie de Guanabara ?",
         "options": [
-          "Un bassin de rift cénozoïque (graben)",
+          "Un bassin de rift cénozoïque",
           "Un cratère d'impact de météorite",
           "Un fjord glaciaire",
           "Une caldeira volcanique"
@@ -1341,7 +1341,7 @@
       {
         "inquiry": "Quel est le nom officiel du pont qui relie Rio de Janeiro à Niterói au-dessus de la baie de Guanabara ?",
         "options": [
-          "Le pont Président Costa e Silva",
+          "Le pont Costa e Silva",
           "Le pont Juscelino Kubitschek",
           "Le pont Rio Branco",
           "Le pont Getúlio Vargas"
@@ -1440,8 +1440,8 @@
       {
         "inquiry": "Quel prince régent portugais a fondé le Jardin botanique de Rio en 1808 ?",
         "options": [
-          "João (futur roi João VI)",
-          "Pierre Ier",
+          "João, futur roi João VI",
+          "Pierre Ier, futur empereur du Brésil",
           "Pierre II",
           "Manuel Ier"
         ]
@@ -1503,18 +1503,18 @@
       {
         "inquiry": "Quel palétuvier, aux racines-échasses marquées, est commun dans la baie de Guanabara ?",
         "options": [
-          "Le palétuvier rouge (Rhizophora mangle)",
+          "Le palétuvier rouge",
           "Le noyer du Brésil",
           "Le jacaranda",
-          "Le palmier royal"
+          "Le palmier impérial"
         ]
       },
       {
         "inquiry": "Quel petit cétacé possède une population résidente dans la baie de Guanabara ?",
         "options": [
-          "Le sotalie de Guyane (Sotalia guianensis)",
+          "Le sotalie de Guyane",
           "L'orque",
-          "Le dauphin rose",
+          "Le dauphin de l’Amazone",
           "Le cachalot"
         ]
       },
@@ -1539,9 +1539,9 @@
       {
         "inquiry": "Quel arbre de la forêt atlantique, prisé pour sa teinture rouge, a donné son nom au Brésil ?",
         "options": [
-          "Le bois-brésil (pau-brasil)",
+          "Le bois-brésil",
           "L'acajou",
-          "Le palissandre",
+          "Le palissandre du Brésil",
           "Le jequitibá"
         ]
       },
@@ -1701,17 +1701,17 @@
       {
         "inquiry": "Quel type de climat de Köppen décrit le mieux la ville de Rio de Janeiro ?",
         "options": [
-          "Tropical à saison sèche (Aw)",
+          "Savane tropicale (Aw)",
           "Méditerranéen (Csa)",
-          "Désertique froid (BWk)",
+          "Subtropical humide (Cfa)",
           "Océanique (Cfb)"
         ]
       },
       {
         "inquiry": "Quel processus explique les fortes pluies sur les versants océaniques de la Serra do Mar et de la Tijuca ?",
         "options": [
-          "Le soulèvement orographique de l’air humide atlantique",
-          "L’inversion de mousson au-dessus des Andes",
+          "Le soulèvement orographique d’air humide atlantique",
+          "L’inversion saisonnière de mousson au-dessus des Andes",
           "Les vents catabatiques venus des glaciers",
           "La condensation de vapeur volcanique"
         ]
@@ -1755,9 +1755,9 @@
       {
         "inquiry": "De qui l’aéroport Santos Dumont de Rio, bâti en partie sur remblai au bord de la baie, porte-t-il le nom ?",
         "options": [
-          "Alberto Santos-Dumont, pionnier de l’aviation",
+          "Alberto Santos-Dumont",
           "Dom Pedro II",
-          "Juscelino Kubitschek",
+          "Juscelino Kubitschek de Oliveira",
           "Antonio Carlos Jobim"
         ]
       },
@@ -1773,10 +1773,10 @@
       {
         "inquiry": "L’Ilha do Fundão, qui accueille le campus de l’Université fédérale de Rio de Janeiro, a été créée comment ?",
         "options": [
-          "En réunissant plusieurs petites îles par remblaiement",
+          "En réunissant de petites îles par remblai",
           "En draguant un cône volcanique",
           "En barrant une rivière",
-          "En construisant un récif corallien"
+          "En construisant un récif corallien artificiel"
         ]
       },
       {
@@ -1827,7 +1827,7 @@
       {
         "inquiry": "Qu’est-ce qu’une « gávea », qui a donné son nom à la Pedra da Gávea ?",
         "options": [
-          "Une hune ou un nid-de-pie de navire",
+          "Une hune de navire",
           "Une lagune côtière",
           "Un type de palmier",
           "Un fort en bord de baie"
@@ -1881,10 +1881,10 @@
       {
         "inquiry": "Le terme « facoïdal » du gneiss facoïdal de Rio désigne quelle texture ?",
         "options": [
-          "Des cristaux de feldspath en forme de lentilles",
+          "Des cristaux de feldspath lenticulaires",
           "Des bulles volcaniques vitreuses",
           "Des fragments de coquilles fossiles",
-          "Des veines de quartz parallèles"
+          "Des veines parallèles de quartz laiteux"
         ]
       },
       {

@@ -33,7 +33,7 @@
         "Schaffhausen",
         "Zurich",
         "Thurgau",
-        "Bern"
+        "Basel-Landschaft"
       ],
       "score": 0,
       "total": 0
@@ -55,7 +55,7 @@
         "British Columbia",
         "Alberta",
         "Saskatchewan",
-        "Yukon"
+        "Newfoundland and Labrador"
       ],
       "score": 0,
       "total": 0
@@ -87,7 +87,7 @@
       "options": [
         "East Timor",
         "Indonesia",
-        "Brunei",
+        "The Philippines",
         "Malaysia"
       ],
       "score": 0,
@@ -297,7 +297,7 @@
         "Harlem River Ship Canal",
         "Erie Canal",
         "Gowanus Canal",
-        "Cape Cod Canal"
+        "Chesapeake and Delaware Canal"
       ],
       "score": 0,
       "total": 0
@@ -349,7 +349,7 @@
     {
       "inquiry": "Which former Russian imperial territory became an exclave of the Soviet Union and later independent post-WWII before being split?",
       "options": [
-        "East Prussia (Kaliningrad)",
+        "East Prussia",
         "Bessarabia",
         "Transnistria",
         "Crimea"
@@ -404,10 +404,10 @@
     {
       "inquiry": "What is the primary geographical feature defining the Fergana Valley border anomalies among Uzbekistan, Kyrgyzstan, and Tajikistan?",
       "options": [
-        "Mountain ridges and historical Soviet administrative mapping",
+        "Mountain ridges and Soviet-era mapping",
         "Major river shifts",
         "Colonial railway lines",
-        "Ancient silk road trade routes"
+        "Ancient Silk Road caravan trade routes"
       ],
       "score": 0,
       "total": 0
@@ -437,7 +437,7 @@
     {
       "inquiry": "Neum is a coastal town in Bosnia and Herzegovina that creates a maritime corridor, effectively turning southern Croatia into what geographical status?",
       "options": [
-        "A practical exclave (or separated territory)",
+        "A practical exclave",
         "An island nation",
         "A landlocked territory",
         "A demilitarized zone"
@@ -449,9 +449,9 @@
       "inquiry": "Which bridge was opened in 2022 to connect mainland Croatia to the Dubrovnik exclave without passing through Bosnia and Herzegovina's Neum corridor?",
       "options": [
         "Pelješac Bridge",
-        "Krんだけど Bridge",
         "Krk Bridge",
-        "Mostar Bridge"
+        "Mostar Bridge",
+        "Pag Bridge"
       ],
       "score": 0,
       "total": 0
@@ -462,7 +462,7 @@
         "South Africa and Mozambique",
         "South Africa only",
         "Mozambique only",
-        "Botswana and Zimbabwe"
+        "Botswana, Zimbabwe and Mozambique"
       ],
       "score": 0,
       "total": 0
@@ -481,9 +481,9 @@
     {
       "inquiry": "What is the term for a country that is completely enclosed within another country, making it both an enclave and a sovereign state?",
       "options": [
-        "Enclosed sovereign state (or Enclave nation)",
+        "Enclaved sovereign state",
         "Micro-republic",
-        "Dependent territory",
+        "Dependent overseas territory",
         "Buffer state"
       ],
       "score": 0,
@@ -514,10 +514,10 @@
     {
       "inquiry": "What is the name of the exclave of the United Arab Emirates located entirely within the Hajar Mountains, separate from the main federation?",
       "options": [
-        "Madha (Wait, Madha is an exclave of Oman inside UAE. What about UAE exclaves? Nahfa is inside Madha)",
-        "Fujairah",
-        "Khor Fakkan",
-        "Hatta"
+        "Madha",
+        "Buraimi",
+        "Musandam",
+        "Liwa"
       ],
       "score": 0,
       "total": 0
@@ -526,7 +526,7 @@
       "inquiry": "The Omani exclave of Madha contains within it a counter-enclave belonging to which country?",
       "options": [
         "United Arab Emirates",
-        "Saudi Arabia",
+        "Kingdom of Saudi Arabia",
         "Qatar",
         "Yemen"
       ],
@@ -627,7 +627,7 @@
         "British Columbia",
         "Alberta",
         "Saskatchewan",
-        "Yukon"
+        "Newfoundland and Labrador"
       ],
       "score": 0,
       "total": 0
@@ -670,7 +670,7 @@
       "options": [
         "Netherlands",
         "Germany",
-        "France",
+        "United Kingdom",
         "Luxembourg"
       ],
       "score": 0,
@@ -682,7 +682,7 @@
         "Kaliningrad",
         "Leningrad",
         "Murmansk",
-        "Pskov"
+        "Arkhangelsk"
       ],
       "score": 0,
       "total": 0
@@ -801,7 +801,7 @@
       "inquiry": "Which Italian town is an enclave entirely situated within Swiss territory in the canton of Ticino?",
       "options": [
         "Campione d'Italia",
-        "San Marino",
+        "Santa Maria Maggiore",
         "Livigno",
         "Domodossola"
       ],
@@ -835,7 +835,7 @@
       "options": [
         "A complex web of intersecting Belgian and Dutch enclaves and exclaves",
         "A demilitarized zone between France and Germany",
-        "A condominium jointly ruled by Spain and Portugal",
+        "A condominium jointly ruled by Spain and Portugal since the Middle Ages",
         "An unrecognised breakaway republic in Eastern Europe"
       ],
       "score": 0,
@@ -902,7 +902,7 @@
         "Azerbaijan",
         "Georgia",
         "Iran",
-        "Turkey"
+        "Turkmenistan"
       ],
       "score": 0,
       "total": 0
@@ -1009,7 +1009,7 @@
     {
       "inquiry": "What is the status of Gibraltar in relation to the United Kingdom and Spain?",
       "options": [
-        "A British Overseas Territory acting as a semi-enclave/peninsula bordering Spain",
+        "A British Overseas Territory bordering Spain",
         "An autonomous community of Spain governed jointly with the UK",
         "A sovereign microstate recognized by the United Nations",
         "An exclave of mainland Portugal"
@@ -1020,10 +1020,10 @@
     {
       "inquiry": "Which US exclave is created by the meandering of the Mississippi River, making it accessible by land only through Tennessee?",
       "options": [
-        "The Kentucky Bend (New Madrid Bend)",
+        "The Kentucky Bend",
         "The Delmarva Peninsula",
         "The Upper Peninsula",
-        "The, Point Roberts strip"
+        "The Point Roberts strip"
       ],
       "score": 0,
       "total": 0
@@ -1031,7 +1031,7 @@
     {
       "inquiry": "What is the definition of a 'pene-enclave' (or quasi-enclave)?",
       "options": [
-        "A territory that is otherwise an enclave except that it has access to the open sea",
+        "A territory that would be an enclave but for its access to the sea",
         "An enclave that changes its borders seasonally due to flooding",
         "A territory completely surrounded by mountains rather than political borders",
         "An island nation that claims sovereignty over another country's ports"
@@ -1086,7 +1086,7 @@
     {
       "inquiry": "What is the status of Landmålsøya or similar Arctic geographic oddities regarding political exclaves?",
       "options": [
-        "They are uninhabited coastal features not qualifying as political exclaves",
+        "Uninhabited coastal features, not political exclaves",
         "They represent secret Soviet-era military exclaves",
         "They are joint condominiums governed by Norway and Russia",
         "They are independent micro-nations recognized by the Arctic Council"
@@ -1132,7 +1132,7 @@
           "Schaffhausen",
           "Zurich",
           "Thurgau",
-          "Berne"
+          "Bâle-Campagne"
         ]
       },
       {
@@ -1150,7 +1150,7 @@
           "Colombie-Britannique",
           "Alberta",
           "Saskatchewan",
-          "Yukon"
+          "Terre-Neuve-et-Labrador"
         ]
       },
       {
@@ -1176,7 +1176,7 @@
         "options": [
           "Timor oriental",
           "Indonésie",
-          "Brunéi",
+          "Les Philippines",
           "Malaisie"
         ]
       },
@@ -1345,10 +1345,10 @@
       {
         "inquiry": "Marble Hill faisait initialement partie de l'île de Manhattan jusqu'à ce que la construction de quel canal le sépare en 1895 ?",
         "options": [
-          "Canal maritime de la rivière Harlem",
+          "Canal maritime de Harlem",
           "Canal Érié",
           "Canal Gowanus",
-          "Canal de Cape Cod"
+          "Canal de Chesapeake et Delaware"
         ]
       },
       {
@@ -1390,7 +1390,7 @@
       {
         "inquiry": "Quel ancien territoire de l'Empire russe est devenu une exclave de l'Union soviétique puis indépendant après la Seconde Guerre mondiale avant d'être divisé ?",
         "options": [
-          "Prusse-Orientale (Kaliningrad)",
+          "Prusse-Orientale",
           "Bessarabie",
           "Transnistrie",
           "Crimée"
@@ -1435,10 +1435,10 @@
       {
         "inquiry": "Quelle est la principale caractéristique géographique définissant les anomalies frontalières de la vallée de Ferghana entre l'Ouzbékistan, le Kirghizistan et le Tadjikistan ?",
         "options": [
-          "Crêtes montagneuses et cartographie administrative soviétique historique",
+          "Crêtes montagneuses et cartographie soviétique",
           "Changements majeurs de rivières",
           "Lignes de chemin de fer coloniales",
-          "Anciennes routes commerciales de la soie"
+          "Anciennes routes commerciales caravanières de la soie"
         ]
       },
       {
@@ -1456,13 +1456,13 @@
           "Région de Dubrovnik",
           "Péninsule d'Istrie",
           "Île de Krk",
-          "Archipel de Zadar"
+          "L'archipel de Zadar"
         ]
       },
       {
         "inquiry": "Neum est une ville côtière de Bosnie-Herzégovine qui crée un corridor maritime, transformant de fait le sud de la Croatie en quel statut géographique ?",
         "options": [
-          "Une exclave pratique (ou territoire séparé)",
+          "Une exclave pratique",
           "Une nation insulaire",
           "Un territoire enclavé",
           "Une zone démilitarisée"
@@ -1483,7 +1483,7 @@
           "Afrique du Sud et Mozambique",
           "Afrique du Sud seulement",
           "Mozambique seulement",
-          "Botswana et Zimbabwe"
+          "Botswana, Zimbabwe et Mozambique"
         ]
       },
       {
@@ -1498,9 +1498,9 @@
       {
         "inquiry": "Quel est le terme désignant un pays entièrement enfermé dans un autre pays, ce qui en fait à la fois une enclave et un État souverain ?",
         "options": [
-          "État souverain enclavé (ou nation enclave)",
+          "État souverain enclavé",
           "Micro-république",
-          "Territoire dépendant",
+          "Territoire dépendant d'outre-mer",
           "État tampon"
         ]
       },
@@ -1535,7 +1535,7 @@
         "inquiry": "L'exclave omanaise de Madha contient en son sein une contre-enclave appartenant à quel pays ?",
         "options": [
           "Émirats arabes unis",
-          "Arabie saoudite",
+          "Royaume d'Arabie saoudite",
           "Qatar",
           "Yémen"
         ]
@@ -1618,7 +1618,7 @@
           "Colombie-Britannique",
           "Alberta",
           "Saskatchewan",
-          "Yukon"
+          "Terre-Neuve-et-Labrador"
         ]
       },
       {
@@ -1653,7 +1653,7 @@
         "options": [
           "Pays-Bas",
           "Allemagne",
-          "France",
+          "Royaume-Uni",
           "Luxembourg"
         ]
       },
@@ -1663,7 +1663,7 @@
           "Kaliningrad",
           "Leningrad",
           "Mourmansk",
-          "Pskov"
+          "Arkhangelsk"
         ]
       },
       {
@@ -1760,7 +1760,7 @@
         "inquiry": "Quelle ville italienne est une enclave entièrement située en territoire suisse dans le canton du Tessin ?",
         "options": [
           "Campione d'Italia",
-          "Saint-Marin",
+          "Santa Maria Maggiore",
           "Livigno",
           "Domodossola"
         ]
@@ -1788,7 +1788,7 @@
         "options": [
           "Un réseau complexe d'enclaves et d'exclaves belges et néerlandaises imbriquées",
           "Une zone démilitarisée entre la France et l'Allemagne",
-          "Un condominium gouverné conjointement par l'Espagne et le Portugal",
+          "Un condominium gouverné conjointement par l'Espagne et le Portugal depuis le Moyen Âge",
           "Une république séparatiste non reconnue en Europe de l'Est"
         ]
       },
@@ -1843,7 +1843,7 @@
           "Azerbaïdjan",
           "Géorgie",
           "Iran",
-          "Turquie"
+          "Turkménistan"
         ]
       },
       {
@@ -1930,7 +1930,7 @@
       {
         "inquiry": "Quel est le statut de Gibraltar par rapport au Royaume-Uni et à l'Espagne ?",
         "options": [
-          "Un territoire britannique d'outre-mer agissant comme une semi-exclave/péninsule limitrophe de l'Espagne",
+          "Un territoire britannique d'outre-mer limitrophe de l'Espagne",
           "Une communauté autonome d'Espagne gouvernée conjointement avec le Royaume-Uni",
           "Un micro-État souverain reconnu par les Nations Unies",
           "Une exclave du Portugal continental"
@@ -1939,7 +1939,7 @@
       {
         "inquiry": "Quelle exclave américaine est créée par les méandres du fleuve Mississippi, ce qui la rend accessible par la terre uniquement par le Tennessee ?",
         "options": [
-          "Le Kentucky Bend (New Madrid Bend)",
+          "Le Kentucky Bend",
           "La péninsule Delmarva",
           "La péninsule supérieure",
           "La bande de Point Roberts"
@@ -1948,7 +1948,7 @@
       {
         "inquiry": "Quelle est la définition d'une « péné-enclave » (ou quasi-enclave) ?",
         "options": [
-          "Un territoire qui serait par ailleurs une enclave, si ce n'est qu'il possède un accès à la haute mer",
+          "Un territoire qui serait une enclave s'il n'avait pas d'accès à la mer",
           "Une enclave dont les frontières changent au gré des saisons en raison d'inondations",
           "Un territoire entièrement entouré de montagnes plutôt que de frontières politiques",
           "Une nation insulaire qui revendique la souveraineté sur les ports d'un autre pays"
@@ -1993,7 +1993,7 @@
       {
         "inquiry": "Quel est le statut de Landmålsøya ou d'autres curiosités géographiques arctiques en matière d'exclaves politiques ?",
         "options": [
-          "Ce sont des reliefs côtiers inhabités qui ne peuvent être qualifiés d'exclaves politiques",
+          "Des reliefs côtiers inhabités, pas des exclaves politiques",
           "Ils représentent des exclaves militaires secrètes de l'ère soviétique",
           "Ce sont des condominiums conjoints régis par la Norvège et la Russie",
           "Ce sont des micro-nations indépendantes reconnues par le Conseil de l'Arctique"

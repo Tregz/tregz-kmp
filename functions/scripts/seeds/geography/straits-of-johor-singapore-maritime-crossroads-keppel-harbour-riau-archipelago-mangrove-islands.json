@@ -110,7 +110,7 @@
         "Sungei Buloh Wetland Reserve",
         "Labrador Nature Reserve",
         "Bukit Timah Nature Reserve",
-        "MacRitchie Reservoir"
+        "Central Catchment Nature Reserve"
       ],
       "score": 0,
       "total": 0
@@ -176,7 +176,7 @@
         "Malaysia-Singapore Second Link",
         "Johor Causeway",
         "Sultan Iskandar Bridge",
-        "Penang Second Bridge"
+        "Sultan Abdul Halim Muadzam Shah Bridge"
       ],
       "score": 0,
       "total": 0
@@ -329,7 +329,7 @@
       "options": [
         "St. John's Island",
         "Kusu Island",
-        "Pulau Ubin",
+        "Pulau Hantu Besar",
         "Pulau Semakau"
       ],
       "score": 0,
@@ -341,7 +341,7 @@
         "Sisters' Islands Marine Park",
         "Sentosa Marine Cove",
         "Labrador Reef Sanctuary",
-        "Tuas Reef Reserve"
+        "Pulau Hantu Coral Reef Reserve"
       ],
       "score": 0,
       "total": 0
@@ -352,7 +352,7 @@
         "Labrador Nature Reserve",
         "East Coast Park",
         "West Coast Park",
-        "Pasir Ris Park"
+        "Changi Point Coastal Boardwalk"
       ],
       "score": 0,
       "total": 0
@@ -371,7 +371,7 @@
     {
       "inquiry": "What historic trading kingdom ruled Singapore and the surrounding maritime straits during the 14th century?",
       "options": [
-        "Singapura and Srivijaya",
+        "Singapura",
         "Majapahit",
         "Ayutthaya",
         "Mataram"
@@ -393,7 +393,7 @@
     {
       "inquiry": "Which historic hill in downtown Singapore served as the seat of ancient Malay rulers and later the British Governor's residence?",
       "options": [
-        "Fort Canning Hill",
+        "Fort Canning",
         "Mount Faber",
         "Pearl's Hill",
         "Government Hill"
@@ -437,7 +437,7 @@
     {
       "inquiry": "What extensive Ramsar wetland site lies at the mouth of the Pulai River in Johor just west of the Second Link?",
       "options": [
-        "Sungei Pulai Wetland",
+        "Sungei Pulai",
         "Tanjung Piai",
         "Kukup Island",
         "Tasek Bera"
@@ -473,7 +473,7 @@
         "Port of Tanjung Pelepas",
         "Johor Port",
         "Kuantan Port",
-        "Port Klang"
+        "Port of Tanjung Priok, Jakarta"
       ],
       "score": 0,
       "total": 0
@@ -657,7 +657,7 @@
     {
       "inquiry": "Which international airport on the eastern tip of Singapore was built primarily on land reclaimed from the sea?",
       "options": [
-        "Singapore Changi Airport",
+        "Changi Airport",
         "Seletar Airport",
         "Paya Lebar Airbase",
         "Tengah Airbase"
@@ -701,7 +701,7 @@
     {
       "inquiry": "What British naval base opened in 1938 on the Johor Strait was considered the anchor of the Singapore strategy?",
       "options": [
-        "Singapore Naval Base at Sembawang",
+        "Sembawang Naval Base",
         "Changi Naval Base",
         "Tuas Naval Base",
         "Pulau Brani Naval Base"
@@ -712,7 +712,7 @@
     {
       "inquiry": "What natural hot spring park located in northern Singapore is powered by geothermal groundwater near Sembawang?",
       "options": [
-        "Sembawang Hot Spring Park",
+        "Sembawang Hot Spring",
         "Changi Spring",
         "Mandai Spring",
         "Yishun Geothermal Park"
@@ -825,7 +825,7 @@
         "Saltwater crocodile",
         "Nile crocodile",
         "American alligator",
-        "Gharial"
+        "Siamese freshwater crocodile"
       ],
       "score": 0,
       "total": 0
@@ -846,7 +846,7 @@
       "options": [
         "Smooth-coated otter",
         "Capybara",
-        "Eurasian beaver",
+        "North American beaver",
         "Platypus"
       ],
       "score": 0,
@@ -877,7 +877,7 @@
     {
       "inquiry": "Which historic treaty signed in 1824 officially transferred complete sovereignty of Singapore island to the British East India Company?",
       "options": [
-        "Treaty of Friendship and Alliance (Crawfurd Treaty)",
+        "Crawfurd Treaty",
         "Treaty of Pangkor",
         "Anglo-Dutch Treaty of 1824",
         "Treaty of Nanking"
@@ -899,7 +899,7 @@
     {
       "inquiry": "What historic Sultanate ruled Johor, Singapore, and the Riau Archipelago from the 16th to the early 19th century?",
       "options": [
-        "Johor Sultanate (Johor-Riau)",
+        "Johor Sultanate",
         "Melaka Sultanate",
         "Aceh Sultanate",
         "Brunei Sultanate"
@@ -932,10 +932,10 @@
     {
       "inquiry": "What is the primary shipping transit tracking scheme mandated through the Singapore Strait to prevent ship collisions?",
       "options": [
-        "Traffic Separation Scheme (TSS)",
+        "Traffic Separation Scheme",
         "Panama Transit Protocol",
-        "Suez Convoy System",
-        "Dover Passage Code"
+        "Suez Canal Convoy System",
+        "Dover Strait Passage Code"
       ],
       "score": 0,
       "total": 0
@@ -1031,10 +1031,10 @@
     {
       "inquiry": "What large passenger ferry terminal in southern Singapore connects travelers directly to Batam and Bintan?",
       "options": [
-        "HarbourFront Centre Ferry Terminal",
+        "HarbourFront Ferry Terminal",
         "Tanah Merah Ferry Terminal",
         "Marina South Pier",
-        "Changi Ferry Terminal"
+        "Changi Point Ferry Terminal"
       ],
       "score": 0,
       "total": 0
@@ -1192,10 +1192,10 @@
       {
         "inquiry": "Quel parc du patrimoine de l'ASEAN sur la côte nord-ouest de Singapour protège des mangroves et des oiseaux migrateurs ?",
         "options": [
-          "Réserve de zones humides de Sungei Buloh",
+          "Zone humide de Sungei Buloh",
           "Réserve naturelle de Labrador",
           "Réserve naturelle de Bukit Timah",
-          "Réservoir MacRitchie"
+          "Réserve naturelle du bassin central"
         ]
       },
       {
@@ -1249,7 +1249,7 @@
           "Second Link Malaisie-Singapour",
           "Chaussée de Johor",
           "Pont Sultan Iskandar",
-          "Second pont de Penang"
+          "Pont Sultan Abdul Halim Muadzam Shah"
         ]
       },
       {
@@ -1374,7 +1374,7 @@
         "options": [
           "Île Saint-John",
           "Île Kusu",
-          "Pulau Ubin",
+          "Pulau Hantu Besar",
           "Pulau Semakau"
         ]
       },
@@ -1384,7 +1384,7 @@
           "Parc marin des îles Sisters",
           "Sentosa Marine Cove",
           "Sanctuaire corallien de Labrador",
-          "Réserve récifale de Tuas"
+          "Réserve corallienne de Pulau Hantu"
         ]
       },
       {
@@ -1393,7 +1393,7 @@
           "Réserve naturelle de Labrador",
           "East Coast Park",
           "West Coast Park",
-          "Parc de Pasir Ris"
+          "Promenade côtière de Changi Point"
         ]
       },
       {
@@ -1408,7 +1408,7 @@
       {
         "inquiry": "Quel royaume commercial historique régnait sur Singapour et les détroits maritimes au XIVe siècle ?",
         "options": [
-          "Singapura et Srivijaya",
+          "Singapura",
           "Majapahit",
           "Ayutthaya",
           "Mataram"
@@ -1426,7 +1426,7 @@
       {
         "inquiry": "Quelle colline historique du centre de Singapour fut le siège des souverains malais puis de la résidence des gouverneurs britanniques ?",
         "options": [
-          "Colline de Fort Canning",
+          "Fort Canning",
           "Mount Faber",
           "Pearl's Hill",
           "Government Hill"
@@ -1462,7 +1462,7 @@
       {
         "inquiry": "Quel site Ramsar majeur s'étend à l'embouchure de la rivière Pulai dans le Johor à l'ouest du Second Link ?",
         "options": [
-          "Zone humide de Sungei Pulai",
+          "Sungei Pulai",
           "Tanjung Piai",
           "Île Kukup",
           "Tasek Bera"
@@ -1492,7 +1492,7 @@
           "Port de Tanjung Pelepas",
           "Port de Johor",
           "Port de Kuantan",
-          "Port Klang"
+          "Port de Tanjung Priok à Jakarta"
         ]
       },
       {
@@ -1642,7 +1642,7 @@
       {
         "inquiry": "Quel aéroport international à la pointe orientale de Singapour a été principalement construit sur des remblais côtiers ?",
         "options": [
-          "Aéroport de Singapour-Changi",
+          "Aéroport de Changi",
           "Aéroport de Seletar",
           "Base aérienne de Paya Lebar",
           "Base aérienne de Tengah"
@@ -1687,7 +1687,7 @@
       {
         "inquiry": "Quel parc de sources thermales naturelles dans le nord de Singapour est alimenté par des eaux géothermales près de Sembawang ?",
         "options": [
-          "Parc thermal de Sembawang",
+          "Source chaude de Sembawang",
           "Source de Changi",
           "Source de Mandai",
           "Parc géothermique de Yishun"
@@ -1780,7 +1780,7 @@
           "Crocodile marin",
           "Crocodile du Nil",
           "Alligator d'Amérique",
-          "Gavial du Gange"
+          "Crocodile du Siam"
         ]
       },
       {
@@ -1797,7 +1797,7 @@
         "options": [
           "Loutre à pelage lisse",
           "Capybara",
-          "Castor d'Europe",
+          "Castor d'Amérique du Nord",
           "Ornithorynque"
         ]
       },
@@ -1822,7 +1822,7 @@
       {
         "inquiry": "Quel traité historique signé en 1824 a transféré la pleine souveraineté de l'île de Singapour à la Compagnie britannique des Indes orientales ?",
         "options": [
-          "Traité d'amitié et d'alliance (traité Crawfurd)",
+          "Traité Crawfurd",
           "Traité de Pangkor",
           "Traité anglo-hollandais de 1824",
           "Traité de Nankin"
@@ -1840,7 +1840,7 @@
       {
         "inquiry": "Quel sultanat historique régnait sur Johor, Singapour et l'archipel des Riau du XVIe au début du XIXe siècle ?",
         "options": [
-          "Sultanat de Johor (Johor-Riau)",
+          "Sultanat de Johor",
           "Sultanat de Malacca",
           "Sultanat d'Aceh",
           "Sultanat de Brunei"
@@ -1867,10 +1867,10 @@
       {
         "inquiry": "Quel dispositif de séparation du trafic maritime est imposé dans le détroit de Singapour pour éviter les collisions ?",
         "options": [
-          "Dispositif de séparation du trafic (DST / TSS)",
+          "Dispositif de séparation du trafic",
           "Protocole de transit de Panama",
           "Système de convoi de Suez",
-          "Code de passage de Douvres"
+          "Code de passage du détroit de Douvres"
         ]
       },
       {
@@ -1948,10 +1948,10 @@
       {
         "inquiry": "Quelle grande gare maritime au sud de Singapour relie directement les voyageurs aux îles de Batam et Bintan ?",
         "options": [
-          "Gare maritime de HarbourFront Centre",
+          "Gare maritime de HarbourFront",
           "Gare maritime de Tanah Merah",
           "Marina South Pier",
-          "Gare maritime de Changi"
+          "Gare maritime de Changi Point"
         ]
       },
       {

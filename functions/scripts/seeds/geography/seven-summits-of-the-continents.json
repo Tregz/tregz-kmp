@@ -19,7 +19,7 @@
     {
       "inquiry": "What is the primary reason the Bass list and the Messner list of the Seven Summits differ?",
       "options": [
-        "The inclusion of Mount Kosciuszko versus Puncak Jaya for Oceania",
+        "The choice of Kosciuszko or Puncak Jaya for Oceania",
         "The inclusion of Mont Blanc versus Mount Elbrus for Europe",
         "The dispute over whether Denali is higher than Aconcagua",
         "The classification of Antarctica's highest peak"
@@ -129,7 +129,7 @@
     {
       "inquiry": "Mount Everest sits on the border between which two countries/regions?",
       "options": [
-        "Nepal and China (Tibet)",
+        "Nepal and China",
         "India and China",
         "Bhutan and Nepal",
         "Pakistan and China"
@@ -295,7 +295,7 @@
       "inquiry": "Frank Wells, who partnered with Richard Bass in the quest to climb the Seven Summits, was a high-ranking executive for which major corporation?",
       "options": [
         "The Walt Disney Company",
-        "Warner Bros.",
+        "Paramount Pictures Corporation",
         "General Electric",
         "ExxonMobil"
       ],
@@ -371,7 +371,7 @@
     {
       "inquiry": "What is the name of the standard route taken by most climbers to reach the summit of Mount Aconcagua?",
       "options": [
-        "The Normal Route (via the Valle de los Horcones)",
+        "The Normal Route",
         "The Polish Glacier Route",
         "The South Face Route",
         "The Messner Direct"
@@ -415,9 +415,9 @@
     {
       "inquiry": "What weather phenomenon makes climbing Denali famously unpredictable and severe?",
       "options": [
-        "Its high latitude combined with proximity to the Pacific Ocean, generating extreme storms",
+        "Its high latitude and nearby Pacific storm systems",
         "Monsoon winds blowing from the Indian Ocean",
-        "Constant volcanic eruptions from adjacent peaks",
+        "Constant volcanic eruptions from the adjacent Alaskan peaks",
         "Extreme proximity to the North Magnetic Pole"
       ],
       "score": 0,
@@ -459,10 +459,10 @@
     {
       "inquiry": "What is the primary obstacle for climbers attempting to secure permits for Puncak Jaya?",
       "options": [
-        "Political instability, local rebel activity, and mining company restrictions",
+        "Political instability and mining restrictions",
         "Extreme sub-zero temperatures year-round",
         "Strict quotas imposed by the United Nations",
-        "A complete lack of helicopter rescue services"
+        "A complete lack of helicopter rescue services in the area"
       ],
       "score": 0,
       "total": 0
@@ -536,7 +536,7 @@
     {
       "inquiry": "What major physiological challenge do climbers face on all of the Seven Summits, though most acutely on Everest and Aconcagua?",
       "options": [
-        "Hypoxia due to low barometric pressure and reduced oxygen availability",
+        "Hypoxia from low barometric pressure",
         "Complete dehydration caused by humid tropical air",
         "Radiation poisoning from high UV exposure without sunscreen",
         "Muscle atrophy due to lack of gravity at high altitudes"
@@ -844,7 +844,7 @@
     {
       "inquiry": "Which of the Seven Summits is located completely within the Arctic Circle?",
       "options": [
-        "None of them are in the Arctic Circle",
+        "None of them",
         "Mount Elbrus",
         "Denali",
         "Mount Vinson"
@@ -888,8 +888,8 @@
     {
       "inquiry": "What weather phenomenon makes Denali one of the coldest and windiest mountains on Earth?",
       "options": [
-        "Its high latitude and isolated massive bulk",
-        "Its proximity to the Gulf Stream",
+        "High latitude and isolated bulk",
+        "Its close proximity to the Gulf Stream",
         "Frequent volcanic eruptions",
         "Constant tropical monsoons"
       ],
@@ -924,7 +924,7 @@
         "Mount Kosciuszko",
         "Mount Townsend",
         "Mount Bogong",
-        "Mount Zeil"
+        "Mount Zeil (Northern Territory)"
       ],
       "score": 0,
       "total": 0
@@ -979,7 +979,7 @@
         "Kabardino-Balkaria",
         "Chechnya",
         "Dagestan",
-        "North Ossetia"
+        "North Ossetia–Alania"
       ],
       "score": 0,
       "total": 0
@@ -1000,7 +1000,7 @@
       "options": [
         "From the other side",
         "White mountain",
-        "Stone sentinel",
+        "Mountain of the condors",
         "Roof of the world"
       ],
       "score": 0,
@@ -1064,7 +1064,7 @@
     {
       "inquiry": "What is the primary significance of the 'Seven Volcanic Summits' challenge derived from the Seven Summits concept?",
       "options": [
-        "Climbing the highest volcano on each of the seven continents",
+        "Climbing the highest volcano on each continent",
         "Climbing active volcanoes during eruptions",
         "Climbing underwater submarine volcanoes",
         "Climbing volcanoes located strictly on oceanic islands"
@@ -1097,7 +1097,7 @@
     {
       "inquiry": "In mountaineering terminology, what does the term 'death zone' refer to on peaks like Everest and Aconcagua?",
       "options": [
-        "Altitudes above 8,000 meters (or generally above 7,500m) where human bodies cannot acclimatize",
+        "Altitudes above 8,000 meters",
         "Areas prone to sudden avalanches",
         "Zones with extreme crevasse fields",
         "Regions with permanent volcanic gas leaks"
@@ -1120,7 +1120,7 @@
       {
         "inquiry": "Quelle est la raison principale pour laquelle la liste de Bass et celle de Messner diffèrent concernant les Sept Sommets ?",
         "options": [
-          "L'inclusion du mont Kosciuszko par rapport au Puncak Jaya pour l'Océanie",
+          "Le choix du Kosciuszko ou du Puncak Jaya pour l'Océanie",
           "L'inclusion du mont Blanc par rapport au mont Elbrous pour l'Europe",
           "Le différend sur le fait que Denali soit plus haut que l'Aconcagua",
           "La classification du plus haut sommet de l'Antarctique"
@@ -1210,7 +1210,7 @@
       {
         "inquiry": "Le mont Everest se trouve à la frontière entre quels deux pays ou régions ?",
         "options": [
-          "Népal et Chine (Tibet)",
+          "Népal et Chine",
           "Inde et Chine",
           "Bhoutan et Népal",
           "Pakistan et Chine"
@@ -1346,7 +1346,7 @@
         "inquiry": "Frank Wells, qui s'est associé à Richard Bass dans la quête pour gravir les Sept Sommets, était un dirigeant de haut rang pour quelle grande entreprise ?",
         "options": [
           "The Walt Disney Company",
-          "Warner Bros.",
+          "Paramount Pictures Corporation",
           "General Electric",
           "ExxonMobil"
         ]
@@ -1408,7 +1408,7 @@
       {
         "inquiry": "Quel est le nom de la voie normale empruntée par la plupart des alpinistes pour atteindre le sommet de l'Aconcagua ?",
         "options": [
-          "La voie normale (via la Valle de los Horcones)",
+          "La voie normale",
           "La voie du Glacier Polonais",
           "La voie de la Face Sud",
           "La voie directe Messner"
@@ -1444,9 +1444,9 @@
       {
         "inquiry": "Quel phénomène météorologique rend l'ascension du Denali notoirement imprévisible et difficile ?",
         "options": [
-          "Sa haute latitude combinée à sa proximité avec l'océan Pacifique, générant des tempêtes extrêmes",
+          "Sa haute latitude et les tempêtes venues du Pacifique",
           "Des vents de mousson soufflant de l'océan Indien",
-          "Des éruptions volcaniques constantes provenant des sommets adjacents",
+          "Des éruptions volcaniques constantes provenant des sommets alaskiens adjacents",
           "Une extrême proximité avec le pôle Nord magnétique"
         ]
       },
@@ -1480,10 +1480,10 @@
       {
         "inquiry": "Quel est le principal obstacle pour les alpinistes cherchant à obtenir des permis pour le Puncak Jaya ?",
         "options": [
-          "Instabilité politique, activité rebelle locale et restrictions des sociétés minières",
+          "Instabilité politique et restrictions minières",
           "Températures glaciales extrêmes toute l'année",
           "Quotas stricts imposés par les Nations Unies",
-          "Absence totale de services de secours par hélicoptère"
+          "Absence totale de services de secours par hélicoptère dans la région"
         ]
       },
       {
@@ -1543,7 +1543,7 @@
       {
         "inquiry": "Quel défi physiologiques majeur les alpinistes rencontrent-ils sur tous les Sept Sommets, mais de manière plus aiguë sur l'Everest et l'Aconcagua ?",
         "options": [
-          "Hypoxie due à une basse pression barométrique et à une disponibilité réduite en oxygène",
+          "Hypoxie due à la basse pression barométrique",
           "Déshydratation complète causée par l'air tropical humide",
           "Intoxication aux rayonnements due à une forte exposition aux UV sans crème solaire",
           "Atrophie musculaire due au manque de gravité en haute altitude"
@@ -1795,10 +1795,10 @@
       {
         "inquiry": "Lequel des sept sommets est situé entièrement dans le cercle polaire arctique ?",
         "options": [
-          "None of them are in the Arctic Circle",
-          "Mount Elbrus",
+          "Aucun",
+          "Mont Elbrous",
           "Denali",
-          "Mount Vinson"
+          "Mont Vinson"
         ]
       },
       {
@@ -1831,10 +1831,10 @@
       {
         "inquiry": "Quel phénomène météorologique fait de Denali l'une des montagnes les plus froides et les plus venteuses de la Terre ?",
         "options": [
-          "Its high latitude and isolated massive bulk",
-          "Its proximity to the Gulf Stream",
-          "Frequent volcanic eruptions",
-          "Constant tropical monsoons"
+          "Sa haute latitude et sa masse isolée",
+          "Sa proximité immédiate avec le Gulf Stream",
+          "De fréquentes éruptions volcaniques",
+          "Des moussons tropicales constantes"
         ]
       },
       {
@@ -1858,10 +1858,10 @@
       {
         "inquiry": "Quel est le nom du plus haut sommet de l'Australie continentale, qui constitue le sommet continental de la liste de Bass ?",
         "options": [
-          "Mount Kosciuszko",
-          "Mount Townsend",
-          "Mount Bogong",
-          "Mount Zeil"
+          "Mont Kosciuszko",
+          "Mont Townsend",
+          "Mont Bogong",
+          "Mont Zeil (Territoire du Nord)"
         ]
       },
       {
@@ -1903,10 +1903,10 @@
       {
         "inquiry": "Le mont Elbrouz est situé près de la frontière de la Géorgie et de quelle république russe ?",
         "options": [
-          "Kabardino-Balkaria",
-          "Chechnya",
-          "Dagestan",
-          "North Ossetia"
+          "Kabardino-Balkarie",
+          "Tchétchénie",
+          "Daghestan",
+          "Ossétie du Nord–Alanie"
         ]
       },
       {
@@ -1921,10 +1921,10 @@
       {
         "inquiry": "Quelle est la traduction littérale du nom 'Aconcagua' issu de la langue indigène araucanienne ?",
         "options": [
-          "From the other side",
-          "White mountain",
-          "Stone sentinel",
-          "Roof of the world"
+          "De l'autre côté",
+          "Montagne blanche",
+          "Montagne des condors",
+          "Toit du monde"
         ]
       },
       {
@@ -1975,10 +1975,10 @@
       {
         "inquiry": "Quelle est la principale signification du défi des 'Sept sommets volcaniques' dérivé du concept des sept sommets ?",
         "options": [
-          "Climbing the highest volcano on each of the seven continents",
-          "Climbing active volcanoes during eruptions",
-          "Climbing underwater submarine volcanoes",
-          "Climbing volcanoes located strictly on oceanic islands"
+          "Gravir le plus haut volcan de chaque continent",
+          "Gravir des volcans actifs en pleine éruption",
+          "Gravir des volcans sous-marins",
+          "Gravir des volcans situés uniquement sur des îles océaniques"
         ]
       },
       {
@@ -2002,10 +2002,10 @@
       {
         "inquiry": "En terminologie d'alpinisme, que désigne le terme « zone de la mort » sur des sommets comme l'Everest et l'Aconcagua ?",
         "options": [
-          "Altitudes above 8,000 meters (or generally above 7,500m) where human bodies cannot acclimatize",
-          "Areas prone to sudden avalanches",
-          "Zones with extreme crevasse fields",
-          "Regions with permanent volcanic gas leaks"
+          "Altitudes au-delà de 8 000 mètres",
+          "Zones exposées aux avalanches soudaines",
+          "Zones de crevasses extrêmes",
+          "Régions à fuites permanentes de gaz volcanique"
         ]
       }
     ]

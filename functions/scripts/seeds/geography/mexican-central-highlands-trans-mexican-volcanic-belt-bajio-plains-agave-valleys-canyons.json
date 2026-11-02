@@ -8,7 +8,7 @@
     {
       "inquiry": "What active volcanic arc spans central-southern Mexico from the Pacific Ocean to the Gulf of Mexico?",
       "options": [
-        "Trans-Mexican Volcanic Belt (Eje Volcánico Transversal)",
+        "Trans-Mexican Volcanic Belt",
         "Sierra Madre Occidental",
         "Sierra Madre del Sur",
         "Central American Volcanic Arc"
@@ -19,7 +19,7 @@
     {
       "inquiry": "What is the highest mountain peak and stratovolcano in Mexico at 5,636 meters?",
       "options": [
-        "Pico de Orizaba (Citlaltépetl)",
+        "Pico de Orizaba",
         "Popocatépetl",
         "Iztaccíhuatl",
         "Nevado de Toluca"
@@ -74,10 +74,10 @@
     {
       "inquiry": "Which volcano in Mexico features two crater lakes inside its caldera named the Laguna del Sol and Laguna de la Luna?",
       "options": [
-        "Nevado de Toluca (Xinantécatl)",
+        "Nevado de Toluca",
         "Pico de Orizaba",
         "La Malinche",
-        "Volcán Tacaná"
+        "Volcán Paricutín"
       ],
       "score": 0,
       "total": 0
@@ -107,7 +107,7 @@
     {
       "inquiry": "Which plant species cultivated across the red volcanic soils of Jalisco is the exclusive source of authentic Tequila?",
       "options": [
-        "Blue agave (Agave tequilana Weber)",
+        "Blue agave",
         "Agave americana",
         "Agave potatorum",
         "Henequen"
@@ -173,7 +173,7 @@
     {
       "inquiry": "What world-renowned silver mine in Guanajuato produced over one-sixth of the world's silver for centuries?",
       "options": [
-        "La Valenciana Mine",
+        "La Valenciana",
         "Proaño Mine",
         "Real del Monte",
         "Taxco Mine"
@@ -184,7 +184,7 @@
     {
       "inquiry": "What annual international arts festival celebrated in Guanajuato honors the legacy of Miguel de Cervantes?",
       "options": [
-        "Festival Internacional Cervantino",
+        "Festival Cervantino",
         "Guelaguetza",
         "Festival de México",
         "Feria Nacional de San Marcos"
@@ -261,7 +261,7 @@
     {
       "inquiry": "Which city is the capital of Michoacán, celebrated for its pink cantera stone baroque architecture and historic aqueduct?",
       "options": [
-        "Morelia (formerly Valladolid)",
+        "Morelia",
         "Pátzcuaro",
         "Uruapan",
         "Zamora"
@@ -349,10 +349,10 @@
     {
       "inquiry": "Which river flows out of Lake Chapala, carving dramatic deep canyons across Jalisco before entering the Pacific at San Blas?",
       "options": [
-        "Río Grande de Santiago",
+        "Río Santiago",
         "Río Lerma",
         "Río Ameca",
-        "Río Armería"
+        "Río Coahuayana"
       ],
       "score": 0,
       "total": 0
@@ -393,7 +393,7 @@
     {
       "inquiry": "Which famous mural by José Clemente Orozco covers the interior dome of the chapel in Hospicio Cabañas?",
       "options": [
-        "The Man of Fire (El Hombre de Fuego)",
+        "The Man of Fire",
         "Epic of the Mexican People",
         "Man at the Crossroads",
         "Prometheus"
@@ -415,10 +415,10 @@
     {
       "inquiry": "Which colonial artisan enclave within the Guadalajara urban area is famed worldwide for hand-blown glass and glazed pottery?",
       "options": [
-        "Tlaquepaque (and Tonalá)",
+        "Tlaquepaque",
         "Zapopan",
         "Chapala",
-        "Ajijic"
+        "Tlajomulco de Zúñiga"
       ],
       "score": 0,
       "total": 0
@@ -459,7 +459,7 @@
     {
       "inquiry": "What is the largest pyramid by volume in the world, located in the state of Puebla and topped by a Spanish colonial church?",
       "options": [
-        "Great Pyramid of Cholula (Tlachihualtepetl)",
+        "Great Pyramid of Cholula",
         "Pyramid of the Sun",
         "Great Pyramid of Giza",
         "El Castillo in Chichen Itza"
@@ -470,7 +470,7 @@
     {
       "inquiry": "Which city founded in 1531 at the foot of Popocatépetl is renowned for its Talavera ceramic tiles and rich baroque churches?",
       "options": [
-        "Puebla (Puebla de los Ángeles)",
+        "Puebla",
         "Tlaxcala",
         "Cuernavaca",
         "Pachuca"
@@ -503,7 +503,7 @@
     {
       "inquiry": "Which historic battle of May 5, 1862, in Puebla saw the Mexican army under General Ignacio Zaragoza defeat invading French imperial forces?",
       "options": [
-        "Battle of Puebla (Cinco de Mayo)",
+        "Battle of Puebla",
         "Battle of Chapultepec",
         "Battle of Buena Vista",
         "Battle of Celaya"
@@ -514,7 +514,7 @@
     {
       "inquiry": "Which ancient volcanic basalt canyon features natural hexagonal column formations and waterfalls in Hidalgo?",
       "options": [
-        "Prismas Basálticos of Santa María Regla",
+        "Prismas Basálticos",
         "Cañón del Cobre",
         "Barranca de Metlac",
         "Grutas de Tolantongo"
@@ -536,7 +536,7 @@
     {
       "inquiry": "Which mining town in Hidalgo, colonized by Cornish miners in the 1820s, is famous for introducing Cornish pasties (pastes) and football to Mexico?",
       "options": [
-        "Mineral del Monte (Real del Monte)",
+        "Real del Monte",
         "Pachuca",
         "Huasca de Ocampo",
         "Zimapán"
@@ -547,7 +547,7 @@
     {
       "inquiry": "What ancient Toltec capital northwest of Mexico City features colossal four-meter stone warrior columns called Atlanteans?",
       "options": [
-        "Tula (Tollan-Xicocotitlan)",
+        "Tula",
         "Teotihuacan",
         "Calixtlahuaca",
         "Tenayuca"
@@ -558,7 +558,7 @@
     {
       "inquiry": "What endorheic basin situated over 2,200 meters above sea level was the historical heart of the Aztec Empire?",
       "options": [
-        "Valley of Mexico (Valle de Anáhuac)",
+        "Valley of Mexico",
         "Toluca Valley",
         "Puebla-Tlaxcala Valley",
         "Cuernavaca Basin"
@@ -602,7 +602,7 @@
     {
       "inquiry": "What native aquatic amphibian capable of complete limb regeneration is endemic exclusively to the canals of Lake Xochimilco?",
       "options": [
-        "Axolotl (Ambystoma mexicanum)",
+        "Axolotl",
         "Olm",
         "Hellbender",
         "Tiger salamander"
@@ -613,9 +613,9 @@
     {
       "inquiry": "What tree species, planted along chinampa canal borders for stability, was revered by the Aztecs as the weeping willow of water (Ahuejote)?",
       "options": [
-        "Bonpland willow (Salix bonplandiana / Ahuejote)",
+        "Bonpland willow",
         "Ahuehuete",
-        "Oyamel",
+        "Sacred fir (Oyamel)",
         "Montezuma pine"
       ],
       "score": 0,
@@ -635,7 +635,7 @@
     {
       "inquiry": "What geological hazard results from the extraction of groundwater from the soft clay lakebed deposits beneath Mexico City?",
       "options": [
-        "Severe urban land subsidence",
+        "Land subsidence",
         "Karstic sinkhole swarms",
         "Volcanic swelling",
         "Coastal erosion"
@@ -646,7 +646,7 @@
     {
       "inquiry": "What ancient volcanic field at the southern rim of the Valley of Mexico erupted around 250 AD, destroying the circular pyramid city of Cuicuilco?",
       "options": [
-        "Xitle volcano (Pedregal de San Ángel)",
+        "Xitle volcano",
         "Chichinautzin",
         "Ajusco",
         "Popocatépetl"
@@ -657,10 +657,10 @@
     {
       "inquiry": "Which main campus of the National Autonomous University of Mexico (UNAM) was constructed directly upon the volcanic lava field of El Pedregal?",
       "options": [
-        "Ciudad Universitaria (CU)",
-        "FES Acatlán",
-        "UAM Iztapalapa",
-        "IPN Zacatenco"
+        "Ciudad Universitaria",
+        "FES Acatlán campus",
+        "UAM Iztapalapa campus",
+        "IPN Zacatenco campus"
       ],
       "score": 0,
       "total": 0
@@ -668,7 +668,7 @@
     {
       "inquiry": "What iconic modernist building at Ciudad Universitaria features a four-sided mural mosaic of natural stones by Juan O'Gorman?",
       "options": [
-        "Central Library (Biblioteca Central)",
+        "Central Library",
         "Rectory Tower",
         "Olympic Stadium",
         "Faculty of Architecture"
@@ -690,7 +690,7 @@
     {
       "inquiry": "Which indigenous Nahua peasant witnessed the apparitions of the Virgin of Guadalupe on Tepeyac Hill in December 1531?",
       "options": [
-        "Juan Diego Cuauhtlatoatzin",
+        "Juan Diego",
         "Bernardino de Sahagún",
         "Cuauhtémoc",
         "Motecuhzoma"
@@ -701,7 +701,7 @@
     {
       "inquiry": "What vast urban forest park in central Mexico City houses an imperial castle and the world-renowned National Museum of Anthropology?",
       "options": [
-        "Chapultepec Forest (Bosque de Chapultepec)",
+        "Chapultepec Forest",
         "Alameda Central",
         "Parque México",
         "Desierto de los Leones"
@@ -723,7 +723,7 @@
     {
       "inquiry": "What monumental 24-ton carved basalt monolith displayed in the National Museum of Anthropology represents the Aztec cosmological calendar?",
       "options": [
-        "Aztec Sun Stone (Piedra del Sol)",
+        "Aztec Sun Stone",
         "Coatlicue statue",
         "Stone of Tizoc",
         "Coyolxauhqui stone"
@@ -745,7 +745,7 @@
     {
       "inquiry": "Which valley and state capital lies at over 2,660 meters elevation, making it the highest state capital in Mexico?",
       "options": [
-        "Toluca de Lerdo",
+        "Toluca",
         "Puebla",
         "Pachuca",
         "Tlaxcala"
@@ -756,7 +756,7 @@
     {
       "inquiry": "What historic botanical garden with magnificent stained-glass artwork by Leopoldo Flores is located in central Toluca?",
       "options": [
-        "Cosmovitral Botanical Garden",
+        "Cosmovitral",
         "Jardín Borda",
         "Jardín Botánico Clavijero",
         "Cactario de Tehuacán"
@@ -767,10 +767,10 @@
     {
       "inquiry": "What famous traditional spicy cured pork sausage specialty is the culinary signature of the city of Toluca?",
       "options": [
-        "Chorizo de Toluca (including Green Chorizo)",
-        "Longaniza",
-        "Cecina",
-        "Machaca"
+        "Chorizo de Toluca",
+        "Longaniza de Valladolid",
+        "Cecina de Yecapixtla",
+        "Machaca norteña"
       ],
       "score": 0,
       "total": 0
@@ -789,7 +789,7 @@
     {
       "inquiry": "Which archaeological site in the State of Mexico features a monolithic temple sanctuary carved directly into living cliff rock for Aztec eagle warriors?",
       "options": [
-        "Malinalco (Cuauhtinchán)",
+        "Malinalco",
         "Calixtlahuaca",
         "Tenayuca",
         "Teotenango"
@@ -811,7 +811,7 @@
     {
       "inquiry": "What historic palace built by the Spanish conquistador in 1526 stands on the main square of Cuernavaca?",
       "options": [
-        "Palace of Cortés (Palacio de Cortés)",
+        "Palace of Cortés",
         "National Palace",
         "Hospicio Cabañas",
         "Palacio de Minería"
@@ -833,7 +833,7 @@
     {
       "inquiry": "What ancient pyramid perched high atop the cliff peak of Tepozteco overlooks the valley of Tepoztlán?",
       "options": [
-        "Pyramid of Tepozteco (El Tepozteco)",
+        "El Tepozteco",
         "Pyramid of the Moon",
         "Temple of Quetzalcoatl",
         "Temple of the Inscriptions"
@@ -877,7 +877,7 @@
     {
       "inquiry": "Which UNESCO World Heritage colonial silver-mining town in Guerrero is world-renowned for its handcrafted sterling silver jewelry?",
       "options": [
-        "Taxco de Alarcón",
+        "Taxco",
         "Guanajuato",
         "Zacatecas",
         "Pachuca"
@@ -888,7 +888,7 @@
     {
       "inquiry": "Which magnificent ultra-baroque (Churrigueresque) church with twin pink sandstone towers dominates the central plaza of Taxco?",
       "options": [
-        "Santa Prisca Church (Templo de Santa Prisca)",
+        "Santa Prisca Church",
         "Church of Santo Domingo",
         "San Francisco Acatepec",
         "Santa María Tonantzintla"
@@ -910,7 +910,7 @@
     {
       "inquiry": "What active volcanic complex near the Pacific coast of Colima and Jalisco is known as the Fire Volcano due to frequent explosive eruptions?",
       "options": [
-        "Volcán de Colima (Volcán de Fuego)",
+        "Volcán de Colima",
         "Nevado de Colima",
         "El Chichón",
         "Popocatépetl"
@@ -965,7 +965,7 @@
     {
       "inquiry": "Which large telescope installation sits near the summit of the Sierra Negra volcano adjacent to Pico de Orizaba?",
       "options": [
-        "Large Millimeter Telescope (Gran Telescopio Milimétrico Alfonso Serrano)",
+        "Large Millimeter Telescope",
         "HAWC Observatory",
         "San Pedro Mártir Observatory",
         "Canary Islands Observatory"
@@ -1031,7 +1031,7 @@
     {
       "inquiry": "Which town in the Sierra Norte of Puebla is famous for apple orchards, clockmaker workshops, and a monumental floral clock in its plaza?",
       "options": [
-        "Zacatlán de las Manzanas",
+        "Zacatlán",
         "Chignahuapan",
         "Cuetzalan",
         "Tetela de Ocampo"
@@ -1042,7 +1042,7 @@
     {
       "inquiry": "Which indigenous mountain town in Puebla, perched in perpetual clouds, is famed for its Sunday indigenous market and flying pole dancers (Voladores)?",
       "options": [
-        "Cuetzalan del Progreso",
+        "Cuetzalan",
         "Pahuatlán",
         "Zacapoaxtla",
         "Huauchinango"
@@ -1053,7 +1053,7 @@
     {
       "inquiry": "What ancient Mesoamerican ritual dance involves four men tied to ropes descending from a 30-meter pole while a musician plays atop?",
       "options": [
-        "Danza de los Voladores (Dance of the Flyers)",
+        "Danza de los Voladores",
         "Danza de los Viejitos",
         "Danza del Venado",
         "Danza de los Quetzales"
@@ -1111,7 +1111,7 @@
       {
         "inquiry": "Quel arc volcanique actif traverse le centre-sud du Mexique de l'océan Pacifique au golfe du Mexique ?",
         "options": [
-          "Ceinture volcanique transmexicaine (Eje Volcánico Transversal)",
+          "Ceinture volcanique transmexicaine",
           "Sierra Madre occidentale",
           "Sierra Madre del Sur",
           "Arc volcanique d'Amérique centrale"
@@ -1120,7 +1120,7 @@
       {
         "inquiry": "Quel est le plus haut sommet et stratovolcan du Mexique culminant à 5 636 mètres ?",
         "options": [
-          "Pic d'Orizaba (Citlaltépetl)",
+          "Pic d'Orizaba",
           "Popocatépetl",
           "Iztaccíhuatl",
           "Nevado de Toluca"
@@ -1165,16 +1165,16 @@
       {
         "inquiry": "Quel volcan mexicain abrite dans son cratère sommital la lagune du Soleil et la lagune de la Lune ?",
         "options": [
-          "Nevado de Toluca (Xinantécatl)",
+          "Nevado de Toluca",
           "Pic d'Orizaba",
           "La Malinche",
-          "Volcan Tacaná"
+          "Volcan Paricutín"
         ]
       },
       {
         "inquiry": "Quelle région de plaines et plateaux fertiles du centre-ouest mexicain est surnommée le grenier à blé du pays ?",
         "options": [
-          "Le Bajío (El Bajío)",
+          "Le Bajío",
           "La Huasteca",
           "La Laguna",
           "Soconusco"
@@ -1192,7 +1192,7 @@
       {
         "inquiry": "Quelle variété d'agave cultivée sur les terres rouges volcaniques de Jalisco est la seule autorisée pour le tequila ?",
         "options": [
-          "Agave bleu (Agave tequilana Weber)",
+          "Agave bleu",
           "Agave americana",
           "Agave potatorum",
           "Henequén"
@@ -1246,7 +1246,7 @@
       {
         "inquiry": "Quelle fabuleuse mine d'argent à Guanajuato a produit à elle seule une part colossale de l'argent mondial durant des siècles ?",
         "options": [
-          "Mine de La Valenciana",
+          "La Valenciana",
           "Mine de Proaño",
           "Real del Monte",
           "Mine de Taxco"
@@ -1255,7 +1255,7 @@
       {
         "inquiry": "Quel grand festival artistique international annuel à Guanajuato célèbre l'héritage de Miguel de Cervantès ?",
         "options": [
-          "Festival international Cervantino",
+          "Festival Cervantino",
           "Guelaguetza",
           "Festival de México",
           "Feria de San Marcos"
@@ -1318,7 +1318,7 @@
       {
         "inquiry": "Quelle capitale du Michoacán est renommée pour son architecture baroque en pierre rose cantera et son aqueduc historique ?",
         "options": [
-          "Morelia (anciennement Valladolid)",
+          "Morelia",
           "Pátzcuaro",
           "Uruapan",
           "Zamora"
@@ -1354,7 +1354,7 @@
       {
         "inquiry": "Quelle technique de pêche traditionnelle aux grands filets en ailes de papillon est pratiquée sur le lac de Pátzcuaro ?",
         "options": [
-          "Filets papillon (Redes de mariposa)",
+          "Redes de mariposa",
           "Pêche en chinampa",
           "Épervier (Atarraya)",
           "Pêche au cormoran"
@@ -1390,10 +1390,10 @@
       {
         "inquiry": "Quel cours d'eau s'échappe du lac de Chapala pour tailler des canyons sauvages vers l'océan Pacifique ?",
         "options": [
-          "Río Grande de Santiago",
+          "Río Santiago",
           "Río Lerma",
           "Río Ameca",
-          "Río Armería"
+          "Río Coahuayana"
         ]
       },
       {
@@ -1426,7 +1426,7 @@
       {
         "inquiry": "Quelle fresque expressionniste maîtresse d'Orozco embrase la coupole de la chapelle de l'Hospicio Cabañas ?",
         "options": [
-          "L'Homme de feu (El Hombre de Fuego)",
+          "L'Homme de feu",
           "Épopée du peuple mexicain",
           "L'Homme au carrefour",
           "Prométhée"
@@ -1444,10 +1444,10 @@
       {
         "inquiry": "Quel faubourg artisanal historique de Guadalajara est réputé pour sa poterie émaillée, son verre soufflé et ses mariachis ?",
         "options": [
-          "Tlaquepaque (et Tonalá)",
+          "Tlaquepaque",
           "Zapopan",
           "Chapala",
-          "Ajijic"
+          "Tlajomulco de Zúñiga"
         ]
       },
       {
@@ -1480,7 +1480,7 @@
       {
         "inquiry": "Quelle est la plus grande pyramide en volume au monde, située à Cholula et surmontée d'une église coloniale espagnole ?",
         "options": [
-          "Grande Pyramide de Cholula (Tlachihualtepetl)",
+          "Grande Pyramide de Cholula",
           "Pyramide du Soleil",
           "Grande Pyramide de Gizeh",
           "El Castillo à Chichen Itza"
@@ -1489,7 +1489,7 @@
       {
         "inquiry": "Quelle cité coloniale fondée en 1531 au pied du Popocatépetl est célèbre pour ses faïences de Talavera et son baroque ?",
         "options": [
-          "Puebla (Puebla de los Ángeles)",
+          "Puebla",
           "Tlaxcala",
           "Cuernavaca",
           "Pachuca"
@@ -1516,7 +1516,7 @@
       {
         "inquiry": "Quelle bataille héroïque du 5 mai 1862 à Puebla a vu l'armée mexicaine repousser les forces expéditionnaires françaises ?",
         "options": [
-          "Bataille de Puebla (Cinco de Mayo)",
+          "Bataille de Puebla",
           "Bataille de Chapultepec",
           "Bataille de Buena Vista",
           "Bataille de Celaya"
@@ -1525,7 +1525,7 @@
       {
         "inquiry": "Quelle gorge volcanique dans l'État de Hidalgo est réputée pour ses orgues basaltiques prismatiques baignés de cascades ?",
         "options": [
-          "Prismas Basálticos de Santa María Regla",
+          "Prismas Basálticos",
           "Barranca del Cobre",
           "Barranca de Metlac",
           "Grutas de Tolantongo"
@@ -1543,7 +1543,7 @@
       {
         "inquiry": "Quelle ville minière du Hidalgo marquée par l'immigration de mineurs de Cornouailles a adopté les tourtes 'pastes' et le football ?",
         "options": [
-          "Mineral del Monte (Real del Monte)",
+          "Real del Monte",
           "Pachuca",
           "Huasca de Ocampo",
           "Zimapán"
@@ -1552,7 +1552,7 @@
       {
         "inquiry": "Quelle capitale toltèque au nord-ouest de Mexico est célèbre pour ses guerriers géants en basalte sculpté appelés Atlantes ?",
         "options": [
-          "Tula (Tollan-Xicocotitlan)",
+          "Tula",
           "Teotihuacan",
           "Calixtlahuaca",
           "Tenayuca"
@@ -1561,7 +1561,7 @@
       {
         "inquiry": "Quel bassin fermé perché à plus de 2 200 mètres d'altitude formait le cœur historique de l'Empire aztèque ?",
         "options": [
-          "Vallée de Mexico (Bassin d'Anáhuac)",
+          "Vallée de Mexico",
           "Vallée de Toluca",
           "Vallée de Puebla-Tlaxcala",
           "Bassin de Cuernavaca"
@@ -1597,7 +1597,7 @@
       {
         "inquiry": "Quel amphibien néoténique fascinant doué d'une régénération cellulaire exceptionnelle est endémique des canaux de Xochimilco ?",
         "options": [
-          "Axolotl (Ambystoma mexicanum)",
+          "Axolotl",
           "Protée anguillard",
           "Ménopome",
           "Salamandre tigrée"
@@ -1606,16 +1606,16 @@
       {
         "inquiry": "Quel saule indigène au port élancé (Ahuejote) était planté sur les berges des chinampas pour ancrer la terre lacustre ?",
         "options": [
-          "Saule de Bonpland (Salix bonplandiana / Ahuejote)",
+          "Saule de Bonpland",
           "Ahuehuete",
-          "Oyamel",
+          "Sapin sacré (oyamel)",
           "Pin de Montezuma"
         ]
       },
       {
         "inquiry": "Quel gigantesque ouvrage d'assèchement inauguré en 1900 sous Porfirio Díaz a évacué les eaux du lac Texcoco vers le bassin de Tula ?",
         "options": [
-          "Grand canal de drainage (Gran Canal del Desagüe)",
+          "Gran Canal del Desagüe",
           "Túnel Emisor Oriente",
           "Tajo de Nochistongo",
           "Digue de Nezahualcóyotl"
@@ -1624,7 +1624,7 @@
       {
         "inquiry": "Quel problème géotechnique majeur frappe Mexico en raison du pompage d'eau dans les sédiments argileux de l'ancien lac ?",
         "options": [
-          "Subsidence et affaissement différentiel du sol",
+          "Subsidence du sol",
           "Effondrements karstiques",
           "Gonflement volcanique",
           "Érosion côtière"
@@ -1633,7 +1633,7 @@
       {
         "inquiry": "Quel volcan a déversé un champ de lave basaltique vers 250 après J.-C., ensevelissant la cité préclassique de Cuicuilco ?",
         "options": [
-          "Volcan Xitle (Pedregal de San Ángel)",
+          "Volcan Xitle",
           "Chichinautzin",
           "Ajusco",
           "Popocatépetl"
@@ -1642,16 +1642,16 @@
       {
         "inquiry": "Quel campus principal de l'UNAM classé au patrimoine mondial de l'UNESCO a été bâti directement sur le champ de lave du Pedregal ?",
         "options": [
-          "Cité universitaire (Ciudad Universitaria)",
-          "FES Acatlán",
-          "UAM Iztapalapa",
-          "IPN Zacatenco"
+          "Ciudad Universitaria",
+          "Campus FES Acatlán",
+          "Campus UAM Iztapalapa",
+          "Campus IPN Zacatenco"
         ]
       },
       {
         "inquiry": "Quelle bibliothèque emblématique du campus de l'UNAM est entièrement recouverte d'une fresque en mosaïque de pierres colorées par Juan O'Gorman ?",
         "options": [
-          "Bibliothèque centrale (Biblioteca Central)",
+          "Bibliothèque centrale",
           "Tour du Rectorat",
           "Stade olympique",
           "Faculté d'architecture"
@@ -1669,7 +1669,7 @@
       {
         "inquiry": "Quel paysan indigène nahua a été le témoin des apparitions de la Vierge de Guadalupe sur la colline du Tepeyac en 1531 ?",
         "options": [
-          "Juan Diego Cuauhtlatoatzin",
+          "Juan Diego",
           "Bernardino de Sahagún",
           "Cuauhtémoc",
           "Moctezuma"
@@ -1678,7 +1678,7 @@
       {
         "inquiry": "Quel immense parc boisé urbain au cœur de Mexico abrite un château impérial et le prestigieux Musée national d'anthropologie ?",
         "options": [
-          "Bois de Chapultepec (Bosque de Chapultepec)",
+          "Bois de Chapultepec",
           "Alameda Central",
           "Parque México",
           "Desierto de los Leones"
@@ -1696,7 +1696,7 @@
       {
         "inquiry": "Quel célèbre disque basaltique sculpté de 24 tonnes conservé à Mexico représente la cosmogonie et les ères du soleil aztèque ?",
         "options": [
-          "Pierre du Soleil (Piedra del Sol)",
+          "Pierre du Soleil",
           "Statue de Coatlicue",
           "Pierre de Tizoc",
           "Monolithe de Coyolxauhqui"
@@ -1714,7 +1714,7 @@
       {
         "inquiry": "Quelle capitale d'État perchée à plus de 2 660 mètres d'altitude dans sa haute vallée est la plus élevée du Mexique ?",
         "options": [
-          "Toluca de Lerdo",
+          "Toluca",
           "Puebla",
           "Pachuca",
           "Tlaxcala"
@@ -1723,7 +1723,7 @@
       {
         "inquiry": "Quel spectaculaire jardin botanique orné d'immenses vitraux d'art créés par Leopoldo Flores illumine le centre de Toluca ?",
         "options": [
-          "Jardin botanique du Cosmovitral",
+          "Cosmovitral",
           "Jardin Borda",
           "Jardin botanique Clavijero",
           "Cactarium de Tehuacán"
@@ -1732,10 +1732,10 @@
       {
         "inquiry": "Quelle saucisse épicée de porc séché, notamment dans sa variante verte aux herbes et piments, est la spécialité de Toluca ?",
         "options": [
-          "Chorizo de Toluca (dont le chorizo vert)",
-          "Longaniza",
-          "Cecina",
-          "Machaca"
+          "Chorizo de Toluca",
+          "Longaniza de Valladolid",
+          "Cecina de Yecapixtla",
+          "Machaca norteña"
         ]
       },
       {
@@ -1750,7 +1750,7 @@
       {
         "inquiry": "Quel site préhispanique spectaculaire présente un sanctuaire circulaire taillé à même la falaise pour l'initiation des guerriers-aigles aztèques ?",
         "options": [
-          "Malinalco (Cuauhtinchán)",
+          "Malinalco",
           "Calixtlahuaca",
           "Tenayuca",
           "Teotenango"
@@ -1768,7 +1768,7 @@
       {
         "inquiry": "Quel palais fortifié bâti en 1526 par le conquistador espagnol domine la place centrale de Cuernavaca avec des fresques de Diego Rivera ?",
         "options": [
-          "Palais de Cortés (Palacio de Cortés)",
+          "Palais de Cortés",
           "Palais national",
           "Hospicio Cabañas",
           "Palais des Mines"
@@ -1786,7 +1786,7 @@
       {
         "inquiry": "Quelle pyramide précolombienne érigée au sommet du piton rocheux du Tepozteco était dédiée au dieu du pulque Ometochtli ?",
         "options": [
-          "Pyramide du Tepozteco (El Tepozteco)",
+          "El Tepozteco",
           "Pyramide de la Lune",
           "Temple de Quetzalcóatl",
           "Temple des Inscriptions"
@@ -1822,7 +1822,7 @@
       {
         "inquiry": "Quelle ville coloniale accrochée à la montagne dans l'État de Guerrero est la capitale mexicaine de l'artisanat de l'argent et de l'orfèvrerie ?",
         "options": [
-          "Taxco de Alarcón",
+          "Taxco",
           "Guanajuato",
           "Zacatecas",
           "Pachuca"
@@ -1831,7 +1831,7 @@
       {
         "inquiry": "Quelle église baroque churrigueresque somptueuse en grès rose financée par le magnat de l'argent José de la Borda illumine Taxco ?",
         "options": [
-          "Église Sainte-Prisque (Templo de Santa Prisca)",
+          "Église Santa Prisca",
           "Église Santo Domingo",
           "San Francisco Acatepec",
           "Santa María Tonantzintla"
@@ -1849,7 +1849,7 @@
       {
         "inquiry": "Quel stratovolcan très actif proche de la côte pacifique entre Colima et Jalisco est surnommé le 'Volcan de feu' ?",
         "options": [
-          "Volcan de Colima (Volcán de Fuego)",
+          "Volcan de Colima",
           "Nevado de Colima",
           "El Chichón",
           "Popocatépetl"
@@ -1876,7 +1876,7 @@
       {
         "inquiry": "Quel édifice en fer préfabriqué démontable commandé en Belgique et conçu par Gustave Eiffel trône au centre d'Orizaba ?",
         "options": [
-          "Palais de fer (Palacio de Hierro)",
+          "Palacio de Hierro",
           "Théâtre Ignacio de la Llave",
           "Gran Hotel",
           "Palacio Cantón"
@@ -1894,7 +1894,7 @@
       {
         "inquiry": "Quel radiotélescope géant parmi les plus hauts et grands du monde est perché sur le volcan Sierra Negra à 4 580 mètres ?",
         "options": [
-          "Grand télescope millimétrique (Gran Telescopio Milimétrico Alfonso Serrano)",
+          "Grand télescope millimétrique",
           "Observatoire HAWC",
           "Observatoire San Pedro Mártir",
           "Télescope des Canaries"
@@ -1921,7 +1921,7 @@
       {
         "inquiry": "Quel cactus colonnaire géant endémique forme d'impressionnantes forêts denses de cierges dans la réserve de Tehuacán ?",
         "options": [
-          "Cactus tetetzo (Neobuxbaumia tetetzo)",
+          "Cactus tetetzo",
           "Saguaro",
           "Cardón",
           "Cactus orgue"
@@ -1948,7 +1948,7 @@
       {
         "inquiry": "Quelle ville de la Sierra Norte de Puebla est célèbre pour ses vergers de pommiers et son horlogerie monumentale mécanique ?",
         "options": [
-          "Zacatlán de las Manzanas",
+          "Zacatlán",
           "Chignahuapan",
           "Cuetzalan",
           "Tetela de Ocampo"
@@ -1957,7 +1957,7 @@
       {
         "inquiry": "Quel village indigène de la montagne de Puebla baigné de brume perpétue le marché dominical traditionnel et les danseurs volants (Voladores) ?",
         "options": [
-          "Cuetzalan del Progreso",
+          "Cuetzalan",
           "Pahuatlán",
           "Zacapoaxtla",
           "Huauchinango"
@@ -1966,7 +1966,7 @@
       {
         "inquiry": "Quel rituel précolombien spectaculaire voit quatre hommes suspendus par les pieds tournoyer autour d'un mât de 30 mètres en descendant ?",
         "options": [
-          "Danse des Voladores (Danza de los Voladores)",
+          "Danse des Voladores",
           "Danse des Viejitos",
           "Danse du Cerf",
           "Danse des Quetzales"

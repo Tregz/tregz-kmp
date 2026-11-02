@@ -19,9 +19,9 @@
     {
       "inquiry": "What is the defining meteorological characteristic of a true monsoon climate system?",
       "options": [
-        "A seasonal reversal of dominant wind directions accompanied by drastic precipitation changes",
-        "Continuous rainfall every single day of the year",
-        "High atmospheric pressure and permanent cloudless skies",
+        "A seasonal reversal of prevailing winds and rainfall",
+        "Continuous heavy rainfall on every single day of the entire calendar year",
+        "High atmospheric pressure and permanently cloudless skies",
         "Sub-zero temperatures during maritime gale storms"
       ],
       "score": 0,
@@ -30,8 +30,8 @@
     {
       "inquiry": "What fundamental physical mechanism drives the powerful summer monsoon over the Indian subcontinent?",
       "options": [
-        "Differential thermal heating between the vast Asian landmass and the Indian Ocean",
-        "Oceanic tidal resonance from lunar gravity",
+        "Differential heating of the Asian landmass and Indian Ocean",
+        "Oceanic tidal resonance driven by the gravitational pull of the Moon",
         "Submarine volcanic degasification",
         "Geomagnetic field shifts along the equator"
       ],
@@ -41,9 +41,9 @@
     {
       "inquiry": "What atmospheric boundary zone of low pressure and converging trade winds migrates northward over South Asia during the boreal summer, triggering monsoon downpours?",
       "options": [
-        "Intertropical Convergence Zone (ITCZ)",
+        "Intertropical Convergence Zone",
         "Polar Front",
-        "Subtropical Jet Stream",
+        "Upper-level subtropical westerly jet",
         "Horse Latitudes"
       ],
       "score": 0,
@@ -85,10 +85,10 @@
     {
       "inquiry": "What geographical factor causes Cherrapunji and Mawsynram to receive such extreme, torrential monsoon rainfall?",
       "options": [
-        "Moisture-laden Bay of Bengal winds are funneled up steep, funnel-shaped gorge slopes of the Meghalaya Plateau",
-        "They sit directly inside an active volcanic caldera",
+        "Bay of Bengal winds are forced up the steep Meghalaya slopes",
+        "They sit directly inside the caldera of an active volcano",
         "They are bordered by warm thermal geysers",
-        "Permanent cyclones remain stationary over the hills"
+        "Permanent cyclones remain stationary over the hills all year"
       ],
       "score": 0,
       "total": 0
@@ -96,7 +96,7 @@
     {
       "inquiry": "What ingenious bio-engineering structures are woven by the indigenous Khasi and Jaintia peoples across Meghalaya to cross raging monsoon torrents?",
       "options": [
-        "Living root bridges (Jingkieng Jri)",
+        "Living root bridges",
         "Bamboo suspension bridges",
         "Liana rope swings",
         "Carved stone aqueducts"
@@ -118,7 +118,7 @@
     {
       "inquiry": "Which mountain range along the western coast of peninsular India acts as a formidable orographic barrier, catching heavy monsoon downpours on its windward slopes?",
       "options": [
-        "Western Ghats (Sahyadri)",
+        "Western Ghats",
         "Eastern Ghats",
         "Vindhya Range",
         "Aravalli Range"
@@ -151,7 +151,7 @@
     {
       "inquiry": "Which monsoon winds, blowing from Central Asia during the boreal winter (October to December), bring essential rains to the Coromandel Coast and Tamil Nadu in southern India?",
       "options": [
-        "Northeast Monsoon (retreating monsoon)",
+        "Northeast Monsoon",
         "Southwest Monsoon",
         "Northwest Monsoon",
         "Equatorial Westerlies"
@@ -184,7 +184,7 @@
     {
       "inquiry": "What monumental subterranean architectural water structures, such as Rani ki Vav and Chand Baori, were developed across northwestern India to collect and preserve monsoon water?",
       "options": [
-        "Stepwells (baolis or vavs)",
+        "Stepwells",
         "Qanats",
         "Norias",
         "Cistern amphorae"
@@ -239,10 +239,10 @@
     {
       "inquiry": "What extraordinary hydrologic phenomenon occurs in Cambodia during the summer monsoon, when the Mekong River forces the Tonle Sap River to reverse its flow?",
       "options": [
-        "The Tonle Sap River flows backwards into Tonle Sap Lake, expanding the lake's surface area fivefold",
-        "The Mekong completely dries out into a sand canyon",
-        "Tonle Sap Lake boils from geothermal venting",
-        "The river changes into a saltwater estuary"
+        "The Tonle Sap reverses into the lake, which swells about fivefold",
+        "The Mekong dries out completely, leaving a dry sandy canyon bed",
+        "The lake boils from geothermal venting beneath its muddy bed",
+        "The river turns into a saltwater estuary as the sea pushes inland"
       ],
       "score": 0,
       "total": 0
@@ -250,7 +250,7 @@
     {
       "inquiry": "What is the regional Chinese name for the persistent, heavy early-summer monsoon rain front that lingers across the Yangtze River valley and southern China?",
       "options": [
-        "Meiyu ('Plum Rains')",
+        "Meiyu",
         "Baiu",
         "Changma",
         "Harmattan"
@@ -261,7 +261,7 @@
     {
       "inquiry": "What is the Japanese name for the early summer monsoon rainy season that sweeps northward across Japan from late May to July?",
       "options": [
-        "Baiu (Tsuyu)",
+        "Baiu",
         "Meiyu",
         "Changma",
         "Kuroshio"
@@ -305,8 +305,8 @@
     {
       "inquiry": "What eastward-propagating pulse of tropical convective clouds and rainfall along the equator significantly influences monsoon active and break cycles over South Asia?",
       "options": [
-        "Madden-Julian Oscillation (MJO)",
-        "Walker Circulation",
+        "Madden-Julian Oscillation",
+        "Pacific Walker Circulation",
         "Hadley Cell",
         "Rossby Waves"
       ],
@@ -360,9 +360,9 @@
     {
       "inquiry": "Which tropical body of water supplies the primary surge of low-level moisture that fuels the North American Monsoon thunderstorms in Arizona and Sonora?",
       "options": [
-        "Gulf of California (Sea of Cortez)",
+        "Gulf of California",
         "Gulf of Mexico",
-        "Caribbean Sea",
+        "Western Caribbean Sea",
         "Hudson Bay"
       ],
       "score": 0,
@@ -371,7 +371,7 @@
     {
       "inquiry": "What seasonal monsoon winds bring the annual 'Wet' season to northern Australia's Top End and Kimberley region between December and March?",
       "options": [
-        "Australian Northwest Monsoon",
+        "Northwest Monsoon",
         "Southeast Trade Winds",
         "Roaring Forties",
         "Southerly Buster"
@@ -382,8 +382,8 @@
     {
       "inquiry": "What dramatic seasonal contrast characterizes the annual climate of Kakadu National Park in Australia's Northern Territory, divided by the Bininj/Mungguy into six distinct seasons?",
       "options": [
-        "Monsoonal torrential flooding ('Gudjewg') transitioning to severe fire-prone drought ('Wurrgeng')",
-        "Subglacial freeze transitioning to mild summer tundra",
+        "Monsoon flooding giving way to fire-prone drought",
+        "Subglacial freeze giving way to a mild, damp summer tundra",
         "Uniform year-round cloud cover with no temperature changes",
         "Permanent desert dust storms without precipitation"
       ],
@@ -393,7 +393,7 @@
     {
       "inquiry": "Which 2,000-year-old mountain agricultural landscape in Luzon, Philippines, was carved into steep slopes to capture mountain springs and monsoon rains for wet-rice cultivation?",
       "options": [
-        "Banaue Rice Terraces (Ifugao)",
+        "Banaue Rice Terraces",
         "Longsheng Rice Terraces",
         "Jatiluwih Terraces",
         "Yuanyang Terraces"
@@ -426,7 +426,7 @@
     {
       "inquiry": "What is the primary food crop in monsoon Asia, sustaining over three billion people and heavily reliant on flooded paddies during the rainy season?",
       "options": [
-        "Rice (Oryza sativa)",
+        "Rice",
         "Wheat",
         "Maize",
         "Millet"
@@ -448,8 +448,8 @@
     {
       "inquiry": "Which river in Myanmar (Burma) flows 2,288 kilometers south from the eastern Himalayas, creating a massive agricultural delta that floods extensively during the summer monsoon?",
       "options": [
-        "Irrawaddy River (Ayeyarwady)",
-        "Salween River",
+        "Irrawaddy River",
+        "Salween (Thanlwin) River",
         "Chindwin River",
         "Sittang River"
       ],
@@ -525,9 +525,9 @@
     {
       "inquiry": "Which South American seasonal weather phenomenon funnels warm, humid equatorial Atlantic air across the Amazon basin southward into the Gran Chaco and La Plata basins?",
       "options": [
-        "South American Monsoon System (SAMS)",
+        "South American Monsoon",
         "El Niño Modoki",
-        "Pampero",
+        "Cold Pampero southerly wind",
         "Zonda wind"
       ],
       "score": 0,
@@ -558,7 +558,7 @@
     {
       "inquiry": "Which high-speed, cross-equatorial atmospheric jet stream transports massive moisture across the western Indian Ocean toward India during the summer monsoon?",
       "options": [
-        "Somali Jet (Findlater Jet)",
+        "Somali Jet",
         "Subtropical Jet",
         "Polar Jet",
         "African Easterly Jet"
@@ -624,8 +624,8 @@
     {
       "inquiry": "Which segmented monsoon waterfall near Cherrapunji cascades in seven distinct torrents down the southern limestone cliffs of the Meghalaya plateau?",
       "options": [
-        "Seven Sisters Falls (Nohsngithiang Falls)",
-        "Elephant Falls",
+        "Seven Sisters Falls",
+        "Elephant Falls of Shillong",
         "Kynrem Falls",
         "Langshiang Falls"
       ],
@@ -690,7 +690,7 @@
     {
       "inquiry": "What traditional Bangladeshi hydroponic farming innovation involves weaving water hyacinths into floating compost mats (baira) to cultivate vegetables on flooded monsoon waters?",
       "options": [
-        "Floating agriculture (dhapkhe / baira)",
+        "Floating agriculture",
         "Chinampa gardening",
         "Waru Waru raised beds",
         "Subak irrigation"
@@ -767,7 +767,7 @@
     {
       "inquiry": "Which classical 5th-century Sanskrit poem by Kalidasa follows an exiled spirit who enlists a passing monsoon rain cloud to carry a love message northward across India?",
       "options": [
-        "Meghadūta ('The Cloud Messenger')",
+        "Meghaduta",
         "Shakuntala",
         "Gitagovinda",
         "Raghuvamsha"
@@ -822,7 +822,7 @@
     {
       "inquiry": "Which iconic giant cactus species of the Sonoran Desert uses a shallow network of accordion-ribbed roots to absorb and store hundreds of gallons of water during brief monsoon storms?",
       "options": [
-        "Saguaro (Carnegiea gigantea)",
+        "Saguaro",
         "Organ pipe cactus",
         "Cardón",
         "Prickly pear"
@@ -833,9 +833,9 @@
     {
       "inquiry": "Which desert-dwelling amphibian of the North American Southwest remains buried up to three feet underground in a protective cocoon for ten months, emerging only when monsoon rains soak the soil?",
       "options": [
-        "Couch's spadefoot toad (Scaphiopus couchii)",
+        "Couch's spadefoot toad",
         "Colorado River toad",
-        "Sonoran desert toad",
+        "Great Plains narrow-mouthed toad",
         "Red-spotted toad"
       ],
       "score": 0,
@@ -866,8 +866,8 @@
     {
       "inquiry": "How do extensive urban heat islands in Asian megacities like Mumbai, Delhi, and Manila affect incoming monsoon convective thunderstorm systems?",
       "options": [
-        "They intensify localized convective updrafts, increasing the frequency of catastrophic urban cloudbursts",
-        "They completely disperse all rain clouds before precipitation falls",
+        "They intensify local updrafts, making urban cloudbursts more frequent",
+        "They completely disperse all rain clouds before any precipitation can fall",
         "They transform liquid monsoon rain into frozen sleet",
         "They reverse regional trade winds permanently"
       ],
@@ -877,10 +877,10 @@
     {
       "inquiry": "What major risk do atmospheric scientists highlight regarding proposed solar radiation management (stratospheric aerosol injection) geoengineering?",
       "options": [
-        "Unintended disruption of regional monsoon precipitation cycles, threatening food supplies for billions",
+        "Disruption of regional monsoon rainfall, threatening food supplies",
         "Permanent global darkness within weeks",
         "The boiling of equatorial oceans",
-        "The total cessation of atmospheric wind circulation"
+        "The total cessation of atmospheric wind circulation across the planet"
       ],
       "score": 0,
       "total": 0
@@ -1120,17 +1120,17 @@
       {
         "inquiry": "Quelle est la caractéristique météorologique fondamentale d'un véritable régime climatique de mousson ?",
         "options": [
-          "Une inversion saisonnière de la direction des vents dominants accompagnée de forts contrastes de précipitations",
+          "Une inversion saisonnière des vents dominants et des pluies",
           "Des pluies torrentielles continues chaque jour de l'année",
-          "Une haute pression permanente et un ciel sans nuage",
+          "Une haute pression atmosphérique permanente et un ciel toujours sans nuage",
           "Des températures négatives lors des tempêtes maritimes"
         ]
       },
       {
         "inquiry": "Quel mécanisme physique fondamental est le moteur de la puissante mousson d'été sur le sous-continent indien ?",
         "options": [
-          "Le réchauffement thermique différentiel entre la masse continentale asiatique et l'océan Indien",
-          "La résonance des marées océaniques due à la gravité lunaire",
+          "Le réchauffement différentiel du continent asiatique et de l'océan Indien",
+          "La résonance des marées océaniques due à l'attraction gravitationnelle de la Lune",
           "Le dégazage volcanique sous-marin",
           "Des fluctuations du champ géomagnétique à l'équateur"
         ]
@@ -1138,9 +1138,9 @@
       {
         "inquiry": "Quelle zone atmosphérique de basse pression et de convergence des alizés migre vers le nord au-dessus de l'Asie du Sud en été boréal, déclenchant les pluies de mousson ?",
         "options": [
-          "La zone de convergence intertropicale (ZCIT)",
+          "La zone de convergence intertropicale",
           "Le front polaire",
-          "Le courant-jet subtropical",
+          "Le courant-jet subtropical d'ouest d'altitude",
           "Les latitudes des chevaux"
         ]
       },
@@ -1174,16 +1174,16 @@
       {
         "inquiry": "Quel facteur géographique explique que Cherrapunji et Mawsynram reçoivent des pluies de mousson aussi diluviennes ?",
         "options": [
-          "Les vents humides du golfe du Bengale sont canalisés et forcés de s'élever contre les parois abruptes du plateau du Meghalaya",
+          "Les vents du Bengale butent sur les pentes abruptes du Meghalaya",
           "Ils se situent au fond d'une caldeira volcanique active",
           "Ils sont bordés de geysers thermiques chauds",
-          "Des cyclones permanents stationnent sur les collines"
+          "Des cyclones permanents stationnent sur les collines toute l'année"
         ]
       },
       {
         "inquiry": "Quels ouvrages remarquables de génie végétal sont tressés par les peuples khasi et jaintia au Meghalaya pour franchir les torrents impétueux de la mousson ?",
         "options": [
-          "Les ponts de racines vivantes (Jingkieng Jri)",
+          "Les ponts de racines vivantes",
           "Les ponts suspendus en bambou",
           "Les passerelles de lianes",
           "Les aqueducs de pierre taillée"
@@ -1201,7 +1201,7 @@
       {
         "inquiry": "Quelle chaîne de montagnes longeant la côte ouest de l'Inde agit comme une barrière orographique majeure, arrêtant les pluies de mousson sur son versant maritime ?",
         "options": [
-          "Les Ghats occidentaux (Sahyadri)",
+          "Les Ghats occidentaux",
           "Les Ghats orientaux",
           "Les monts Vindhya",
           "La chaîne des Aravalli"
@@ -1228,7 +1228,7 @@
       {
         "inquiry": "Quels vents de mousson, soufflant d'Asie centrale pendant l'hiver boréal, apportent des pluies vitales à la côte de Coromandel et au Tamil Nadu dans le sud de l'Inde ?",
         "options": [
-          "La mousson de nord-est (mousson d'hiver)",
+          "La mousson de nord-est",
           "La mousson de sud-ouest",
           "La mousson de nord-ouest",
           "Les vents d'ouest équatoriaux"
@@ -1255,7 +1255,7 @@
       {
         "inquiry": "Quels monuments architecturaux souterrains, comme Rani ki Vav et Chand Baori, ont été bâtis dans le nord-ouest de l'Inde pour recueillir et conserver les eaux de mousson ?",
         "options": [
-          "Les puits à degrés (baolis ou vavs)",
+          "Les puits à degrés",
           "Les qanats",
           "Les norias",
           "Les citernes amphores"
@@ -1300,16 +1300,16 @@
       {
         "inquiry": "Quel phénomène hydrologique extraordinaire se produit au Cambodge lorsque la crue du Mékong force la rivière Tonlé Sap à inverser son cours ?",
         "options": [
-          "La rivière Tonlé Sap s'écoule à l'envers vers le lac Tonlé Sap, multipliant sa superficie par cinq",
+          "Le Tonlé Sap s'inverse vers le lac, dont la surface quintuple",
           "Le Mékong s'assèche totalement en canyon de sable",
           "Le lac Tonlé Sap entre en ébullition géothermique",
-          "La rivière se transforme en estuaire d'eau salée"
+          "La rivière se transforme en estuaire salé sous la poussée de la mer"
         ]
       },
       {
         "inquiry": "Quel est le nom régional chinois de la saison des pluies de début d'été qui s'attarde sur la vallée du fleuve Yangtsé et le sud de la Chine ?",
         "options": [
-          "Meiyu ('les pluies des prunes')",
+          "Meiyu",
           "Baiu",
           "Changma",
           "L'harmattan"
@@ -1318,7 +1318,7 @@
       {
         "inquiry": "Quel est le nom japonais de la saison des pluies de mousson du début d'été qui balaie le Japon de fin mai à juillet ?",
         "options": [
-          "Le baiu (tsuyu)",
+          "Le baiu",
           "Le meiyu",
           "Le changma",
           "Le kuroshio"
@@ -1354,8 +1354,8 @@
       {
         "inquiry": "Quelle onde tropicale de nuages convectifs et de pluies se propageant vers l'est le long de l'équateur régule les cycles d'activité et de pause de la mousson ?",
         "options": [
-          "L'oscillation de Madden-Julian (MJO)",
-          "La circulation de Walker",
+          "L'oscillation de Madden-Julian",
+          "La circulation de Walker du Pacifique",
           "La cellule de Hadley",
           "Les ondes de Rossby"
         ]
@@ -1399,16 +1399,16 @@
       {
         "inquiry": "Quelle étendue d'eau tropicale fournit la poussée principale d'humidité alimentant les orages de la mousson nord-américaine en Arizona et au Sonora ?",
         "options": [
-          "Le golfe de Californie (mer de Cortés)",
+          "Le golfe de Californie",
           "Le golfe du Mexique",
-          "La mer des Caraïbes",
+          "La mer des Caraïbes occidentale",
           "La baie d'Hudson"
         ]
       },
       {
         "inquiry": "Quels vents de mousson saisonniers apportent la saison des pluies ('The Wet') dans le Top End et le Kimberley au nord de l'Australie entre décembre et mars ?",
         "options": [
-          "La mousson australienne de nord-ouest",
+          "La mousson de nord-ouest",
           "Les alizés de sud-est",
           "Les quarantièmes rugissants",
           "Le Southerly Buster"
@@ -1417,8 +1417,8 @@
       {
         "inquiry": "Quel contraste saisissant caractérise le parc national de Kakadu en Australie, divisé par les peuples aborigènes en six saisons traditionnelles distinctes ?",
         "options": [
-          "Des inondations de mousson massives ('Gudjewg') suivies d'une sévère sécheresse propice aux feux ('Wurrgeng')",
-          "Un gel sous-glaciaire suivi d'une toundra d'été douce",
+          "Des crues de mousson suivies d'une sécheresse propice aux feux",
+          "Un gel sous-glaciaire suivi d'une toundra estivale douce et humide",
           "Une couverture nuageuse uniforme sans variations thermiques",
           "Des tempêtes de sable permanentes sans aucune pluie"
         ]
@@ -1426,8 +1426,8 @@
       {
         "inquiry": "Quel paysage agricole montagnard vieux de 2 000 ans à Luçon aux Philippines a été sculpté à flanc de montagne pour capter les pluies de mousson pour la riziculture ?",
         "options": [
-          "Les rizières en terrasses de Banaue (Ifugao)",
-          "Les rizières de Longsheng",
+          "Les rizières en terrasses de Banaue",
+          "Les rizières en terrasses de Longsheng",
           "Les terrasses de Jatiluwih",
           "Les rizières de Yuanyang"
         ]
@@ -1453,7 +1453,7 @@
       {
         "inquiry": "Quelle est la principale céréale nourricière de l'Asie des moussons, nourrissant plus de trois milliards de personnes grâce aux rizières inondées en saison des pluies ?",
         "options": [
-          "Le riz (Oryza sativa)",
+          "Le riz",
           "Le blé",
           "Le maïs",
           "Le millet"
@@ -1471,8 +1471,8 @@
       {
         "inquiry": "Quel grand fleuve de Birmanie (Myanmar) s'écoule sur 2 288 km depuis l'Himalaya oriental, formant un immense delta agricole inondé par la mousson estivale ?",
         "options": [
-          "Le fleuve Irrawaddy (Ayeyarwady)",
-          "Le fleuve Salouen",
+          "Le fleuve Irrawaddy",
+          "Le fleuve Salouen (Thanlwin)",
           "La rivière Chindwin",
           "La rivière Sittang"
         ]
@@ -1534,9 +1534,9 @@
       {
         "inquiry": "Quel système météorologique saisonnier d'Amérique du Sud achemine l'air équatorial humide de l'Amazonie vers le sud jusque dans le Gran Chaco et le bassin de la Plata ?",
         "options": [
-          "Le système de mousson sud-américain (SAMS)",
+          "La mousson sud-américaine",
           "El Niño Modoki",
-          "Le pampero",
+          "Le vent froid de sud pampero",
           "Le vent de Zonda"
         ]
       },
@@ -1561,7 +1561,7 @@
       {
         "inquiry": "Quel courant-jet atmosphérique transéquatorial rapide transporte d'immenses masses d'humidité à travers l'océan Indien vers l'Inde en été ?",
         "options": [
-          "Le courant-jet de Somalie (jet de Findlater)",
+          "Le courant-jet de Somalie",
           "Le courant-jet subtropical",
           "Le courant-jet polaire",
           "Le courant-jet est-africain"
@@ -1579,7 +1579,7 @@
       {
         "inquiry": "Quel terme météorologique désigne une période d'accalmie sèche prolongée de plusieurs semaines en pleine saison de mousson d'été sur l'Inde ?",
         "options": [
-          "Une pause de mousson (monsoon break)",
+          "Une pause de mousson",
           "Une poussée de mousson",
           "Le déclenchement de la mousson",
           "Le retrait de la mousson"
@@ -1588,7 +1588,7 @@
       {
         "inquiry": "Quel événement météorologique extrême consiste en une averse localisée déversant plus de 100 mm de pluie en une heure, provoquant des crues subites dévastatrices ?",
         "options": [
-          "Un crève-cœur (cloudburst)",
+          "Une trombe d'eau",
           "Une microrafale",
           "Une ligne de grains",
           "Un haboob"
@@ -1615,8 +1615,8 @@
       {
         "inquiry": "Quelle cascade de mousson près de Cherrapunji dévale les falaises calcaires du plateau du Meghalaya en sept torrents distincts ?",
         "options": [
-          "Les chutes des Sept Sœurs (Nohsngithiang)",
-          "Les chutes de l'Éléphant",
+          "Les chutes des Sept Sœurs",
+          "Les chutes de l'Éléphant de Shillong",
           "Les chutes de Kynrem",
           "Les chutes de Langshiang"
         ]
@@ -1669,9 +1669,9 @@
       {
         "inquiry": "Quelle méthode agricole traditionnelle au Bangladesh consiste à tresser des jacinthes d'eau en radeaux flottants (baira) pour cultiver des légumes pendant les inondations de mousson ?",
         "options": [
-          "L'agriculture flottante (baira)",
+          "L'agriculture flottante",
           "Les chinampas",
-          "Les waru waru",
+          "Les buttes surélevées waru waru",
           "L'irrigation subak"
         ]
       },
@@ -1732,7 +1732,7 @@
       {
         "inquiry": "Quel chef-d'œuvre poétique sanskrit du Ve siècle de Kalidasa met en scène un esprit en exil qui charge un nuage de mousson de porter un message d'amour à son épouse ?",
         "options": [
-          "Meghaduta ('Le Nuage messager')",
+          "Meghaduta",
           "Shakuntala",
           "Gitagovinda",
           "Raghuvamsha"
@@ -1777,7 +1777,7 @@
       {
         "inquiry": "Quelle espèce emblématique de cactus géant du désert de Sonora utilise des racines superficielles pour absorber et stocker des centaines de litres d'eau d'orages de mousson ?",
         "options": [
-          "Le saguaro (Carnegiea gigantea)",
+          "Le saguaro",
           "Le cactus tuyau d'orgue",
           "Le cardón",
           "Le nopal"
@@ -1786,9 +1786,9 @@
       {
         "inquiry": "Quel amphibien du sud-ouest nord-américain reste enfoui sous terre pendant dix mois dans un cocon protecteur et n'émerge que lorsque les pluies de mousson détrempent le sol ?",
         "options": [
-          "Le crapaud pied-en-bêche de Couch (Scaphiopus couchii)",
+          "Le crapaud pied-en-bêche de Couch",
           "Le crapaud du fleuve Colorado",
-          "Le crapaud du désert de Sonora",
+          "Le crapaud à bouche étroite des Grandes Plaines",
           "Le crapaud à taches rouges"
         ]
       },
@@ -1813,8 +1813,8 @@
       {
         "inquiry": "Comment les îlots de chaleur urbains des mégapoles asiatiques comme Mumbai, Delhi et Manille influent-ils sur les orages convectifs de mousson ?",
         "options": [
-          "Ils renforcent les courants ascendants convectifs, augmentant la fréquence d'averses torrentielles urbaines",
-          "Ils dissipent totalement les nuages de pluie avant qu'ils ne se déversent",
+          "Ils renforcent les ascendances locales et multiplient les averses urbaines",
+          "Ils dissipent totalement les nuages de pluie avant que la moindre précipitation ne tombe",
           "Ils transforment la pluie de mousson en grésil",
           "Ils inversent définitivement les alizés régionaux"
         ]
@@ -1822,10 +1822,10 @@
       {
         "inquiry": "Quel risque majeur les climatologues soulignent-ils concernant la géo-ingénierie par injection d'aérosols stratosphériques ?",
         "options": [
-          "Une perturbation imprévisible des régimes de mousson menaçant la sécurité alimentaire de milliards de personnes",
+          "Une perturbation des pluies de mousson menaçant l'alimentation",
           "Une obscurité mondiale permanente en quelques semaines",
           "L'ébullition des eaux océaniques équatoriales",
-          "L'arrêt total de la circulation des vents atmosphériques"
+          "L'arrêt total de la circulation des vents atmosphériques sur toute la planète"
         ]
       },
       {
@@ -1993,7 +1993,7 @@
       {
         "inquiry": "Quel arbre à résine aromatique précieuse (Boswellia sacra) prospère sur les falaises calcaires du Dhofar à Oman grâce aux brumes de la mousson du Khareef ?",
         "options": [
-          "L'arbre à encens (Boswellia sacra)",
+          "L'arbre à encens",
           "L'arbre à myrrhe",
           "Le dragonnier",
           "Le copal"
