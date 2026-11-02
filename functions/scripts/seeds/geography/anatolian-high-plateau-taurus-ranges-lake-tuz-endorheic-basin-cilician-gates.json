@@ -31,9 +31,9 @@
       "inquiry": "What percentage of Turkey's commercially consumed salt is harvested from the vast salt crust of Lake Tuz?",
       "options": [
         "Over 60 Percent",
-        "About 10 Percent",
+        "Roughly 10 Percent",
         "Under 5 Percent",
-        "100 Percent"
+        "All of It (100%)"
       ],
       "score": 0,
       "total": 0
@@ -558,9 +558,9 @@
     {
       "inquiry": "What is the average elevation of the central plateau of Anatolia above sea level?",
       "options": [
-        "900 To 1,200 Meters",
-        "200 To 400 Meters",
-        "2,500 To 3,000 Meters",
+        "Between 900 and 1,200 Meters",
+        "Between 200 and 400 Meters",
+        "Between 2,500 and 3,000 Meters",
         "Below Sea Level"
       ],
       "score": 0,
@@ -571,7 +571,7 @@
       "options": [
         "Over 32 Percent Salinity",
         "About 3.5 Percent Salinity",
-        "12 Percent Salinity",
+        "Near 12 Percent Salinity",
         "Freshwater (Under 0.5%)"
       ],
       "score": 0,
@@ -1109,7 +1109,7 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le nom turc de la grande chaine montagneuse bordant le sud du plateau anatolien le long de la Mediterranee ?",
+        "inquiry": "Quel est le nom turc de la grande chaîne montagneuse bordant le sud du plateau anatolien le long de la Méditerranée ?",
         "options": [
           "Toros Dağları",
           "Pontik Dağları",
@@ -1118,70 +1118,70 @@
         ]
       },
       {
-        "inquiry": "Quel est le nom du grand lac sale endoreique d'Anatolie centrale, deuxieme plus vaste lac de Turquie ?",
+        "inquiry": "Quel est le nom du grand lac salé endoréique d'Anatolie centrale, deuxième plus vaste lac de Turquie ?",
         "options": [
           "Le Lac Tuz (Tuz Gölü)",
           "Le Lac de Van (Van Gölü)",
-          "Le Lac de Beysehir",
-          "Le Lac d'Egirdir"
+          "Le Lac de Beyşehir",
+          "Le Lac d'Eğirdir"
         ]
       },
       {
-        "inquiry": "Quel pourcentage du sel consomme en Turquie est recolte sur les vastes croutes de sel du lac Tuz ?",
+        "inquiry": "Quel pourcentage du sel consommé en Turquie est récolté sur les vastes croûtes de sel du lac Tuz ?",
         "options": [
           "Plus de 60 Pour Cent",
           "Environ 10 Pour Cent",
           "Moins de 5 Pour Cent",
-          "100 Pour Cent"
+          "La Totalité (100 %)"
         ]
       },
       {
-        "inquiry": "Quel echassier utilise les îlots de sel isoles du lac Tuz comme principale colonie de reproduction en Mediterranee ?",
+        "inquiry": "Quel échassier utilise les îlots de sel isolés du lac Tuz comme principale colonie de reproduction en Méditerranée ?",
         "options": [
           "Le Flamant Rose",
-          "Le Pelican Frise",
+          "Le Pélican Frisé",
           "La Cigogne Blanche",
           "La Spatule Blanche"
         ]
       },
       {
-        "inquiry": "Quel col historique des monts Taurus, appele Gulek Bogazi en turc, relie l'Anatolie centrale a la plaine cilicienne ?",
+        "inquiry": "Quel col historique des monts Taurus, appelé Gülek Boğazı en turc, relie l'Anatolie centrale à la plaine cilicienne ?",
         "options": [
           "Les Portes de Cilicie",
           "La Porte de Fer",
-          "Le Defile des Thermopyles",
+          "Le Défilé des Thermopyles",
           "Le Col de Bolan"
         ]
       },
       {
-        "inquiry": "Quel conquerant est tombe gravement malade apres s'être baigne dans le Cydnus a Tarse en 333 av. J.-C. apres les Portes de Cilicie ?",
+        "inquiry": "Quel conquérant est tombé gravement malade après s'être baigné dans le Cydnus à Tarse en 333 av. J.-C. après les Portes de Cilicie ?",
         "options": [
           "Alexandre le Grand",
-          "Jules Cesar",
+          "Jules César",
           "Cyrus le Jeune",
           "Hannibal Barca"
         ]
       },
       {
-        "inquiry": "Quelle plaine alluviale fertile s'etend au sud des Portes de Cilicie, formee par les deltas du Seyhan et du Ceyhan ?",
+        "inquiry": "Quelle plaine alluviale fertile s'étend au sud des Portes de Cilicie, formée par les deltas du Seyhan et du Ceyhan ?",
         "options": [
-          "La Cukurova (Plaine de Cilicie)",
+          "La Çukurova (Plaine de Cilicie)",
           "La Plaine d'Antalya",
           "La Plaine de Bafra",
-          "La Plaine du Graben du Buyuk Menderes"
+          "La Plaine du Graben du Büyük Menderes"
         ]
       },
       {
-        "inquiry": "Quel est le plus long cours d'eau coulant entierement en Turquie, decrivant un vaste arc a travers le plateau vers la mer Noire ?",
+        "inquiry": "Quel est le plus long cours d'eau coulant entièrement en Turquie, décrivant un vaste arc à travers le plateau vers la mer Noire ?",
         "options": [
           "Le Kizilirmak (Fleuve Rouge)",
-          "La Riviere Sakarya",
+          "La Rivière Sakarya",
           "Le Fleuve Seyhan",
           "L'Euphrate"
         ]
       },
       {
-        "inquiry": "Quel est le point culminant du massif de l'Aladaglar dans le Taurus central, s'elevant a 3 756 metres ?",
+        "inquiry": "Quel est le point culminant du massif de l'Aladağlar dans le Taurus central, s'élevant à 3 756 mètres ?",
         "options": [
           "Le Pic Demirkazik",
           "Le Mont Erciyes",
@@ -1190,43 +1190,43 @@
         ]
       },
       {
-        "inquiry": "Quel imposant stratovolcan dominant Kayseri dans l'est du plateau anatolien culmine a 3 917 metres ?",
+        "inquiry": "Quel imposant stratovolcan dominant Kayseri dans l'est du plateau anatolien culmine à 3 917 mètres ?",
         "options": [
           "Le Mont Erciyes",
           "Le Mont Hasan",
           "Le Mont Ararat",
-          "Le Mont Karacadag"
+          "Le Mont Karacadağ"
         ]
       },
       {
-        "inquiry": "Quel stratovolcan a double sommet du sud-ouest du plateau fournissait de l'obsidienne a la cite neolithique de Catalhoyuk ?",
+        "inquiry": "Quel stratovolcan à double sommet du sud-ouest du plateau fournissait de l'obsidienne à la cité néolithique de Çatalhöyük ?",
         "options": [
           "Le Mont Hasan",
           "Le Mont Erciyes",
           "Le Mont Melendiz",
-          "Gollu Dag"
+          "Göllü Dağ"
         ]
       },
       {
-        "inquiry": "Quelle celebre region classee a l'UNESCO sur le plateau anatolien presente des cheminees de fees et des eglises troglodytiques ?",
+        "inquiry": "Quelle célèbre région classée à l'UNESCO sur le plateau anatolien présente des cheminées de fées et des églises troglodytiques ?",
         "options": [
           "La Cappadoce",
           "Pamukkale",
-          "Ephese",
-          "Le Nemrut Dagi"
+          "Éphèse",
+          "Le Nemrut Dağı"
         ]
       },
       {
-        "inquiry": "Quelle cite souterraine a plusieurs etages creusee dans l'ignimbrite en Cappadoce pouvait abriter 20 000 personnes ?",
+        "inquiry": "Quelle cité souterraine à plusieurs étages creusée dans l'ignimbrite en Cappadoce pouvait abriter 20 000 personnes ?",
         "options": [
-          "La Cite Souterraine de Derinkuyu",
+          "La Cité Souterraine de Derinkuyu",
           "Kaymakli",
-          "Ozkonak",
+          "Özkonak",
           "Tatlarin"
         ]
       },
       {
-        "inquiry": "Quelle est la capitale de la Turquie moderne, situee au nord-ouest du plateau d'Anatolie centrale ?",
+        "inquiry": "Quelle est la capitale de la Turquie moderne, située au nord-ouest du plateau d'Anatolie centrale ?",
         "options": [
           "Ankara",
           "Istanbul",
@@ -1235,16 +1235,16 @@
         ]
       },
       {
-        "inquiry": "Quel site archeologique de la plaine de Konya datant de 7500 av. J.-C. est l'une des plus anciennes proto-cites connues ?",
+        "inquiry": "Quel site archéologique de la plaine de Konya datant de 7500 av. J.-C. est l'une des plus anciennes proto-cités connues ?",
         "options": [
-          "Catalhoyuk",
-          "Gobekli Tepe",
+          "Çatalhöyük",
+          "Göbekli Tepe",
           "Hattousa",
           "Troie"
         ]
       },
       {
-        "inquiry": "Quelle ville du sud du plateau est le foyer spirituel du poete mystique soufi Djalal al-Din Rumi et des derviches tourneurs ?",
+        "inquiry": "Quelle ville du sud du plateau est le foyer spirituel du poète mystique soufi Djalal al-Din Rumi et des derviches tourneurs ?",
         "options": [
           "Konya",
           "Kayseri",
@@ -1253,25 +1253,25 @@
         ]
       },
       {
-        "inquiry": "Quel est le plus grand lac d'eau douce de Turquie, situe dans la region des lacs au nord du Taurus occidental ?",
+        "inquiry": "Quel est le plus grand lac d'eau douce de Turquie, situé dans la région des lacs au nord du Taurus occidental ?",
         "options": [
-          "Le Lac de Beysehir",
-          "Le Lac d'Egirdir",
+          "Le Lac de Beyşehir",
+          "Le Lac d'Eğirdir",
           "Le Lac Tuz",
           "Le Lac de Burdur"
         ]
       },
       {
-        "inquiry": "Quel lac d'eau douce turquoise de la province d'Isparta abrite la cite pittoresque d'Egirdir bantie sur un isthme ?",
+        "inquiry": "Quel lac d'eau douce turquoise de la province d'Isparta abrite la cité pittoresque d'Eğirdir bâtie sur un isthme ?",
         "options": [
-          "Le Lac d'Egirdir",
-          "Le Lac de Beysehir",
+          "Le Lac d'Eğirdir",
+          "Le Lac de Beyşehir",
           "Le Lac Salda",
-          "Le Lac d'Aksehir"
+          "Le Lac d'Akşehir"
         ]
       },
       {
-        "inquiry": "Quel lac de cratere du sud-ouest anatolien est surnomme les 'Maldives turques' pour ses sables blancs d'hydromagnesite ?",
+        "inquiry": "Quel lac de cratère du sud-ouest anatolien est surnommé les « Maldives turques » pour ses sables blancs d'hydromagnésite ?",
         "options": [
           "Le Lac Salda",
           "Le Lac Tuz",
@@ -1280,34 +1280,34 @@
         ]
       },
       {
-        "inquiry": "Pourquoi la NASA a-t-elle etudie les sediments mineraux et microbialites du lac Salda en Turquie ?",
+        "inquiry": "Pourquoi la NASA a-t-elle étudié les sédiments minéraux et microbialites du lac Salda en Turquie ?",
         "options": [
-          "Comme Analogue Martien du Cratere Jezero",
+          "Comme Analogue Martien du Cratère Jezero",
           "Pour Tester des Foreuses Lunaires",
-          "Pour Etudier la Chemosynthese Abyssale",
-          "Pour Mesurer l'Epaisseur de Glace Arctique"
+          "Pour Étudier la Chémosynthèse Abyssale",
+          "Pour Mesurer l'Épaisseur de Glace Arctique"
         ]
       },
       {
-        "inquiry": "Quel terme geologique turc designe les gouffres d'effondrement karstiques cylindriques qui s'ouvrent dans la plaine de Konya ?",
+        "inquiry": "Quel terme géologique turc désigne les gouffres d'effondrement karstiques cylindriques qui s'ouvrent dans la plaine de Konya ?",
         "options": [
           "Un Obruk",
           "Une Doline",
-          "Un Cenote",
+          "Un Cénote",
           "Un Polje"
         ]
       },
       {
-        "inquiry": "Dans quel fleuve du sud de la Turquie l'empereur Frederic Barberousse s'est-il noye lors de la troisieme croisade en 1190 ?",
+        "inquiry": "Dans quel fleuve du sud de la Turquie l'empereur Frédéric Barberousse s'est-il noyé lors de la troisième croisade en 1190 ?",
         "options": [
-          "Le Fleuve Goksu",
+          "Le Fleuve Göksu",
           "Le Fleuve Seyhan",
           "Le Fleuve Ceyhan",
           "Le Kizilirmak"
         ]
       },
       {
-        "inquiry": "Quelle capitale de l'Age du Bronze de l'Empire hittite est situee sur le plateau anatolien pres de Bogazkale ?",
+        "inquiry": "Quelle capitale de l'Âge du Bronze de l'Empire hittite est située sur le plateau anatolien près de Boğazkale ?",
         "options": [
           "Hattousa",
           "Gordion",
@@ -1316,7 +1316,7 @@
         ]
       },
       {
-        "inquiry": "Quelle ancienne capitale du royaume phrygien en Anatolie centrale etait la cite du roi Midas et du Noeud Gordien ?",
+        "inquiry": "Quelle ancienne capitale du royaume phrygien en Anatolie centrale était la cité du roi Midas et du Nœud Gordien ?",
         "options": [
           "Gordion",
           "Hattousa",
@@ -1325,34 +1325,34 @@
         ]
       },
       {
-        "inquiry": "Quelle est la classification climatique dominante de l'interieur du plateau anatolien ?",
+        "inquiry": "Quelle est la classification climatique dominante de l'intérieur du plateau anatolien ?",
         "options": [
           "Le Climat Semi-Aride de Steppe",
-          "Le Climat Mediterraneen",
+          "Le Climat Méditerranéen",
           "Le Climat Subtropical Humide",
-          "Le Climat Subarctique de Taiga"
+          "Le Climat Subarctique de Taïga"
         ]
       },
       {
-        "inquiry": "Quel surnom traditionnel est donne a la vaste plaine de Konya en raison de sa production cerealiere ?",
+        "inquiry": "Quel surnom traditionnel est donné à la vaste plaine de Konya en raison de sa production céréalière ?",
         "options": [
-          "Le Grenier a Ble de la Turquie",
+          "Le Grenier à Blé de la Turquie",
           "Le Jardin du Levant",
-          "La Vallee de la Soie",
-          "Le Verger Dore"
+          "La Vallée de la Soie",
+          "Le Verger Doré"
         ]
       },
       {
-        "inquiry": "Quel canyon pittoresque de Cappadoce creuse par la riviere Melendiz abrite des eglises et ermitages rupestres ?",
+        "inquiry": "Quel canyon pittoresque de Cappadoce creusé par la rivière Melendiz abrite des églises et ermitages rupestres ?",
         "options": [
-          "La Vallee d'Ihlara",
-          "La Vallee de Devrent",
-          "La Vallee des Roses",
-          "La Vallee des Pigeons"
+          "La Vallée d'Ihlara",
+          "La Vallée de Devrent",
+          "La Vallée des Roses",
+          "La Vallée des Pigeons"
         ]
       },
       {
-        "inquiry": "Quel col d'altitude a travers les monts Bolkar offre un autre franchissement majeur du Taurus central vers Silifke ?",
+        "inquiry": "Quel col d'altitude à travers les monts Bolkar offre un autre franchissement majeur du Taurus central vers Silifke ?",
         "options": [
           "Le Col de Sertavul",
           "Les Portes de Cilicie",
@@ -1361,25 +1361,25 @@
         ]
       },
       {
-        "inquiry": "Quel cours d'eau du Taurus occidental se jette dans la Mediterranee pres d'Aspendos (celebre pour la bataille de l'Eurymedon) ?",
+        "inquiry": "Quel cours d'eau du Taurus occidental se jette dans la Méditerranée près d'Aspendos (célèbre pour la bataille de l'Eurymedon) ?",
         "options": [
           "L'Eurymedon",
           "Le Manavgat",
           "Le Kestros (Aksu)",
-          "Le Duden"
+          "Le Düden"
         ]
       },
       {
-        "inquiry": "Quelle cascade cotiere a Antalya se jette directement depuis une falaise calcaire dans les flots de la Mediterranee ?",
+        "inquiry": "Quelle cascade côtière à Antalya se jette directement depuis une falaise calcaire dans les flots de la Méditerranée ?",
         "options": [
-          "La Cascade de Duden Inferieure",
-          "La Cascade de Kursunlu",
+          "La Cascade de Düden Inférieure",
+          "La Cascade de Kurşunlu",
           "La Cascade de Manavgat",
-          "La Cascade d'Ucansu"
+          "La Cascade d'Uçansu"
         ]
       },
       {
-        "inquiry": "Quel etait le nom romain de la plaine cilicienne fertile par opposition aux monts escarpes du Taurus ?",
+        "inquiry": "Quel était le nom romain de la plaine cilicienne fertile par opposition aux monts escarpés du Taurus ?",
         "options": [
           "Cilicia Campestris",
           "Cilicia Trachea (Cilicie Âpre)",
@@ -1388,7 +1388,7 @@
         ]
       },
       {
-        "inquiry": "Quelle grande ville sur le fleuve Seyhan est la metropole agricole et industrielle de la Cukurova ?",
+        "inquiry": "Quelle grande ville sur le fleuve Seyhan est la métropole agricole et industrielle de la Çukurova ?",
         "options": [
           "Adana",
           "Mersin",
@@ -1397,25 +1397,25 @@
         ]
       },
       {
-        "inquiry": "Quel pont de pierre romain monumental franchissant le Seyhan a Adana a ete erige sous l'empereur Hadrien ?",
+        "inquiry": "Quel pont de pierre romain monumental franchissant le Seyhan à Adana a été érigé sous l'empereur Hadrien ?",
         "options": [
-          "Taskopru (Le Pont de Pierre)",
-          "Le Pont de Severe (Cendere Koprusu)",
+          "Taşköprü (Le Pont de Pierre)",
+          "Le Pont de Sévère (Cendere Köprüsü)",
           "Le Pont de l'Eurymedon",
           "Le Pont de Malabadi"
         ]
       },
       {
-        "inquiry": "Quelle antique cite marchande de Cilicie pres de la cote etait le lieu de naissance de l'apôtre Paul ?",
+        "inquiry": "Quelle antique cité marchande de Cilicie près de la côte était le lieu de naissance de l'apôtre Paul ?",
         "options": [
           "Tarse",
           "Antioche",
-          "Seleucie",
+          "Séleucie",
           "Corycus"
         ]
       },
       {
-        "inquiry": "Quel gouffre karstique spectaculaire de la province de Mersin abrite deux gouffres nommes 'Paradis et Enfer' ?",
+        "inquiry": "Quel gouffre karstique spectaculaire de la province de Mersin abrite deux gouffres nommés « Paradis et Enfer » ?",
         "options": [
           "Les Gouffres de Cennet et Cehennem",
           "La Grotte de Gilindire",
@@ -1424,34 +1424,34 @@
         ]
       },
       {
-        "inquiry": "Quel massif du Taurus occidental domine directement la cote turquoise et la voie lycienne ?",
+        "inquiry": "Quel massif du Taurus occidental domine directement la côte turquoise et la voie lycienne ?",
         "options": [
           "Les Beydaglari",
-          "L'Aladaglar",
+          "L'Aladağlar",
           "Les Monts Bolkar",
           "Les Monts Nur"
         ]
       },
       {
-        "inquiry": "Quelles flammes eternelles naturelles s'echappant des fissures rocheuses a Cirali ont inspire le mythe de la Chimere ?",
+        "inquiry": "Quelles flammes éternelles naturelles s'échappant des fissures rocheuses à Cirali ont inspiré le mythe de la Chimère ?",
         "options": [
-          "Yanartas (Les Pierres Brûlantes)",
-          "Le Cratere de Darvaza (Porte de l'Enfer)",
+          "Yanartaş (Les Pierres Brûlantes)",
+          "Le Cratère de Darvaza (Porte de l'Enfer)",
           "Baba Gurgur",
-          "Le Mont Chimere"
+          "Le Mont Chimère"
         ]
       },
       {
-        "inquiry": "Quel defile montagneux relie Antalya sur la cote mediterraneenne a Isparta sur le plateau d'Anatolie ?",
+        "inquiry": "Quel défilé montagneux relie Antalya sur la côte méditerranéenne à Isparta sur le plateau d'Anatolie ?",
         "options": [
-          "Le Col de Cubuk",
+          "Le Col de Çubuk",
           "Les Portes de Cilicie",
           "Le Col de Golbasi",
           "Le Col de Zigana"
         ]
       },
       {
-        "inquiry": "Quelle cite-forteresse antique de Pisidie perchee a 1 050 m dans le Taurus a repousse Alexandre le Grand en 333 av. J.-C. ?",
+        "inquiry": "Quelle cité-forteresse antique de Pisidie perchée à 1 050 m dans le Taurus a repoussé Alexandre le Grand en 333 av. J.-C. ?",
         "options": [
           "Termessos",
           "Sagalassos",
@@ -1460,7 +1460,7 @@
         ]
       },
       {
-        "inquiry": "Quelle cite romaine d'altitude du Taurus occidental pres d'Aglasun abrite un nymphee monumental toujours alimente en eau ?",
+        "inquiry": "Quelle cité romaine d'altitude du Taurus occidental près d'Ağlasun abrite un nymphée monumental toujours alimenté en eau ?",
         "options": [
           "Sagalassos",
           "Termessos",
@@ -1469,52 +1469,52 @@
         ]
       },
       {
-        "inquiry": "Quelle culture florale et parfumee de grande valeur est la specialite des vallees d'Isparta sur le plateau ?",
+        "inquiry": "Quelle culture florale et parfumée de grande valeur est la spécialité des vallées d'Isparta sur le plateau ?",
         "options": [
           "L'Essence de Rose de Damas",
-          "Les Pistils de Crocus a Safran",
+          "Les Pistils de Crocus à Safran",
           "La Vanille",
           "La Bergamote"
         ]
       },
       {
-        "inquiry": "Quel chateau perche au sommet d'un piton volcanique domine la ville d'Afyonkarahisar ?",
+        "inquiry": "Quel château perché au sommet d'un piton volcanique domine la ville d'Afyonkarahisar ?",
         "options": [
-          "Le Chateau d'Afyon",
-          "Le Chateau d'Ankara",
-          "Le Chateau d'Uchisar",
-          "Le Chateau de Kayseri"
+          "Le Château d'Afyon",
+          "Le Château d'Ankara",
+          "Le Château d'Uçhisar",
+          "Le Château de Kayseri"
         ]
       },
       {
-        "inquiry": "Quel fleuve formait la frontiere historique entre le royaume de Lydie et l'Empire perse, franchi par Cresus a sa perte ?",
+        "inquiry": "Quel fleuve formait la frontière historique entre le royaume de Lydie et l'Empire perse, franchi par Crésus à sa perte ?",
         "options": [
           "Le Kizilirmak (L'Halys)",
-          "La Riviere Sakarya",
-          "Le Meandre (Buyuk Menderes)",
+          "La Rivière Sakarya",
+          "Le Méandre (Büyük Menderes)",
           "Le Gediz"
         ]
       },
       {
-        "inquiry": "Quel col a travers les monts Nur (monts Amanus) a l'est de la plaine cilicienne relie Adana a la Syrie ?",
+        "inquiry": "Quel col à travers les monts Nur (monts Amanus) à l'est de la plaine cilicienne relie Adana à la Syrie ?",
         "options": [
           "Le Col de Belen",
           "Les Portes de Cilicie",
-          "Le Col de Gulek",
+          "Le Col de Gülek",
           "Le Col de Kop"
         ]
       },
       {
-        "inquiry": "Quel est le type de vegetation naturelle dominant a travers les plaines du haut plateau d'Anatolie centrale ?",
+        "inquiry": "Quel est le type de végétation naturelle dominant à travers les plaines du haut plateau d'Anatolie centrale ?",
         "options": [
-          "La Steppe a Artemisia et Stipa",
-          "La Foret de Feuillus et Chenes",
-          "La Taiga Boreale d'Epiceas",
-          "Le Maquis Mediterraneen"
+          "La Steppe à Artemisia et Stipa",
+          "La Forêt de Feuillus et Chênes",
+          "La Taïga Boréale d'Épicéas",
+          "Le Maquis Méditerranéen"
         ]
       },
       {
-        "inquiry": "Quel mouflon sauvage indigene, ancetre des moutons domestiques, survit dans les reserves des monts Bozdag a Konya ?",
+        "inquiry": "Quel mouflon sauvage indigène, ancêtre des moutons domestiques, survit dans les réserves des monts Bozdağ à Konya ?",
         "options": [
           "Le Mouflon d'Anatolie",
           "Le Mouflon Canadien des Rocheuses",
@@ -1523,34 +1523,34 @@
         ]
       },
       {
-        "inquiry": "Quel promontoire rocheux volcanique de 60 m en Cappadoce est perfore de cavites et a servi de forteresse medievale ?",
+        "inquiry": "Quel promontoire rocheux volcanique de 60 m en Cappadoce est perforé de cavités et a servi de forteresse médiévale ?",
         "options": [
-          "Le Rocher d'Uchisar",
+          "Le Rocher d'Uçhisar",
           "Le Rocher d'Ortahisar",
-          "La Falaise de Goreme",
+          "La Falaise de Göreme",
           "Le Piton de Zelve"
         ]
       },
       {
-        "inquiry": "Quel canyon du Taurus pres d'Alanya est celebre pour ses eaux vertes glaciales et ses terrasses de restaurants sur l'eau ?",
+        "inquiry": "Quel canyon du Taurus près d'Alanya est célèbre pour ses eaux vertes glaciales et ses terrasses de restaurants sur l'eau ?",
         "options": [
           "Le Canyon du Dim",
           "Les Gorges de Saklikent",
-          "Le Canyon de Koprulu",
-          "Le Canyon de Goynuk"
+          "Le Canyon de Köprülü",
+          "Le Canyon de Göynük"
         ]
       },
       {
-        "inquiry": "Quel est le canyon le plus profond de Turquie, entaillant le calcaire du Taurus sur 300 m de haut pres de Fethiye ?",
+        "inquiry": "Quel est le canyon le plus profond de Turquie, entaillant le calcaire du Taurus sur 300 m de haut près de Fethiye ?",
         "options": [
           "Le Canyon de Saklikent",
-          "Le Canyon de Koprulu (Eurymedon)",
-          "La Vallee d'Ihlara",
+          "Le Canyon de Köprülü (Eurymedon)",
+          "La Vallée d'Ihlara",
           "Le Canyon de Valla"
         ]
       },
       {
-        "inquiry": "Quelle antique cite grecque a l'embouchure du Ceyhan etait celebre dans l'Antiquite sous le nom de Mallos ?",
+        "inquiry": "Quelle antique cité grecque à l'embouchure du Ceyhan était célèbre dans l'Antiquité sous le nom de Mallos ?",
         "options": [
           "Mallos (Mallus)",
           "Adana",
@@ -1561,46 +1561,46 @@
       {
         "inquiry": "Quelle est l'altitude moyenne du plateau central anatolien au-dessus du niveau de la mer ?",
         "options": [
-          "900 A 1 200 Metres",
-          "200 A 400 Metres",
-          "2 500 A 3 000 Metres",
+          "De 900 à 1 200 Mètres",
+          "De 200 à 400 Mètres",
+          "De 2 500 à 3 000 Mètres",
           "Sous le Niveau de la Mer"
         ]
       },
       {
-        "inquiry": "Quel est le taux de salinite du lac Tuz au coeur de l'ete, figurant parmi les lacs les plus sales du monde ?",
+        "inquiry": "Quel est le taux de salinité du lac Tuz au cœur de l'été, figurant parmi les lacs les plus salés du monde ?",
         "options": [
-          "Plus de 32 Pour Cent de Salinite",
-          "Environ 3,5 Pour Cent de Salinite",
-          "12 Pour Cent de Salinite",
-          "Eau Douce (Moins de 0,5%)"
+          "Plus de 32 Pour Cent de Salinité",
+          "Environ 3,5 Pour Cent de Salinité",
+          "Près de 12 Pour Cent de Salinité",
+          "Eau Douce (Moins de 0,5 %)"
         ]
       },
       {
-        "inquiry": "Quel cours d'eau traverse Ankara avant de rejoindre la riviere Sakarya vers la mer Noire ?",
+        "inquiry": "Quel cours d'eau traverse Ankara avant de rejoindre la rivière Sakarya vers la mer Noire ?",
         "options": [
-          "La Riviere d'Ankara",
+          "La Rivière d'Ankara",
           "Le Kizilirmak",
           "Le Seyhan",
-          "La Riviere Porsuk"
+          "La Rivière Porsuk"
         ]
       },
       {
-        "inquiry": "Quelle ville du nord-ouest anatolien sur le Porsuk est reputee pour ses universites et sa vie culturelle animee ?",
+        "inquiry": "Quelle ville du nord-ouest anatolien sur le Porsuk est réputée pour ses universités et sa vie culturelle animée ?",
         "options": [
-          "Eskisehir",
-          "Kutahya",
+          "Eskişehir",
+          "Kütahya",
           "Afyon",
           "Bilecik"
         ]
       },
       {
-        "inquiry": "Quel mineral blanc tendre taille en pipes et objets d'art est extrait presque exclusivement pres d'Eskisehir ?",
+        "inquiry": "Quel minéral blanc tendre taillé en pipes et objets d'art est extrait presque exclusivement près d'Eskişehir ?",
         "options": [
-          "L'Ecume de Mer",
+          "L'Écume de Mer",
           "L'albâtre",
-          "La Jadeite",
-          "La Pierre a Savon (Steatite)"
+          "La Jadéite",
+          "La Pierre à Savon (Stéatite)"
         ]
       },
       {
@@ -1613,61 +1613,61 @@
         ]
       },
       {
-        "inquiry": "Quelle grande ville au pied du mont Erciyes est celebre pour son pastirma (viande sechee epicee) et ses raviolis manti ?",
+        "inquiry": "Quelle grande ville au pied du mont Erciyes est célèbre pour son pastirma (viande séchée épicée) et ses raviolis manti ?",
         "options": [
           "Kayseri",
           "Sivas",
           "Konya",
-          "Nigde"
+          "Niğde"
         ]
       },
       {
-        "inquiry": "Quel comptoir commercial antique (karum) pres de Kayseri etait le carrefour des marchands paleo-assyriens vers 1900 av. J.-C. ?",
+        "inquiry": "Quel comptoir commercial antique (karum) près de Kayseri était le carrefour des marchands paléo-assyriens vers 1900 av. J.-C. ?",
         "options": [
-          "Kultepe (Kanesh)",
+          "Kültepe (Kanesh)",
           "Hattousa",
-          "Alaca Hoyuk",
+          "Alaca Höyük",
           "Gordion"
         ]
       },
       {
-        "inquiry": "Quel site de l'Age du Bronze pres de Corum sur le plateau est celebre pour ses tombes royales et ses etendards solaires en bronze ?",
+        "inquiry": "Quel site de l'Âge du Bronze près de Çorum sur le plateau est célèbre pour ses tombes royales et ses étendards solaires en bronze ?",
         "options": [
-          "Alaca Hoyuk",
-          "Catalhoyuk",
-          "Kultepe",
+          "Alaca Höyük",
+          "Çatalhöyük",
+          "Kültepe",
           "Yazilikaya"
         ]
       },
       {
-        "inquiry": "Quel sanctuaire rupestre a ciel ouvert pres d'Hattousa presente des bas-reliefs des douze dieux hittites de l'orage et des enfers ?",
+        "inquiry": "Quel sanctuaire rupestre à ciel ouvert près d'Hattousa présente des bas-reliefs des douze dieux hittites de l'orage et des enfers ?",
         "options": [
           "Yazilikaya",
           "Eflatun Pinar",
           "Fasillar",
-          "Ivriz"
+          "İvriz"
         ]
       },
       {
-        "inquiry": "Quel bas-relief neo-hittite grave pres d'une source a Eregli montre le roi Warpalawas priant le dieu de l'orage aux raisins ?",
+        "inquiry": "Quel bas-relief néo-hittite gravé près d'une source à Ereğli montre le roi Warpalawas priant le dieu de l'orage aux raisins ?",
         "options": [
-          "Le Bas-Relief d'Ivriz",
+          "Le Bas-Relief d'İvriz",
           "Le Relief de Yazilikaya",
           "Le Relief de Karabel",
           "Le Relief de Fraktin"
         ]
       },
       {
-        "inquiry": "Quel sanctuaire aquatique hittite en gros blocs de pierre pres du lac Beysehir etait dedie aux dieux des sources sacrees ?",
+        "inquiry": "Quel sanctuaire aquatique hittite en gros blocs de pierre près du lac Beyşehir était dédié aux dieux des sources sacrées ?",
         "options": [
           "Eflatun Pinar",
-          "Ivriz",
+          "İvriz",
           "Le Sanctuaire de Yazilikaya",
-          "Bogazkale"
+          "Boğazkale"
         ]
       },
       {
-        "inquiry": "Quelle caverne du Taurus occidental au nord d'Antalya a ete occupee sans interruption par l'Homme paleolithique pendant 25 000 ans ?",
+        "inquiry": "Quelle caverne du Taurus occidental au nord d'Antalya a été occupée sans interruption par l'Homme paléolithique pendant 25 000 ans ?",
         "options": [
           "La Grotte de Karain",
           "La Grotte de Damlatas",
@@ -1676,16 +1676,16 @@
         ]
       },
       {
-        "inquiry": "Quel celebre col franchit les Alpes pontiques pour relier Trabzon sur la mer Noire au haut plateau anatolien ?",
+        "inquiry": "Quel célèbre col franchit les Alpes pontiques pour relier Trabzon sur la mer Noire au haut plateau anatolien ?",
         "options": [
           "Le Col de Zigana",
           "Les Portes de Cilicie",
           "Le Col de Sertavul",
-          "Le Col de Cubuk"
+          "Le Col de Çubuk"
         ]
       },
       {
-        "inquiry": "Quel haut col relie Rize sur la mer Noire a Erzurum en Anatolie orientale a travers les monts Kackar ?",
+        "inquiry": "Quel haut col relie Rize sur la mer Noire à Erzurum en Anatolie orientale à travers les monts Kaçkar ?",
         "options": [
           "Le Col d'Ovit",
           "Le Col de Zigana",
@@ -1694,7 +1694,7 @@
         ]
       },
       {
-        "inquiry": "Quel grand fleuve prenant sa source pres de Sivas coule vers le nord pour former le delta fertile de Bafra sur la mer Noire ?",
+        "inquiry": "Quel grand fleuve prenant sa source près de Sivas coule vers le nord pour former le delta fertile de Bafra sur la mer Noire ?",
         "options": [
           "Le Kizilirmak",
           "Le Yesilirmak",
@@ -1703,151 +1703,151 @@
         ]
       },
       {
-        "inquiry": "Quel fleuve entre dans la mer Noire au delta de Carsamba apres avoir baigne les tombeaux pontiques rupestres d'Amasya ?",
+        "inquiry": "Quel fleuve entre dans la mer Noire au delta de Çarşamba après avoir baigné les tombeaux pontiques rupestres d'Amasya ?",
         "options": [
           "Le Yesilirmak",
           "Le Kizilirmak",
-          "Le Coruh",
+          "Le Çoruh",
           "La Sakarya"
         ]
       },
       {
-        "inquiry": "Quel royaume antique centre sur Amasya a livre trois guerres celebres contre Rome sous le roi Mithridate VI ?",
+        "inquiry": "Quel royaume antique centré sur Amasya a livré trois guerres célèbres contre Rome sous le roi Mithridate VI ?",
         "options": [
           "Le Royaume du Pont",
-          "Le Royaume d'Armenie",
+          "Le Royaume d'Arménie",
           "Le Royaume de Pergame",
           "Le Royaume de Bithynie"
         ]
       },
       {
-        "inquiry": "Quel massif du Taurus central est celebre pour ses abimes et gouffres karstiques records comme Cukurpinar ?",
+        "inquiry": "Quel massif du Taurus central est célèbre pour ses abîmes et gouffres karstiques records comme Cukurpinar ?",
         "options": [
           "Les Monts Bolkar",
-          "L'Aladaglar",
-          "Les Monts Kackar",
+          "L'Aladağlar",
+          "Les Monts Kaçkar",
           "Les Monts Nur"
         ]
       },
       {
-        "inquiry": "Quel gouffre du plateau de Taseli dans le Taurus central a ete explore jusqu'a 1 429 metres de profondeur ?",
+        "inquiry": "Quel gouffre du plateau de Taşeli dans le Taurus central a été exploré jusqu'à 1 429 mètres de profondeur ?",
         "options": [
           "Le Gouffre d'EGMA",
           "La Grotte de Cukurpinar",
-          "La Grotte d'Incesu",
+          "La Grotte d'İncesu",
           "La Grotte d'Oylat"
         ]
       },
       {
-        "inquiry": "Quel haut plateau du Taurus est celebre pour les pasteurs semi-nomades yoruks montant leurs troupeaux aux alpages d'ete (yaylas) ?",
+        "inquiry": "Quel haut plateau du Taurus est célèbre pour les pasteurs semi-nomades yörüks montant leurs troupeaux aux alpages d'été (yaylas) ?",
         "options": [
-          "Le Plateau de Taseli",
+          "Le Plateau de Taşeli",
           "Le Plateau de Haymana",
           "Le Plateau de Bozok",
           "Le Plateau d'Obruk"
         ]
       },
       {
-        "inquiry": "Quel est le mot turc designant les alpages d'altitude et les campements d'estive dans les montagnes ?",
+        "inquiry": "Quel est le mot turc désignant les alpages d'altitude et les campements d'estive dans les montagnes ?",
         "options": [
           "Une Yayla",
           "Une Ova",
-          "Un Bogaz",
-          "Un Korfez"
+          "Un Boğaz",
+          "Un Körfez"
         ]
       },
       {
-        "inquiry": "Quel canyon spectaculaire du Taurus occidental presente des rapides turquoise tres prises pour le rafting pres de Beskonak ?",
+        "inquiry": "Quel canyon spectaculaire du Taurus occidental présente des rapides turquoise très prisés pour le rafting près de Beşkonak ?",
         "options": [
-          "Le Canyon de Koprulu",
-          "La Vallee d'Ihlara",
+          "Le Canyon de Köprülü",
+          "La Vallée d'Ihlara",
           "Le Canyon de Saklikent",
-          "Le Canyon de Goynuk"
+          "Le Canyon de Göynük"
         ]
       },
       {
-        "inquiry": "Quel pont romain a arche de pierre enjambe toujours le torrent au-dessus des gorges du canyon de Koprulu ?",
+        "inquiry": "Quel pont romain à arche de pierre enjambe toujours le torrent au-dessus des gorges du canyon de Köprülü ?",
         "options": [
           "Le Pont de l'Eurymedon",
-          "Le Pont de Severe (Septime Severe)",
+          "Le Pont de Sévère (Septime Sévère)",
           "Le Pont d'Hadrien",
-          "Taskopru"
+          "Taşköprü"
         ]
       },
       {
-        "inquiry": "Quel lac du plateau central associe aux contes de Nasreddin Hodja a subi un assechement critique du au pompage de la nappe ?",
+        "inquiry": "Quel lac du plateau central associé aux contes de Nasreddin Hodja a subi un assèchement critique dû au pompage de la nappe ?",
         "options": [
-          "Le Lac d'Aksehir",
+          "Le Lac d'Akşehir",
           "Le Lac de Van",
-          "Le Lac de Beysehir",
+          "Le Lac de Beyşehir",
           "Le Lac Salda"
         ]
       },
       {
-        "inquiry": "Quel sage facétieux et figure du folklore du XIIIe siecle a son tombeau a Aksehir sur le plateau ?",
+        "inquiry": "Quel sage facétieux et figure du folklore du XIIIe siècle a son tombeau à Akşehir sur le plateau ?",
         "options": [
           "Nasreddin Hodja",
           "Yunus Emre",
           "Haci Bektas Veli",
-          "Evliya Celebi"
+          "Evliya Çelebi"
         ]
       },
       {
-        "inquiry": "Quelle bourgade de la province de Nevsehir est le foyer spirituel de la tradition bektashie, nommee d'apres son saint fondateur ?",
+        "inquiry": "Quelle bourgade de la province de Nevşehir est le foyer spirituel de la tradition bektashie, nommée d'après son saint fondateur ?",
         "options": [
           "Hacibektas",
-          "Urgup",
+          "Ürgüp",
           "Avanos",
-          "Gulsehir"
+          "Gülşehir"
         ]
       },
       {
-        "inquiry": "Quelle ville sur les berges du Kizilirmak en Cappadoce est renonmee pour sa poterie artisanale a l'argile rouge du fleuve ?",
+        "inquiry": "Quelle ville sur les berges du Kizilirmak en Cappadoce est renommée pour sa poterie artisanale à l'argile rouge du fleuve ?",
         "options": [
           "Avanos",
-          "Goreme",
-          "Urgup",
-          "Mustafapasa"
+          "Göreme",
+          "Ürgüp",
+          "Mustafapaşa"
         ]
       },
       {
-        "inquiry": "Quel passage cotier a l'ouest d'Antalya marquait la transition entre la Pamphylie et la Cilicie Âpre ?",
+        "inquiry": "Quel passage côtier à l'ouest d'Antalya marquait la transition entre la Pamphylie et la Cilicie Âpre ?",
         "options": [
-          "Le Passage Cotier de Gazipasa",
+          "Le Passage Côtier de Gazipaşa",
           "Les Portes de Cilicie",
           "Le Col de Sertavul",
-          "Le Col de Cubuk"
+          "Le Col de Çubuk"
         ]
       },
       {
-        "inquiry": "Quel chateau cotier medieval de Cilicie se dresse sur un îlot a 200 m du rivage, nomme le Chateau de la Jeune Fille ?",
+        "inquiry": "Quel château côtier médiéval de Cilicie se dresse sur un îlot à 200 m du rivage, nommé le Château de la Jeune Fille ?",
         "options": [
-          "Kizkalesi (Le Chateau de la Jeune Fille)",
-          "Le Chateau d'Alanya",
-          "Le Chateau de Mamure",
-          "Le Chateau de Corycus"
+          "Kizkalesi (Le Château de la Jeune Fille)",
+          "Le Château d'Alanya",
+          "Le Château de Mamure",
+          "Le Château de Corycus"
         ]
       },
       {
-        "inquiry": "Quelle imposante forteresse medievale a Anamur borde directement la plage avec 39 tours fortifiees ?",
+        "inquiry": "Quelle imposante forteresse médiévale à Anamur borde directement la plage avec 39 tours fortifiées ?",
         "options": [
-          "Le Chateau de Mamure",
+          "Le Château de Mamure",
           "Kizkalesi",
-          "Le Chateau de Silifke",
+          "Le Château de Silifke",
           "Yilankale"
         ]
       },
       {
-        "inquiry": "Quelle forteresse armenienne perchee sur une falaise dominant le Ceyhan est appelee le 'Chateau des Serpents' ?",
+        "inquiry": "Quelle forteresse arménienne perchée sur une falaise dominant le Ceyhan est appelée le « Château des Serpents » ?",
         "options": [
-          "Yilankale (Le Chateau du Serpent)",
-          "Le Chateau de Mamure",
+          "Yilankale (Le Château du Serpent)",
+          "Le Château de Mamure",
           "Toprakkale",
           "Anazarbe"
         ]
       },
       {
-        "inquiry": "Quelle metropole romaine antique de la plaine cilicienne au pied d'un promontoire rocheux abritait un arc de triomphe monumental ?",
+        "inquiry": "Quelle métropole romaine antique de la plaine cilicienne au pied d'un promontoire rocheux abritait un arc de triomphe monumental ?",
         "options": [
           "Anazarbe (Anavarza)",
           "Tarse",
@@ -1856,34 +1856,34 @@
         ]
       },
       {
-        "inquiry": "Quelle cite antique pres de Mersin, d'abord nommee Soles, fut rebâtie par Pompee pour y etablir des pirates ciliciens repentis ?",
+        "inquiry": "Quelle cité antique près de Mersin, d'abord nommée Soles, fut rebâtie par Pompée pour y établir des pirates ciliciens repentis ?",
         "options": [
           "Soli Pompeiopolis",
           "Tarse",
           "Corycus",
-          "Seleucie"
+          "Séleucie"
         ]
       },
       {
-        "inquiry": "Quel col vertigineux a travers le Taurus relie Konya a Alanya par l'ancien itineraire des caravanes ?",
+        "inquiry": "Quel col vertigineux à travers le Taurus relie Konya à Alanya par l'ancien itinéraire des caravanes ?",
         "options": [
           "Le Col de Kusyuvasi",
           "Les Portes de Cilicie",
           "Le Col de Sertavul",
-          "Le Col de Cubuk"
+          "Le Col de Çubuk"
         ]
       },
       {
-        "inquiry": "Quel promontoire rocheux de la Mediterranee est couronne par la forteresse seldjoukide du sultan Alaeddin Keykubad Ier ?",
+        "inquiry": "Quel promontoire rocheux de la Méditerranée est couronné par la forteresse seldjoukide du sultan Alaeddin Keykubad Ier ?",
         "options": [
           "Le Promontoire d'Alanya",
           "La Citadelle d'Antalya",
           "Le Cap Anamur (Anemurium)",
-          "La Peninsule de Side"
+          "La Péninsule de Side"
         ]
       },
       {
-        "inquiry": "Quel est le nom de la tour de defense octogonale en brique rouge de 33 m gardant le port seldjoukide d'Alanya ?",
+        "inquiry": "Quel est le nom de la tour de défense octogonale en brique rouge de 33 m gardant le port seldjoukide d'Alanya ?",
         "options": [
           "Kizil Kule (La Tour Rouge)",
           "La Tour de Galata",
@@ -1892,43 +1892,43 @@
         ]
       },
       {
-        "inquiry": "Quel terminal petrolier majeur a Ceyhan sur le littoral cilicien constitue le debouche du pipeline Bakou-Tbilissi-Ceyhan ?",
+        "inquiry": "Quel terminal pétrolier majeur à Ceyhan sur le littoral cilicien constitue le débouché du pipeline Bakou-Tbilissi-Ceyhan ?",
         "options": [
           "Le Terminal de Ceyhan",
           "Le Port International de Mersin",
-          "Le Port d'Iskenderun",
+          "Le Port d'İskenderun",
           "Le Port d'Antalya"
         ]
       },
       {
-        "inquiry": "Quel reseau de faille sismique majeur passe a l'est de la plaine cilicienne, reliant le rift du Levant a l'Anatolie ?",
+        "inquiry": "Quel réseau de faille sismique majeur passe à l'est de la plaine cilicienne, reliant le rift du Levant à l'Anatolie ?",
         "options": [
           "La Faille Est-Anatolienne",
           "La Faille Nord-Anatolienne",
-          "L'Arc de Subduction Egeen",
+          "L'Arc de Subduction Égéen",
           "Le Chevauchement du Zagros"
         ]
       },
       {
-        "inquiry": "Quelle cite historique sur l'Oronte au sud des monts Amanus etait l'une des plus grandes metropoles grecoromaines ?",
+        "inquiry": "Quelle cité historique sur l'Oronte au sud des monts Amanus était l'une des plus grandes métropoles gréco-romaines ?",
         "options": [
           "Antakya (Antioche)",
           "Tarse",
           "Adana",
-          "Edesse (Sanliurfa)"
+          "Édesse (Sanliurfa)"
         ]
       },
       {
-        "inquiry": "Quelle eglise rupestre creusee dans la falaise a Antakya est consideree comme le lieu ou saint Pierre prechait aux premiers chretiens ?",
+        "inquiry": "Quelle église rupestre creusée dans la falaise à Antakya est considérée comme le lieu où saint Pierre prêchait aux premiers chrétiens ?",
         "options": [
-          "L'Eglise Saint-Pierre",
-          "L'Eglise de Goreme",
-          "L'Eglise d'Ihlara",
-          "Le Monastere Rupestre de Sumela"
+          "L'Église Saint-Pierre",
+          "L'Église de Göreme",
+          "L'Église d'Ihlara",
+          "Le Monastère Rupestre de Sumela"
         ]
       },
       {
-        "inquiry": "Quel exploit d'ingenierie romaine a Samandag consiste en un tunnel de 875 m creuse pour devier les crues du port de Seleucie de Pierie ?",
+        "inquiry": "Quel exploit d'ingénierie romaine à Samandağ consiste en un tunnel de 875 m creusé pour dévier les crues du port de Séleucie de Piérie ?",
         "options": [
           "Le Tunnel de Titus et Vespasien",
           "Le Diolkos",
@@ -1937,34 +1937,34 @@
         ]
       },
       {
-        "inquiry": "Quel delta cotier du sud de la Turquie forme par le fleuve Goksu pres de Silifke est un site Ramsar majeur pour les oiseaux migrateurs ?",
+        "inquiry": "Quel delta côtier du sud de la Turquie formé par le fleuve Göksu près de Silifke est un site Ramsar majeur pour les oiseaux migrateurs ?",
         "options": [
-          "Le Delta du Goksu",
-          "Le Delta de Cukurova",
+          "Le Delta du Göksu",
+          "Le Delta de Çukurova",
           "Le Delta de Bafra",
-          "Le Delta du Meandre"
+          "Le Delta du Méandre"
         ]
       },
       {
-        "inquiry": "Quelle tortue marine menacee vient pondre sur les plages de sable du delta du Goksu et des cotes de Cilicie ?",
+        "inquiry": "Quelle tortue marine menacée vient pondre sur les plages de sable du delta du Göksu et des côtes de Cilicie ?",
         "options": [
           "La Tortue Caouanne",
-          "La Tortue Imbriquee",
+          "La Tortue Imbriquée",
           "La Tortue Luth",
           "La Tortue de Kemp"
         ]
       },
       {
-        "inquiry": "Quel massif du Taurus occidental abrite le mont Honaz, point culminant de la region egeenne a 2 571 m ?",
+        "inquiry": "Quel massif du Taurus occidental abrite le mont Honaz, point culminant de la région égéenne à 2 571 m ?",
         "options": [
-          "Le Mont Honaz (Honaz Dagi)",
-          "Le Mont Babadag",
+          "Le Mont Honaz (Honaz Dağı)",
+          "Le Mont Babadağ",
           "Le Mont Tahtali",
-          "Le Mont Akdag"
+          "Le Mont Akdağ"
         ]
       },
       {
-        "inquiry": "Quel site mondialement celebre du sud-ouest de la Turquie presente des terrasses blanches de travertin formees par des eaux thermales ?",
+        "inquiry": "Quel site mondialement célèbre du sud-ouest de la Turquie présente des terrasses blanches de travertin formées par des eaux thermales ?",
         "options": [
           "Pamukkale",
           "Les Terrasses de Badab-e Surt",
@@ -1973,38 +1973,38 @@
         ]
       },
       {
-        "inquiry": "Quelle cite thermale antique grecoromaine a ete fondee sur les sources chaudes de Pamukkale avec son theatre romain intact ?",
+        "inquiry": "Quelle cité thermale antique gréco-romaine a été fondée sur les sources chaudes de Pamukkale avec son théâtre romain intact ?",
         "options": [
-          "Hierapolis",
-          "Laodicee",
+          "Hiérapolis",
+          "Laodicée",
           "Colosses",
           "Aphrodisias"
         ]
       },
       {
-        "inquiry": "Quelle faille caverneuse a Hierapolis appelee la 'Porte des Enfers' degage des emanations mortelles de dioxyde de carbone ?",
+        "inquiry": "Quelle faille caverneuse à Hiérapolis appelée la « Porte des Enfers » dégage des émanations mortelles de dioxyde de carbone ?",
         "options": [
           "Le Ploutonion (La Porte de Pluton)",
           "La Grotta del Cane",
-          "L'Abime de Vikos",
+          "L'Abîme de Vikos",
           "Le Gouffre de Cennet"
         ]
       },
       {
-        "inquiry": "Quel fleuve sinueux de l'ouest anatolien a donne son nom au phenomene geographique des meandres fluviaux ?",
+        "inquiry": "Quel fleuve sinueux de l'ouest anatolien a donné son nom au phénomène géographique des méandres fluviaux ?",
         "options": [
-          "Le Buyuk Menderes",
-          "Le Kucuk Menderes",
+          "Le Büyük Menderes",
+          "Le Küçük Menderes",
           "Le Gediz",
           "Le Bakircay"
         ]
       },
       {
-        "inquiry": "Quel sommet du Taurus occidental surplombant Oludeniz et Fethiye est mondialement celebre comme spot de parapente ?",
+        "inquiry": "Quel sommet du Taurus occidental surplombant Ölüdeniz et Fethiye est mondialement célèbre comme spot de parapente ?",
         "options": [
-          "Le Mont Babadag",
+          "Le Mont Babadağ",
           "Le Mont Tahtali",
-          "Le Mont Akdag",
+          "Le Mont Akdağ",
           "Le Mont Honaz"
         ]
       }

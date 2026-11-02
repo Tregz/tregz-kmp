@@ -283,10 +283,10 @@
     {
       "inquiry": "What depth did the historical Xinhai Well in Zigong reach in 1835, making it the first well in human history drilled beyond 1,000 meters?",
       "options": [
-        "1,001.4 Meters",
-        "500 Meters",
-        "2,500 Meters",
-        "4,000 Meters"
+        "A Depth of 1,001.4 Meters",
+        "A Depth of 500 Meters",
+        "A Depth of 2,500 Meters",
+        "A Depth of 4,000 Meters"
       ],
       "score": 0,
       "total": 0
@@ -668,10 +668,10 @@
     {
       "inquiry": "What is the average elevation of the Chengdu Plain within the bottom of the Sichuan Basin?",
       "options": [
-        "500 Meters Above Sea Level",
-        "100 Meters Below Sea Level",
-        "1,800 Meters Above Sea Level",
-        "3,200 Meters Above Sea Level"
+        "About 500 Meters Above Sea Level",
+        "About 100 Meters Below Sea Level",
+        "About 1,800 Meters Above Sea Level",
+        "About 3,200 Meters Above Sea Level"
       ],
       "score": 0,
       "total": 0
@@ -1109,34 +1109,34 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel surnom geologique est couramment donne au bassin du Sichuan en raison de ses roches jurassiques et cretacees ?",
+        "inquiry": "Quel surnom géologique est couramment donné au bassin du Sichuan en raison de ses roches jurassiques et crétacées ?",
         "options": [
           "Le Bassin Rouge",
           "La Coupe d'Or",
-          "Le Cratere de Granite",
+          "Le Cratère de Granite",
           "Le Bouclier Noir"
         ]
       },
       {
-        "inquiry": "Quelle formule historique chinoise, 'Tianfu Zhi Guo', qualifie la plaine fertile de Chengdu depuis l'Antiquite ?",
+        "inquiry": "Quelle formule historique chinoise, « Tianfu Zhi Guo », qualifie la plaine fertile de Chengdu depuis l'Antiquité ?",
         "options": [
           "Le Pays de l'Abondance",
           "Le Berceau des Empereurs",
           "La Porte de Jade",
-          "La Vallee des Dix Mille Fleuves"
+          "La Vallée des Dix Mille Fleuves"
         ]
       },
       {
-        "inquiry": "Quel systeme d'irrigation antique bati vers 256 av. J.-C. sur la riviere Min irrigue la plaine de Chengdu sans barrage classique ?",
+        "inquiry": "Quel système d'irrigation antique bâti vers 256 av. J.-C. sur la rivière Min irrigue la plaine de Chengdu sans barrage classique ?",
         "options": [
-          "Le Systeme de Dujiangyan",
-          "Le Grand Canal Imperial de Chine",
+          "Le Système de Dujiangyan",
+          "Le Grand Canal Impérial de Chine",
           "Le Canal de Zheng Guo",
           "Le Canal de Lingqu"
         ]
       },
       {
-        "inquiry": "Quel gouverneur de l'Etat de Qin et ingenieur hydraulicien a concu et dirige la construction du systeme de Dujiangyan ?",
+        "inquiry": "Quel gouverneur de l'État de Qin et ingénieur hydraulicien a conçu et dirigé la construction du système de Dujiangyan ?",
         "options": [
           "Li Bing",
           "Yu le Grand",
@@ -1145,7 +1145,7 @@
         ]
       },
       {
-        "inquiry": "Quel est le nom de la digue artificielle en museau de poisson a Dujiangyan qui scinde la Min en deux chenaux ?",
+        "inquiry": "Quel est le nom de la digue artificielle en museau de poisson à Dujiangyan qui scinde la Min en deux chenaux ?",
         "options": [
           "Yuzui",
           "Feishayan",
@@ -1154,16 +1154,16 @@
         ]
       },
       {
-        "inquiry": "Quel est le nom du goulet creuse a travers le mont Yulei a Dujiangyan pour reguler l'eau vers la plaine de Chengdu ?",
+        "inquiry": "Quel est le nom du goulet creusé à travers le mont Yulei à Dujiangyan pour réguler l'eau vers la plaine de Chengdu ?",
         "options": [
           "Baopingkou",
-          "Le Deversoir Feishayan",
+          "Le Déversoir Feishayan",
           "Yuzui",
           "Erwang"
         ]
       },
       {
-        "inquiry": "Quelle montagne sacree du Sichuan s'elevant a 3 099 metres est l'une des quatre montagnes sacrees bouddhistes de Chine ?",
+        "inquiry": "Quelle montagne sacrée du Sichuan s'élevant à 3 099 mètres est l'une des quatre montagnes sacrées bouddhistes de Chine ?",
         "options": [
           "Le Mont Emei (Emeishan)",
           "Le Mont Wutai",
@@ -1172,7 +1172,7 @@
         ]
       },
       {
-        "inquiry": "Quel bodhisattva de la sagesse et de l'action vertueuse est traditionnellement associe au mont Emei ?",
+        "inquiry": "Quel bodhisattva de la sagesse et de l'action vertueuse est traditionnellement associé au mont Emei ?",
         "options": [
           "Samantabhadra (Puxian)",
           "Manjushri (Wenshu)",
@@ -1181,16 +1181,16 @@
         ]
       },
       {
-        "inquiry": "Quel phenomene optique observe au Sommet d'Or du mont Emei cree un halo colore autour de l'ombre sur les nuages ?",
+        "inquiry": "Quel phénomène optique observé au Sommet d'Or du mont Emei crée un halo coloré autour de l'ombre sur les nuages ?",
         "options": [
-          "La Lumiere de Bouddha",
-          "L'Aurore Boreale",
+          "La Lumière de Bouddha",
+          "L'Aurore Boréale",
           "L'Arc Circumhorizontal",
           "La Fata Morgana"
         ]
       },
       {
-        "inquiry": "Quelle statue colossale en gres de 71 metres taillée dans la falaise surplombe le confluent de la Min, du Dadu et de la Qingyi ?",
+        "inquiry": "Quelle statue colossale en grès de 71 mètres taillée dans la falaise surplombe le confluent de la Min, du Dadu et de la Qingyi ?",
         "options": [
           "Le Grand Bouddha de Leshan",
           "Les Sculptures de Dazu",
@@ -1199,7 +1199,7 @@
         ]
       },
       {
-        "inquiry": "Sous quelle dynastie imperiale chinoise la sculpture du Grand Bouddha de Leshan a-t-elle debute en 713 sous le moine Haitong ?",
+        "inquiry": "Sous quelle dynastie impériale chinoise la sculpture du Grand Bouddha de Leshan a-t-elle débuté en 713 sous le moine Haitong ?",
         "options": [
           "La Dynastie Tang",
           "La Dynastie Song",
@@ -1208,16 +1208,16 @@
         ]
       },
       {
-        "inquiry": "Quel grand fleuve, le plus long d'Asie, recoit la riviere Min a Yibin et draine le bassin du Sichuan vers l'est ?",
+        "inquiry": "Quel grand fleuve, le plus long d'Asie, reçoit la rivière Min à Yibin et draine le bassin du Sichuan vers l'est ?",
         "options": [
           "Le Fleuve Yangtze",
           "Le Fleuve Jaune (Huang He)",
           "Le Fleuve des Perles",
-          "Le Fleuve Mekong"
+          "Le Fleuve Mékong"
         ]
       },
       {
-        "inquiry": "Quelle ville a la bordure sud du bassin du Sichuan est celebre comme la 'premiere ville sur le Yangtze' ?",
+        "inquiry": "Quelle ville à la bordure sud du bassin du Sichuan est célèbre comme la « première ville sur le Yangtze » ?",
         "options": [
           "Yibin",
           "Chongqing",
@@ -1226,16 +1226,16 @@
         ]
       },
       {
-        "inquiry": "Quelle barriere montagneuse protege la bordure nord du bassin du Sichuan des vagues de froid siberiennes en hiver ?",
+        "inquiry": "Quelle barrière montagneuse protège la bordure nord du bassin du Sichuan des vagues de froid sibériennes en hiver ?",
         "options": [
           "Les Monts Qinling et Daba",
           "Les Monts Kunlun et Altyn-Tagh",
           "Les Tian Shan",
-          "Les Monts Altai"
+          "Les Monts Altaï"
         ]
       },
       {
-        "inquiry": "Quelle chaine montagneuse escarpee forme la frontiere occidentale du bassin vers le plateau tibetain ?",
+        "inquiry": "Quelle chaîne montagneuse escarpée forme la frontière occidentale du bassin vers le plateau tibétain ?",
         "options": [
           "Les Monts Hengduan",
           "Les Monts Nanling",
@@ -1244,7 +1244,7 @@
         ]
       },
       {
-        "inquiry": "Quel est le point culminant du Sichuan, culminant a 7 556 metres dans le massif du Daxue Shan a l'ouest du bassin ?",
+        "inquiry": "Quel est le point culminant du Sichuan, culminant à 7 556 mètres dans le massif du Daxue Shan à l'ouest du bassin ?",
         "options": [
           "Le Mont Gongga (Minya Konka)",
           "Le Mont Siguniang",
@@ -1253,16 +1253,16 @@
         ]
       },
       {
-        "inquiry": "Quel massif montagneux a quatre sommets a l'ouest de Chengdu est surnomme les 'Alpes orientales' ?",
+        "inquiry": "Quel massif montagneux à quatre sommets à l'ouest de Chengdu est surnommé les « Alpes orientales » ?",
         "options": [
-          "Le Mont Siguniang (Montagne des Quatre Soeurs)",
+          "Le Mont Siguniang (Montagne des Quatre Sœurs)",
           "Le Mont Emei",
           "Le Mont Qingcheng",
           "Le Mont Cangshan"
         ]
       },
       {
-        "inquiry": "Quelle montagne sacree pres de Dujiangyan est consideree comme l'un des berceaux historiques du taoisme religieux ?",
+        "inquiry": "Quelle montagne sacrée près de Dujiangyan est considérée comme l'un des berceaux historiques du taoïsme religieux ?",
         "options": [
           "Le Mont Qingcheng",
           "Le Mont Emei",
@@ -1271,25 +1271,25 @@
         ]
       },
       {
-        "inquiry": "Quel mammifere emblematique mondialement celebre a son habitat naturel dans les bambouseraies bordant le bassin du Sichuan ?",
+        "inquiry": "Quel mammifère emblématique mondialement célèbre a son habitat naturel dans les bambouseraies bordant le bassin du Sichuan ?",
         "options": [
-          "Le Panda Geant",
-          "La Panthere des Neiges",
-          "Le Takin Dore",
-          "L'Elephant d'Asie"
+          "Le Panda Géant",
+          "La Panthère des Neiges",
+          "Le Takin Doré",
+          "L'Éléphant d'Asie"
         ]
       },
       {
-        "inquiry": "Quelle reserve naturelle des monts Qionglai est celebre comme sanctuaire pionnier pour la recherche sur le panda geant ?",
+        "inquiry": "Quelle réserve naturelle des monts Qionglai est célèbre comme sanctuaire pionnier pour la recherche sur le panda géant ?",
         "options": [
-          "La Reserve Naturelle de Wolong",
-          "La Reserve Naturelle de Jiuzhaigou",
-          "La Reserve de Shennongjia",
-          "La Reserve de Foping"
+          "La Réserve Naturelle de Wolong",
+          "La Réserve Naturelle de Jiuzhaigou",
+          "La Réserve de Shennongjia",
+          "La Réserve de Foping"
         ]
       },
       {
-        "inquiry": "Quelle ville capitale provinciale constitue le coeur economique, culturel et politique du bassin du Sichuan ?",
+        "inquiry": "Quelle ville capitale provinciale constitue le cœur économique, culturel et politique du bassin du Sichuan ?",
         "options": [
           "Chengdu",
           "Chongqing",
@@ -1298,7 +1298,7 @@
         ]
       },
       {
-        "inquiry": "Quelle megalopole au confluent du Jialing et du Yangtze a ete detachee du Sichuan en 1997 comme municipalite autonome ?",
+        "inquiry": "Quelle mégalopole au confluent du Jialing et du Yangtze a été détachée du Sichuan en 1997 comme municipalité autonome ?",
         "options": [
           "Chongqing",
           "Chengdu",
@@ -1307,16 +1307,16 @@
         ]
       },
       {
-        "inquiry": "Quelle epice issue d'un Zanthoxylum indigene confere a la cuisine sichuanaise sa sensation engourdissante typique (mala) ?",
+        "inquiry": "Quelle épice issue d'un Zanthoxylum indigène confère à la cuisine sichuanaise sa sensation engourdissante typique (mala) ?",
         "options": [
           "Le Poivre du Sichuan",
           "Le Poivre Noir",
-          "L'anis Etoile",
+          "L'anis Étoilé",
           "Le Piment Rouge en Poudre"
         ]
       },
       {
-        "inquiry": "Quel site de l'Age du Bronze decouvert a Guanghan au nord de Chengdu a revele d'enigmatiques masques aux yeux proeminents ?",
+        "inquiry": "Quel site de l'Âge du Bronze découvert à Guanghan au nord de Chengdu a révélé d'énigmatiques masques aux yeux proéminents ?",
         "options": [
           "Sanxingdui",
           "Yin Xu",
@@ -1325,7 +1325,7 @@
         ]
       },
       {
-        "inquiry": "Quelle cite du sud du Sichuan est celebre comme la Capitale du Sel et abrite un gisement mondial exceptionnel de dinosaures ?",
+        "inquiry": "Quelle cité du sud du Sichuan est célèbre comme la Capitale du Sel et abrite un gisement mondial exceptionnel de dinosaures ?",
         "options": [
           "Zigong",
           "Nanchong",
@@ -1334,34 +1334,34 @@
         ]
       },
       {
-        "inquiry": "Quelle profondeur le puits historique de Xinhai a Zigong a-t-il atteinte en 1835, devenant le premier au monde a depasser 1 000 m ?",
+        "inquiry": "Quelle profondeur le puits historique de Xinhai à Zigong a-t-il atteinte en 1835, devenant le premier au monde à dépasser 1 000 m ?",
         "options": [
-          "1 001,4 Metres",
-          "500 Metres",
-          "2 500 Metres",
-          "4 000 Metres"
+          "Une Profondeur de 1 001,4 Mètres",
+          "Une Profondeur de 500 Mètres",
+          "Une Profondeur de 2 500 Mètres",
+          "Une Profondeur de 4 000 Mètres"
         ]
       },
       {
-        "inquiry": "Quelle technologie de forage traditionnelle utilisant du bambou et des treuils a buffles a ete inventee au Sichuan ?",
+        "inquiry": "Quelle technologie de forage traditionnelle utilisant du bambou et des treuils à buffles a été inventée au Sichuan ?",
         "options": [
-          "Le Forage a Percussion par Câble",
+          "Le Forage à Percussion par Câble",
           "Le Forage Rotatif Hydraulique au Diamant",
-          "Le Carottage a la Vapeur",
+          "Le Carottage à la Vapeur",
           "Le Marteau Piqueur Pneumatique"
         ]
       },
       {
-        "inquiry": "Quel defile a travers les monts Daba reliait historiquement le Shaanxi au Sichuan par des chemins de planches suspendus (zhandao) ?",
+        "inquiry": "Quel défilé à travers les monts Daba reliait historiquement le Shaanxi au Sichuan par des chemins de planches suspendus (zhandao) ?",
         "options": [
-          "Le Defile de Jianmen",
-          "Le Defile de Hangu",
-          "Le Defile de Shanhai",
-          "Le Defile de Jiayu"
+          "Le Défilé de Jianmen",
+          "Le Défilé de Hangu",
+          "Le Défilé de Shanhai",
+          "Le Défilé de Jiayu"
         ]
       },
       {
-        "inquiry": "Quel poete de la dynastie Tang a decrit le perilleux voyage vers le bassin dans son celebre poeme 'La Route de Shu est Difficile' ?",
+        "inquiry": "Quel poète de la dynastie Tang a décrit le périlleux voyage vers le bassin dans son célèbre poème « La Route de Shu est Difficile » ?",
         "options": [
           "Li Bai",
           "Du Fu",
@@ -1370,7 +1370,7 @@
         ]
       },
       {
-        "inquiry": "Quel poete venere de la dynastie Tang s'est refugie a Chengdu durant la revolte d'An Lushan dans sa chaumiere poetique ?",
+        "inquiry": "Quel poète vénéré de la dynastie Tang s'est réfugié à Chengdu durant la révolte d'An Lushan dans sa chaumière poétique ?",
         "options": [
           "Du Fu",
           "Li Bai",
@@ -1379,43 +1379,43 @@
         ]
       },
       {
-        "inquiry": "Quel phenomene climatique explique le faible ensoleillement et la tres forte humidite du bassin du Sichuan ?",
+        "inquiry": "Quel phénomène climatique explique le faible ensoleillement et la très forte humidité du bassin du Sichuan ?",
         "options": [
-          "Les Nuages Bas et Brouillards Pieges par les Reliefs",
+          "Les Nuages Bas et Brouillards Piégés par les Reliefs",
           "L'anticyclone Polaire Permanent",
-          "La Brume de Poussiere Soufflee du Gobi et du Taklamakan",
+          "La Brume de Poussière Soufflée du Gobi et du Taklamakan",
           "Le Foehn Continental Sec"
         ]
       },
       {
-        "inquiry": "Quel proverbe chinois traditionnel reflete la rarete du soleil dans les brumes du bassin du Sichuan ?",
+        "inquiry": "Quel proverbe chinois traditionnel reflète la rareté du soleil dans les brumes du bassin du Sichuan ?",
         "options": [
-          "Les Chiens du Sichuan Aboient Apres le Soleil",
+          "Les Chiens du Sichuan Aboient Après le Soleil",
           "Les Chevaux du Sichuan Craignent le Vent",
           "Les Tigres du Sichuan Nagent le Fleuve",
           "Les Grenouilles Louent les Nuages"
         ]
       },
       {
-        "inquiry": "Quelle riviere rejoint le Yangtze a Chongqing, descendant des monts Qinling a travers le nord du Sichuan ?",
+        "inquiry": "Quelle rivière rejoint le Yangtze à Chongqing, descendant des monts Qinling à travers le nord du Sichuan ?",
         "options": [
-          "La Riviere Jialing",
-          "La Riviere Min",
-          "La Riviere Tuo",
-          "La Riviere Qingyi"
+          "La Rivière Jialing",
+          "La Rivière Min",
+          "La Rivière Tuo",
+          "La Rivière Qingyi"
         ]
       },
       {
         "inquiry": "Quel cours d'eau draine la partie centrale du bassin entre la Min et le Jialing, arrosant Neijiang et Luzhou ?",
         "options": [
-          "La Riviere Tuo (Tuo Jiang)",
-          "La Riviere Dadu",
-          "La Riviere Yalong",
-          "La Riviere Wu"
+          "La Rivière Tuo (Tuo Jiang)",
+          "La Rivière Dadu",
+          "La Rivière Yalong",
+          "La Rivière Wu"
         ]
       },
       {
-        "inquiry": "Quelle montagne pres de Ya'an est reconnue comme le berceau historique de la culture commerciale du the depuis 2 000 ans ?",
+        "inquiry": "Quelle montagne près de Ya'an est reconnue comme le berceau historique de la culture commerciale du thé depuis 2 000 ans ?",
         "options": [
           "Le Mont Mengding",
           "Le Mont Emei",
@@ -1424,25 +1424,25 @@
         ]
       },
       {
-        "inquiry": "Quelle ancienne route commerciale partait du bassin du Sichuan pour transporter the et soie a travers le Tibet ?",
+        "inquiry": "Quelle ancienne route commerciale partait du bassin du Sichuan pour transporter thé et soie à travers le Tibet ?",
         "options": [
-          "La Route du The et des Chevaux",
+          "La Route du Thé et des Chevaux",
           "La Route Maritime de la Soie",
-          "La Route Caravaniere Transsaharienne",
+          "La Route Caravanière Transsaharienne",
           "La Route de l'Encens"
         ]
       },
       {
-        "inquiry": "Quelle vallee naturelle au nord du bassin presente des lacs turquoise a terrasses de travertin et des cascades figees ?",
+        "inquiry": "Quelle vallée naturelle au nord du bassin présente des lacs turquoise à terrasses de travertin et des cascades figées ?",
         "options": [
-          "La Vallee de Jiuzhaigou",
+          "La Vallée de Jiuzhaigou",
           "Guilin",
           "Zhangjiajie",
           "Les Monts Wuyi"
         ]
       },
       {
-        "inquiry": "Quel parc national adjacent a Jiuzhaigou est celebre pour ses vasques de travertin multicolores formant un dragon jaune ?",
+        "inquiry": "Quel parc national adjacent à Jiuzhaigou est célèbre pour ses vasques de travertin multicolores formant un dragon jaune ?",
         "options": [
           "Huanglong",
           "Yading",
@@ -1451,25 +1451,25 @@
         ]
       },
       {
-        "inquiry": "Quelle vaste etendue de foret de bambous de 120 km2 dans le sud du Sichuan apparait dans 'Tigre et Dragon' ?",
+        "inquiry": "Quelle vaste étendue de forêt de bambous de 120 km2 dans le sud du Sichuan apparaît dans « Tigre et Dragon » ?",
         "options": [
           "La Mer de Bambous de Shunan",
           "Moganshan",
-          "La Foret d'Anji",
-          "La Bambouseraie de Sagano a Kyoto"
+          "La Forêt d'Anji",
+          "La Bambouseraie de Sagano à Kyoto"
         ]
       },
       {
-        "inquiry": "Quel site archeologique decouvert a Chengdu en 2001 a revele l'embleme solaire d'or aux oiseaux de la civilisation Shu ?",
+        "inquiry": "Quel site archéologique découvert à Chengdu en 2001 a révélé l'emblème solaire d'or aux oiseaux de la civilisation Shu ?",
         "options": [
           "Le Site de Jinsha",
           "Sanxingdui",
           "Yinxu",
-          "L'Armee de Terre Cuite"
+          "L'Armée de Terre Cuite"
         ]
       },
       {
-        "inquiry": "Quel mammifere aux allures de raton laveur et a fourrure rousse habite les forets montagnardes bordant le Sichuan ?",
+        "inquiry": "Quel mammifère aux allures de raton laveur et à fourrure rousse habite les forêts montagnardes bordant le Sichuan ?",
         "options": [
           "Le Panda Roux",
           "Le Binturong",
@@ -1478,25 +1478,25 @@
         ]
       },
       {
-        "inquiry": "Quel amphibien geant menace, le plus grand amphibien vivant au monde, habite les torrents de montagne du Sichuan ?",
+        "inquiry": "Quel amphibien géant menacé, le plus grand amphibien vivant au monde, habite les torrents de montagne du Sichuan ?",
         "options": [
-          "La Salamandre Geante de Chine",
-          "Le Menopome",
-          "La Salamandre Geante du Japon",
+          "La Salamandre Géante de Chine",
+          "Le Ménopome",
+          "La Salamandre Géante du Japon",
           "L'Axolotl"
         ]
       },
       {
-        "inquiry": "Quelle catastrophe sismique majeure a frappe la bordure nord-ouest du bassin le 12 mai 2008 sur la faille de Longmenshan ?",
+        "inquiry": "Quelle catastrophe sismique majeure a frappé la bordure nord-ouest du bassin le 12 mai 2008 sur la faille de Longmenshan ?",
         "options": [
-          "Le Seisme de Wenchuan",
-          "Le Seisme de Tangshan",
-          "Le Seisme de Haiyuan",
-          "Le Seisme de Kobe"
+          "Le Séisme de Wenchuan",
+          "Le Séisme de Tangshan",
+          "Le Séisme de Haiyuan",
+          "Le Séisme de Kobe"
         ]
       },
       {
-        "inquiry": "Quelle faille geologique majeure separe la croute rigide du bassin du Sichuan du soulevement actif du plateau tibetain ?",
+        "inquiry": "Quelle faille géologique majeure sépare la croûte rigide du bassin du Sichuan du soulèvement actif du plateau tibétain ?",
         "options": [
           "La Faille de Longmenshan",
           "La Faille d'Altyn Tagh",
@@ -1514,7 +1514,7 @@
         ]
       },
       {
-        "inquiry": "Quelle pâte fermentee de feves et piments elaboree a Pixian est consideree comme 'l'âme de la cuisine sichuanaise' ?",
+        "inquiry": "Quelle pâte fermentée de fèves et piments élaborée à Pixian est considérée comme « l'âme de la cuisine sichuanaise » ?",
         "options": [
           "Le Pixian Doubanjiang",
           "Le Gochujang",
@@ -1523,25 +1523,25 @@
         ]
       },
       {
-        "inquiry": "Quel plat emblematique du Sichuan se compose de tofu soyeux mijote dans une sauce epicee et engourdissante au boeuf hache ?",
+        "inquiry": "Quel plat emblématique du Sichuan se compose de tofu soyeux mijoté dans une sauce épicée et engourdissante au bœuf haché ?",
         "options": [
           "Le Mapo Tofu",
           "Le Poulet Kung Pao",
           "Les Nouilles Dan Dan",
-          "La Fondue Pimentee"
+          "La Fondue Pimentée"
         ]
       },
       {
-        "inquiry": "Quel affluent de la Min a creuse les gorges escarpees franchies par le celebre pont suspendu de Luding lors de la Longue Marche ?",
+        "inquiry": "Quel affluent de la Min a creusé les gorges escarpées franchies par le célèbre pont suspendu de Luding lors de la Longue Marche ?",
         "options": [
-          "La Riviere Dadu",
-          "La Riviere Yalong",
-          "La Riviere Qingyi",
-          "La Riviere Tuo"
+          "La Rivière Dadu",
+          "La Rivière Yalong",
+          "La Rivière Qingyi",
+          "La Rivière Tuo"
         ]
       },
       {
-        "inquiry": "Quelle ville au confluent du Yangtze et de la Tuo est mondialement celebre pour la plus ancienne distillerie de baijiu, Luzhou Laojiao ?",
+        "inquiry": "Quelle ville au confluent du Yangtze et de la Tuo est mondialement célèbre pour la plus ancienne distillerie de baijiu, Luzhou Laojiao ?",
         "options": [
           "Luzhou",
           "Yibin",
@@ -1550,16 +1550,16 @@
         ]
       },
       {
-        "inquiry": "Quel ensemble inscrit a l'UNESCO a Chongqing presente des milliers de bas-reliefs bouddhistes, taoistes et confuceens du IXe au XIIIe siecle ?",
+        "inquiry": "Quel ensemble inscrit à l'UNESCO à Chongqing présente des milliers de bas-reliefs bouddhistes, taoïstes et confucéens du IXe au XIIIe siècle ?",
         "options": [
           "Les Sculptures Rupestres de Dazu",
           "Le Bouddha de Leshan",
           "Les Grottes de Mogao",
-          "Les Grottes de Longmen a Luoyang"
+          "Les Grottes de Longmen à Luoyang"
         ]
       },
       {
-        "inquiry": "Quel ensemble de gorges karstiques profondes forme l'exutoire naturel par lequel le Yangtze s'echappe du bassin vers l'est ?",
+        "inquiry": "Quel ensemble de gorges karstiques profondes forme l'exutoire naturel par lequel le Yangtze s'échappe du bassin vers l'est ?",
         "options": [
           "Les Trois Gorges",
           "La Gorge du Saut du Tigre",
@@ -1568,7 +1568,7 @@
         ]
       },
       {
-        "inquiry": "Laquelle des Trois Gorges est la plus etroite et spectaculaire, gardant la porte orientale du bassin a Fengjie ?",
+        "inquiry": "Laquelle des Trois Gorges est la plus étroite et spectaculaire, gardant la porte orientale du bassin à Fengjie ?",
         "options": [
           "La Gorge de Qutang",
           "La Gorge de Wu",
@@ -1577,25 +1577,25 @@
         ]
       },
       {
-        "inquiry": "Quelle celebre cite fortifiee du nord du Sichuan est reconnue pour son urbanisme conforme au Feng Shui et son etat de conservation ?",
+        "inquiry": "Quelle célèbre cité fortifiée du nord du Sichuan est reconnue pour son urbanisme conforme au Feng Shui et son état de conservation ?",
         "options": [
-          "La Cite Antique de Langzhong",
+          "La Cité Antique de Langzhong",
           "Pingyao",
           "Lijiang",
           "Fenghuang"
         ]
       },
       {
-        "inquiry": "Quel primate au visage bleute et a la fourrure doree habite les forets temperees froides bordant le bassin du Sichuan ?",
+        "inquiry": "Quel primate au visage bleuté et à la fourrure dorée habite les forêts tempérées froides bordant le bassin du Sichuan ?",
         "options": [
-          "Le Rhinopitheque Dore",
-          "Le Macaque Rhesus",
+          "Le Rhinopithèque Doré",
+          "Le Macaque Rhésus",
           "Le Macaque du Tibet",
-          "Le Rhinopitheque Noir et Blanc"
+          "Le Rhinopithèque Noir et Blanc"
         ]
       },
       {
-        "inquiry": "Quel massif montagneux forme la bordure sud du bassin du Sichuan, le separant du Guizhou et du Yunnan ?",
+        "inquiry": "Quel massif montagneux forme la bordure sud du bassin du Sichuan, le séparant du Guizhou et du Yunnan ?",
         "options": [
           "Les Monts Dalou",
           "Les Monts Qinling",
@@ -1604,7 +1604,7 @@
         ]
       },
       {
-        "inquiry": "Quelle celebre marque d'eau-de-vie (baijiu) elaboree a Yibin est distillee a partir de cinq cereales dont le sorgho et le riz ?",
+        "inquiry": "Quelle célèbre marque d'eau-de-vie (baijiu) élaborée à Yibin est distillée à partir de cinq céréales dont le sorgho et le riz ?",
         "options": [
           "Wuliangye",
           "Moutai",
@@ -1613,7 +1613,7 @@
         ]
       },
       {
-        "inquiry": "Quelle est l'espece majeure de bambou composant les vastes massifs de la Mer de Bambous de Shunan ?",
+        "inquiry": "Quelle est l'espèce majeure de bambou composant les vastes massifs de la Mer de Bambous de Shunan ?",
         "options": [
           "Phyllostachys Edulis",
           "Bambusa Vulgaris",
@@ -1622,43 +1622,43 @@
         ]
       },
       {
-        "inquiry": "Quel conifere fossile vivant, cru eteint, a ete redecouvert a la frontiere du Sichuan et du Hubei en 1944 ?",
+        "inquiry": "Quel conifère fossile vivant, cru éteint, a été redécouvert à la frontière du Sichuan et du Hubei en 1944 ?",
         "options": [
-          "Le Metasequoia",
+          "Le Métaséquoia",
           "Le Ginkgo Biloba",
           "Le Pin de Wollemi",
           "Le Pin Bristlecone"
         ]
       },
       {
-        "inquiry": "Quelle vallee d'altitude de l'ouest du Sichuan est reputee pour ses hautes tours de guet tibetaines en pierre ?",
+        "inquiry": "Quelle vallée d'altitude de l'ouest du Sichuan est réputée pour ses hautes tours de guet tibétaines en pierre ?",
         "options": [
-          "La Vallee de Danba",
+          "La Vallée de Danba",
           "Jiuzhaigou",
           "Huanglong",
-          "La Vallee de Daocheng"
+          "La Vallée de Daocheng"
         ]
       },
       {
-        "inquiry": "Quel cours d'eau rejoint la Min a Leshan, transportant les eaux de fonte du mont Emei et des massifs de l'ouest ?",
+        "inquiry": "Quel cours d'eau rejoint la Min à Leshan, transportant les eaux de fonte du mont Emei et des massifs de l'ouest ?",
         "options": [
-          "La Riviere Qingyi",
-          "La Riviere Jialing",
-          "La Riviere Tuo",
-          "La Riviere Wu"
+          "La Rivière Qingyi",
+          "La Rivière Jialing",
+          "La Rivière Tuo",
+          "La Rivière Wu"
         ]
       },
       {
         "inquiry": "Quelle est l'altitude moyenne de la plaine de Chengdu au fond du bassin du Sichuan ?",
         "options": [
-          "500 Metres au-dessus du Niveau de la Mer",
-          "100 Metres Sous le Niveau de la Mer",
-          "1 800 Metres au-dessus de la Mer",
-          "3 200 Metres au-dessus de la Mer"
+          "Environ 500 Mètres au-dessus du Niveau de la Mer",
+          "Environ 100 Mètres Sous le Niveau de la Mer",
+          "Environ 1 800 Mètres au-dessus de la Mer",
+          "Environ 3 200 Mètres au-dessus de la Mer"
         ]
       },
       {
-        "inquiry": "Quel canal antique perce au IIIe siecle av. J.-C. relie les rivieres Xiang et Li, souvent compare a Dujiangyan ?",
+        "inquiry": "Quel canal antique percé au IIIe siècle av. J.-C. relie les rivières Xiang et Li, souvent comparé à Dujiangyan ?",
         "options": [
           "Le Canal de Lingqu",
           "Le Grand Canal",
@@ -1667,7 +1667,7 @@
         ]
       },
       {
-        "inquiry": "Quelle ville a la lisere septentrionale de la plaine de Chengdu est surnommee la 'Cite des Sciences et Technologies' ?",
+        "inquiry": "Quelle ville à la lisière septentrionale de la plaine de Chengdu est surnommée la « Cité des Sciences et Technologies » ?",
         "options": [
           "Mianyang",
           "Deyang",
@@ -1676,25 +1676,25 @@
         ]
       },
       {
-        "inquiry": "Quel complexe de temples historique a Chengdu est dedie a Zhuge Liang, grand stratege du royaume de Shu Han ?",
+        "inquiry": "Quel complexe de temples historique à Chengdu est dédié à Zhuge Liang, grand stratège du royaume de Shu Han ?",
         "options": [
           "Le Temple de Wuhou",
-          "Le Monastere Wenshu",
+          "Le Monastère Wenshu",
           "Le Temple Qingyang Gong",
           "Le Temple Baoguang"
         ]
       },
       {
-        "inquiry": "Quel art spectaculaire propre a l'opera du Sichuan voit les comediens changer d'expression faciale en un clin d'oeil ?",
+        "inquiry": "Quel art spectaculaire propre à l'opéra du Sichuan voit les comédiens changer d'expression faciale en un clin d'œil ?",
         "options": [
           "Le Changement de Visage",
-          "Le Theatre d'Ombres",
+          "Le Théâtre d'Ombres",
           "La Danse des Manches d'Eau",
           "La Pagode Acrobatique"
         ]
       },
       {
-        "inquiry": "Quel haut plateau du sud-ouest du Sichuan abrite les trois montagnes sacrees tibetaines de Yading ?",
+        "inquiry": "Quel haut plateau du sud-ouest du Sichuan abrite les trois montagnes sacrées tibétaines de Yading ?",
         "options": [
           "Daocheng Yading",
           "Jiuzhaigou",
@@ -1703,7 +1703,7 @@
         ]
       },
       {
-        "inquiry": "Quel explorateur et botaniste a revele les paysages de Daocheng Yading a l'Occident dans le National Geographic en 1931 ?",
+        "inquiry": "Quel explorateur et botaniste a révélé les paysages de Daocheng Yading à l'Occident dans le National Geographic en 1931 ?",
         "options": [
           "Joseph Rock",
           "Ernest Henry Wilson",
@@ -1712,7 +1712,7 @@
         ]
       },
       {
-        "inquiry": "Quel botaniste a surnomme la Chine 'la mere des jardins' apres avoir herborise au Sichuan et decouvert le lis royal ?",
+        "inquiry": "Quel botaniste a surnommé la Chine « la mère des jardins » après avoir herborisé au Sichuan et découvert le lis royal ?",
         "options": [
           "Ernest Henry Wilson",
           "Carl Linnaeus",
@@ -1721,25 +1721,25 @@
         ]
       },
       {
-        "inquiry": "Quel facteur explique la fertilite naturelle remarquable des 'sols pourpres' (Zisetu) du bassin du Sichuan ?",
+        "inquiry": "Quel facteur explique la fertilité naturelle remarquable des « sols pourpres » (Zisetu) du bassin du Sichuan ?",
         "options": [
-          "L'alteration de Schistes Pourpres Riches en Mineraux",
-          "Les Cendres Volcaniques Profondes d'Anciennes Eruptions",
-          "Le Depôt Glaciaire de Loess",
-          "La Decomposition de Tourbiere"
+          "L'altération de Schistes Pourpres Riches en Minéraux",
+          "Les Cendres Volcaniques Profondes d'Anciennes Éruptions",
+          "Le Dépôt Glaciaire de Loess",
+          "La Décomposition de Tourbière"
         ]
       },
       {
-        "inquiry": "Quel site karstique a Wulong pres de Chongqing presente trois ponts naturels geants en calcaire au-dessus de gouffres ?",
+        "inquiry": "Quel site karstique à Wulong près de Chongqing présente trois ponts naturels géants en calcaire au-dessus de gouffres ?",
         "options": [
           "Les Trois Ponts Naturels",
-          "La Foret de Pierre de Shilin",
+          "La Forêt de Pierre de Shilin",
           "Les Gorges de Vikos",
           "Le Canyon de la Tara"
         ]
       },
       {
-        "inquiry": "Quel est le nom du gouffre karstique geant (tiankeng) a Fengjie, considere comme le plus profond du monde avec 662 m ?",
+        "inquiry": "Quel est le nom du gouffre karstique géant (tiankeng) à Fengjie, considéré comme le plus profond du monde avec 662 m ?",
         "options": [
           "Le Gouffre de Xiaozhai",
           "Le Trou du Dragon des Paracels",
@@ -1748,16 +1748,16 @@
         ]
       },
       {
-        "inquiry": "Quel grand reservoir sur le Yangtze retient les eaux sur plus de 600 km jusqu'a l'est du bassin du Sichuan ?",
+        "inquiry": "Quel grand réservoir sur le Yangtze retient les eaux sur plus de 600 km jusqu'à l'est du bassin du Sichuan ?",
         "options": [
-          "Le Reservoir des Trois Gorges",
-          "Le Reservoir de Baihetan",
-          "Le Reservoir de Xiluodu",
-          "Le Reservoir du Barrage de Gezhouba"
+          "Le Réservoir des Trois Gorges",
+          "Le Réservoir de Baihetan",
+          "Le Réservoir de Xiluodu",
+          "Le Réservoir du Barrage de Gezhouba"
         ]
       },
       {
-        "inquiry": "Quelle ville sur la Min au sud de Chengdu etait la patrie du grand homme de lettres de la dynastie Song Su Dongpo (Su Shi) ?",
+        "inquiry": "Quelle ville sur la Min au sud de Chengdu était la patrie du grand homme de lettres de la dynastie Song Su Dongpo (Su Shi) ?",
         "options": [
           "Meishan",
           "Leshan",
@@ -1766,52 +1766,52 @@
         ]
       },
       {
-        "inquiry": "Quel defile sur la route antique de Shu a Guangyuan presente le chemin de planches suspendu a la falaise verticale ?",
+        "inquiry": "Quel défilé sur la route antique de Shu à Guangyuan présente le chemin de planches suspendu à la falaise verticale ?",
         "options": [
           "La Gorge de Mingyue",
-          "Le Defile de Jianmen",
-          "Le Defile de Jialing",
-          "Le Defile de Yangping"
+          "Le Défilé de Jianmen",
+          "Le Défilé de Jialing",
+          "Le Défilé de Yangping"
         ]
       },
       {
-        "inquiry": "Quelle tradition religieuse et monastique est preservee sur le mont Qingcheng au palais de Shangqing ?",
+        "inquiry": "Quelle tradition religieuse et monastique est préservée sur le mont Qingcheng au palais de Shangqing ?",
         "options": [
-          "Le Taoisme (Quanzhen / Zhengyi)",
+          "Le Taoïsme (Quanzhen / Zhengyi)",
           "Le Bouddhisme Theravada",
-          "Le Bouddhisme Tantrique Tibetain",
+          "Le Bouddhisme Tantrique Tibétain",
           "Le Bouddhisme Zen"
         ]
       },
       {
-        "inquiry": "Quel cours d'eau rejoint le Yangtze a Fuling, celebre pour ses racines de moutarde marinees (Zha Cai) ?",
+        "inquiry": "Quel cours d'eau rejoint le Yangtze à Fuling, célèbre pour ses racines de moutarde marinées (Zha Cai) ?",
         "options": [
-          "La Riviere Wu (Wu Jiang)",
-          "La Riviere Jialing",
-          "La Riviere Min",
-          "La Riviere Tuo"
+          "La Rivière Wu (Wu Jiang)",
+          "La Rivière Jialing",
+          "La Rivière Min",
+          "La Rivière Tuo"
         ]
       },
       {
-        "inquiry": "Quelle roche hydrologique antique dans le Yangtze a Fuling a enregistre les etiages fluviaux pendant 1 200 ans ?",
+        "inquiry": "Quelle roche hydrologique antique dans le Yangtze à Fuling a enregistré les étiages fluviaux pendant 1 200 ans ?",
         "options": [
-          "La Crete de la Grue Blanche",
+          "La Crête de la Grue Blanche",
           "L'inscription de Crue de Leshan",
-          "La Stele des Trois Gorges",
-          "La Stele de Dujiangyan"
+          "La Stèle des Trois Gorges",
+          "La Stèle de Dujiangyan"
         ]
       },
       {
-        "inquiry": "Quel lieu de sociabilite traditionnel a Chengdu est celebre pour ses tasses couvertes (gaiwan) et ses parties de mahjong ?",
+        "inquiry": "Quel lieu de sociabilité traditionnel à Chengdu est célèbre pour ses tasses couvertes (gaiwan) et ses parties de mahjong ?",
         "options": [
-          "Les Maisons de The du Sichuan",
-          "Les Tavernes a Vin",
+          "Les Maisons de Thé du Sichuan",
+          "Les Tavernes à Vin",
           "Les Salons de Dim Sum",
-          "Les Auberges a Nouilles de Quartier"
+          "Les Auberges à Nouilles de Quartier"
         ]
       },
       {
-        "inquiry": "Quel quartier historique a Chengdu preserve des ruelles d'epoque Qing en briques grises avec cours interieures ?",
+        "inquiry": "Quel quartier historique à Chengdu préserve des ruelles d'époque Qing en briques grises avec cours intérieures ?",
         "options": [
           "Les Ruelles Kuanzhai",
           "Wangfujing",
@@ -1820,7 +1820,7 @@
         ]
       },
       {
-        "inquiry": "Quelle rue pietonne historique a Chengdu pres du temple de Wuhou est celebre pour ses en-cas et sa culture Shu ?",
+        "inquiry": "Quelle rue piétonne historique à Chengdu près du temple de Wuhou est célèbre pour ses en-cas et sa culture Shu ?",
         "options": [
           "L'Ancienne Rue Jinli",
           "La Rue Chunxi",
@@ -1829,7 +1829,7 @@
         ]
       },
       {
-        "inquiry": "Quel bourg historique de Chongqing perche sur les collines du Jialing etait celebre pour la fabrication de porcelaine ?",
+        "inquiry": "Quel bourg historique de Chongqing perché sur les collines du Jialing était célèbre pour la fabrication de porcelaine ?",
         "options": [
           "Ciqikou (Port de la Porcelaine)",
           "Dazu",
@@ -1838,34 +1838,34 @@
         ]
       },
       {
-        "inquiry": "Quelle cite riveraine du Yangtze est traditionnellement surnommee la 'Cite des Fantômes' dans la mythologie taoiste ?",
+        "inquiry": "Quelle cité riveraine du Yangtze est traditionnellement surnommée la « Cité des Fantômes » dans la mythologie taoïste ?",
         "options": [
-          "La Cite des Fantômes de Fengdu",
+          "La Cité des Fantômes de Fengdu",
           "Le Mont Emei",
-          "Le Mont Qingcheng pres de Dujiangyan",
+          "Le Mont Qingcheng près de Dujiangyan",
           "Le Mont Wudang"
         ]
       },
       {
-        "inquiry": "Quel barrage geant sur le fleuve Jinsha entre le Sichuan et le Yunnan est la deuxieme plus puissante centrale hydroelectrique au monde ?",
+        "inquiry": "Quel barrage géant sur le fleuve Jinsha entre le Sichuan et le Yunnan est la deuxième plus puissante centrale hydroélectrique au monde ?",
         "options": [
           "Le Barrage de Baihetan",
           "Le Barrage des Trois Gorges",
-          "Le Barrage d'Itaipu",
+          "Le Barrage d'Itaipú",
           "Le Barrage de Guri"
         ]
       },
       {
-        "inquiry": "Quel est le nom du cours superieur du Yangtze avant sa confluence avec la riviere Min a Yibin ?",
+        "inquiry": "Quel est le nom du cours supérieur du Yangtze avant sa confluence avec la rivière Min à Yibin ?",
         "options": [
           "Le Fleuve Jinsha (Fleuve aux Sables d'Or)",
           "Le Fleuve Lancang",
           "Le Fleuve Nu",
-          "La Riviere Yalong"
+          "La Rivière Yalong"
         ]
       },
       {
-        "inquiry": "Quel celebre pont suspendu a chaines de fer sur la riviere Dadu fut franchi heroiquement par l'Armee rouge en mai 1935 ?",
+        "inquiry": "Quel célèbre pont suspendu à chaînes de fer sur la rivière Dadu fut franchi héroïquement par l'Armée rouge en mai 1935 ?",
         "options": [
           "Le Pont de Luding",
           "Le Pont d'Anlan",
@@ -1874,7 +1874,7 @@
         ]
       },
       {
-        "inquiry": "Quel pont suspendu traditionnel en câbles de bambou a Dujiangyan enjambe les deux chenaux de la riviere Min ?",
+        "inquiry": "Quel pont suspendu traditionnel en câbles de bambou à Dujiangyan enjambe les deux chenaux de la rivière Min ?",
         "options": [
           "Le Pont d'Anlan",
           "Le Pont de Luding",
@@ -1883,16 +1883,16 @@
         ]
       },
       {
-        "inquiry": "Quelle est la principale culture recoltee sur les terrasses inondees de la plaine de Chengdu au debut de l'ete ?",
+        "inquiry": "Quelle est la principale culture récoltée sur les terrasses inondées de la plaine de Chengdu au début de l'été ?",
         "options": [
-          "Le Riz de Riziere Inondee",
-          "Le Ble de Printemps",
-          "La Betterave Sucriere",
+          "Le Riz de Rizière Inondée",
+          "Le Blé de Printemps",
+          "La Betterave Sucrière",
           "L'orge"
         ]
       },
       {
-        "inquiry": "Quel oleagineux a fleurs jaunes tapisse les plaines rurales du bassin du Sichuan d'un or eclatant au printemps ?",
+        "inquiry": "Quel oléagineux à fleurs jaunes tapisse les plaines rurales du bassin du Sichuan d'un or éclatant au printemps ?",
         "options": [
           "Le Colza (Canola)",
           "Le Tournesol",
@@ -1901,7 +1901,7 @@
         ]
       },
       {
-        "inquiry": "Quel haut plateau de la prefecture d'Aba abrite le premier meandre du fleuve Jaune a travers des prairies ?",
+        "inquiry": "Quel haut plateau de la préfecture d'Aba abrite le premier méandre du fleuve Jaune à travers des prairies ?",
         "options": [
           "Les Prairies de Zoige",
           "La Plaine de Chengdu",
@@ -1910,34 +1910,34 @@
         ]
       },
       {
-        "inquiry": "Quel type de zone humide fait du plateau de Zoige dans le nord du Sichuan la plus grande tourbiere d'altitude au monde ?",
+        "inquiry": "Quel type de zone humide fait du plateau de Zoige dans le nord du Sichuan la plus grande tourbière d'altitude au monde ?",
         "options": [
-          "La Tourbiere Alpine",
+          "La Tourbière Alpine",
           "La Mangrove",
           "Le Salar",
-          "L'estran Vaseux Cotier"
+          "L'estran Vaseux Côtier"
         ]
       },
       {
-        "inquiry": "Quelle grue majestueuse, seule espece de grue alpine au monde, niche dans les marais de Zoige au nord du Sichuan ?",
+        "inquiry": "Quelle grue majestueuse, seule espèce de grue alpine au monde, niche dans les marais de Zoige au nord du Sichuan ?",
         "options": [
-          "La Grue a Cou Noir",
+          "La Grue à Cou Noir",
           "La Grue du Japon",
-          "La Grue Blanche de Siberie",
+          "La Grue Blanche de Sibérie",
           "La Grue Antigone"
         ]
       },
       {
-        "inquiry": "Quelle celebre vallee inscrite a l'UNESCO doit son nom 'Jiuzhaigou' a quelle signification en chinois ?",
+        "inquiry": "Quelle célèbre vallée inscrite à l'UNESCO doit son nom « Jiuzhaigou » à quelle signification en chinois ?",
         "options": [
-          "La Vallee des Neuf Villages",
-          "La Vallee des Neuf Torrents Dores",
-          "La Vallee des Neuf Dragons",
-          "Les Neuf Sommets Sacres"
+          "La Vallée des Neuf Villages",
+          "La Vallée des Neuf Torrents Dorés",
+          "La Vallée des Neuf Dragons",
+          "Les Neuf Sommets Sacrés"
         ]
       },
       {
-        "inquiry": "Qu'est-ce qui produit les teintes turquoise, emeraude et saphir eclatantes des lacs de Jiuzhaigou ?",
+        "inquiry": "Qu'est-ce qui produit les teintes turquoise, émeraude et saphir éclatantes des lacs de Jiuzhaigou ?",
         "options": [
           "Le Carbonate de Calcium Dissous et les Algues",
           "Des Colorants Industriels",
@@ -1946,7 +1946,7 @@
         ]
       },
       {
-        "inquiry": "Quel temple bouddhiste au pied du mont Emei est le point de depart traditionnel du pelerinage a pied ?",
+        "inquiry": "Quel temple bouddhiste au pied du mont Emei est le point de départ traditionnel du pèlerinage à pied ?",
         "options": [
           "Le Temple Baoguo",
           "Le Temple Wannian",
@@ -1955,7 +1955,7 @@
         ]
       },
       {
-        "inquiry": "Quel temple a mi-hauteur du mont Emei abrite une statue en bronze de 62 tonnes de Samantabhadra sur un elephant blanc ?",
+        "inquiry": "Quel temple à mi-hauteur du mont Emei abrite une statue en bronze de 62 tonnes de Samantabhadra sur un éléphant blanc ?",
         "options": [
           "Le Temple Wannian",
           "Le Temple Baoguo",
@@ -1964,16 +1964,16 @@
         ]
       },
       {
-        "inquiry": "Quel animal rencontre le long des sentiers du mont Emei est celebre pour reclamer avec insistance de la nourriture aux randonneurs ?",
+        "inquiry": "Quel animal rencontré le long des sentiers du mont Emei est célèbre pour réclamer avec insistance de la nourriture aux randonneurs ?",
         "options": [
           "Le Macaque du Tibet",
           "Le Panda Roux",
           "Le Sanglier",
-          "Le Rhinopitheque Dore"
+          "Le Rhinopithèque Doré"
         ]
       },
       {
-        "inquiry": "Quel est le nom du temple dore au sommet du mont Emei dominant la mer de nuages a 3 077 m ?",
+        "inquiry": "Quel est le nom du temple doré au sommet du mont Emei dominant la mer de nuages à 3 077 m ?",
         "options": [
           "Le Sommet d'Or (Jinding)",
           "Le Pic d'Argent",
@@ -1982,25 +1982,25 @@
         ]
       },
       {
-        "inquiry": "Quelle prefecture autonome du sud du Sichuan est le berceau historique de la nationalite Yi (Nuosu) ?",
+        "inquiry": "Quelle préfecture autonome du sud du Sichuan est le berceau historique de la nationalité Yi (Nuosu) ?",
         "options": [
-          "La Prefecture de Liangshan",
-          "La Prefecture d'Aba",
-          "La Prefecture Tibetaine de Garze",
-          "La Prefecture de Yanbian"
+          "La Préfecture de Liangshan",
+          "La Préfecture d'Aba",
+          "La Préfecture Tibétaine de Garze",
+          "La Préfecture de Yanbian"
         ]
       },
       {
-        "inquiry": "Quelle fête traditionnelle celebree par les Yi de Liangshan chaque ete propose defiles de torches, luttes et courses de chevaux ?",
+        "inquiry": "Quelle fête traditionnelle célébrée par les Yi de Liangshan chaque été propose défilés de torches, luttes et courses de chevaux ?",
         "options": [
-          "La Fete des Torches (Duoze)",
-          "La Fete de l'Eau",
+          "La Fête des Torches (Duoze)",
+          "La Fête de l'Eau",
           "Le Naadam",
-          "La Fete des Bateaux-Dragons"
+          "La Fête des Bateaux-Dragons"
         ]
       },
       {
-        "inquiry": "Quelle ville du sud du Sichuan pres du Yunnan est reputee pour son ensoleillement, ses fruits tropicaux et ses mines de titane ?",
+        "inquiry": "Quelle ville du sud du Sichuan près du Yunnan est réputée pour son ensoleillement, ses fruits tropicaux et ses mines de titane ?",
         "options": [
           "Panzhihua",
           "Xichang",
