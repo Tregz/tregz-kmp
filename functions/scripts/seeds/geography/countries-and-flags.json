@@ -1,111 +1,325 @@
 {
   "name": "Countries & Flags",
+  "nameFr": "Pays et Drapeaux",
   "slug": "countries-and-flags",
   "category": "geography",
+  "tags": [
+    "flags",
+    "countries"
+  ],
   "popular": true,
-  "created_at": "2026-10-27T07:24:39.867Z",
+  "created_at": "2026-11-02T11:27:40.463Z",
   "questions": [
     {
-      "inquiry": "Which African nation features a red star on its green field, symbolizing socialism and unity?",
+      "inquiry": "Which country's flag bears a red eleven-pointed maple leaf on a white square between two red bands?",
       "options": [
-        "Burkina Faso",
-        "Mali",
-        "Senegal",
-        "Cameroon"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag is the oldest continuously used national flag in the world, dating back to at least the 14th century?",
-      "options": [
-        "Denmark",
-        "Japan",
-        "Scotland",
-        "Switzerland"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which South American country's flag features the Sun of May, a representation of the Incas' sun god Inti?",
-      "options": [
-        "Argentina",
-        "Uruguay",
+        "Canada",
+        "Switzerland",
         "Peru",
-        "Bolivia"
+        "Lebanon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which island nation's flag depicts an open book, a hoe, a rifle, and a star, making it one of the few flags featuring a modern firearm?",
+      "inquiry": "Which country's flag shows a green cedar tree on a white band between two red bands?",
+      "options": [
+        "Lebanon",
+        "Cyprus",
+        "Austria",
+        "Peru"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which island country's white flag shows a copper-coloured map of the island above two olive branches?",
+      "options": [
+        "Cyprus",
+        "Malta",
+        "Iceland",
+        "Sri Lanka"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's blue flag shows a golden map of its territory beneath six white stars?",
+      "options": [
+        "Kosovo",
+        "Bosnia and Herzegovina",
+        "Montenegro",
+        "North Macedonia"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "On Mexico's flag, the eagle perched on a prickly pear cactus is devouring what?",
+      "options": [
+        "A snake",
+        "A rabbit",
+        "A fish",
+        "A lizard"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Portuguese motto is written on the white band across Brazil's blue globe?",
+      "options": [
+        "Ordem e Progresso",
+        "Independência ou Morte",
+        "Pátria e Liberdade",
+        "Paz e Trabalho"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The starry sky on Brazil's flag depicts the sky over which city on the morning of 15 November 1889?",
+      "options": [
+        "Rio de Janeiro",
+        "Brasília",
+        "Salvador",
+        "São Paulo"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How many stars appear on the current flag of Brazil?",
+      "options": [
+        "Twenty-seven",
+        "Twenty-six",
+        "Twenty-two",
+        "Thirty-one"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How many spokes does the navy blue Ashoka Chakra at the centre of India's flag have?",
+      "options": [
+        "Twenty-four",
+        "Twelve",
+        "Sixteen",
+        "Thirty-two"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How many black trigrams surround the red and blue taegeuk on South Korea's flag?",
+      "options": [
+        "Four",
+        "Three",
+        "Five",
+        "Eight"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the popular Japanese name for Japan's flag, meaning \"circle of the sun\"?",
+      "options": [
+        "Hinomaru",
+        "Kimigayo",
+        "Kyokujitsu-ki",
+        "Yamato"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country has the only non-rectangular national flag, made of two stacked pennants?",
+      "options": [
+        "Nepal",
+        "Bhutan",
+        "Switzerland",
+        "Qatar"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which two celestial emblems appear in white on Nepal's crimson flag?",
+      "options": [
+        "The moon and the sun",
+        "A star and a comet",
+        "Two crescents",
+        "The sun and a star"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which two sovereign states have square national flags?",
+      "options": [
+        "Switzerland and Vatican City",
+        "Switzerland and Denmark",
+        "Vatican City and Monaco",
+        "Nepal and Switzerland"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag features an AK-47 rifle with a bayonet, crossed with a hoe over an open book?",
       "options": [
         "Mozambique",
         "Angola",
-        "Rwanda",
-        "Haiti"
+        "Zimbabwe",
+        "Namibia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What do the five stars on the flag of China represent?",
+      "inquiry": "The white dragon on Bhutan's yellow and orange flag is the Druk, known in English as what?",
       "options": [
-        "The Party and four social classes",
-        "The five largest ethnic groups of China",
-        "The five autonomous regions",
-        "The five ancient dynasties"
+        "The Thunder Dragon",
+        "The Fire Dragon",
+        "The Snow Dragon",
+        "The Cloud Dragon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country adopted a flag in 2004 that features the Coptic cross alongside the Islamic crescent and Christian cross within its design elements?",
+      "inquiry": "What does the golden lion on Sri Lanka's flag hold in its raised forepaw?",
       "options": [
-        "Comoros",
-        "Egypt",
-        "Sudan",
-        "Mauritania"
+        "A sword",
+        "A spear",
+        "A lotus",
+        "A torch"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Whose national flag is the only one in the world to be square-shaped alongside the Vatican City flag?",
+      "inquiry": "Which bird flies above a rising sun and ocean waves on the flag of Kiribati?",
       "options": [
-        "Switzerland",
-        "Monaco",
-        "Liechtenstein",
-        "San Marino"
+        "A frigatebird",
+        "An albatross",
+        "A pelican",
+        "A tern"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which Caribbean nation's flag features a yellow star inside a green diamond, placed on a blue and yellow diagonal background?",
+      "inquiry": "Which Caribbean country's flag shows a sisserou parrot inside a red disc ringed by green stars?",
       "options": [
-        "Saint Vincent and the Grenadines",
-        "Barbados",
+        "Dominica",
+        "Saint Lucia",
         "Grenada",
-        "Dominica"
+        "Saint Vincent and the Grenadines"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which European country's flag is known as the 'Dannebrog', meaning the 'Cloth of the Danes'?",
+      "inquiry": "Which country's black, yellow and red striped flag shows a grey crowned crane in a white disc?",
       "options": [
-        "Denmark",
-        "Norway",
-        "Sweden",
-        "Finland"
+        "Uganda",
+        "Kenya",
+        "Zambia",
+        "Malawi"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country features an architectural silhouette of Angkor Wat prominently on its national flag?",
+      "inquiry": "Which country's flag shows a golden bird-of-paradise on red and the Southern Cross on black?",
+      "options": [
+        "Papua New Guinea",
+        "Samoa",
+        "Solomon Islands",
+        "Vanuatu"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Central American country's flag shows two woodcutters in its coat of arms, a rare depiction of people?",
+      "options": [
+        "Belize",
+        "Guatemala",
+        "Honduras",
+        "El Salvador"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which South American country's flag carries a different emblem on its front and its reverse?",
+      "options": [
+        "Paraguay",
+        "Uruguay",
+        "Bolivia",
+        "Peru"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Besides the shahada in white script, what is depicted on Saudi Arabia's green flag?",
+      "options": [
+        "A sword",
+        "A crescent",
+        "A palm tree",
+        "A star"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's green flag has a vertical band of five carpet guls near the hoist?",
+      "options": [
+        "Turkmenistan",
+        "Uzbekistan",
+        "Tajikistan",
+        "Azerbaijan"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which constituent country of the United Kingdom flies a red dragon on a white and green field?",
+      "options": [
+        "Wales",
+        "Scotland",
+        "England",
+        "Northern Ireland"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag has a yellow pentagram on a blue disc over green, yellow and red bands?",
+      "options": [
+        "Ethiopia",
+        "Ghana",
+        "Cameroon",
+        "Senegal"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's black, red and green flag bears a Maasai shield and two crossed spears?",
+      "options": [
+        "Kenya",
+        "Eswatini",
+        "Tanzania",
+        "Uganda"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag shows the temple of Angkor Wat in white?",
       "options": [
         "Cambodia",
         "Laos",
@@ -116,219 +330,560 @@
       "total": 0
     },
     {
-      "inquiry": "What distinct bird species is depicted on the coat of arms located on the flag of Dominica?",
+      "inquiry": "Which country's flag bears the Soyombo symbol in gold on its red hoist band?",
       "options": [
-        "Sisserou parrot",
-        "Bald eagle",
-        "Resplendent quetzal",
-        "Andean condor"
+        "Mongolia",
+        "Bhutan",
+        "Kazakhstan",
+        "Kyrgyzstan"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country's flag is the only national flag to depict a building (specifically a church) on its official design?",
+      "inquiry": "Which Caribbean country's flag features a nutmeg in its hoist triangle?",
       "options": [
-        "San Marino",
-        "Andorra",
-        "Liechtenstein",
-        "Vatican City"
+        "Grenada",
+        "Saint Lucia",
+        "Antigua and Barbuda",
+        "Saint Vincent and the Grenadines"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What color combination characterizes the flag of the United Arab Emirates, reflecting pan-Arab colors?",
+      "inquiry": "Which bird flies above the red, black and orange stripes on Zambia's green flag?",
       "options": [
-        "Red, green, white, and black",
-        "Red, white, and blue",
-        "Green, yellow, red, and blue",
-        "Black, gold, and red"
+        "An African fish eagle",
+        "A grey crowned crane",
+        "A secretary bird",
+        "A marabou stork"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country's flag features a cedar tree in the center, symbolizing eternity and steadfastness?",
+      "inquiry": "Which country's red flag bears a black double-headed eagle?",
       "options": [
-        "Lebanon",
-        "Cyprus",
-        "Jordan",
-        "Syria"
+        "Albania",
+        "Montenegro",
+        "Serbia",
+        "North Macedonia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "The flag of which nation is unique for having two entirely different designs on the front and back sides?",
+      "inquiry": "Which navigational instrument appears behind the shield on Portugal's flag?",
       "options": [
-        "Paraguay",
-        "Bolivia",
-        "Ecuador",
-        "Venezuela"
+        "An armillary sphere",
+        "An astrolabe",
+        "A sextant",
+        "A compass rose"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which nation's flag features a black silhouette of a traditional local hut and spear on a red, white, and blue field?",
+      "inquiry": "What lies crossed beneath the papal tiara on the flag of Vatican City?",
       "options": [
-        "Eswatini",
-        "Lesotho",
-        "Botswana",
+        "The keys of Saint Peter",
+        "Two swords",
+        "Two shepherd's crooks",
+        "Two palm branches"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which decoration, awarded to the island in 1942, appears in the canton of Malta's flag?",
+      "options": [
+        "The George Cross",
+        "The Victoria Cross",
+        "The Maltese Cross",
+        "The Iron Cross"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which phrase is repeated 22 times along the edges of the green and red bands of Iran's flag?",
+      "options": [
+        "Allahu Akbar",
+        "Bismillah",
+        "Insha'Allah",
+        "Alhamdulillah"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What symbol sits between two horizontal blue stripes on Israel's flag?",
+      "options": [
+        "The Star of David",
+        "A menorah",
+        "An olive branch",
+        "A dove"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country flies its flag with the red band on top in times of war?",
+      "options": [
+        "The Philippines",
+        "Thailand",
+        "Laos",
+        "Costa Rica"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag has five blue and white stripes and a red triangle bearing a white star?",
+      "options": [
+        "Cuba",
+        "The Dominican Republic",
+        "Haiti",
+        "The Bahamas"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag is divided by a gold saltire into green and black triangles?",
+      "options": [
+        "Jamaica",
+        "Barbados",
+        "Guyana",
+        "Saint Kitts and Nevis"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's red flag is crossed diagonally by a black band edged in white?",
+      "options": [
+        "Trinidad and Tobago",
+        "Saint Kitts and Nevis",
+        "Tanzania",
         "Namibia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What shape is prominently featured in the center of the flag of Greenland?",
+      "inquiry": "Which bird perches on the coat of arms in the centre of Guatemala's flag?",
       "options": [
-        "A circle",
-        "A cross",
-        "A star",
-        "A crescent"
+        "The resplendent quetzal",
+        "The harpy eagle",
+        "The Andean condor",
+        "The keel-billed toucan"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country's flag features the silhouette of the country itself mapped across a green background?",
+      "inquiry": "Which two South American countries' flags feature the Sun of May?",
       "options": [
-        "Cyprus",
-        "Kosovo",
-        "Bosnia and Herzegovina",
-        "Eritrea"
+        "Argentina and Uruguay",
+        "Argentina and Chile",
+        "Uruguay and Paraguay",
+        "Peru and Argentina"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What weapon is depicted crossed with a sword on the national emblem and flag of Saudi Arabia?",
+      "inquiry": "Which independence leader created the light blue and white flag of Argentina?",
       "options": [
-        "None; it features a single sword and text",
-        "A curved dagger (khanjar)",
-        "A spear",
-        "A bow and arrow"
+        "Manuel Belgrano",
+        "José de San Martín",
+        "Simón Bolívar",
+        "Bernardo O'Higgins"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which African country changed its national flag in 2010 to feature a gold sun with 44 rays and a traditional African shield with spears?",
+      "inquiry": "How many horizontal blue and white stripes make up the flag of Greece?",
       "options": [
-        "Malawi",
-        "Rwanda",
-        "Zambia",
-        "Burundi"
+        "Nine",
+        "Seven",
+        "Eleven",
+        "Thirteen"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What color is missing from the standard tricolor flag of France?",
+      "inquiry": "Which country's plain tricolour has a yellow band filling the top half, above equal blue and red bands?",
       "options": [
-        "Green",
-        "Blue",
-        "White",
-        "Red"
+        "Colombia",
+        "Venezuela",
+        "Bolivia",
+        "Armenia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country features a dragon known as the Druk on its diagonal yellow and orange national flag?",
+      "inquiry": "Which saint's red saltire was added to the Union Flag in 1801 to represent Ireland?",
       "options": [
-        "Bhutan",
-        "Sri Lanka",
-        "Nepal",
-        "Mongolia"
+        "Saint Patrick",
+        "Saint Andrew",
+        "Saint George",
+        "Saint David"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which oceanic country's flag features a stylized blue koru (fern frond) design?",
+      "inquiry": "In which year did the current Union Flag, combining three crosses, come into use?",
       "options": [
-        "New Zealand",
+        "In 1801",
+        "In 1707",
+        "In 1606",
+        "In 1922"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which of these Pacific countries has the Union Jack in the canton of its flag?",
+      "options": [
+        "Tuvalu",
+        "Samoa",
+        "Tonga",
+        "Vanuatu"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Pacific country's light blue flag combines the Union Jack with a shield bearing a lion?",
+      "options": [
         "Fiji",
         "Tuvalu",
-        "Papua New Guinea"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What unique feature appears on the flag of Belize that makes it stand out from almost all other national flags?",
-      "options": [
-        "It shows human figures in its arms",
-        "It is neon pink",
-        "It has concentric circular stripes",
-        "It is triangular"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which island nation's flag depicts a golden sun with 40 rays above the blue and white waves of the Pacific Ocean?",
-      "options": [
-        "Kiribati",
         "Nauru",
-        "Palau",
-        "Marshall Islands"
+        "Tonga"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which European country's flag features the Cross of Burgundy (a red saltire resembling crossed rustic branches)?",
+      "inquiry": "Which Pacific country's red flag carries the Southern Cross in a blue canton?",
       "options": [
-        "Spain",
-        "France",
-        "Italy",
+        "Samoa",
+        "Tonga",
+        "Tuvalu",
+        "Nauru"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What colour are the four stars of the Southern Cross on New Zealand's flag?",
+      "options": [
+        "Red",
+        "White",
+        "Yellow",
+        "Blue"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How many points has the Commonwealth Star beneath the Union Jack on Australia's flag?",
+      "options": [
+        "Seven",
+        "Five",
+        "Six",
+        "Eight"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's green flag bears a red disc set slightly toward the hoist?",
+      "options": [
+        "Bangladesh",
+        "Pakistan",
+        "The Maldives",
+        "Myanmar"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag has a white disc on a blue band between two red bands?",
+      "options": [
+        "Laos",
+        "Cambodia",
+        "Thailand",
+        "Myanmar"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag is often confused with the flag of the US state of Texas?",
+      "options": [
+        "Chile",
+        "Cuba",
+        "Panama",
+        "Liberia"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which European country's red-over-white flag is nearly identical to Indonesia's, differing mainly in proportions?",
+      "options": [
+        "Monaco",
+        "Poland",
+        "Austria",
+        "Malta"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag is white over red, the reverse of Indonesia's red over white?",
+      "options": [
+        "Poland",
+        "Monaco",
+        "Latvia",
         "Austria"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What animal, traditionally considered a symbol of strength and nobility, holds a sword on the flag of Sri Lanka?",
+      "inquiry": "Which African country's blue, yellow and red vertical tricolour is almost identical to Romania's?",
       "options": [
-        "A lion",
-        "A tiger",
-        "An elephant",
-        "A leopard"
+        "Chad",
+        "Mali",
+        "Guinea",
+        "Gabon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which Central Asian nation's flag features a golden sun with 40 rays and a stylized 'tunduk' (the crown of a yurt)?",
+      "inquiry": "Which African country's orange, white and green tricolour mirrors Ireland's green, white and orange?",
       "options": [
-        "Kyrgyzstan",
-        "Kazakhstan",
-        "Tajikistan",
-        "Turkmenistan"
+        "Côte d'Ivoire",
+        "Niger",
+        "Guinea",
+        "Mali"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which African country's flag contains an AK-47 assault rifle, a hoe, and an open book?",
+      "inquiry": "Which country's flag has a red band above a green band with a yellow star in the centre?",
       "options": [
-        "Mozambique",
-        "Angola",
-        "Zimbabwe",
-        "South Sudan"
+        "Burkina Faso",
+        "Cameroon",
+        "Senegal",
+        "Guinea-Bissau"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country features a flag with a blue background and a yellow Nordic cross, historically influenced by Denmark's flag?",
+      "inquiry": "Which country's red flag bears a green interlaced five-pointed star?",
       "options": [
+        "Morocco",
+        "Algeria",
+        "Tunisia",
+        "Libya"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's red flag places a red crescent and star inside a central white disc?",
+      "options": [
+        "Tunisia",
+        "Turkey",
+        "Algeria",
+        "Libya"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What does the white vertical stripe at the hoist of Pakistan's flag traditionally represent?",
+      "options": [
+        "Religious minorities",
+        "The Arabian Sea",
+        "The Indus River",
+        "The Himalayas"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's blue flag has a yellow triangle beside a diagonal line of white stars?",
+      "options": [
+        "Bosnia and Herzegovina",
+        "Kosovo",
+        "Montenegro",
+        "Slovenia"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag shows a white crescent beside five white stars in its red upper half?",
+      "options": [
+        "Singapore",
+        "Malaysia",
+        "Turkey",
+        "Indonesia"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How many yellow stars appear on the red flag of China?",
+      "options": [
+        "Five",
+        "Four",
+        "Six",
+        "Three"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How many horizontal stripes appear on the flag of the United States?",
+      "options": [
+        "Thirteen",
+        "Fifty",
+        "Eleven",
+        "Fifteen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "When was the current 50-star flag of the United States first officially flown?",
+      "options": [
+        "In 1960",
+        "In 1959",
+        "In 1912",
+        "In 1976"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "On which date does the United States celebrate Flag Day?",
+      "options": [
+        "On 14 June",
+        "On 4 July",
+        "On 15 February",
+        "On 24 February"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which African country's flag, with eleven stripes and a single white star, was modelled on the US flag?",
+      "options": [
+        "Liberia",
+        "Sierra Leone",
+        "Togo",
+        "Ghana"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which year did Canada adopt its maple leaf flag?",
+      "options": [
+        "In 1965",
+        "In 1967",
+        "In 1949",
+        "In 1982"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country flew a plain green flag with no emblem from 1977 to 2011?",
+      "options": [
+        "Libya",
+        "Saudi Arabia",
+        "Pakistan",
+        "Mauritania"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Who designed the flag South Africa adopted in 1994?",
+      "options": [
+        "Frederick Brownell",
+        "Nelson Mandela",
+        "Desmond Tutu",
+        "Herbert Baker"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How many colours make up South Africa's 1994 national flag?",
+      "options": [
+        "Six",
+        "Five",
+        "Four",
+        "Seven"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's maroon flag, with a white serrated band of nine points, has an unusual 11:28 ratio?",
+      "options": [
+        "Qatar",
+        "Bahrain",
+        "Latvia",
+        "The United Arab Emirates"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag is widely regarded as the oldest national flag in continuous use?",
+      "options": [
+        "Denmark",
+        "Austria",
         "Sweden",
+        "The Netherlands"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "According to legend, the Dannebrog fell from the sky in 1219 during a battle in which present-day country?",
+      "options": [
+        "Estonia",
+        "Latvia",
+        "Sweden",
+        "Germany"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's flag is a blue Nordic cross on a white field?",
+      "options": [
         "Finland",
+        "Sweden",
         "Iceland",
         "Norway"
       ],
@@ -336,771 +891,221 @@
       "total": 0
     },
     {
-      "inquiry": "What is the primary background color of the flag of Wales, which features a prominent red dragon?",
+      "inquiry": "Which country's flag is a yellow Nordic cross on a blue field?",
       "options": [
-        "Green and white",
-        "Red and white",
-        "Yellow and black",
-        "Blue and white"
+        "Sweden",
+        "Finland",
+        "Iceland",
+        "Denmark"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country's flag features the 'Union Jack' in the canton, combined with a blue field and a southern cross constellation?",
+      "inquiry": "Which country's flag has a blue Nordic cross outlined in white on a red field?",
       "options": [
-        "Australia",
-        "New Zealand",
-        "Fiji",
-        "Tuvalu"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What unique geographic feature is stylized on the blue and white flag of the United Nations?",
-      "options": [
-        "A world map centered on the North Pole",
-        "A globe showing only the Americas and Europe",
-        "A Mercator projection of Africa",
-        "A satellite view of the equator"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features a red circle slightly offset to the hoist side, representing the rising sun?",
-      "options": [
-        "Bangladesh",
-        "Japan",
-        "Palau",
-        "Kyrgyzstan"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which nation's flag consists of a simple white cross on a red background, the inverse of the Swiss flag?",
-      "options": [
-        "Denmark",
         "Norway",
-        "England",
-        "Greece"
+        "Iceland",
+        "Denmark",
+        "Finland"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country's national flag features a golden eagle perched on a prickly pear cactus, devouring a snake?",
+      "inquiry": "The Pan-African colours of green, yellow and red were inspired by which country's flag?",
       "options": [
-        "Mexico",
-        "Egypt",
-        "Bolivia",
-        "Kazakhstan"
+        "Ethiopia",
+        "Ghana",
+        "Liberia",
+        "Egypt"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What does the large blue triangle on the flag of the Philippines represent?",
+      "inquiry": "Whose movement adopted the red, black and green Pan-African flag in 1920?",
       "options": [
-        "Liberty, equality, and fraternity",
-        "The Pacific Ocean",
-        "The sky and freedom",
-        "The ruling government and its president"
+        "Marcus Garvey",
+        "W. E. B. Du Bois",
+        "Kwame Nkrumah",
+        "Malcolm X"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which small European principality has a flag split horizontally into blue and red, with a golden crown in the upper-left corner?",
+      "inquiry": "Which country's red, gold and green flag, designed by Theodosia Okoh, features a black star?",
       "options": [
-        "Liechtenstein",
-        "Monaco",
-        "Andorra",
-        "Luxembourg"
+        "Ghana",
+        "Guinea-Bissau",
+        "Senegal",
+        "Cameroon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country's flag features a yellow sun with 32 rays on a light blue background, designed by Mahatma Gandhi originally?",
+      "inquiry": "The Pan-Arab colours of black, white, green and red derive from the flag of which event?",
       "options": [
-        "India (pre-independence concepts)",
-        "Bangladesh",
-        "Pakistan",
-        "Sri Lanka"
+        "The Arab Revolt of 1916",
+        "The Suez Crisis of 1956",
+        "The Egyptian Revolution of 1952",
+        "The founding of the Arab League"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What prominent symbol appears in the center of the flag of India, replacing Gandhi's spinning wheel on the final official version?",
+      "inquiry": "Which three colours are known as the Pan-Slavic colours?",
       "options": [
-        "Ashoka Chakra",
-        "Lotus flower",
-        "Tiger silhouette",
-        "Om symbol"
+        "White, blue and red",
+        "Red, yellow and green",
+        "Black, red and gold",
+        "Green, white and red"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which African nation's flag features a soaring yellow bird known as the Fish Eagle?",
+      "inquiry": "During which upheaval did France's blue, white and red tricolour emerge?",
       "options": [
-        "Zambia",
-        "Zimbabwe",
-        "South Africa",
-        "Namibia"
+        "The French Revolution",
+        "The Hundred Years' War",
+        "The Napoleonic Wars",
+        "The Revolution of 1848"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which Caribbean island's flag is divided diagonally by a black band bordered in yellow, with two white stars inside?",
+      "inquiry": "On Ireland's green, white and orange flag, whom does the orange band traditionally represent?",
       "options": [
-        "Saint Kitts and Nevis",
-        "Antigua and Barbuda",
-        "Saint Vincent and the Grenadines",
-        "Saint Lucia"
+        "Supporters of William of Orange",
+        "The Dutch royal family",
+        "Irish Catholics",
+        "The Gaelic clans"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What are the three colors of the flag of Ireland, presented as vertical stripes?",
+      "inquiry": "Which country's flag has vertical bands of black, yellow and red?",
       "options": [
-        "Green, white, and orange",
-        "Green, yellow, and red",
-        "Blue, white, and red",
-        "Green, white, and golden yellow"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country features a flag with a blue hoist side bearing a yellow triangle and nine yellow five-pointed stars?",
-      "options": [
-        "Bosnia-Herzegovina",
-        "Kosovo",
-        "Montenegro",
-        "Serbia and Montenegro"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which nation's flag consists of a large white crescent moon and a five-pointed star on a solid red background?",
-      "options": [
-        "Turkey",
-        "Tunisia",
-        "Algeria",
-        "Pakistan"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What mythical bird is featured prominently on the coat of arms and flag of Ecuador?",
-      "options": [
-        "Andean Condor",
-        "Phoenix",
-        "Garuda",
-        "Thunderbird"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which European country's flag has two horizontal stripes of white and blue, famously associated with its maritime history?",
-      "options": [
-        "Greece",
-        "San Marino",
-        "Malta",
-        "Cyprus"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which Central American country's flag features a blue-white-blue horizontal stripe pattern with the words 'República de Centroamérica' historically inscribed?",
-      "options": [
-        "Honduras",
-        "El Salvador",
-        "Nicaragua",
-        "Costa Rica"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which African nation's flag has a unique design featuring a yellow-topped sun rising over a green field with a red stripe at the bottom?",
-      "options": [
-        "Malawi",
-        "Rwanda",
+        "Belgium",
+        "Germany",
         "Uganda",
-        "Kenya"
+        "Romania"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country's flag is the only national flag that is not rectangular or square?",
+      "inquiry": "Which country's flag has horizontal bands of black, red and gold?",
       "options": [
-        "NEPAL",
-        "BHUTAN",
-        "SWITZERLAND",
-        "VATICAN CITY"
+        "Germany",
+        "Belgium",
+        "Ghana",
+        "Austria"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country features the silhouette of an AK-47 assault rifle on its national flag?",
+      "inquiry": "Which colour did the Dutch Prinsenvlag have in place of today's red band of the Netherlands flag?",
       "options": [
-        "MOZAMBIQUE",
-        "ANGOLA",
-        "ZIMBABWE",
-        "RWANDA"
+        "Orange",
+        "Yellow",
+        "Green",
+        "Black"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the only country in the world with a purple color on its national flag?",
+      "inquiry": "Which European country's flag has vertical bands of green, white and red?",
       "options": [
-        "DOMINICA",
-        "ECUADOR",
-        "NICARAGUA",
-        "BOLIVIA"
+        "Italy",
+        "Hungary",
+        "Bulgaria",
+        "Ireland"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country's flag features a traditional cedar tree?",
+      "inquiry": "Which American scholar coined the word \"vexillology\" for the study of flags?",
       "options": [
-        "LEBANON",
-        "CYPRUS",
-        "JORDAN",
-        "SYRIA"
+        "Whitney Smith",
+        "Ted Kaye",
+        "Graham Bartram",
+        "Roman Mars"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country's flag is completely red with a central green pentagram?",
+      "inquiry": "Which organisation, known by its French initials FIAV, unites flag-study societies worldwide?",
       "options": [
-        "MOROCCO",
-        "SENEGAL",
-        "TUNISIA",
-        "ALGERIA"
+        "The International Federation of Vexillological Associations",
+        "The Flag Institute",
+        "The North American Vexillological Association",
+        "The International Heraldry Society"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Whose national flag depicts the sun with a face, known as the Sun of May?",
+      "inquiry": "In vexillology, what is the half of a flag nearest the flagpole called?",
       "options": [
-        "ARGENTINA",
-        "URUGUAY",
-        "PERU",
-        "CHILE"
+        "The hoist",
+        "The fly",
+        "The field",
+        "The fimbriation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country's flag has a map of the country and two olive branches on a white background?",
+      "inquiry": "In vexillology, what is the upper quarter of a flag next to the pole called?",
       "options": [
-        "CYPRUS",
-        "KOSOVO",
-        "BOSNIA AND HERZEGOVINA",
-        "CAMBODIA"
+        "The canton",
+        "The fly",
+        "The pale",
+        "The saltire"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country's flag features a dragon holding wish-fulfilling jewels?",
+      "inquiry": "How many gold stars form the circle on the flag of the European Union?",
       "options": [
-        "BHUTAN",
-        "CHINA",
-        "VIETNAM",
-        "THAILAND"
+        "Twelve",
+        "Fifteen",
+        "Twenty-seven",
+        "Ten"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country's flag features the constellation of the Southern Cross over a blue disc?",
+      "inquiry": "Which of these colours is NOT one of the five rings on the Olympic flag?",
       "options": [
-        "BRAZIL",
-        "AUSTRALIA",
-        "NEW ZEALAND",
-        "PAPUA NEW GUINEA"
+        "White",
+        "Blue",
+        "Yellow",
+        "Green"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which country has a national flag that is identical to Indonesia's, except for its dimensions?",
+      "inquiry": "The Red Cross emblem was adopted as the colour-reversed flag of which country?",
       "options": [
-        "MONACO",
-        "POLAND",
-        "SINGAPORE",
-        "AUSTRIA"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which African country's flag features an open book, a hoe, and a rifle?",
-      "options": [
-        "MOZAMBIQUE",
-        "ANGOLA",
-        "RWANDA",
-        "SOUTH AFRICA"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag is the only one in the world that can be hoisted upside down as an international distress signal?",
-      "options": [
-        "PHILIPPINES",
-        "HAITI",
-        "LIECHTENSTEIN",
-        "SAN MARINO"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag depicts the ancient symbol of the Buddhist wheel of law, the Ashoka Chakra?",
-      "options": [
-        "INDIA",
-        "SRI LANKA",
-        "THAILAND",
-        "MYANMAR"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which flag features the Grand Star of Africa inside a green field?",
-      "options": [
-        "LIBYA",
-        "NIGERIA",
-        "MAURITANIA",
-        "ZAMBIA"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag has a golden eagle perched on a cactus devouring a snake?",
-      "options": [
-        "MEXICO",
-        "EGYPT",
-        "BOLIVIA",
-        "ECUADOR"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which European country's flag consists of two equal horizontal bands of white and red, but is officially called 'cinnabar red' and white?",
-      "options": [
-        "MONACO",
-        "POLAND",
-        "LATVIA",
-        "MALTA"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which island nation's flag depicts a unique red silhouette of a coquí frog?",
-      "options": [
-        "PUERTO RICO",
-        "DOMINICA",
-        "BARBADOS",
-        "JAMAICA"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features a red maple leaf with 11 points?",
-      "options": [
-        "CANADA",
-        "DENMARK",
-        "SWEDEN",
-        "NORWAY"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Whose national flag contains the motto 'Order and Progress' (Ordem e Progresso)?",
-      "options": [
-        "BRAZIL",
-        "PORTUGAL",
-        "MOZAMBIQUE",
-        "CAPE VERDE"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag is the oldest continuously used national flag in the world?",
-      "options": [
-        "DENMARK",
-        "NETHERLANDS",
-        "SCOTLAND",
-        "FRANCE"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features a double-headed eagle borrowed from the Byzantine Empire?",
-      "options": [
-        "ALBANIA",
-        "SERBIA",
-        "MONTENEGRO",
-        "RUSSIA"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag has a yellow sun with 40 rays and a traditional yurt crown (tunduk) in the center?",
-      "options": [
-        "KYRGYZSTAN",
-        "KAZAKHSTAN",
-        "MONGOLIA",
-        "UZBEKISTAN"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features a golden trident known as the Trishula?",
-      "options": [
-        "BARBADOS",
-        "INDIA",
-        "SRI LANKA",
-        "NEPAL"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features the Star of David?",
-      "options": [
-        "ISRAEL",
-        "JORDAN",
-        "LEBANON",
-        "CYPRUS"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which African country's flag is divided diagonally from the bottom hoist to the top fly with green, yellow, and red triangles?",
-      "options": [
-        "CONGO",
-        "CAMEROON",
-        "ZIMBABWE",
-        "GHANA"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag is unique because the front and back sides are different?",
-      "options": [
-        "PARAGUAY",
-        "MOLDOVA",
-        "SAUDI ARABIA",
-        "BELIZE"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag depicts a large yellow sun with 32 rays on a red background?",
-      "options": [
-        "NORTH MACEDONIA",
-        "JAPAN",
-        "BANGLADESH",
-        "KYRGYZSTAN"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features the Union Jack in the canton and the Southern Cross on a light blue field?",
-      "options": [
-        "TUVALU",
-        "AUSTRALIA",
-        "FIJI",
-        "NEW ZEALAND"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features a giant yellow star in the center of a red field?",
-      "options": [
-        "VIETNAM",
-        "CHINA",
-        "ANGOLA",
-        "TURKEY"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which Caribbean island's flag features a distinctive green saltire (diagonal cross) superimposed with a yellow-bordered black cross?",
-      "options": [
-        "JAMAICA",
-        "DOMINICA",
-        "SAINT LUCIA",
-        "BARBADOS"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag has a white crescent moon and a white five-pointed star on a red background, similar to Turkey's but with a reversed color scheme?",
-      "options": [
-        "TUNISIA",
-        "ALGERIA",
-        "PAKISTAN",
-        "MALAYSIA"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features the National Emblem of the country, consisting of an eagle holding a ribbon with the national motto in Spanish?",
-      "options": [
-        "MEXICO",
-        "GUATEMALA",
-        "COLOMBIA",
-        "PERU"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features a blue field with the constellation of the Big Dipper and the North Star?",
-      "options": [
-        "ALASKA",
-        "AUSTRALIA",
-        "NEW ZEALAND",
-        "BRAZIL"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which small European nation's flag consists of two equal horizontal bands of blue and white, with the national coat of arms in the center?",
-      "options": [
-        "SAN MARINO",
-        "ANDORRA",
-        "LIECHTENSTEIN",
-        "VATICAN CITY"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features the 'Sun of May' and is striped in light blue and white?",
-      "options": [
-        "ARGENTINA",
-        "HONDURAS",
-        "NICARAGUA",
-        "EL SALVADOR"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features a distinctive white Maltese cross in the upper left corner?",
-      "options": [
-        "MALTA",
-        "SWITZERLAND",
-        "DENMARK",
-        "ICELAND"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which African nation's flag features a striking vertical red stripe on the left with a yellow star, and two horizontal bands of green and yellow?",
-      "options": [
-        "CAMEROON",
-        "SENEGAL",
-        "MALI",
-        "GUINEA"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features a large red circle slightly offset to the hoist side on a green background?",
-      "options": [
-        "BANGLADESH",
-        "JAPAN",
-        "PALAU",
-        "GREENLAND"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features a blue field with a yellow Scandinavian cross offset to the left?",
-      "options": [
-        "SWEDEN",
-        "FINLAND",
-        "ICELAND",
-        "NORWAY"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features a white Nordic cross inside a red field, inverted from Denmark's flag?",
-      "options": [
-        "NORWAY",
-        "SWEDEN",
-        "FINLAND",
-        "ICELAND"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features the Islamic declaration of faith, the Shahada, written in Arabic script?",
-      "options": [
-        "SAUDI ARABIA",
-        "UNITED ARAB EMIRATES",
-        "AFGHANISTAN",
-        "IRAQ"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag is divided into three vertical stripes of green, white, and red, with a coat of arms featuring an eagle in the center?",
-      "options": [
-        "MEXICO",
-        "ITALY",
-        "HUNGARY",
-        "IRAN"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which Pacific island nation's flag features a blue field with 24 white stars arranged in a circle?",
-      "options": [
-        "MICRONESIA",
-        "PALAU",
-        "NAURU",
-        "VANUATU"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features a yellow sun rising over a blue and white striped field with a red triangular canton?",
-      "options": [
-        "CEBU",
-        "THE BAHAMAS",
-        "SEYCHELLES",
-        "DJIBOUTI"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag has five horizontal bands of blue, white, red, white, and blue, with a yellow sun and four red stars in the center?",
-      "options": [
-        "HONDURAS",
-        "NICARAGUA",
-        "EL SALVADOR",
-        "COSTA RICA"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features an emblem of a golden sword and two crossed curved daggers?",
-      "options": [
-        "OMAN",
-        "SAUDI ARABIA",
-        "QATAR",
-        "YEMEN"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features a large golden star on a solid red background, inspired by the flag of Vietnam?",
-      "options": [
-        "SURINAME",
-        "GHANA",
-        "CHINA",
-        "MOROCCO"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features a white cross on a red background, exactly inverted from the flag of Switzerland?",
-      "options": [
-        "DENMARK",
-        "ENGLAND",
-        "NORWAY",
-        "FINLAND"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which Caribbean nation's flag has a broad black diagonal band bordered by thin yellow stripes, separating two green triangles?",
-      "options": [
-        "SAINT VINCENT AND THE GRENADINES",
-        "DOMINICA",
-        "SAINT KITTS AND NEVIS",
-        "ANTIGUA AND BARBUDA"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features a yellow sun with 16 rays emerging from a blue sea on a white background?",
-      "options": [
-        "ARGENTINA",
-        "URUGUAY",
-        "GREECE",
-        "BAHAMAS"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which country's flag features a red field with a black-bordered yellow triangle containing a yellow sun and a soaring bird of paradise?",
-      "options": [
-        "PAPUA NEW GUINEA",
-        "SOLOMON ISLANDS",
-        "VANUATU",
-        "FIJI"
+        "Switzerland",
+        "Denmark",
+        "England",
+        "Georgia"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel pays africain arbore une étoile rouge sur son drapeau vert, symbolisant le socialisme et l'unité ?",
+        "inquiry": "Quel pays arbore une feuille d'érable rouge à onze pointes sur un carré blanc entre deux bandes rouges ?",
         "options": [
-          "Burkina Faso",
-          "Mali",
-          "Sénégal",
-          "Cameroun"
+          "Le Canada",
+          "La Suisse",
+          "Le Pérou",
+          "Le Liban"
         ]
       },
       {
-        "inquiry": "Quel drapeau national est le plus ancien au monde à être utilisé de manière continue, remontant au moins au XIVe siècle ?",
+        "inquiry": "Quel pays arbore un cèdre vert sur une bande blanche entre deux bandes rouges ?",
         "options": [
-          "Danemark",
-          "Japon",
-          "Écosse",
-          "Suisse"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quel pays sud-américain présente le Soleil de Mai, une représentation du dieu du soleil des Incas, Inti ?",
-        "options": [
-          "Argentine",
-          "Uruguay",
-          "Pérou",
-          "Bolivie"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quelle île ou nation représente un livre ouvert, une houe, un fusil et une étoile, ce qui en fait l'un des rares drapeaux dotés d'une arme à feu moderne ?",
-        "options": [
-          "Mozambique",
-          "Angola",
-          "Rwanda",
-          "Haïti"
-        ]
-      },
-      {
-        "inquiry": "Que représentent les cinq étoiles sur le drapeau de la Chine ?",
-        "options": [
-          "Le Parti et quatre classes sociales",
-          "Les cinq plus grands groupes ethniques de Chine",
-          "Les cinq régions autonomes",
-          "Les cinq dynasties anciennes"
-        ]
-      },
-      {
-        "inquiry": "Quel pays a adopté en 2004 un drapeau arborant la croix copte aux côtés du croissant islamique et de la croix chrétienne dans ses éléments de conception ?",
-        "options": [
-          "Comores",
-          "Égypte",
-          "Soudan",
-          "Mauritanie"
-        ]
-      },
-      {
-        "inquiry": "Quel drapeau national est le seul au monde à être de forme carrée avec celui de la Cité du Vatican ?",
-        "options": [
-          "Suisse",
-          "Monaco",
-          "Liechtenstein",
-          "Saint-Marin"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quelle nation des Caraïbes comporte une étoile jaune à l'intérieur d'un losange vert, placé sur un fond diagonal bleu et jaune ?",
-        "options": [
-          "Saint-Vincent-et-les-Grenadines",
-          "Barbade",
-          "Grenade",
-          "Dominique"
-        ]
-      },
-      {
-        "inquiry": "Comment appelle-t-on le drapeau de quel pays européen, connu sous le nom de « Dannebrog », ce qui signifie le « Tissu des Danois » ?",
-        "options": [
-          "Danemark",
-          "Norvège",
-          "Suède",
-          "Finlande"
-        ]
-      },
-      {
-        "inquiry": "Quel pays arbore la silhouette architecturale d'Angkor Wat en bonne place sur son drapeau national ?",
-        "options": [
-          "Cambodge",
-          "Laos",
-          "Thaïlande",
-          "Myanmar"
-        ]
-      },
-      {
-        "inquiry": "Quelle espèce d'oiseau distincte est représentée sur les armoiries situées sur le drapeau de la Dominique ?",
-        "options": [
-          "Perroquet sisserou",
-          "Pygargue à tête blanche",
-          "Quetzal resplendissant",
-          "Condor des Andes"
-        ]
-      },
-      {
-        "inquiry": "Quel drapeau national est le seul à représenter un bâtiment (plus précisément une église) sur sa conception officielle ?",
-        "options": [
-          "Saint-Marin",
-          "Andorre",
-          "Liechtenstein",
-          "Cité du Vatican"
-        ]
-      },
-      {
-        "inquiry": "Quelle combinaison de couleurs caractérise le drapeau des Émirats arabes unis, reflétant les couleurs panarabes ?",
-        "options": [
-          "Rouge, vert, blanc et noir",
-          "Rouge, blanc et bleu",
-          "Vert, jaune, rouge et bleu",
-          "Noir, or et rouge"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quel pays comporte un cèdre en son centre, symbolisant l'éternité et la constance ?",
-        "options": [
-          "Liban",
+          "Le Liban",
           "Chypre",
-          "Jordanie",
-          "Syrie"
+          "L'Autriche",
+          "Le Pérou"
         ]
       },
       {
-        "inquiry": "Le drapeau de quelle nation est unique car il présente deux motifs entièrement différents sur les faces avant et arrière ?",
-        "options": [
-          "Paraguay",
-          "Bolivie",
-          "Équateur",
-          "Venezuela"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quelle nation présente la silhouette noire d'une hutte traditionnelle locale et d'une lance sur un champ rouge, blanc et bleu ?",
-        "options": [
-          "Eswatini",
-          "Lesotho",
-          "Botswana",
-          "Namibie"
-        ]
-      },
-      {
-        "inquiry": "Quelle forme occupe une place importante au centre du drapeau du Groenland ?",
-        "options": [
-          "Un cercle",
-          "Une croix",
-          "Une étoile",
-          "Un croissant"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quel pays présente la silhouette du pays lui-même tracée sur un fond vert ?",
+        "inquiry": "Quel pays insulaire arbore sur fond blanc une carte de l'île couleur cuivre au-dessus de deux rameaux d'olivier ?",
         "options": [
           "Chypre",
-          "Kosovo",
-          "Bosnie-Herzégovine",
-          "Érythrée"
-        ]
-      },
-      {
-        "inquiry": "Quelle arme est représentée croisée avec une épée sur l'emblème national et le drapeau de l'Arabie saoudite ?",
-        "options": [
-          "Aucune ; il comporte une seule épée et du texte",
-          "Un poignard courbe (khanjar)",
-          "Une lance",
-          "Un arc et des flèches"
-        ]
-      },
-      {
-        "inquiry": "Quel pays africain a changé son drapeau national en 2010 pour y inclure un soleil doré à 44 rayons et un bouclier africain traditionnel avec des lances ?",
-        "options": [
-          "Malawi",
-          "Rwanda",
-          "Zambie",
-          "Burundi"
-        ]
-      },
-      {
-        "inquiry": "Quelle couleur manque au drapeau tricolore standard de la France ?",
-        "options": [
-          "Vert",
-          "Bleu",
-          "Blanc",
-          "Rouge"
-        ]
-      },
-      {
-        "inquiry": "Quel pays arbore un dragon connu sous le nom de Druk sur son drapeau national diagonal jaune et orange ?",
-        "options": [
-          "Bhoutan",
-          "Sri Lanka",
-          "Népal",
-          "Mongolie"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quel pays océanien présente un motif de koru (fronde de fougère) bleu stylisé ?",
-        "options": [
-          "Nouvelle-Zélande",
-          "Fidji",
-          "Tuvalu",
-          "Papouasie-Nouvelle-Guinée"
-        ]
-      },
-      {
-        "inquiry": "Quelle caractéristique unique apparaît sur le drapeau du Belize qui le distingue de presque tous les autres drapeaux nationaux ?",
-        "options": [
-          "Il montre des figures humaines",
-          "Il est rose néon",
-          "Il a des rayures circulaires concentriques",
-          "Il est triangulaire"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quelle nation insulaire représente un soleil doré à 40 rayons au-dessus des vagues bleues et blanches de l'océan Pacifique ?",
-        "options": [
-          "Kiribati",
-          "Nauru",
-          "Palaos",
-          "Îles Marshall"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quel pays européen comporte la Croix de Bourgogne (un sautoir rouge ressemblant à des branches rustiques croisées) ?",
-        "options": [
-          "Espagne",
-          "France",
-          "Italie",
-          "Autriche"
-        ]
-      },
-      {
-        "inquiry": "Quel animal, traditionnellement considéré comme un symbole de force et de noblesse, tient une épée sur le drapeau du Sri Lanka ?",
-        "options": [
-          "Un lion",
-          "Un tigre",
-          "Un éléphant",
-          "Un léopard"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quelle nation d'Asie centrale comporte un soleil doré à 40 rayons et un « tunduk » stylisé (la couronne d'une yurte) ?",
-        "options": [
-          "Kirghizistan",
-          "Kazakhstan",
-          "Tadjikistan",
-          "Turkménistan"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quel pays africain contient un fusil d'assaut AK-47, une houe et un livre ouvert ?",
-        "options": [
-          "Mozambique",
-          "Angola",
-          "Zimbabwe",
-          "Soudan du Sud"
-        ]
-      },
-      {
-        "inquiry": "Quel pays possède un drapeau à fond bleu et une croix nordique jaune, historiquement influencé par le drapeau du Danemark ?",
-        "options": [
-          "Suède",
-          "Finlande",
-          "Islande",
-          "Norvège"
-        ]
-      },
-      {
-        "inquiry": "Quelle est la couleur de fond principale du drapeau du Pays de Galles, qui présente un dragon rouge proéminent ?",
-        "options": [
-          "Vert et blanc",
-          "Rouge et blanc",
-          "Jaune et noir",
-          "Bleu et blanc"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quel pays comporte l'« Union Jack » dans le canton, combiné à un champ bleu et à la constellation de la Croix du Sud ?",
-        "options": [
-          "Australie",
-          "Nouvelle-Zélande",
-          "Fidji",
-          "Tuvalu"
-        ]
-      },
-      {
-        "inquiry": "Quelle caractéristique géographique unique est stylisée sur le drapeau bleu et blanc des Nations Unies ?",
-        "options": [
-          "Une carte du monde centrée sur le pôle Nord",
-          "Un globe montrant uniquement les Amériques et l'Europe",
-          "Une projection de Mercator de l'Afrique",
-          "Une vue satellite de l'équateur"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quel pays comporte un cercle rouge légèrement décalé vers la canne, représentant le soleil levant ?",
-        "options": [
-          "Bangladesh",
-          "Japon",
-          "Palaos",
-          "Kirghizistan"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quelle nation consiste en une simple croix blanche sur fond rouge, l'inverse du drapeau suisse ?",
-        "options": [
-          "Danemark",
-          "Norvège",
-          "Angleterre",
-          "Grèce"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau national de quel pays représente un aigle royal perçant sur un figuier de barbarie, dévorant un serpent ?",
-        "options": [
-          "Mexique",
-          "Égypte",
-          "Bolivie",
-          "Kazakhstan"
-        ]
-      },
-      {
-        "inquiry": "Que représente le grand triangle bleu sur le drapeau des Philippines ?",
-        "options": [
-          "La liberté, l'égalité et la fraternité",
-          "L'océan Pacifique",
-          "Le ciel et la liberté",
-          "Le gouvernement en place et son président"
-        ]
-      },
-      {
-        "inquiry": "Quelle petite principauté européenne possède un drapeau divisé horizontalement en bleu et rouge, avec une couronne dorée dans le coin supérieur gauche ?",
-        "options": [
-          "Liechtenstein",
-          "Monaco",
-          "Andorre",
-          "Luxembourg"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quel pays comporte un soleil jaune de 32 rayons sur fond bleu clair, conçu à l'origine par Mahatma Gandhi ?",
-        "options": [
-          "Inde (concepts d'avant l'indépendance)",
-          "Bangladesh",
-          "Pakistan",
-          "Sri Lanka"
-        ]
-      },
-      {
-        "inquiry": "Quel symbole important apparaît au centre du drapeau de l'Inde, remplaçant le rouet de Gandhi sur la version officielle finale ?",
-        "options": [
-          "Ashoka Chakra",
-          "Fleur de lotus",
-          "Silhouette de tigre",
-          "Symbole Om"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quel pays africain présente un oiseau jaune en vol connu sous le nom d'aigle pêcheur ?",
-        "options": [
-          "Zambie",
-          "Zimbabwe",
-          "Afrique du Sud",
-          "Namibie"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quelle île des Caraïbes est divisé en diagonale par une bande noire bordée de jaune, avec deux étoiles blanches à l'intérieur ?",
-        "options": [
-          "Saint-Christophe-et-Niévès",
-          "Antigua-et-Barbuda",
-          "Saint-Vincent-et-les-Grenadines",
-          "Sainte-Lucie"
-        ]
-      },
-      {
-        "inquiry": "Quelles sont les trois couleurs du drapeau de l'Irlande, présentées sous forme de bandes verticales ?",
-        "options": [
-          "Vert, blanc et orange",
-          "Vert, jaune et rouge",
-          "Bleu, blanc et rouge",
-          "Vert, blanc et jaune doré"
-        ]
-      },
-      {
-        "inquiry": "Quel pays possède un drapeau avec un côté hissé bleu portant un triangle jaune et neuf étoiles jaunes à cinq branches ?",
-        "options": [
-          "Bosnie-Herzégovine",
-          "Kosovo",
-          "Monténégro",
-          "Serbie-et-Monténégro"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quelle nation est composé d'un grand croissant de lune blanc et d'une étoile à cinq branches sur fond rouge uni ?",
-        "options": [
-          "Turquie",
-          "Tunisie",
-          "Algérie",
-          "Pakistan"
-        ]
-      },
-      {
-        "inquiry": "Quel oiseau mythique est représenté en bonne place sur les armoiries et le drapeau de l'Équateur ?",
-        "options": [
-          "Condor des Andes",
-          "Phénix",
-          "Garuda",
-          "Oiseau-tonnerre"
-        ]
-      },
-      {
-        "inquiry": "Le drapeau de quel pays européen comporte deux bandes horizontales de blanc et de bleu, célèbres pour leur association avec son histoire maritime ?",
-        "options": [
-          "Grèce",
-          "Saint-Marin",
           "Malte",
-          "Chypre"
+          "L'Islande",
+          "Le Sri Lanka"
         ]
       },
       {
-        "inquiry": "Le drapeau de quel pays d'Amérique centrale présente un motif de rayures horizontales bleu-blanc-bleu avec les mots « República de Centroamérica » inscrits historiquement ?",
+        "inquiry": "Quel pays arbore sur fond bleu une carte dorée de son territoire surmontée de six étoiles blanches ?",
         "options": [
-          "Honduras",
-          "El Salvador",
-          "Nicaragua",
-          "Costa Rica"
+          "Le Kosovo",
+          "La Bosnie-Herzégovine",
+          "Le Monténégro",
+          "La Macédoine du Nord"
         ]
       },
       {
-        "inquiry": "Le drapeau de quel pays africain présente un design unique comprenant un soleil à sommet jaune s'élevant au-dessus d'un champ vert avec une bande rouge en bas ?",
+        "inquiry": "Sur le drapeau du Mexique, que dévore l'aigle perché sur un figuier de Barbarie ?",
         "options": [
-          "Malawi",
-          "Rwanda",
-          "Ouganda",
-          "Kenya"
+          "Un serpent",
+          "Un lapin",
+          "Un poisson",
+          "Un lézard"
         ]
       },
       {
-        "inquiry": "Quel drapeau national est le seul à n'être ni rectangulaire ni carré ?",
+        "inquiry": "Quelle devise portugaise est inscrite sur la bande blanche qui traverse le globe bleu du drapeau brésilien ?",
         "options": [
-          "NÉPAL",
-          "BHOUTAN",
-          "SUISSE",
-          "CITÉ DU VATICAN"
+          "Ordem e Progresso",
+          "Independência ou Morte",
+          "Pátria e Liberdade",
+          "Paz e Trabalho"
         ]
       },
       {
-        "inquiry": "Quel pays arbore la silhouette d'un fusil d'assaut AK-47 sur son drapeau national ?",
+        "inquiry": "Le ciel étoilé du drapeau brésilien représente le ciel de quelle ville au matin du 15 novembre 1889 ?",
         "options": [
-          "MOZAMBIQUE",
-          "ANGOLA",
-          "ZIMBABWE",
-          "RWANDA"
+          "Rio de Janeiro",
+          "Brasília",
+          "Salvador",
+          "São Paulo"
         ]
       },
       {
-        "inquiry": "Quel est le seul pays au monde à intégrer du violet sur son drapeau national ?",
+        "inquiry": "Combien d'étoiles figurent sur l'actuel drapeau du Brésil ?",
         "options": [
-          "DOMINIQUE",
-          "ÉQUATEUR",
-          "NICARAGUA",
-          "BOLIVIE"
+          "Vingt-sept",
+          "Vingt-six",
+          "Vingt-deux",
+          "Trente et une"
         ]
       },
       {
-        "inquiry": "Quel drapeau national arbore un cèdre traditionnel ?",
+        "inquiry": "Combien de rayons compte l'Ashoka Chakra bleu marine au centre du drapeau de l'Inde ?",
         "options": [
-          "LIBAN",
-          "CHYPRE",
-          "JORDANIE",
-          "SYRIE"
+          "Vingt-quatre",
+          "Douze",
+          "Seize",
+          "Trente-deux"
         ]
       },
       {
-        "inquiry": "Quel drapeau est entièrement rouge avec un pentagramme vert au centre ?",
+        "inquiry": "Combien de trigrammes noirs entourent le taegeuk rouge et bleu du drapeau sud-coréen ?",
         "options": [
-          "MAROC",
-          "SÉNÉGAL",
-          "TUNISIE",
-          "ALGÉRIE"
+          "Quatre",
+          "Trois",
+          "Cinq",
+          "Huit"
         ]
       },
       {
-        "inquiry": "Quel drapeau national représente le soleil avec un visage, connu sous le nom de Soleil de Mai ?",
+        "inquiry": "Quel est le nom japonais courant du drapeau du Japon, signifiant « cercle du soleil » ?",
         "options": [
-          "ARGENTINE",
-          "URUGUAY",
-          "PÉROU",
-          "CHILI"
+          "Hinomaru",
+          "Kimigayo",
+          "Kyokujitsu-ki",
+          "Yamato"
         ]
       },
       {
-        "inquiry": "Quel drapeau présente la carte du pays et deux rameaux d'olivier sur fond blanc ?",
+        "inquiry": "Quel pays possède le seul drapeau national non rectangulaire, formé de deux fanions superposés ?",
         "options": [
-          "CHYPRE",
-          "KOSOVO",
-          "BOSNIE-HERZÉGOVINE",
-          "CAMBODGE"
+          "Le Népal",
+          "Le Bhoutan",
+          "La Suisse",
+          "Le Qatar"
         ]
       },
       {
-        "inquiry": "Quel drapeau représente un dragon tenant des joyaux exauçant les vœux ?",
+        "inquiry": "Quels deux emblèmes célestes figurent en blanc sur le drapeau cramoisi du Népal ?",
         "options": [
-          "BHOUTAN",
-          "CHINE",
-          "VIETNAM",
-          "THAÏLANDE"
+          "La lune et le soleil",
+          "Une étoile et une comète",
+          "Deux croissants",
+          "Le soleil et une étoile"
         ]
       },
       {
-        "inquiry": "Quel drapeau arbore la constellation de la Croix du Sud sur un disque bleu ?",
+        "inquiry": "Quels deux États souverains ont un drapeau national carré ?",
         "options": [
-          "BRÉSIL",
-          "AUSTRALIE",
-          "NOUVELLE-ZÉLANDE",
-          "PAPOUASIE-NOUVELLE-GUINÉE"
+          "La Suisse et le Vatican",
+          "La Suisse et le Danemark",
+          "Le Vatican et Monaco",
+          "Le Népal et la Suisse"
         ]
       },
       {
-        "inquiry": "Quel pays a un drapeau national identique à celui de l'Indonésie, à l'exception de ses dimensions ?",
+        "inquiry": "Quel pays arbore un fusil AK-47 à baïonnette croisé avec une houe sur un livre ouvert ?",
         "options": [
-          "MONACO",
-          "POLOGNE",
-          "SINGAPOUR",
-          "AUTRICHE"
+          "Le Mozambique",
+          "L'Angola",
+          "Le Zimbabwe",
+          "La Namibie"
         ]
       },
       {
-        "inquiry": "Quel drapeau d'un pays africain comporte un livre ouvert, une houe et un fusil ?",
+        "inquiry": "Le dragon blanc du drapeau jaune et orange du Bhoutan est le Druk, appelé en français comment ?",
         "options": [
-          "MOZAMBIQUE",
-          "ANGOLA",
-          "RWANDA",
-          "AFRIQUE DU SUD"
+          "Le dragon-tonnerre",
+          "Le dragon de feu",
+          "Le dragon des neiges",
+          "Le dragon des nuages"
         ]
       },
       {
-        "inquiry": "Quel drapeau national est le seul au monde à pouvoir être hissé à l'envers comme signal de détresse international ?",
+        "inquiry": "Que tient le lion doré du drapeau du Sri Lanka dans sa patte avant levée ?",
         "options": [
-          "PHILIPPINES",
-          "HAÏTI",
-          "LIECHTENSTEIN",
-          "SAINT-MARIN"
+          "Une épée",
+          "Une lance",
+          "Un lotus",
+          "Une torche"
         ]
       },
       {
-        "inquiry": "Quel drapeau représente l'ancien symbole de la roue de la loi bouddhiste, l'Ashoka Chakra ?",
+        "inquiry": "Quel oiseau survole un soleil levant et des vagues sur le drapeau des Kiribati ?",
         "options": [
-          "INDE",
-          "SRI LANKA",
-          "THAÏLANDE",
-          "MYANMAR"
+          "Une frégate",
+          "Un albatros",
+          "Un pélican",
+          "Une sterne"
         ]
       },
       {
-        "inquiry": "Quel drapeau arbore la Grande Étoile d'Afrique sur un fond vert ?",
+        "inquiry": "Quel pays des Caraïbes arbore un perroquet sisserou dans un disque rouge cerclé d'étoiles vertes ?",
         "options": [
-          "LIBYE",
-          "NIGÉRIA",
-          "MAURITANIE",
-          "ZAMBIE"
+          "La Dominique",
+          "Sainte-Lucie",
+          "La Grenade",
+          "Saint-Vincent-et-les-Grenadines"
         ]
       },
       {
-        "inquiry": "Quel drapeau présente un aigle royal posé sur un cactus dévorant un serpent ?",
+        "inquiry": "Quel pays aux bandes noires, jaunes et rouges arbore une grue royale dans un disque blanc ?",
         "options": [
-          "MEXIQUE",
-          "ÉGYPTE",
-          "BOLIVIE",
-          "ÉQUATEUR"
+          "L'Ouganda",
+          "Le Kenya",
+          "La Zambie",
+          "Le Malawi"
         ]
       },
       {
-        "inquiry": "Quel drapeau européen se compose de deux bandes horizontales égales de blanc et de rouge, officiellement appelé rouge cinabre et blanc ?",
+        "inquiry": "Quel pays arbore un oiseau de paradis doré sur fond rouge et la Croix du Sud sur fond noir ?",
         "options": [
-          "MONACO",
-          "POLOGNE",
-          "LETTONIE",
-          "MALTE"
+          "La Papouasie-Nouvelle-Guinée",
+          "Les Samoa",
+          "Les Îles Salomon",
+          "Le Vanuatu"
         ]
       },
       {
-        "inquiry": "Quel drapeau insulaire représente une silhouette rouge unique d'une grenouille coquí ?",
+        "inquiry": "Quel pays d'Amérique centrale arbore deux bûcherons dans ses armoiries, rare représentation humaine ?",
         "options": [
-          "PORTO RICO",
-          "DOMINIQUE",
-          "BARBADE",
-          "JAMAÏQUE"
+          "Le Belize",
+          "Le Guatemala",
+          "Le Honduras",
+          "Le Salvador"
         ]
       },
       {
-        "inquiry": "Quel drapeau arbore une feuille d'érable rouge à 11 pointes ?",
+        "inquiry": "Quel pays d'Amérique du Sud arbore un emblème différent au recto et au verso de son drapeau ?",
         "options": [
-          "CANADA",
-          "DANEMARK",
-          "SUÈDE",
-          "NORVÈGE"
+          "Le Paraguay",
+          "L'Uruguay",
+          "La Bolivie",
+          "Le Pérou"
         ]
       },
       {
-        "inquiry": "Quel drapeau national contient la devise « Ordre et Progrès » (Ordem e Progresso) ?",
+        "inquiry": "Outre la chahada en lettres blanches, que représente le drapeau vert de l'Arabie saoudite ?",
         "options": [
-          "BRÉSIL",
-          "PORTUGAL",
-          "MOZAMBIQUE",
-          "CAP-VERT"
+          "Un sabre",
+          "Un croissant",
+          "Un palmier",
+          "Une étoile"
         ]
       },
       {
-        "inquiry": "Quel drapeau national est le plus ancien au monde à être utilisé de manière continue ?",
+        "inquiry": "Quel pays arbore sur fond vert une bande verticale de cinq güls de tapis près de la hampe ?",
         "options": [
-          "DANEMARK",
-          "PAYS-BAS",
-          "ÉCOSSE",
-          "FRANCE"
+          "Le Turkménistan",
+          "L'Ouzbékistan",
+          "Le Tadjikistan",
+          "L'Azerbaïdjan"
         ]
       },
       {
-        "inquiry": "Quel drapeau arbore un aigle à deux têtes emprunté à l'Empire byzantin ?",
+        "inquiry": "Quelle nation constitutive du Royaume-Uni arbore un dragon rouge sur fond blanc et vert ?",
         "options": [
-          "ALBANIE",
-          "SERBIE",
-          "MONTÉNÉGRO",
-          "RUSSIE"
+          "Le pays de Galles",
+          "L'Écosse",
+          "L'Angleterre",
+          "L'Irlande du Nord"
         ]
       },
       {
-        "inquiry": "Quel drapeau possède un soleil jaune à 40 rayons et une couronne de yourte traditionnelle (tunduk) en son centre ?",
+        "inquiry": "Quel pays arbore un pentagramme jaune sur un disque bleu au-dessus de bandes verte, jaune et rouge ?",
         "options": [
-          "KIRGHIZISTAN",
-          "KAZAKHSTAN",
-          "MONGOLIE",
-          "OUZBÉKISTAN"
+          "L'Éthiopie",
+          "Le Ghana",
+          "Le Cameroun",
+          "Le Sénégal"
         ]
       },
       {
-        "inquiry": "Quel drapeau arbore un trident doré connu sous le nom de Trishula ?",
+        "inquiry": "Quel pays au drapeau noir, rouge et vert arbore un bouclier massaï et deux lances croisées ?",
         "options": [
-          "BARBADE",
-          "INDE",
-          "SRI LANKA",
-          "NÉPAL"
+          "Le Kenya",
+          "L'Eswatini",
+          "La Tanzanie",
+          "L'Ouganda"
         ]
       },
       {
-        "inquiry": "Quel drapeau national arbore l'Étoile de David ?",
+        "inquiry": "Quel pays arbore le temple d'Angkor Vat en blanc sur son drapeau ?",
         "options": [
-          "ISRAËL",
-          "JORDANIE",
-          "LIBAN",
-          "CHYPRE"
+          "Le Cambodge",
+          "Le Laos",
+          "La Thaïlande",
+          "La Birmanie"
         ]
       },
       {
-        "inquiry": "Quel pays africain a un drapeau divisé en diagonale avec des triangles vert, jaune et rouge ?",
+        "inquiry": "Quel pays arbore le symbole Soyombo en or sur la bande rouge côté hampe ?",
         "options": [
-          "CONGO",
-          "CAMEROUN",
-          "ZIMBABWE",
-          "GHANA"
+          "La Mongolie",
+          "Le Bhoutan",
+          "Le Kazakhstan",
+          "Le Kirghizistan"
         ]
       },
       {
-        "inquiry": "Quel drapeau est unique car ses faces avant et arrière sont différentes ?",
+        "inquiry": "Quel pays des Caraïbes arbore une noix de muscade dans le triangle côté hampe de son drapeau ?",
         "options": [
-          "PARAGUAY",
-          "MOLDAVIE",
-          "ARABIE SAOUDITE",
-          "BELIZE"
+          "La Grenade",
+          "Sainte-Lucie",
+          "Antigua-et-Barbuda",
+          "Saint-Vincent-et-les-Grenadines"
         ]
       },
       {
-        "inquiry": "Quel drapeau représente un grand soleil jaune à 32 rayons sur fond rouge ?",
+        "inquiry": "Quel oiseau survole les bandes rouge, noire et orange du drapeau vert de la Zambie ?",
         "options": [
-          "MACÉDOINE DU NORD",
-          "JAPON",
-          "BANGLADESH",
-          "KIRGHIZISTAN"
+          "Un pygargue vocifère",
+          "Une grue royale",
+          "Un messager sagittaire",
+          "Un marabout d'Afrique"
         ]
       },
       {
-        "inquiry": "Quel drapeau comporte l'Union Jack dans le canton et la Croix du Sud sur fond bleu clair ?",
+        "inquiry": "Quel pays arbore un aigle bicéphale noir sur fond rouge ?",
         "options": [
-          "TUVALU",
-          "AUSTRALIE",
-          "FIDJI",
-          "NOUVELLE-ZÉLANDE"
+          "L'Albanie",
+          "Le Monténégro",
+          "La Serbie",
+          "La Macédoine du Nord"
         ]
       },
       {
-        "inquiry": "Quel drapeau arbore une étoile jaune géante au centre d'un champ rouge ?",
+        "inquiry": "Quel instrument de navigation figure derrière l'écu du drapeau portugais ?",
         "options": [
-          "VIETNAM",
-          "CHINE",
-          "ANGOLA",
-          "TURQUIE"
+          "Une sphère armillaire",
+          "Un astrolabe",
+          "Un sextant",
+          "Une rose des vents"
         ]
       },
       {
-        "inquiry": "Quel drapeau des Caraïbes présente un sautoir vert distinctif surimposé d'une croix noire bordée de jaune ?",
+        "inquiry": "Qu'est-ce qui est croisé sous la tiare pontificale sur le drapeau du Vatican ?",
         "options": [
-          "JAMAÏQUE",
-          "DOMINIQUE",
-          "SAINTE-LUCIE",
-          "BARBADE"
+          "Les clés de saint Pierre",
+          "Deux épées",
+          "Deux crosses de berger",
+          "Deux palmes"
         ]
       },
       {
-        "inquiry": "Quel drapeau possède un croissant de lune blanc et une étoile blanche à cinq branches sur fond rouge, aux couleurs inversées par rapport à la Turquie ?",
+        "inquiry": "Quelle décoration, décernée à l'île en 1942, figure dans le canton du drapeau de Malte ?",
         "options": [
-          "TUNISIE",
-          "ALGÉRIE",
-          "PAKISTAN",
-          "MALAISIE"
+          "La croix de George",
+          "La croix de Victoria",
+          "La croix de Malte",
+          "La croix de fer"
         ]
       },
       {
-        "inquiry": "Quel drapeau présente l'emblème national du pays, composé d'un aigle tenant un ruban avec la devise nationale en espagnol ?",
+        "inquiry": "Quelle formule est répétée 22 fois le long des bandes verte et rouge du drapeau iranien ?",
         "options": [
-          "MEXIQUE",
-          "GUATEMALA",
-          "COLOMBIE",
-          "PÉROU"
+          "Allahu Akbar",
+          "Bismillah",
+          "Insha'Allah",
+          "Alhamdulillah"
         ]
       },
       {
-        "inquiry": "Quel drapeau présente un champ bleu avec la constellation de la Grande Ourse et l'Étoile polaire ?",
+        "inquiry": "Quel symbole figure entre deux bandes bleues horizontales sur le drapeau d'Israël ?",
         "options": [
-          "ALASKA",
-          "AUSTRALIE",
-          "NOUVELLE-ZÉLANDE",
-          "BRÉSIL"
+          "L'étoile de David",
+          "Une ménorah",
+          "Un rameau d'olivier",
+          "Une colombe"
         ]
       },
       {
-        "inquiry": "Quel drapeau d'une petite nation européenne se compose de deux bandes horizontales égales de bleu et de blanc, avec les armoiries nationales au centre ?",
+        "inquiry": "Quel pays hisse son drapeau avec la bande rouge en haut en temps de guerre ?",
         "options": [
-          "SAINT-MARIN",
-          "ANDORRE",
-          "LIECHTENSTEIN",
-          "CITÉ DU VATICAN"
+          "Les Philippines",
+          "La Thaïlande",
+          "Le Laos",
+          "Le Costa Rica"
         ]
       },
       {
-        "inquiry": "Quel drapeau arbore le « Soleil de Mai » et est rayé de bleu clair et de blanc ?",
+        "inquiry": "Quel pays arbore cinq bandes bleues et blanches et un triangle rouge portant une étoile blanche ?",
         "options": [
-          "ARGENTINE",
-          "HONDURAS",
-          "NICARAGUA",
-          "SALVADOR"
+          "Cuba",
+          "La République dominicaine",
+          "Haïti",
+          "Les Bahamas"
         ]
       },
       {
-        "inquiry": "Quel drapeau comporte une croix de Malte blanche distinctive dans le coin supérieur gauche ?",
+        "inquiry": "Quel pays arbore un sautoir doré séparant des triangles verts et noirs ?",
         "options": [
-          "MALTE",
-          "SUISSE",
-          "DANEMARK",
-          "ISLANDE"
+          "La Jamaïque",
+          "La Barbade",
+          "Le Guyana",
+          "Saint-Christophe-et-Niévès"
         ]
       },
       {
-        "inquiry": "Quel drapeau d'une nation africaine présente une bande verticale rouge frappée d'une étoile jaune à gauche, et deux bandes horizontales vert et jaune ?",
+        "inquiry": "Quel pays arbore sur fond rouge une bande noire diagonale bordée de blanc ?",
         "options": [
-          "CAMEROUN",
-          "SÉNÉGAL",
-          "MALI",
-          "GUINÉE"
+          "Trinité-et-Tobago",
+          "Saint-Christophe-et-Niévès",
+          "La Tanzanie",
+          "La Namibie"
         ]
       },
       {
-        "inquiry": "Quel drapeau présente un grand cercle rouge légèrement décentré vers la hane sur fond vert ?",
+        "inquiry": "Quel oiseau est perché sur les armoiries au centre du drapeau du Guatemala ?",
         "options": [
-          "BANGLADESH",
-          "JAPON",
-          "PALAOS",
-          "GROENLAND"
+          "Le quetzal resplendissant",
+          "La harpie féroce",
+          "Le condor des Andes",
+          "Le toucan à carène"
         ]
       },
       {
-        "inquiry": "Quel drapeau présente un champ bleu avec une croix scandinave jaune décalée vers la gauche ?",
+        "inquiry": "Quels deux pays d'Amérique du Sud arborent le Soleil de Mai sur leur drapeau ?",
         "options": [
-          "SUÈDE",
-          "FINLANDE",
-          "ISLANDE",
-          "NORVÈGE"
+          "L'Argentine et l'Uruguay",
+          "L'Argentine et le Chili",
+          "L'Uruguay et le Paraguay",
+          "Le Pérou et l'Argentine"
         ]
       },
       {
-        "inquiry": "Quel drapeau comporte une croix nordique blanche sur fond rouge, inversée par rapport au drapeau du Danemark ?",
+        "inquiry": "Quel héros de l'indépendance a créé le drapeau bleu ciel et blanc de l'Argentine ?",
         "options": [
-          "NORVÈGE",
-          "SUÈDE",
-          "FINLANDE",
-          "ISLANDE"
+          "Manuel Belgrano",
+          "José de San Martín",
+          "Simón Bolívar",
+          "Bernardo O'Higgins"
         ]
       },
       {
-        "inquiry": "Quel drapeau arbore la profession de foi islamique, la Chahada, écrite en caractères arabes ?",
+        "inquiry": "Combien de bandes horizontales bleues et blanches compte le drapeau de la Grèce ?",
         "options": [
-          "ARABIE SAOUDITE",
-          "ÉMIRATS ARABES UNIS",
-          "AFGHANISTAN",
-          "IRAK"
+          "Neuf",
+          "Sept",
+          "Onze",
+          "Treize"
         ]
       },
       {
-        "inquiry": "Quel drapeau est divisé en trois bandes verticales verte, blanche et rouge, avec des armoiries représentant un aigle au centre ?",
+        "inquiry": "Quel pays arbore un tricolore sans emblème dont la bande jaune occupe la moitié supérieure, au-dessus de bandes bleue et rouge égales ?",
         "options": [
-          "MEXIQUE",
-          "ITALIE",
-          "HONGRIE",
-          "IRAN"
+          "La Colombie",
+          "Le Venezuela",
+          "La Bolivie",
+          "L'Arménie"
         ]
       },
       {
-        "inquiry": "Quel drapeau d'une nation insulaire du Pacifique présente un champ bleu avec 24 étoiles blanches disposées en cercle ?",
+        "inquiry": "Quel saint a donné le sautoir rouge ajouté à l'Union Flag en 1801 pour représenter l'Irlande ?",
         "options": [
-          "MICRONÉSIE",
-          "PALAOS",
-          "NAURU",
-          "VANUATU"
+          "Saint Patrick",
+          "Saint André",
+          "Saint Georges",
+          "Saint David"
         ]
       },
       {
-        "inquiry": "Quel drapeau présente un soleil jaune se levant sur un champ à rayures bleues et blanches avec un canton triangulaire rouge ?",
+        "inquiry": "En quelle année l'actuel Union Flag, qui combine trois croix, est-il entré en usage ?",
         "options": [
-          "PHILIPPINES",
-          "BAHAMAS",
-          "SEYCHELLES",
-          "DJIBOUTI"
+          "En 1801",
+          "En 1707",
+          "En 1606",
+          "En 1922"
         ]
       },
       {
-        "inquiry": "Quel drapeau possède cinq bandes horizontales bleue, blanche, rouge, blanche et bleue, avec un soleil jaune et quatre étoiles rouges au centre ?",
+        "inquiry": "Lequel de ces pays du Pacifique arbore l'Union Jack dans le canton de son drapeau ?",
         "options": [
-          "HONDURAS",
-          "NICARAGUA",
-          "SALVADOR",
-          "COSTA RICA"
+          "Les Tuvalu",
+          "Les Samoa",
+          "Les Tonga",
+          "Le Vanuatu"
         ]
       },
       {
-        "inquiry": "Quel drapeau présente un emblème composé d'un sabre doré et de deux poignets incurvés croisés ?",
+        "inquiry": "Quel pays du Pacifique arbore sur fond bleu clair l'Union Jack et un écu orné d'un lion ?",
         "options": [
-          "OMAN",
-          "ARABIE SAOUDITE",
-          "QATAR",
-          "YÉMEN"
+          "Les Fidji",
+          "Les Tuvalu",
+          "Nauru",
+          "Les Tonga"
         ]
       },
       {
-        "inquiry": "Quel drapeau arbore une grande étoile dorée sur fond rouge uni, inspiré du drapeau du Vietnam ?",
+        "inquiry": "Quel pays du Pacifique au drapeau rouge porte la Croix du Sud dans un canton bleu ?",
         "options": [
-          "SURINAME",
-          "GHANA",
-          "CHINE",
-          "MAROC"
+          "Les Samoa",
+          "Les Tonga",
+          "Les Tuvalu",
+          "Nauru"
         ]
       },
       {
-        "inquiry": "Quel drapeau comporte une croix blanche sur fond rouge, exactement inversée par rapport au drapeau de la Suisse ?",
+        "inquiry": "De quelle couleur sont les quatre étoiles de la Croix du Sud sur le drapeau de la Nouvelle-Zélande ?",
         "options": [
-          "DANEMARK",
-          "ANGLETERRE",
-          "NORVÈGE",
-          "FINLANDE"
+          "Rouges",
+          "Blanches",
+          "Jaunes",
+          "Bleues"
         ]
       },
       {
-        "inquiry": "Quel drapeau d'une nation des Caraïbes possède une large bande diagonale noire bordée de fines rayures jaunes, séparant deux triangles verts ?",
+        "inquiry": "Combien de branches compte l'étoile du Commonwealth sous l'Union Jack du drapeau australien ?",
         "options": [
-          "SAINT-VINCENT-ET-LES-GRENADINES",
-          "DOMINIQUE",
-          "SAINT-KITTS-ET-NEVIS",
-          "ANTIGUA-ET-BARBUDA"
+          "Sept",
+          "Cinq",
+          "Six",
+          "Huit"
         ]
       },
       {
-        "inquiry": "Quel drapeau présente un soleil jaune à 16 rayons émergeant d'une mer bleue sur fond blanc ?",
+        "inquiry": "Quel pays arbore sur fond vert un disque rouge légèrement décalé vers la hampe ?",
         "options": [
-          "ARGENTINE",
-          "URUGUAY",
-          "GRÈCE",
-          "BAHAMAS"
+          "Le Bangladesh",
+          "Le Pakistan",
+          "Les Maldives",
+          "La Birmanie"
         ]
       },
       {
-        "inquiry": "Quel drapeau présente un champ rouge avec un triangle jaune bordé de noir contenant un soleil jaune et un oiseau de paradis en vol ?",
+        "inquiry": "Quel pays arbore un disque blanc sur une bande bleue entre deux bandes rouges ?",
         "options": [
-          "PAPOUASIE-NOUVELLE-GUINÉE",
-          "ÎLES SALOMON",
-          "VANUATU",
-          "FIDJI"
+          "Le Laos",
+          "Le Cambodge",
+          "La Thaïlande",
+          "La Birmanie"
+        ]
+      },
+      {
+        "inquiry": "Quel pays a un drapeau souvent confondu avec celui de l'État américain du Texas ?",
+        "options": [
+          "Le Chili",
+          "Cuba",
+          "Le Panama",
+          "Le Liberia"
+        ]
+      },
+      {
+        "inquiry": "Quel pays européen a un drapeau rouge sur blanc presque identique à celui de l'Indonésie, à part ses proportions ?",
+        "options": [
+          "Monaco",
+          "La Pologne",
+          "L'Autriche",
+          "Malte"
+        ]
+      },
+      {
+        "inquiry": "Quel pays arbore un drapeau blanc sur rouge, l'inverse du rouge sur blanc de l'Indonésie ?",
+        "options": [
+          "La Pologne",
+          "Monaco",
+          "La Lettonie",
+          "L'Autriche"
+        ]
+      },
+      {
+        "inquiry": "Quel pays africain arbore un tricolore vertical bleu, jaune et rouge presque identique à celui de la Roumanie ?",
+        "options": [
+          "Le Tchad",
+          "Le Mali",
+          "La Guinée",
+          "Le Gabon"
+        ]
+      },
+      {
+        "inquiry": "Quel pays africain arbore un tricolore orange, blanc et vert qui reflète le vert, blanc et orange de l'Irlande ?",
+        "options": [
+          "La Côte d'Ivoire",
+          "Le Niger",
+          "La Guinée",
+          "Le Mali"
+        ]
+      },
+      {
+        "inquiry": "Quel pays arbore une bande rouge au-dessus d'une bande verte avec une étoile jaune au centre ?",
+        "options": [
+          "Le Burkina Faso",
+          "Le Cameroun",
+          "Le Sénégal",
+          "La Guinée-Bissau"
+        ]
+      },
+      {
+        "inquiry": "Quel pays arbore sur fond rouge une étoile verte entrelacée à cinq branches ?",
+        "options": [
+          "Le Maroc",
+          "L'Algérie",
+          "La Tunisie",
+          "La Libye"
+        ]
+      },
+      {
+        "inquiry": "Quel pays arbore sur fond rouge un croissant et une étoile rouges dans un disque blanc central ?",
+        "options": [
+          "La Tunisie",
+          "La Turquie",
+          "L'Algérie",
+          "La Libye"
+        ]
+      },
+      {
+        "inquiry": "Que représente traditionnellement la bande verticale blanche côté hampe du drapeau pakistanais ?",
+        "options": [
+          "Les minorités religieuses",
+          "La mer d'Arabie",
+          "Le fleuve Indus",
+          "L'Himalaya"
+        ]
+      },
+      {
+        "inquiry": "Quel pays arbore sur fond bleu un triangle jaune longé d'une ligne diagonale d'étoiles blanches ?",
+        "options": [
+          "La Bosnie-Herzégovine",
+          "Le Kosovo",
+          "Le Monténégro",
+          "La Slovénie"
+        ]
+      },
+      {
+        "inquiry": "Quel pays arbore un croissant blanc à côté de cinq étoiles blanches dans sa moitié supérieure rouge ?",
+        "options": [
+          "Singapour",
+          "La Malaisie",
+          "La Turquie",
+          "L'Indonésie"
+        ]
+      },
+      {
+        "inquiry": "Combien d'étoiles jaunes figurent sur le drapeau rouge de la Chine ?",
+        "options": [
+          "Cinq",
+          "Quatre",
+          "Six",
+          "Trois"
+        ]
+      },
+      {
+        "inquiry": "Combien de bandes horizontales compte le drapeau des États-Unis ?",
+        "options": [
+          "Treize",
+          "Cinquante",
+          "Onze",
+          "Quinze"
+        ]
+      },
+      {
+        "inquiry": "Quand l'actuel drapeau américain à 50 étoiles a-t-il été hissé officiellement pour la première fois ?",
+        "options": [
+          "En 1960",
+          "En 1959",
+          "En 1912",
+          "En 1976"
+        ]
+      },
+      {
+        "inquiry": "À quelle date les États-Unis célèbrent-ils le Jour du drapeau ?",
+        "options": [
+          "Le 14 juin",
+          "Le 4 juillet",
+          "Le 15 février",
+          "Le 24 février"
+        ]
+      },
+      {
+        "inquiry": "Quel pays africain arbore un drapeau à onze bandes et une seule étoile blanche, inspiré de celui des États-Unis ?",
+        "options": [
+          "Le Liberia",
+          "La Sierra Leone",
+          "Le Togo",
+          "Le Ghana"
+        ]
+      },
+      {
+        "inquiry": "En quelle année le Canada a-t-il adopté son drapeau à la feuille d'érable ?",
+        "options": [
+          "En 1965",
+          "En 1967",
+          "En 1949",
+          "En 1982"
+        ]
+      },
+      {
+        "inquiry": "Quel pays a arboré un drapeau entièrement vert, sans emblème, de 1977 à 2011 ?",
+        "options": [
+          "La Libye",
+          "L'Arabie saoudite",
+          "Le Pakistan",
+          "La Mauritanie"
+        ]
+      },
+      {
+        "inquiry": "Qui a conçu le drapeau adopté par l'Afrique du Sud en 1994 ?",
+        "options": [
+          "Frederick Brownell",
+          "Nelson Mandela",
+          "Desmond Tutu",
+          "Herbert Baker"
+        ]
+      },
+      {
+        "inquiry": "Combien de couleurs composent le drapeau national sud-africain de 1994 ?",
+        "options": [
+          "Six",
+          "Cinq",
+          "Quatre",
+          "Sept"
+        ]
+      },
+      {
+        "inquiry": "Quel pays au drapeau bordeaux, à bande blanche dentelée de neuf pointes, a un rapport inhabituel de 11:28 ?",
+        "options": [
+          "Le Qatar",
+          "Le Bahreïn",
+          "La Lettonie",
+          "Les Émirats arabes unis"
+        ]
+      },
+      {
+        "inquiry": "Quel pays possède le drapeau national généralement considéré comme le plus ancien en usage continu ?",
+        "options": [
+          "Le Danemark",
+          "L'Autriche",
+          "La Suède",
+          "Les Pays-Bas"
+        ]
+      },
+      {
+        "inquiry": "Selon la légende, le Dannebrog serait tombé du ciel en 1219 lors d'une bataille dans quel pays actuel ?",
+        "options": [
+          "L'Estonie",
+          "La Lettonie",
+          "La Suède",
+          "L'Allemagne"
+        ]
+      },
+      {
+        "inquiry": "Quel pays arbore une croix nordique bleue sur fond blanc ?",
+        "options": [
+          "La Finlande",
+          "La Suède",
+          "L'Islande",
+          "La Norvège"
+        ]
+      },
+      {
+        "inquiry": "Quel pays arbore une croix nordique jaune sur fond bleu ?",
+        "options": [
+          "La Suède",
+          "La Finlande",
+          "L'Islande",
+          "Le Danemark"
+        ]
+      },
+      {
+        "inquiry": "Quel pays arbore une croix nordique bleue bordée de blanc sur fond rouge ?",
+        "options": [
+          "La Norvège",
+          "L'Islande",
+          "Le Danemark",
+          "La Finlande"
+        ]
+      },
+      {
+        "inquiry": "Les couleurs panafricaines vert, jaune et rouge s'inspirent du drapeau de quel pays ?",
+        "options": [
+          "L'Éthiopie",
+          "Le Ghana",
+          "Le Liberia",
+          "L'Égypte"
+        ]
+      },
+      {
+        "inquiry": "Le mouvement de quel militant adopta en 1920 le drapeau panafricain rouge, noir et vert ?",
+        "options": [
+          "Marcus Garvey",
+          "W. E. B. Du Bois",
+          "Kwame Nkrumah",
+          "Malcolm X"
+        ]
+      },
+      {
+        "inquiry": "Quel pays arbore un drapeau rouge, or et vert conçu par Theodosia Okoh, orné d'une étoile noire ?",
+        "options": [
+          "Le Ghana",
+          "La Guinée-Bissau",
+          "Le Sénégal",
+          "Le Cameroun"
+        ]
+      },
+      {
+        "inquiry": "Les couleurs panarabes noir, blanc, vert et rouge dérivent du drapeau de quel événement ?",
+        "options": [
+          "La Grande révolte arabe de 1916",
+          "La crise de Suez de 1956",
+          "La révolution égyptienne de 1952",
+          "La fondation de la Ligue arabe"
+        ]
+      },
+      {
+        "inquiry": "Quelles trois couleurs sont appelées couleurs panslaves ?",
+        "options": [
+          "Blanc, bleu et rouge",
+          "Rouge, jaune et vert",
+          "Noir, rouge et or",
+          "Vert, blanc et rouge"
+        ]
+      },
+      {
+        "inquiry": "Au cours de quel bouleversement le drapeau tricolore bleu, blanc et rouge de la France est-il apparu ?",
+        "options": [
+          "La Révolution française",
+          "La guerre de Cent Ans",
+          "Les guerres napoléoniennes",
+          "La révolution de 1848"
+        ]
+      },
+      {
+        "inquiry": "Sur le drapeau vert, blanc et orange de l'Irlande, qui la bande orange représente-t-elle traditionnellement ?",
+        "options": [
+          "Les partisans de Guillaume d'Orange",
+          "La famille royale néerlandaise",
+          "Les catholiques irlandais",
+          "Les clans gaéliques"
+        ]
+      },
+      {
+        "inquiry": "Quel pays arbore des bandes verticales noire, jaune et rouge ?",
+        "options": [
+          "La Belgique",
+          "L'Allemagne",
+          "L'Ouganda",
+          "La Roumanie"
+        ]
+      },
+      {
+        "inquiry": "Quel pays arbore des bandes horizontales noire, rouge et or ?",
+        "options": [
+          "L'Allemagne",
+          "La Belgique",
+          "Le Ghana",
+          "L'Autriche"
+        ]
+      },
+      {
+        "inquiry": "Quelle couleur le Prinsenvlag néerlandais avait-il à la place de la bande rouge de l'actuel drapeau des Pays-Bas ?",
+        "options": [
+          "Orange",
+          "Jaune",
+          "Vert",
+          "Noir"
+        ]
+      },
+      {
+        "inquiry": "Quel pays européen arbore des bandes verticales verte, blanche et rouge ?",
+        "options": [
+          "L'Italie",
+          "La Hongrie",
+          "La Bulgarie",
+          "L'Irlande"
+        ]
+      },
+      {
+        "inquiry": "Quel universitaire américain a forgé le mot « vexillologie » pour désigner l'étude des drapeaux ?",
+        "options": [
+          "Whitney Smith",
+          "Ted Kaye",
+          "Graham Bartram",
+          "Roman Mars"
+        ]
+      },
+      {
+        "inquiry": "Quelle organisation, connue sous le sigle FIAV, fédère les sociétés d'étude des drapeaux du monde entier ?",
+        "options": [
+          "La Fédération internationale des associations vexillologiques",
+          "Le Flag Institute",
+          "L'Association vexillologique nord-américaine",
+          "La Société internationale d'héraldique"
+        ]
+      },
+      {
+        "inquiry": "En vexillologie, comment appelle-t-on la moitié d'un drapeau la plus proche de la hampe ?",
+        "options": [
+          "Le guindant",
+          "Le battant",
+          "Le champ",
+          "La fimbriation"
+        ]
+      },
+      {
+        "inquiry": "En vexillologie, comment appelle-t-on le quartier supérieur d'un drapeau côté hampe ?",
+        "options": [
+          "Le canton",
+          "Le battant",
+          "Le pal",
+          "Le sautoir"
+        ]
+      },
+      {
+        "inquiry": "Combien d'étoiles dorées forment le cercle du drapeau de l'Union européenne ?",
+        "options": [
+          "Douze",
+          "Quinze",
+          "Vingt-sept",
+          "Dix"
+        ]
+      },
+      {
+        "inquiry": "Laquelle de ces couleurs ne figure PAS parmi les cinq anneaux du drapeau olympique ?",
+        "options": [
+          "Blanc",
+          "Bleu",
+          "Jaune",
+          "Vert"
+        ]
+      },
+      {
+        "inquiry": "L'emblème de la Croix-Rouge a été adopté en inversant les couleurs du drapeau de quel pays ?",
+        "options": [
+          "La Suisse",
+          "Le Danemark",
+          "L'Angleterre",
+          "La Géorgie"
         ]
       }
     ]

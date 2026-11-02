@@ -1,1106 +1,1111 @@
 {
   "name": "World Delta Systems",
+  "nameFr": "Systèmes de Deltas Fluviaux",
   "slug": "world-delta-systems",
   "category": "geography",
+  "tags": [
+    "deltas",
+    "rivers"
+  ],
   "popular": true,
-  "created_at": "2026-10-27T09:27:32.005Z",
+  "created_at": "2026-11-02T11:26:26.885Z",
   "questions": [
     {
-      "inquiry": "What foundational concept does World Delta Systems primarily utilize in its core architectural design?",
+      "inquiry": "Which Greek historian is traditionally credited with naming the delta after the shape of a letter?",
       "options": [
-        "Distributed asynchronous message passing",
-        "Centralized synchronous database polling",
-        "Monolithic mainframe execution",
-        "Static peer-to-peer relaying"
+        "Herodotus",
+        "Thucydides",
+        "Strabo",
+        "Ptolemy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which year marked the official commercial deployment of World Delta Systems' flagship platform?",
+      "inquiry": "Which Greek capital letter, a triangle, gave its name to the delta landform?",
       "options": [
-        "2014",
-        "2008",
-        "2011",
-        "2017"
+        "Delta",
+        "Lambda",
+        "Sigma",
+        "Omega"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Who is recognized as the chief architect behind the original specifications of World Delta Systems?",
+      "inquiry": "In geomorphology, what is a distributary?",
       "options": [
-        "Dr. Elena Vance",
-        "Marcus Sterling",
-        "Aiden Thorne",
-        "Dr. Julian Kaelen"
+        "A channel branching away from the main river",
+        "A stream that feeds into the main river",
+        "A meander cut off from the main river",
+        "A gorge carved through rock by the main river"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the primary function of the proprietary protocol known as WDS-Link?",
+      "inquiry": "What term describes a river abruptly abandoning its channel for a new course?",
       "options": [
-        "Secure cross-node state synchronization",
-        "High-speed lossless video compression for streams",
-        "Raw disk imaging over local networks",
-        "Decentralized cryptocurrency mining"
+        "Avulsion",
+        "Meandering",
+        "Aggradation",
+        "Incision"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In which city was the research and development headquarters of World Delta Systems originally established?",
+      "inquiry": "What do geologists call the fan of sediment spread across a floodplain through a breach in a levee?",
       "options": [
-        "Zurich",
-        "Boston",
-        "Tokyo",
-        "Berlin"
+        "A crevasse splay",
+        "A point bar",
+        "A mouth bar",
+        "An oxbow fill"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What mechanism does World Delta Systems employ to ensure high fault tolerance in cluster environments?",
+      "inquiry": "What do geologists call the successive depositional bodies a delta builds and then abandons?",
       "options": [
-        "Automated dynamic consensus algorithms",
-        "Manual administrator intervention triggers",
-        "Hard-coded secondary backup hardware",
-        "Periodic full system reboots"
+        "Delta lobes",
+        "Barrier spits",
+        "River terraces",
+        "Point bars"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the name of the official annual developer conference hosted by World Delta Systems?",
+      "inquiry": "Which natural process makes delta muds sink as water is squeezed out of them over time?",
       "options": [
-        "DeltaCon",
-        "WDS Summit",
-        "Vertex World",
-        "Nexus Global"
+        "Compaction",
+        "Liquefaction",
+        "Isostatic rebound",
+        "Weathering"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which programming language forms the core runtime environment for World Delta Systems engine components?",
+      "inquiry": "Whose widely used 1975 triangular diagram sorts deltas into river-, wave- and tide-dominated types?",
       "options": [
-        "Rust",
-        "C++",
-        "Java",
-        "Go"
+        "William Galloway",
+        "Grove Karl Gilbert",
+        "William Morris Davis",
+        "Harold Fisk"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What industry sector was the earliest major adopter of World Delta Systems' enterprise solutions?",
+      "inquiry": "Which delta is the textbook example of a river-dominated bird's-foot delta?",
       "options": [
-        "Logistics and supply chain optimization",
-        "Retail consumer banking",
-        "Healthcare patient record management",
-        "Digital entertainment streaming"
+        "The Mississippi Delta",
+        "The Nile Delta",
+        "The Ganges–Brahmaputra Delta",
+        "The São Francisco Delta"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "How does World Delta Systems handle secure authentication across distributed nodes?",
+      "inquiry": "The São Francisco delta in northeastern Brazil is a textbook example of which delta type?",
       "options": [
-        "Elliptic-curve cryptographic tokens",
-        "Plain HTTP Basic Authentication headers",
-        "Static pre-shared IP lists",
-        "Centralized LDAP directory queries"
+        "Wave-dominated",
+        "River-dominated",
+        "Tide-dominated",
+        "Gilbert-type"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the maximum recommended cluster size in a standard World Delta Systems enterprise deployment without partitioning?",
+      "inquiry": "The Fly River delta in Papua New Guinea is a classic example of which delta type?",
       "options": [
-        "1,024 Nodes",
-        "256 Nodes",
-        "5,000 Nodes",
-        "Unlimited nodes"
+        "Tide-dominated",
+        "Wave-dominated",
+        "River-dominated",
+        "Gilbert-type"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What specialized telemetry tool was developed internally by World Delta Systems for real-time monitoring?",
+      "inquiry": "Which overall outline is typical of a wave-dominated delta such as the Nile?",
       "options": [
-        "DeltaPulse",
-        "WDS-Scope",
-        "MetricStream",
-        "NodeWatch"
+        "Arcuate",
+        "Bird's-foot",
+        "Elongate",
+        "Funnel-shaped"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which encryption standard is mandated for data at rest within World Delta Systems storage layers?",
+      "inquiry": "The tooth-shaped Tiber delta near Rome is a classic example of which delta outline?",
       "options": [
-        "AES-256",
-        "RSA-2048",
-        "Blowfish-128",
-        "Triple DES"
+        "Cuspate",
+        "Bird's-foot",
+        "Lobate",
+        "Estuarine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the primary purpose of the 'Delta-Engine' sub-component?",
+      "inquiry": "Which landforms typify a tide-dominated delta?",
       "options": [
-        "Optimizing query execution paths",
-        "Managing graphical user interface rendering",
-        "Handling low-level disk formatting",
-        "Translating legacy API calls"
+        "Funnel-shaped channels and elongate sand ridges",
+        "Long sandy beach ridges parallel to the shore",
+        "Narrow levee-bound fingers reaching seaward",
+        "Steep foreset slopes built into a deep lake"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Who served as the first Chief Executive Officer of World Delta Systems following its incorporation?",
+      "inquiry": "Which American geologist described the steep-fronted deltas of prehistoric Lake Bonneville, giving his name to a delta type?",
       "options": [
-        "Arthur Pendelton",
-        "Sarah Jenkins",
-        "David Vance",
-        "Michael Cole"
+        "Grove Karl Gilbert",
+        "John Wesley Powell",
+        "Clarence Dutton",
+        "Ferdinand Hayden"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What licensing model does World Delta Systems use for its core enterprise software distribution?",
+      "inquiry": "Which present-day lake is the largest remnant of prehistoric Lake Bonneville?",
       "options": [
-        "Dual-license (Commercial and Open-Core)",
-        "Strictly proprietary closed-source only",
-        "Pure GNU General Public License v3",
-        "Unrestricted public domain dedication"
+        "The Great Salt Lake",
+        "Pyramid Lake",
+        "Mono Lake",
+        "Lake Tahoe"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In the context of World Delta Systems, what does the acronym 'WDS-CLI' stand for?",
+      "inquiry": "Where do Gilbert-type deltas typically form?",
       "options": [
-        "World Delta Systems Command Line Interface",
-        "Web Distributed Service Core Layer Integration",
-        "Wireless Data Synchronization Client Interface",
-        "Wide Domain System Common Logic Index"
+        "Where a river enters a deep, still lake",
+        "Where strong tides sweep a wide estuary",
+        "Where large waves pound a shallow shelf",
+        "Where meltwater spreads over an outwash plain"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the designated name of the fault-recovery daemon running on worker nodes?",
+      "inquiry": "In a Gilbert-type delta, what are the steeply inclined beds at the advancing front called?",
       "options": [
-        "Sentinel",
-        "Watchdog",
-        "Guardian",
-        "Rescuer"
+        "Foresets",
+        "Topsets",
+        "Bottomsets",
+        "Backsets"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which global cloud provider was the first to offer native managed instances of World Delta Systems?",
+      "inquiry": "In a Gilbert-type delta, which beds are the fine sediments laid down farthest out on the basin floor?",
       "options": [
-        "Amazon Web Services",
-        "Microsoft Azure",
-        "Google Cloud Platform",
-        "Oracle Cloud Infrastructure"
+        "Bottomsets",
+        "Topsets",
+        "Foresets",
+        "Cross-beds"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What storage architecture does World Delta Systems use to achieve zero-loss data replication?",
+      "inquiry": "In a Gilbert-type delta, which nearly horizontal beds cap the deposit and are laid down by river channels?",
       "options": [
-        "Distributed log-structured merge trees",
-        "Traditional B-tree indexing tables",
-        "Raw flat-file sequential arrays",
-        "Volatile RAM-disk caching rings"
+        "Topsets",
+        "Foresets",
+        "Bottomsets",
+        "Backsets"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What color dominates the official brand identity and logo design of World Delta Systems?",
+      "inquiry": "By which name is the modern bird's-foot lobe of the Mississippi Delta known?",
       "options": [
-        "Cobalt Blue",
-        "Emerald Green",
-        "Crimson Red",
-        "Amber Orange"
+        "The Balize lobe",
+        "The Teche lobe",
+        "The St. Bernard lobe",
+        "The Lafourche lobe"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "How does World Delta Systems handle schema evolution in distributed databases?",
+      "inquiry": "What does the Mississippi delta cycle describe?",
       "options": [
-        "Backward-compatible semantic versioning",
-        "Forced downtime schema restructuring",
-        "Manual client-side data migration scripts",
-        "Automatic data truncation on conflict"
+        "Lobes that grow, are abandoned, then subside",
+        "Floods that return every eleven years",
+        "Hurricanes that reshape the coast each decade",
+        "Tides that reverse the river twice a day"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the primary function of the 'Delta-Router' module?",
+      "inquiry": "Which distributary would likely capture most of the Mississippi's flow if humans did not intervene?",
       "options": [
-        "Directing packets to optimal cluster nodes",
-        "Managing external web traffic firewall rules",
-        "Balancing internal CPU thread allocation",
-        "Routing physical hardware shipment logs"
+        "The Atchafalaya River",
+        "The Pearl River",
+        "The Sabine River",
+        "The Yazoo River"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which academic institution partnered with World Delta Systems for its initial distributed computing research?",
+      "inquiry": "Which U.S. Army Corps of Engineers works, completed in the early 1960s, keep the Mississippi from switching into the Atchafalaya?",
       "options": [
-        "MIT",
-        "Stanford University",
-        "ETH Zurich",
-        "University of Cambridge"
+        "The Old River Control Structure",
+        "The Bonnet Carré Spillway",
+        "The Morganza Spillway",
+        "The Davis Pond Diversion"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What format does World Delta Systems use for exporting configuration files by default?",
+      "inquiry": "Roughly what share of the combined Mississippi and Red River flow is the Old River system meant to send down the Atchafalaya?",
       "options": [
-        "YAML",
-        "XML",
-        "INI",
-        "CSV"
+        "About 30 percent",
+        "About 10 percent",
+        "About 50 percent",
+        "About 70 percent"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the maximum throughput record achieved by a standard World Delta Systems cluster benchmark test?",
+      "inquiry": "According to the USGS, roughly how much coastal land has Louisiana lost since the early 1930s?",
       "options": [
-        "10 Million transactions per second",
-        "1 Million transactions per second",
-        "500,000 Transactions per second",
-        "50 Million transactions per second"
+        "About 5,000 square kilometers",
+        "About 500 square kilometers",
+        "About 50,000 square kilometers",
+        "About 150 square kilometers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the name of World Delta Systems' internal bug tracking and project management system?",
+      "inquiry": "In 1855 the Yellow River shifted its mouth from south of the Shandong Peninsula to which body of water?",
       "options": [
-        "DeltaTrack",
-        "WDS-Issue",
-        "TaskFlow",
-        "BugNexus"
+        "The Bohai Sea",
+        "The East China Sea",
+        "Korea Bay",
+        "The Taiwan Strait"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "How does World Delta Systems handle memory management to prevent garbage collection pauses?",
+      "inquiry": "Near which place did Nationalist forces breach the Yellow River dikes in 1938 to slow the Japanese advance?",
       "options": [
-        "Custom off-heap memory allocators",
-        "Standard runtime automatic sweeping",
-        "Manual pointer free declarations",
-        "Reference counting exclusively"
+        "Huayuankou",
+        "Sanmenxia",
+        "Xiaolangdi",
+        "Lanzhou"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the title of the whitepaper that first outlined the theoretical foundations of World Delta Systems?",
+      "inquiry": "What is the lower Yellow River often called because its bed lies above the surrounding plain?",
       "options": [
-        "The Delta Paradigm: Scalable Distributed Consistency",
-        "Beyond Monoliths: The New Era of Nodes",
-        "Asynchronous Data Flow in Distributed Networks",
-        "Unified System Architecture for Global Enterprises"
+        "A suspended river",
+        "A braided river",
+        "An underfit river",
+        "A blind river"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which security certification was first achieved by World Delta Systems for enterprise compliance?",
+      "inquiry": "Which human activity is a leading cause of the rapid subsidence of many delta cities?",
       "options": [
-        "SOC 2 Type II",
-        "ISO 27001",
-        "PCI-DSS Level 1",
-        "HIPAA Compliance Seal"
+        "Groundwater extraction",
+        "Wetland sediment nourishment",
+        "Mangrove replanting",
+        "Levee removal"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What tool does World Delta Systems provide for simulating network partitions during testing?",
+      "inquiry": "Bangkok, one of the world's fastest-sinking capitals, stands on which river's delta?",
       "options": [
-        "ChaosDelta",
-        "NetBreak",
-        "ClusterSplit",
-        "WDS-Sim"
+        "The Chao Phraya",
+        "The Mekong",
+        "The Salween",
+        "The Mae Klong"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the default network port used for inter-node communication in World Delta Systems?",
+      "inquiry": "What do scientists call the loss of the sediment supply a delta needs because upstream dams trap it?",
       "options": [
-        "Port 8443",
-        "Port 8080",
-        "Port 9090",
-        "Port 443"
+        "Sediment starvation",
+        "Sediment overloading",
+        "Eutrophication",
+        "Aggradation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "How does World Delta Systems manage backward compatibility for client SDKs?",
+      "inquiry": "Which reservoir behind Egypt's High Dam now traps the silt that once nourished the Nile delta?",
       "options": [
-        "Maintaining a strict three-version support window",
-        "Deprecating all old APIs immediately",
-        "Forcing automatic client updates",
-        "Providing no backward compatibility guarantees"
+        "Lake Nasser",
+        "Lake Tana",
+        "Lake Victoria",
+        "Lake Kariba"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the primary function of the 'Delta-Cache' layer?",
+      "inquiry": "Which dam is widely blamed for sharply reducing the sediment reaching the Yangtze delta?",
       "options": [
-        "In-memory indexing of frequent reads",
-        "Storing temporary transaction logs on disk",
-        "Caching web browser assets for users",
-        "Holding user session tokens securely"
+        "The Three Gorges Dam",
+        "The Gezhouba Dam",
+        "The Danjiangkou Dam",
+        "The Xiaolangdi Dam"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Who leads the current open-source community steering committee for World Delta Systems?",
+      "inquiry": "Which activity, dredging riverbeds for construction material, is accused of deepening Mekong channels and worsening bank erosion?",
       "options": [
-        "Dr. Natalie Chen",
-        "Robert Thorne",
-        "Sophia Martinez",
-        "Liam O'Connor"
+        "Sand mining",
+        "Peat cutting",
+        "Salt panning",
+        "Seaweed farming"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What specific type of database model does the underlying World Delta Systems storage engine emulate?",
+      "inquiry": "Which form of aquaculture has driven large-scale mangrove clearance in many Asian deltas?",
       "options": [
-        "Multi-model distributed key-value and document store",
-        "Relational SQL database management system",
-        "Pure graph database for social networking",
-        "Hierarchical tree-based file database"
+        "Shrimp farming",
+        "Pearl farming",
+        "Seaweed farming",
+        "Sponge farming"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What feature allows World Delta Systems clusters to automatically adjust resource allocation based on load?",
+      "inquiry": "Roughly how many people are commonly estimated to live on the world's deltas?",
       "options": [
-        "Elastic Node Scaling",
-        "Static Load Balancing",
-        "Manual Provisioning Triggers",
-        "Fixed Capacity Allocation"
+        "Several hundred million",
+        "A few million",
+        "Several billion",
+        "Around twenty million"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the official name of the certification program for professionals working with World Delta Systems?",
+      "inquiry": "What Dutch term names low land reclaimed from water and enclosed by dikes?",
       "options": [
-        "Certified WDS Professional",
-        "World Delta Master Architect",
-        "WDS Certified Engineer",
-        "Delta Systems Expert"
+        "Polder",
+        "Terp",
+        "Geest",
+        "Wad"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "How are updates and patches distributed across a managed World Delta Systems cluster?",
+      "inquiry": "The Okavango, often called the world's largest inland delta, lies mainly in which country?",
       "options": [
-        "Rolling updates with zero downtime",
-        "Full cluster shutdown and simultaneous upgrade",
-        "Manual binary replacement per node",
-        "Automatic patching without verification"
+        "Botswana",
+        "Namibia",
+        "Angola",
+        "Zambia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the primary function of the 'WDS-Auditor' tool?",
+      "inquiry": "In which country does the Inner Niger Delta spread across the Sahel?",
       "options": [
-        "Generating compliance and access reports",
-        "Checking network cable connectivity",
-        "Monitoring CPU and GPU temperature thresholds",
-        "Analyzing user typing speed"
+        "Mali",
+        "Niger",
+        "Nigeria",
+        "Burkina Faso"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which foundation or consortium does World Delta Systems actively support for open standards?",
+      "inquiry": "Which city, famed for its great mud-brick mosque, lies within the Inner Niger Delta?",
       "options": [
-        "Cloud Native Computing Foundation",
-        "Apache Software Foundation",
-        "Linux Foundation",
-        "Eclipse Foundation"
+        "Djenné",
+        "Gao",
+        "Kano",
+        "Agadez"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the maximum payload size supported in a single message transmission through WDS-Link?",
+      "inquiry": "Under which international treaty is the Inner Niger Delta listed as one of the largest wetlands of international importance?",
       "options": [
-        "64 Megabytes",
-        "16 Megabytes",
-        "128 Megabytes",
-        "512 Megabytes"
+        "The Ramsar Convention",
+        "The Bonn Convention",
+        "The Bern Convention",
+        "The CITES Convention"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "How does World Delta Systems handle disaster recovery across geographically distant data centers?",
+      "inquiry": "Which Canadian national park contains most of the Peace–Athabasca Delta?",
       "options": [
-        "Active-active multi-region replication",
-        "Cold backup storage on magnetic tape",
-        "Manual database restoration from daily snapshots",
-        "Single region fallback dependency"
+        "Wood Buffalo",
+        "Jasper",
+        "Nahanni",
+        "Prince Albert"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What testing methodology is heavily utilized during the development of World Delta Systems core features?",
+      "inquiry": "Which dam on the Peace River, filled from 1968, is blamed for drying parts of the Peace–Athabasca Delta?",
       "options": [
-        "Property-based and simulation testing",
-        "Randomized black-box UI testing on real devices",
-        "Manual exploratory walkthroughs",
-        "End-user beta feedback loops"
+        "The W. A. C. Bennett Dam",
+        "The Grand Coulee Dam",
+        "The Daniel-Johnson Dam",
+        "The Gardiner Dam"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the name of the built-in command-line diagnostic tool for inspecting cluster health?",
+      "inquiry": "Which delta is usually considered the largest in the world?",
       "options": [
-        "WDS-Doctor",
-        "DeltaCheck",
-        "ClusterMedic",
-        "NodeProbe"
+        "The Ganges–Brahmaputra Delta",
+        "The Mekong Delta",
+        "The Mississippi Delta",
+        "The Lena Delta"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which company acquired a strategic minority stake in World Delta Systems in 2020?",
+      "inquiry": "Which two countries share the Ganges–Brahmaputra Delta?",
       "options": [
-        "Innotech Ventures",
-        "Global Apex Capital",
-        "Silicon Horizon",
-        "Nexus Holdings"
+        "Bangladesh and India",
+        "Bangladesh and Myanmar",
+        "India and Nepal",
+        "India and Bhutan"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the primary purpose of the 'WDS-Gateway' component?",
+      "inquiry": "Which vast mangrove forest, the largest in the world, fringes the seaward edge of the Ganges–Brahmaputra Delta?",
       "options": [
-        "Translating REST and gRPC calls internally",
-        "Routing physical mail to company offices",
-        "Managing internal employee VPN access",
-        "Filtering spam emails from corporate servers"
+        "The Sundarbans",
+        "The Bhitarkanika",
+        "The Pichavaram",
+        "The Rakhine Coast"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "How does World Delta Systems manage transaction rollback in case of partial failures?",
+      "inquiry": "Which big cat, known for swimming between islands, is the emblem of the Sundarbans?",
       "options": [
-        "Distributed two-phase commit protocol",
-        "Immediate database truncation",
-        "Manual administrator override",
-        "Ignoring failed transactions"
+        "The Bengal tiger",
+        "The clouded leopard",
+        "The Asiatic lion",
+        "The fishing cat"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the primary focus of World Delta Systems' annual developer grants program?",
+      "inquiry": "In which year was India's Sundarbans National Park inscribed on the UNESCO World Heritage List?",
       "options": [
-        "Funding open-source extensions and integrations",
-        "Providing free hardware laptops to students",
-        "Sponsoring local coding bootcamps",
-        "Paying for marketing campaigns"
+        "In 1987",
+        "In 1997",
+        "In 1979",
+        "In 2004"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What metric is most commonly used to evaluate the performance efficiency of a World Delta Systems deployment?",
+      "inquiry": "Which 1970 storm, which struck the Ganges–Brahmaputra Delta, is considered one of the deadliest tropical cyclones on record?",
       "options": [
-        "Operations per second per core",
-        "Megabits per second download speed",
-        "Total disk space consumed",
-        "Number of connected client devices"
+        "The Bhola cyclone",
+        "Cyclone Sidr",
+        "Cyclone Amphan",
+        "Cyclone Aila"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which specific geographical location houses the primary research and development facility for World Delta Systems?",
+      "inquiry": "Under which name does the combined flow of the Ganges and Brahmaputra finally reach the Bay of Bengal?",
       "options": [
-        "Geneva, Switzerland",
-        "Austin, Texas",
-        "Tokyo, Japan",
-        "Cambridge, Massachusetts"
+        "The Meghna",
+        "The Teesta",
+        "The Hooghly",
+        "The Karnaphuli"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the official designation of the internal telemetry protocol developed by World Delta Systems in 2018?",
+      "inquiry": "Which Indian metropolis lies on the Hooghly, a western distributary of the Ganges delta?",
       "options": [
-        "DeltaStream-X",
-        "Nexus-9",
-        "HyperFlow",
-        "OmniSync"
+        "Kolkata",
+        "Chittagong",
+        "Khulna",
+        "Cuttack"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which venture capital firm led the Series A funding round for World Delta Systems?",
+      "inquiry": "What is the Vietnamese name for the Mekong in its delta, meaning \"Nine Dragons\"?",
       "options": [
-        "Apex Horizon Ventures",
-        "Sequoia Capital",
-        "Andreessen Horowitz",
-        "Accel Partners"
+        "Cửu Long",
+        "Hồng Hà",
+        "Sông Đà",
+        "Sông Hương"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What was the code name of the experimental hardware accelerator released by World Delta Systems in late 2021?",
+      "inquiry": "Which city is the largest in Vietnam's Mekong Delta?",
       "options": [
-        "Project Trident",
-        "Titanium V",
-        "Aether-7",
-        "Prometheus Core"
+        "Cần Thơ",
+        "Mỹ Tho",
+        "Long Xuyên",
+        "Vĩnh Long"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "How many core nodes comprised the original prototype network deployed by World Delta Systems during its alpha testing phase?",
+      "inquiry": "Which dry-season threat pushes seawater far up the Mekong Delta's channels and ruins rice crops?",
       "options": [
-        "128",
-        "64",
-        "256",
-        "512"
+        "Saltwater intrusion",
+        "Tidal bores",
+        "Red tides",
+        "Acid rain"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which annual technology conference was chosen by World Delta Systems for the global unveiling of their quantum-resistant encryption module?",
+      "inquiry": "Which catfish, exported worldwide as basa or swai, is raised in huge numbers in Mekong Delta ponds?",
       "options": [
-        "CyberSec Global Forum",
-        "DEF CON",
-        "RSA Conference",
-        "Black Hat Briefings"
+        "Pangasius",
+        "Tilapia",
+        "Milkfish",
+        "Barramundi"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the primary function of the proprietary algorithm known as 'DeltaMesh' within World Delta Systems' architecture?",
+      "inquiry": "Which Cambodian lake's outflow river reverses direction each wet season, buffering the Mekong's floods?",
       "options": [
-        "Dynamic routing and fault tolerance",
-        "Data compression and cold-storage archiving",
-        "User authentication and biometrics",
-        "Graphical interface rendering"
+        "Tonlé Sap",
+        "Inle Lake",
+        "Songkhla Lake",
+        "Kaptai Lake"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Who served as the first Chief Executive Officer of World Delta Systems following its corporate restructuring in 2014?",
+      "inquiry": "Which megacity stands on the Yangtze River delta?",
       "options": [
-        "Dr. Elena Vance",
-        "Marcus Aurelius Thorne",
-        "Siddharth Mehta",
-        "Claire Dubois"
+        "Shanghai",
+        "Guangzhou",
+        "Tianjin",
+        "Wuhan"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What academic institution collaborated most closely with World Delta Systems on the development of their adaptive load-balancing framework?",
+      "inquiry": "Which large alluvial island lies in the mouth of the Yangtze River?",
       "options": [
-        "ETH Zurich",
-        "MIT",
-        "Stanford University",
-        "Imperial College London"
+        "Chongming",
+        "Hainan",
+        "Zhoushan",
+        "Gulangyu"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which industry sector was the primary early adopter of World Delta Systems' enterprise logistics optimization suite?",
+      "inquiry": "Which two special administrative regions lie on the Pearl River Delta?",
       "options": [
-        "Global maritime shipping",
-        "Commercial aviation",
-        "Automotive manufacturing",
-        "Pharmaceutical supply chains"
+        "Hong Kong and Macau",
+        "Macau and Shenzhen",
+        "Hong Kong and Zhuhai",
+        "Shenzhen and Zhuhai"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What color scheme predominantly characterizes the original brand identity guidelines established by World Delta Systems?",
+      "inquiry": "Which provincial capital lies at the head of the Pearl River Delta?",
       "options": [
-        "Deep cobalt blue and platinum grey",
-        "Emerald green and charcoal black",
-        "Crimson red and titanium white",
-        "Amber gold and midnight navy"
+        "Guangzhou",
+        "Nanning",
+        "Fuzhou",
+        "Kunming"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What was the total capitalization of World Delta Systems at the close of its initial public offering (IPO)?",
+      "inquiry": "Under which name does China promote the Pearl River Delta megalopolis as an integrated economic region?",
       "options": [
-        "1.2 Billion USD",
-        "850 Million USD",
-        "2.4 Billion USD",
-        "500 Million USD"
+        "The Greater Bay Area",
+        "The Yangtze River Economic Belt",
+        "The Jing-Jin-Ji Region",
+        "The Chengdu–Chongqing Circle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which publication awarded World Delta Systems the prestigious 'Enterprise Architecture Innovation of the Year' title in 2020?",
+      "inquiry": "Which 2008 cyclone devastated Myanmar's Irrawaddy delta, killing well over 100,000 people?",
       "options": [
-        "Global Tech Review",
-        "MIT Technology Review",
-        "Wired Magazine",
-        "Forbes Enterprise"
+        "Cyclone Nargis",
+        "Cyclone Giri",
+        "Cyclone Mocha",
+        "Cyclone Sidr"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the name of the internal developer newsletter published monthly by World Delta Systems?",
+      "inquiry": "Which Myanmar city lies at the eastern edge of the Irrawaddy delta?",
       "options": [
-        "The Delta Dispatch",
-        "Systemic Echoes",
-        "Node & Network",
-        "The Core Log"
+        "Yangon",
+        "Mandalay",
+        "Naypyidaw",
+        "Myitkyina"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "In what year did World Delta Systems open its first regional headquarters outside of North America?",
+      "inquiry": "Which historic port of the Indus delta has dwindled as the sea advances over the shrinking delta?",
       "options": [
-        "2016",
-        "2015",
-        "2018",
-        "2012"
+        "Keti Bandar",
+        "Gwadar",
+        "Ormara",
+        "Pasni"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which open-source software project did World Delta Systems sponsor heavily starting in 2019 to improve kernel compatibility?",
+      "inquiry": "What is the main reason the Indus delta has been shrinking since the 20th century?",
       "options": [
-        "Project Helix",
-        "OpenKernel Initiative",
-        "Linux Foundation Systems",
-        "FreeBSD Core"
+        "Upstream barrages divert its water",
+        "Tectonic uplift of the whole coastline",
+        "Monsoon rains have ceased",
+        "Coral reefs block its mouths"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What specialized hardware certification did World Delta Systems achieve for its edge-computing units in 2022?",
+      "inquiry": "Which city is the main oil hub of Nigeria's Niger Delta?",
       "options": [
-        "ISO/IEC 27001 and FIPS 140-2 Level 3",
-        "CE and FCC Class A industrial",
-        "IEEE 802.3bt Power over Ethernet",
-        "UL 94V-0 flame retardancy standard"
+        "Port Harcourt",
+        "Abuja",
+        "Ibadan",
+        "Kaduna"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which prominent cryptographer joined World Delta Systems as a senior scientific advisor in 2021?",
+      "inquiry": "Ogoniland, focus of a major UN report on oil pollution, lies in which Nigerian state?",
       "options": [
-        "Dr. Aris Thorne",
-        "Bruce Schneier",
-        "Whitfield Diffie",
-        "Ronald Rivest"
+        "Rivers State",
+        "Lagos State",
+        "Kano State",
+        "Enugu State"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the primary function of the diagnostic tool named 'DeltaPulse' within the World Delta Systems software ecosystem?",
+      "inquiry": "Which Ogoni writer and activist against oil pollution was executed by Nigeria's military regime in 1995?",
       "options": [
-        "Real-time latency and packet-loss monitoring",
-        "Automated source code refactoring",
-        "Database schema migration testing",
-        "Memory leak detection and profiling"
+        "Ken Saro-Wiwa",
+        "Wole Soyinka",
+        "Chinua Achebe",
+        "Fela Kuti"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "How many patents does World Delta Systems collectively hold across global jurisdictions as of recent filings?",
+      "inquiry": "The Volga delta, the largest in Europe, opens into which body of water?",
       "options": [
-        "Over 140",
-        "Roughly 50",
-        "Nearly 300",
-        "Exactly 85"
+        "The Caspian Sea",
+        "The Black Sea",
+        "The Sea of Azov",
+        "The Aral Sea"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which European city hosts World Delta Systems' primary European research laboratory?",
+      "inquiry": "Which Russian city lies at the head of the Volga delta?",
       "options": [
-        "Dublin, Ireland",
-        "Berlin, Germany",
-        "Paris, France",
-        "Amsterdam, Netherlands"
+        "Astrakhan",
+        "Volgograd",
+        "Samara",
+        "Saratov"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What was the primary focus of the first white paper published by World Delta Systems in its foundational year?",
+      "inquiry": "Which pink-flowering aquatic plant forms famous summer fields in the Volga delta?",
       "options": [
-        "Decentralized state synchronization across high-latency links",
-        "Energy-efficient cooling methods for server clusters",
-        "Neural network pruning for edge devices",
-        "High-frequency algorithmic trading execution"
+        "The lotus",
+        "The water hyacinth",
+        "The papyrus",
+        "The giant water lily"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which philanthropic initiative was founded by World Delta Systems to support STEM education in underserved communities?",
+      "inquiry": "In which year was the Danube Delta inscribed on the UNESCO World Heritage List?",
       "options": [
-        "The Delta Foundation",
-        "NextGen Systems Outreach",
-        "CodeTheWorld Initiative",
-        "Future Nodes Project"
+        "In 1991",
+        "In 1979",
+        "In 2001",
+        "In 1985"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What specific database management system does World Delta Systems utilize natively for its transaction logs?",
+      "inquiry": "Which country holds the larger part of the Danube Delta?",
       "options": [
-        "A custom append-only log engine",
-        "PostgreSQL with custom extensions",
-        "Apache Cassandra",
-        "RocksDB"
+        "Romania",
+        "Ukraine",
+        "Moldova",
+        "Bulgaria"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the nickname given by employees to the sprawling glass-fronted campus headquarters of World Delta Systems?",
+      "inquiry": "Which of the Danube's main delta arms was straightened and dredged as the shipping channel?",
       "options": [
-        "The Delta Prism",
-        "The Crystal Matrix",
-        "The Vertex",
-        "The Binary Tower"
+        "The Sulina arm",
+        "The Chilia arm",
+        "The St. George arm",
+        "The Borcea arm"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which cybersecurity audit firm regularly performs annual penetration tests on World Delta Systems' infrastructure?",
+      "inquiry": "Which large birds, with both great white and Dalmatian species, are emblems of the Danube Delta?",
       "options": [
-        "NCC Group",
-        "CrowdStrike",
-        "Mandiant",
-        "KPMG Cybersecurity"
+        "Pelicans",
+        "Flamingos",
+        "Albatrosses",
+        "Gannets"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What was the name of the legacy software product acquired by World Delta Systems in 2017 to expand its portfolio?",
+      "inquiry": "Which disaster prompted the Netherlands to build the Delta Works?",
       "options": [
-        "SynapseCore",
-        "OmniView Analytics",
-        "DataGrid Pro",
-        "NetPulse Enterprise"
+        "The North Sea flood of 1953",
+        "The St. Elizabeth flood of 1421",
+        "The Christmas flood of 1717",
+        "The Zuiderzee flood of 1916"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which programming language serves as the foundation for the core runtime engine of World Delta Systems?",
+      "inquiry": "Which storm surge barrier across the Eastern Scheldt, completed in 1986, is the largest of the Delta Works?",
       "options": [
-        "Rust",
-        "C++",
-        "Go",
-        "Java"
+        "The Oosterscheldekering",
+        "The Maeslantkering",
+        "The Haringvlietdam",
+        "The Brouwersdam"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the primary objective of World Delta Systems' annual developer conference, known as 'DeltaCon'?",
+      "inquiry": "Which barrier, with two giant swinging arms, protects Rotterdam on the Nieuwe Waterweg?",
       "options": [
-        "Showcasing upcoming SDK releases and community projects",
-        "Electing the board of directors",
-        "Conducting live cybersecurity hacking competitions",
-        "Releasing quarterly financial statements to investors"
+        "The Maeslantkering",
+        "The Oosterscheldekering",
+        "The Haringvlietdam",
+        "The Philipsdam"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which metric does World Delta Systems use internally to measure the reliability and uptime of its managed cloud instances?",
+      "inquiry": "Which Dutch province, whose name means \"sea land\", is largely made of former delta islands?",
       "options": [
-        "Five nines (99.999%)",
-        "Four nines (99.99%)",
-        "Three nines (99.9%)",
-        "Six nines (99.9999%)"
+        "Zeeland",
+        "Friesland",
+        "Flevoland",
+        "Groningen"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the official title of the internal compliance framework adhered to by World Delta Systems for data privacy?",
+      "inquiry": "Which wetland region is formed by the delta of the Rhône?",
       "options": [
-        "Delta Trust Shield",
-        "Global Privacy Guard",
-        "SecureData Protocol",
-        "OmniCompliance Standard"
+        "The Camargue",
+        "The Sologne",
+        "The Brière",
+        "The Dombes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which prominent environmental sustainability pledge did World Delta Systems sign in 2020?",
+      "inquiry": "Semi-wild horses of which coat color are an icon of the Camargue?",
       "options": [
-        "Net-Zero Carbon by 2030",
-        "100% Renewable Data Centers Initiative",
-        "The Paris Tech Accord",
-        "Green Computing Pledge"
+        "White",
+        "Black",
+        "Chestnut",
+        "Dun"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What specialized containerization format is utilized by World Delta Systems for deploying services across heterogeneous environments?",
+      "inquiry": "Which Camargue town hosts a famous annual Roma pilgrimage?",
       "options": [
-        "DeltaPak",
-        "Docker",
-        "Podman",
-        "LXC"
+        "Saintes-Maries-de-la-Mer",
+        "Aigues-Mortes",
+        "Arles",
+        "Sète"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which high-profile enterprise customer was the first to publicly endorse World Delta Systems' global infrastructure platform?",
+      "inquiry": "The rice-growing Ebro Delta lies on the coast of which Spanish region?",
       "options": [
-        "Global Logistics Corp",
-        "Apex Financial Group",
-        "OmniRetail Worldwide",
-        "Titan Media Networks"
+        "Catalonia",
+        "Valencia",
+        "Andalusia",
+        "Murcia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the name of the automated unit testing suite integrated into World Delta Systems' continuous integration pipeline?",
+      "inquiry": "Which system of mobile flood barriers now protects the Venetian Lagoon, north of the Po delta?",
       "options": [
-        "DeltaTest Suite",
-        "VerifyCore",
-        "AutoCheck Pro",
-        "SystemValidator"
+        "MOSE",
+        "The Maeslant system",
+        "The Thames Barrier",
+        "The Afsluitdijk"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which university research grant program was established by World Delta Systems to fund doctoral studies in distributed computing?",
+      "inquiry": "The Lena delta, one of the largest in the Arctic, empties into which sea?",
       "options": [
-        "The Delta Scholars Program",
-        "Future Systems Fellowship",
-        "Distributed Grid Grant",
-        "The Turing-Delta Endowment"
+        "The Laptev Sea",
+        "The Kara Sea",
+        "The East Siberian Sea",
+        "The Barents Sea"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the primary purpose of the 'DeltaGuard' subsystem within World Delta Systems' security architecture?",
+      "inquiry": "Which nature reserve protects much of the Lena delta in Russia's Sakha Republic?",
       "options": [
-        "Intrusion detection and automated mitigation",
-        "Firewall policy enforcement at the packet level",
-        "Identity verification using multi-factor biometrics",
-        "Encryption key rotation management"
+        "Ust-Lensky",
+        "Barguzinsky",
+        "Kronotsky",
+        "Wrangel Island"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which publication named World Delta Systems to its 'Top 50 Disruptive Technology Companies' list in 2021?",
+      "inquiry": "Which Canadian town was built in the Mackenzie delta in the 1950s to replace flood-prone Aklavik?",
       "options": [
-        "Fast Company",
-        "Business Insider",
-        "Time Magazine",
-        "Fortune 500"
+        "Inuvik",
+        "Tuktoyaktuk",
+        "Yellowknife",
+        "Whitehorse"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What was the initial registered company name of World Delta Systems prior to its rebranding?",
+      "inquiry": "The Yukon River builds its delta into which sea?",
       "options": [
-        "Delta Network Dynamics",
-        "Synaptic Systems Inc.",
-        "Global Grid Technologies",
-        "Apex Delta Corp"
+        "The Bering Sea",
+        "The Beaufort Sea",
+        "The Chukchi Sea",
+        "The Labrador Sea"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which specific protocol extension was authored by World Delta Systems engineers to improve HTTP/3 performance over satellite links?",
+      "inquiry": "In which year did a U.S.–Mexico pulse flow briefly send Colorado River water back to its delta?",
       "options": [
-        "QUIC-Delta",
-        "Sat-HTTP",
-        "UltraStream Protocol",
-        "Orbital TCP"
+        "In 2014",
+        "In 2004",
+        "In 1996",
+        "In 2020"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the designation of the proprietary command-line interface (CLI) tool used to manage World Delta Systems deployments?",
+      "inquiry": "Why does the Colorado River rarely reach the sea through its delta today?",
       "options": [
-        "Delta-ctl",
-        "Sys-cli",
-        "Dlt-admin",
-        "Core-tool"
+        "Dams and diversions use nearly all its water",
+        "Desert dunes have blocked its former river mouth",
+        "Its delta was uplifted by an earthquake",
+        "A canal now sends it into the Pacific"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which global standard certification did World Delta Systems achieve for quality management in software production?",
+      "inquiry": "Why is the Sacramento–San Joaquin Delta often described as an inverted delta?",
       "options": [
-        "ISO 9001:2015",
-        "CMMI Level 5",
-        "IEEE 12207",
-        "ITIL v4"
+        "It drains seaward through a narrow strait",
+        "Its rivers flow away from the ocean",
+        "It is fed by the sea rather than by its rivers",
+        "It grows offshore beneath the waves"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the primary role of the 'DeltaMetrics' analytics dashboard provided to enterprise clients?",
+      "inquiry": "What protects the Sacramento–San Joaquin Delta's farmed islands, many of which lie below sea level?",
       "options": [
-        "Resource utilization and performance tracking",
-        "Financial cost forecasting and monthly billing",
-        "User behavior and clickstream analysis",
-        "Security threat intelligence reporting"
+        "Earthen levees",
+        "Coral reefs",
+        "Mangrove belts",
+        "Sand dunes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which major cloud service provider entered into a strategic partnership with World Delta Systems in 2022?",
+      "inquiry": "Which Canadian metropolitan area is partly built on the Fraser River delta?",
       "options": [
-        "Amazon Web Services",
-        "Microsoft Azure",
-        "Google Cloud Platform",
-        "IBM Cloud"
+        "Vancouver",
+        "Victoria",
+        "Calgary",
+        "Edmonton"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the name of the internal hackathon event held annually by World Delta Systems for engineering teams?",
+      "inquiry": "Which Indigenous people, whose name is often glossed as \"canoe people\", live in the Orinoco Delta?",
       "options": [
-        "DeltaHacks",
-        "CodeStorm",
-        "Invention Sprint",
-        "CoreJam"
+        "The Warao",
+        "The Yanomami",
+        "The Pemón",
+        "The Wayuu"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which technical book, authored by World Delta Systems lead engineers, serves as the definitive guide to their architecture?",
+      "inquiry": "The Orinoco Delta lies mostly within which Venezuelan state?",
       "options": [
-        "Mastering World Delta Systems",
-        "Architecting the Distributed Future",
-        "The Delta Engine Handbook",
-        "Inside Enterprise Networks"
+        "Delta Amacuro",
+        "Bolívar",
+        "Zulia",
+        "Sucre"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What specialized testing environment does World Delta Systems use to simulate catastrophic network failures?",
+      "inquiry": "Which island, often said to be about the size of Switzerland, lies in the mouth of the Amazon?",
       "options": [
-        "ChaosMesh Delta",
-        "FailureLab",
-        "Titan Simulator",
-        "NetBreak Sandbox"
+        "Marajó",
+        "Bananal",
+        "Ilha Grande",
+        "Santa Catarina"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which notable industry award did World Delta Systems win at the Global Software Innovation Summit in Vienna?",
+      "inquiry": "Why is the Amazon often said to lack a classic protruding delta?",
       "options": [
-        "Best Enterprise Infrastructure Solution",
-        "Excellence in Cloud Computing",
-        "Most Scalable Architecture",
-        "Pioneering Open-Source Contribution"
+        "Tides and currents carry its sediment away",
+        "Dams trap nearly all of its sediment upstream",
+        "It carries almost no sediment at all",
+        "It ends in an inland desert basin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the primary purpose of the 'DeltaFlow' workflow automation engine within their software suite?",
+      "inquiry": "The Zambezi delta lies in which country?",
       "options": [
-        "Orchestrating complex multi-stage data pipelines",
-        "Automating human resources and payroll processes",
-        "Managing customer support ticket escalation",
-        "Streamlining software release versioning"
+        "Mozambique",
+        "Zimbabwe",
+        "Zambia",
+        "Malawi"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which flagship quantum processor powers World Delta Systems' neural network architecture?",
+      "inquiry": "The Rufiji delta, home to one of East Africa's largest mangrove forests, lies in which country?",
       "options": [
-        "DELTA-Q9",
-        "QUANTUM-X",
-        "OMEGA-CORE",
-        "SYNAPSE-V"
+        "Tanzania",
+        "Kenya",
+        "Mozambique",
+        "Somalia"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel concept fondamental World Delta Systems utilise-t-il principalement dans sa conception architecturale de base ?",
+        "inquiry": "Quel historien grec est traditionnellement crédité d'avoir nommé le delta d'après la forme d'une lettre ?",
         "options": [
-          "Le passage de messages asynchrones distribués",
-          "L'interrogation de bases de données synchrones centralisées",
-          "L'exécution sur mainframes monolithiques",
-          "Le relais pair-à-pair statique"
+          "Hérodote",
+          "Thucydide",
+          "Strabon",
+          "Ptolémée"
         ]
       },
       {
-        "inquiry": "Quelle année a marqué le déploiement commercial officiel de la plateforme phare de World Delta Systems ?",
+        "inquiry": "Quelle lettre majuscule grecque, en forme de triangle, a donné son nom au relief du delta ?",
         "options": [
-          "2014",
-          "2008",
-          "2011",
-          "2017"
+          "Delta",
+          "Lambda",
+          "Sigma",
+          "Oméga"
         ]
       },
       {
-        "inquiry": "Qui est reconnu comme l'architecte en chef derrière les spécifications d'origine de World Delta Systems ?",
+        "inquiry": "En géomorphologie, qu'est-ce qu'un défluent ?",
         "options": [
-          "Dr. Elena Vance",
-          "Marcus Sterling",
-          "Aiden Thorne",
-          "Dr. Julian Kaelen"
+          "Un chenal qui se sépare du cours principal",
+          "Un cours d'eau qui rejoint le cours principal",
+          "Un méandre recoupé du cours principal",
+          "Une gorge creusée par le cours principal"
         ]
       },
       {
-        "inquiry": "Quelle est la fonction principale du protocole propriétaire connu sous le nom de WDS-Link ?",
+        "inquiry": "Quel terme désigne l'abandon brutal de son lit par un fleuve au profit d'un nouveau tracé ?",
         "options": [
-          "La synchronisation sécurisée des états inter-nœuds",
-          "La compression vidéo sans perte à haute vitesse pour les flux",
-          "L'imagerie de disques bruts sur réseaux locaux",
-          "Le minage de cryptomonnaie décentralisé"
+          "L'avulsion",
+          "Le méandrage",
+          "L'alluvionnement",
+          "L'incision"
         ]
       },
       {
-        "inquiry": "Dans quelle ville le siège de recherche et développement de World Delta Systems a-t-il été initialement établi ?",
+        "inquiry": "Comment les géologues appellent-ils l'éventail de sédiments étalé dans la plaine à travers une brèche de levée ?",
         "options": [
-          "Zurich",
-          "Boston",
-          "Tokyo",
-          "Berlin"
+          "Un cône de crevasse",
+          "Une barre de méandre",
+          "Une barre d'embouchure",
+          "Un bras mort comblé"
         ]
       },
       {
-        "inquiry": "Quel mécanisme World Delta Systems utilise-t-il pour garantir une haute tolérance aux pannes dans les environnements de clusters ?",
+        "inquiry": "Comment les géologues appellent-ils les corps sédimentaires successifs qu'un delta construit puis abandonne ?",
         "options": [
-          "Des algorithmes de consensus dynamiques automatisés",
-          "Des déclencheurs d'intervention manuelle d'administrateur",
-          "Un matériel de sauvegarde secondaire câblé en dur",
-          "Des redémarrages complets périodiques du système"
+          "Des lobes deltaïques",
+          "Des flèches littorales",
+          "Des terrasses fluviales",
+          "Des barres de méandre"
         ]
       },
       {
-        "inquiry": "Quel est le nom de la conférence annuelle officielle des développeurs organisée par World Delta Systems ?",
+        "inquiry": "Quel processus naturel fait s'enfoncer les vases deltaïques à mesure que l'eau en est expulsée ?",
         "options": [
-          "DeltaCon",
-          "WDS Summit",
-          "Vertex World",
-          "Nexus Global"
+          "La compaction",
+          "La liquéfaction",
+          "Le rebond isostatique",
+          "L'altération"
         ]
       },
       {
-        "inquiry": "Quel langage de programmation constitue l'environnement d'exécution principal des composants du moteur de World Delta Systems ?",
+        "inquiry": "À qui doit-on le diagramme triangulaire de 1975 qui classe les deltas selon la domination du fleuve, des vagues ou des marées ?",
         "options": [
-          "Rust",
-          "C++",
-          "Java",
-          "Go"
+          "William Galloway",
+          "Grove Karl Gilbert",
+          "William Morris Davis",
+          "Harold Fisk"
         ]
       },
       {
-        "inquiry": "Quel secteur industriel a été le tout premier grand utilisateur des solutions d'entreprise de World Delta Systems ?",
+        "inquiry": "Quel delta est l'exemple type du delta en patte d'oiseau dominé par le fleuve ?",
         "options": [
-          "La logistique et l'optimisation de la chaîne d'approvisionnement",
-          "La banque de détail pour les particuliers",
-          "La gestion des dossiers médicaux des patients",
-          "Le streaming de divertissement numérique"
+          "Le delta du Mississippi",
+          "Le delta du Nil",
+          "Le delta du Gange et du Brahmapoutre",
+          "Le delta du São Francisco"
         ]
       },
       {
-        "inquiry": "Comment World Delta Systems gère-t-il l'authentification sécurisée sur les nœuds distribués ?",
+        "inquiry": "Le delta du São Francisco, dans le nord-est du Brésil, est l'exemple classique de quel type de delta ?",
         "options": [
-          "Des jetons cryptographiques à courbe elliptique",
-          "Des en-têtes d'authentification HTTP de base",
-          "Des listes d'adresses IP statiques pré-partagées",
-          "Des requêtes d'annuaire LDAP centralisées"
+          "Dominé par les vagues",
+          "Dominé par le fleuve",
+          "Dominé par les marées",
+          "De type Gilbert"
         ]
       },
       {
-        "inquiry": "Quelle est la taille maximale recommandée d'un cluster dans un déploiement d'entreprise standard de World Delta Systems sans partitionnement ?",
+        "inquiry": "Le delta de la Fly, en Papouasie-Nouvelle-Guinée, est l'exemple classique de quel type de delta ?",
         "options": [
-          "1 024 Nœuds",
-          "256 Nœuds",
-          "5 000 Nœuds",
-          "Des nœuds illimités"
+          "Dominé par les marées",
+          "Dominé par les vagues",
+          "Dominé par le fleuve",
+          "De type Gilbert"
         ]
       },
       {
-        "inquiry": "Quel outil de télémétrie spécialisé a été développé en interne par World Delta Systems pour la surveillance en temps réel ?",
+        "inquiry": "Quel contour général est typique d'un delta dominé par les vagues comme celui du Nil ?",
         "options": [
-          "DeltaPulse",
-          "WDS-Scope",
-          "MetricStream",
-          "NodeWatch"
+          "Arqué",
+          "En patte d'oiseau",
+          "Allongé",
+          "En entonnoir"
         ]
       },
       {
-        "inquiry": "Quelle norme de chiffrement est obligatoire pour les données au repos dans les couches de stockage de World Delta Systems ?",
+        "inquiry": "Le delta du Tibre près de Rome, en forme de dent, est l'exemple classique de quel contour deltaïque ?",
         "options": [
-          "AES-256",
-          "RSA-2048",
-          "Blowfish-128",
-          "Triple DES"
+          "Cuspidé",
+          "En patte d'oiseau",
+          "Lobé",
+          "Estuarien"
         ]
       },
       {
-        "inquiry": "Quel est l'objectif principal du sous-composant 'Delta-Engine' ?",
+        "inquiry": "Quels reliefs caractérisent un delta dominé par les marées ?",
         "options": [
-          "L'optimisation des chemins d'exécution des requêtes",
-          "La gestion du rendu de l'interface utilisateur graphique",
-          "La gestion du formatage de disque de bas niveau",
-          "La traduction d'appels d'API hérités"
+          "Des chenaux en entonnoir et des bancs de sable allongés",
+          "De longs cordons littoraux parallèles au rivage",
+          "D'étroits doigts bordés de levées avançant en mer",
+          "Des talus frontaux raides bâtis dans un lac profond"
         ]
       },
       {
-        "inquiry": "Qui a été le premier directeur général de World Delta Systems après sa constitution en société ?",
+        "inquiry": "Quel géologue américain a décrit les deltas à front raide de l'ancien lac Bonneville, donnant son nom à un type de delta ?",
         "options": [
-          "Arthur Pendelton",
-          "Sarah Jenkins",
-          "David Vance",
-          "Michael Cole"
+          "Grove Karl Gilbert",
+          "John Wesley Powell",
+          "Clarence Dutton",
+          "Ferdinand Hayden"
         ]
       },
       {
-        "inquiry": "Quel modèle de licence World Delta Systems utilise-t-il pour la distribution de ses logiciels d'entreprise principaux ?",
+        "inquiry": "Quel lac actuel est le plus grand vestige de l'ancien lac Bonneville ?",
         "options": [
-          "Licence double (commerciale et open-core)",
-          "Strictement propriétaire et code fermé uniquement",
-          "Licence publique générale GNU v3 pure",
-          "Dédicace au domaine public sans restriction"
+          "Le Grand Lac Salé",
+          "Le lac Pyramid",
+          "Le lac Mono",
+          "Le lac Tahoe"
         ]
       },
       {
-        "inquiry": "Dans le contexte de World Delta Systems, que signifie l'acronyme 'WDS-CLI' ?",
+        "inquiry": "Où se forment typiquement les deltas de type Gilbert ?",
         "options": [
-          "World Delta Systems Command Line Interface",
-          "Web Distributed Service Core Layer Integration",
-          "Wireless Data Synchronization Client Interface",
-          "Wide Domain System Common Logic Index"
+          "Là où un fleuve entre dans un lac profond et calme",
+          "Là où de fortes marées balaient un large estuaire",
+          "Là où de grosses vagues battent un plateau peu profond",
+          "Là où l'eau de fonte s'étale sur une plaine d'épandage"
         ]
       },
       {
-        "inquiry": "Quel est le nom désigné du démon de récupération sur erreur s'exécutant sur les nœuds de travail ?",
+        "inquiry": "Dans un delta de type Gilbert, comment appelle-t-on les lits fortement inclinés du front qui progresse ?",
         "options": [
-          "Sentinel",
-          "Watchdog",
-          "Guardian",
-          "Rescuer"
+          "Les lits frontaux",
+          "Les lits sommitaux",
+          "Les lits basaux",
+          "Les lits de contre-pente"
         ]
       },
       {
-        "inquiry": "Quel fournisseur de cloud mondial a été le premier à proposer des instances gérées natives de World Delta Systems ?",
+        "inquiry": "Dans un delta de type Gilbert, quels lits correspondent aux sédiments fins déposés le plus loin sur le fond du bassin ?",
         "options": [
-          "Amazon Web Services",
-          "Microsoft Azure",
-          "Google Cloud Platform",
-          "Oracle Cloud Infrastructure"
+          "Les lits basaux",
+          "Les lits sommitaux",
+          "Les lits frontaux",
+          "Les lits entrecroisés"
         ]
       },
       {
-        "inquiry": "Quelle architecture de stockage World Delta Systems utilise-t-il pour obtenir une réplication des données sans perte ?",
+        "inquiry": "Dans un delta de type Gilbert, quels lits presque horizontaux coiffent le dépôt et sont mis en place par les chenaux ?",
         "options": [
-          "Des arbres de fusion structurés en journal distribués",
-          "Des tables d'indexation d'arbres B traditionnels",
-          "Des tableaux séquentiels de fichiers plats bruts",
-          "Des anneaux de mise en cache sur disque RAM volatil"
+          "Les lits sommitaux",
+          "Les lits frontaux",
+          "Les lits basaux",
+          "Les lits de contre-pente"
         ]
       },
       {
-        "inquiry": "Quelle couleur domine l'identité de marque officielle et la conception du logo de World Delta Systems ?",
+        "inquiry": "Sous quel nom connaît-on le lobe actuel en patte d'oiseau du delta du Mississippi ?",
         "options": [
-          "Bleu cobalt",
-          "Vert émeraude",
-          "Rouge cramoisi",
-          "Orange ambré"
+          "Le lobe de Balize",
+          "Le lobe de Teche",
+          "Le lobe de Saint-Bernard",
+          "Le lobe de Lafourche"
         ]
       },
       {
-        "inquiry": "Comment World Delta Systems gère-t-il l'évolution des schémas dans les bases de données distribuées ?",
+        "inquiry": "Que décrit le cycle deltaïque du Mississippi ?",
         "options": [
-          "Un versionnement sémique rétrocompatible",
-          "Une restructuration de schéma avec interruption forcée",
-          "Des scripts manuels de migration de données côté client",
-          "Une troncature automatique des données en cas de conflit"
+          "Des lobes qui croissent, sont abandonnés puis s'affaissent",
+          "Des crues qui reviennent tous les onze ans",
+          "Des ouragans qui remodèlent la côte chaque décennie",
+          "Des marées qui inversent le fleuve deux fois par jour"
         ]
       },
       {
-        "inquiry": "Quelle est la fonction principale du module 'Delta-Router' ?",
+        "inquiry": "Quel défluent capterait probablement l'essentiel du débit du Mississippi sans intervention humaine ?",
         "options": [
-          "L'acheminement des paquets vers les nœuds optimaux",
-          "La gestion des règles de pare-feu du trafic web externe",
-          "L'équilibrage de l'allocation des threads CPU internes",
-          "L'acheminement des journaux d'expédition de matériel physique"
+          "L'Atchafalaya",
+          "La Pearl",
+          "La Sabine",
+          "La Yazoo"
         ]
       },
       {
-        "inquiry": "Quelle institution académique s'est associée à World Delta Systems pour ses recherches initiales en informatique distribuée ?",
+        "inquiry": "Quel ouvrage du corps des ingénieurs de l'armée américaine, achevé au début des années 1960, empêche le Mississippi de basculer vers l'Atchafalaya ?",
         "options": [
-          "MIT",
-          "Stanford University",
-          "ETH Zurich",
-          "University of Cambridge"
+          "La structure de contrôle d'Old River",
+          "Le déversoir de Bonnet Carré",
+          "Le déversoir de Morganza",
+          "La dérivation de Davis Pond"
         ]
       },
       {
-        "inquiry": "Quel format World Delta Systems utilise-t-il par défaut pour l'exportation des fichiers de configuration ?",
+        "inquiry": "Quelle part approximative du débit combiné du Mississippi et de la rivière Rouge le système d'Old River doit-il envoyer vers l'Atchafalaya ?",
         "options": [
-          "YAML",
-          "XML",
-          "INI",
-          "CSV"
+          "Environ 30 %",
+          "Environ 10 %",
+          "Environ 50 %",
+          "Environ 70 %"
         ]
       },
       {
-        "inquiry": "Quel est le record de débit maximal atteint par un test de référence de cluster World Delta Systems standard ?",
+        "inquiry": "Selon l'USGS, quelle superficie côtière la Louisiane a-t-elle perdue environ depuis le début des années 1930 ?",
         "options": [
-          "10 Millions de transactions par seconde",
-          "1 Million de transactions par seconde",
-          "500 000 Transactions par seconde",
-          "50 Millions de transactions par seconde"
+          "Environ 5 000 kilomètres carrés",
+          "Environ 500 kilomètres carrés",
+          "Environ 50 000 kilomètres carrés",
+          "Environ 150 kilomètres carrés"
         ]
       },
       {
-        "inquiry": "Quel est le nom du système de suivi des bugs et de gestion de projet interne de World Delta Systems ?",
+        "inquiry": "En 1855, le fleuve Jaune a déplacé son embouchure du sud de la péninsule du Shandong vers quelle étendue d'eau ?",
         "options": [
-          "DeltaTrack",
-          "WDS-Issue",
-          "TaskFlow",
-          "BugNexus"
+          "La mer de Bohai",
+          "La mer de Chine orientale",
+          "La baie de Corée",
+          "Le détroit de Taïwan"
         ]
       },
       {
-        "inquiry": "Comment World Delta Systems gère-t-il la mémoire pour éviter les pauses de ramasse-miettes (garbage collection) ?",
+        "inquiry": "Près de quel lieu les forces nationalistes ont-elles rompu les digues du fleuve Jaune en 1938 pour ralentir l'avancée japonaise ?",
         "options": [
-          "Des allocateurs de mémoire hors-tas personnalisés",
-          "Un balayage automatique d'exécution standard",
-          "Des déclarations de libération de pointeurs manuelles",
-          "Un comptage de références exclusivement"
+          "Huayuankou",
+          "Sanmenxia",
+          "Xiaolangdi",
+          "Lanzhou"
         ]
       },
       {
-        "inquiry": "Quel est le titre du livre blanc qui a exposé pour la première fois les fondements théoriques de World Delta Systems ?",
+        "inquiry": "Comment appelle-t-on souvent le cours inférieur du fleuve Jaune, dont le lit domine la plaine environnante ?",
         "options": [
-          "The Delta Paradigm: Scalable Distributed Consistency",
-          "Beyond Monoliths: The New Era of Nodes",
-          "Asynchronous Data Flow in Distributed Networks",
-          "Unified System Architecture for Global Enterprises"
+          "Un fleuve suspendu",
+          "Un fleuve en tresses",
+          "Un fleuve sous-dimensionné",
+          "Un fleuve aveugle"
         ]
       },
       {
-        "inquiry": "Quelle certification de sécurité a été obtenue en premier par World Delta Systems pour la conformité des entreprises ?",
+        "inquiry": "Quelle activité humaine est l'une des principales causes de l'affaissement rapide de nombreuses villes deltaïques ?",
         "options": [
-          "SOC 2 Type II",
-          "ISO 27001",
-          "PCI-DSS Level 1",
-          "HIPAA Compliance Seal"
+          "Le pompage des nappes souterraines",
+          "Le rechargement en sédiments",
+          "La replantation de mangroves",
+          "Le démantèlement des levées"
         ]
       },
       {
-        "inquiry": "Quel outil World Delta Systems fournit-il pour simuler des partitions réseau lors des tests ?",
+        "inquiry": "Bangkok, l'une des capitales qui s'enfoncent le plus vite au monde, se trouve sur le delta de quel fleuve ?",
         "options": [
-          "ChaosDelta",
-          "NetBreak",
-          "ClusterSplit",
-          "WDS-Sim"
+          "Le Chao Phraya",
+          "Le Mékong",
+          "La Salouen",
+          "Le Mae Klong"
         ]
       },
       {
-        "inquiry": "Quel est le port réseau par défaut utilisé pour la communication inter-nœuds dans World Delta Systems ?",
+        "inquiry": "Comment les scientifiques appellent-ils la perte de l'apport sédimentaire d'un delta piégé par les barrages en amont ?",
         "options": [
-          "Port 8443",
-          "Port 8080",
-          "Port 9090",
-          "Port 443"
+          "Le déficit sédimentaire",
+          "Le contournement sédimentaire",
+          "L'eutrophisation",
+          "L'alluvionnement"
         ]
       },
       {
-        "inquiry": "Comment World Delta Systems gère-t-il la rétrocompatibilité des kits SDK clients ?",
+        "inquiry": "Quel réservoir derrière le haut barrage égyptien retient aujourd'hui le limon qui nourrissait jadis le delta du Nil ?",
         "options": [
-          "En maintenant une fenêtre de support stricte de trois versions",
-          "En dépréciant immédiatement toutes les anciennes API",
-          "En forçant les mises à jour automatiques des clients",
-          "En ne fournissant aucune garantie de rétrocompatibilité"
+          "Le lac Nasser",
+          "Le lac Tana",
+          "Le lac Victoria",
+          "Le lac Kariba"
         ]
       },
       {
-        "inquiry": "Quelle est la fonction principale de la couche 'Delta-Cache' ?",
+        "inquiry": "Quel barrage est largement accusé d'avoir fortement réduit les sédiments atteignant le delta du Yangzi ?",
         "options": [
-          "L'indexation en mémoire des lectures fréquentes",
-          "Le stockage des journaux de transactions temporaires sur disque",
-          "La mise en cache des actifs de navigateur web pour les utilisateurs",
-          "La conservation sécurisée des jetons de session utilisateur"
+          "Le barrage des Trois-Gorges",
+          "Le barrage de Gezhouba",
+          "Le barrage de Danjiangkou",
+          "Le barrage de Xiaolangdi"
         ]
       },
       {
-        "inquiry": "Qui dirige l'actuel comité de pilotage de la communauté open-source pour World Delta Systems ?",
+        "inquiry": "Quelle activité, qui drague le lit des fleuves pour la construction, est accusée d'approfondir les chenaux du Mékong et d'aggraver l'érosion des berges ?",
         "options": [
-          "Dr. Natalie Chen",
-          "Robert Thorne",
-          "Sophia Martinez",
-          "Liam O'Connor"
+          "L'extraction de sable",
+          "L'exploitation de la tourbe",
+          "La saliculture",
+          "La culture d'algues"
         ]
       },
       {
-        "inquiry": "Quel type spécifique de modèle de base de données le moteur de stockage sous-jacent de World Delta Systems émule-t-il ?",
+        "inquiry": "Quelle forme d'aquaculture a entraîné le défrichement massif des mangroves dans de nombreux deltas asiatiques ?",
         "options": [
-          "Un magasin de clés-valeurs et de documents distribué multi-modèle",
-          "Un système de gestion de base de données SQL relationnel",
-          "Une base de données de graphes pure pour les réseaux sociaux",
-          "Une base de données de fichiers hiérarchique arborescente"
+          "L'élevage de crevettes",
+          "La perliculture",
+          "La culture d'algues",
+          "L'élevage d'éponges"
         ]
       },
       {
-        "inquiry": "Quelle fonctionnalité permet aux clusters World Delta Systems d'ajuster automatiquement l'allocation des ressources en fonction de la charge ?",
+        "inquiry": "Combien de personnes vivraient environ sur les deltas du monde, selon les estimations courantes ?",
         "options": [
-          "Elastic Node Scaling",
-          "Static Load Balancing",
-          "Manual Provisioning Triggers",
-          "Fixed Capacity Allocation"
+          "Plusieurs centaines de millions",
+          "Quelques millions",
+          "Plusieurs milliards",
+          "Une vingtaine de millions"
         ]
       },
       {
-        "inquiry": "Quel est le nom officiel du programme de certification pour les professionnels travaillant avec World Delta Systems ?",
+        "inquiry": "Quel terme néerlandais désigne une terre basse gagnée sur l'eau et ceinturée de digues ?",
         "options": [
-          "Certified WDS Professional",
-          "World Delta Master Architect",
-          "WDS Certified Engineer",
-          "Delta Systems Expert"
+          "Polder",
+          "Terp",
+          "Geest",
+          "Wad"
         ]
       },
       {
-        "inquiry": "Comment les mises à jour et les correctifs sont-ils distribués sur un cluster World Delta Systems géré ?",
+        "inquiry": "L'Okavango, souvent présenté comme le plus grand delta intérieur du monde, se trouve principalement dans quel pays ?",
         "options": [
-          "Des mises à jour progressives sans aucun temps d'arrêt",
-          "Un arrêt complet du cluster et une mise à niveau simultanée",
-          "Un remplacement binaire manuel par nœud",
-          "Un correctif automatique sans vérification"
+          "Le Botswana",
+          "La Namibie",
+          "L'Angola",
+          "La Zambie"
         ]
       },
       {
-        "inquiry": "Quelle est la fonction principale de l'outil 'WDS-Auditor' ?",
+        "inquiry": "Dans quel pays le delta intérieur du Niger s'étend-il à travers le Sahel ?",
         "options": [
-          "La génération de rapports de conformité et d'accès",
-          "La vérification de la connectivité des câbles réseau",
-          "La surveillance des seuils de température du CPU et du GPU",
-          "L'analyse de la vitesse de frappe de l'utilisateur"
+          "Le Mali",
+          "Le Niger",
+          "Le Nigeria",
+          "Le Burkina Faso"
         ]
       },
       {
-        "inquiry": "Quelle fondation ou quel consortium World Delta Systems soutient-il activement pour les normes ouvertes ?",
+        "inquiry": "Quelle ville, célèbre pour sa grande mosquée en terre crue, se trouve dans le delta intérieur du Niger ?",
         "options": [
-          "Cloud Native Computing Foundation",
-          "Apache Software Foundation",
-          "Linux Foundation",
-          "Eclipse Foundation"
+          "Djenné",
+          "Gao",
+          "Kano",
+          "Agadez"
         ]
       },
       {
-        "inquiry": "Quelle est la taille maximale de charge utile prise en charge dans une seule transmission de message via WDS-Link ?",
+        "inquiry": "En vertu de quel traité international le delta intérieur du Niger figure-t-il parmi les plus grandes zones humides d'importance internationale ?",
         "options": [
-          "64 Mégaoctets",
-          "16 Mégaoctets",
-          "128 Mégaoctets",
-          "512 Mégaoctets"
+          "La convention de Ramsar",
+          "La convention de Bonn",
+          "La convention de Berne",
+          "La convention CITES"
         ]
       },
       {
-        "inquiry": "Comment World Delta Systems gère-t-il la reprise après sinistre dans des centres de données géographiquement éloignés ?",
+        "inquiry": "Quel parc national canadien abrite l'essentiel du delta des rivières de la Paix et Athabasca ?",
         "options": [
-          "Une réplication multi-région actif-actif",
-          "Un stockage de sauvegarde froid sur bande magnétique",
-          "Une restauration manuelle de base de données à partir d'instantanés quotidiens",
-          "Une dépendance de repli sur une seule région"
+          "Wood Buffalo",
+          "Jasper",
+          "Nahanni",
+          "Prince Albert"
         ]
       },
       {
-        "inquiry": "Quelle méthodologie de test est fortement utilisée lors du développement des fonctionnalités de base de World Delta Systems ?",
+        "inquiry": "Quel barrage sur la rivière de la Paix, mis en eau à partir de 1968, est accusé d'avoir asséché une partie du delta Paix-Athabasca ?",
         "options": [
-          "Les tests par propriétés et par simulation",
-          "Les tests d'interface utilisateur en boîte noire aléatoires",
-          "Les visites exploratoires manuelles",
-          "Les boucles de rétroaction bêta des utilisateurs finaux"
+          "Le barrage W. A. C. Bennett",
+          "Le barrage de Grand Coulee",
+          "Le barrage Daniel-Johnson",
+          "Le barrage Gardiner"
         ]
       },
       {
-        "inquiry": "Quel est le nom de l'outil de diagnostic en ligne de commande intégré pour inspecter la santé du cluster ?",
+        "inquiry": "Quel delta est généralement considéré comme le plus grand du monde ?",
         "options": [
-          "WDS-Doctor",
-          "DeltaCheck",
-          "ClusterMedic",
-          "NodeProbe"
+          "Le delta du Gange et du Brahmapoutre",
+          "Le delta du Mékong",
+          "Le delta du Mississippi",
+          "Le delta de la Léna"
         ]
       },
       {
-        "inquiry": "Quelle entreprise a acquis une participation minoritaire stratégique dans World Delta Systems en 2020 ?",
+        "inquiry": "Quels deux pays se partagent le delta du Gange et du Brahmapoutre ?",
         "options": [
-          "Innotech Ventures",
-          "Global Apex Capital",
-          "Silicon Horizon",
-          "Nexus Holdings"
+          "Le Bangladesh et l'Inde",
+          "Le Bangladesh et la Birmanie",
+          "L'Inde et le Népal",
+          "L'Inde et le Bhoutan"
         ]
       },
       {
-        "inquiry": "Quel est l'objectif principal du composant 'WDS-Gateway' ?",
+        "inquiry": "Quelle immense mangrove, la plus vaste du monde, borde le front maritime du delta du Gange et du Brahmapoutre ?",
         "options": [
-          "La traduction des appels REST et gRPC en interne",
-          "L'acheminement du courrier physique vers les bureaux de l'entreprise",
-          "La gestion de l'accès VPN des employés internes",
-          "Le filtrage des e-mails indésirables des serveurs d'entreprise"
+          "Les Sundarbans",
+          "Le Bhitarkanika",
+          "Le Pichavaram",
+          "La côte de l'Arakan"
         ]
       },
       {
-        "inquiry": "Comment World Delta Systems gère-t-il l'annulation des transactions en cas d'échecs partiels ?",
+        "inquiry": "Quel grand félin, connu pour nager d'une île à l'autre, est l'emblème des Sundarbans ?",
         "options": [
-          "Un protocole de validation en deux phases distribué",
-          "Une troncature immédiate de la base de données",
-          "Une dérogation manuelle de l'administrateur",
-          "L'ignorance des transactions échouées"
+          "Le tigre du Bengale",
+          "La panthère nébuleuse",
+          "Le lion d'Asie",
+          "Le chat pêcheur"
         ]
       },
       {
-        "inquiry": "Quel est l'objectif principal du programme de subventions annuelles pour développeurs de World Delta Systems ?",
+        "inquiry": "En quelle année le parc national indien des Sundarbans a-t-il été inscrit au patrimoine mondial de l'UNESCO ?",
         "options": [
-          "Le financement d'extensions et d'intégrations open-source",
-          "La fourniture d'ordinateurs portables matériels gratuits aux étudiants",
-          "Le parrainage de camps d'entraînement au code locaux",
-          "Le paiement de campagnes marketing"
+          "En 1987",
+          "En 1997",
+          "En 1979",
+          "En 2004"
         ]
       },
       {
-        "inquiry": "Quelle métrique est le plus couramment utilisée pour évaluer l'efficacité des performances d'un déploiement World Delta Systems ?",
+        "inquiry": "Quelle tempête de 1970, qui a frappé le delta du Gange et du Brahmapoutre, est considérée comme l'un des cyclones les plus meurtriers jamais enregistrés ?",
         "options": [
-          "Opérations par seconde par cœur",
-          "Vitesse de téléchargement en mégabits par seconde",
-          "Espace disque total consommé",
-          "Nombre d'appareils clients connectés"
+          "Le cyclone de Bhola",
+          "Le cyclone Sidr",
+          "Le cyclone Amphan",
+          "Le cyclone Aila"
         ]
       },
       {
-        "inquiry": "Quel lieu géographique spécifique abrite le principal centre de recherche et de développement de World Delta Systems ?",
+        "inquiry": "Sous quel nom les eaux réunies du Gange et du Brahmapoutre atteignent-elles finalement le golfe du Bengale ?",
         "options": [
-          "Genève, Suisse",
-          "Austin, Texas",
-          "Tokyo, Japon",
-          "Cambridge, Massachusetts"
+          "La Meghna",
+          "La Tista",
+          "L'Hooghly",
+          "La Karnaphuli"
         ]
       },
       {
-        "inquiry": "Quelle est la désignation officielle du protocole de télémétrie interne développé par World Delta Systems en 2018 ?",
+        "inquiry": "Quelle métropole indienne se trouve sur l'Hooghly, défluent occidental du delta du Gange ?",
         "options": [
-          "DeltaStream-X",
-          "Nexus-9",
-          "HyperFlow",
-          "OmniSync"
+          "Calcutta",
+          "Chittagong",
+          "Khulna",
+          "Cuttack"
         ]
       },
       {
-        "inquiry": "Quelle société de capital-risque a mené le tour de table de série A pour World Delta Systems ?",
+        "inquiry": "Quel est le nom vietnamien du Mékong dans son delta, signifiant « Neuf Dragons » ?",
         "options": [
-          "Apex Horizon Ventures",
-          "Sequoia Capital",
-          "Andreessen Horowitz",
-          "Accel Partners"
+          "Cửu Long",
+          "Hồng Hà",
+          "Sông Đà",
+          "Sông Hương"
         ]
       },
       {
-        "inquiry": "Quel était le nom de code de l'accélérateur matériel expérimental publié par World Delta Systems fin 2021 ?",
+        "inquiry": "Quelle est la plus grande ville du delta du Mékong au Viêt Nam ?",
         "options": [
-          "Project Trident",
-          "Titanium V",
-          "Aether-7",
-          "Prometheus Core"
+          "Cần Thơ",
+          "Mỹ Tho",
+          "Long Xuyên",
+          "Vĩnh Long"
         ]
       },
       {
-        "inquiry": "Combien de nœuds principaux composaient le réseau prototype d'origine déployé par World Delta Systems lors de sa phase de test alpha ?",
+        "inquiry": "Quelle menace de saison sèche pousse l'eau de mer loin dans les chenaux du delta du Mékong et ruine les rizières ?",
         "options": [
-          "128",
-          "64",
-          "256",
-          "512"
+          "L'intrusion saline",
+          "Le mascaret",
+          "Les marées rouges",
+          "Les pluies acides"
         ]
       },
       {
-        "inquiry": "Quelle conférence technologique annuelle a été choisie par World Delta Systems pour la présentation mondiale de leur module de chiffrement résistant au quantique ?",
+        "inquiry": "Quel poisson-chat, exporté dans le monde entier sous le nom de panga, est élevé massivement dans les bassins du delta du Mékong ?",
         "options": [
-          "CyberSec Global Forum",
-          "DEF CON",
-          "RSA Conference",
-          "Black Hat Briefings"
+          "Le pangasius",
+          "Le tilapia",
+          "Le chanos",
+          "Le barramundi"
         ]
       },
       {
-        "inquiry": "Quelle est la fonction principale de l'algorithme propriétaire connu sous le nom de « DeltaMesh » au sein de l'architecture de World Delta Systems ?",
+        "inquiry": "Quel lac cambodgien voit sa rivière émissaire inverser son cours à chaque saison des pluies, amortissant les crues du Mékong ?",
         "options": [
-          "Routage dynamique et tolérance aux pannes",
-          "Compression des données et archivage à froid",
-          "Authentification des utilisateurs et biométrie",
-          "Rendu d'interface graphique"
+          "Le Tonlé Sap",
+          "Le lac Inle",
+          "Le lac de Songkhla",
+          "Le lac Kaptai"
         ]
       },
       {
-        "inquiry": "Qui a été le premier directeur général de World Delta Systems suite à sa restructuration d'entreprise en 2014 ?",
+        "inquiry": "Quelle mégapole se dresse sur le delta du Yangzi ?",
         "options": [
-          "Dr. Elena Vance",
-          "Marcus Aurelius Thorne",
-          "Siddharth Mehta",
-          "Claire Dubois"
+          "Shanghai",
+          "Canton",
+          "Tianjin",
+          "Wuhan"
         ]
       },
       {
-        "inquiry": "Quelle institution académique a collaboré le plus étroitement avec World Delta Systems sur le développement de leur cadre d'équilibrage de charge adaptatif ?",
+        "inquiry": "Quelle grande île alluviale se trouve dans l'embouchure du Yangzi ?",
         "options": [
-          "ETH Zurich",
-          "MIT",
-          "Stanford University",
-          "Imperial College London"
+          "Chongming",
+          "Hainan",
+          "Zhoushan",
+          "Gulangyu"
         ]
       },
       {
-        "inquiry": "Quel secteur industriel a été le premier grand utilisateur de la suite d'optimisation de la logistique d'entreprise de World Delta Systems ?",
+        "inquiry": "Quelles deux régions administratives spéciales se trouvent sur le delta de la rivière des Perles ?",
         "options": [
-          "Transport maritime mondial",
-          "Aviation commerciale",
-          "Fabrication automobile",
-          "Chaînes d'approvisionnement pharmaceutiques"
+          "Hong Kong et Macao",
+          "Macao et Shenzhen",
+          "Hong Kong et Zhuhai",
+          "Shenzhen et Zhuhai"
         ]
       },
       {
-        "inquiry": "Quelle palette de couleurs caractérise principalement les directives d'identité de marque originales établies par World Delta Systems ?",
+        "inquiry": "Quelle capitale provinciale se trouve à la tête du delta de la rivière des Perles ?",
         "options": [
-          "Bleu cobalt foncé et gris platine",
-          "Vert émeraude et noir charbon",
-          "Rouge cramoisi et blanc titane",
-          "Or ambré et marine minuit"
+          "Canton",
+          "Nanning",
+          "Fuzhou",
+          "Kunming"
         ]
       },
       {
-        "inquiry": "Quelle était la capitalisation totale de World Delta Systems à la clôture de son introduction en bourse (IPO) ?",
+        "inquiry": "Sous quel nom la Chine promeut-elle la mégalopole du delta de la rivière des Perles comme région économique intégrée ?",
         "options": [
-          "1,2 Milliard de dollars USD",
-          "850 Millions de dollars USD",
-          "2,4 Milliards de dollars USD",
-          "500 Millions de dollars USD"
+          "La Grande Baie",
+          "La ceinture économique du Yangzi",
+          "La région Jing-Jin-Ji",
+          "Le cercle Chengdu-Chongqing"
         ]
       },
       {
-        "inquiry": "Quelle publication a attribué à World Delta Systems le prestigieux titre de « l'innovation en architecture d'entreprise de l'année » en 2020 ?",
+        "inquiry": "Quel cyclone de 2008 a dévasté le delta de l'Irrawaddy en Birmanie, faisant bien plus de 100 000 morts ?",
         "options": [
-          "Global Tech Review",
-          "MIT Technology Review",
-          "Wired Magazine",
-          "Forbes Enterprise"
+          "Le cyclone Nargis",
+          "Le cyclone Giri",
+          "Le cyclone Mocha",
+          "Le cyclone Sidr"
         ]
       },
       {
-        "inquiry": "Quel est le nom de la newsletter interne pour développeurs publiée mensuellement par World Delta Systems ?",
+        "inquiry": "Quelle ville birmane se trouve à la bordure orientale du delta de l'Irrawaddy ?",
         "options": [
-          "The Delta Dispatch",
-          "Systemic Echoes",
-          "Node & Network",
-          "The Core Log"
+          "Rangoun",
+          "Mandalay",
+          "Naypyidaw",
+          "Myitkyina"
         ]
       },
       {
-        "inquiry": "En quelle année World Delta Systems a-t-il ouvert son premier siège régional en dehors de l'Amérique du Nord ?",
+        "inquiry": "Quel port historique du delta de l'Indus a décliné à mesure que la mer envahit ce delta qui rétrécit ?",
         "options": [
-          "2016",
-          "2015",
-          "2018",
-          "2012"
+          "Keti Bandar",
+          "Gwadar",
+          "Ormara",
+          "Pasni"
         ]
       },
       {
-        "inquiry": "Quel projet de logiciel open source World Delta Systems a-t-il largement parrainé à partir de 2019 pour améliorer la compatibilité du noyau ?",
+        "inquiry": "Quelle est la principale raison du rétrécissement du delta de l'Indus depuis le XXe siècle ?",
         "options": [
-          "Project Helix",
-          "OpenKernel Initiative",
-          "Linux Foundation Systems",
-          "FreeBSD Core"
+          "Les barrages en amont détournent son eau",
+          "Le soulèvement tectonique de la côte",
+          "L'arrêt des pluies de mousson",
+          "Les récifs coralliens bouchent ses bouches"
         ]
       },
       {
-        "inquiry": "Quelle certification matérielle spécialisée World Delta Systems a-t-il obtenue pour ses unités d'Edge Computing en 2022 ?",
+        "inquiry": "Quelle ville est le principal centre pétrolier du delta du Niger au Nigeria ?",
         "options": [
-          "ISO/IEC 27001 et FIPS 140-2 Niveau 3",
-          "CE et FCC Classe A industrielle",
-          "IEEE 802.3bt Power over Ethernet",
-          "Norme d'ininflammabilité UL 94V-0"
+          "Port Harcourt",
+          "Abuja",
+          "Ibadan",
+          "Kaduna"
         ]
       },
       {
-        "inquiry": "Quel éminent cryptographe a rejoint World Delta Systems en tant que conseiller scientifique senior en 2021 ?",
+        "inquiry": "L'Ogoniland, objet d'un important rapport de l'ONU sur la pollution pétrolière, se trouve dans quel État nigérian ?",
         "options": [
-          "Dr. Aris Thorne",
-          "Bruce Schneier",
-          "Whitfield Diffie",
-          "Ronald Rivest"
+          "L'État de Rivers",
+          "L'État de Lagos",
+          "L'État de Kano",
+          "L'État d'Enugu"
         ]
       },
       {
-        "inquiry": "Quelle est la fonction principale de l'outil de diagnostic nommé « DeltaPulse » au sein de l'écosystème logiciel de World Delta Systems ?",
+        "inquiry": "Quel écrivain et militant ogoni contre la pollution pétrolière a été exécuté par le régime militaire nigérian en 1995 ?",
         "options": [
-          "Surveillance de la latence et de la perte de paquets en temps réel",
-          "Refactoring automatisé du code source",
-          "Test de migration de schéma de base de données",
-          "Détection des fuites de mémoire et profilage"
+          "Ken Saro-Wiwa",
+          "Wole Soyinka",
+          "Chinua Achebe",
+          "Fela Kuti"
         ]
       },
       {
-        "inquiry": "Combien de brevets World Delta Systems détient-il collectivement dans toutes les juridictions mondiales selon les derniers dépôts ?",
+        "inquiry": "Le delta de la Volga, le plus grand d'Europe, s'ouvre sur quelle étendue d'eau ?",
         "options": [
-          "Plus de 140",
-          "Environ 50",
-          "Près de 300",
-          "Exactement 85"
+          "La mer Caspienne",
+          "La mer Noire",
+          "La mer d'Azov",
+          "La mer d'Aral"
         ]
       },
       {
-        "inquiry": "Quelle ville européenne abrite le principal laboratoire de recherche européen de World Delta Systems ?",
+        "inquiry": "Quelle ville russe se trouve à la tête du delta de la Volga ?",
         "options": [
-          "Dublin, Irlande",
-          "Berlin, Allemagne",
-          "Paris, France",
-          "Amsterdam, Pays-Bas"
+          "Astrakhan",
+          "Volgograd",
+          "Samara",
+          "Saratov"
         ]
       },
       {
-        "inquiry": "Quel était le principal objectif du premier livre blanc publié par World Delta Systems au cours de sa première année ?",
+        "inquiry": "Quelle plante aquatique à fleurs roses forme de célèbres champs estivaux dans le delta de la Volga ?",
         "options": [
-          "Synchronisation d'état décentralisée sur des liaisons à haute latence",
-          "Méthodes de refroidissement écoénergétiques pour grappes de serveurs",
-          "Élagage de réseaux de neurones pour appareils de périphérie",
-          "Exécution de transactions algorithmiques à haute fréquence"
+          "Le lotus",
+          "La jacinthe d'eau",
+          "Le papyrus",
+          "Le nénuphar géant"
         ]
       },
       {
-        "inquiry": "Quelle initiative philanthropique a été fondée par World Delta Systems pour soutenir l'éducation STEM dans les communautés mal desservies ?",
+        "inquiry": "En quelle année le delta du Danube a-t-il été inscrit au patrimoine mondial de l'UNESCO ?",
         "options": [
-          "The Delta Foundation",
-          "NextGen Systems Outreach",
-          "CodeTheWorld Initiative",
-          "Future Nodes Project"
+          "En 1991",
+          "En 1979",
+          "En 2001",
+          "En 1985"
         ]
       },
       {
-        "inquiry": "Quel système de gestion de base de données spécifique World Delta Systems utilise-t-il de manière native pour ses journaux de transactions ?",
+        "inquiry": "Quel pays possède la plus grande partie du delta du Danube ?",
         "options": [
-          "Un moteur de journal maison en ajout seul",
-          "PostgreSQL avec des extensions personnalisées",
-          "Apache Cassandra",
-          "RocksDB"
+          "La Roumanie",
+          "L'Ukraine",
+          "La Moldavie",
+          "La Bulgarie"
         ]
       },
       {
-        "inquiry": "Quel est le surnom donné par les employés au vaste campus aux façades vitrées du siège social de World Delta Systems ?",
+        "inquiry": "Lequel des principaux bras du delta du Danube a été rectifié et dragué pour la navigation ?",
         "options": [
-          "The Delta Prism",
-          "The Crystal Matrix",
-          "The Vertex",
-          "The Binary Tower"
+          "Le bras de Sulina",
+          "Le bras de Chilia",
+          "Le bras de Saint-Georges",
+          "Le bras de Borcea"
         ]
       },
       {
-        "inquiry": "Quelle société d'audit en cybersécurité réalise régulièrement des tests d'intrusion annuels sur l'infrastructure de World Delta Systems ?",
+        "inquiry": "Quels grands oiseaux, représentés par des espèces blanches et frisées, sont des emblèmes du delta du Danube ?",
         "options": [
-          "NCC Group",
-          "CrowdStrike",
-          "Mandiant",
-          "KPMG Cybersecurity"
+          "Les pélicans",
+          "Les flamants",
+          "Les albatros",
+          "Les fous"
         ]
       },
       {
-        "inquiry": "Quel était le nom du produit logiciel ancien acquis par World Delta Systems en 2017 pour élargir son portefeuille ?",
+        "inquiry": "Quelle catastrophe a poussé les Pays-Bas à construire le plan Delta ?",
         "options": [
-          "SynapseCore",
-          "OmniView Analytics",
-          "DataGrid Pro",
-          "NetPulse Enterprise"
+          "L'inondation de la mer du Nord de 1953",
+          "L'inondation de la Sainte-Élisabeth de 1421",
+          "L'inondation de Noël de 1717",
+          "L'inondation du Zuiderzee de 1916"
         ]
       },
       {
-        "inquiry": "Quel langage de programmation sert de base au moteur d'exécution principal de World Delta Systems ?",
+        "inquiry": "Quel barrage anti-tempête sur l'Escaut oriental, achevé en 1986, est le plus grand ouvrage du plan Delta ?",
         "options": [
-          "Rust",
-          "C++",
-          "Go",
-          "Java"
+          "L'Oosterscheldekering",
+          "Le Maeslantkering",
+          "Le Haringvlietdam",
+          "Le Brouwersdam"
         ]
       },
       {
-        "inquiry": "Quel est l'objectif principal de la conférence annuelle des développeurs de World Delta Systems, connue sous le nom de « DeltaCon » ?",
+        "inquiry": "Quel barrage, doté de deux immenses bras pivotants, protège Rotterdam sur le Nieuwe Waterweg ?",
         "options": [
-          "Présentation des prochaines versions du SDK et des projets communautaires",
-          "Élection du conseil d'administration",
-          "Organisation de compétitions de piratage informatique en direct",
-          "Publication des états financiers trimestriels aux investisseurs"
+          "Le Maeslantkering",
+          "L'Oosterscheldekering",
+          "Le Haringvlietdam",
+          "Le Philipsdam"
         ]
       },
       {
-        "inquiry": "Quelle métrique World Delta Systems utilise-t-il en interne pour mesurer la fiabilité et la disponibilité de ses instances cloud gérées ?",
+        "inquiry": "Quelle province néerlandaise, dont le nom signifie « terre de la mer », est surtout formée d'anciennes îles deltaïques ?",
         "options": [
-          "Cinq neuf (99,999 %)",
-          "Quatre neuf (99,99 %)",
-          "Trois neuf (99,9 %)",
-          "Six neuf (99,9999 %)"
+          "La Zélande",
+          "La Frise",
+          "Le Flevoland",
+          "La Groningue"
         ]
       },
       {
-        "inquiry": "Quel est le titre officiel du cadre de conformité interne respecté par World Delta Systems en matière de confidentialité des données ?",
+        "inquiry": "Quelle région humide est formée par le delta du Rhône ?",
         "options": [
-          "Delta Trust Shield",
-          "Global Privacy Guard",
-          "SecureData Protocol",
-          "OmniCompliance Standard"
+          "La Camargue",
+          "La Sologne",
+          "La Brière",
+          "La Dombes"
         ]
       },
       {
-        "inquiry": "Quel engagement important en faveur de la durabilité environnementale World Delta Systems a-t-il signé en 2020 ?",
+        "inquiry": "Les chevaux semi-sauvages de quelle robe sont une icône de la Camargue ?",
         "options": [
-          "Zéro émission nette de carbone d'ici 2030",
-          "Initiative 100 % centres de données renouvelables",
-          "L'accord technologique de Paris",
-          "Engagement pour l'informatique verte"
+          "Blanche",
+          "Noire",
+          "Alezane",
+          "Isabelle"
         ]
       },
       {
-        "inquiry": "Quel format de conteneurisation spécialisé est utilisé par World Delta Systems pour déployer des services dans des environnements hétérogènes ?",
+        "inquiry": "Quelle ville de Camargue accueille un célèbre pèlerinage annuel des Gitans ?",
         "options": [
-          "DeltaPak",
-          "Docker",
-          "Podman",
-          "LXC"
+          "Saintes-Maries-de-la-Mer",
+          "Aigues-Mortes",
+          "Arles",
+          "Sète"
         ]
       },
       {
-        "inquiry": "Quel client d'entreprise de premier plan a été le premier à approuver publiquement la plateforme d'infrastructure mondiale de World Delta Systems ?",
+        "inquiry": "Le delta de l'Èbre, terre de rizières, se trouve sur la côte de quelle région espagnole ?",
         "options": [
-          "Global Logistics Corp",
-          "Apex Financial Group",
-          "OmniRetail Worldwide",
-          "Titan Media Networks"
+          "La Catalogne",
+          "La Communauté valencienne",
+          "L'Andalousie",
+          "La Région de Murcie"
         ]
       },
       {
-        "inquiry": "Quel est le nom de la suite de tests unitaires automatisés intégrée dans le pipeline d'intégration continue de World Delta Systems ?",
+        "inquiry": "Quel système de barrières mobiles protège aujourd'hui la lagune de Venise, au nord du delta du Pô ?",
         "options": [
-          "DeltaTest Suite",
-          "VerifyCore",
-          "AutoCheck Pro",
-          "SystemValidator"
+          "Le MOSE",
+          "Le système Maeslant",
+          "La barrière de la Tamise",
+          "L'Afsluitdijk"
         ]
       },
       {
-        "inquiry": "Quel programme de bourses de recherche universitaire a été créé par World Delta Systems pour financer des études doctorales en informatique distribuée ?",
+        "inquiry": "Le delta de la Léna, l'un des plus grands de l'Arctique, se déverse dans quelle mer ?",
         "options": [
-          "The Delta Scholars Program",
-          "Future Systems Fellowship",
-          "Distributed Grid Grant",
-          "The Turing-Delta Endowment"
+          "La mer des Laptev",
+          "La mer de Kara",
+          "La mer de Sibérie orientale",
+          "La mer de Barents"
         ]
       },
       {
-        "inquiry": "Quel est l'objectif principal du sous-système « DeltaGuard » dans l'architecture de sécurité de World Delta Systems ?",
+        "inquiry": "Quelle réserve naturelle protège une grande partie du delta de la Léna, dans la république de Sakha ?",
         "options": [
-          "Détection des intrusions et atténuation automatisée",
-          "Application des règles de pare-feu au niveau des paquets",
-          "Vérification d'identité par biométrie multifactorielle",
-          "Gestion de la rotation des clés de chiffrement"
+          "Oust-Lenski",
+          "Bargouzine",
+          "Kronotski",
+          "L'île Wrangel"
         ]
       },
       {
-        "inquiry": "Quelle publication a inscrit World Delta Systems sur sa liste des « 50 entreprises technologiques les plus perturbatrices » en 2021 ?",
+        "inquiry": "Quelle ville canadienne a été bâtie dans le delta du Mackenzie dans les années 1950 pour remplacer Aklavik, sujette aux inondations ?",
         "options": [
-          "Fast Company",
-          "Business Insider",
-          "Time Magazine",
-          "Fortune 500"
+          "Inuvik",
+          "Tuktoyaktuk",
+          "Yellowknife",
+          "Whitehorse"
         ]
       },
       {
-        "inquiry": "Quel était le nom de société enregistré initial de World Delta Systems avant son changement de marque ?",
+        "inquiry": "Le Yukon construit son delta dans quelle mer ?",
         "options": [
-          "Delta Network Dynamics",
-          "Synaptic Systems Inc.",
-          "Global Grid Technologies",
-          "Apex Delta Corp"
+          "La mer de Béring",
+          "La mer de Beaufort",
+          "La mer des Tchouktches",
+          "La mer du Labrador"
         ]
       },
       {
-        "inquiry": "Quelle extension de protocole spécifique a été rédigée par les ingénieurs de World Delta Systems pour améliorer les performances HTTP/3 sur les liaisons par satellite ?",
+        "inquiry": "En quelle année un débit d'impulsion américano-mexicain a-t-il brièvement renvoyé l'eau du Colorado jusqu'à son delta ?",
         "options": [
-          "QUIC-Delta",
-          "Sat-HTTP",
-          "UltraStream Protocol",
-          "Orbital TCP"
+          "En 2014",
+          "En 2004",
+          "En 1996",
+          "En 2020"
         ]
       },
       {
-        "inquiry": "Quelle est la désignation de l'outil d'interface de ligne de commande (CLI) propriétaire utilisé pour gérer les déploiements de World Delta Systems ?",
+        "inquiry": "Pourquoi le Colorado n'atteint-il aujourd'hui que rarement la mer par son delta ?",
         "options": [
-          "Delta-ctl",
-          "Sys-cli",
-          "Dlt-admin",
-          "Core-tool"
+          "Barrages et dérivations prélèvent presque toute son eau",
+          "Des dunes désertiques ont bouché son ancienne embouchure",
+          "Un séisme a soulevé son delta",
+          "Un canal l'envoie désormais vers le Pacifique"
         ]
       },
       {
-        "inquiry": "Quelle certification de norme mondiale World Delta Systems a-t-il obtenue pour la gestion de la qualité dans la production logicielle ?",
+        "inquiry": "Pourquoi le delta du Sacramento et du San Joaquin est-il souvent qualifié de delta inversé ?",
         "options": [
-          "ISO 9001:2015",
-          "CMMI Niveau 5",
-          "IEEE 12207",
-          "ITIL v4"
+          "Il se vide vers la mer par un étroit détroit",
+          "Ses rivières s'écoulent loin de l'océan",
+          "Il est alimenté par la mer plutôt que par les fleuves",
+          "Il croît au large sous les vagues"
         ]
       },
       {
-        "inquiry": "Quel est le rôle principal du tableau de bord analytique « DeltaMetrics » fourni aux clients professionnels ?",
+        "inquiry": "Qu'est-ce qui protège les îles agricoles du delta du Sacramento et du San Joaquin, dont beaucoup sont sous le niveau de la mer ?",
         "options": [
-          "Suivi de l'utilisation des ressources et des performances",
-          "Prévision des coûts financiers et facturation mensuelle",
-          "Analyse du comportement des utilisateurs et des flux de clics",
-          "Rapports de renseignement sur les menaces de sécurité"
+          "Des levées de terre",
+          "Des récifs coralliens",
+          "Des ceintures de mangroves",
+          "Des dunes de sable"
         ]
       },
       {
-        "inquiry": "Quel grand fournisseur de services cloud a conclu un partenariat stratégique avec World Delta Systems en 2022 ?",
+        "inquiry": "Quelle agglomération canadienne est en partie bâtie sur le delta du Fraser ?",
         "options": [
-          "Amazon Web Services",
-          "Microsoft Azure",
-          "Google Cloud Platform",
-          "IBM Cloud"
+          "Vancouver",
+          "Victoria",
+          "Calgary",
+          "Edmonton"
         ]
       },
       {
-        "inquiry": "Quel est le nom de l'événement hackathon interne organisé chaque année par World Delta Systems pour les équipes d'ingénierie ?",
+        "inquiry": "Quel peuple autochtone, dont le nom est souvent traduit par « gens des pirogues », vit dans le delta de l'Orénoque ?",
         "options": [
-          "DeltaHacks",
-          "CodeStorm",
-          "Invention Sprint",
-          "CoreJam"
+          "Les Warao",
+          "Les Yanomami",
+          "Les Pemón",
+          "Les Wayuu"
         ]
       },
       {
-        "inquiry": "Quel livre technique, rédigé par les ingénieurs principaux de World Delta Systems, sert de guide définitif à leur architecture ?",
+        "inquiry": "Le delta de l'Orénoque se trouve principalement dans quel État vénézuélien ?",
         "options": [
-          "Mastering World Delta Systems",
-          "Architecting the Distributed Future",
-          "The Delta Engine Handbook",
-          "Inside Enterprise Networks"
+          "Delta Amacuro",
+          "Bolívar",
+          "Zulia",
+          "Sucre"
         ]
       },
       {
-        "inquiry": "Quel environnement de test spécialisé World Delta Systems utilise-t-il pour simuler des pannes de réseau catastrophiques ?",
+        "inquiry": "Quelle île, souvent dite grande comme la Suisse, se trouve dans l'embouchure de l'Amazone ?",
         "options": [
-          "ChaosMesh Delta",
-          "FailureLab",
-          "Titan Simulator",
-          "NetBreak Sandbox"
+          "Marajó",
+          "Bananal",
+          "Ilha Grande",
+          "Santa Catarina"
         ]
       },
       {
-        "inquiry": "Quel prix industriel notable World Delta Systems a-t-il remporté lors du Global Software Innovation Summit à Vienne ?",
+        "inquiry": "Pourquoi dit-on souvent que l'Amazone n'a pas de delta saillant classique ?",
         "options": [
-          "Meilleure solution d'infrastructure d'entreprise",
-          "Excellence dans le cloud computing",
-          "Architecture la plus évolutive",
-          "Contribution pionnière à l'open source"
+          "Marées et courants emportent ses sédiments",
+          "Des barrages piègent presque tous ses sédiments",
+          "Il ne transporte presque aucun sédiment",
+          "Il se termine dans un bassin désertique intérieur"
         ]
       },
       {
-        "inquiry": "Quel est l'objectif principal du moteur d'automatisation des flux de travail « DeltaFlow » au sein de leur suite logicielle ?",
+        "inquiry": "Le delta du Zambèze se trouve dans quel pays ?",
         "options": [
-          "Orchestration de pipelines de données complexes à plusieurs étapes",
-          "Automatisation des ressources humaines et des processus de paie",
-          "Gestion de l'escalade des tickets de support client",
-          "Simplification du versioning des logiciels"
+          "Le Mozambique",
+          "Le Zimbabwe",
+          "La Zambie",
+          "Le Malawi"
         ]
       },
       {
-        "inquiry": "Quel processeur quantique phare alimente l'architecture de réseau de neurones de World Delta Systems ?",
+        "inquiry": "Le delta du Rufiji, qui abrite l'une des plus grandes mangroves d'Afrique de l'Est, se trouve dans quel pays ?",
         "options": [
-          "DELTA-Q9",
-          "QUANTUM-X",
-          "OMEGA-CORE",
-          "SYNAPSE-V"
+          "La Tanzanie",
+          "Le Kenya",
+          "Le Mozambique",
+          "La Somalie"
         ]
       }
     ]
