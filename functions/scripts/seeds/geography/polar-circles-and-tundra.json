@@ -109,7 +109,7 @@
       "options": [
         "Lemming",
         "Vole",
-        "Pika",
+        "Muskrat",
         "Marmot"
       ],
       "score": 0,
@@ -472,7 +472,7 @@
       "options": [
         "Mosquitoes",
         "Termites",
-        "Locusts",
+        "Grasshoppers",
         "Fireflies"
       ],
       "score": 0,
@@ -1075,10 +1075,10 @@
     {
       "inquiry": "What atmospheric phenomenon creates colorful light displays near the Earth's magnetic poles?",
       "options": [
-        "AURORA BOREALIS",
-        "STRATOSPHERIC AEROSOL",
-        "CORONAL MASS EJECTION",
-        "SOLAR HALO"
+        "Aurora borealis",
+        "Stratospheric aerosol",
+        "Coronal mass ejection",
+        "Solar halo"
       ],
       "score": 0,
       "total": 0
@@ -1086,10 +1086,10 @@
     {
       "inquiry": "What term describes the period of continuous darkness north of the Arctic Circle during winter?",
       "options": [
-        "POLAR NIGHT",
-        "MIDNIGHT SUN",
-        "EQUINOX",
-        "SOLAR ECLIPSE"
+        "Polar night",
+        "Midnight sun",
+        "Equinox",
+        "Solar eclipse"
       ],
       "score": 0,
       "total": 0
@@ -1097,10 +1097,10 @@
     {
       "inquiry": "Which unique geological phenomenon allows the sun to remain continuously above the horizon for 24 hours or more north of the Arctic Circle?",
       "options": [
-        "MIDNIGHT SUN",
-        "POLAR MIRAGE",
-        "AURORAL HALO",
-        "SOLAR ZENITH"
+        "Midnight sun",
+        "Polar mirage",
+        "Auroral halo",
+        "Solar zenith"
       ],
       "score": 0,
       "total": 0
@@ -1194,7 +1194,7 @@
         "options": [
           "Lemming",
           "Campagnol",
-          "Pika",
+          "Rat musqué",
           "Marmotte"
         ]
       },
@@ -1491,7 +1491,7 @@
         "options": [
           "Moustiques",
           "Termites",
-          "Criquets",
+          "Sauterelles",
           "Lucioles"
         ]
       },
@@ -1654,7 +1654,7 @@
           "Mousses, racines et lichen",
           "Poissons et petits crustacés",
           "Insectes et larves exclusivement",
-          "ŒUfs d'oiseaux et oisillons"
+          "Œufs d'oiseaux et oisillons"
         ]
       },
       {
@@ -1984,28 +1984,28 @@
       {
         "inquiry": "Quel phénomène atmosphérique crée des spectacles lumineux colorés près des pôles magnétiques de la Terre ?",
         "options": [
-          "AURORE BORÉALE",
-          "AÉROSOL STRATOSPHÉRIQUE",
-          "ÉJECTION DE MASSE CORONALE",
-          "HALO SOLAIRE"
+          "Aurore boréale",
+          "Aérosol stratosphérique",
+          "Éjection de masse coronale",
+          "Halo solaire"
         ]
       },
       {
         "inquiry": "Quel terme décrit la période d'obscurité continue au nord du cercle polaire arctique pendant l'hiver ?",
         "options": [
-          "NUIT POLAIRE",
-          "SOLEIL DE MINUIT",
-          "ÉQUINOXE",
-          "ÉCLIPSE SOLAIRE"
+          "Nuit polaire",
+          "Soleil de minuit",
+          "Équinoxe",
+          "Éclipse solaire"
         ]
       },
       {
         "inquiry": "Quel phénomène géologique unique permet au soleil de rester continuellement au-dessus de l'horizon pendant 24 heures ou plus au nord du cercle polaire arctique ?",
         "options": [
-          "SOLEIL DE MINUIT",
-          "MIRAGE POLAIRE",
-          "HALO AURORAL",
-          "ZÉNITH SOLAIRE"
+          "Soleil de minuit",
+          "Mirage polaire",
+          "Halo auroral",
+          "Zénith solaire"
         ]
       }
     ]

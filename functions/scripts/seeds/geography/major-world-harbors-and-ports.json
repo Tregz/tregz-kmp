@@ -87,7 +87,7 @@
       "options": [
         "Marseille",
         "Le Havre",
-        "Bordeaux",
+        "Saint-Nazaire",
         "Nantes"
       ],
       "score": 0,
@@ -143,7 +143,7 @@
         "Scheldt",
         "Meuse",
         "Yser",
-        "Sambre"
+        "Moselle"
       ],
       "score": 0,
       "total": 0
@@ -284,9 +284,9 @@
       "inquiry": "Which Turkish port on the Sea of Marmara serves as the principal gateway for Istanbul's massive transcontinental trade?",
       "options": [
         "Ambarlı Port",
-        "İZmit Port",
+        "İzmit Port",
         "Mersin Port",
-        "İZmir Port"
+        "İzmir Port"
       ],
       "score": 0,
       "total": 0
@@ -396,7 +396,7 @@
         "Gdańsk",
         "Szczecin",
         "Gdynia",
-        "ŚWinoujście"
+        "Świnoujście"
       ],
       "score": 0,
       "total": 0
@@ -571,7 +571,7 @@
       "options": [
         "Alexandria",
         "Port Said",
-        "Suez",
+        "Ain Sokhna",
         "Damietta"
       ],
       "score": 0,
@@ -594,7 +594,7 @@
         "Gdańsk",
         "Szczecin",
         "Gdynia",
-        "ŚWinoujście"
+        "Świnoujście"
       ],
       "score": 0,
       "total": 0
@@ -693,7 +693,7 @@
         "Port of Ambarlı",
         "Port of Mersin",
         "Port of Izmir",
-        "Port of Samsun"
+        "Port of Trabzon"
       ],
       "score": 0,
       "total": 0
@@ -846,7 +846,7 @@
       "options": [
         "Antwerp",
         "Bruges",
-        "Ghent",
+        "Zeebrugge",
         "Ostend"
       ],
       "score": 0,
@@ -1075,10 +1075,10 @@
     {
       "inquiry": "Which European port is historically known as the 'Gateway to Europe' and was the world's busiest port for decades before being surpassed by Asian ports?",
       "options": [
-        "PORT OF ROTTERDAM",
-        "PORT OF ANTWERP",
-        "PORT OF HAMBURG",
-        "PORT OF BREMEN"
+        "Port of Rotterdam",
+        "Port of Antwerp",
+        "Port of Hamburg",
+        "Port of Bremen"
       ],
       "score": 0,
       "total": 0
@@ -1086,10 +1086,10 @@
     {
       "inquiry": "What is the name of the artificial deep-water harbor constructed for the city of Houston, Texas, which connects it to the Gulf of Mexico?",
       "options": [
-        "HOUSTON SHIP CHANNEL",
-        "GALVESTON BAYWAY",
-        "TEXAS CITY DOCK",
-        "SAN JACINTO PORT"
+        "Houston Ship Channel",
+        "Galveston Bayway",
+        "Texas City Dock",
+        "San Jacinto Port"
       ],
       "score": 0,
       "total": 0
@@ -1097,10 +1097,10 @@
     {
       "inquiry": "Situated on the Golden Horn, which major historic harbor has served as a vital maritime hub connecting the Black Sea and the Mediterranean for centuries?",
       "options": [
-        "PORT OF ISTANBUL",
-        "PORT OF ATHENS",
-        "PORT OF ODESSA",
-        "PORT OF THESSALONIKI"
+        "Port of Istanbul",
+        "Port of Athens",
+        "Port of Odessa",
+        "Port of Thessaloniki"
       ],
       "score": 0,
       "total": 0
@@ -1176,7 +1176,7 @@
         "options": [
           "Marseille",
           "Le Havre",
-          "Bordeaux",
+          "Saint-Nazaire",
           "Nantes"
         ]
       },
@@ -1222,7 +1222,7 @@
           "Escaut",
           "Meuse",
           "Yser",
-          "Sambre"
+          "Moselle"
         ]
       },
       {
@@ -1429,7 +1429,7 @@
           "Gdańsk",
           "Szczecin",
           "Gdynia",
-          "ŚWinoujście"
+          "Świnoujście"
         ]
       },
       {
@@ -1572,7 +1572,7 @@
         "options": [
           "Alexandrie",
           "Port-Saïd",
-          "Suez",
+          "Aïn Sokhna",
           "Damiette"
         ]
       },
@@ -1591,7 +1591,7 @@
           "Gdańsk",
           "Szczecin",
           "Gdynia",
-          "ŚWinoujście"
+          "Świnoujście"
         ]
       },
       {
@@ -1672,7 +1672,7 @@
           "Port d'Ambarlı",
           "Port de Mersin",
           "Port d'Izmir",
-          "Port de Samsun"
+          "Port de Trabzon"
         ]
       },
       {
@@ -1797,7 +1797,7 @@
         "options": [
           "Anvers",
           "Bruges",
-          "Gand",
+          "Zeebruges",
           "Ostende"
         ]
       },
@@ -1984,28 +1984,28 @@
       {
         "inquiry": "Quel port européen est historiquement connu sous le nom de « porte d'entrée de l'Europe » et a été le port le plus fréquenté au monde pendant des décennies avant d'être dépassé par les ports asiatiques ?",
         "options": [
-          "PORT DE ROTTERDAM",
-          "PORT D'ANVERS",
-          "PORT DE HAMBOURG",
-          "PORT DE BRÊME"
+          "Port de Rotterdam",
+          "Port d'Anvers",
+          "Port de Hambourg",
+          "Port de Brême"
         ]
       },
       {
         "inquiry": "Quel est le nom du port en eau profonde artificiel construit pour la ville de Houston, au Texas, qui la relie au golfe du Mexique ?",
         "options": [
-          "CANAL DE NAVIGATION DE HOUSTON",
-          "BAIE DE GALVESTON",
-          "QUAI DE TEXAS CITY",
-          "PORT DE SAN JACINTO"
+          "Canal de navigation de Houston",
+          "Baie de Galveston",
+          "Quai de Texas City",
+          "Port de San Jacinto"
         ]
       },
       {
         "inquiry": "Situé sur la Corne d'Or, quel grand port historique a servi pendant des siècles de carrefour maritime vital reliant la mer Noire et la Méditerranée ?",
         "options": [
-          "PORT D'ISTANBUL",
-          "PORT D'ATHÈNES",
-          "PORT D'ODESSA",
-          "PORT DE THESSALONIQUE"
+          "Port d'Istanbul",
+          "Port d'Athènes",
+          "Port d'Odessa",
+          "Port de Thessalonique"
         ]
       }
     ]

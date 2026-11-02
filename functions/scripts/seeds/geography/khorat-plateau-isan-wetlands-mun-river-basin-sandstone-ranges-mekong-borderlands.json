@@ -591,10 +591,10 @@
     {
       "inquiry": "What is the typical elevation range of the main agricultural plains of the Khorat Plateau above sea level?",
       "options": [
-        "100 To 200 Meters",
-        "500 To 800 Meters",
-        "1,000 To 1,500 Meters",
-        "Below Sea Level"
+        "Between 100 and 200 meters",
+        "Between 500 and 800 meters",
+        "Between 1,000 and 1,500 meters",
+        "Below sea level"
       ],
       "score": 0,
       "total": 0
@@ -1086,10 +1086,10 @@
     {
       "inquiry": "What is the average annual rainfall range received across the central and western Khorat Plateau?",
       "options": [
-        "1,000 To 1,400 Millimeters",
-        "200 To 400 Millimeters",
-        "3,500 To 5,000 Millimeters",
-        "Over 6,000 Millimeters"
+        "Between 1,000 and 1,400 millimeters",
+        "Between 200 and 400 millimeters",
+        "Between 3,500 and 5,000 millimeters",
+        "More than 6,000 millimeters"
       ],
       "score": 0,
       "total": 0
@@ -1109,70 +1109,70 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel fleuve majeur forme la frontiere nord et est du plateau de Khorat ?",
+        "inquiry": "Quel fleuve majeur forme la frontière nord et est du plateau de Khorat ?",
         "options": [
-          "Le Fleuve Mekong",
+          "Le Fleuve Mékong",
           "Le Fleuve Chao Phraya",
           "Le Fleuve Salouen",
           "Le Fleuve Rouge"
         ]
       },
       {
-        "inquiry": "Quel est le plus long cours d'eau situe entierement sur le plateau de Khorat et en Thailande ?",
+        "inquiry": "Quel est le plus long cours d'eau situé entièrement sur le plateau de Khorat et en Thaïlande ?",
         "options": [
-          "La Riviere Chi",
-          "La Riviere Mun",
-          "La Riviere Pa Sak",
-          "La Riviere Nan"
+          "La Rivière Chi",
+          "La Rivière Mun",
+          "La Rivière Pa Sak",
+          "La Rivière Nan"
         ]
       },
       {
-        "inquiry": "Quelle riviere importante rejoint la riviere Chi avant de se jeter dans le Mekong a Khong Chiam ?",
+        "inquiry": "Quelle rivière importante rejoint la rivière Chi avant de se jeter dans le Mékong à Khong Chiam ?",
         "options": [
-          "La Riviere Mun",
-          "La Riviere Songkhram",
-          "La Riviere Loei",
-          "La Riviere Gam"
+          "La Rivière Mun",
+          "La Rivière Songkhram",
+          "La Rivière Loei",
+          "La Rivière Gam"
         ]
       },
       {
-        "inquiry": "Quelle chaine de montagnes separe le plateau de Khorat des plaines centrales de la Thailande a l'ouest ?",
+        "inquiry": "Quelle chaîne de montagnes sépare le plateau de Khorat des plaines centrales de la Thaïlande à l'ouest ?",
         "options": [
-          "La Chaine de Dong Phaya Yen",
-          "La Chaine de Tenasserim",
-          "La Chaine de Daen Lao",
-          "La Chaine de Luang Prabang"
+          "La Chaîne de Dong Phaya Yen",
+          "La Chaîne de Tenasserim",
+          "La Chaîne de Daen Lao",
+          "La Chaîne de Luang Prabang"
         ]
       },
       {
-        "inquiry": "Quelle chaine de montagnes definit la bordure sud du plateau de Khorat a la frontiere du Cambodge ?",
+        "inquiry": "Quelle chaîne de montagnes définit la bordure sud du plateau de Khorat à la frontière du Cambodge ?",
         "options": [
           "Les Monts Dangrek",
           "Les Monts Cardamomes",
-          "La Chaine Annamitique",
+          "La Chaîne Annamitique",
           "Les Monts Damrei"
         ]
       },
       {
-        "inquiry": "Quelle chaine montagneuse divise le plateau de Khorat en deux bassins versants : le bassin de Sakon Nakhon et le bassin de Khorat ?",
+        "inquiry": "Quelle chaîne montagneuse divise le plateau de Khorat en deux bassins versants : le bassin de Sakon Nakhon et le bassin de Khorat ?",
         "options": [
           "Les Monts Phu Phan",
-          "La Chaine de Sankamphaeng",
+          "La Chaîne de Sankamphaeng",
           "Les Monts Phetchabun",
-          "La Chaine de Bilauktaung"
+          "La Chaîne de Bilauktaung"
         ]
       },
       {
-        "inquiry": "Quel type de roche predominant caracterise le socle rocheux et les escarpements du plateau de Khorat ?",
+        "inquiry": "Quel type de roche prédominant caractérise le socle rocheux et les escarpements du plateau de Khorat ?",
         "options": [
-          "Le Gres",
+          "Le Grès",
           "Le Granite",
           "Le Basalte",
           "Le Marbre"
         ]
       },
       {
-        "inquiry": "Quel lac naturel de la province de Sakon Nakhon est le plus grand lac naturel d'eau douce du nord-est de la Thailande ?",
+        "inquiry": "Quel lac naturel de la province de Sakon Nakhon est le plus grand lac naturel d'eau douce du nord-est de la Thaïlande ?",
         "options": [
           "Le Lac Nong Han",
           "Le Lac Songkhla",
@@ -1181,7 +1181,7 @@
         ]
       },
       {
-        "inquiry": "Quel parc national sur le Mekong a Ubon Ratchathani est celebre pour ses peintures rupestres prehistoriques et ses rochers champignons ?",
+        "inquiry": "Quel parc national sur le Mékong à Ubon Ratchathani est célèbre pour ses peintures rupestres préhistoriques et ses rochers champignons ?",
         "options": [
           "Le Parc National de Pha Taem",
           "Le Parc National de Khao Yai",
@@ -1190,7 +1190,7 @@
         ]
       },
       {
-        "inquiry": "Quel bassin fluvial occupe le sous-bassin nord du plateau de Khorat et se jette directement dans le Mekong ?",
+        "inquiry": "Quel bassin fluvial occupe le sous-bassin nord du plateau de Khorat et se jette directement dans le Mékong ?",
         "options": [
           "Le Bassin de la Songkhram",
           "Le Bassin de la Tha Chin",
@@ -1199,16 +1199,16 @@
         ]
       },
       {
-        "inquiry": "Quel defi ecologique affecte severement l'agriculture sur le plateau de Khorat en raison de gisements souterrains de sel gemme ?",
+        "inquiry": "Quel défi écologique affecte sévèrement l'agriculture sur le plateau de Khorat en raison de gisements souterrains de sel gemme ?",
         "options": [
           "La Salinisation des Sols",
           "Les Pluies Acides",
-          "L'intrusion de Cendres Volcaniques",
-          "La Degradation du Pergelisol"
+          "L'Intrusion de Cendres Volcaniques",
+          "La Dégradation du Pergélisol"
         ]
       },
       {
-        "inquiry": "Quel celebre complexe de temple khmer bati sur le cratere d'un volcan eteint est situe sur la bordure sud du plateau a Buriram ?",
+        "inquiry": "Quel célèbre complexe de temple khmer bâti sur le cratère d'un volcan éteint est situé sur la bordure sud du plateau à Buriram ?",
         "options": [
           "Phanom Rung",
           "Phimai",
@@ -1217,7 +1217,7 @@
         ]
       },
       {
-        "inquiry": "Quel sanctuaire khmer antique a Nakhon Ratchasima marque le terminus ouest de l'ancienne voie royale reliant Angkor ?",
+        "inquiry": "Quel sanctuaire khmer antique à Nakhon Ratchasima marque le terminus ouest de l'ancienne voie royale reliant Angkor ?",
         "options": [
           "Le Parc Historique de Phimai",
           "Wat Phu",
@@ -1226,7 +1226,7 @@
         ]
       },
       {
-        "inquiry": "Quel est le nom geographique courant donne au nord-est de la Thailande englobant le plateau de Khorat ?",
+        "inquiry": "Quel est le nom géographique courant donné au nord-est de la Thaïlande englobant le plateau de Khorat ?",
         "options": [
           "L'Isan",
           "Le Lanna",
@@ -1235,7 +1235,7 @@
         ]
       },
       {
-        "inquiry": "Quelle montagne mesa en gres de la province de Loei est celebre pour son sommet plat et ses savanes de pins ?",
+        "inquiry": "Quelle montagne mesa en grès de la province de Loei est célèbre pour son sommet plat et ses savanes de pins ?",
         "options": [
           "Phu Kradueng",
           "Doi Inthanon",
@@ -1244,7 +1244,7 @@
         ]
       },
       {
-        "inquiry": "Quelle formation geologique de la province de Khon Kaen est mondialement connue pour la decouverte de fossiles de dinosaures ?",
+        "inquiry": "Quelle formation géologique de la province de Khon Kaen est mondialement connue pour la découverte de fossiles de dinosaures ?",
         "options": [
           "Phu Wiang",
           "Khorat Geo-Park",
@@ -1253,16 +1253,16 @@
         ]
       },
       {
-        "inquiry": "Quel confluent a Ubon Ratchathani presente le phenomene des deux rivieres bicolores ou les eaux brunes rejoignent les eaux bleu-vert ?",
+        "inquiry": "Quel confluent à Ubon Ratchathani présente le phénomène des deux rivières bicolores où les eaux brunes rejoignent les eaux bleu-vert ?",
         "options": [
-          "Le Confluent Mun et Mekong",
+          "Le Confluent Mun et Mékong",
           "Le Confluent Chi et Mun",
-          "Le Confluent Songkhram et Mekong",
+          "Le Confluent Songkhram et Mékong",
           "Le Confluent Pa Sak et Chao Phraya"
         ]
       },
       {
-        "inquiry": "Quel grand reservoir cree par le barrage de la riviere Pong fournit de l'hydroelectricite et de l'irrigation a Khon Kaen ?",
+        "inquiry": "Quel grand réservoir créé par le barrage de la rivière Pong fournit de l'hydroélectricité et de l'irrigation à Khon Kaen ?",
         "options": [
           "Le Barrage d'Ubol Ratana",
           "Le Barrage de Sirindhorn",
@@ -1271,7 +1271,7 @@
         ]
       },
       {
-        "inquiry": "Quel barrage situe pres de l'embouchure de la Mun a suscite de vifs debats quant a la migration des poissons du Mekong ?",
+        "inquiry": "Quel barrage situé près de l'embouchure de la Mun a suscité de vifs débats quant à la migration des poissons du Mékong ?",
         "options": [
           "Le Barrage de Pak Mun",
           "Le Barrage de Chulabhorn",
@@ -1280,7 +1280,7 @@
         ]
       },
       {
-        "inquiry": "Quelle est la plus grande ville en population sur le plateau de Khorat, consideree comme la porte historique de l'Isan ?",
+        "inquiry": "Quelle est la plus grande ville en population sur le plateau de Khorat, considérée comme la porte historique de l'Isan ?",
         "options": [
           "Nakhon Ratchasima",
           "Khon Kaen",
@@ -1289,16 +1289,16 @@
         ]
       },
       {
-        "inquiry": "Quelle classification climatique decrit le mieux la majorite du plateau de Khorat, avec moussons humides et saisons seches marquees ?",
+        "inquiry": "Quelle classification climatique décrit le mieux la majorité du plateau de Khorat, avec moussons humides et saisons sèches marquées ?",
         "options": [
           "Le Climat Tropical de Savane",
-          "Le Climat Equatorial Humide",
+          "Le Climat Équatorial Humide",
           "Le Climat Subtropical Humide",
-          "Le Climat Mediterraneen"
+          "Le Climat Méditerranéen"
         ]
       },
       {
-        "inquiry": "Quel ensemble humide de la province d'Udon Thani devient pourpre chaque hiver sous la floraison de millions de nenuphars rouges ?",
+        "inquiry": "Quel ensemble humide de la province d'Udon Thani devient pourpre chaque hiver sous la floraison de millions de nénuphars rouges ?",
         "options": [
           "Talay Bua Daeng",
           "Nong Han Kumphawapi",
@@ -1316,7 +1316,7 @@
         ]
       },
       {
-        "inquiry": "Quelle curiosite geologique composee de trois rochers de gres evoquant des baleines se trouve a Bueng Kan ?",
+        "inquiry": "Quelle curiosité géologique composée de trois rochers de grès évoquant des baleines se trouve à Bueng Kan ?",
         "options": [
           "Hin Sam Wan",
           "Pha Mor E-Daeng",
@@ -1325,7 +1325,7 @@
         ]
       },
       {
-        "inquiry": "Quel piton greseux isole de Bueng Kan possede un escalier en bois sur sept niveaux accroche a la falaise vers un monastere ?",
+        "inquiry": "Quel piton gréseux isolé de Bueng Kan possède un escalier en bois sur sept niveaux accroché à la falaise vers un monastère ?",
         "options": [
           "Phu Tok",
           "Phu Ruea",
@@ -1334,25 +1334,25 @@
         ]
       },
       {
-        "inquiry": "Quelle est l'orientation generale de l'inclinaison topographique du plateau de Khorat ?",
+        "inquiry": "Quelle est l'orientation générale de l'inclinaison topographique du plateau de Khorat ?",
         "options": [
           "Pente d'Ouest en Est",
           "Pente d'Est en Ouest",
           "Pente du Nord vers le Sud",
-          "Pente Convergente vers un Abime"
+          "Pente Convergente vers un Abîme"
         ]
       },
       {
-        "inquiry": "Quel affluent meridional alimente la riviere Mun depuis les monts Sankamphaeng dans le Nakhon Ratchasima ?",
+        "inquiry": "Quel affluent méridional alimente la rivière Mun depuis les monts Sankamphaeng dans le Nakhon Ratchasima ?",
         "options": [
           "Le Lam Takhong",
-          "La Riviere Songkhram",
-          "La Riviere Loei",
-          "La Riviere Huang"
+          "La Rivière Songkhram",
+          "La Rivière Loei",
+          "La Rivière Huang"
         ]
       },
       {
-        "inquiry": "Quel site archeologique de l'UNESCO a Udon Thani a revele une metallurgie du bronze ancienne et des poteries peintes ?",
+        "inquiry": "Quel site archéologique de l'UNESCO à Udon Thani a révélé une métallurgie du bronze ancienne et des poteries peintes ?",
         "options": [
           "Ban Chiang",
           "Ban Kao",
@@ -1361,25 +1361,25 @@
         ]
       },
       {
-        "inquiry": "Quelle culture agricole est renommee mondialement pour prospérer dans la plaine saline de Thung Kula Ronghai ?",
+        "inquiry": "Quelle culture agricole est renommée mondialement pour prospérer dans la plaine saline de Thung Kula Ronghai ?",
         "options": [
           "Le Riz Jasmin",
-          "Le Cafe Robusta",
+          "Le Café Robusta",
           "Le Durian",
-          "La Canne a Sucre"
+          "La Canne à Sucre"
         ]
       },
       {
-        "inquiry": "Que signifie litteralement le toponyme historique 'Thung Kula Ronghai' dans le folklore thailandais ?",
+        "inquiry": "Que signifie littéralement le toponyme historique « Thung Kula Ronghai » dans le folklore thaïlandais ?",
         "options": [
           "La Plaine des Kula en Pleurs",
-          "La Plaine des Roseaux Dores",
-          "La Vallee des Dix Mille Elephants",
-          "La Savane des Tigres Affames"
+          "La Plaine des Roseaux Dorés",
+          "La Vallée des Dix Mille Éléphants",
+          "La Savane des Tigres Affamés"
         ]
       },
       {
-        "inquiry": "Quelle province riveraine du Mekong accueille le celebre festival des boules de feu des Nagas a Phon Phisai ?",
+        "inquiry": "Quelle province riveraine du Mékong accueille le célèbre festival des boules de feu des Nagas à Phon Phisai ?",
         "options": [
           "Nong Khai",
           "Kalasin",
@@ -1388,34 +1388,34 @@
         ]
       },
       {
-        "inquiry": "Quel passage fluvial relie le plateau de Khorat au Laos par le premier pont de l'amitie lao-thailandaise ?",
+        "inquiry": "Quel passage fluvial relie le plateau de Khorat au Laos par le premier pont de l'amitié lao-thaïlandaise ?",
         "options": [
-          "Le Mekong a Nong Khai",
-          "La Mun a Khong Chiam",
-          "La Chi a Yasothon",
-          "La Songkhram a Tha Uthen"
+          "Le Mékong à Nong Khai",
+          "La Mun à Khong Chiam",
+          "La Chi à Yasothon",
+          "La Songkhram à Tha Uthen"
         ]
       },
       {
-        "inquiry": "Quel type de foret traditionnelle couvre les cretes seches de gres du plateau, dominee par des dipterocarpacees ?",
+        "inquiry": "Quel type de forêt traditionnelle couvre les crêtes sèches de grès du plateau, dominée par des diptérocarpacées ?",
         "options": [
-          "La Foret Seche a Dipterocarpacees",
-          "La Foret Nuageuse Montagnarde",
-          "La Mangrove Cotiere",
-          "La Foret Marecageuse de Tourbe"
+          "La Forêt Sèche à Diptérocarpacées",
+          "La Forêt Nuageuse Montagnarde",
+          "La Mangrove Côtière",
+          "La Forêt Marécageuse de Tourbe"
         ]
       },
       {
-        "inquiry": "Quelle ere geologique marque le depot des vastes sediments continentaux du groupe de Khorat ?",
+        "inquiry": "Quelle ère géologique marque le dépôt des vastes sédiments continentaux du groupe de Khorat ?",
         "options": [
-          "L'Ere Mesozoique",
-          "L'Ere Paleozoique",
-          "L'Eon Archeen",
-          "La Periode Quaternaire"
+          "L'Ère Mésozoïque",
+          "L'Ère Paléozoïque",
+          "L'Éon Archéen",
+          "La Période Quaternaire"
         ]
       },
       {
-        "inquiry": "Quel plateau greseux de la province de Kalasin est celebre pour ses empreintes fossiles de dinosaures theropodes ?",
+        "inquiry": "Quel plateau gréseux de la province de Kalasin est célèbre pour ses empreintes fossiles de dinosaures théropodes ?",
         "options": [
           "Phu Faek",
           "Phu Foi Lom",
@@ -1424,7 +1424,7 @@
         ]
       },
       {
-        "inquiry": "Quelle grande ville du bassin de Khorat sert de carrefour universitaire et medical au centre de l'Isan ?",
+        "inquiry": "Quelle grande ville du bassin de Khorat sert de carrefour universitaire et médical au centre de l'Isan ?",
         "options": [
           "Khon Kaen",
           "Chaiyaphum",
@@ -1433,7 +1433,7 @@
         ]
       },
       {
-        "inquiry": "Quel affluent de la riviere Chi traverse Chaiyaphum et forme les cascades de Tat Ton ?",
+        "inquiry": "Quel affluent de la rivière Chi traverse Chaiyaphum et forme les cascades de Tat Ton ?",
         "options": [
           "Le Lam Chi Long",
           "Le Lam Pao",
@@ -1442,7 +1442,7 @@
         ]
       },
       {
-        "inquiry": "Quel grand reservoir polyvalent de la province de Kalasin soutient la peche et l'irrigation dans le bassin de la Chi ?",
+        "inquiry": "Quel grand réservoir polyvalent de la province de Kalasin soutient la pêche et l'irrigation dans le bassin de la Chi ?",
         "options": [
           "Le Barrage de Lam Pao",
           "Le Barrage de Huai Luang",
@@ -1460,7 +1460,7 @@
         ]
       },
       {
-        "inquiry": "Quelle province a l'ouest du plateau abrite les monolithes de Mor Hin Khao, surnommes le Stonehenge thailandais ?",
+        "inquiry": "Quelle province à l'ouest du plateau abrite les monolithes de Mor Hin Khao, surnommés le Stonehenge thaïlandais ?",
         "options": [
           "Chaiyaphum",
           "Phetchabun",
@@ -1469,29 +1469,29 @@
         ]
       },
       {
-        "inquiry": "Quel ecosysteme humide saisonnier le long de la Songkhram est inonde lors de la mousson puis asseche en saison seche ?",
+        "inquiry": "Quel écosystème humide saisonnier le long de la Songkhram est inondé lors de la mousson puis asséché en saison sèche ?",
         "options": [
-          "Les Forets Pa Bung Pa Tham",
-          "Les Mangroves Cotieres Saumatres",
-          "Les Tourbieres Tourbeuses",
+          "Les Forêts Pa Bung Pa Tham",
+          "Les Mangroves Côtières Saumâtres",
+          "Les Tourbières",
           "La Toundra Alpine"
         ]
       },
       {
-        "inquiry": "Quelle espece de poisson d'eau douce menacee remonte la riviere Mun depuis le Mekong pour frayer dans les plaines inondables ?",
+        "inquiry": "Quelle espèce de poisson d'eau douce menacée remonte la rivière Mun depuis le Mékong pour frayer dans les plaines inondables ?",
         "options": [
-          "Le Poisson-chat Geant du Mekong",
+          "Le Poisson-chat Géant du Mékong",
           "L'Arapaima",
           "La Perche du Nil",
           "Le Saumon Atlantique"
         ]
       },
       {
-        "inquiry": "Quelle formation geologique a Sam Phan Bok a Ubon Ratchathani est devoilee a sec le long du lit du Mekong ?",
+        "inquiry": "Quelle formation géologique à Sam Phan Bok à Ubon Ratchathani est dévoilée à sec le long du lit du Mékong ?",
         "options": [
-          "Le Grand Canyon de Thailande",
+          "Le Grand Canyon de Thaïlande",
           "Des Salars Blancs",
-          "Des Recifs Coralliens Immerges",
+          "Des Récifs Coralliens Immergés",
           "Des Geysers et Sources Chaudes Actifs"
         ]
       },
@@ -1505,16 +1505,16 @@
         ]
       },
       {
-        "inquiry": "Quel festival traditionnel a Yasothon celebre l'arrivee de la mousson par le tir de fusees artisanales geantes ?",
+        "inquiry": "Quel festival traditionnel à Yasothon célèbre l'arrivée de la mousson par le tir de fusées artisanales géantes ?",
         "options": [
           "Bun Bang Fai",
-          "La Fete de l'Eau Songkran",
+          "La Fête de l'Eau Songkran",
           "Le Festival des Lanternes Yi Peng",
           "Loi Krathong"
         ]
       },
       {
-        "inquiry": "Quelle ville riveraine du Mekong face a Savannakhet au Laos est reliee par le deuxieme pont de l'amitie lao-thailandaise ?",
+        "inquiry": "Quelle ville riveraine du Mékong face à Savannakhet au Laos est reliée par le deuxième pont de l'amitié lao-thaïlandaise ?",
         "options": [
           "Mukdahan",
           "Nakhon Phanom",
@@ -1523,7 +1523,7 @@
         ]
       },
       {
-        "inquiry": "Quelle ville du Mekong face a Thakhek au Laos est reliee par le troisieme pont de l'amitie lao-thailandaise ?",
+        "inquiry": "Quelle ville du Mékong face à Thakhek au Laos est reliée par le troisième pont de l'amitié lao-thaïlandaise ?",
         "options": [
           "Nakhon Phanom",
           "Nong Khai",
@@ -1532,7 +1532,7 @@
         ]
       },
       {
-        "inquiry": "Quel sanctuaire bouddhiste sacre a Nakhon Phanom abrite un stupa venere sur les rives du Mekong ?",
+        "inquiry": "Quel sanctuaire bouddhiste sacré à Nakhon Phanom abrite un stupa vénéré sur les rives du Mékong ?",
         "options": [
           "Wat Phra That Phanom",
           "Wat Phra That Doi Suthep",
@@ -1541,16 +1541,16 @@
         ]
       },
       {
-        "inquiry": "Quel obstacle naturel rend la navigation perilleuse sur le Mekong entre Mukdahan et Ubon Ratchathani ?",
+        "inquiry": "Quel obstacle naturel rend la navigation périlleuse sur le Mékong entre Mukdahan et Ubon Ratchathani ?",
         "options": [
           "Les Rapides Rocheux (Kaeng)",
           "Les Moraines Glaciaires",
           "Les Atolls de Corail",
-          "Les Enchevetrements de Mangroves"
+          "Les Enchevêtrements de Mangroves"
         ]
       },
       {
-        "inquiry": "Quelle province du sud-ouest du plateau est celebre pour sa tradition de tissage de la soie, notamment le motif Matmi ?",
+        "inquiry": "Quelle province du sud-ouest du plateau est célèbre pour sa tradition de tissage de la soie, notamment le motif Matmi ?",
         "options": [
           "Surin",
           "Chaiyaphum",
@@ -1559,43 +1559,43 @@
         ]
       },
       {
-        "inquiry": "Quel nom donne-t-on aux inondations saisonnieres fertilisant les plaines alluviales de la Mun et de la Chi ?",
+        "inquiry": "Quel nom donne-t-on aux inondations saisonnières fertilisant les plaines alluviales de la Mun et de la Chi ?",
         "options": [
           "Les Crues de Mousson",
-          "Les Coulees de Boue Eclair",
-          "Les Marees de Tempete",
-          "Les Debâcles Glaciaires"
+          "Les Coulées de Boue Éclair",
+          "Les Marées de Tempête",
+          "Les Débâcles Glaciaires"
         ]
       },
       {
-        "inquiry": "Quelle espece endemique de pastenague d'eau douce habite les lits fluviaux du Mekong et de la Mun ?",
+        "inquiry": "Quelle espèce endémique de pastenague d'eau douce habite les lits fluviaux du Mékong et de la Mun ?",
         "options": [
-          "La Pastenague Geante d'Eau Douce",
-          "La Pastenague a Points Bleus",
+          "La Pastenague Géante d'Eau Douce",
+          "La Pastenague à Points Bleus",
           "La Raie Manta",
-          "La Raie Aigle Tachetee"
+          "La Raie Aigle Tachetée"
         ]
       },
       {
-        "inquiry": "Quel cours d'eau du plateau prend sa source dans les monts Phetchabun et coule vers l'est pour rejoindre la Mun a Ubon ?",
+        "inquiry": "Quel cours d'eau du plateau prend sa source dans les monts Phetchabun et coule vers l'est pour rejoindre la Mun à Ubon ?",
         "options": [
-          "La Riviere Chi",
-          "La Riviere Pa Sak",
-          "La Riviere Loei",
-          "La Riviere Nan"
+          "La Rivière Chi",
+          "La Rivière Pa Sak",
+          "La Rivière Loei",
+          "La Rivière Nan"
         ]
       },
       {
         "inquiry": "Quelle est la fourchette d'altitude typique des plaines agricoles centrales du plateau de Khorat au-dessus de la mer ?",
         "options": [
-          "100 A 200 Metres",
-          "500 A 800 Metres",
-          "1 000 A 1 500 Metres",
-          "Sous le Niveau de la Mer"
+          "Entre 100 et 200 mètres",
+          "Entre 500 et 800 mètres",
+          "Entre 1 000 et 1 500 mètres",
+          "Sous le niveau de la mer"
         ]
       },
       {
-        "inquiry": "Quelle capitale provinciale du plateau de Khorat est celebre pour son rassemblement annuel d'elephants ?",
+        "inquiry": "Quelle capitale provinciale du plateau de Khorat est célèbre pour son rassemblement annuel d'éléphants ?",
         "options": [
           "Surin",
           "Buriram",
@@ -1604,7 +1604,7 @@
         ]
       },
       {
-        "inquiry": "Quel affluent draine le versant sud des monts Phu Phan vers la riviere Chi pres de Yasothon ?",
+        "inquiry": "Quel affluent draine le versant sud des monts Phu Phan vers la rivière Chi près de Yasothon ?",
         "options": [
           "Le Lam Pao",
           "Le Lam Phra Phloeng",
@@ -1613,16 +1613,16 @@
         ]
       },
       {
-        "inquiry": "Quelle tradition ceramique a Nakhon Ratchasima est fabriquee a partir d'argile ferreuse des berges de la Mun ?",
+        "inquiry": "Quelle tradition céramique à Nakhon Ratchasima est fabriquée à partir d'argile ferreuse des berges de la Mun ?",
         "options": [
           "La Poterie de Dan Kwian",
-          "Le Celadon de Sangkhalok",
+          "Le Céladon de Sangkhalok",
           "La Porcelaine Benjarong",
-          "Le Gres de Sukhothai"
+          "Le Grès de Sukhothai"
         ]
       },
       {
-        "inquiry": "Quelle charmante bourgade fluviale de la province de Loei est renommee pour ses maisons en bois et ses brumes matinales ?",
+        "inquiry": "Quelle charmante bourgade fluviale de la province de Loei est renommée pour ses maisons en bois et ses brumes matinales ?",
         "options": [
           "Chiang Khan",
           "Tha Bo",
@@ -1631,7 +1631,7 @@
         ]
       },
       {
-        "inquiry": "Quel haut plateau de la province de Loei, protege comme sanctuaire faunique, ressemble a une coque de voilier inversee ?",
+        "inquiry": "Quel haut plateau de la province de Loei, protégé comme sanctuaire faunique, ressemble à une coque de voilier inversée ?",
         "options": [
           "Phu Luang",
           "Phu Ruea",
@@ -1640,16 +1640,16 @@
         ]
       },
       {
-        "inquiry": "Quel facteur principal cause les deficits hydriques saisonniers et la vulnerabilite a la secheresse du plateau de Khorat ?",
+        "inquiry": "Quel facteur principal cause les déficits hydriques saisonniers et la vulnérabilité à la sécheresse du plateau de Khorat ?",
         "options": [
           "Des Sols Sableux Poreux",
-          "L'absence Totale de Pluies de Mousson",
+          "L'Absence Totale de Pluies de Mousson",
           "La Fonte Glaciaire Excessive",
           "La Chaleur Magmatique Souterraine"
         ]
       },
       {
-        "inquiry": "Quel parc national a cheval sur le plateau de Khorat et la plaine centrale est le plus ancien parc national de Thailande ?",
+        "inquiry": "Quel parc national à cheval sur le plateau de Khorat et la plaine centrale est le plus ancien parc national de Thaïlande ?",
         "options": [
           "Le Parc National de Khao Yai",
           "Le Parc National de Kaeng Krachan",
@@ -1658,7 +1658,7 @@
         ]
       },
       {
-        "inquiry": "Quel escarpement greseux a Chaiyaphum abrite des champs de tulipes de Siam (Dok Krachiao) fleurissant a la mousson ?",
+        "inquiry": "Quel escarpement gréseux à Chaiyaphum abrite des champs de tulipes du Siam (Dok Krachiao) fleurissant à la mousson ?",
         "options": [
           "Le Parc National de Pa Hin Ngam",
           "Le Parc National de Nam Nao",
@@ -1667,43 +1667,43 @@
         ]
       },
       {
-        "inquiry": "Quel cours d'eau marque un troncon de la bordure ouest du plateau de Khorat entre la province de Loei et le Laos ?",
+        "inquiry": "Quel cours d'eau marque un tronçon de la bordure ouest du plateau de Khorat entre la province de Loei et le Laos ?",
         "options": [
-          "La Riviere Huang",
-          "La Riviere Tha Chin",
-          "La Riviere Mae Klong",
-          "La Riviere Wang"
+          "La Rivière Huang",
+          "La Rivière Tha Chin",
+          "La Rivière Mae Klong",
+          "La Rivière Wang"
         ]
       },
       {
-        "inquiry": "Quel plat emblematique originaire du plateau de Khorat consiste en une salade de papaye verte epicee au poisson fermente ?",
+        "inquiry": "Quel plat emblématique originaire du plateau de Khorat consiste en une salade de papaye verte épicée au poisson fermenté ?",
         "options": [
           "Le Som Tum Isan",
           "Le Tom Yum Goong",
-          "Le Pad Thai",
+          "Le Pad Thaï",
           "Le Khao Soi"
         ]
       },
       {
-        "inquiry": "Quelle cereale de base sert de fondement glucidique aux repas quotidiens a travers le plateau de Khorat ?",
+        "inquiry": "Quelle céréale de base sert de fondement glucidique aux repas quotidiens à travers le plateau de Khorat ?",
         "options": [
           "Le Riz Gluant",
-          "Le Riz Basmati a Grain Long",
+          "Le Riz Basmati à Grain Long",
           "Le Millet",
-          "Le Pain de Ble"
+          "Le Pain de Blé"
         ]
       },
       {
-        "inquiry": "Quel phenomene hydrologique saisonnier declenche des migrations de poissons du lac Tonle Sap vers le Mekong et la Mun ?",
+        "inquiry": "Quel phénomène hydrologique saisonnier déclenche des migrations de poissons du lac Tonlé Sap vers le Mékong et la Mun ?",
         "options": [
-          "L'inversion du Courant de Mousson",
+          "L'Inversion du Courant de Mousson",
           "Les Vagues de Tsunami",
-          "Le Velage Glaciaire",
-          "Le Soulevement Tectonique Regional"
+          "Le Vêlage Glaciaire",
+          "Le Soulèvement Tectonique Régional"
         ]
       },
       {
-        "inquiry": "Quel passage traversait historiquement la jungle de Dong Phaya Yen, jadis nommee Dong Phaya Fai (Jungle du Seigneur du Feu) ?",
+        "inquiry": "Quel passage traversait historiquement la jungle de Dong Phaya Yen, jadis nommée Dong Phaya Fai (Jungle du Seigneur du Feu) ?",
         "options": [
           "Le Couloir du Col de Khao Yai",
           "Le Col de Salang",
@@ -1712,7 +1712,7 @@
         ]
       },
       {
-        "inquiry": "Quel plan d'eau de la province de Nong Khai est un haut lieu ornithologique et une zone humide sur la plaine du Mekong ?",
+        "inquiry": "Quel plan d'eau de la province de Nong Khai est un haut lieu ornithologique et une zone humide sur la plaine du Mékong ?",
         "options": [
           "Nong Han Kumphawapi",
           "Bung Boraphet",
@@ -1721,16 +1721,16 @@
         ]
       },
       {
-        "inquiry": "Quelle essence d'arbre couramment plantee sur le plateau de Khorat fournit du bois et de la pâte sur les sols salins ?",
+        "inquiry": "Quelle essence d'arbre couramment plantée sur le plateau de Khorat fournit du bois et de la pâte sur les sols salins ?",
         "options": [
-          "L'eucalyptus Camaldulensis",
-          "Le Sequoia Cotier",
+          "L'Eucalyptus Camaldulensis",
+          "Le Séquoia Côtier",
           "Le Sapin de Douglas",
-          "Le Chene Blanc"
+          "Le Chêne Blanc"
         ]
       },
       {
-        "inquiry": "Quelle province du plateau est surnommee le 'Geoparc de Thailande' pour ses lits de fossiles et ses bois petrifies ?",
+        "inquiry": "Quelle province du plateau est surnommée le « Géoparc de Thaïlande » pour ses lits de fossiles et ses bois pétrifiés ?",
         "options": [
           "Nakhon Ratchasima",
           "Kalasin",
@@ -1739,43 +1739,43 @@
         ]
       },
       {
-        "inquiry": "Quelle est la source principale de salinite des nappes phreatiques dans les bassins de Sakon Nakhon et de Khorat ?",
+        "inquiry": "Quelle est la source principale de salinité des nappes phréatiques dans les bassins de Sakon Nakhon et de Khorat ?",
         "options": [
           "La Dissolution du Sel de Maha Sarakham",
-          "L'intrusion Marine du Golfe de Thailande",
+          "L'Intrusion Marine du Golfe de Thaïlande",
           "Les Sources Thermales Salines",
           "Les Engrais Chimiques Agricoles"
         ]
       },
       {
-        "inquiry": "Quel cours d'eau sert d'artere centrale a la province de Sakon Nakhon pour alimenter le lac Nong Han ?",
+        "inquiry": "Quel cours d'eau sert d'artère centrale à la province de Sakon Nakhon pour alimenter le lac Nong Han ?",
         "options": [
           "Le Nam Phung",
           "Le Lam Pao",
           "Le Lam Takhong",
-          "La Riviere Mun"
+          "La Rivière Mun"
         ]
       },
       {
-        "inquiry": "Quel passage frontalier relie Mukdahan a la province laotienne de Savannakhet ?",
+        "inquiry": "Quel passage frontalier relie Mukdahan à la province laotienne de Savannakhet ?",
         "options": [
-          "Le Pont de l'Amitie de Mukdahan",
+          "Le Pont de l'Amitié de Mukdahan",
           "Le Col de Bokeo",
           "Le Col de Ban Houayxay",
           "Le Franchissement en Bac de Thakhek"
         ]
       },
       {
-        "inquiry": "Quelle falaise a Ubon Ratchathani presente des peintures prehistoriques d'elephants, de poissons et de mains ?",
+        "inquiry": "Quelle falaise à Ubon Ratchathani présente des peintures préhistoriques d'éléphants, de poissons et de mains ?",
         "options": [
           "La Falaise de Pha Taem",
           "Khao Phra Wihan",
           "Le Rebord de Phu Kradueng",
-          "La Crete de Phu Ruea"
+          "La Crête de Phu Ruea"
         ]
       },
       {
-        "inquiry": "Quelle civilisation antique a bati les barays (reservoirs) et les chaussees en pierre sur la bordure sud du plateau ?",
+        "inquiry": "Quelle civilisation antique a bâti les barays (réservoirs) et les chaussées en pierre sur la bordure sud du plateau ?",
         "options": [
           "L'Empire Khmer",
           "Le Royaume de Dvaravati",
@@ -1784,7 +1784,7 @@
         ]
       },
       {
-        "inquiry": "Quel instrument traditionnel forme de tuyaux de bambou relies a un reservoir en bois dur symbolise la musique d'Isan ?",
+        "inquiry": "Quel instrument traditionnel formé de tuyaux de bambou reliés à un réservoir en bois dur symbolise la musique d'Isan ?",
         "options": [
           "Le Khaen",
           "Le Ranat Ek",
@@ -1793,7 +1793,7 @@
         ]
       },
       {
-        "inquiry": "Quel cours d'eau affluent de la Mun longe la bordure septentrionale des monts Dangrek a Si Sa Ket ?",
+        "inquiry": "Quel cours d'eau affluent de la Mun longe la bordure septentrionale des monts Dangrek à Si Sa Ket ?",
         "options": [
           "Le Huai Samran",
           "Le Huai Luang",
@@ -1802,7 +1802,7 @@
         ]
       },
       {
-        "inquiry": "Quel type de sol dominant sur le plateau de Khorat est connu pour sa faible fertilite, son acidite et sa texture sableuse ?",
+        "inquiry": "Quel type de sol dominant sur le plateau de Khorat est connu pour sa faible fertilité, son acidité et sa texture sableuse ?",
         "options": [
           "L'Acrisol (Ultisol)",
           "Le Chernozem",
@@ -1811,7 +1811,7 @@
         ]
       },
       {
-        "inquiry": "Quelle ville situee dans la vallee de la Mun est surnommee la 'Cite du Lotus' (Mueang Dok Bua) ?",
+        "inquiry": "Quelle ville située dans la vallée de la Mun est surnommée la « Cité du Lotus » (Mueang Dok Bua) ?",
         "options": [
           "Ubon Ratchathani",
           "Nakhon Ratchasima",
@@ -1820,7 +1820,7 @@
         ]
       },
       {
-        "inquiry": "Quelle reserve naturelle preserve les sources de la riviere Chi dans la province de Chaiyaphum ?",
+        "inquiry": "Quelle réserve naturelle préserve les sources de la rivière Chi dans la province de Chaiyaphum ?",
         "options": [
           "Le Sanctuaire de Faune de Phu Khieo",
           "Le Parc National de Khao Yai",
@@ -1829,7 +1829,7 @@
         ]
       },
       {
-        "inquiry": "Quel site karstique de la province de Loei presente des pitons calcaires rappelant Guilin en Chine ?",
+        "inquiry": "Quel site karstique de la province de Loei présente des pitons calcaires rappelant Guilin en Chine ?",
         "options": [
           "Suan Hin Pha Ngam",
           "Le Plateau de Phu Kradueng",
@@ -1838,16 +1838,16 @@
         ]
       },
       {
-        "inquiry": "Quel confluent majeur se trouve a Amphoe Khong Chiam dans la province d'Ubon Ratchathani ?",
+        "inquiry": "Quel confluent majeur se trouve à Amphoe Khong Chiam dans la province d'Ubon Ratchathani ?",
         "options": [
-          "La Riviere Mun et le Fleuve Mekong",
-          "La Riviere Chi et la Riviere Mun",
-          "La Riviere Songkhram et le Mekong",
-          "La Riviere Loei et le Mekong"
+          "La Rivière Mun et le Fleuve Mékong",
+          "La Rivière Chi et la Rivière Mun",
+          "La Rivière Songkhram et le Mékong",
+          "La Rivière Loei et le Mékong"
         ]
       },
       {
-        "inquiry": "Quelle vallee fluviale forme le corridor affluent le plus occidental du bassin de Khorat a Nakhon Ratchasima ?",
+        "inquiry": "Quelle vallée fluviale forme le corridor affluent le plus occidental du bassin de Khorat à Nakhon Ratchasima ?",
         "options": [
           "Le Bassin du Lam Takhong",
           "Le Bassin de la Songkhram",
@@ -1856,7 +1856,7 @@
         ]
       },
       {
-        "inquiry": "Quelle est la direction dominante des vents de mousson d'ete du sud-ouest lorsqu'ils atteignent le plateau ?",
+        "inquiry": "Quelle est la direction dominante des vents de mousson d'été du sud-ouest lorsqu'ils atteignent le plateau ?",
         "options": [
           "Du Sud-Ouest vers le Nord-Est",
           "Du Nord-Est vers le Sud-Ouest",
@@ -1865,25 +1865,25 @@
         ]
       },
       {
-        "inquiry": "Quelle barriere montagneuse cree une ombre pluviometrique sur le plateau pendant la mousson du sud-ouest ?",
+        "inquiry": "Quelle barrière montagneuse crée une ombre pluviométrique sur le plateau pendant la mousson du sud-ouest ?",
         "options": [
-          "La Chaine de Dong Phaya Yen",
+          "La Chaîne de Dong Phaya Yen",
           "L'Himalaya",
-          "La Chaine Annamitique",
+          "La Chaîne Annamitique",
           "Les Monts Barisan de Sumatra"
         ]
       },
       {
-        "inquiry": "Quelle marchandise precieuse etait extraite en abondance des puits de saumure du plateau de Khorat ?",
+        "inquiry": "Quelle marchandise précieuse était extraite en abondance des puits de saumure du plateau de Khorat ?",
         "options": [
           "Le Sel Gemme",
-          "Le Minerai d'Etain",
+          "Le Minerai d'Étain",
           "Les Pépites d'Or",
           "Le Soufre"
         ]
       },
       {
-        "inquiry": "Quelle ville du plateau est celebre pour son monument dedie a l'heroine du XIXe siecle Thao Suranari (Ya Mo) ?",
+        "inquiry": "Quelle ville du plateau est célèbre pour son monument dédié à l'héroïne du XIXe siècle Thao Suranari (Ya Mo) ?",
         "options": [
           "Nakhon Ratchasima",
           "Khon Kaen",
@@ -1892,7 +1892,7 @@
         ]
       },
       {
-        "inquiry": "Quel parc national sur le Mekong a Ubon Ratchathani englobe les chutes et rapides de Kaeng Tana ?",
+        "inquiry": "Quel parc national sur le Mékong à Ubon Ratchathani englobe les chutes et rapides de Kaeng Tana ?",
         "options": [
           "Le Parc National de Kaeng Tana",
           "Le Parc National de Pha Taem",
@@ -1901,16 +1901,16 @@
         ]
       },
       {
-        "inquiry": "Quel artisanat de tissage traditionnel a la teinture d'indigo fermente prosperer a Sakon Nakhon ?",
+        "inquiry": "Quel artisanat de tissage traditionnel à la teinture d'indigo fermenté prospère à Sakon Nakhon ?",
         "options": [
           "Le Coton Indigo Kram",
-          "Le Brocart de Soie Dore",
+          "Le Brocart de Soie Doré",
           "La Laine Pashmina",
-          "Le Batik a la Cire"
+          "Le Batik à la Cire"
         ]
       },
       {
-        "inquiry": "Quelle province du nord du plateau longe le Mekong et abrite le parc national montagneux de Phu Langka ?",
+        "inquiry": "Quelle province du nord du plateau longe le Mékong et abrite le parc national montagneux de Phu Langka ?",
         "options": [
           "Nakhon Phanom",
           "Roi Et",
@@ -1922,7 +1922,7 @@
         "inquiry": "Quelle plante aquatique recouvre les eaux peu profondes du lac Nong Han Kumphawapi en hiver ?",
         "options": [
           "Le Lotus Rouge (Nymphaea Lotus)",
-          "Le Nenuphar Geant d'Amazonie",
+          "Le Nénuphar Géant d'Amazonie",
           "La Jacinthe d'Eau",
           "La Massette"
         ]
@@ -1933,29 +1933,29 @@
           "Le Lam Sieo Yai",
           "Le Lam Dom Noi",
           "Le Lam Takhong",
-          "La Riviere Songkhram"
+          "La Rivière Songkhram"
         ]
       },
       {
-        "inquiry": "Quel reservoir sur la riviere Lam Dom Noi a Ubon accueille la plus grande centrale solaire flottante d'Asie du Sud-Est ?",
+        "inquiry": "Quel réservoir sur la rivière Lam Dom Noi à Ubon accueille la plus grande centrale solaire flottante d'Asie du Sud-Est ?",
         "options": [
-          "Le Reservoir de Sirindhorn",
-          "Le Reservoir d'Ubol Ratana",
-          "Le Reservoir de Chulabhorn",
-          "Le Reservoir de Lam Pao"
+          "Le Réservoir de Sirindhorn",
+          "Le Réservoir d'Ubol Ratana",
+          "Le Réservoir de Chulabhorn",
+          "Le Réservoir de Lam Pao"
         ]
       },
       {
-        "inquiry": "Quelle strate rocheuse forme les falaises de gres blanc et rose le long du Mekong a Pha Taem ?",
+        "inquiry": "Quelle strate rocheuse forme les falaises de grès blanc et rose le long du Mékong à Pha Taem ?",
         "options": [
-          "Les Gres de Phu Phan et Sao Khua",
-          "Les Colonnes de Basalte Volcanique Cenozoique",
-          "L'ardoise Precambrienne",
+          "Les Grès de Phu Phan et Sao Khua",
+          "Les Colonnes de Basalte Volcanique Cénozoïque",
+          "L'Ardoise Précambrienne",
           "Les Terrasses de Travertin"
         ]
       },
       {
-        "inquiry": "Quelle ville de la province de Loei est celebre pour sa fete des fantômes masques Phi Ta Khon ?",
+        "inquiry": "Quelle ville de la province de Loei est célèbre pour sa fête des fantômes masqués Phi Ta Khon ?",
         "options": [
           "Dan Sai",
           "Chiang Khan",
@@ -1973,38 +1973,38 @@
         ]
       },
       {
-        "inquiry": "Quelle periode geologique a vu le soulevement et l'inclinaison formant la cuvette actuelle du plateau de Khorat ?",
+        "inquiry": "Quelle période géologique a vu le soulèvement et l'inclinaison formant la cuvette actuelle du plateau de Khorat ?",
         "options": [
-          "Le Tertiaire (Collision Orogenique Himalayenne)",
+          "Le Tertiaire (Collision Orogénique Himalayenne)",
           "Le Cambrien",
           "Le Silurien",
-          "Le Carbonifere"
+          "Le Carbonifère"
         ]
       },
       {
-        "inquiry": "Quel bassin fluvial du nord du plateau est celebre pour être l'une des rivieres humides les plus sauvages et sans barrage ?",
+        "inquiry": "Quel bassin fluvial du nord du plateau est célèbre pour être l'une des rivières humides les plus sauvages et sans barrage ?",
         "options": [
-          "La Riviere Songkhram",
+          "La Rivière Songkhram",
           "Le Fleuve Chao Phraya",
-          "La Riviere Tha Chin",
-          "La Riviere Pa Sak"
+          "La Rivière Tha Chin",
+          "La Rivière Pa Sak"
         ]
       },
       {
-        "inquiry": "Quelle est la pluviometrie annuelle moyenne recue sur le centre et l'ouest du plateau de Khorat ?",
+        "inquiry": "Quelle est la pluviométrie annuelle moyenne reçue sur le centre et l'ouest du plateau de Khorat ?",
         "options": [
-          "1 000 A 1 400 Millimetres",
-          "200 A 400 Millimetres",
-          "3 500 A 5 000 Millimetres",
-          "Plus de 6 000 Millimetres"
+          "Entre 1 000 et 1 400 millimètres",
+          "Entre 200 et 400 millimètres",
+          "Entre 3 500 et 5 000 millimètres",
+          "Plus de 6 000 millimètres"
         ]
       },
       {
-        "inquiry": "Quel col des monts Dangrek relie directement la province d'Ubon Ratchathani a celle de Preah Vihear au Cambodge ?",
+        "inquiry": "Quel col des monts Dangrek relie directement la province d'Ubon Ratchathani à celle de Preah Vihear au Cambodge ?",
         "options": [
           "Le Col de Chong An Ma",
           "Le Col des Trois Pagodes",
-          "Le Poste Frontiere de Poipet",
+          "Le Poste Frontière de Poipet",
           "Le Pont de Nong Khai"
         ]
       }

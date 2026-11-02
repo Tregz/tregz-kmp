@@ -19,10 +19,10 @@
     {
       "inquiry": "In which year was the Corinth Canal completed, severing the Peloponnese from the Greek mainland?",
       "options": [
-        "1893",
-        "1869",
-        "1914",
-        "1821"
+        "In 1893",
+        "In 1869",
+        "In 1914",
+        "In 1821"
       ],
       "score": 0,
       "total": 0
@@ -1086,10 +1086,10 @@
     {
       "inquiry": "What is the measured depth of the Calypso Deep in the Ionian Sea off the coast of Pylos?",
       "options": [
-        "5,267 Meters",
-        "2,100 Meters",
-        "3,850 Meters",
-        "8,200 Meters"
+        "About 5,267 meters",
+        "About 2,100 meters",
+        "About 3,850 meters",
+        "About 8,200 meters"
       ],
       "score": 0,
       "total": 0
@@ -1109,7 +1109,7 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quelle etroite bande de terre reliait historiquement le Peloponnese a la Grece continentale avant le canal ?",
+        "inquiry": "Quelle étroite bande de terre reliait historiquement le Péloponnèse à la Grèce continentale avant le canal ?",
         "options": [
           "L'Isthme de Corinthe",
           "L'Isthme de Kra",
@@ -1118,34 +1118,34 @@
         ]
       },
       {
-        "inquiry": "En quelle annee le canal de Corinthe a-t-il ete acheve, separant le Peloponnese du continent grec ?",
+        "inquiry": "En quelle année le canal de Corinthe a-t-il été achevé, séparant le Péloponnèse du continent grec ?",
         "options": [
-          "1893",
-          "1869",
-          "1914",
-          "1821"
+          "En 1893",
+          "En 1869",
+          "En 1914",
+          "En 1821"
         ]
       },
       {
-        "inquiry": "Quel est le point culminant du massif du Taygete et de toute la peninsule du Peloponnese ?",
+        "inquiry": "Quel est le point culminant du massif du Taygète et de toute la péninsule du Péloponnèse ?",
         "options": [
           "Le Profitis Ilias",
           "Le Mont Smolikas",
-          "Le Mont Erymanthe",
+          "Le Mont Érymanthe",
           "Le Mont Aroania"
         ]
       },
       {
-        "inquiry": "Quelle chaine de montagnes est surnommee l'epine dorsale de la Grece, traversant le pays du nord au sud ?",
+        "inquiry": "Quelle chaîne de montagnes est surnommée l'épine dorsale de la Grèce, traversant le pays du nord au sud ?",
         "options": [
           "Le Massif du Pinde",
           "Les Monts Rhodopes",
           "Le Massif de l'Olympe",
-          "Les Monts Cerauniens"
+          "Les Monts Cérauniens"
         ]
       },
       {
-        "inquiry": "Quel est le point culminant de la chaine du Pinde, deuxieme plus haut sommet de Grece apres l'Olympe ?",
+        "inquiry": "Quel est le point culminant de la chaîne du Pinde, deuxième plus haut sommet de Grèce après l'Olympe ?",
         "options": [
           "Le Mont Smolikas",
           "Le Mont Kakardista",
@@ -1154,16 +1154,16 @@
         ]
       },
       {
-        "inquiry": "Quel est le point le plus meridional de la Grece continentale et du Magne, jadis considere comme l'entree des Enfers ?",
+        "inquiry": "Quel est le point le plus méridional de la Grèce continentale et du Magne, jadis considéré comme l'entrée des Enfers ?",
         "options": [
           "Le Cap Matapan",
-          "Le Cap Malee",
+          "Le Cap Malée",
           "Le Cap Sounion",
           "Le Cap Akritas"
         ]
       },
       {
-        "inquiry": "Quel pont a haubans moderne relie le Peloponnese au continent a travers le golfe de Corinthe ?",
+        "inquiry": "Quel pont à haubans moderne relie le Péloponnèse au continent à travers le golfe de Corinthe ?",
         "options": [
           "Le Pont Rion-Antirion",
           "Le Pont de l'Euripe",
@@ -1172,52 +1172,52 @@
         ]
       },
       {
-        "inquiry": "Quel est le plus long fleuve du Peloponnese, coulant pres d'Olympie vers la mer Ionienne ?",
+        "inquiry": "Quel est le plus long fleuve du Péloponnèse, coulant près d'Olympie vers la mer Ionienne ?",
         "options": [
-          "L'Alphee (Alfeios)",
+          "L'Alphée (Alfeios)",
           "L'Eurotas",
-          "Le Penee (Pineios)",
+          "Le Pénée (Pineios)",
           "Le Ladon"
         ]
       },
       {
-        "inquiry": "Quel cours d'eau arrose la plaine de Sparte entre le Taygete et le Parnon avant le golfe de Laconie ?",
+        "inquiry": "Quel cours d'eau arrose la plaine de Sparte entre le Taygète et le Parnon avant le golfe de Laconie ?",
         "options": [
           "L'Eurotas",
-          "L'Alphee",
-          "L'Acheloos",
+          "L'Alphée",
+          "L'Achéloos",
           "L'Inachos"
         ]
       },
       {
-        "inquiry": "Quelle gorge spectaculaire du Pinde est classee par le Guinness comme la plus profonde par rapport a sa largeur ?",
+        "inquiry": "Quelle gorge spectaculaire du Pinde est classée par le Guinness comme la plus profonde par rapport à sa largeur ?",
         "options": [
           "Les Gorges de Vikos",
           "Les Gorges de Samaria",
           "Le Canyon de la Tara",
-          "Les Gorges du Vouraikos"
+          "Les Gorges du Vouraïkos"
         ]
       },
       {
-        "inquiry": "Quel cours d'eau traversant les gorges de Vikos est renomme parmi les rivieres les plus pures d'Europe ?",
+        "inquiry": "Quel cours d'eau traversant les gorges de Vikos est renommé parmi les rivières les plus pures d'Europe ?",
         "options": [
-          "Le Voidomatis",
+          "Le Voïdomatis",
           "L'Aoos",
-          "L'Acheloos",
-          "L'Aliakmon"
+          "L'Achéloos",
+          "L'Haliacmon"
         ]
       },
       {
-        "inquiry": "Quelle cite medievale fortifiee sur un promontoire cotier du Peloponnese est surnommee le Gibraltar d'Orient ?",
+        "inquiry": "Quelle cité médiévale fortifiée sur un promontoire côtier du Péloponnèse est surnommée le Gibraltar d'Orient ?",
         "options": [
           "Monemvasia",
           "Mistra",
-          "Methoni",
+          "Méthoni",
           "Nauplie"
         ]
       },
       {
-        "inquiry": "Quelle ville cotiere du golfe Argolique a servi de premiere capitale a la Grece independante de 1829 a 1834 ?",
+        "inquiry": "Quelle ville côtière du golfe Argolique a servi de première capitale à la Grèce indépendante de 1829 à 1834 ?",
         "options": [
           "Nauplie",
           "Patras",
@@ -1226,16 +1226,16 @@
         ]
       },
       {
-        "inquiry": "Quelle forteresse cotiere du sud-ouest du Peloponnese etait appelee l'un des 'Yeux de Venise' avec Koroni ?",
+        "inquiry": "Quelle forteresse côtière du sud-ouest du Péloponnèse était appelée l'un des « Yeux de Venise » avec Koroni ?",
         "options": [
-          "Methoni",
+          "Méthoni",
           "Pylos",
           "Monemvasia",
-          "Gytheio"
+          "Gythio"
         ]
       },
       {
-        "inquiry": "Quelle celebre baie du sud-ouest du Peloponnese a vu la bataille navale decisive de 1827 pour l'independance grecque ?",
+        "inquiry": "Quelle célèbre baie du sud-ouest du Péloponnèse a vu la bataille navale décisive de 1827 pour l'indépendance grecque ?",
         "options": [
           "La Baie de Navarin",
           "Le Golfe de Corinthe",
@@ -1244,16 +1244,16 @@
         ]
       },
       {
-        "inquiry": "Quel col du massif du Pinde a 1 705 m est le plus haut col routier pave de Grece, reliant l'Epire a la Thessalie ?",
+        "inquiry": "Quel col du massif du Pinde à 1 705 m est le plus haut col routier pavé de Grèce, reliant l'Épire à la Thessalie ?",
         "options": [
           "Le Col de Katara",
           "Le Col des Thermopyles",
           "Le Col de Bralos",
-          "Le Col du Vouraikos"
+          "Le Col du Vouraïkos"
         ]
       },
       {
-        "inquiry": "Quelle celebre variete d'olive de table est originaire des plaines fertiles de Kalamata dans le sud du Peloponnese ?",
+        "inquiry": "Quelle célèbre variété d'olive de table est originaire des plaines fertiles de Kalamata dans le sud du Péloponnèse ?",
         "options": [
           "L'Olive de Kalamata",
           "L'Olive Manzanilla",
@@ -1262,106 +1262,106 @@
         ]
       },
       {
-        "inquiry": "Quel sanctuaire antique du nord-est du Peloponnese dedie a Asclepios abrite un theatre a l'acoustique parfaite ?",
+        "inquiry": "Quel sanctuaire antique du nord-est du Péloponnèse dédié à Asclépios abrite un théâtre à l'acoustique parfaite ?",
         "options": [
-          "Epidaure",
-          "Mycenes",
+          "Épidaure",
+          "Mycènes",
           "Tirynthe",
-          "Nemee"
+          "Némée"
         ]
       },
       {
-        "inquiry": "Quelle citadelle de l'Age du Bronze dans la plaine d'Argolide presente la celebre Porte des Lionnes et le Tresor d'Atree ?",
+        "inquiry": "Quelle citadelle de l'Âge du Bronze dans la plaine d'Argolide présente la célèbre Porte des Lionnes et le Trésor d'Atrée ?",
         "options": [
-          "Mycenes",
+          "Mycènes",
           "Sparte",
           "Corinthe",
           "Olympie"
         ]
       },
       {
-        "inquiry": "Quel massif montagneux s'etire parallelement au Taygete a l'est de la vallee de l'Eurotas dans le Peloponnese ?",
+        "inquiry": "Quel massif montagneux s'étire parallèlement au Taygète à l'est de la vallée de l'Eurotas dans le Péloponnèse ?",
         "options": [
           "Le Massif du Parnon",
           "Le Massif de l'Aroania",
-          "Le Massif d'Erymanthe",
-          "Le Massif de Cyllene"
+          "Le Massif d'Érymanthe",
+          "Le Massif de Cyllène"
         ]
       },
       {
-        "inquiry": "Quel chemin de fer a cremaillere grimpe les spectaculaires gorges du Vouraikos de Diakopto a Kalavryta ?",
+        "inquiry": "Quel chemin de fer à crémaillère grimpe les spectaculaires gorges du Vouraïkos de Diakopto à Kalavryta ?",
         "options": [
-          "Le Train a Cremaillere Odontotos",
-          "Le Train du Pelion",
+          "Le Train à Crémaillère Odontotos",
+          "Le Train du Pélion",
           "Le Pinde Express",
           "Le Train des Centovalli"
         ]
       },
       {
-        "inquiry": "Quelle cite byzantine fortifiee sur les pentes du Taygete a servi de capitale au despotat de Moree ?",
+        "inquiry": "Quelle cité byzantine fortifiée sur les pentes du Taygète a servi de capitale au despotat de Morée ?",
         "options": [
           "Mistra",
           "Monemvasia",
-          "Methoni",
+          "Méthoni",
           "Koroni"
         ]
       },
       {
-        "inquiry": "Quelle peninsule forme le doigt central du sud du Peloponnese, renommee pour son karst et ses maisons-tours en pierre ?",
+        "inquiry": "Quelle péninsule forme le doigt central du sud du Péloponnèse, renommée pour son karst et ses maisons-tours en pierre ?",
         "options": [
-          "La Peninsule du Magne (Mani)",
-          "La Peninsule d'Argolide",
-          "La Peninsule du Cap Malee",
-          "La Peninsule de Messenie"
+          "La Péninsule du Magne (Mani)",
+          "La Péninsule d'Argolide",
+          "La Péninsule du Cap Malée",
+          "La Péninsule de Messénie"
         ]
       },
       {
-        "inquiry": "Quel ensemble de grottes karstiques pres d'Areopoli dans le Magne abrite une riviere souterraine navigable en barque ?",
+        "inquiry": "Quel ensemble de grottes karstiques près d'Aréopoli dans le Magne abrite une rivière souterraine navigable en barque ?",
         "options": [
           "Les Grottes de Diros",
           "La Grotte de Kapsia",
           "La Grotte de Melissani",
-          "La Grotte de Perama"
+          "La Grotte de Pérama"
         ]
       },
       {
-        "inquiry": "Quel cap sud-est redoute des marins antiques a donne le proverbe 'Quand tu doubles le cap Malee, oublie ta maison' ?",
+        "inquiry": "Quel cap sud-est redouté des marins antiques a donné le proverbe « Quand tu doubles le cap Malée, oublie ta maison » ?",
         "options": [
-          "Le Cap Malee",
+          "Le Cap Malée",
           "Le Cap Matapan",
           "Le Cap Akritas",
           "Le Cap Sounion"
         ]
       },
       {
-        "inquiry": "Quel lac du nord-est du Peloponnese est legendaire dans la mythologie grecque pour les oiseaux carnivores vaincus par Hercule ?",
+        "inquiry": "Quel lac du nord-est du Péloponnèse est légendaire dans la mythologie grecque pour les oiseaux carnivores vaincus par Hercule ?",
         "options": [
           "Le Lac Stymphale",
-          "Le Lac de Vouliagmeni",
+          "Le Lac de Vouliagméni",
           "Le Lac Doxa",
           "Le Lac Tsivlou"
         ]
       },
       {
-        "inquiry": "Quel massif du nord-ouest du Peloponnese etait selon le mythe l'habitat du sanglier capture par Hercule ?",
+        "inquiry": "Quel massif du nord-ouest du Péloponnèse était selon le mythe l'habitat du sanglier capturé par Hercule ?",
         "options": [
-          "Le Mont Erymanthe",
-          "Le Mont Cyllene",
-          "Le Mont Taygete",
+          "Le Mont Érymanthe",
+          "Le Mont Cyllène",
+          "Le Mont Taygète",
           "Le Mont Parnon"
         ]
       },
       {
-        "inquiry": "Quel sanctuaire antique situe dans l'ouest du Peloponnese est le berceau des Jeux Olympiques antiques celebres tous les quatre ans ?",
+        "inquiry": "Quel sanctuaire antique situé dans l'ouest du Péloponnèse est le berceau des Jeux Olympiques antiques célébrés tous les quatre ans ?",
         "options": [
           "Olympie",
           "Delphes",
-          "Nemee",
+          "Némée",
           "Isthmia"
         ]
       },
       {
-        "inquiry": "Quelle est la troisieme plus grande ville de Grece et la principale metropole portuaire du Peloponnese ?",
+        "inquiry": "Quelle est la troisième plus grande ville de Grèce et la principale métropole portuaire du Péloponnèse ?",
         "options": [
           "Patras",
           "Kalamata",
@@ -1370,34 +1370,34 @@
         ]
       },
       {
-        "inquiry": "Quel temple inscrit a l'UNESCO niche sur un plateau d'Arcadie a Bassae etait dedie a Apollon Epicourios ?",
+        "inquiry": "Quel temple inscrit à l'UNESCO niché sur un plateau d'Arcadie à Bassae était dédié à Apollon Épikourios ?",
         "options": [
-          "Le Temple d'Apollon Epicourios a Bassae",
-          "Le Temple d'Hera a Samos",
-          "Le Temple de Poseidon a Sounion",
-          "Le Temple de Zeus a Olympie"
+          "Le Temple d'Apollon Épikourios à Bassae",
+          "Le Temple d'Héra à Samos",
+          "Le Temple de Poséidon au Sounion",
+          "Le Temple de Zeus à Olympie"
         ]
       },
       {
-        "inquiry": "Quel cours d'eau du massif du Pinde est le deuxieme plus long de Grece, coulant vers la mer Ionienne ?",
+        "inquiry": "Quel cours d'eau du massif du Pinde est le deuxième plus long de Grèce, coulant vers la mer Ionienne ?",
         "options": [
-          "L'Acheloos",
-          "L'Aliakmon",
-          "Le Penee",
+          "L'Achéloos",
+          "L'Haliacmon",
+          "Le Pénée",
           "L'Eurotas"
         ]
       },
       {
-        "inquiry": "Quel ensemble de 46 villages traditionnels en pierre est blotti dans le massif septentrional du Pinde en Epire ?",
+        "inquiry": "Quel ensemble de 46 villages traditionnels en pierre est blotti dans le massif septentrional du Pinde en Épire ?",
         "options": [
           "Les Zagorochoria",
           "Les Tours du Magne",
-          "Les Monasteres des Meteores",
-          "Les Villages du Pelion"
+          "Les Monastères des Météores",
+          "Les Villages du Pélion"
         ]
       },
       {
-        "inquiry": "Quel haut plateau du massif du Pinde est celebre pour la culture pastorale valaque et le bourg de Metsovo ?",
+        "inquiry": "Quel haut plateau du massif du Pinde est célèbre pour la culture pastorale valaque et le bourg de Metsovo ?",
         "options": [
           "Les Hautes Terres de Metsovo",
           "Le Plateau du Lassithi",
@@ -1406,7 +1406,7 @@
         ]
       },
       {
-        "inquiry": "Quel lac alpin d'altitude dans le massif du Tymfi porte le nom des dragons legendaires du folklore local ?",
+        "inquiry": "Quel lac alpin d'altitude dans le massif du Tymfi porte le nom des dragons légendaires du folklore local ?",
         "options": [
           "Drakolimni",
           "Le Lac Pamvotida",
@@ -1415,7 +1415,7 @@
         ]
       },
       {
-        "inquiry": "Quel grand lac de barrage cree sur le Ladon en Arcadie fournit de l'hydroelectricite au milieu des collines boisees ?",
+        "inquiry": "Quel grand lac de barrage créé sur le Ladon en Arcadie fournit de l'hydroélectricité au milieu des collines boisées ?",
         "options": [
           "Le Lac du Ladon",
           "Le Lac Doxa",
@@ -1424,16 +1424,16 @@
         ]
       },
       {
-        "inquiry": "Quelle cite antique sur l'isthme possedait deux ports : Lechaion sur le golfe de Corinthe et Cencrees sur le golfe Saronique ?",
+        "inquiry": "Quelle cité antique sur l'isthme possédait deux ports : Léchaion sur le golfe de Corinthe et Cenchrées sur le golfe Saronique ?",
         "options": [
           "Corinthe Antique",
-          "Megare",
-          "Athenes",
-          "Epidaure"
+          "Mégare",
+          "Athènes",
+          "Épidaure"
         ]
       },
       {
-        "inquiry": "Quelle voie daulique pavee amenagee dans l'Antiquite permettait de hisser les navires a sec a travers l'isthme de Corinthe ?",
+        "inquiry": "Quelle voie dallée aménagée dans l'Antiquité permettait de hisser les navires à sec à travers l'isthme de Corinthe ?",
         "options": [
           "Le Diolkos",
           "La Via Egnatia",
@@ -1442,25 +1442,25 @@
         ]
       },
       {
-        "inquiry": "Quelle haute citadelle rocheuse surplombant Corinthe a servi de place forte depuis l'Antiquite jusqu'au Moyen Age ?",
+        "inquiry": "Quelle haute citadelle rocheuse surplombant Corinthe a servi de place forte depuis l'Antiquité jusqu'au Moyen Âge ?",
         "options": [
           "L'Acrocorinthe",
-          "Palamede",
+          "Palamède",
           "Bourtzi",
           "La Citadelle de Larissa"
         ]
       },
       {
-        "inquiry": "Quelle forteresse venitienne monumentale a 216 m au-dessus de Nauplie est accessible par environ 999 marches de pierre ?",
+        "inquiry": "Quelle forteresse vénitienne monumentale à 216 m au-dessus de Nauplie est accessible par environ 999 marches de pierre ?",
         "options": [
-          "La Forteresse Palamede",
+          "La Forteresse Palamède",
           "L'Acrocorinthe",
           "La Forteresse de Monemvasia",
-          "Le Chateau de Methoni"
+          "Le Château de Méthoni"
         ]
       },
       {
-        "inquiry": "Quel fortin insulaire historique garde l'entree du port de Nauplie dans le golfe Argolique ?",
+        "inquiry": "Quel fortin insulaire historique garde l'entrée du port de Nauplie dans le golfe Argolique ?",
         "options": [
           "Le Fort Bourtzi",
           "Spinalonga",
@@ -1469,16 +1469,16 @@
         ]
       },
       {
-        "inquiry": "Quelle forteresse croisee erigee par les princes francs d'Achaie domine les plaines occidentales en Elide ?",
+        "inquiry": "Quelle forteresse croisée érigée par les princes francs d'Achaïe domine les plaines occidentales en Élide ?",
         "options": [
-          "Le Chateau de Chlemoutsi",
-          "La Forteresse de Palamede",
+          "Le Château de Chlemoutsi",
+          "La Forteresse de Palamède",
           "L'Acrocorinthe",
-          "Le Chateau de Mistra"
+          "Le Château de Mistra"
         ]
       },
       {
-        "inquiry": "Quel mont d'Epire abrite l'oracle antique de Zeus a Dodone ou les pretres interpretaient le bruissement des chenes sacres ?",
+        "inquiry": "Quel mont d'Épire abrite l'oracle antique de Zeus à Dodone où les prêtres interprétaient le bruissement des chênes sacrés ?",
         "options": [
           "Le Mont Tomaros",
           "Le Mont Smolikas",
@@ -1491,7 +1491,7 @@
         "options": [
           "Le Rift de Corinthe (Bassin d'Extension Continentale)",
           "La Faille Transformante de San Andreas",
-          "La Dorsale Medio-Atlantique",
+          "La Dorsale Médio-Atlantique",
           "Le Chevauchement Himalayen"
         ]
       },
@@ -1505,25 +1505,25 @@
         ]
       },
       {
-        "inquiry": "Quel lac d'Epire situe au pied du mont Mitsikeli entoure l'ile historique de Ioannina ?",
+        "inquiry": "Quel lac d'Épire situé au pied du mont Mitsikéli entoure l'île historique de Ioannina ?",
         "options": [
           "Le Lac Pamvotida",
           "Le Lac Prespa",
-          "Le Lac Vegoritida",
+          "Le Lac Végoritida",
           "Le Lac de Kastoria"
         ]
       },
       {
-        "inquiry": "Quel golfe separe la peninsule du Peloponnese de la Grece continentale centrale au nord ?",
+        "inquiry": "Quel golfe sépare la péninsule du Péloponnèse de la Grèce continentale centrale au nord ?",
         "options": [
           "Le Golfe de Corinthe",
           "Le Golfe Argolique",
-          "Le Golfe de Messenie",
-          "Le Golfe Thermaique"
+          "Le Golfe de Messénie",
+          "Le Golfe Thermaïque"
         ]
       },
       {
-        "inquiry": "Quel golfe echancre la cote sud-est du Peloponnese entre l'Argolide et la peninsule de Malee ?",
+        "inquiry": "Quel golfe échancre la côte sud-est du Péloponnèse entre l'Argolide et la péninsule de Malée ?",
         "options": [
           "Le Golfe Argolique",
           "Le Golfe Saronique",
@@ -1532,70 +1532,70 @@
         ]
       },
       {
-        "inquiry": "Quel golfe entaille la cote sud du Peloponnese entre le Magne et la peninsule de Malee ?",
+        "inquiry": "Quel golfe entaille la côte sud du Péloponnèse entre le Magne et la péninsule de Malée ?",
         "options": [
           "Le Golfe de Laconie",
-          "Le Golfe de Messenie",
+          "Le Golfe de Messénie",
           "Le Golfe Argolique",
           "Le Golfe de Patras"
         ]
       },
       {
-        "inquiry": "Quel golfe borde la cote sud-ouest du Peloponnese entre la Messenie et le Magne devant Kalamata ?",
+        "inquiry": "Quel golfe borde la côte sud-ouest du Péloponnèse entre la Messénie et le Magne devant Kalamata ?",
         "options": [
-          "Le Golfe de Messenie",
+          "Le Golfe de Messénie",
           "Le Golfe de Laconie",
           "Le Golfe Argolique",
           "Le Golfe de Corinthe"
         ]
       },
       {
-        "inquiry": "Quel defile d'Epire servait de verrou strategique au nord a travers le Pinde vers Ioannina ?",
+        "inquiry": "Quel défilé d'Épire servait de verrou stratégique au nord à travers le Pinde vers Ioannina ?",
         "options": [
-          "Le Defile de Klisoura",
-          "Le Defile des Thermopyles",
+          "Le Défilé de Klisoura",
+          "Le Défilé des Thermopyles",
           "Le Col de Bralos",
           "Le Col de Roussa"
         ]
       },
       {
-        "inquiry": "Quel massif du nord du Peloponnese abrite le mont Chelmos et le celebre telescope Aristarque ?",
+        "inquiry": "Quel massif du nord du Péloponnèse abrite le mont Chelmos et le célèbre télescope Aristarque ?",
         "options": [
           "Les Monts Aroania",
-          "Le Mont Taygete",
+          "Le Mont Taygète",
           "Le Mont Parnon",
-          "Les Monts du Menale"
+          "Les Monts du Ménale"
         ]
       },
       {
-        "inquiry": "Quel haut plateau du centre du Peloponnese est celebre dans la poesie bucolique comme un paradis pastoral idyllique ?",
+        "inquiry": "Quel haut plateau du centre du Péloponnèse est célèbre dans la poésie bucolique comme un paradis pastoral idyllique ?",
         "options": [
           "L'Arcadie",
           "Le Magne",
           "L'Argolide",
-          "L'Elide"
+          "L'Élide"
         ]
       },
       {
         "inquiry": "Quelle montagne d'Arcadie abritait selon le mythe le sanctuaire de Pan et accueille aujourd'hui une station de ski ?",
         "options": [
-          "Le Mont Menale",
-          "Le Mont Taygete",
+          "Le Mont Ménale",
+          "Le Mont Taygète",
           "Le Mont Smolikas",
           "Le Mont Olympe"
         ]
       },
       {
-        "inquiry": "Quel cours d'eau d'Arcadie s'engouffre dans une perte souterraine (katavothra) pres de Mantinee ?",
+        "inquiry": "Quel cours d'eau d'Arcadie s'engouffre dans une perte souterraine (katavothra) près de Mantinée ?",
         "options": [
           "L'Ophis",
           "L'Eurotas",
-          "L'Alphee",
-          "L'Acheloos"
+          "L'Alphée",
+          "L'Achéloos"
         ]
       },
       {
-        "inquiry": "Quel terme geologique grec designe les pertes et gouffres karstiques souterrains du Peloponnese et du Pinde ?",
+        "inquiry": "Quel terme géologique grec désigne les pertes et gouffres karstiques souterrains du Péloponnèse et du Pinde ?",
         "options": [
           "Les Katavothres (Ponors Karstiques)",
           "Les Calderas",
@@ -1604,16 +1604,16 @@
         ]
       },
       {
-        "inquiry": "Quel lac alpin de Corinthie a ete forme naturellement par un glissement de terrain du a un seisme en 1913 ?",
+        "inquiry": "Quel lac alpin de Corinthie a été formé naturellement par un glissement de terrain dû à un séisme en 1913 ?",
         "options": [
           "Le Lac Tsivlou",
           "Le Lac Stymphale",
           "Le Lac Doxa",
-          "Le Lac de Vouliagmeni"
+          "Le Lac de Vouliagméni"
         ]
       },
       {
-        "inquiry": "Quel lac artificiel pittoresque entoure de pins noirs en Corinthie abrite la chapelle Saint-Phanourios sur une langue de terre ?",
+        "inquiry": "Quel lac artificiel pittoresque entouré de pins noirs en Corinthie abrite la chapelle Saint-Phanourios sur une langue de terre ?",
         "options": [
           "Le Lac Doxa",
           "Le Lac du Ladon",
@@ -1622,25 +1622,25 @@
         ]
       },
       {
-        "inquiry": "Quel est le nom du palais homerique decouvert pres de Pylos, celebre pour ses tablettes en lineaire B ?",
+        "inquiry": "Quel est le nom du palais homérique découvert près de Pylos, célèbre pour ses tablettes en linéaire B ?",
         "options": [
           "Le Palais de Nestor",
           "Le Palais d'Agamemnon",
-          "Le Palais de Menelas",
+          "Le Palais de Ménélas",
           "Le Palais de Minos"
         ]
       },
       {
-        "inquiry": "Quelle plage en forme de fer a cheval pres de Pylos separe la mer Ionienne de la lagune de Gialova ?",
+        "inquiry": "Quelle plage en forme de fer à cheval près de Pylos sépare la mer Ionienne de la lagune de Gialova ?",
         "options": [
-          "La Plage de Voidokilia",
-          "La Plage d'Elafonisi",
+          "La Plage de Voïdokilia",
+          "La Plage d'Elafonissi",
           "La Plage de Simos",
           "La Plage de Navagio"
         ]
       },
       {
-        "inquiry": "Quelle lagune saumâtre du sud-ouest du Peloponnese est une halte essentielle pour les oiseaux migrateurs ?",
+        "inquiry": "Quelle lagune saumâtre du sud-ouest du Péloponnèse est une halte essentielle pour les oiseaux migrateurs ?",
         "options": [
           "La Lagune de Gialova",
           "La Lagune de Kotychi",
@@ -1649,97 +1649,97 @@
         ]
       },
       {
-        "inquiry": "Quel reptile rare, seul cameleon sauvage indigene d'Europe, survit autour de la lagune de Gialova ?",
+        "inquiry": "Quel reptile rare, seul caméléon sauvage indigène d'Europe, survit autour de la lagune de Gialova ?",
         "options": [
-          "Le Cameleon Africain",
-          "Le Gecko Mediterraneen",
+          "Le Caméléon Africain",
+          "Le Gecko Méditerranéen",
           "Le Varan du Nil",
           "La Cistude d'Europe"
         ]
       },
       {
-        "inquiry": "Quelle ile situee a la pointe sud de la peninsule de Malee est celebre pour ses eaux turquoises et la plage de Simos ?",
+        "inquiry": "Quelle île située à la pointe sud de la péninsule de Malée est célèbre pour ses eaux turquoise et la plage de Simos ?",
         "options": [
           "Elafonissos",
-          "Cythere (Kythira)",
+          "Cythère (Kythira)",
           "Spetses",
           "Hydra"
         ]
       },
       {
-        "inquiry": "Quelle cite antique engloutie remontant a 3 000 av. J.-C. repose sous l'eau au large d'Elafonissos en Laconie ?",
+        "inquiry": "Quelle cité antique engloutie remontant à 3 000 av. J.-C. repose sous l'eau au large d'Elafonissos en Laconie ?",
         "options": [
           "Pavlopetri",
-          "Heracleion",
+          "Héracléion",
           "Atlit Yam",
-          "Baies"
+          "Baïes"
         ]
       },
       {
-        "inquiry": "Quelle bourgade cotiere sur la rive est du Peloponnese est reputee pour ses falaises d'escalade rouges et ses aubergines Tsakoniennes ?",
+        "inquiry": "Quelle bourgade côtière sur la rive est du Péloponnèse est réputée pour ses falaises d'escalade rouges et ses aubergines tsakoniennes ?",
         "options": [
-          "Leonidio",
+          "Léonidio",
           "Monemvasia",
           "Nauplie",
-          "Gytheio"
+          "Gythio"
         ]
       },
       {
-        "inquiry": "Quel dialecte hellenique unique issu du dorien antique est encore parle dans les vallees isolees autour de Leonidio ?",
+        "inquiry": "Quel dialecte hellénique unique issu du dorien antique est encore parlé dans les vallées isolées autour de Léonidio ?",
         "options": [
           "Le Dialecte Tsakonien",
           "Le Griko",
           "Le Grec Pontique",
-          "Le Grec Cretois"
+          "Le Grec Crétois"
         ]
       },
       {
-        "inquiry": "Quel monastere historique agrippe a une falaise calcaire rouge surplombant la gorge de Leonidio est dedie a Saint Nicolas ?",
+        "inquiry": "Quel monastère historique agrippé à une falaise calcaire rouge surplombant la gorge de Léonidio est dédié à saint Nicolas ?",
         "options": [
-          "Le Monastere d'Elona",
-          "Le Monastere de Mega Spilaio",
-          "Le Monastere de Prodromos",
+          "Le Monastère d'Elona",
+          "Le Monastère de Méga Spiléo",
+          "Le Monastère de Prodromos",
           "Agia Lavra"
         ]
       },
       {
-        "inquiry": "Quel celebre monastere pres de Kalavryta, fonde en 362, est bati a l'entree d'une grotte du mont Chelmos ?",
+        "inquiry": "Quel célèbre monastère près de Kalavryta, fondé en 362, est bâti à l'entrée d'une grotte du mont Chelmos ?",
         "options": [
-          "Mega Spilaio",
+          "Méga Spiléo",
           "Agia Lavra",
-          "Le Monastere d'Elona",
+          "Le Monastère d'Elona",
           "Osios Loukas"
         ]
       },
       {
-        "inquiry": "Dans quel monastere pres de Kalavryta l'archeveque Germanos a-t-il hisse l'etendard declenchant l'independance grecque en 1821 ?",
+        "inquiry": "Dans quel monastère près de Kalavryta l'archevêque Germanos a-t-il hissé l'étendard déclenchant l'indépendance grecque en 1821 ?",
         "options": [
           "Agia Lavra",
-          "Mega Spilaio",
+          "Méga Spiléo",
           "Elona",
-          "Le Monastere de Mistra"
+          "Le Monastère de Mistra"
         ]
       },
       {
-        "inquiry": "Quelle gorge d'Arcadie occidentale est reputee pour ses moulins a eau et ses monasteres accroches a la falaise ?",
+        "inquiry": "Quelle gorge d'Arcadie occidentale est réputée pour ses moulins à eau et ses monastères accrochés à la falaise ?",
         "options": [
           "Les Gorges de Lousios",
           "Les Gorges de Vikos",
-          "Les Gorges du Vouraikos",
-          "Les Gorges de Nedon"
+          "Les Gorges du Vouraïkos",
+          "Les Gorges de Nédon"
         ]
       },
       {
-        "inquiry": "Quelle cite antique surplombant la gorge du Lousios fut fondee par Epaminondas comme capitale de la ligue arcadienne ?",
+        "inquiry": "Quelle cité antique surplombant la gorge du Lousios fut fondée par Épaminondas comme capitale de la ligue arcadienne ?",
         "options": [
-          "Megalopolis",
-          "Tegee",
-          "Mantinee",
+          "Mégalopolis",
+          "Tégée",
+          "Mantinée",
           "Gortys"
         ]
       },
       {
-        "inquiry": "Quel col a travers le Taygete relie Sparte en Laconie a Kalamata en Messenie par les gorges de Langada ?",
+        "inquiry": "Quel col à travers le Taygète relie Sparte en Laconie à Kalamata en Messénie par les gorges de Langada ?",
         "options": [
           "Le Col de Langada",
           "Le Col de Katara",
@@ -1748,34 +1748,34 @@
         ]
       },
       {
-        "inquiry": "Quel village aux tours de pierre perche dans le Magne profond est le symbole de l'architecture defensive maniate ?",
+        "inquiry": "Quel village aux tours de pierre perché dans le Magne profond est le symbole de l'architecture défensive maniote ?",
         "options": [
           "Vathia",
-          "Areopoli",
-          "Limeni",
-          "Gerolimenas"
+          "Aréopoli",
+          "Liméni",
+          "Gérolimenas"
         ]
       },
       {
-        "inquiry": "Quelle crique cotiere aux eaux turquoises dans le Magne etait le port d'Areopoli et le fief du clan Mavromichalis ?",
+        "inquiry": "Quelle crique côtière aux eaux turquoise dans le Magne était le port d'Aréopoli et le fief du clan Mavromichalis ?",
         "options": [
-          "Limeni",
-          "Gytheio",
+          "Liméni",
+          "Gythio",
           "Kardamyli",
           "Stoupa"
         ]
       },
       {
-        "inquiry": "Quel village marin du Magne exterieur au pied du Taygete fut la demeure de l'ecrivain britannique Patrick Leigh Fermor ?",
+        "inquiry": "Quel village marin du Magne extérieur au pied du Taygète fut la demeure de l'écrivain britannique Patrick Leigh Fermor ?",
         "options": [
           "Kardamyli",
           "Vathia",
-          "Gerolimenas",
+          "Gérolimenas",
           "Monemvasia"
         ]
       },
       {
-        "inquiry": "Quel est le cépage rouge emblematique cultive sur le haut plateau de Nemee dans le nord-est du Peloponnese ?",
+        "inquiry": "Quel est le cépage rouge emblématique cultivé sur le haut plateau de Némée dans le nord-est du Péloponnèse ?",
         "options": [
           "L'Agiorgitiko",
           "Le Xinomavro",
@@ -1784,7 +1784,7 @@
         ]
       },
       {
-        "inquiry": "Quel cépage blanc a peau rose tres aromatique est originaire du haut plateau de Mantinee en Arcadie ?",
+        "inquiry": "Quel cépage blanc à peau rose très aromatique est originaire du haut plateau de Mantinée en Arcadie ?",
         "options": [
           "Le Moschofilero",
           "Le Roditis",
@@ -1793,47 +1793,47 @@
         ]
       },
       {
-        "inquiry": "Quel bassin fluvial du nord-ouest du Peloponnese draine les monts Erymanthe et irrigue la plaine d'Elide ?",
+        "inquiry": "Quel bassin fluvial du nord-ouest du Péloponnèse draine les monts Érymanthe et irrigue la plaine d'Élide ?",
         "options": [
-          "Le Penee",
-          "L'Alphee",
+          "Le Pénée",
+          "L'Alphée",
           "L'Eurotas",
           "Le Ladon"
         ]
       },
       {
-        "inquiry": "Quel sanctuaire antique du nord-est du Peloponnese accueillait des jeux panhelleniques et conserve sa piste d'athletisme ?",
+        "inquiry": "Quel sanctuaire antique du nord-est du Péloponnèse accueillait des jeux panhelléniques et conserve sa piste d'athlétisme ?",
         "options": [
-          "Nemee",
+          "Némée",
           "Olympie",
           "Isthmia",
           "Delphes"
         ]
       },
       {
-        "inquiry": "Quel cap cotier sur le golfe Saronique face au Peloponnese est couronne par le temple en marbre de Poseidon ?",
+        "inquiry": "Quel cap côtier sur le golfe Saronique face au Péloponnèse est couronné par le temple en marbre de Poséidon ?",
         "options": [
           "Le Cap Sounion",
-          "Le Cap Malee",
+          "Le Cap Malée",
           "Le Cap Matapan",
           "Le Cap Akritas"
         ]
       },
       {
-        "inquiry": "Quelle ile du golfe Saronique au large de la cote est du Peloponnese est totalement sans voitures, n'utilisant que des ânes ?",
+        "inquiry": "Quelle île du golfe Saronique au large de la côte est du Péloponnèse est totalement sans voitures, n'utilisant que des ânes ?",
         "options": [
           "Hydra",
           "Spetses",
           "Poros",
-          "Egine"
+          "Égine"
         ]
       },
       {
-        "inquiry": "Quelle ile du golfe Argolique etait la patrie de l'heroine navale Laskarina Bouboulina lors de la guerre d'independance ?",
+        "inquiry": "Quelle île du golfe Argolique était la patrie de l'héroïne navale Laskarina Bouboulina lors de la guerre d'indépendance ?",
         "options": [
           "Spetses",
           "Hydra",
-          "Cythere",
+          "Cythère",
           "Salamine"
         ]
       },
@@ -1841,58 +1841,58 @@
         "inquiry": "Quel cours d'eau du massif du Pinde traverse le bassin de Metsovo et alimente le lac de barrage de l'Aoos ?",
         "options": [
           "L'Aoos",
-          "Le Voidomatis",
-          "L'Acheloos",
+          "Le Voïdomatis",
+          "L'Achéloos",
           "L'Arachthos"
         ]
       },
       {
-        "inquiry": "Quel fleuve naissant dans le Pinde traverse l'Epire et passe sous le celebre pont de pierre d'Arta ?",
+        "inquiry": "Quel fleuve naissant dans le Pinde traverse l'Épire et passe sous le célèbre pont de pierre d'Arta ?",
         "options": [
           "L'Arachthos",
-          "L'Acheloos",
+          "L'Achéloos",
           "Le Kalamas",
-          "L'Acheron"
+          "L'Achéron"
         ]
       },
       {
-        "inquiry": "Quel fleuve mythologique des Enfers prend sa source dans le sud-ouest du Pinde en Epire pres de son necromanteion ?",
+        "inquiry": "Quel fleuve mythologique des Enfers prend sa source dans le sud-ouest du Pinde en Épire près de son nékromanteion ?",
         "options": [
-          "L'Acheron",
+          "L'Achéron",
           "Le Styx",
           "Le Cocyte",
-          "Le Lethe"
+          "Le Léthé"
         ]
       },
       {
-        "inquiry": "Ou se trouve la cascade legendaire du Styx selon la geographie antique grecque ?",
+        "inquiry": "Où se trouve la cascade légendaire du Styx selon la géographie antique grecque ?",
         "options": [
-          "Sur le Mont Chelmos (Aroania) dans le Peloponnese",
-          "Sur le Mont Taygete",
+          "Sur le Mont Chelmos (Aroania) dans le Péloponnèse",
+          "Sur le Mont Taygète",
           "Sur le Mont Olympe",
           "Sur le Mont Pinde"
         ]
       },
       {
-        "inquiry": "Quel massif forme le prolongement le plus septentrional du Pinde a la frontiere entre la Grece et l'Albanie ?",
+        "inquiry": "Quel massif forme le prolongement le plus septentrional du Pinde à la frontière entre la Grèce et l'Albanie ?",
         "options": [
           "Les Monts Grammos",
           "Les Monts Rhodopes",
           "La Belasica",
-          "Le Pelion"
+          "Le Pélion"
         ]
       },
       {
-        "inquiry": "Quelle population de grands mammiferes carnivores en Grece a son habitat principal dans les forets isolees du Pinde ?",
+        "inquiry": "Quelle population de grands mammifères carnivores en Grèce a son habitat principal dans les forêts isolées du Pinde ?",
         "options": [
           "L'Ours Brun d'Eurasie",
           "Le Grizzly",
-          "L'Ours Noir d'Amerique",
-          "L'Ours a Collier"
+          "L'Ours Noir d'Amérique",
+          "L'Ours à Collier"
         ]
       },
       {
-        "inquiry": "Quelle espece d'ongule sauvage aux cornes recourbees peuple les falaises calcaires du Tymfi et du Smolikas ?",
+        "inquiry": "Quelle espèce d'ongulé sauvage aux cornes recourbées peuple les falaises calcaires du Tymfi et du Smolikas ?",
         "options": [
           "Le Chamois des Balkans",
           "Le Bouquetin des Alpes",
@@ -1901,111 +1901,111 @@
         ]
       },
       {
-        "inquiry": "Quelles falaises de gres spectaculaires au pied du Pinde pres de Kalabaka sont couronnees de monasteres byzantins ?",
+        "inquiry": "Quelles falaises de grès spectaculaires au pied du Pinde près de Kalambaka sont couronnées de monastères byzantins ?",
         "options": [
-          "Les Meteores",
+          "Les Météores",
           "Les Aiguilles de Vikos",
-          "Les Aiguilles du Taygete",
+          "Les Aiguilles du Taygète",
           "Les Dalles de Zagori"
         ]
       },
       {
-        "inquiry": "Quel theatre antique adosse au mont Parnasse a Delphes surplombe la vallee d'oliviers du Pleistos ?",
+        "inquiry": "Quel théâtre antique adossé au mont Parnasse à Delphes surplombe la vallée d'oliviers du Pleistos ?",
         "options": [
-          "Le Theatre de Delphes",
-          "Le Theatre d'Epidaure",
-          "Le Theatre d'Herode Atticus",
-          "Le Theatre de Dionysos"
+          "Le Théâtre de Delphes",
+          "Le Théâtre d'Épidaure",
+          "Le Théâtre d'Hérode Atticus",
+          "Le Théâtre de Dionysos"
         ]
       },
       {
-        "inquiry": "Quelle montagne dominant le golfe de Corinthe et Delphes etait dediee a Apollon et aux Muses ?",
+        "inquiry": "Quelle montagne dominant le golfe de Corinthe et Delphes était dédiée à Apollon et aux Muses ?",
         "options": [
           "Le Mont Parnasse",
-          "Le Mont Helicon",
-          "Le Mont Citheron",
-          "Le Mont Taygete"
+          "Le Mont Hélicon",
+          "Le Mont Cithéron",
+          "Le Mont Taygète"
         ]
       },
       {
-        "inquiry": "Quel est le nom de la citadelle mycenienne aux murs cyclopeens geants situee pres de Nauplie et vantee par Homere ?",
+        "inquiry": "Quel est le nom de la citadelle mycénienne aux murs cyclopéens géants située près de Nauplie et vantée par Homère ?",
         "options": [
           "Tirynthe",
-          "Mycenes",
-          "Midea",
-          "Trezene"
+          "Mycènes",
+          "Midéa",
+          "Trézène"
         ]
       },
       {
-        "inquiry": "Quel cap cotier termine le 'doigt' le plus occidental du Peloponnese en Messenie, au sud de Koroni ?",
+        "inquiry": "Quel cap côtier termine le « doigt » le plus occidental du Péloponnèse en Messénie, au sud de Koroni ?",
         "options": [
           "Le Cap Akritas",
-          "Le Cap Tenare",
-          "Le Cap Malee",
+          "Le Cap Ténare",
+          "Le Cap Malée",
           "Le Cap Kyllini"
         ]
       },
       {
-        "inquiry": "Quel est le nom de la spectaculaire cascade a vasques turquoises en Messenie pres de Pylos ?",
+        "inquiry": "Quel est le nom de la spectaculaire cascade à vasques turquoise en Messénie près de Pylos ?",
         "options": [
           "Les Cascades de Polilimnio",
-          "Les Cascades de la Neda",
+          "Les Cascades de la Néda",
           "Les Cascades de Nemouta",
           "Les Cascades de Drymonas"
         ]
       },
       {
-        "inquiry": "Quel cours d'eau de l'ouest du Peloponnese est traditionnellement decrit comme le seul fleuve grec au nom mythologique feminin ?",
+        "inquiry": "Quel cours d'eau de l'ouest du Péloponnèse est traditionnellement décrit comme le seul fleuve grec au nom mythologique féminin ?",
         "options": [
-          "La Neda",
-          "L'Alphee",
+          "La Néda",
+          "L'Alphée",
           "L'Eurotas",
           "Le Ladon"
         ]
       },
       {
-        "inquiry": "Quel port naturel du sud du Peloponnese etait la base navale et le debouche maritime de l'ancienne Sparte ?",
+        "inquiry": "Quel port naturel du sud du Péloponnèse était la base navale et le débouché maritime de l'ancienne Sparte ?",
         "options": [
-          "Gytheio",
+          "Gythio",
           "Kalamata",
           "Monemvasia",
           "Nauplie"
         ]
       },
       {
-        "inquiry": "Quel îlot relie a Gytheio par une digue etait le premier refuge mythologique de Pâris et Helene de Troie ?",
+        "inquiry": "Quel îlot relié à Gythio par une digue était le premier refuge mythologique de Pâris et Hélène de Troie ?",
         "options": [
-          "Cranae (Marathonisi)",
+          "Cranaé (Marathonisi)",
           "Bourtzi",
           "Elafonissos",
           "Spetsopoula"
         ]
       },
       {
-        "inquiry": "Quelle fosse de subduction au sud-ouest du Peloponnese abrite la fosse de Calypso, point le plus profond de Mediterranee ?",
+        "inquiry": "Quelle fosse de subduction au sud-ouest du Péloponnèse abrite la fosse de Calypso, point le plus profond de la Méditerranée ?",
         "options": [
-          "La Fosse Hellenique",
-          "La Fosse Tyrrhenienne",
+          "La Fosse Hellénique",
+          "La Fosse Tyrrhénienne",
           "La Fosse de Chypre",
           "La Fosse Adriatique"
         ]
       },
       {
-        "inquiry": "Quelle est la profondeur mesuree de la fosse de Calypso en mer Ionienne au large de Pylos ?",
+        "inquiry": "Quelle est la profondeur mesurée de la fosse de Calypso en mer Ionienne au large de Pylos ?",
         "options": [
-          "5 267 Metres",
-          "2 100 Metres",
-          "3 850 Metres",
-          "8 200 Metres"
+          "Environ 5 267 mètres",
+          "Environ 2 100 mètres",
+          "Environ 3 850 mètres",
+          "Environ 8 200 mètres"
         ]
       },
       {
-        "inquiry": "Quel massif de Corinthie etait selon la mythologie le lieu de naissance du dieu Hermes dans une caverne sacree ?",
+        "inquiry": "Quel massif de Corinthie était selon la mythologie le lieu de naissance du dieu Hermès dans une caverne sacrée ?",
         "options": [
-          "Le Mont Cyllene",
-          "Le Mont Taygete",
+          "Le Mont Cyllène",
+          "Le Mont Taygète",
           "Le Mont Aroania",
-          "Le Mont Erymanthe"
+          "Le Mont Érymanthe"
         ]
       }
     ]
