@@ -42,7 +42,7 @@
       "inquiry": "What is the primary function of the proprietary protocol known as WDS-Link?",
       "options": [
         "Secure cross-node state synchronization",
-        "High-speed video compression",
+        "High-speed lossless video compression for streams",
         "Raw disk imaging over local networks",
         "Decentralized cryptocurrency mining"
       ],
@@ -108,7 +108,7 @@
       "inquiry": "How does World Delta Systems handle secure authentication across distributed nodes?",
       "options": [
         "Elliptic-curve cryptographic tokens",
-        "Basic HTTP Basic Authentication",
+        "Plain HTTP Basic Authentication headers",
         "Static pre-shared IP lists",
         "Centralized LDAP directory queries"
       ],
@@ -241,7 +241,7 @@
       "options": [
         "Backward-compatible semantic versioning",
         "Forced downtime schema restructuring",
-        "Manual client-side migration scripts",
+        "Manual client-side data migration scripts",
         "Automatic data truncation on conflict"
       ],
       "score": 0,
@@ -250,7 +250,7 @@
     {
       "inquiry": "What is the primary function of the 'Delta-Router' module?",
       "options": [
-        "Directing network packets to optimal cluster nodes",
+        "Directing packets to optimal cluster nodes",
         "Managing external web traffic firewall rules",
         "Balancing internal CPU thread allocation",
         "Routing physical hardware shipment logs"
@@ -371,7 +371,7 @@
     {
       "inquiry": "What is the primary function of the 'Delta-Cache' layer?",
       "options": [
-        "Accelerating frequent read operations via in-memory indexing",
+        "In-memory indexing of frequent reads",
         "Storing temporary transaction logs on disk",
         "Caching web browser assets for users",
         "Holding user session tokens securely"
@@ -437,9 +437,9 @@
     {
       "inquiry": "What is the primary function of the 'WDS-Auditor' tool?",
       "options": [
-        "Generating compliance and security access reports",
+        "Generating compliance and access reports",
         "Checking network cable connectivity",
-        "Monitoring CPU temperature thresholds",
+        "Monitoring CPU and GPU temperature thresholds",
         "Analyzing user typing speed"
       ],
       "score": 0,
@@ -481,8 +481,8 @@
     {
       "inquiry": "What testing methodology is heavily utilized during the development of World Delta Systems core features?",
       "options": [
-        "Property-based testing and deterministic simulation",
-        "Randomized black-box UI testing",
+        "Property-based and simulation testing",
+        "Randomized black-box UI testing on real devices",
         "Manual exploratory walkthroughs",
         "End-user beta feedback loops"
       ],
@@ -514,7 +514,7 @@
     {
       "inquiry": "What is the primary purpose of the 'WDS-Gateway' component?",
       "options": [
-        "Translating external REST and gRPC requests into internal cluster protocols",
+        "Translating REST and gRPC calls internally",
         "Routing physical mail to company offices",
         "Managing internal employee VPN access",
         "Filtering spam emails from corporate servers"
@@ -625,7 +625,7 @@
       "inquiry": "What is the primary function of the proprietary algorithm known as 'DeltaMesh' within World Delta Systems' architecture?",
       "options": [
         "Dynamic routing and fault tolerance",
-        "Data compression and archiving",
+        "Data compression and cold-storage archiving",
         "User authentication and biometrics",
         "Graphical interface rendering"
       ],
@@ -811,7 +811,7 @@
     {
       "inquiry": "What specific database management system does World Delta Systems utilize natively for its transaction logs?",
       "options": [
-        "A custom append-only distributed log engine",
+        "A custom append-only log engine",
         "PostgreSQL with custom extensions",
         "Apache Cassandra",
         "RocksDB"
@@ -1021,7 +1021,7 @@
       "inquiry": "What is the primary role of the 'DeltaMetrics' analytics dashboard provided to enterprise clients?",
       "options": [
         "Resource utilization and performance tracking",
-        "Financial cost forecasting and billing",
+        "Financial cost forecasting and monthly billing",
         "User behavior and clickstream analysis",
         "Security threat intelligence reporting"
       ],
@@ -1139,7 +1139,7 @@
         "inquiry": "Quelle est la fonction principale du protocole propriétaire connu sous le nom de WDS-Link ?",
         "options": [
           "La synchronisation sécurisée des états inter-nœuds",
-          "La compression vidéo haute vitesse",
+          "La compression vidéo sans perte à haute vitesse pour les flux",
           "L'imagerie de disques bruts sur réseaux locaux",
           "Le minage de cryptomonnaie décentralisé"
         ]
@@ -1193,7 +1193,7 @@
         "inquiry": "Comment World Delta Systems gère-t-il l'authentification sécurisée sur les nœuds distribués ?",
         "options": [
           "Des jetons cryptographiques à courbe elliptique",
-          "Une authentification HTTP de base",
+          "Des en-têtes d'authentification HTTP de base",
           "Des listes d'adresses IP statiques pré-partagées",
           "Des requêtes d'annuaire LDAP centralisées"
         ]
@@ -1302,14 +1302,14 @@
         "options": [
           "Un versionnement sémique rétrocompatible",
           "Une restructuration de schéma avec interruption forcée",
-          "Des scripts de migration manuels côté client",
+          "Des scripts manuels de migration de données côté client",
           "Une troncature automatique des données en cas de conflit"
         ]
       },
       {
         "inquiry": "Quelle est la fonction principale du module 'Delta-Router' ?",
         "options": [
-          "L'acheminement des paquets réseau vers les nœuds de cluster optimaux",
+          "L'acheminement des paquets vers les nœuds optimaux",
           "La gestion des règles de pare-feu du trafic web externe",
           "L'équilibrage de l'allocation des threads CPU internes",
           "L'acheminement des journaux d'expédition de matériel physique"
@@ -1408,7 +1408,7 @@
       {
         "inquiry": "Quelle est la fonction principale de la couche 'Delta-Cache' ?",
         "options": [
-          "L'accélération des opérations de lecture fréquentes via l'indexation en mémoire",
+          "L'indexation en mémoire des lectures fréquentes",
           "Le stockage des journaux de transactions temporaires sur disque",
           "La mise en cache des actifs de navigateur web pour les utilisateurs",
           "La conservation sécurisée des jetons de session utilisateur"
@@ -1462,9 +1462,9 @@
       {
         "inquiry": "Quelle est la fonction principale de l'outil 'WDS-Auditor' ?",
         "options": [
-          "La génération de rapports de conformité et d'accès à la sécurité",
+          "La génération de rapports de conformité et d'accès",
           "La vérification de la connectivité des câbles réseau",
-          "La surveillance des seuils de température du CPU",
+          "La surveillance des seuils de température du CPU et du GPU",
           "L'analyse de la vitesse de frappe de l'utilisateur"
         ]
       },
@@ -1498,7 +1498,7 @@
       {
         "inquiry": "Quelle méthodologie de test est fortement utilisée lors du développement des fonctionnalités de base de World Delta Systems ?",
         "options": [
-          "Les tests basés sur les propriétés et la simulation déterministe",
+          "Les tests par propriétés et par simulation",
           "Les tests d'interface utilisateur en boîte noire aléatoires",
           "Les visites exploratoires manuelles",
           "Les boucles de rétroaction bêta des utilisateurs finaux"
@@ -1525,7 +1525,7 @@
       {
         "inquiry": "Quel est l'objectif principal du composant 'WDS-Gateway' ?",
         "options": [
-          "La traduction des requêtes REST et gRPC externes en protocoles de cluster internes",
+          "La traduction des appels REST et gRPC en interne",
           "L'acheminement du courrier physique vers les bureaux de l'entreprise",
           "La gestion de l'accès VPN des employés internes",
           "Le filtrage des e-mails indésirables des serveurs d'entreprise"
@@ -1616,7 +1616,7 @@
         "inquiry": "Quelle est la fonction principale de l'algorithme propriétaire connu sous le nom de « DeltaMesh » au sein de l'architecture de World Delta Systems ?",
         "options": [
           "Routage dynamique et tolérance aux pannes",
-          "Compression et archivage des données",
+          "Compression des données et archivage à froid",
           "Authentification des utilisateurs et biométrie",
           "Rendu d'interface graphique"
         ]
@@ -1768,7 +1768,7 @@
       {
         "inquiry": "Quel système de gestion de base de données spécifique World Delta Systems utilise-t-il de manière native pour ses journaux de transactions ?",
         "options": [
-          "Un moteur de journal distribué personnalisé à écriture seule",
+          "Un moteur de journal maison en ajout seul",
           "PostgreSQL avec des extensions personnalisées",
           "Apache Cassandra",
           "RocksDB"
@@ -1940,7 +1940,7 @@
         "inquiry": "Quel est le rôle principal du tableau de bord analytique « DeltaMetrics » fourni aux clients professionnels ?",
         "options": [
           "Suivi de l'utilisation des ressources et des performances",
-          "Prévision des coûts financiers et facturation",
+          "Prévision des coûts financiers et facturation mensuelle",
           "Analyse du comportement des utilisateurs et des flux de clics",
           "Rapports de renseignement sur les menaces de sécurité"
         ]

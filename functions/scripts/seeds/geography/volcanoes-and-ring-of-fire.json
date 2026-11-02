@@ -64,9 +64,9 @@
       "inquiry": "What is the name of the high-velocity current of hot gas, ash, and rock that flows down the flanks of a volcano during an explosive eruption?",
       "options": [
         "Pyroclastic density current",
-        "Lahare",
+        "Lahar",
         "Pahoehoe",
-        "Lava fountain"
+        "Basaltic lava fountain curtain"
       ],
       "score": 0,
       "total": 0
@@ -129,8 +129,8 @@
     {
       "inquiry": "Which scale is commonly used to quantify the explosiveness of volcanic eruptions based on volume and plume height?",
       "options": [
-        "Volcanic Explosivity Index (VEI)",
-        "Richter Scale",
+        "Volcanic Explosivity Index",
+        "Richter Local Magnitude Scale",
         "Mercalli Intensity Scale",
         "Moment Magnitude Scale"
       ],
@@ -217,7 +217,7 @@
     {
       "inquiry": "Which New Zealand volcanic island tragically erupted in December 2019 while tourists were visiting?",
       "options": [
-        "Whakaari (White Island)",
+        "Whakaari",
         "Rangitoto Island",
         "Mount Ruapehu",
         "Taranaki"
@@ -338,7 +338,7 @@
     {
       "inquiry": "What specific tectonic boundary type is primarily responsible for creating the deep ocean trenches found along the Ring of Fire?",
       "options": [
-        "Convergent boundary (subduction zone)",
+        "Convergent boundary",
         "Divergent boundary",
         "Transform fault boundary",
         "Passive continental margin"
@@ -459,7 +459,7 @@
     {
       "inquiry": "Which remote Pacific island group, famous for its giant stone moai statues, is of volcanic origin and sits near the East Pacific Rise?",
       "options": [
-        "Easter Island (Rapa Nui)",
+        "Easter Island",
         "Galapagos Islands",
         "Juan Fernández Islands",
         "Marquesas Islands"
@@ -525,7 +525,7 @@
     {
       "inquiry": "Which Pacific island arc is famously associated with deep trenches, frequent earthquakes, and devastating volcanic activity in Japan?",
       "options": [
-        "Japanese Archipelago arc",
+        "Japanese arc",
         "Aleutian arc",
         "Philippine arc",
         "Sunda arc"
@@ -657,9 +657,9 @@
     {
       "inquiry": "What is the scale used by volcanologists to measure the explosivity of volcanic eruptions based on volume and height?",
       "options": [
-        "Volcanic Explosivity Index (VEI)",
+        "Volcanic Explosivity Index",
         "Richter Scale",
-        "Mercalli Intensity Scale",
+        "Modified Mercalli Intensity Scale",
         "Moment Magnitude Scale"
       ],
       "score": 0,
@@ -668,7 +668,7 @@
     {
       "inquiry": "What term describes the slow, creeping movement of tectonic plates that can trigger silent earthquakes?",
       "options": [
-        "Aseismic slip / creep",
+        "Aseismic creep",
         "Subduction rollback",
         "Slab pull",
         "Ridge push"
@@ -757,9 +757,9 @@
       "inquiry": "What is the name of the underwater volcano near Tonga whose massive 2022 eruption produced the highest atmospheric plume ever recorded?",
       "options": [
         "Hunga Tonga-Hunga Ha'apai",
-        "Kick 'em Jenny",
+        "Kick 'em Jenny of Grenada",
         "Loihi Seamount",
-        "Axiial Seamount"
+        "Axial Seamount"
       ],
       "score": 0,
       "total": 0
@@ -822,7 +822,7 @@
     {
       "inquiry": "What geological process causes magma to rise through the Earth's crust at divergent boundaries?",
       "options": [
-        "Upwelling of mantle material due to crustal separation",
+        "Mantle upwelling as plates separate",
         "Subduction of dense oceanic lithosphere",
         "Continental collision and crustal thickening",
         "Impact of extraterrestrial meteorites"
@@ -1031,7 +1031,7 @@
     {
       "inquiry": "What is the main driving force that causes magma to ascend and erupt from volcanoes?",
       "options": [
-        "Expansion and release of dissolved gases under decreasing pressure",
+        "Expansion of dissolved gases as pressure drops",
         "Gravitational pull from the Moon and Sun",
         "Centrifugal force from Earth's rotation",
         "Magnetic attraction between iron-rich minerals"
@@ -1078,7 +1078,7 @@
         "Juan de Fuca Plate",
         "Pacific Plate",
         "Cocos Plate",
-        "Nazca Plate"
+        "Philippine Sea Plate"
       ],
       "score": 0,
       "total": 0
@@ -1159,7 +1159,7 @@
           "Courant de densité pyroclastique",
           "Lahar",
           "Pahoehoe",
-          "Fontaine de lave"
+          "Rideau de fontaines de lave basaltique"
         ]
       },
       {
@@ -1210,8 +1210,8 @@
       {
         "inquiry": "Quelle échelle est couramment utilisée pour quantifier l'explosivité des éruptions volcaniques en fonction du volume et de la hauteur du panache ?",
         "options": [
-          "Indice d'explosivité volcanique (IEV)",
-          "Échelle de Richter",
+          "Indice d'explosivité volcanique",
+          "Échelle de magnitude locale de Richter",
           "Échelle d'intensité de Mercalli",
           "Échelle de magnitude du moment"
         ]
@@ -1282,7 +1282,7 @@
       {
         "inquiry": "Quelle île volcanique néo-zélandaise est entrée en éruption tragique en décembre 2019 alors que des touristes étaient en visite ?",
         "options": [
-          "Whakaari (White Island)",
+          "Whakaari",
           "Île Rangitoto",
           "Mont Ruapehu",
           "Taranaki"
@@ -1381,7 +1381,7 @@
       {
         "inquiry": "Quel type de limite tectonique spécifique est principalement responsable de la création des fosses océaniques profondes trouvées le long de la ceinture de feu ?",
         "options": [
-          "Limite convergente (zone de subduction)",
+          "Limite convergente",
           "Limite divergente",
           "Limite de faille transformante",
           "Marge continentale passive"
@@ -1480,7 +1480,7 @@
       {
         "inquiry": "Quel groupe d'îles isolé du Pacifique, célèbre pour ses statues de pierre géantes moai, est d'origine volcanique et se trouve près de la dorsale Est-Pacifique ?",
         "options": [
-          "Île de Pâques (Rapa Nui)",
+          "Île de Pâques",
           "Îles Galápagos",
           "Îles Juan Fernández",
           "Îles Marquises"
@@ -1534,7 +1534,7 @@
       {
         "inquiry": "Quel arc insulaire du Pacifique est célèbrement associé à des fosses profondes, des séismes fréquents et une activité volcanique dévastatrice au Japon ?",
         "options": [
-          "Arc de l'archipel japonais",
+          "Arc japonais",
           "Arc aléoutien",
           "Arc philippin",
           "Arc de la Sonde"
@@ -1642,16 +1642,16 @@
       {
         "inquiry": "Quelle est l'échelle utilisée par les volcanologues pour mesurer l'explosivité des éruptions volcaniques en fonction du volume et de la hauteur ?",
         "options": [
-          "Indice d'explosivité volcanique (VEI)",
+          "Indice d'explosivité volcanique",
           "Échelle de Richter",
-          "Échelle d'intensité de Mercalli",
+          "Échelle d'intensité de Mercalli modifiée",
           "Échelle de magnitude du moment"
         ]
       },
       {
         "inquiry": "Quel terme décrit le mouvement lent et rampant des plaques tectoniques pouvant déclencher des séismes silencieux ?",
         "options": [
-          "Glissement asismique / fluage",
+          "Fluage asismique",
           "Recul de subduction",
           "Traction de la plaque",
           "Poussée de la dorsale"
@@ -1724,7 +1724,7 @@
         "inquiry": "Quel est le nom du volcan sous-marin près des Tonga dont l'énorme éruption de 2022 a produit le plus haut panache atmosphérique jamais enregistré ?",
         "options": [
           "Hunga Tonga-Hunga Ha'apai",
-          "Kick 'em Jenny",
+          "Kick 'em Jenny à la Grenade",
           "Mont sous-marin Loihi",
           "Mont sous-marin Axial"
         ]
@@ -1777,9 +1777,9 @@
       {
         "inquiry": "Quel processus géologique fait remonter le magma à travers la croûte terrestre au niveau des frontières divergentes ?",
         "options": [
-          "Remontée de matériel mantellique due à la séparation de la croûte",
+          "Remontée du manteau lors de l'écartement des plaques",
           "Subduction de lithosphère océanique dense",
-          "Collision continentale et épaississement crustal",
+          "Collision continentale et épaississement de la croûte",
           "Impact de météorites extraterrestres"
         ]
       },
@@ -1948,7 +1948,7 @@
       {
         "inquiry": "Quelle est la principale force motrice qui fait monter le magma et l'amène à faire éruption des volcans ?",
         "options": [
-          "Expansion et libération des gaz dissous sous une pression décroissante",
+          "Expansion des gaz dissous lorsque la pression baisse",
           "Attraction gravitationnelle de la Lune et du Soleil",
           "Force centrifuge due à la rotation de la Terre",
           "Attraction magnétique entre les minéraux riches en fer"
@@ -1987,7 +1987,7 @@
           "Plaque de Juan de Fuca",
           "Plaque pacifique",
           "Plaque de Cocos",
-          "Plaque de Nazca"
+          "Plaque de la mer des Philippines"
         ]
       },
       {

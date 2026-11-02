@@ -19,7 +19,7 @@
     {
       "inquiry": "What is the Arabic etymology of the name 'Guadalquivir' from the Al-Andalus period?",
       "options": [
-        "Wadi al-Kabir (The Great River)",
+        "Wadi al-Kabir",
         "Wadi al-Ahmar",
         "Wadi al-Hajarah",
         "Wadi al-Dahab"
@@ -52,7 +52,7 @@
     {
       "inquiry": "Into which body of water does the Guadalquivir River discharge at Sanlúcar de Barrameda?",
       "options": [
-        "Gulf of Cádiz (Atlantic Ocean)",
+        "Gulf of Cádiz",
         "Mediterranean Sea",
         "Strait of Gibraltar",
         "Alboran Sea"
@@ -206,9 +206,9 @@
     {
       "inquiry": "Which critically endangered feline species, the rarest cat in the world, finds its vital conservation stronghold in Doñana and the Sierra Morena?",
       "options": [
-        "Iberian lynx (Lynx pardinus)",
+        "Iberian lynx",
         "Eurasian lynx",
-        "Wildcat",
+        "European wildcat",
         "Ocelot"
       ],
       "score": 0,
@@ -217,10 +217,10 @@
     {
       "inquiry": "Which magnificent bird of prey endemic to the Iberian Peninsula nests in the cork oaks and stone pines of Doñana?",
       "options": [
-        "Spanish imperial eagle (Aquila adalberti)",
+        "Spanish imperial eagle",
         "Golden eagle",
         "Bonelli's eagle",
-        "Booted eagle"
+        "Short-toed snake eagle"
       ],
       "score": 0,
       "total": 0
@@ -242,7 +242,7 @@
         "Romería de El Rocío",
         "Feria de Abril",
         "Semana Santa",
-        "Fiesta de los Patios"
+        "Fiesta de los Patios de Córdoba"
       ],
       "score": 0,
       "total": 0
@@ -261,9 +261,9 @@
     {
       "inquiry": "Which Portuguese navigator sailing for Spain departed from the Guadalquivir in 1519 to lead the first circumnavigation of the Earth?",
       "options": [
-        "Ferdinand Magellan (and Juan Sebastián Elcano)",
+        "Ferdinand Magellan",
         "Christopher Columbus",
-        "Vasco da Gama",
+        "Juan Rodríguez Cabrillo",
         "Amerigo Vespucci"
       ],
       "score": 0,
@@ -274,7 +274,7 @@
       "options": [
         "Casa de la Contratación",
         "Consulado del Mar",
-        "Consejo de Indias",
+        "Real y Supremo Consejo de Indias",
         "Real Audiencia"
       ],
       "score": 0,
@@ -283,7 +283,7 @@
     {
       "inquiry": "What historic building in Seville, adjacent to the Cathedral, houses the immense archival records of the Spanish Empire in the Americas?",
       "options": [
-        "General Archive of the Indies (Archivo General de Indias)",
+        "Archive of the Indies",
         "Hospital de los Venerables",
         "Real Casa de la Moneda",
         "Palacio de San Telmo"
@@ -294,7 +294,7 @@
     {
       "inquiry": "Which ancient Roman bridge with 16 arches spans the Guadalquivir in front of the Great Mosque in Córdoba?",
       "options": [
-        "Roman Bridge of Córdoba (Puente Romano)",
+        "Puente Romano",
         "Puente de San Rafael",
         "Puente de Miraflores",
         "Puente de Alcolea"
@@ -316,7 +316,7 @@
     {
       "inquiry": "What extraordinary forest of hundreds of bicolored red-and-white double arches defines the interior of the Mezquita of Córdoba?",
       "options": [
-        "Hypostyle prayer hall of the Mosque-Cathedral",
+        "Hypostyle hall",
         "Court of the Oranges",
         "Mihrab dome",
         "Capilla Villaviciosa"
@@ -360,7 +360,7 @@
     {
       "inquiry": "Which ancient Moorish fortress in Baños de la Encina in the Sierra Morena foothills is one of the oldest preserved castles in Europe, built in 968 AD?",
       "options": [
-        "Burgalimar Castle (Baños de la Encina)",
+        "Burgalimar Castle",
         "Castillo de Santa Catalina",
         "Castillo de Belalcázar",
         "Alcazaba of Jaén"
@@ -426,7 +426,7 @@
     {
       "inquiry": "What agricultural commodity dominates the landscape of the upper Guadalquivir basin in Jaén, making it the olive oil capital of the world?",
       "options": [
-        "Olive oil (Sea of Olives / Mar de Olivos)",
+        "Olive oil",
         "Wine grapes",
         "Sunflowers",
         "Citrus fruit"
@@ -448,8 +448,8 @@
     {
       "inquiry": "Which natural park in the eastern headwaters of the Guadalquivir is the largest protected natural area in Spain and second largest in Europe?",
       "options": [
-        "Sierras de Cazorla, Segura y Las Villas Natural Park",
-        "Sierra Nevada National Park",
+        "Sierras de Cazorla, Segura y Las Villas",
+        "Sierra Nevada National and Natural Park",
         "Sierra de Grazalema",
         "Doñana National Park"
       ],
@@ -539,7 +539,7 @@
         "Treasure of El Carambolo",
         "Treasure of Villena",
         "Treasure of Aliseda",
-        "Guarrazar Treasure"
+        "Visigothic Treasure of Guarrazar"
       ],
       "score": 0,
       "total": 0
@@ -547,9 +547,9 @@
     {
       "inquiry": "What traditional cold raw vegetable soup made of tomatoes, peppers, cucumbers, garlic, and olive oil is the signature culinary export of the Guadalquivir lowlands?",
       "options": [
-        "Gazpacho andaluz (and Salmorejo cordobés)",
-        "Ajo blanco",
-        "Pisto",
+        "Gazpacho andaluz",
+        "Ajo blanco malagueño",
+        "Pisto manchego",
         "Escalivada"
       ],
       "score": 0,
@@ -561,7 +561,7 @@
         "Salmorejo cordobés",
         "Gazpacho andaluz",
         "Porra antequerana",
-        "Ajoblanco"
+        "Ajoblanco de Málaga"
       ],
       "score": 0,
       "total": 0
@@ -580,7 +580,7 @@
     {
       "inquiry": "What world-famous cured ham is produced from free-range black Iberian pigs roaming the oak dehesas of the Sierra Morena?",
       "options": [
-        "Jamón Ibérico de Bellota (Jabugo)",
+        "Jamón Ibérico",
         "Jamón Serrano",
         "Prosciutto di Parma",
         "Presunto de Chaves"
@@ -604,7 +604,7 @@
       "options": [
         "Gruta de las Maravillas",
         "Cueva de Nerja",
-        "Cueva del Viento",
+        "Cueva de los Murciélagos",
         "Grutas de San José"
       ],
       "score": 0,
@@ -624,7 +624,7 @@
     {
       "inquiry": "What oak species provides the primary sweet acorn crop that fattens Iberian pigs during the autumn montanera season?",
       "options": [
-        "Holm oak (Quercus ilex)",
+        "Holm oak",
         "English oak",
         "Cork oak only",
         "Turkey oak"
@@ -635,7 +635,7 @@
     {
       "inquiry": "Which oak species harvested every nine to ten years for its thick bark is abundant throughout the humid valleys of Sierra Morena?",
       "options": [
-        "Cork oak (Quercus suber)",
+        "Cork oak",
         "Holm oak",
         "Pyrenean oak",
         "Lusitanian oak"
@@ -657,10 +657,10 @@
     {
       "inquiry": "Why is the Río Tinto studied by NASA and planetary scientists as an analogue for life on Mars?",
       "options": [
-        "Extremophile chemolithoautotrophic bacteria thrive in heavy-metal, highly acidic conditions",
-        "Boiling hydrothermal waters",
-        "High salinity without oxygen",
-        "Subglacial methane venting"
+        "Acid-loving microbes thrive in its metal-rich water",
+        "Its boiling hydrothermal springs mimic Martian volcanism",
+        "High salinity without any dissolved oxygen",
+        "Subglacial methane venting along its bed"
       ],
       "score": 0,
       "total": 0
@@ -668,9 +668,9 @@
     {
       "inquiry": "Which catastrophic ecological accident occurred along the Guadiamar River tributary in 1998, threatening the Doñana wetlands?",
       "options": [
-        "Doñana disaster (Aznalcóllar mine tailings dam breach)",
+        "Aznalcóllar mine spill",
         "Río Tinto spill",
-        "Prestige spill",
+        "Prestige oil spill",
         "Algeciras refinery explosion"
       ],
       "score": 0,
@@ -679,8 +679,8 @@
     {
       "inquiry": "What green corridor was established along the Guadiamar River following environmental remediation of the 1998 mining spill?",
       "options": [
-        "Guadiamar Green Corridor (Corredor Verde del Guadiamar)",
-        "Doñana Ecological Way",
+        "Guadiamar Green Corridor",
+        "Doñana Ecological Greenway",
         "Via Verde de la Sierra",
         "Parque del Alamillo"
       ],
@@ -690,10 +690,10 @@
     {
       "inquiry": "Which natural park in the Sierra Morena north of Seville is celebrated for dramatic fossil limestone karst and the Cerro del Hierro?",
       "options": [
-        "Sierra Norte de Sevilla Natural Park",
+        "Sierra Norte de Sevilla",
         "Sierra de Andújar",
         "Despeñaperros",
-        "Sierra Mágina"
+        "Sierras Subbéticas de Córdoba"
       ],
       "score": 0,
       "total": 0
@@ -712,7 +712,7 @@
     {
       "inquiry": "Which famous hilltop sanctuary in the Sierra de Andújar attracts tens of thousands of pilgrims on the last Sunday of April?",
       "options": [
-        "Sanctuary of Our Lady of the Head (Virgen de la Cabeza)",
+        "Virgen de la Cabeza",
         "Ermita del Rocío",
         "Basílica de la Macarena",
         "Santuario de la Fuensanta"
@@ -723,7 +723,7 @@
     {
       "inquiry": "Which heroic defense of the Virgen de la Cabeza sanctuary took place during the Spanish Civil War between 1936 and 1937?",
       "options": [
-        "Siege of the Santuario de la Virgen de la Cabeza",
+        "Siege of the Cabeza Sanctuary",
         "Siege of the Alcázar of Toledo",
         "Battle of the Ebro",
         "Siege of Madrid"
@@ -745,7 +745,7 @@
     {
       "inquiry": "Which Spanish general led the combined forces that defeated General Dupont at the Battle of Bailén?",
       "options": [
-        "Francisco Javier Castaños",
+        "Francisco Castaños",
         "Baldomero Espartero",
         "Ramón María Narváez",
         "José de Palafox"
@@ -789,9 +789,9 @@
     {
       "inquiry": "Which natural park in the Sierra Norte features travertine limestone water terraces known as the Cascadas del Huéznar?",
       "options": [
-        "Cascadas del Huéznar Natural Monument",
+        "Cascadas del Huéznar",
         "Torcal de Antequera",
-        "Garganta Verde",
+        "Garganta Verde de Zahara",
         "Río Chillar"
       ],
       "score": 0,
@@ -822,10 +822,10 @@
     {
       "inquiry": "What world-renowned annual spring festival in May sees residents of Córdoba open their flower-draped residential courtyards to visitors?",
       "options": [
-        "Fiesta de los Patios de Córdoba",
+        "Fiesta de los Patios",
         "Feria de Mayo",
         "Cruces de Mayo",
-        "Cata del Vino"
+        "Cata del Vino Montilla-Moriles"
       ],
       "score": 0,
       "total": 0
@@ -856,7 +856,7 @@
       "inquiry": "What medieval Jewish quarter in Córdoba preserves a 14th-century Mudéjar synagogue, one of only three surviving in Spain?",
       "options": [
         "La Judería of Córdoba",
-        "Santa Cruz in Seville",
+        "Barrio de Santa Cruz in Seville",
         "Albaicín in Granada",
         "Call of Girona"
       ],
@@ -888,8 +888,8 @@
     {
       "inquiry": "Which Catholic queen ordered the noisily creaking waterwheel of the Albolafia in Córdoba dismantled because it disturbed her sleep?",
       "options": [
-        "Isabella I of Castile",
-        "Juana the Mad",
+        "Isabella of Castile",
+        "Juana the Mad of Castile",
         "Catherine of Aragon",
         "Maria of Aragon"
       ],
@@ -899,7 +899,7 @@
     {
       "inquiry": "What famous 18th-century royal tobacco factory in Seville was the largest industrial stone building in Europe and the setting for Bizet's 'Carmen'?",
       "options": [
-        "Royal Tobacco Factory of Seville (Real Fábrica de Tabacos)",
+        "Royal Tobacco Factory",
         "Casa de la Moneda",
         "Hospital de las Cinco Llagas",
         "Atarazanas Reales"
@@ -954,9 +954,9 @@
     {
       "inquiry": "What traditional horse race takes place annually every August directly on the tidal ocean beach of Sanlúcar de Barrameda at the river mouth?",
       "options": [
-        "Horse Races of Sanlúcar (Carreras de caballos de Sanlúcar)",
+        "Sanlúcar Horse Races",
         "Palio of Siena",
-        "Feria del Caballo",
+        "Feria del Caballo de Jerez",
         "Rocío cavalcade"
       ],
       "score": 0,
@@ -1020,7 +1020,7 @@
     {
       "inquiry": "Which Iberian cattle breed adapted to the wetland terrain roams freely in the marshes of the lower Guadalquivir?",
       "options": [
-        "Mostrenca cattle (Vaca marismeña)",
+        "Mostrenca cattle",
         "Retinta cattle",
         "Fighting bull (Toro de lidia)",
         "Avileña"
@@ -1120,7 +1120,7 @@
       {
         "inquiry": "Quelle est l'étymologie arabe du nom 'Guadalquivir' datant de la période d'Al-Andalus ?",
         "options": [
-          "Wadi al-Kabir (Le Grand Fleuve)",
+          "Wadi al-Kabir",
           "Wadi al-Ahmar",
           "Wadi al-Hajarah",
           "Wadi al-Dahab"
@@ -1147,7 +1147,7 @@
       {
         "inquiry": "Dans quelle étendue marine le Guadalquivir se jette-t-il à Sanlúcar de Barrameda ?",
         "options": [
-          "Golfe de Cadix (Océan Atlantique)",
+          "Golfe de Cadix",
           "Mer Méditerranée",
           "Détroit de Gibraltar",
           "Mer d'Alboran"
@@ -1219,7 +1219,7 @@
       {
         "inquiry": "Quelle place monumentale de Séville construite pour l'Exposition ibéro-américaine de 1929 est ceinte d'un canal en demi-cercle ?",
         "options": [
-          "Place d'Espagne (Plaza de España)",
+          "Place d'Espagne",
           "Plaza de América",
           "Plaza Nueva",
           "Plaza del Triunfo"
@@ -1273,7 +1273,7 @@
       {
         "inquiry": "Quel félin sauvage emblématique menacé d'extinction possède son bastion vital de reproduction dans le parc de Doñana et la Sierra Morena ?",
         "options": [
-          "Lynx ibérique (Lynx pardinus)",
+          "Lynx ibérique",
           "Lynx boréal",
           "Chat forestier",
           "Ocelot"
@@ -1282,10 +1282,10 @@
       {
         "inquiry": "Quel grand rapace endémique de la péninsule ibérique niche dans les chênes-lièges et pins parasols de Doñana ?",
         "options": [
-          "Aigle ibérique (Aquila adalberti)",
+          "Aigle ibérique",
           "Aigle royal",
           "Aigle de Bonelli",
-          "Aigle botté"
+          "Circaète Jean-le-Blanc"
         ]
       },
       {
@@ -1303,7 +1303,7 @@
           "Romería d'El Rocío",
           "Feria d'Avril",
           "Semaine Sainte",
-          "Fête des Patios"
+          "Fête des Patios de Cordoue"
         ]
       },
       {
@@ -1318,9 +1318,9 @@
       {
         "inquiry": "Quel navigateur au service de l'Espagne est parti du Guadalquivir en 1519 pour accomplir le premier tour du monde achevé par Elcano ?",
         "options": [
-          "Fernand de Magellan (et Juan Sebastián Elcano)",
+          "Fernand de Magellan",
           "Christophe Colomb",
-          "Vasco de Gama",
+          "Juan Rodríguez Cabrillo",
           "Amerigo Vespucci"
         ]
       },
@@ -1329,14 +1329,14 @@
         "options": [
           "Casa de la Contratación",
           "Consulat de la Mer",
-          "Conseil des Indes",
+          "Conseil royal et suprême des Indes",
           "Real Audiencia"
         ]
       },
       {
         "inquiry": "Quel édifice Renaissance voisin de la cathédrale de Séville conserve les inestimables archives manuscrites de l'Empire espagnol aux Amériques ?",
         "options": [
-          "Archives générales des Indes (Archivo General de Indias)",
+          "Archives des Indes",
           "Hôpital des Vénérables",
           "Hôtel des Monnaies",
           "Palais de San Telmo"
@@ -1345,7 +1345,7 @@
       {
         "inquiry": "Quel pont antique romain à 16 arches franchit le Guadalquivir devant la grande mosquée de Cordoue ?",
         "options": [
-          "Pont romain de Cordoue (Puente Romano)",
+          "Pont romain",
           "Pont San Rafael",
           "Pont Miraflores",
           "Pont d'Alcolea"
@@ -1363,7 +1363,7 @@
       {
         "inquiry": "Quelle forêt féerique de colonnes de marbre et d'arcades bicolores rouges et blanches caractérise la salle de prière de la Mezquita de Cordoue ?",
         "options": [
-          "Salle hypostyle de la mosquée-cathédrale",
+          "Salle hypostyle",
           "Cour des Orangers",
           "Coupole du Mihrab",
           "Chapelle Villaviciosa"
@@ -1399,7 +1399,7 @@
       {
         "inquiry": "Quelle forteresse omeyyade en pisé bâtie en 968 dans la province de Jaén est l'un des plus anciens châteaux conservés d'Europe ?",
         "options": [
-          "Château de Burgalimar (Baños de la Encina)",
+          "Château de Burgalimar",
           "Château de Santa Catalina",
           "Château de Belalcázar",
           "Alcazaba de Jaén"
@@ -1426,7 +1426,7 @@
       {
         "inquiry": "Quel col montagneux sur la ligne de crête au sud de Grenade est le lieu légendaire où le dernier roi maure Boabdil pleura son royaume perdu ?",
         "options": [
-          "Col du Dernier Soupir du Maure (Puerto del Suspiro del Moro)",
+          "Col du Soupir du Maure",
           "Défilé de Despeñaperros",
           "Puerto de la Mora",
           "Paso de las Palomas"
@@ -1453,8 +1453,8 @@
       {
         "inquiry": "Quelle culture agricole tapisse le paysage vallonné du haut Guadalquivir de millions d'arbres, formant la 'mer d'oliviers' de Jaén ?",
         "options": [
-          "L'huile d'olive (Mar de Olivos)",
-          "La vigne",
+          "L'huile d'olive",
+          "Les raisins de cuve",
           "Le tournesol",
           "Les agrumes"
         ]
@@ -1471,8 +1471,8 @@
       {
         "inquiry": "Quel parc naturel abritant les sources du Guadalquivir est le plus vaste espace naturel protégé d'Espagne ?",
         "options": [
-          "Parc naturel des Sierras de Cazorla, Segura et Las Villas",
-          "Parc national de la Sierra Nevada",
+          "Sierras de Cazorla, Segura et Las Villas",
+          "Parc national et naturel de la Sierra Nevada",
           "Sierra de Grazalema",
           "Parc national de Doñana"
         ]
@@ -1480,7 +1480,7 @@
       {
         "inquiry": "Quelle plante carnivore endémique poussant sur les parois calcaires suintantes de la Sierra de Cazorla est célèbre chez les botanistes ?",
         "options": [
-          "Pinguicula vallisneriifolia (Grasselette de Cazorla)",
+          "Pinguicula vallisneriifolia",
           "Centaurea cazorlensis",
           "Narcissus longispathus",
           "Viola cazorlensis"
@@ -1546,25 +1546,25 @@
           "Trésor d'El Carambolo",
           "Trésor de Villena",
           "Trésor d'Aliseda",
-          "Trésor de Guarrazar"
+          "Trésor wisigothique de Guarrazar"
         ]
       },
       {
         "inquiry": "Quelle soupe froide traditionnelle à base de tomates fraîches, concombres, ail et huile d'olive est la signature du bassin du Guadalquivir ?",
         "options": [
-          "Gaspacho andalou (et Salmorejo cordouan)",
-          "Ajo blanco",
-          "Pisto",
+          "Gaspacho andalou",
+          "Ajo blanco malagueño",
+          "Pisto manchego",
           "Escalivada"
         ]
       },
       {
         "inquiry": "Quelle soupe froide onctueuse typique de Cordoue à base de tomates, mie de pain, ail et huile d'olive est garnie d'œufs durs et de jambon cru ?",
         "options": [
-          "Salmorejo cordouan (Salmorejo cordobés)",
+          "Salmorejo cordouan",
           "Gaspacho andalou",
           "Porra antequerana",
-          "Ajoblanco"
+          "Ajoblanco de Málaga"
         ]
       },
       {
@@ -1579,7 +1579,7 @@
       {
         "inquiry": "Quel jambon d'exception provient de porcs ibériques noirs élevés en liberté dans les forêts de chênes (dehesas) de la Sierra Morena ?",
         "options": [
-          "Jambon ibérique de Bellota (Jabugo)",
+          "Jambon ibérique",
           "Jambon Serrano",
           "Jambon de Parme",
           "Presunto de Chaves"
@@ -1597,9 +1597,9 @@
       {
         "inquiry": "Quelle grotte naturelle remarquable creusée sous la colline du château d'Aracena abrite des lacs souterrains turquoise et des stalactites ?",
         "options": [
-          "Grotte des Merveilles (Gruta de las Maravillas)",
+          "Grotte des Merveilles",
           "Grotte de Nerja",
-          "Grotte du Vent",
+          "Grotte des Chauves-Souris",
           "Grottes de San José"
         ]
       },
@@ -1615,7 +1615,7 @@
       {
         "inquiry": "Quelle essence de chêne fournit les glands doux très riches en acide oléique indispensables à l'engraissement des porcs ibériques (montanera) ?",
         "options": [
-          "Chêne vert (Quercus ilex)",
+          "Chêne vert",
           "Chêne pédonculé",
           "Chêne-liège uniquement",
           "Chêne chevelu"
@@ -1624,7 +1624,7 @@
       {
         "inquiry": "Quel arbre forestier exploité tous les dix ans pour son écorce isolante peuple les vallées fraîches de la Sierra Morena ?",
         "options": [
-          "Chêne-liège (Quercus suber)",
+          "Chêne-liège",
           "Chêne vert",
           "Chêne des Pyrénées",
           "Chêne rouvre"
@@ -1642,26 +1642,26 @@
       {
         "inquiry": "Pourquoi le bassin du Río Tinto est-il étudié par la NASA comme modèle pour la recherche de vie passée sur Mars ?",
         "options": [
-          "Des bactéries extrémophiles chimio-lithotrophes prospèrent dans des eaux très acides riches en fer",
-          "Ses eaux hydrothermales bouillent",
-          "Une salinité extrême sans oxygène",
-          "Des émanations de méthane sous glace"
+          "Des microbes acidophiles vivent dans ses eaux riches en métaux",
+          "Ses sources hydrothermales bouillantes imitent le volcanisme martien",
+          "Une salinité extrême sans aucun oxygène dissous",
+          "Des émanations de méthane sous la glace de son lit"
         ]
       },
       {
         "inquiry": "Quelle catastrophe écologique a menacé Doñana en 1998 lors de la rupture de la digue du bassin de décantation de la mine d'Aznalcóllar ?",
         "options": [
-          "Catastrophe d'Aznalcóllar (désastre de Doñana)",
+          "Catastrophe d'Aznalcóllar",
           "Pollution du Río Tinto",
           "Marée noire du Prestige",
-          "Explosion d'Algésiras"
+          "Explosion de la raffinerie d'Algésiras"
         ]
       },
       {
         "inquiry": "Quel corridor biologique protégé a été créé le long du Guadiamar pour restaurer la continuité écologique vers Doñana après 1998 ?",
         "options": [
-          "Corridor vert du Guadiamar (Corredor Verde del Guadiamar)",
-          "Voie écologique de Doñana",
+          "Corridor vert du Guadiamar",
+          "Voie verte écologique de Doñana",
           "Via Verde de la Sierra",
           "Parc de l'Alamillo"
         ]
@@ -1669,10 +1669,10 @@
       {
         "inquiry": "Quel parc naturel de la Sierra Morena au nord de Séville abrite le site géologique spectaculaire du Cerro del Hierro ?",
         "options": [
-          "Parc naturel de la Sierra Norte de Séville",
+          "Sierra Norte de Séville",
           "Sierra d'Andújar",
           "Despeñaperros",
-          "Sierra Mágina"
+          "Sierras Subbéticas de Cordoue"
         ]
       },
       {
@@ -1687,7 +1687,7 @@
       {
         "inquiry": "Quel sanctuaire perché sur un piton rocheux dans la Sierra d'Andújar accueille un pèlerinage médiéval spectaculaire en avril ?",
         "options": [
-          "Sanctuaire de la Virgen de la Cabeza",
+          "Virgen de la Cabeza",
           "Ermita del Rocío",
           "Basilique de la Macarena",
           "Sanctuaire de la Fuensanta"
@@ -1696,10 +1696,10 @@
       {
         "inquiry": "Quel siège tragique de la guerre d'Espagne s'est déroulé dans le sanctuaire de la Virgen de la Cabeza entre 1936 et 1937 ?",
         "options": [
-          "Siège du sanctuaire de la Virgen de la Cabeza",
+          "Siège du sanctuaire de la Cabeza",
           "Siège de l'Alcázar de Tolède",
           "Bataille de l'Èbre",
-          "Siège de Madrid"
+          "Siège de la ville de Madrid"
         ]
       },
       {
@@ -1714,7 +1714,7 @@
       {
         "inquiry": "Quel général espagnol commandait les troupes victorieuses face au général Dupont lors de la bataille de Bailén ?",
         "options": [
-          "Francisco Javier Castaños",
+          "Francisco Castaños",
           "Baldomero Espartero",
           "Ramón María Narváez",
           "José de Palafox"
@@ -1742,7 +1742,7 @@
         "inquiry": "Quelle cascade impressionnante de 40 mètres tombe en voile d'eau sur des strates rocheuses plissées près d'Aldeaquemada ?",
         "options": [
           "Cascada de la Cimbarra",
-          "Cascade du Río Mundo",
+          "Nacimiento del Río Mundo",
           "Cascade de Huéznar",
           "Chorro de Valdecuevas"
         ]
@@ -1750,9 +1750,9 @@
       {
         "inquiry": "Quel monument naturel de cascades pétrifiantes et de travertins karstiques est niché au cœur de la Sierra Norte de Séville ?",
         "options": [
-          "Cascades du Huéznar (Cascadas del Huéznar)",
+          "Cascades du Huéznar",
           "Torcal d'Antequera",
-          "Garganta Verde",
+          "Garganta Verde de Zahara",
           "Río Chillar"
         ]
       },
@@ -1768,7 +1768,7 @@
       {
         "inquiry": "Quel palais aristocratique de Cordoue est surnommé le musée des patios avec ses douze cours intérieures fleuries ?",
         "options": [
-          "Palais de Viana (Palacio de Viana)",
+          "Palais de Viana",
           "Maison des Ceas",
           "Palais des Congrès",
           "Palais de Benamejí"
@@ -1777,10 +1777,10 @@
       {
         "inquiry": "Quel festival printanier classé au patrimoine immatériel de l'UNESCO invite à visiter les cours privées fleuries de géraniums à Cordoue ?",
         "options": [
-          "Fête des Patios de Cordoue (Fiesta de los Patios)",
+          "Fête des Patios",
           "Feria de Mayo",
           "Fête des Croix de Mai",
-          "Cata del Vino"
+          "Cata del Vino Montilla-Moriles"
         ]
       },
       {
@@ -1805,7 +1805,7 @@
         "inquiry": "Quel quartier historique aux ruelles blanchies à la chaux à Cordoue abrite l'une des trois synagogues médiévales préservées d'Espagne ?",
         "options": [
           "La Judería de Cordoue",
-          "Santa Cruz à Séville",
+          "Barrio de Santa Cruz à Séville",
           "Albaicín à Grenade",
           "Call de Gérone"
         ]
@@ -1831,8 +1831,8 @@
       {
         "inquiry": "Quelle reine d'Espagne a ordonné d'arrêter la grande noria de la Albolafia à Cordoue car ses grincements troublaient son sommeil ?",
         "options": [
-          "Isabelle la Catholique",
-          "Jeanne la Folle",
+          "Isabelle de Castille",
+          "Jeanne la Folle de Castille",
           "Catherine d'Aragon",
           "Marie d'Aragon"
         ]
@@ -1840,7 +1840,7 @@
       {
         "inquiry": "Quelle manufacture royale de tabac du XVIIIe siècle à Séville, l'un des plus vastes bâtiments d'Espagne, sert de cadre à l'opéra 'Carmen' ?",
         "options": [
-          "Manufacture royale de tabac de Séville",
+          "Real Fábrica de Tabacos",
           "Hôtel des Monnaies",
           "Hôpital des Cinq Plaies",
           "Chantiers navals royaux"
@@ -1849,8 +1849,8 @@
       {
         "inquiry": "Quels arsenaux médiévaux gothiques fondés en 1252 par Alphonse X sur les berges du fleuve construisaient les galères royales ?",
         "options": [
-          "Chantiers navals royaux de Séville (Reales Atarazanas)",
-          "Drassanes de Barcelone",
+          "Reales Atarazanas de Séville",
+          "Reales Drassanes de Barcelone",
           "Arsenal de Venise",
           "Arsenaux du Ferrol"
         ]
@@ -1885,9 +1885,9 @@
       {
         "inquiry": "Quelle course hippique historique se dispute chaque été sur le sable mouillé de la plage de Sanlúcar de Barrameda à marée basse ?",
         "options": [
-          "Courses de chevaux de Sanlúcar",
+          "Courses de Sanlúcar",
           "Palio de Sienne",
-          "Feria du Cheval",
+          "Feria du Cheval de Jerez",
           "Chevauchée du Rocío"
         ]
       },
@@ -1921,7 +1921,7 @@
       {
         "inquiry": "Quelle race équine semi-sauvage autochtone des marais de Doñana vit en hardes libres depuis des millénaires ?",
         "options": [
-          "Cheval marismeño (Caballo marismeño)",
+          "Cheval marismeño",
           "Cheval de Retuerta",
           "Pur-sang espagnol",
           "Asturcón"
@@ -1939,9 +1939,9 @@
       {
         "inquiry": "Quelle race bovine primitive adaptée aux marécages vit à l'état semi-sauvage dans les marais du bas Guadalquivir ?",
         "options": [
-          "Vache marismeña (Vaca marismeña / Mostrenca)",
+          "Vache marismeña",
           "Vache retinta",
-          "Taureau de combat",
+          "Taureau de combat (toro de lidia)",
           "Avileña"
         ]
       },
@@ -1993,7 +1993,7 @@
       {
         "inquiry": "Quel plateau ondulé couvert d'oliveraies et d'haciendas à l'ouest de Séville offre un panorama réputé sur la capitale andalouse ?",
         "options": [
-          "L'Aljarafe (El Aljarafe)",
+          "El Aljarafe",
           "La Campiña",
           "Sierra Norte",
           "Vega del Guadalquivir"
@@ -2002,7 +2002,7 @@
       {
         "inquiry": "Quelle tour médiévale octogonale emblématique veille sur le quartier nord de Cordoue depuis le début du XVe siècle ?",
         "options": [
-          "Tour de la Malmuerta (Torre de la Malmuerta)",
+          "Tour de la Malmuerta",
           "Tour de la Calahorra",
           "Tour de l'Argent",
           "Tour de l'Or"

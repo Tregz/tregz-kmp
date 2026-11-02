@@ -19,7 +19,7 @@
     {
       "inquiry": "What natural post-glacial geological process continues to lift the Lake Mälaren basin relative to sea level?",
       "options": [
-        "Post-glacial isostatic rebound",
+        "Isostatic rebound",
         "Subduction uplift",
         "Volcanic rifting",
         "Tectonic plate collision"
@@ -52,7 +52,7 @@
     {
       "inquiry": "What Scandinavian term designates the small, rocky islands and islets abundant in the Stockholm archipelago and Mälaren?",
       "options": [
-        "Skerries (skär)",
+        "Skerries",
         "Fjords",
         "Sounds",
         "Moraines"
@@ -63,7 +63,7 @@
     {
       "inquiry": "Which island in Lake Mälaren was the site of the Viking Age trading town and proto-urban settlement founded around 750 AD?",
       "options": [
-        "Björkö (Birka)",
+        "Björkö",
         "Adelsö",
         "Lovön",
         "Ekerö"
@@ -74,7 +74,7 @@
     {
       "inquiry": "Which neighboring island to Birka served as the royal estate and administrative seat of early Swedish kings?",
       "options": [
-        "Adelsö (Hovgården)",
+        "Adelsö",
         "Lovön",
         "Färingsö",
         "Munsö"
@@ -129,10 +129,10 @@
     {
       "inquiry": "What world-renowned national collection is housed inside Gripsholm Castle?",
       "options": [
-        "National Portrait Gallery of Sweden",
+        "National Portrait Gallery",
         "Vasa Ship Relics",
         "Royal Armoury",
-        "Nordic Viking Hoards"
+        "Swedish Viking Age silver hoards"
       ],
       "score": 0,
       "total": 0
@@ -360,8 +360,8 @@
     {
       "inquiry": "Which municipal landmark featuring a 106-meter tower stands at the eastern tip of Kungsholmen on Riddarfjärden?",
       "options": [
-        "Stockholm City Hall (Stadshuset)",
-        "Stockholm Palace",
+        "Stockholm City Hall",
+        "Stockholm Royal Palace (Kungliga slottet)",
         "Nordic Museum",
         "Kaknästornet"
       ],
@@ -481,7 +481,7 @@
     {
       "inquiry": "What is the average salinity characteristic of the Baltic Sea waters outside Stockholm's archipelago?",
       "options": [
-        "Brackish water (about 6 to 8 practical salinity units)",
+        "Brackish (about 6 to 8 psu)",
         "Hypersaline (over 40 psu)",
         "Fully marine oceanic (35 psu)",
         "Pure fresh water (0 psu)"
@@ -558,7 +558,7 @@
     {
       "inquiry": "What public right codified in Swedish law grants universal access to wander, moor boats, and forage across the archipelagos?",
       "options": [
-        "Allemansrätten (Right of public access)",
+        "Allemansrätten",
         "Jantelagen",
         "Lagom",
         "Skärgårdslagen"
@@ -615,7 +615,7 @@
       "options": [
         "Unfinished banquet hall",
         "Royal chapel",
-        "Armoury cellar",
+        "Vaulted armoury cellars",
         "Clock tower"
       ],
       "score": 0,
@@ -690,7 +690,7 @@
     {
       "inquiry": "Which famous Swedish sculptor established his cliffside studio and sculpture park overlooking Saltsjön on Lidingö?",
       "options": [
-        "Carl Milles (Millesgården)",
+        "Carl Milles",
         "Anders Zorn",
         "Carl Larsson",
         "Bruno Liljefors"
@@ -723,7 +723,7 @@
     {
       "inquiry": "Which southernmost island of the Stockholm archipelago features Sweden's oldest operational lighthouse, built in 1689?",
       "options": [
-        "Landsort (Öja)",
+        "Landsort",
         "Utö",
         "Nåttarö",
         "Gotska Sandön"
@@ -756,8 +756,8 @@
     {
       "inquiry": "Why did Birger Jarl establish Stockholm at the mouth of Lake Mälaren in the 13th century?",
       "options": [
-        "To control trade and protect Mälaren from piratical Baltic raids",
-        "To drill for geothermal energy",
+        "To control trade and block pirate raids",
+        "To drill for geothermal energy beneath the islands",
         "To build a deep-sea whaling station",
         "To construct copper mines"
       ],
@@ -767,8 +767,8 @@
     {
       "inquiry": "Which predatory fish native to Lake Mälaren is known for its sharp teeth and aggressive ambush behavior among reed beds?",
       "options": [
-        "Northern pike (Esox lucius)",
-        "Burbot",
+        "Northern pike",
+        "Freshwater burbot",
         "Asp",
         "Tench"
       ],
@@ -778,9 +778,9 @@
     {
       "inquiry": "Which migratory salmonid ascends the Norrström rapids directly in front of the Royal Palace and Parliament in central Stockholm?",
       "options": [
-        "Sea trout and Atlantic salmon",
-        "Arctic char",
-        "Grayling",
+        "Sea trout and salmon",
+        "Arctic char and grayling",
+        "Rainbow trout",
         "Lake trout"
       ],
       "score": 0,
@@ -812,7 +812,7 @@
       "inquiry": "Which tree species forms the iconic boreal coniferous forests bordering Lake Mälaren and the inner archipelago?",
       "options": [
         "Scots pine and Norway spruce",
-        "Silver birch only",
+        "Silver birch and European aspen",
         "European beech",
         "English oak"
       ],
@@ -822,8 +822,8 @@
     {
       "inquiry": "Which deciduous tree marks the southern boreo-nemoral transition zone flourishing on islands like Lovön and Djurgården?",
       "options": [
-        "Pedunculate oak (Quercus robur)",
-        "Siberian larch",
+        "Pedunculate oak",
+        "Siberian larch (Larix sibirica)",
         "Norway maple",
         "Scots pine"
       ],
@@ -866,7 +866,7 @@
     {
       "inquiry": "Which pair of islands in Lake Mälaren are crossed by the Essingeleden motorway bypass west of central Stockholm?",
       "options": [
-        "Stora Essingen and Lilla Essingen",
+        "Stora and Lilla Essingen",
         "Lovön and Färingsö",
         "Skeppsholmen and Kastellholmen",
         "Kärsön and Björkö"
@@ -966,7 +966,7 @@
       "inquiry": "What large inland province surrounding northern and western Lake Mälaren is considered the heartland of Svealand?",
       "options": [
         "Uppland and Västmanland",
-        "Småland",
+        "Småland and Östergötland",
         "Värmland",
         "Blekinge"
       ],
@@ -990,7 +990,7 @@
         "South Kvarken and Åland Sea",
         "Kattegat",
         "Skagerrak",
-        "Fehmarn Belt"
+        "Fehmarn Belt and Bay of Kiel"
       ],
       "score": 0,
       "total": 0
@@ -1009,7 +1009,7 @@
     {
       "inquiry": "What popular winter sport is practiced extensively on the cleared black ice tracks of Lake Mälaren?",
       "options": [
-        "Tour skating (långfärdsskridskor)",
+        "Tour skating",
         "Curling on lakes",
         "Bobsleigh",
         "Ice surfing"
@@ -1020,10 +1020,10 @@
     {
       "inquiry": "What is the typical tidal range experienced in the Baltic Sea and Lake Mälaren archipelagos?",
       "options": [
-        "Microtidal (less than a few centimeters)",
+        "Microtidal (a few centimeters)",
         "Macrotidal (over 10 meters)",
         "Mesotidal (about 3 meters)",
-        "Variable up to 8 meters"
+        "Variable, up to 8 meters at spring tide"
       ],
       "score": 0,
       "total": 0
@@ -1031,7 +1031,7 @@
     {
       "inquiry": "What natural factor causes sea level variations in the Stockholm archipelago instead of lunar tides?",
       "options": [
-        "Atmospheric air pressure and wind surges",
+        "Air pressure and wind",
         "Underwater volcanic vents",
         "Glacial calving waves",
         "Tsunami waves"
@@ -1042,7 +1042,7 @@
     {
       "inquiry": "Which historic botanical garden and research institute sits on the shores of Brunnsviken in northern Stockholm?",
       "options": [
-        "Bergius Botanic Garden (Bergianska trädgården)",
+        "Bergius Botanic Garden",
         "Linnaean Garden",
         "Uppsala Botanical Garden",
         "Gothenburg Botanical Garden"
@@ -1053,10 +1053,10 @@
     {
       "inquiry": "What national park in Sweden established in 1995 is the world's first National City Park, protecting the royal parks around Mälaren's outlets?",
       "options": [
-        "Royal National City Park (Kungliga nationalstadsparken)",
+        "Royal National City Park",
         "Abisko National Park",
         "Sarek National Park",
-        "Tyresta National Park"
+        "Tyresta National Park and Reserve"
       ],
       "score": 0,
       "total": 0
@@ -1075,7 +1075,7 @@
     {
       "inquiry": "What traditional timber house paint made from copper mining byproducts colors the cottages across the Mälaren archipelago?",
       "options": [
-        "Falu red (Falu rödfärg)",
+        "Falu red",
         "Prussian blue",
         "Gotland yellow",
         "Ochre white"
@@ -1097,7 +1097,7 @@
     {
       "inquiry": "What is the ancient geological term for the continuous landmass of Fennoscandia encompassing Lake Mälaren and the Baltic skerries?",
       "options": [
-        "Baltic Shield (Fennoscandian Shield)",
+        "Baltic Shield",
         "Laurentian Shield",
         "Angara Shield",
         "Guiana Shield"
@@ -1120,7 +1120,7 @@
       {
         "inquiry": "Quel processus géologique post-glaciaire continue de soulever le bassin du lac Mälaren par rapport au niveau marin ?",
         "options": [
-          "Rebond isostatique post-glaciaire",
+          "Rebond isostatique",
           "Soulèvement par subduction",
           "Rifting volcanique",
           "Collision de plaques tectoniques"
@@ -1147,7 +1147,7 @@
       {
         "inquiry": "Quel terme scandinave désigne les petits îlots et écueils rocheux typiques de l'archipel de Stockholm et du lac Mälaren ?",
         "options": [
-          "Skerries (skär)",
+          "Skerries",
           "Fjords",
           "Sounds",
           "Moraines"
@@ -1156,7 +1156,7 @@
       {
         "inquiry": "Quelle île du lac Mälaren abritait le comptoir commercial proto-urbain viking fondé vers 750 après J.-C. ?",
         "options": [
-          "Björkö (Birka)",
+          "Björkö",
           "Adelsö",
           "Lovön",
           "Ekerö"
@@ -1165,7 +1165,7 @@
       {
         "inquiry": "Quelle île voisine de Birka servait de domaine royal et de résidence aux premiers rois de Suède ?",
         "options": [
-          "Adelsö (Hovgården)",
+          "Adelsö",
           "Lovön",
           "Färingsö",
           "Munsö"
@@ -1210,10 +1210,10 @@
       {
         "inquiry": "Quelle prestigieuse collection nationale est abritée à l'intérieur du château de Gripsholm ?",
         "options": [
-          "Galerie nationale de portraits de Suède",
+          "Galerie nationale de portraits",
           "Reliques du navire Vasa",
           "Armurerie royale",
-          "Trésors vikings nordiques"
+          "Trésors d'argent vikings de Suède"
         ]
       },
       {
@@ -1399,8 +1399,8 @@
       {
         "inquiry": "Quel édifice municipal emblématique coiffé d'une tour de 106 mètres domine Riddarfjärden à l'est de Kungsholmen ?",
         "options": [
-          "Hôtel de ville de Stockholm (Stadshuset)",
-          "Palais royal de Stockholm",
+          "Hôtel de ville de Stockholm",
+          "Palais royal de Stockholm (Kungliga slottet)",
           "Musée nordique",
           "Tour de Kaknäs"
         ]
@@ -1498,7 +1498,7 @@
       {
         "inquiry": "Quelle est la salinité moyenne caractéristique des eaux de la Baltique au large de l'archipel de Stockholm ?",
         "options": [
-          "Eau saumâtre (environ 6 à 8 PSU)",
+          "Eau saumâtre (6 à 8 PSU)",
           "Hypersaline (plus de 40 PSU)",
           "Océanique normale (35 PSU)",
           "Eau douce pure (0 PSU)"
@@ -1561,7 +1561,7 @@
       {
         "inquiry": "Quel droit coutumier garanti par la loi suédoise autorise chacun à naviguer, accoster et bivouaquer dans les îles ?",
         "options": [
-          "Allemansrätten (Droit d'accès à la nature)",
+          "Allemansrätten",
           "Jantelagen",
           "Lagom",
           "Skärgårdslagen"
@@ -1606,9 +1606,9 @@
       {
         "inquiry": "Quelle pièce remarquable du château de Skokloster est restée inachevée à la mort de Wrangel en 1676, avec les outils de menuiserie d'époque ?",
         "options": [
-          "Grande salle de banquet inachevée",
+          "Salle de banquet inachevée",
           "Chapelle royale",
-          "Cave de l'armurerie",
+          "Caves voûtées de l'armurerie",
           "Tour de l'horloge"
         ]
       },
@@ -1669,7 +1669,7 @@
       {
         "inquiry": "Quel célèbre sculpteur suédois a fondé son atelier et son parc de statues dominant la baie de Saltsjön sur l'île de Lidingö ?",
         "options": [
-          "Carl Milles (Millesgården)",
+          "Carl Milles",
           "Anders Zorn",
           "Carl Larsson",
           "Bruno Liljefors"
@@ -1696,7 +1696,7 @@
       {
         "inquiry": "Quelle île à l'extrémité sud de l'archipel de Stockholm abrite le plus ancien phare opérationnel de Suède, érigé en 1689 ?",
         "options": [
-          "Landsort (Öja)",
+          "Landsort",
           "Utö",
           "Nåttarö",
           "Gotska Sandön"
@@ -1723,8 +1723,8 @@
       {
         "inquiry": "Pourquoi Birger Jarl a-t-il fondé Stockholm au débouché du lac Mälaren au XIIIe siècle ?",
         "options": [
-          "Pour contrôler le commerce et fermer le lac aux raids de pirates baltes",
-          "Pour forer de l'énergie géothermique",
+          "Pour contrôler le commerce et bloquer les pirates",
+          "Pour forer de l'énergie géothermique sous les îles",
           "Pour créer une base baleinière",
           "Pour exploiter des mines de cuivre"
         ]
@@ -1732,7 +1732,7 @@
       {
         "inquiry": "Quel grand carnassier indigène du lac Mälaren chasse à l'affût dans les roselières avec ses redoutables dents acérées ?",
         "options": [
-          "Grand brochet (Esox lucius)",
+          "Grand brochet",
           "Lotte de rivière",
           "Aspe",
           "Tanche"
@@ -1741,9 +1741,9 @@
       {
         "inquiry": "Quel salmonidé migrateur remonte les courants du Norrström au pied même du Palais royal et du Parlement à Stockholm ?",
         "options": [
-          "Truite de mer et saumon atlantique",
-          "Omble chevalier",
-          "Ombre commun",
+          "Truite de mer et saumon",
+          "Omble chevalier et ombre commun",
+          "Truite arc-en-ciel",
           "Truite de lac"
         ]
       },
@@ -1769,7 +1769,7 @@
         "inquiry": "Quelles essences d'arbres composent la forêt boréale de conifères bordant le lac Mälaren et les îles intérieures ?",
         "options": [
           "Pin sylvestre et épicéa commun",
-          "Bouleau verruqueux seul",
+          "Bouleau verruqueux et tremble européen",
           "Hêtre européen",
           "Chêne pédonculé"
         ]
@@ -1777,8 +1777,8 @@
       {
         "inquiry": "Quel grand feuillus noble marque la zone de transition mixte et s'épanouit sur des îles comme Lovön et Djurgården ?",
         "options": [
-          "Chêne pédonculé (Quercus robur)",
-          "Mélèze de Sibérie",
+          "Chêne pédonculé",
+          "Mélèze de Sibérie (Larix sibirica)",
           "Érable plane",
           "Pin sylvestre"
         ]
@@ -1813,7 +1813,7 @@
       {
         "inquiry": "Quelle paire d'îles du lac Mälaren est franchie par l'autoroute de contournement Essingeleden à l'ouest du centre urbain ?",
         "options": [
-          "Stora Essingen et Lilla Essingen",
+          "Stora et Lilla Essingen",
           "Lovön et Färingsö",
           "Skeppsholmen et Kastellholmen",
           "Kärsön et Björkö"
@@ -1895,7 +1895,7 @@
         "inquiry": "Quelles provinces historiques entourant le nord et l'ouest du lac Mälaren forment le cœur historique du Svealand ?",
         "options": [
           "Uppland et Västmanland",
-          "Småland",
+          "Småland et Östergötland",
           "Värmland",
           "Blekinge"
         ]
@@ -1915,7 +1915,7 @@
           "Kvarken du Sud et mer d'Åland",
           "Kattegat",
           "Skagerrak",
-          "Ceinture de Fehmarn"
+          "Ceinture de Fehmarn et baie de Kiel"
         ]
       },
       {
@@ -1930,7 +1930,7 @@
       {
         "inquiry": "Quel sport d'hiver traditionnel se pratique massivement sur la glace noire naturelle des étendues du lac Mälaren ?",
         "options": [
-          "Patinage de randonnée nordique (långfärdsskridskor)",
+          "Patinage de randonnée",
           "Curling sur lac",
           "Bobsleigh",
           "Planche à voile sur glace"
@@ -1939,17 +1939,17 @@
       {
         "inquiry": "Quelle est l'amplitude moyenne de la marée dans les eaux de la mer Baltique et du lac Mälaren ?",
         "options": [
-          "Microtidale (quelques centimètres seulement)",
+          "Microtidale (quelques centimètres)",
           "Macrotidale (plus de 10 mètres)",
           "Mésotidale (environ 3 mètres)",
-          "Variable jusqu'à 8 mètres"
+          "Variable, jusqu'à 8 mètres en vives-eaux"
         ]
       },
       {
         "inquiry": "Quel facteur naturel engendre les variations de niveau d'eau dans l'archipel en l'absence de marées lunaires notables ?",
         "options": [
-          "Pression atmosphérique et poussée des vents",
-          "Cheminées volcaniques",
+          "Pression atmosphérique et vents",
+          "Cheminées volcaniques sous-marines",
           "Vagues de vêlage glaciaire",
           "Tsunamis réguliers"
         ]
@@ -1957,7 +1957,7 @@
       {
         "inquiry": "Quel institut et jardin botanique historique s'étend sur les rives de la baie de Brunnsviken au nord de Stockholm ?",
         "options": [
-          "Jardin botanique de Bergius (Bergianska trädgården)",
+          "Jardin botanique de Bergius",
           "Jardin de Linné",
           "Jardin botanique d'Uppsala",
           "Jardin botanique de Göteborg"
@@ -1966,10 +1966,10 @@
       {
         "inquiry": "Quel parc suédois créé en 1995 est le premier parc national urbain au monde, protégeant les domaines royaux autour des baies de Stockholm ?",
         "options": [
-          "Parc national urbain royal (Kungliga nationalstadsparken)",
+          "Parc national urbain royal",
           "Parc national d'Abisko",
           "Parc national de Sarek",
-          "Parc national de Tyresta"
+          "Parc national et réserve de Tyresta"
         ]
       },
       {
@@ -1984,7 +1984,7 @@
       {
         "inquiry": "Quelle peinture traditionnelle rouge à base de résidus des mines de cuivre colore les chalets en bois de l'archipel ?",
         "options": [
-          "Rouge de Falun (Falu rödfärg)",
+          "Rouge de Falun",
           "Bleu de Prusse",
           "Jaune de Gotland",
           "Blanc d'ocre"
@@ -2002,7 +2002,7 @@
       {
         "inquiry": "Quel socle continental rocheux très ancien forme l'ossature géologique de la Scandinavie englobant le lac Mälaren et les îles ?",
         "options": [
-          "Bouclier baltique (bouclier fennoscandien)",
+          "Bouclier baltique",
           "Bouclier laurentien",
           "Bouclier d'Angara",
           "Bouclier des Guyanes"

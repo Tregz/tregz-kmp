@@ -37,7 +37,7 @@
       "options": [
         "Jabal Umm ad Dami",
         "Jabal Rum",
-        "Jabal Haroun",
+        "Jabal Umm al Ishrin",
         "Mount Nebo"
       ],
       "score": 0,
@@ -90,7 +90,7 @@
     {
       "inquiry": "For which feature is Jabal Umm Fruth in Wadi Rum best known?",
       "options": [
-        "A natural rock bridge",
+        "A natural arch",
         "A thermal spring",
         "A Roman fort",
         "A salt dome"
@@ -101,7 +101,7 @@
     {
       "inquiry": "What does the narrow Khazali Canyon in Wadi Rum preserve on its walls?",
       "options": [
-        "Ancient rock inscriptions and petroglyphs",
+        "Ancient petroglyphs",
         "Byzantine frescoes",
         "Crusader coats of arms",
         "Ottoman tax records"
@@ -112,8 +112,8 @@
     {
       "inquiry": "Which spring on Jabal Rum is traditionally associated with T. E. Lawrence?",
       "options": [
-        "Lawrence's Spring (Ain Shelaaleh)",
-        "Ain Musa",
+        "Lawrence's Spring",
+        "Moses' Spring (Ain Musa)",
         "Ain Feshkha",
         "Ain Zarqa"
       ],
@@ -135,7 +135,7 @@
       "inquiry": "To which age does the Disi Sandstone capping many Wadi Rum massifs belong?",
       "options": [
         "Late Cambrian to Ordovician",
-        "Jurassic",
+        "Late Jurassic to Early Cretaceous",
         "Miocene",
         "Quaternary"
       ],
@@ -409,7 +409,7 @@
     {
       "inquiry": "Why is Ad-Deir called the Monastery?",
       "options": [
-        "Crosses were carved inside it in the Byzantine era",
+        "Byzantine crosses are carved inside",
         "Monks founded it in the Middle Ages",
         "It resembles a Greek abbey",
         "It was a Crusader chapter house"
@@ -433,7 +433,7 @@
       "options": [
         "Sheikh Ibrahim ibn Abdallah",
         "Hajji Baba",
-        "Abu Musa the Merchant",
+        "Abu Musa the Damascus Merchant",
         "Sheikh Ali Pasha"
       ],
       "score": 0,
@@ -552,7 +552,7 @@
     {
       "inquiry": "What was discovered in Petra's Byzantine church in 1993?",
       "options": [
-        "Carbonised papyrus scrolls",
+        "Carbonised papyri",
         "Gold coins",
         "A marble sarcophagus",
         "Painted icons"
@@ -596,10 +596,10 @@
     {
       "inquiry": "What did the Nabataeans build at the Siq entrance to control Wadi Musa's flash floods?",
       "options": [
-        "A dam and diversion tunnel",
+        "A diversion dam",
         "A moat",
         "A drawbridge",
-        "A floating weir"
+        "A floating timber weir"
       ],
       "score": 0,
       "total": 0
@@ -662,10 +662,10 @@
     {
       "inquiry": "What survives on the ceiling of the Painted House at Little Petra?",
       "options": [
-        "Hellenistic-style vines, birds and figures",
+        "Painted vines and birds",
         "Roman mosaics",
         "Byzantine saints",
-        "Egyptian hieroglyphs"
+        "Painted Egyptian hieroglyphs"
       ],
       "score": 0,
       "total": 0
@@ -742,7 +742,7 @@
         "The Obelisk Tomb",
         "The Silk Tomb",
         "The Urn Tomb",
-        "The Treasury"
+        "The Renaissance Tomb"
       ],
       "score": 0,
       "total": 0
@@ -794,7 +794,7 @@
     {
       "inquiry": "What is Umm al-Biyara, the plateau overlooking Petra's centre?",
       "options": [
-        "An Edomite hilltop settlement",
+        "An Edomite settlement",
         "A Roman fortress",
         "A Nabataean theatre",
         "A Byzantine monastery"
@@ -849,7 +849,7 @@
     {
       "inquiry": "What is Ras an-Naqab, south of the Shara highlands?",
       "options": [
-        "An escarpment dropping to the desert plateau",
+        "An escarpment",
         "A salt lake",
         "An oasis town",
         "A volcanic cone"
@@ -948,7 +948,7 @@
     {
       "inquiry": "What type of plate boundary is the Dead Sea Transform fault?",
       "options": [
-        "A left-lateral strike-slip boundary",
+        "A strike-slip boundary",
         "A subduction zone",
         "A mid-ocean ridge",
         "A continental collision"
@@ -1091,7 +1091,7 @@
     {
       "inquiry": "Which process shapes the mushroom-like pedestals at the base of Wadi Rum's rocks?",
       "options": [
-        "Wind abrasion and weathering",
+        "Wind abrasion",
         "Glacial plucking",
         "Volcanic extrusion",
         "Karst dissolution"
@@ -1136,7 +1136,7 @@
         "options": [
           "Le Jabal Umm ad Dami",
           "Le Jabal Rum",
-          "Le Jabal Haroun",
+          "Le Jabal Umm al Ishrin",
           "Le Mont Nebo"
         ]
       },
@@ -1179,7 +1179,7 @@
       {
         "inquiry": "Pour quelle particularité le Jabal Umm Fruth, dans le Wadi Rum, est-il surtout connu ?",
         "options": [
-          "Un pont rocheux naturel",
+          "Une arche naturelle",
           "Une source thermale",
           "Un fort romain",
           "Un dôme de sel"
@@ -1188,7 +1188,7 @@
       {
         "inquiry": "Que conserve sur ses parois l'étroit canyon de Khazali, dans le Wadi Rum ?",
         "options": [
-          "Des inscriptions rupestres et des pétroglyphes anciens",
+          "Des pétroglyphes anciens",
           "Des fresques byzantines",
           "Des blasons de croisés",
           "Des registres fiscaux ottomans"
@@ -1197,8 +1197,8 @@
       {
         "inquiry": "Quelle source du Jabal Rum est traditionnellement associée à T. E. Lawrence ?",
         "options": [
-          "La source de Lawrence (Aïn Shelaaleh)",
-          "Aïn Musa",
+          "La source de Lawrence",
+          "La source de Moïse (Aïn Musa)",
           "Aïn Feshkha",
           "Aïn Zarqa"
         ]
@@ -1216,7 +1216,7 @@
         "inquiry": "À quelle époque appartient le grès de Disi qui coiffe de nombreux massifs du Wadi Rum ?",
         "options": [
           "Du Cambrien supérieur à l'Ordovicien",
-          "Le Jurassique",
+          "Du Jurassique supérieur au Crétacé inférieur",
           "Le Miocène",
           "Le Quaternaire"
         ]
@@ -1440,7 +1440,7 @@
       {
         "inquiry": "Pourquoi Ad-Deir est-il appelé le Monastère ?",
         "options": [
-          "Des croix y furent gravées à l'époque byzantine",
+          "Des croix byzantines y sont gravées",
           "Des moines l'ont fondé au Moyen Âge",
           "Il ressemble à une abbaye grecque",
           "C'était une salle capitulaire de croisés"
@@ -1460,7 +1460,7 @@
         "options": [
           "Cheikh Ibrahim ibn Abdallah",
           "Hadji Baba",
-          "Abou Moussa le marchand",
+          "Abou Moussa le marchand de Damas",
           "Cheikh Ali Pacha"
         ]
       },
@@ -1557,7 +1557,7 @@
       {
         "inquiry": "Qu'a-t-on découvert dans l'église byzantine de Pétra en 1993 ?",
         "options": [
-          "Des rouleaux de papyrus carbonisés",
+          "Des papyrus carbonisés",
           "Des pièces d'or",
           "Un sarcophage de marbre",
           "Des icônes peintes"
@@ -1593,10 +1593,10 @@
       {
         "inquiry": "Qu'ont construit les Nabatéens à l'entrée du Siq pour maîtriser les crues soudaines du Wadi Musa ?",
         "options": [
-          "Un barrage et un tunnel de dérivation",
+          "Un barrage de dérivation",
           "Des douves",
           "Un pont-levis",
-          "Un déversoir flottant"
+          "Un déversoir flottant en bois"
         ]
       },
       {
@@ -1647,10 +1647,10 @@
       {
         "inquiry": "Que conserve le plafond de la Maison peinte de la Petite Pétra ?",
         "options": [
-          "Des vignes, oiseaux et figures de style hellénistique",
+          "Des vignes et oiseaux peints",
           "Des mosaïques romaines",
           "Des saints byzantins",
-          "Des hiéroglyphes égyptiens"
+          "Des hiéroglyphes égyptiens peints"
         ]
       },
       {
@@ -1713,7 +1713,7 @@
           "Le tombeau aux obélisques",
           "Le tombeau de la soie",
           "Le tombeau à l'urne",
-          "Le Trésor"
+          "Le tombeau de la Renaissance"
         ]
       },
       {
@@ -1755,7 +1755,7 @@
       {
         "inquiry": "Qu'est Umm al-Biyara, le plateau dominant le centre de Pétra ?",
         "options": [
-          "Un habitat édomite perché",
+          "Un habitat édomite",
           "Une forteresse romaine",
           "Un théâtre nabatéen",
           "Un monastère byzantin"
@@ -1800,7 +1800,7 @@
       {
         "inquiry": "Qu'est-ce que Ras an-Naqab, au sud des hauteurs du Shara ?",
         "options": [
-          "Un escarpement qui plonge vers le plateau désertique",
+          "Un escarpement",
           "Un lac salé",
           "Une ville-oasis",
           "Un cône volcanique"
@@ -1881,7 +1881,7 @@
       {
         "inquiry": "Quel type de limite de plaques est la faille de la mer Morte ?",
         "options": [
-          "Une limite coulissante senestre",
+          "Une limite décrochante",
           "Une zone de subduction",
           "Une dorsale océanique",
           "Une collision continentale"
@@ -1998,7 +1998,7 @@
       {
         "inquiry": "Quel processus façonne les piédestaux en champignon à la base des rochers du Wadi Rum ?",
         "options": [
-          "L'abrasion éolienne et l'altération",
+          "L'abrasion éolienne",
           "L'arrachement glaciaire",
           "L'extrusion volcanique",
           "La dissolution karstique"

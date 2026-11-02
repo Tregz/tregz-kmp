@@ -19,7 +19,7 @@
     {
       "inquiry": "What mineral gives the sandstone surface of Uluṟu its distinctive glowing reddish-orange hue?",
       "options": [
-        "Iron Oxide (Rust)",
+        "Iron Oxide",
         "Copper Carbonate",
         "Bauxite",
         "Cinnabar"
@@ -52,7 +52,7 @@
     {
       "inquiry": "Which monocline in Western Australia is often cited as the true largest single rock monolith on Earth, twice the size of Uluṟu?",
       "options": [
-        "Mount Augustus (Burringurrah)",
+        "Mount Augustus",
         "Wave Rock",
         "Devil's Marbles",
         "Mount Conner"
@@ -74,7 +74,7 @@
     {
       "inquiry": "Which vast arid drainage basin covering 1.2 million square kilometers is the lowest point in Australia at 15 meters below sea level?",
       "options": [
-        "Lake Eyre Basin (Kati Thanda)",
+        "Lake Eyre Basin",
         "Murray-Darling Basin",
         "Canning Basin",
         "Nullarbor Basin"
@@ -129,7 +129,7 @@
     {
       "inquiry": "The world's longest straight stretch of railway line, measuring 478 kilometers without a single curve, traverses which Australian landform?",
       "options": [
-        "Nullarbor Plain (Trans-Australian Railway)",
+        "Nullarbor Plain",
         "Simpson Desert",
         "Barkly Tableland",
         "Great Sandy Desert"
@@ -206,7 +206,7 @@
     {
       "inquiry": "Which narrow 80-meter-high geological chasm in the West MacDonnell Ranges glows fiery red in midday sunlight?",
       "options": [
-        "Standley Chasm (Angkerle Atwatye)",
+        "Standley Chasm",
         "Simpsons Gap",
         "Ormiston Gorge",
         "Serpentine Gorge"
@@ -239,7 +239,7 @@
     {
       "inquiry": "The Ediacara Hills in the northern Flinders Ranges are globally famous for preserving fossil impressions of what evolutionary milestone?",
       "options": [
-        "First Complex Multicellular Animal Life",
+        "First Complex Animal Life",
         "First Terrestrial Plants",
         "First Jawed Fishes",
         "First Feathered Dinosaurs"
@@ -261,8 +261,8 @@
     {
       "inquiry": "What geological process continuously shapes coastal limestone landforms like the Twelve Apostles from cliffs to arches and stacks?",
       "options": [
-        "Hydraulic Wave Erosion and Salt Wedging",
-        "Glacial Calving",
+        "Hydraulic Wave Erosion",
+        "Glacial Calving and Ice Scouring",
         "Tectonic Subsidence",
         "Volcanic Ash Abrasion"
       ],
@@ -360,9 +360,9 @@
     {
       "inquiry": "Which outback landmark in central Australia is a flat-topped horseshoe-shaped mesa resembling a giant tabletop?",
       "options": [
-        "Mount Conner (Attila)",
+        "Mount Conner",
         "Uluṟu",
-        "Kata Tjuṯa",
+        "Chambers Pillar",
         "Gosse Bluff"
       ],
       "score": 0,
@@ -404,7 +404,7 @@
     {
       "inquiry": "What spiky, hummock-forming perennial grass covers millions of square kilometers of red desert sand in the Australian interior?",
       "options": [
-        "Spinifex (Triodia)",
+        "Spinifex Grass",
         "Kangaroo Grass",
         "Wallaby Grass",
         "Mitchell Grass"
@@ -426,7 +426,7 @@
     {
       "inquiry": "Which unique bottle-shaped tree, native only to the Kimberley region of northwestern Australia, stores thousands of liters of water in its trunk?",
       "options": [
-        "Australian Boab (Adansonia Gregorii)",
+        "Australian Boab",
         "Bottle Tree (Brachychiton)",
         "Dragon Tree",
         "Grass Tree (Xanthorrhoea)"
@@ -448,7 +448,7 @@
     {
       "inquiry": "What is an Australian 'billabong' in geographical and fluvial terms?",
       "options": [
-        "Oxbow Lake Left Behind When a River Changes Course",
+        "Cut-Off River Oxbow Lake",
         "Volcanic Caldera Lake",
         "Salt Lake Basin",
         "Underground Artesian Well"
@@ -462,7 +462,7 @@
         "Great Artesian Basin",
         "Canning Basin",
         "Amadeus Basin",
-        "Officer Basin"
+        "Murray-Darling Basin"
       ],
       "score": 0,
       "total": 0
@@ -492,9 +492,9 @@
     {
       "inquiry": "The Oodnadatta Track in South Australia roughly follows the path of which famous historical telecommunication connection completed in 1872?",
       "options": [
-        "Australian Overland Telegraph Line",
+        "Overland Telegraph Line",
         "Trans-Australian Cable",
-        "Ghan Line",
+        "Trans-Australian Railway",
         "Stuart Highway"
       ],
       "score": 0,
@@ -591,9 +591,9 @@
     {
       "inquiry": "What unique geological structure in the Kimberley region creates the Horizontal Falls as seawater surges through two narrow mountain gaps?",
       "options": [
-        "Massive Tidal Surge Through Twin Gorges",
+        "Tidal Surge Through Twin Gorges",
         "Subterranean Volcanic Siphon",
-        "Tectonic Fault Shift",
+        "Seismic Shifts Along a Tectonic Fault",
         "River Flash Flooding"
       ],
       "score": 0,
@@ -682,7 +682,7 @@
         "Broken Hill",
         "Cobar",
         "Wilcannia",
-        "Bourke"
+        "White Cliffs"
       ],
       "score": 0,
       "total": 0
@@ -693,7 +693,7 @@
         "Broken Hill Proprietary Company",
         "British Heritage Petroleum",
         "Balmain Harbor Products",
-        "Barossa Hills Prospecting"
+        "Barossa Hills Prospecting Company"
       ],
       "score": 0,
       "total": 0
@@ -745,7 +745,7 @@
     {
       "inquiry": "Woomera, an isolated outback settlement in South Australia, is internationally renowned as the center of what historical facility?",
       "options": [
-        "Woomera Rocket Range and Aerospace Park",
+        "Woomera Rocket Range",
         "Opal Mining Reserve",
         "Camel Breeding Station",
         "Underground Nuclear Storage"
@@ -756,9 +756,9 @@
     {
       "inquiry": "Which red sandstone gorge in the Northern Territory is famous for scenic waterholes and Aboriginal rock art along the Victoria River?",
       "options": [
-        "Gregory's Tree and Judbarra National Park",
+        "Judbarra National Park",
         "Nitmiluk Gorge",
-        "Ormiston Gorge",
+        "Litchfield National Park",
         "Redbank Gorge"
       ],
       "score": 0,
@@ -811,9 +811,9 @@
     {
       "inquiry": "What is an Australian 'gibber plain' in geological terms?",
       "options": [
-        "Desert Pavement of Wind-Polished Ironstone Pebbles",
+        "Stony Desert Pavement",
         "Salt Crust Mudflat",
-        "Dune Corridor",
+        "Interdune Sand Corridor",
         "Volcanic Tuff Basin"
       ],
       "score": 0,
@@ -836,7 +836,7 @@
         "West MacDonnell Ranges",
         "Flinders Ranges",
         "Hamersley Range",
-        "Grampians"
+        "Northern Flinders Ranges"
       ],
       "score": 0,
       "total": 0
@@ -877,7 +877,7 @@
     {
       "inquiry": "Palm Valley in Finke Gorge National Park preserves a relict population of which rare palm species dating back to prehistoric tropical eras?",
       "options": [
-        "Red Cabbage Palm (Livistona Mariae)",
+        "Red Cabbage Palm",
         "Foxtail Palm",
         "Date Palm",
         "Cabbage Tree Palm"
@@ -888,7 +888,7 @@
     {
       "inquiry": "The Finke River (Larapinta) in central Australia is geologically recognized by geomorphologists as potentially what?",
       "options": [
-        "One of the Oldest River Systems in the World",
+        "Among the World's Oldest Rivers",
         "The Deepest River Canyon on Earth",
         "The Fastest Flowing Desert River",
         "The Longest Undammed River"
@@ -899,7 +899,7 @@
     {
       "inquiry": "Geologists estimate the meandering course of the Finke River through the MacDonnell Ranges originated during which geological period?",
       "options": [
-        "Devonian or Carboniferous (300 to 400 Million Years Ago)",
+        "Devonian or Carboniferous",
         "Pleistocene (1 Million Years Ago)",
         "Jurassic (150 Million Years Ago)",
         "Tertiary (30 Million Years Ago)"
@@ -987,7 +987,7 @@
     {
       "inquiry": "Which outback national park in New South Wales preserves the Lake Mungo dry lakebed where 'Mungo Man' and 'Mungo Lady' were discovered?",
       "options": [
-        "Mungo National Park (Willandra Lakes)",
+        "Mungo National Park",
         "Kinchega National Park",
         "Sturt National Park",
         "Mutawintji National Park"
@@ -1031,7 +1031,7 @@
     {
       "inquiry": "Riversleigh, situated in Boodjamulla National Park, is a UNESCO World Heritage site celebrated for what paleontological treasures?",
       "options": [
-        "Fossils of Oligocene and Miocene Mammals",
+        "Miocene Mammal Fossils",
         "Intact Dinosaur Footprints",
         "Trilobite Beds",
         "Archaeopteryx Skeletons"
@@ -1053,7 +1053,7 @@
     {
       "inquiry": "The Greater Bilby, an iconic desert marsupial, digs extensive spiral burrows that provide shelter for what in the extreme outback heat?",
       "options": [
-        "Numerous Other Native Animals and Reptiles",
+        "Many Other Native Animals",
         "Only Its Own Offspring",
         "Feral Rabbits Exclusively",
         "Invasive Cane Toads"
@@ -1099,7 +1099,7 @@
       "options": [
         "Antony Gormley",
         "Anish Kapoor",
-        "Henry Moore",
+        "Andy Goldsworthy",
         "Damien Hirst"
       ],
       "score": 0,
@@ -1120,7 +1120,7 @@
       {
         "inquiry": "Quel minéral donne à la surface de grès d'Uluṟu sa teinte rouge orangé étincelante caractéristique ?",
         "options": [
-          "L'Oxyde de fer (la rouille)",
+          "L'Oxyde de fer",
           "Le Carbonate de cuivre",
           "La Bauxite",
           "Le Cinabre"
@@ -1147,7 +1147,7 @@
       {
         "inquiry": "Quel anticlinal d'Australie-Occidentale est souvent considéré comme le plus grand monolithe rocheux au monde, deux fois plus grand qu'Uluṟu ?",
         "options": [
-          "Le Mont Augustus (Burringurrah)",
+          "Le Mont Augustus",
           "Wave Rock",
           "Les Devil's Marbles",
           "Le Mont Conner"
@@ -1165,7 +1165,7 @@
       {
         "inquiry": "Quel vaste bassin hydrographique aride couvrant 1,2 million de kilomètres carrés abrite le point le plus bas d'Australie à -15 mètres ?",
         "options": [
-          "Le Bassin du lac Eyre (Kati Thanda)",
+          "Le Bassin du lac Eyre",
           "Le Bassin Murray-Darling",
           "Le Bassin de Canning",
           "Le Bassin de Nullarbor"
@@ -1210,7 +1210,7 @@
       {
         "inquiry": "La plus longue ligne ferroviaire en ligne droite au monde, mesurant 478 kilomètres sans un seul virage, traverse quelle plaine australienne ?",
         "options": [
-          "La Plaine de Nullarbor (Trans-Australian Railway)",
+          "La Plaine de Nullarbor",
           "Le Désert de Simpson",
           "Le Plateau de Barkly",
           "Le Grand Désert de Sable"
@@ -1273,7 +1273,7 @@
       {
         "inquiry": "Quel étroit gouffre géologique de 80 mètres de haut dans les monts MacDonnell occidentaux s'embrase d'un rouge incandescent sous le soleil de midi ?",
         "options": [
-          "Le Gouffre de Standley (Angkerle Atwatye)",
+          "Le Gouffre de Standley",
           "Le Gouffre de Simpsons Gap",
           "Les Gorges d'Ormiston",
           "Les Gorges de Serpentine"
@@ -1300,7 +1300,7 @@
       {
         "inquiry": "Les collines d'Édiacara dans le nord des monts Flinders sont mondialement célèbres pour abriter les fossiles de quelle étape évolutive majeure ?",
         "options": [
-          "Les Premiers animaux multicellulaires complexes",
+          "Les Premiers animaux complexes",
           "Les Premières plantes terrestres",
           "Les Premiers poissons à mâchoires",
           "Les Premiers dinosaures à plumes"
@@ -1318,8 +1318,8 @@
       {
         "inquiry": "Quel processus géologique façonne continuellement les reliefs calcaires côtiers comme les Douze Apôtres, des arches aux aiguilles isolées ?",
         "options": [
-          "L'Érosion hydraulique marine et la gélifraction saline",
-          "Le Vêlage glaciaire",
+          "L'Érosion hydraulique des vagues",
+          "Le Vêlage glaciaire et l'affouillement par la glace",
           "La Subsidence tectonique",
           "L'Abrasion par les cendres volcaniques"
         ]
@@ -1399,9 +1399,9 @@
       {
         "inquiry": "Quel relief emblématique de l'outback en Australie centrale est une mesa en fer à cheval au sommet plat ressemblant à une table gigantesque ?",
         "options": [
-          "Le Mont Conner (Attila)",
+          "Le Mont Conner",
           "Uluṟu",
-          "Kata Tjuṯa",
+          "Chambers Pillar",
           "Gosse Bluff"
         ]
       },
@@ -1435,7 +1435,7 @@
       {
         "inquiry": "Quelle herbe vivace piquante en touffes denses couvre des millions de kilomètres carrés de sable rouge dans l'intérieur australien ?",
         "options": [
-          "Le Spinifex (Triodia)",
+          "Le Spinifex",
           "L'Herbe kangourou",
           "L'Herbe wallaby",
           "L'Herbe de Mitchell"
@@ -1453,7 +1453,7 @@
       {
         "inquiry": "Quel arbre bouteille singulier, endémique de la région des Kimberley dans le nord-ouest de l'Australie, stocke de l'eau dans son tronc renflé ?",
         "options": [
-          "Le Baobab australien (Adansonia gregorii)",
+          "Le Baobab australien",
           "L'Arbre bouteille (Brachychiton)",
           "Le Dragonnier",
           "L'Arbre herbe (Xanthorrhoea)"
@@ -1471,7 +1471,7 @@
       {
         "inquiry": "Qu'est-ce qu'un 'billabong' australien en termes géographiques et fluviaux ?",
         "options": [
-          "Un Méandre de rivière abandonné (bras mort)",
+          "Un Bras mort de rivière",
           "Un Lac de cratère volcanique",
           "Un Bassin de lac salé",
           "Un Puits artésien souterrain"
@@ -1483,7 +1483,7 @@
           "Le Grand Bassin Artésien",
           "Le Bassin de Canning",
           "Le Bassin d'Amadeus",
-          "Le Bassin d'Officer"
+          "Le Bassin Murray-Darling"
         ]
       },
       {
@@ -1507,9 +1507,9 @@
       {
         "inquiry": "La piste d'Oodnadatta en Australie-Méridionale suit approximativement le tracé de quelle célèbre ligne télégraphique achevée en 1872 ?",
         "options": [
-          "La Ligne télégraphique transaustralienne",
+          "La Ligne du télégraphe Overland",
           "Le Câble transaustralien",
-          "La Ligne du Ghan",
+          "Le Chemin de fer transaustralien",
           "L'Autoroute Stuart"
         ]
       },
@@ -1588,9 +1588,9 @@
       {
         "inquiry": "Quelle structure géologique singulière dans les Kimberley crée les chutes horizontales lorsque l'eau de mer s'engouffre dans deux gorges étroites ?",
         "options": [
-          "Un Ressac de marée massif à travers deux gorges",
+          "Un Ressac de marée à travers deux gorges",
           "Un Siphon volcanique sous-marin",
-          "Le Jeu d'une faille tectonique",
+          "Des Mouvements sismiques le long d'une faille tectonique",
           "Une Crue fluviale soudaine"
         ]
       },
@@ -1663,7 +1663,7 @@
           "Broken Hill",
           "Cobar",
           "Wilcannia",
-          "Bourke"
+          "White Cliffs"
         ]
       },
       {
@@ -1672,7 +1672,7 @@
           "Broken Hill Proprietary Company",
           "British Heritage Petroleum",
           "Balmain Harbor Products",
-          "Barossa Hills Prospecting"
+          "Barossa Hills Prospecting Company"
         ]
       },
       {
@@ -1714,7 +1714,7 @@
       {
         "inquiry": "Woomera, localité isolée de l'outback en Australie-Méridionale, est mondialement réputée comme le centre de quelle installation historique ?",
         "options": [
-          "Le Pas de tir et polygone d'essais de fusées de Woomera",
+          "Le Polygone d'essais de fusées",
           "Une Réserve minière d'opale",
           "Une Station d'élevage de dromadaires",
           "Un Dépôt nucléaire souterrain"
@@ -1723,9 +1723,9 @@
       {
         "inquiry": "Quelle gorge de grès rouge du Territoire du Nord est célèbre pour ses points d'eau pittoresques le long de la rivière Victoria ?",
         "options": [
-          "Le Parc national Judbarra / Gregory",
+          "Le Parc national Judbarra",
           "Les Gorges de Nitmiluk",
-          "Les Gorges d'Ormiston",
+          "Le Parc national de Litchfield",
           "Les Gorges de Redbank"
         ]
       },
@@ -1768,9 +1768,9 @@
       {
         "inquiry": "Qu'est-ce qu'une 'plaine de gibber' australienne en termes géologiques ?",
         "options": [
-          "Un Reg ou pavage désertique de galets de fer polis par le vent",
+          "Un Pavage désertique de cailloux",
           "Une Croûte de boue salée",
-          "Un Couloir interdunaire",
+          "Un Couloir sableux interdunaire",
           "Un Bassin de tuf volcanique"
         ]
       },
@@ -1789,7 +1789,7 @@
           "Les Monts MacDonnell occidentaux",
           "Les Monts Flinders",
           "La Chaîne de Hamersley",
-          "Les Grampians"
+          "Le Nord de la chaîne de Flinders"
         ]
       },
       {
@@ -1822,7 +1822,7 @@
       {
         "inquiry": "Palm Valley dans le parc national de Finke Gorge préserve une population relique de quelle espèce de palmier rare vestige d'ères tropicales ?",
         "options": [
-          "Le Palmier de Marie (Livistona mariae)",
+          "Le Palmier chou rouge",
           "Le Palmier à queue de renard",
           "Le Dattier",
           "Le Palmier chou"
@@ -1831,7 +1831,7 @@
       {
         "inquiry": "La rivière Finke (Larapinta) en Australie centrale est reconnue par les géomorphologues comme pouvant être quoi ?",
         "options": [
-          "L'Un des réseaux fluviaux les plus anciens au monde",
+          "L'Un des plus vieux fleuves du monde",
           "Le Plus profond canyon fluvial de la planète",
           "La Rivière désertique au débit le plus rapide",
           "La Plus longue rivière sans barrage"
@@ -1840,7 +1840,7 @@
       {
         "inquiry": "Les géologues estiment que les méandres de la rivière Finke à travers les monts MacDonnell sont apparus durant quelle période géologique ?",
         "options": [
-          "Au Dévonien ou Carbonifère (il y a 300 à 400 millions d'années)",
+          "Au Dévonien ou au Carbonifère",
           "Au Pléistocène (il y a 1 million d'années)",
           "Au Jurassique (il y a 150 millions d'années)",
           "Au Tertiaire (il y a 30 millions d'années)"
@@ -1912,7 +1912,7 @@
       {
         "inquiry": "Quel parc national de l'outback de Nouvelle-Galles du Sud préserve le lac asséché Mungo où ont été découverts l'Homme et la Dame de Mungo ?",
         "options": [
-          "Le Parc national Mungo (lacs Willandra)",
+          "Le Parc national Mungo",
           "Le Parc national de Kinchega",
           "Le Parc national Sturt",
           "Le Parc national de Mutawintji"
@@ -1948,7 +1948,7 @@
       {
         "inquiry": "Riversleigh, situé dans le parc national de Boodjamulla, est un site de l'UNESCO réputé pour quels trésors paléontologiques ?",
         "options": [
-          "Des Fossiles de mammifères de l'oligocène et du miocène",
+          "Des Fossiles de mammifères du miocène",
           "Des Traces intactes de pas de dinosaures",
           "Des Gisements de trilobites",
           "Des Squelettes d'archaeopteryx"
@@ -1966,7 +1966,7 @@
       {
         "inquiry": "Le grand bilby, marsupial emblématique du désert, creuse de profonds terriers en spirale qui fournissent un abri crucial à qui contre la canicule ?",
         "options": [
-          "De Nombreux autres animaux indigènes et reptiles",
+          "De Nombreux autres animaux",
           "Uniquement ses propres petits",
           "Exclusivement aux lapins",
           "Aux Crapauds buffles"
@@ -2004,7 +2004,7 @@
         "options": [
           "Antony Gormley",
           "Anish Kapoor",
-          "Henry Moore",
+          "Andy Goldsworthy",
           "Damien Hirst"
         ]
       }

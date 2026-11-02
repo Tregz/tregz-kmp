@@ -77,7 +77,7 @@
         "Crown-of-Thorns Starfish",
         "Blue Sea Star",
         "Chocolate Chip Sea Star",
-        "Sunflower Sea Star"
+        "Pacific Sunflower Sea Star"
       ],
       "score": 0,
       "total": 0
@@ -142,7 +142,7 @@
       "options": [
         "Western Australia",
         "South Australia",
-        "Queensland",
+        "Northern Territory",
         "Victoria"
       ],
       "score": 0,
@@ -241,8 +241,8 @@
       "options": [
         "Great Barrier Reef Marine Park Authority",
         "Parks Victoria",
-        "Queensland Wildlife Service",
-        "Marine Parks Australia"
+        "Australian Fisheries Management Authority",
+        "Australian Maritime Safety Authority"
       ],
       "score": 0,
       "total": 0
@@ -382,7 +382,7 @@
     {
       "inquiry": "Which apex predator ray species with wingspans up to 7 meters frequently visits cleaning stations along the Great Barrier Reef?",
       "options": [
-        "Giant Oceanic Manta Ray",
+        "Oceanic Manta Ray",
         "Spotted Eagle Ray",
         "Stingray",
         "Cownose Ray"
@@ -404,7 +404,7 @@
     {
       "inquiry": "Which marine national monument in the central Pacific Ocean was expanded by President Barack Obama in 2014 to cover 490,000 square miles?",
       "options": [
-        "Pacific Remote Islands Marine National Monument",
+        "Pacific Remote Islands Monument",
         "Papahānaumokuākea",
         "Marianas Trench Marine Monument",
         "Rose Atoll Monument"
@@ -548,7 +548,7 @@
       "inquiry": "Which isolated oceanic coral reef system off Western Australia features the world's largest submerged limestone structure of its kind at Scott Reef?",
       "options": [
         "Scott and Seringapatam Reefs",
-        "Rowley Shoals",
+        "Rowley Shoals and Imperieuse Reef",
         "Ashmore Reef",
         "Cartier Island"
       ],
@@ -569,9 +569,9 @@
     {
       "inquiry": "Which marine predator shark species is celebrated for congregating in massive schools around Cocos Island in Costa Rica?",
       "options": [
-        "Scalloped Hammerhead Shark",
+        "Scalloped Hammerhead",
         "Tiger Shark",
-        "Bull Shark",
+        "Caribbean Reef Shark",
         "Nurse Shark"
       ],
       "score": 0,
@@ -583,7 +583,7 @@
         "Fossilized Limestone",
         "Basalt Lava",
         "Granite Bedrock",
-        "Shale Deposits"
+        "Sedimentary Shale Deposits"
       ],
       "score": 0,
       "total": 0
@@ -657,7 +657,7 @@
     {
       "inquiry": "Which marine sanctuary off the Pacific coast of Colombia is an oceanic island acclaimed as a global sanctuary for sharks and pelagic fish?",
       "options": [
-        "Malpelo Island Flora and Fauna Sanctuary",
+        "Malpelo Island Sanctuary",
         "Gorgona Island",
         "Providencia Marine Reserve",
         "Rosario Islands"
@@ -756,8 +756,8 @@
     {
       "inquiry": "In which body of water is the Florida Reef Tract, the third-largest living coral barrier reef system in the world, situated?",
       "options": [
-        "Atlantic Ocean and Straits of Florida",
-        "Gulf of Mexico",
+        "Straits of Florida",
+        "Eastern Gulf of Mexico",
         "Caribbean Sea",
         "Sargasso Sea"
       ],
@@ -768,7 +768,7 @@
       "inquiry": "Which U.S. National Marine Sanctuary protects the Florida Keys coral reef ecosystem stretching from Key Largo to the Dry Tortugas?",
       "options": [
         "Florida Keys National Marine Sanctuary",
-        "Flower Garden Banks",
+        "Flower Garden Banks National Marine Sanctuary",
         "Gray's Reef",
         "Monitor Marine Sanctuary"
       ],
@@ -781,7 +781,7 @@
         "Aragonite",
         "Calcite",
         "Dolomite",
-        "Gypsum"
+        "Magnesite"
       ],
       "score": 0,
       "total": 0
@@ -789,7 +789,7 @@
     {
       "inquiry": "Which marine reserve in New Zealand, established in 1975 at Goat Island, was one of the world's earliest no-take marine reserves?",
       "options": [
-        "Cape Rodney-Okakari Point Marine Reserve",
+        "Cape Rodney-Okakari Point Reserve",
         "Poor Knights Islands Marine Reserve",
         "Kermadec Islands Marine Reserve",
         "Fiordland Marine Reserve"
@@ -899,9 +899,9 @@
     {
       "inquiry": "The Capricorn Bunker Group forms the southern component of the Great Barrier Reef and includes which famous scientific research station?",
       "options": [
-        "One Tree Island Research Station",
+        "One Tree Island Station",
         "Lizard Island Station",
-        "Orpheus Island Station",
+        "Orpheus Island Research Station",
         "Davies Reef Station"
       ],
       "score": 0,
@@ -1033,7 +1033,7 @@
       "options": [
         "Galápagos Marine Reserve",
         "Malpelo Reserve",
-        "Cocos Island Reserve",
+        "Cocos Island National Park",
         "Gorgona Reserve"
       ],
       "score": 0,
@@ -1042,7 +1042,7 @@
     {
       "inquiry": "What physical environmental parameter must remain stable between 23 and 29 degrees Celsius for optimal tropical coral reef growth?",
       "options": [
-        "Sea Surface Temperature",
+        "Water Temperature",
         "Atmospheric Pressure",
         "Wave Frequency",
         "Tidal Amplitude"
@@ -1099,7 +1099,7 @@
       "options": [
         "Wetland of International Importance",
         "Biosphere Reserve",
-        "Ecological Hotspot",
+        "Marine Protected Area of Global Significance",
         "Specially Protected Area"
       ],
       "score": 0,
@@ -1168,7 +1168,7 @@
           "L'Étoile de mer couronne d'épines",
           "L'Étoile de mer bleue",
           "L'Étoile de mer pépite de chocolat",
-          "L'Étoile de mer tournesol"
+          "L'Étoile de mer tournesol du Pacifique"
         ]
       },
       {
@@ -1221,7 +1221,7 @@
         "options": [
           "L'Australie-Occidentale",
           "L'Australie-Méridionale",
-          "Le Queensland",
+          "Le Territoire du Nord",
           "Le Victoria"
         ]
       },
@@ -1302,8 +1302,8 @@
         "options": [
           "L'Autorité du parc marin de la Grande Barrière",
           "Parks Victoria",
-          "Le Service de la faune du Queensland",
-          "Marine Parks Australia"
+          "L'Autorité australienne de gestion des pêches",
+          "L'Autorité australienne de la sécurité maritime"
         ]
       },
       {
@@ -1417,8 +1417,8 @@
       {
         "inquiry": "Quelle raie prédatrice dotée d'une envergure pouvant atteindre 7 mètres visite fréquemment les stations de nettoyage de la Grande Barrière ?",
         "options": [
-          "La Raie manta océanique géante",
-          "La Raie léopard",
+          "La Raie manta océanique",
+          "La Raie léopard tachetée",
           "La Pastenague",
           "La Raie mourine"
         ]
@@ -1435,7 +1435,7 @@
       {
         "inquiry": "Quel monument national marin dans le centre du Pacifique a été agrandi par Barack Obama en 2014 pour couvrir plus d'un million de kilomètres carrés ?",
         "options": [
-          "Le Monument national marin des îles éloignées du Pacifique",
+          "Le Monument des îles éloignées du Pacifique",
           "Papahānaumokuākea",
           "Le Monument marin de la fosse des Mariannes",
           "Le Monument marin de l'atoll Rose"
@@ -1553,7 +1553,7 @@
         "inquiry": "Quel système de récifs coralliens isolés au large de l'Australie-Occidentale comprend la structure calcaire submergée de Scott Reef ?",
         "options": [
           "Les Récifs Scott et Seringapatam",
-          "Les Rowley Shoals",
+          "Les Rowley Shoals et le récif Imperieuse",
           "Le Récif Ashmore",
           "L'Île Cartier"
         ]
@@ -1572,7 +1572,7 @@
         "options": [
           "Le Requin-marteau halicorne",
           "Le Requin-tigre",
-          "Le Requin-bouledogue",
+          "Le Requin de récif des Caraïbes",
           "Le Requin-nourrice"
         ]
       },
@@ -1582,7 +1582,7 @@
           "Le Calcaire fossilisé",
           "La Lave basaltique",
           "Le Socle granitique",
-          "Les Dépôts de schiste"
+          "Les Dépôts de schiste sédimentaire"
         ]
       },
       {
@@ -1642,7 +1642,7 @@
       {
         "inquiry": "Quel sanctuaire marin au large de la côte pacifique de la Colombie est une île océanique réputée comme sanctuaire mondial pour les requins et poissons pélagiques ?",
         "options": [
-          "Le Sanctuaire de faune et de flore de Malpelo",
+          "Le Sanctuaire de l'île Malpelo",
           "L'Île de Gorgona",
           "La Réserve marine de Providencia",
           "Les Îles du Rosaire"
@@ -1723,8 +1723,8 @@
       {
         "inquiry": "Dans quelle zone marine se situe le Florida Reef Tract, le troisième plus grand système de récifs barrières vivants au monde ?",
         "options": [
-          "L'Océan Atlantique et le détroit de Floride",
-          "Le Golfe du Mexique",
+          "Le Détroit de Floride",
+          "L'Est du Golfe du Mexique",
           "La Mer des Caraïbes",
           "La Mer des Sargasses"
         ]
@@ -1733,7 +1733,7 @@
         "inquiry": "Quel sanctuaire marin national des États-Unis protège l'écosystème corallien des Florida Keys s'étendant de Key Largo aux Dry Tortugas ?",
         "options": [
           "Le Sanctuaire marin national des Florida Keys",
-          "Flower Garden Banks",
+          "Le Sanctuaire marin national de Flower Garden Banks",
           "Gray's Reef",
           "Le Sanctuaire marin du Monitor"
         ]
@@ -1744,14 +1744,14 @@
           "L'Aragonite",
           "La Calcite",
           "La Dolomite",
-          "Le Gypse"
+          "La Magnésite"
         ]
       },
       {
         "inquiry": "Quelle réserve marine de Nouvelle-Zélande, créée en 1975 à Goat Island, a été l'une des toutes premières réserves intégrales sans pêche au monde ?",
         "options": [
-          "La Réserve marine de Cape Rodney-Okakari Point",
-          "La Réserve des îles Poor Knights",
+          "La Réserve de Cape Rodney-Okakari Point",
+          "La Réserve marine des îles Poor Knights",
           "La Réserve marine des îles Kermadec",
           "La Réserve marine du Fiordland"
         ]
@@ -1840,9 +1840,9 @@
       {
         "inquiry": "Le groupe Capricorn Bunker forme la partie méridionale de la Grande Barrière de corail et abrite quelle célèbre station de recherche scientifique ?",
         "options": [
-          "La Station de recherche de One Tree Island",
+          "La Station de One Tree Island",
           "La Station de Lizard Island",
-          "La Station d'Orpheus Island",
+          "La Station de recherche d'Orpheus Island",
           "La Station de Davies Reef"
         ]
       },
@@ -1950,14 +1950,14 @@
         "options": [
           "La Réserve marine des Galápagos",
           "La Réserve de Malpelo",
-          "La Réserve de l'île Cocos",
+          "Le Parc national de l'île Cocos",
           "La Réserve de Gorgona"
         ]
       },
       {
         "inquiry": "Quel paramètre environnemental physique doit rester stable entre 23 et 29 degrés Celsius pour la croissance optimale des récifs coralliens tropicaux ?",
         "options": [
-          "La Température de surface de la mer",
+          "La Température de l'eau",
           "La Pression atmosphérique",
           "La Fréquence des vagues",
           "L'Amplitude des marées"
@@ -2004,7 +2004,7 @@
         "options": [
           "Zone humide d'importance internationale",
           "Réserve de biosphère",
-          "Point chaud écologique",
+          "Aire marine protégée d'importance mondiale",
           "Zone spécialement protégée"
         ]
       }

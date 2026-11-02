@@ -228,10 +228,10 @@
     {
       "inquiry": "What ancient maritime route linked ports in the Red Sea and Persian Gulf to western India and Sri Lanka?",
       "options": [
-        "The Erythraean Sea trade route",
+        "The Erythraean Sea route",
         "The Atlantic Triangle",
         "The Amber Road",
-        "The Tin Route"
+        "The Atlantic Tin Route to Cornwall"
       ],
       "score": 0,
       "total": 0
@@ -316,7 +316,7 @@
     {
       "inquiry": "What major geographical feature protected the northern frontier of the Chinese empires while facilitating watchtower signaling along the Silk Road?",
       "options": [
-        "The Great Wall of China",
+        "The Great Wall",
         "The Gobi Desert",
         "The Mongolian Steppe",
         "The Altai Mountains"
@@ -371,7 +371,7 @@
     {
       "inquiry": "What major sea route connected the ports of the Mediterranean to Black Sea colonies like Caffa, facilitating the grain and slave trade?",
       "options": [
-        "The Pontic trade route",
+        "The Pontic route",
         "The Levantine circuit",
         "The Adriatic loop",
         "The Aegean passage"
@@ -473,7 +473,7 @@
         "The Karakum and Kyzylkum deserts",
         "The Syrian Desert",
         "The Arabian Desert",
-        "The Thar Desert"
+        "The Thar Desert of India and Pakistan"
       ],
       "score": 0,
       "total": 0
@@ -494,7 +494,7 @@
       "options": [
         "Timber, grain, and furs",
         "Olive oil and wine",
-        "Silk and porcelain",
+        "Silk and Chinese porcelain",
         "Spices and sugar"
       ],
       "score": 0,
@@ -503,7 +503,7 @@
     {
       "inquiry": "Which geographic landmark served as the traditional dividing line between Europe and Asia for ancient and medieval traders?",
       "options": [
-        "The Ural Mountains and the Ural River",
+        "The Ural Mountains",
         "The Alps",
         "The Pyrenees",
         "The Caucasus Mountains"
@@ -855,7 +855,7 @@
     {
       "inquiry": "What major global trade network was significantly disrupted by the fall of Constantinople to the Ottoman Empire in 1453?",
       "options": [
-        "Levantine and Silk Road trade with Europe",
+        "Levantine and Silk Road trade",
         "Trans-Saharan gold trade",
         "Baltic amber trade",
         "Pacific shell money trade"
@@ -877,10 +877,10 @@
     {
       "inquiry": "What ancient trade route linked the Mediterranean ports to China through Mesopotamia and Persia, predating the northern Silk Road loops?",
       "options": [
-        "Royal Road / Mesopotamian routes",
+        "Mesopotamian routes",
         "Amber route",
         "Incense route",
-        "Trans-Sahara route"
+        "Trans-Saharan caravan route"
       ],
       "score": 0,
       "total": 0
@@ -899,7 +899,7 @@
     {
       "inquiry": "What geographical feature served as the northern barrier constraining the Silk Road caravans across Central Asia?",
       "options": [
-        "Tian Shan mountains and steppes",
+        "Tian Shan mountains",
         "Ural Mountains",
         "Alps",
         "Carpathian Mountains"
@@ -910,7 +910,7 @@
     {
       "inquiry": "Which major medieval trade fair location in France served as an economic nexus connecting Northern European merchants with Italian traders?",
       "options": [
-        "Champagne fairs (Troyes/Provins)",
+        "Champagne fairs",
         "Parisian markets",
         "Lyon silk markets",
         "Marseille port fairs"
@@ -943,7 +943,7 @@
     {
       "inquiry": "What term is given to the fortified trading posts established by the Portuguese Empire throughout the Indian Ocean and African coasts?",
       "options": [
-        "Feitoria (Factory)",
+        "Feitoria",
         "Presidio",
         "Encomienda",
         "Caravanserai"
@@ -998,10 +998,10 @@
     {
       "inquiry": "Which sea route connected Roman Egypt directly to Indian ports across the open ocean, bypassing the Persian Gulf and Arabian coastline?",
       "options": [
-        "Red Sea / Arabian Sea maritime routes",
+        "Red Sea monsoon route",
         "Caspian-Volga route",
         "Black Sea coastal route",
-        "Mediterranean-Atlantic route"
+        "Mediterranean-Atlantic coastal route"
       ],
       "score": 0,
       "total": 0
@@ -1020,7 +1020,7 @@
     {
       "inquiry": "Which oceanic route was pioneered by Vasco da Gama when he reached Calicut, India in 1498?",
       "options": [
-        "Cape Route around Africa",
+        "Cape Route",
         "Northwest Passage",
         "Cape Horn route",
         "Trans-Pacific route"
@@ -1053,10 +1053,10 @@
     {
       "inquiry": "What ancient trade route ran from the Black Sea ports northward into the forested interior of Eastern Europe for furs and honey?",
       "options": [
-        "Volga Trade Route / Varangian route",
+        "Varangian route",
         "Amber Road",
         "Silk Road",
-        "Royal Road"
+        "Royal Road of Persia"
       ],
       "score": 0,
       "total": 0
@@ -1291,10 +1291,10 @@
       {
         "inquiry": "Quelle ancienne route maritime reliait les ports de la mer Rouge et du golfe Persique à l'ouest de l'Inde et au Sri Lanka ?",
         "options": [
-          "La route commerciale de la mer Érythrée",
+          "La route de la mer Érythrée",
           "Le triangle atlantique",
           "La route de l'ambre",
-          "La route de l'étain"
+          "La route atlantique de l'étain vers les Cornouailles"
         ]
       },
       {
@@ -1363,7 +1363,7 @@
       {
         "inquiry": "Quelle caractéristique géographique majeure protégeait la frontière nord des empires chinois tout en facilitant la signalisation par tours de guet le long de la Route de la Soie ?",
         "options": [
-          "La Grande Muraille de Chine",
+          "La Grande Muraille",
           "Le désert de Gobi",
           "La steppe mongole",
           "Les montagnes de l'Altaï"
@@ -1408,7 +1408,7 @@
       {
         "inquiry": "Quelle grande route maritime reliait les ports de la Méditerranée aux colonies de la mer Noire comme Caffa, facilitant le commerce des céréales et des esclaves ?",
         "options": [
-          "La route commerciale pontique",
+          "La route pontique",
           "Le circuit levantin",
           "La boucle adriatique",
           "Le passage égéen"
@@ -1492,7 +1492,7 @@
           "Les déserts du Karakoum et du Kyzylkoum",
           "Le désert de Syrie",
           "Le désert d'Arabie",
-          "Le désert du Thar"
+          "Le désert du Thar en Inde et au Pakistan"
         ]
       },
       {
@@ -1509,14 +1509,14 @@
         "options": [
           "Bois, céréales et fourrures",
           "Huile d'olive et vin",
-          "Soie et porcelaine",
+          "Soie et porcelaine chinoise",
           "Épices et sucre"
         ]
       },
       {
         "inquiry": "Quel point de repère géographique a servi de ligne de démarcation traditionnelle entre l'Europe et l'Asie pour les commerçants anciens et médiévaux ?",
         "options": [
-          "Les monts Oural et la rivière Oural",
+          "Les monts Oural",
           "Les Alpes",
           "Les Pyrénées",
           "Les montagnes du Caucase"
@@ -1804,7 +1804,7 @@
       {
         "inquiry": "Quel grand réseau commercial mondial a été considérablement perturbé par la chute de Constantinople face à l'Empire ottoman en 1453 ?",
         "options": [
-          "Le commerce du Levant et de la route de la soie avec l'Europe",
+          "Le commerce du Levant et de la route de la soie",
           "Le commerce de l'or transsaharien",
           "Le commerce de l'ambre baltique",
           "Le commerce de la monnaie de coquillage du Pacifique"
@@ -1822,10 +1822,10 @@
       {
         "inquiry": "Quelle ancienne route commerciale reliait les ports méditerranéens à la Chine à travers la Mésopotamie et la Perse, précédant les boucles nord de la route de la soie ?",
         "options": [
-          "Route royale / routes mésopotamiennes",
+          "Routes mésopotamiennes",
           "Route de l'ambre",
           "Route de l'encens",
-          "Route transsaharienne"
+          "Route caravanière transsaharienne"
         ]
       },
       {
@@ -1840,16 +1840,16 @@
       {
         "inquiry": "Quelle caractéristique géographique a servi de barrière septentrionale contraignant les caravanes de la route de la soie à travers l'Asie centrale ?",
         "options": [
-          "Montagnes et steppes du Tian Shan",
+          "Monts Tian Shan",
           "Monts Oural",
           "Alpes",
-          "Monts Carpates"
+          "Montagnes des Carpates"
         ]
       },
       {
         "inquiry": "Quel grand lieu de foire commerciale médiévale en France a servi de carrefour économique reliant les marchands d'Europe du Nord aux commerçants italiens ?",
         "options": [
-          "Foires de Champagne (Troyes/Provins)",
+          "Foires de Champagne",
           "Marchés parisiens",
           "Marchés de la soie de Lyon",
           "Foires du port de Marseille"
@@ -1876,7 +1876,7 @@
       {
         "inquiry": "Quel terme donne-t-on aux comptoirs commerciaux fortifiés établis par l'Empire portugais à travers l'océan Indien et les côtes africaines ?",
         "options": [
-          "Feitoria (Comptoir)",
+          "Feitoria",
           "Presidio",
           "Encomienda",
           "Caravansérail"
@@ -1921,10 +1921,10 @@
       {
         "inquiry": "Quelle route maritime reliait directement l'Égypte romaine aux ports indiens à travers la haute mer, contournant le golfe Persique et la côte arabique ?",
         "options": [
-          "Routes maritimes de la mer Rouge / mer d'Arabie",
+          "Route de la mousson par la mer Rouge",
           "Route Caspienne-Volga",
           "Route côtière de la mer Noire",
-          "Route Méditerranée-Atlantique"
+          "Route côtière Méditerranée-Atlantique"
         ]
       },
       {
@@ -1939,7 +1939,7 @@
       {
         "inquiry": "Quelle route océanique a été ouverte par Vasco da Gama lorsqu'il a atteint Calicut, en Inde, en 1498 ?",
         "options": [
-          "Route du Cap autour de l'Afrique",
+          "Route du Cap",
           "Passage du Nord-Ouest",
           "Route du Cap Horn",
           "Route transpacifique"
@@ -1966,10 +1966,10 @@
       {
         "inquiry": "Quelle ancienne route commerciale partait des ports de la mer Noire vers le nord dans l'intérieur forestier de l'Europe de l'Est pour le commerce des fourrures et du miel ?",
         "options": [
-          "Route commerciale de la Volga / route des Varègues",
+          "Route des Varègues",
           "Route de l'ambre",
           "Route de la soie",
-          "Route royale"
+          "Route royale de Perse"
         ]
       },
       {

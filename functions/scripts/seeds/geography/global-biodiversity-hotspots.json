@@ -66,7 +66,7 @@
         "Atlantic Forest",
         "Caatinga",
         "Pantanal",
-        "Gran Chaco"
+        "Gran Chaco Woodlands"
       ],
       "score": 0,
       "total": 0
@@ -85,8 +85,8 @@
     {
       "inquiry": "Which temperate rainforest hotspot in southwestern South America is famed for the ancient monkey puzzle tree (Araucaria araucana) and the tiny marsupial monito del monte?",
       "options": [
-        "Chilean Winter Rainfall-Valdivian Forests",
-        "Patagonian Steppe",
+        "Valdivian Forests of Chile",
+        "Patagonian Steppe and Grasslands",
         "Atacama Desert",
         "Puna Grasslands"
       ],
@@ -140,9 +140,9 @@
     {
       "inquiry": "What famous endemic radiation of strepsirrhine primates, numbering over 100 species ranging from the tiny mouse lemur to the indri, is found exclusively in Madagascar?",
       "options": [
-        "Lemurs (Lemuroidea)",
+        "Lemurs",
         "Tarsiers",
-        "Lorises",
+        "Slow lorises",
         "Galagos"
       ],
       "score": 0,
@@ -197,7 +197,7 @@
       "options": [
         "Mediterranean Basin",
         "Caucasus",
-        "Irano-Anatolian",
+        "Irano-Anatolian Highlands",
         "Carpathians"
       ],
       "score": 0,
@@ -230,7 +230,7 @@
       "options": [
         "Mountains of Central Asia",
         "Himalaya",
-        "Altai-Sayan",
+        "Altai-Sayan Mountain Region",
         "Hindu Kush"
       ],
       "score": 0,
@@ -240,7 +240,7 @@
       "inquiry": "Which South Asian biodiversity hotspot, running parallel to India's southwestern coast and extending into Sri Lanka, is home to the lion-tailed macaque and the purple burrowing frog?",
       "options": [
         "Western Ghats and Sri Lanka",
-        "Eastern Ghats",
+        "Eastern Ghats and Deccan Plateau",
         "Indo-Burma",
         "Sundarbans"
       ],
@@ -382,7 +382,7 @@
     {
       "inquiry": "What flightless, crested grey bird (Rhynochetos jubatus), representing an entire endemic taxonomic family, is the national emblem of New Caledonia?",
       "options": [
-        "Kagu (Cagou)",
+        "Kagu",
         "Kiwi",
         "Takahe",
         "Kakapo"
@@ -404,7 +404,7 @@
     {
       "inquiry": "What ancient, lizard-like reptile of New Zealand is the sole surviving species of the order Rhynchocephalia, which flourished during the age of dinosaurs 200 million years ago?",
       "options": [
-        "Tuatara (Sphenodon punctatus)",
+        "Tuatara",
         "Gecko",
         "Skink",
         "Monitor lizard"
@@ -418,7 +418,7 @@
         "Forests of East Australia",
         "Southwest Australia",
         "Arnhem Land",
-        "Nullarbor Plain"
+        "Kimberley Plateau Savannas"
       ],
       "score": 0,
       "total": 0
@@ -462,7 +462,7 @@
         "Solenodon",
         "Tenrec",
         "Hutia",
-        "Desman"
+        "Pyrenean desman"
       ],
       "score": 0,
       "total": 0
@@ -470,7 +470,7 @@
     {
       "inquiry": "What tiny avian species, native to Cuba in the Caribbean Islands hotspot, holds the world record as the smallest living bird, measuring barely 5.5 centimeters in length?",
       "options": [
-        "Bee hummingbird (Mellisuga helenae)",
+        "Bee hummingbird",
         "Vervain hummingbird",
         "Sword-billed hummingbird",
         "Calliope hummingbird"
@@ -482,7 +482,7 @@
       "inquiry": "Which hotspot in northwestern South America, extending from Panama along the Pacific coast of Colombia and Ecuador to northern Peru, includes the ultra-wet rainforests of the Chocó?",
       "options": [
         "Tumbes-Chocó-Magdalena",
-        "Tropical Andes",
+        "Tropical Andes Cloud Forests",
         "Atlantic Forest",
         "Cerrado"
       ],
@@ -558,7 +558,7 @@
     {
       "inquiry": "Which high-altitude tree genus (Polylepis), with distinctive papery peeling bark, forms the highest elevation natural woodlands on Earth in the Tropical Andes hotspot?",
       "options": [
-        "Polylepis (quenua)",
+        "Polylepis",
         "Araucaria",
         "Quercus",
         "Nothofagus"
@@ -569,8 +569,8 @@
     {
       "inquiry": "Which solitary mammal (Tremarctos ornatus) is the only native bear species living in South America, native to the cloud forests of the Tropical Andes hotspot?",
       "options": [
-        "Spectacled bear (Andean bear)",
-        "Sun bear",
+        "Spectacled bear",
+        "Asian black bear",
         "Sloth bear",
         "Brown bear"
       ],
@@ -591,8 +591,8 @@
     {
       "inquiry": "What famous dense hardwood tree (Paubrasilia echinata), prized by early Portuguese colonizers for its rich red dye, gave the country of Brazil its name but was logged almost to extinction in the Atlantic Forest?",
       "options": [
-        "Brazilwood (Pau-brasil)",
-        "Mahogany",
+        "Brazilwood",
+        "Brazilian mahogany",
         "Jacaranda",
         "Ipê"
       ],
@@ -613,7 +613,7 @@
     {
       "inquiry": "What is the largest native land mammal in the Mesoamerica biodiversity hotspot, weighing up to 300 kilograms and recognized by its flexible proboscis snout?",
       "options": [
-        "Baird's tapir (Tapirus bairdii)",
+        "Baird's tapir",
         "Lowland tapir",
         "Mountain tapir",
         "Collared peccary"
@@ -646,10 +646,10 @@
     {
       "inquiry": "What critically endangered raptor with a 3-meter wingspan, North America's largest flying land bird, was saved from total extinction in the California Floristic Province through intensive captive breeding?",
       "options": [
-        "California condor (Gymnogyps californianus)",
+        "California condor",
         "Bald eagle",
         "Golden eagle",
-        "Osprey"
+        "Northern crested caracara"
       ],
       "score": 0,
       "total": 0
@@ -668,10 +668,10 @@
     {
       "inquiry": "What ecological process is essential for the natural renewal and seed germination of many plant species in the fynbos vegetation of the Cape Floristic Region?",
       "options": [
-        "Periodic wildfire and chemical compounds in smoke",
+        "Periodic wildfire and smoke chemicals",
         "Heavy sub-zero snowfall",
         "Perennial river flooding",
-        "Severe hurricane windstorms"
+        "Severe hurricane windstorms off the Atlantic"
       ],
       "score": 0,
       "total": 0
@@ -679,9 +679,9 @@
     {
       "inquiry": "Which plant family (Restionaceae), resembling reeds or rushes, largely replaces true grasses across the nutrient-poor acidic sands of the Cape Floristic Region?",
       "options": [
-        "Restionaceae (Cape reeds)",
+        "Restionaceae",
         "Poaceae",
-        "Cyperaceae",
+        "Cyperaceae (sedges)",
         "Juncaceae"
       ],
       "score": 0,
@@ -690,7 +690,7 @@
     {
       "inquiry": "Which succulent genus of the Aizoaceae family, native to the Succulent Karoo, perfectly mimics the color and shape of surrounding desert pebbles to avoid herbivores?",
       "options": [
-        "Lithops (living stones)",
+        "Lithops",
         "Aloe",
         "Crassula",
         "Haworthia"
@@ -701,10 +701,10 @@
     {
       "inquiry": "In which two protected mountain parks in the Eastern Afromontane hotspot does the remaining world population of endangered mountain gorillas (Gorilla beringei beringei) reside?",
       "options": [
-        "Bwindi Impenetrable National Park and the Virunga Massif",
+        "Bwindi and the Virunga Massif",
         "Serengeti and Ngorongoro",
         "Kruger and Hwange",
-        "Mount Kenya and Aberdare"
+        "Mount Kenya and the Aberdare Range"
       ],
       "score": 0,
       "total": 0
@@ -734,7 +734,7 @@
     {
       "inquiry": "Which giant double-lobed nut, produced by an endangered palm tree on Praslin Island in the Seychelles, holds the botanical record as the world's heaviest seed at up to 25 kilograms?",
       "options": [
-        "Coco de mer (sea coconut)",
+        "Coco de mer",
         "Oil palm nut",
         "Tagua nut",
         "Betel nut"
@@ -767,7 +767,7 @@
     {
       "inquiry": "What traditional agro-silvo-pastoral woodland ecosystem in southern Spain and Portugal (dehesa / montado) integrates cork oak and holm oak trees with Iberian pig grazing?",
       "options": [
-        "Dehesa (or montado)",
+        "Dehesa",
         "Maquis",
         "Garrigue",
         "Chaparral"
@@ -778,7 +778,7 @@
     {
       "inquiry": "Which burrowing, purple-skinned frog (Nasikabatrachus sahyadrensis), discovered in 2003 in India's Western Ghats, is considered a living fossil that diverged from Seychelles frogs over 130 million years ago?",
       "options": [
-        "Purple frog (pig-nosed frog)",
+        "Purple frog",
         "Malabar gliding frog",
         "Cane toad",
         "Goliath frog"
@@ -811,7 +811,7 @@
     {
       "inquiry": "What enigmatic, critically endangered forest bovid with long, gently curved parallel horns was discovered by biologists in Vietnam's Annamite Range in 1992, dubbed the 'Asian unicorn'?",
       "options": [
-        "Saola (Pseudoryx nghetinhensis)",
+        "Saola",
         "Giant muntjac",
         "Kouprey",
         "Serow"
@@ -822,7 +822,7 @@
     {
       "inquiry": "Which colossal parasitic flowering plant (Rafflesia arnoldii), native to the rainforests of Sumatra and Borneo in the Sundaland hotspot, produces the largest individual flower on Earth, measuring up to 1 meter in diameter?",
       "options": [
-        "Rafflesia arnoldii (corpse flower)",
+        "Rafflesia arnoldii",
         "Titan arum",
         "Victoria amazonica",
         "Pitcher plant"
@@ -833,7 +833,7 @@
     {
       "inquiry": "Which strange suid mammal, endemic to Sulawesi and surrounding islands in Wallacea, features upper canine tusks that grow upward, piercing the skin of its snout and curving back toward its forehead?",
       "options": [
-        "Babirusa ('deer-pig')",
+        "Babirusa",
         "Warthog",
         "Giant forest hog",
         "Red river hog"
@@ -844,7 +844,7 @@
     {
       "inquiry": "Which small, secretive wild bovid (genus Bubalus), standing under 90 centimeters tall at the shoulder, is a critically endangered dwarf buffalo endemic to the dense rainforests of Sulawesi?",
       "options": [
-        "Anoa (dwarf buffalo)",
+        "Anoa",
         "Tamaraw",
         "Saiga",
         "Banteng"
@@ -855,7 +855,7 @@
     {
       "inquiry": "What is the largest living lizard species on Earth, growing up to 3 meters in length and possessing venom glands, native to a cluster of islands within the Wallacea biodiversity hotspot?",
       "options": [
-        "Komodo dragon (Varanus komodoensis)",
+        "Komodo dragon",
         "Asian water monitor",
         "Perentie",
         "Nile monitor"
@@ -866,10 +866,10 @@
     {
       "inquiry": "What majestic, critically endangered raptor (Pithecophaga jefferyi), recognized as the national bird of the Philippines, is among the largest and most powerful eagles in the world?",
       "options": [
-        "Philippine eagle (monkey-eating eagle)",
+        "Philippine eagle",
         "Harpy eagle",
         "Steller's sea eagle",
-        "Crowned eagle"
+        "African crowned eagle"
       ],
       "score": 0,
       "total": 0
@@ -943,7 +943,7 @@
     {
       "inquiry": "Which small marsupial carnivore of Southwest Australia (Myrmecobius fasciatus) has a long sticky tongue and feeds exclusively on up to 20,000 termites every single day?",
       "options": [
-        "Numbat (banded anteater)",
+        "Numbat",
         "Quokka",
         "Bilby",
         "Wombat"
@@ -1009,7 +1009,7 @@
     {
       "inquiry": "Which unique macaque species (Macaca fuscata), native to the Japan biodiversity hotspot, is the northernmost-living non-human primate in the world, famed for bathing in volcanic thermal springs?",
       "options": [
-        "Japanese macaque (snow monkey)",
+        "Japanese macaque",
         "Rhesus macaque",
         "Barbary macaque",
         "Formosan rock macaque"
@@ -1156,10 +1156,10 @@
       {
         "inquiry": "Quel biome de forêt tropicale humide le long de la côte atlantique brésilienne (Mata Atlântica) a perdu 85 % de son étendue mais abrite le tamarin-lion doré ?",
         "options": [
-          "La forêt atlantique (Mata Atlântica)",
+          "La forêt atlantique",
           "La Caatinga",
           "Le Pantanal",
-          "Le Gran Chaco"
+          "Les forêts du Gran Chaco"
         ]
       },
       {
@@ -1174,8 +1174,8 @@
       {
         "inquiry": "Quel point chaud de forêt tempérée humide du sud-ouest de l'Amérique du Sud abrite l'ancestral désespoir des singes (Araucaria) et le petit marsupial monito del monte ?",
         "options": [
-          "Les forêts pluviales valdiviennes du Chili",
-          "La steppe patagonienne",
+          "Les forêts valdiviennes du Chili",
+          "La steppe et les prairies de Patagonie",
           "Le désert d'Atacama",
           "La Puna"
         ]
@@ -1219,9 +1219,9 @@
       {
         "inquiry": "Quel groupe endémique de primates strepsirrhiniens, comptant plus de 100 espèces allant du microcèbe pygmée à l'indri, vit exclusivement à Madagascar ?",
         "options": [
-          "Les lémuriens (Lemuroidea)",
+          "Les lémuriens",
           "Les tarsiers",
-          "Les loris",
+          "Les loris lents",
           "Les galagos"
         ]
       },
@@ -1266,7 +1266,7 @@
         "options": [
           "Le bassin méditerranéen",
           "Le Caucase",
-          "L'Irano-Anatolie",
+          "Les hauts plateaux irano-anatoliens",
           "Les Carpates"
         ]
       },
@@ -1293,7 +1293,7 @@
         "options": [
           "Les montagnes d'Asie centrale",
           "L'Himalaya",
-          "L'Altaï-Saïan",
+          "La région montagneuse de l'Altaï-Saïan",
           "L'Hindou Kouch"
         ]
       },
@@ -1301,7 +1301,7 @@
         "inquiry": "Quel point chaud d'Asie du Sud, longeant la côte sud-ouest de l'Inde et s'étendant au Sri Lanka, abrite le macaque ouandérou et la grenouille violette fouisseuse ?",
         "options": [
           "Les Ghats occidentaux et le Sri Lanka",
-          "Les Ghats orientaux",
+          "Les Ghats orientaux et le plateau du Deccan",
           "L'Indo-Birmanie",
           "Les Sundarbans"
         ]
@@ -1417,7 +1417,7 @@
       {
         "inquiry": "Quel oiseau terrestre huppé gris (Rhynochetos jubatus), unique représentant de sa famille taxonomique, est l'emblème national de la Nouvelle-Calédonie ?",
         "options": [
-          "Le cagou (kagu)",
+          "Le cagou",
           "Le kiwi",
           "Le talève takahe",
           "Le kakapo"
@@ -1435,7 +1435,7 @@
       {
         "inquiry": "Quel reptile archaïque de Nouvelle-Zélande est l'unique représentant survivant de l'ordre des Rhynchocéphales, prospère à l'époque des dinosaures il y a 200 millions d'années ?",
         "options": [
-          "Le sphénodon (tuatara)",
+          "Le tuatara",
           "Le gecko",
           "Le scinque",
           "Le varan"
@@ -1447,7 +1447,7 @@
           "Les forêts de l'est de l'Australie",
           "Le sud-ouest de l'Australie",
           "La terre d'Arnhem",
-          "La plaine de Nullarbor"
+          "Les savanes du plateau de Kimberley"
         ]
       },
       {
@@ -1483,13 +1483,13 @@
           "Le solénodonte",
           "Le tenrec",
           "Le hutia",
-          "Le desman"
+          "Le desman des Pyrénées"
         ]
       },
       {
         "inquiry": "Quelle minuscule espèce d'oiseau de Cuba dans les Caraïbes détient le record du plus petit oiseau du monde, mesurant à peine 5,5 centimètres de longueur ?",
         "options": [
-          "Le colibri d'Elena (Mellisuga helenae)",
+          "Le colibri d'Elena",
           "Le colibri verveine",
           "Le colibri porte-épée",
           "Le colibri calliope"
@@ -1499,7 +1499,7 @@
         "inquiry": "Quel point chaud du nord-ouest de l'Amérique du Sud s'étend du Panama au nord du Pérou le long de la côte pacifique, incluant la forêt hyper-humide du Chocó ?",
         "options": [
           "Le Tumbes-Chocó-Magdalena",
-          "Les Andes tropicales",
+          "Les forêts de nuages des Andes tropicales",
           "La forêt atlantique",
           "Le Cerrado"
         ]
@@ -1561,7 +1561,7 @@
       {
         "inquiry": "Quel genre d'arbres d'altitude (Polylepis), à l'écorce s'exfoliant en lamelles de papier, forme les forêts les plus élevées au monde dans les Andes tropicales ?",
         "options": [
-          "Le polylepis (quenua)",
+          "Le polylepis",
           "L'araucaria",
           "Le quercus",
           "Le nothofagus"
@@ -1570,8 +1570,8 @@
       {
         "inquiry": "Quel mammifère solitaire (Tremarctos ornatus) est la seule espèce d'ours indigène d'Amérique du Sud, peuplant les forêts de nuages des Andes tropicales ?",
         "options": [
-          "L'ours à lunettes (ours des Andes)",
-          "L'ours malais",
+          "L'ours à lunettes",
+          "L'ours noir d'Asie",
           "L'ours lippu",
           "L'ours brun"
         ]
@@ -1588,8 +1588,8 @@
       {
         "inquiry": "Quel arbre précieux (Paubrasilia echinata), exploité pour sa teinture rouge par les navigateurs portugais, a donné son nom au Brésil mais a été presque anéanti dans la forêt atlantique ?",
         "options": [
-          "Le bois-brésil (Pau-brasil)",
-          "L'acajou",
+          "Le bois-brésil",
+          "L'acajou du Brésil",
           "Le jacaranda",
           "L'ipé"
         ]
@@ -1606,7 +1606,7 @@
       {
         "inquiry": "Quel est le plus grand mammifère terrestre indigène du point chaud de Mésoamérique, pesant jusqu'à 300 kg et muni d'une petite trompe préhensile ?",
         "options": [
-          "Le tapir de Baird (Tapirus bairdii)",
+          "Le tapir de Baird",
           "Le tapir terrestre",
           "Le tapir des Andes",
           "Le pécari à collier"
@@ -1633,10 +1633,10 @@
       {
         "inquiry": "Quel grand rapace en danger critique d'une envergure de 3 mètres a été sauvé de l'extinction dans la province floristique de Californie grâce à l'élevage en captivité ?",
         "options": [
-          "Le condor de Californie (Gymnogyps californianus)",
+          "Le condor de Californie",
           "Le pygargue à tête blanche",
           "L'aigle royal",
-          "Le balbuzard pêcheur"
+          "Le caracara du Nord"
         ]
       },
       {
@@ -1651,25 +1651,25 @@
       {
         "inquiry": "Quel processus écologique naturel est indispensable au renouvellement et à la germination des graines de nombreuses plantes du fynbos dans la région floristique du Cap ?",
         "options": [
-          "Les incendies périodiques et les composés chimiques de la fumée",
+          "Les incendies périodiques et la fumée",
           "D'abondantes chutes de neige sous zéro",
           "Des inondations fluviales annuelles",
-          "De violents ouragans"
+          "De violents ouragans venus de l'Atlantique"
         ]
       },
       {
         "inquiry": "Quelle famille de plantes (Restionacées), ressemblant à des joncs, remplace les graminées véritables sur les sols acides pauvres de la région floristique du Cap ?",
         "options": [
-          "Les Restionacées (joncs du Cap)",
+          "Les Restionacées",
           "Les Poacées",
-          "Les Cypéracées",
+          "Les Cypéracées (laîches)",
           "Les Joncacées"
         ]
       },
       {
         "inquiry": "Quel genre de plantes succulentes (Aizoacées) du Karoo succulent imite à la perfection la forme et la couleur des cailloux pour échapper aux herbivores ?",
         "options": [
-          "Les Lithops (plantes-cailloux)",
+          "Les Lithops",
           "L'aloès",
           "La crassula",
           "L'haworthia"
@@ -1678,10 +1678,10 @@
       {
         "inquiry": "Dans quels deux parcs montagneux protégés de l'Afromontagne orientale vit la population mondiale restante de gorilles de montagne menacés d'extinction ?",
         "options": [
-          "Le parc national impénétrable de Bwindi et le massif des Virunga",
+          "Bwindi et le massif des Virunga",
           "Le Serengeti et le Ngorongoro",
           "Le Kruger et le Hwange",
-          "Le mont Kenya et les Aberdare"
+          "Le mont Kenya et la chaîne des Aberdare"
         ]
       },
       {
@@ -1705,7 +1705,7 @@
       {
         "inquiry": "Quelle immense graine bilobée, produite par un palmier menacé de l'île de Praslin aux Seychelles, détient le record de la graine la plus lourde du monde jusqu'à 25 kg ?",
         "options": [
-          "Le coco de mer (coco-fesses)",
+          "Le coco de mer",
           "La noix de palme",
           "La noix de tagua",
           "La noix d'arec"
@@ -1732,7 +1732,7 @@
       {
         "inquiry": "Quel écosystème agro-sylvo-pastoral traditionnel du sud de l'Espagne et du Portugal (dehesa / montado) associe chênes-lièges, chênes verts et élevage de porcs ibériques ?",
         "options": [
-          "La dehesa (ou montado)",
+          "La dehesa",
           "Le maquis",
           "La garrigue",
           "Le chaparral"
@@ -1741,7 +1741,7 @@
       {
         "inquiry": "Quelle grenouille violette fouisseuse (Nasikabatrachus sahyadrensis), découverte en 2003 dans les Ghats occidentaux en Inde, est un fossile vivant séparé des grenouilles des Seychelles depuis 130 Ma ?",
         "options": [
-          "La grenouille violette (grenouille nez-de-porc)",
+          "La grenouille violette",
           "La grenouille volante de Malabar",
           "Le crapaud buffle",
           "La grenouille goliath"
@@ -1768,7 +1768,7 @@
       {
         "inquiry": "Quel mystérieux bovidé forestier aux longues cornes parallèles, découvert au Viêt Nam en 1992 et surnommé la 'licorne asiatique', est en danger critique d'extinction ?",
         "options": [
-          "Le saola (Pseudoryx nghetinhensis)",
+          "Le saola",
           "Le muntjac géant",
           "Le kouprey",
           "Le saro"
@@ -1777,7 +1777,7 @@
       {
         "inquiry": "Quelle plante parasite des forêts de Sumatra et Bornéo dans le Sundaland produit la plus grande fleur simple au monde, mesurant jusqu'à un mètre de diamètre ?",
         "options": [
-          "Rafflesia arnoldii (fleur cadavre)",
+          "Rafflesia arnoldii",
           "L'Arum titan",
           "Victoria amazonica",
           "La népenthès"
@@ -1786,7 +1786,7 @@
       {
         "inquiry": "Quel étrange suidé endémique de Célèbes dans la Wallacea possède des canines supérieures qui transpercent la peau du groin et se recourbent vers le front ?",
         "options": [
-          "Le babiroussa ('cochon-cerf')",
+          "Le babiroussa",
           "Le phacochère",
           "L'hylochère",
           "Le potamochère"
@@ -1795,7 +1795,7 @@
       {
         "inquiry": "Quel petit bovidé sauvage (genre Bubalus), mesurant moins de 90 cm au garrot, est un buffle nain endémique des forêts denses de Célèbes en Indonésie ?",
         "options": [
-          "L'anoa (buffle nain)",
+          "L'anoa",
           "Le tamarau",
           "Le saïga",
           "Le banteng"
@@ -1804,8 +1804,8 @@
       {
         "inquiry": "Quel est le plus grand lézard vivant sur Terre, pouvant atteindre 3 mètres de long et pourvu de glandes à venin, indigène d'un groupe d'îles de la Wallacea ?",
         "options": [
-          "Le dragon de Komodo (Varanus komodoensis)",
-          "Le varan malais",
+          "Le dragon de Komodo",
+          "Le varan aquatique d'Asie",
           "Le varan perenti",
           "Le varan du Nil"
         ]
@@ -1813,10 +1813,10 @@
       {
         "inquiry": "Quel aigle spectaculaire et menacé (Pithecophaga jefferyi), oiseau national des Philippines, compte parmi les aigles forestiers les plus puissants au monde ?",
         "options": [
-          "L'aigle des Philippines (mangeur de singes)",
+          "L'aigle des Philippines",
           "La harpie féroce",
           "Le pygargue de Steller",
-          "L'aigle couronné"
+          "L'aigle couronné d'Afrique"
         ]
       },
       {
@@ -1876,7 +1876,7 @@
       {
         "inquiry": "Quel petit marsupial carnivore du sud-ouest de l'Australie (Myrmecobius fasciatus) possède une langue gluante et se nourrit exclusivement de termites à raison de 20 000 par jour ?",
         "options": [
-          "Le numbat (fourmilier marsupial)",
+          "Le numbat",
           "Le quokka",
           "Le bilby",
           "Le wombat"
@@ -1930,7 +1930,7 @@
       {
         "inquiry": "Quel macaque indigène du Japon (Macaca fuscata) est le primate non humain vivant le plus au nord de la planète, réputé pour se baigner dans des sources chaudes volcaniques en hiver ?",
         "options": [
-          "Le macaque japonais (singe des neiges)",
+          "Le macaque japonais",
           "Le macaque rhésus",
           "Le magot de Barbarie",
           "Le macaque de Formose"

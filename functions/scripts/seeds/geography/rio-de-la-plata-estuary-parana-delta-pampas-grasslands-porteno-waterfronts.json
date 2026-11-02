@@ -296,7 +296,7 @@
       "options": [
         "Fruit and wicker",
         "Salted hides",
-        "Wheat and flax",
+        "Wheat and flax seed",
         "Wool bales"
       ],
       "score": 0,
@@ -306,7 +306,7 @@
       "inquiry": "The Museo de Arte Tigre occupies which former building on the Luján River?",
       "options": [
         "The Tigre Club casino",
-        "A customs warehouse",
+        "A port customs warehouse",
         "A Jesuit mission",
         "A colonial fort"
       ],
@@ -338,7 +338,7 @@
     {
       "inquiry": "The ombú, emblem of the Pampas, is botanically classified as what?",
       "options": [
-        "A giant herbaceous plant",
+        "A giant herb",
         "A hardwood oak",
         "A conifer",
         "A palm"
@@ -360,9 +360,9 @@
     {
       "inquiry": "Why are many delta houses built on stilts, known as palafitos?",
       "options": [
-        "To survive river floods and sudestadas",
+        "To survive floods and sudestadas",
         "To avoid termites",
-        "To catch sea breezes",
+        "To catch cool breezes off the river",
         "To keep out snakes"
       ],
       "score": 0,
@@ -371,7 +371,7 @@
     {
       "inquiry": "In Guaraní, the name Paraná is usually interpreted as meaning what?",
       "options": [
-        "Resembling the sea",
+        "Like the sea",
         "Father of waters",
         "River of silver",
         "Mother of rapids"
@@ -385,7 +385,7 @@
         "River of the painted birds",
         "River of the sun",
         "River of white stones",
-        "River of the giant fish"
+        "River of the great dorado fish"
       ],
       "score": 0,
       "total": 0
@@ -440,7 +440,7 @@
         "Paraná de las Palmas and Paraná Guazú",
         "Paraná Miní and Luján",
         "Gutiérrez and Sarmiento",
-        "Carabelas and Capitán"
+        "Paraná Ibicuy and Paraná de las Palmas"
       ],
       "score": 0,
       "total": 0
@@ -781,7 +781,7 @@
         "A transporter bridge",
         "A suspension bridge",
         "A stone arch bridge",
-        "A floating pontoon"
+        "A floating pontoon bridge"
       ],
       "score": 0,
       "total": 0
@@ -825,7 +825,7 @@
         "Landfill of demolition rubble",
         "A drained salt marsh",
         "A former racetrack",
-        "A decommissioned shipyard"
+        "A decommissioned naval shipyard"
       ],
       "score": 0,
       "total": 0
@@ -879,7 +879,7 @@
       "options": [
         "Pampas grass",
         "Bamboo",
-        "Giant reed",
+        "Giant river reed",
         "Papyrus"
       ],
       "score": 0,
@@ -932,7 +932,7 @@
     {
       "inquiry": "Which animals form the large colony on Isla de Lobos off Punta del Este?",
       "options": [
-        "South American sea lions",
+        "Sea lions",
         "Leopard seals",
         "Elephant seals",
         "Walruses"
@@ -1009,10 +1009,10 @@
     {
       "inquiry": "The Obelisco of Buenos Aires, erected in 1936, commemorated which anniversary?",
       "options": [
-        "Four hundred years since the first foundation",
+        "Four centuries since the first founding",
         "One hundred years of independence",
         "Fifty years of the port",
-        "Two hundred years of the viceroyalty"
+        "Two hundred years since the viceroyalty's creation"
       ],
       "score": 0,
       "total": 0
@@ -1022,7 +1022,7 @@
       "options": [
         "A white headscarf",
         "A red carnation",
-        "A blue sash",
+        "A blue-and-white sash",
         "A black armband"
       ],
       "score": 0,
@@ -1042,7 +1042,7 @@
     {
       "inquiry": "Which 1973 treaty between Argentina and Uruguay set the jurisdiction and boundary of the Río de la Plata?",
       "options": [
-        "Treaty of the Río de la Plata and its Maritime Boundary",
+        "Río de la Plata Treaty",
         "Treaty of Asunción",
         "Treaty of Montevideo of 1980",
         "Treaty of Itaipú"
@@ -1055,7 +1055,7 @@
       "options": [
         "Treaty of Tordesillas",
         "Treaty of Zaragoza",
-        "Treaty of Utrecht",
+        "Treaty of Madrid of 1750",
         "Peace of Westphalia"
       ],
       "score": 0,
@@ -1347,7 +1347,7 @@
         "options": [
           "Des fruits et de l'osier",
           "Des cuirs salés",
-          "Du blé et du lin",
+          "Du blé et des graines de lin",
           "Des balles de laine"
         ]
       },
@@ -1355,7 +1355,7 @@
         "inquiry": "Quel ancien édifice des bords du Luján abrite le Museo de Arte Tigre ?",
         "options": [
           "Le casino du Tigre Club",
-          "Un entrepôt de douane",
+          "Un entrepôt de douane portuaire",
           "Une mission jésuite",
           "Un fort colonial"
         ]
@@ -1381,7 +1381,7 @@
       {
         "inquiry": "Comment l'ombú, emblème de la Pampa, est-il classé en botanique ?",
         "options": [
-          "Une plante herbacée géante",
+          "Une herbe géante",
           "Un chêne à bois dur",
           "Un conifère",
           "Un palmier"
@@ -1399,16 +1399,16 @@
       {
         "inquiry": "Pourquoi beaucoup de maisons du delta sont-elles construites sur pilotis, les palafitos ?",
         "options": [
-          "Pour résister aux crues et aux sudestadas",
+          "Pour résister aux crues et sudestadas",
           "Pour éviter les termites",
-          "Pour capter les brises marines",
+          "Pour capter les brises fraîches du fleuve",
           "Pour tenir les serpents à distance"
         ]
       },
       {
         "inquiry": "En guarani, le nom Paraná est généralement interprété comme signifiant quoi ?",
         "options": [
-          "Semblable à la mer",
+          "Comme la mer",
           "Père des eaux",
           "Fleuve d'argent",
           "Mère des rapides"
@@ -1420,7 +1420,7 @@
           "Fleuve des oiseaux peints",
           "Fleuve du soleil",
           "Fleuve des pierres blanches",
-          "Fleuve des poissons géants"
+          "Fleuve des grands poissons dorados"
         ]
       },
       {
@@ -1465,7 +1465,7 @@
           "Le Paraná de las Palmas et le Paraná Guazú",
           "Le Paraná Miní et le Luján",
           "Le Gutiérrez et le Sarmiento",
-          "Le Carabelas et le Capitán"
+          "Le Paraná Ibicuy et le Paraná de las Palmas"
         ]
       },
       {
@@ -1744,7 +1744,7 @@
           "Un pont transbordeur",
           "Un pont suspendu",
           "Un pont en arc de pierre",
-          "Un ponton flottant"
+          "Un pont flottant sur pontons"
         ]
       },
       {
@@ -1780,7 +1780,7 @@
           "Un remblai de gravats de démolition",
           "Un marais salant asséché",
           "Un ancien hippodrome",
-          "Un chantier naval désaffecté"
+          "Un chantier naval militaire désaffecté"
         ]
       },
       {
@@ -1867,7 +1867,7 @@
       {
         "inquiry": "Quels animaux forment la grande colonie de l'Isla de Lobos au large de Punta del Este ?",
         "options": [
-          "Des otaries d'Amérique du Sud",
+          "Des otaries",
           "Des phoques léopards",
           "Des éléphants de mer",
           "Des morses"
@@ -1930,10 +1930,10 @@
       {
         "inquiry": "L'Obélisque de Buenos Aires, érigé en 1936, commémorait quel anniversaire ?",
         "options": [
-          "Quatre cents ans depuis la première fondation",
+          "Quatre siècles depuis la première fondation",
           "Cent ans d'indépendance",
           "Cinquante ans du port",
-          "Deux cents ans de la vice-royauté"
+          "Deux cents ans depuis la création de la vice-royauté"
         ]
       },
       {
@@ -1941,7 +1941,7 @@
         "options": [
           "Un foulard blanc",
           "Un œillet rouge",
-          "Une écharpe bleue",
+          "Une écharpe bleue et blanche",
           "Un brassard noir"
         ]
       },
@@ -1957,7 +1957,7 @@
       {
         "inquiry": "Quel traité de 1973 entre l'Argentine et l'Uruguay fixa la juridiction et la frontière du Río de la Plata ?",
         "options": [
-          "Le traité du Río de la Plata et de son front maritime",
+          "Le traité du Río de la Plata",
           "Le traité d'Asunción",
           "Le traité de Montevideo de 1980",
           "Le traité d'Itaipú"
@@ -1968,7 +1968,7 @@
         "options": [
           "Le traité de Tordesillas",
           "Le traité de Saragosse",
-          "Le traité d'Utrecht",
+          "Le traité de Madrid de 1750",
           "Les traités de Westphalie"
         ]
       },

@@ -30,9 +30,9 @@
     {
       "inquiry": "What is the highest peak in the Taygetus mountain range, and the highest point of the Peloponnese?",
       "options": [
-        "Profitis Ilias (2,404 m)",
+        "Profitis Ilias",
         "Mount Smolikas",
-        "Mount Kyllini",
+        "Mount Erymanthos",
         "Mount Aroania"
       ],
       "score": 0,
@@ -41,7 +41,7 @@
     {
       "inquiry": "Which mountain range is famously known as the 'Spine of Greece', running from north to south across the mainland?",
       "options": [
-        "Pindus Range (Pindos)",
+        "Pindus Range",
         "Rhodope Mountains",
         "Olympus Massif",
         "Ceraunian Mountains"
@@ -52,8 +52,8 @@
     {
       "inquiry": "What is the highest mountain peak within the Pindus mountain chain, second in Greece only to Mount Olympus?",
       "options": [
-        "Mount Smolikas (2,637 m)",
-        "Mount Gamila",
+        "Mount Smolikas",
+        "Mount Kakardista",
         "Mount Tymfi",
         "Mount Giona"
       ],
@@ -63,7 +63,7 @@
     {
       "inquiry": "What is the southernmost point of mainland Greece and the Mani Peninsula, historically believed to be an entrance to Hades?",
       "options": [
-        "Cape Matapan (Cape Tainaron)",
+        "Cape Matapan",
         "Cape Malea",
         "Cape Sounion",
         "Cape Akritas"
@@ -74,10 +74,10 @@
     {
       "inquiry": "Which modern multi-span cable-stayed bridge connects the Peloponnese across the Gulf of Corinth to the Greek mainland at Antirrio?",
       "options": [
-        "Rio-Antirrio Bridge (Charilaos Trikoupis Bridge)",
+        "Rio-Antirrio Bridge",
         "Euripus Bridge",
         "Tatara Bridge",
-        "Bosphorus Bridge"
+        "Corinth Canal Bridge"
       ],
       "score": 0,
       "total": 0
@@ -162,7 +162,7 @@
     {
       "inquiry": "Which famous bay on the southwestern coast of the Peloponnese witnessed the decisive 1827 naval battle that secured Greek independence?",
       "options": [
-        "Bay of Navarino (Pylos)",
+        "Bay of Navarino",
         "Gulf of Corinth",
         "Saronic Gulf",
         "Argolic Gulf"
@@ -261,7 +261,7 @@
     {
       "inquiry": "Which underground karst cave network near Areopoli in the Mani Peninsula features a subterranean river navigated by small wooden boats?",
       "options": [
-        "Diros Caves (Vlychada Cave)",
+        "Diros Caves",
         "Kapsia Cave",
         "Melissani Cave",
         "Perama Cave"
@@ -349,7 +349,7 @@
     {
       "inquiry": "What group of 46 traditional stone-built mountain villages is tucked into the northern Pindus range of Epirus?",
       "options": [
-        "Zagorochoria (Zagori Villages)",
+        "Zagorochoria",
         "Mani Towers",
         "Meteora Monasteries",
         "Pelion Villages"
@@ -371,7 +371,7 @@
     {
       "inquiry": "What high-altitude alpine lake in the Tymfi massif of the Pindus is named after the legendary dragons of folklore?",
       "options": [
-        "Drakolimni (Dragon Lake of Tymfi)",
+        "Drakolimni",
         "Lake Pamvotida",
         "Lake Orestiada",
         "Lake Prespa"
@@ -382,7 +382,7 @@
     {
       "inquiry": "What large artificial lake created on the Ladon River in the central Peloponnese provides hydroelectric power amid pine-covered hills?",
       "options": [
-        "Ladon Lake (Lake Ladona)",
+        "Lake Ladon",
         "Lake Doxa",
         "Lake Stymphalia",
         "Lake Tsivlou"
@@ -448,10 +448,10 @@
     {
       "inquiry": "Which crusader fortress built by the Frankish Princes of Achaea in Elis dominates the western plains of the Peloponnese?",
       "options": [
-        "Chlemoutsi Castle (Clermont)",
-        "Palamidi",
+        "Chlemoutsi Castle",
+        "Palamidi Fortress",
         "Acrocorinth",
-        "Mystras Castle"
+        "Castle of Mystras"
       ],
       "score": 0,
       "total": 0
@@ -492,7 +492,7 @@
     {
       "inquiry": "Which large lake in Epirus situated at the foot of Mount Mitsikeli surrounds the historic island of Ioannina?",
       "options": [
-        "Lake Pamvotida (Lake of Ioannina)",
+        "Lake Pamvotida",
         "Lake Prespa",
         "Lake Vegoritida",
         "Lake Kastoria"
@@ -558,10 +558,10 @@
     {
       "inquiry": "What mountain range in the northern Peloponnese contains Mount Chelmos (Aroania) and the famous Aristarchos Telescope?",
       "options": [
-        "Aroania Mountains (Mount Chelmos)",
+        "Aroania Mountains",
         "Mount Taygetus",
         "Mount Parnon",
-        "Mount Mainalo"
+        "Mainalo Mountains"
       ],
       "score": 0,
       "total": 0
@@ -569,7 +569,7 @@
     {
       "inquiry": "Which mountain plateau in the central Peloponnese is celebrated in pastoral poetry as a peaceful idyllic paradise?",
       "options": [
-        "Arcadia (Arkadia Plateau)",
+        "Arcadia",
         "Mani",
         "Argolid",
         "Elis"
@@ -657,7 +657,7 @@
     {
       "inquiry": "Which brackish wetland lagoon in southwestern Peloponnese is a crucial stopover on the African-European bird migration flyway?",
       "options": [
-        "Gialova Lagoon (Divari)",
+        "Gialova Lagoon",
         "Kotychi Lagoon",
         "Missolonghi Lagoon",
         "Porto Lagos Lagoon"
@@ -668,7 +668,7 @@
     {
       "inquiry": "Which rare reptile species, the only indigenous chameleon in Europe, survives in the wild around the Gialova wetland?",
       "options": [
-        "African Chameleon (Chamaeleo Africanus)",
+        "African Chameleon",
         "Mediterranean Gecko",
         "Nile Monitor",
         "European Pond Turtle"
@@ -734,7 +734,7 @@
     {
       "inquiry": "Which famous monastery near Kalavryta, founded in 362 CE, is built into a cave opening on Mount Chelmos?",
       "options": [
-        "Mega Spilaio Monastery (Great Cave Monastery)",
+        "Mega Spilaio",
         "Agia Lavra",
         "Elona Monastery",
         "Hosios Loukas"
@@ -778,7 +778,7 @@
     {
       "inquiry": "What mountain pass in the Taygetus range connects Sparta in Laconia with Kalamata in Messenia via the Langada Gorge?",
       "options": [
-        "Langada Pass (Taygetus Pass)",
+        "Langada Pass",
         "Katara Pass",
         "Thermopylae Pass",
         "Arta Pass"
@@ -822,7 +822,7 @@
     {
       "inquiry": "What is the primary wine grape variety grown in the high-altitude upland plateau of Nemea in the northeastern Peloponnese?",
       "options": [
-        "Agiorgitiko (St. George)",
+        "Agiorgitiko",
         "Xinomavro",
         "Assyrtiko",
         "Moschofilero"
@@ -844,7 +844,7 @@
     {
       "inquiry": "What river basin in the northwestern Peloponnese drains the Erymanthos mountains and waters the fertile plains of Elis?",
       "options": [
-        "Pineios River (Peloponnese)",
+        "Pineios River",
         "Alfeios River",
         "Eurotas River",
         "Ladon River"
@@ -899,7 +899,7 @@
     {
       "inquiry": "Which river in the Pindus Mountains flows through the Metsovo basin and feeds the artificial Lake Aoos reservoir?",
       "options": [
-        "Aoos River (Vjosa)",
+        "Aoos River",
         "Voidomatis River",
         "Acheloos River",
         "Arachthos River"
@@ -954,10 +954,10 @@
     {
       "inquiry": "Which large brown bear population in Greece finds its principal primary habitat in the remote forests of the Pindus range?",
       "options": [
-        "Eurasian Brown Bear (Ursus Arctos)",
+        "Eurasian Brown Bear",
         "Grizzly Bear",
-        "Black Bear",
-        "Polar Bear"
+        "American Black Bear",
+        "Asiatic Black Bear"
       ],
       "score": 0,
       "total": 0
@@ -965,7 +965,7 @@
     {
       "inquiry": "Which wild ungulate species with backwards-curving horns inhabits the vertical limestone cliffs of the Tymfi and Smolikas massifs?",
       "options": [
-        "Balkan Chamois (Rupicapra Rupicapra Balcanica)",
+        "Balkan Chamois",
         "Alpine Ibex",
         "Mouflon",
         "Markhor"
@@ -1075,7 +1075,7 @@
     {
       "inquiry": "Which major tectonic subduction zone off the southwestern coast of the Peloponnese contains the Calypso Deep, the deepest point in the Mediterranean?",
       "options": [
-        "Hellenic Trench (Hellenic Arc)",
+        "Hellenic Trench",
         "Tyrrhenian Trench",
         "Cyprus Trench",
         "Adriatic Trench"
@@ -1097,7 +1097,7 @@
     {
       "inquiry": "Which mountain massif in Corinthia was legendary in mythology as the birthplace of the god Hermes in a sacred cave?",
       "options": [
-        "Mount Kyllini (Mount Ziria)",
+        "Mount Kyllini",
         "Mount Taygetus",
         "Mount Aroania",
         "Mount Erymanthos"
@@ -1129,16 +1129,16 @@
       {
         "inquiry": "Quel est le point culminant du massif du Taygete et de toute la peninsule du Peloponnese ?",
         "options": [
-          "Le Profitis Ilias (2 404 m)",
+          "Le Profitis Ilias",
           "Le Mont Smolikas",
-          "Le Mont Kyllini",
+          "Le Mont Erymanthe",
           "Le Mont Aroania"
         ]
       },
       {
         "inquiry": "Quelle chaine de montagnes est surnommee l'epine dorsale de la Grece, traversant le pays du nord au sud ?",
         "options": [
-          "Le Massif du Pinde (Pindos)",
+          "Le Massif du Pinde",
           "Les Monts Rhodopes",
           "Le Massif de l'Olympe",
           "Les Monts Cerauniens"
@@ -1147,8 +1147,8 @@
       {
         "inquiry": "Quel est le point culminant de la chaine du Pinde, deuxieme plus haut sommet de Grece apres l'Olympe ?",
         "options": [
-          "Le Mont Smolikas (2 637 m)",
-          "Le Mont Gamila",
+          "Le Mont Smolikas",
+          "Le Mont Kakardista",
           "Le Mont Tymfi",
           "Le Mont Giona"
         ]
@@ -1156,7 +1156,7 @@
       {
         "inquiry": "Quel est le point le plus meridional de la Grece continentale et du Magne, jadis considere comme l'entree des Enfers ?",
         "options": [
-          "Le Cap Matapan (Cap Tenare)",
+          "Le Cap Matapan",
           "Le Cap Malee",
           "Le Cap Sounion",
           "Le Cap Akritas"
@@ -1165,10 +1165,10 @@
       {
         "inquiry": "Quel pont a haubans moderne relie le Peloponnese au continent a travers le golfe de Corinthe ?",
         "options": [
-          "Le Pont Rion-Antirion (Charilaos Trikoupis)",
+          "Le Pont Rion-Antirion",
           "Le Pont de l'Euripe",
           "Le Pont de Tatara",
-          "Le Pont du Bosphore"
+          "Le Pont du Canal de Corinthe"
         ]
       },
       {
@@ -1219,7 +1219,7 @@
       {
         "inquiry": "Quelle ville cotiere du golfe Argolique a servi de premiere capitale a la Grece independante de 1829 a 1834 ?",
         "options": [
-          "Nauplie (Nafplio)",
+          "Nauplie",
           "Patras",
           "Corinthe",
           "Kalamata"
@@ -1237,7 +1237,7 @@
       {
         "inquiry": "Quelle celebre baie du sud-ouest du Peloponnese a vu la bataille navale decisive de 1827 pour l'independance grecque ?",
         "options": [
-          "La Baie de Navarin (Pylos)",
+          "La Baie de Navarin",
           "Le Golfe de Corinthe",
           "Le Golfe Saronique",
           "Le Golfe Argolique"
@@ -1318,7 +1318,7 @@
       {
         "inquiry": "Quel ensemble de grottes karstiques pres d'Areopoli dans le Magne abrite une riviere souterraine navigable en barque ?",
         "options": [
-          "Les Grottes de Diros (Grotte de Vlychada)",
+          "Les Grottes de Diros",
           "La Grotte de Kapsia",
           "La Grotte de Melissani",
           "La Grotte de Perama"
@@ -1390,7 +1390,7 @@
       {
         "inquiry": "Quel ensemble de 46 villages traditionnels en pierre est blotti dans le massif septentrional du Pinde en Epire ?",
         "options": [
-          "Les Zagorochoria (Villages de Zagori)",
+          "Les Zagorochoria",
           "Les Tours du Magne",
           "Les Monasteres des Meteores",
           "Les Villages du Pelion"
@@ -1408,7 +1408,7 @@
       {
         "inquiry": "Quel lac alpin d'altitude dans le massif du Tymfi porte le nom des dragons legendaires du folklore local ?",
         "options": [
-          "Drakolimni (Le Lac du Dragon du Tymfi)",
+          "Drakolimni",
           "Le Lac Pamvotida",
           "Le Lac Orestiada",
           "Le Lac Prespa"
@@ -1417,7 +1417,7 @@
       {
         "inquiry": "Quel grand lac de barrage cree sur le Ladon en Arcadie fournit de l'hydroelectricite au milieu des collines boisees ?",
         "options": [
-          "Le Lac du Ladon (Lac Ladona)",
+          "Le Lac du Ladon",
           "Le Lac Doxa",
           "Le Lac Stymphale",
           "Le Lac Tsivlou"
@@ -1471,8 +1471,8 @@
       {
         "inquiry": "Quelle forteresse croisee erigee par les princes francs d'Achaie domine les plaines occidentales en Elide ?",
         "options": [
-          "Le Chateau de Chlemoutsi (Clermont)",
-          "Palamede",
+          "Le Chateau de Chlemoutsi",
+          "La Forteresse de Palamede",
           "L'Acrocorinthe",
           "Le Chateau de Mistra"
         ]
@@ -1507,7 +1507,7 @@
       {
         "inquiry": "Quel lac d'Epire situe au pied du mont Mitsikeli entoure l'ile historique de Ioannina ?",
         "options": [
-          "Le Lac Pamvotida (Lac de Ioannina)",
+          "Le Lac Pamvotida",
           "Le Lac Prespa",
           "Le Lac Vegoritida",
           "Le Lac de Kastoria"
@@ -1561,16 +1561,16 @@
       {
         "inquiry": "Quel massif du nord du Peloponnese abrite le mont Chelmos et le celebre telescope Aristarque ?",
         "options": [
-          "Les Monts Aroania (Mont Chelmos)",
+          "Les Monts Aroania",
           "Le Mont Taygete",
           "Le Mont Parnon",
-          "Le Mont Menale"
+          "Les Monts du Menale"
         ]
       },
       {
         "inquiry": "Quel haut plateau du centre du Peloponnese est celebre dans la poesie bucolique comme un paradis pastoral idyllique ?",
         "options": [
-          "L'Arcadie (Plateau d'Arcadie)",
+          "L'Arcadie",
           "Le Magne",
           "L'Argolide",
           "L'Elide"
@@ -1588,7 +1588,7 @@
       {
         "inquiry": "Quel cours d'eau d'Arcadie s'engouffre dans une perte souterraine (katavothra) pres de Mantinee ?",
         "options": [
-          "La Riviere Ophis",
+          "L'Ophis",
           "L'Eurotas",
           "L'Alphee",
           "L'Acheloos"
@@ -1642,7 +1642,7 @@
       {
         "inquiry": "Quelle lagune saumâtre du sud-ouest du Peloponnese est une halte essentielle pour les oiseaux migrateurs ?",
         "options": [
-          "La Lagune de Gialova (Divari)",
+          "La Lagune de Gialova",
           "La Lagune de Kotychi",
           "La Lagune de Missolonghi",
           "La Lagune de Porto Lagos"
@@ -1651,8 +1651,8 @@
       {
         "inquiry": "Quel reptile rare, seul cameleon sauvage indigene d'Europe, survit autour de la lagune de Gialova ?",
         "options": [
-          "Le Cameleon Africain (Chamaeleo Africanus)",
-          "Le Gecko Marge",
+          "Le Cameleon Africain",
+          "Le Gecko Mediterraneen",
           "Le Varan du Nil",
           "La Cistude d'Europe"
         ]
@@ -1705,7 +1705,7 @@
       {
         "inquiry": "Quel celebre monastere pres de Kalavryta, fonde en 362, est bati a l'entree d'une grotte du mont Chelmos ?",
         "options": [
-          "Le Monastere de Mega Spilaio (Grande Caverne)",
+          "Mega Spilaio",
           "Agia Lavra",
           "Le Monastere d'Elona",
           "Osios Loukas"
@@ -1741,7 +1741,7 @@
       {
         "inquiry": "Quel col a travers le Taygete relie Sparte en Laconie a Kalamata en Messenie par les gorges de Langada ?",
         "options": [
-          "Le Col de Langada (Col du Taygete)",
+          "Le Col de Langada",
           "Le Col de Katara",
           "Le Col des Thermopyles",
           "Le Col d'Arta"
@@ -1777,7 +1777,7 @@
       {
         "inquiry": "Quel est le cépage rouge emblematique cultive sur le haut plateau de Nemee dans le nord-est du Peloponnese ?",
         "options": [
-          "L'Agiorgitiko (Saint-Georges)",
+          "L'Agiorgitiko",
           "Le Xinomavro",
           "L'Assyrtiko",
           "Le Moschofilero"
@@ -1795,7 +1795,7 @@
       {
         "inquiry": "Quel bassin fluvial du nord-ouest du Peloponnese draine les monts Erymanthe et irrigue la plaine d'Elide ?",
         "options": [
-          "Le Penee (du Peloponnese)",
+          "Le Penee",
           "L'Alphee",
           "L'Eurotas",
           "Le Ladon"
@@ -1840,7 +1840,7 @@
       {
         "inquiry": "Quel cours d'eau du massif du Pinde traverse le bassin de Metsovo et alimente le lac de barrage de l'Aoos ?",
         "options": [
-          "L'Aoos (Vjosa)",
+          "L'Aoos",
           "Le Voidomatis",
           "L'Acheloos",
           "L'Arachthos"
@@ -1885,16 +1885,16 @@
       {
         "inquiry": "Quelle population de grands mammiferes carnivores en Grece a son habitat principal dans les forets isolees du Pinde ?",
         "options": [
-          "L'Ours Brun d'Eurasie (Ursus Arctos)",
+          "L'Ours Brun d'Eurasie",
           "Le Grizzly",
-          "L'Ours Noir",
-          "L'Ours Polaire"
+          "L'Ours Noir d'Amerique",
+          "L'Ours a Collier"
         ]
       },
       {
         "inquiry": "Quelle espece d'ongule sauvage aux cornes recourbees peuple les falaises calcaires du Tymfi et du Smolikas ?",
         "options": [
-          "Le Chamois des Balkans (Rupicapra Rupicapra Balcanica)",
+          "Le Chamois des Balkans",
           "Le Bouquetin des Alpes",
           "Le Mouflon",
           "Le Markhor"
@@ -1957,7 +1957,7 @@
       {
         "inquiry": "Quel cours d'eau de l'ouest du Peloponnese est traditionnellement decrit comme le seul fleuve grec au nom mythologique feminin ?",
         "options": [
-          "La Riviere Neda",
+          "La Neda",
           "L'Alphee",
           "L'Eurotas",
           "Le Ladon"
@@ -1984,7 +1984,7 @@
       {
         "inquiry": "Quelle fosse de subduction au sud-ouest du Peloponnese abrite la fosse de Calypso, point le plus profond de Mediterranee ?",
         "options": [
-          "La Fosse Hellenique (Arc Hellenique)",
+          "La Fosse Hellenique",
           "La Fosse Tyrrhenienne",
           "La Fosse de Chypre",
           "La Fosse Adriatique"
@@ -2002,7 +2002,7 @@
       {
         "inquiry": "Quel massif de Corinthie etait selon la mythologie le lieu de naissance du dieu Hermes dans une caverne sacree ?",
         "options": [
-          "Le Mont Cyllene (Mont Ziria)",
+          "Le Mont Cyllene",
           "Le Mont Taygete",
           "Le Mont Aroania",
           "Le Mont Erymanthe"

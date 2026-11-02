@@ -19,9 +19,9 @@
     {
       "inquiry": "In which major tectonic plate boundary rift valley is the Dead Sea located, formed by the divergent motion of the African and Arabian plates?",
       "options": [
-        "Dead Sea Transform (Jordan Rift Valley)",
+        "Dead Sea Transform",
         "East African Rift",
-        "Baikal Rift Zone",
+        "Baikal Rift Zone of Siberia",
         "Rhine Graben"
       ],
       "score": 0,
@@ -52,8 +52,8 @@
     {
       "inquiry": "What dramatic physical phenomenon experienced by swimmers in the Dead Sea is caused by its exceptionally high water density of 1.24 kilograms per liter?",
       "options": [
-        "Effortless natural buoyancy and inability to sink",
-        "Rapid hypothermia",
+        "Effortless buoyancy",
+        "Rapid onset of hypothermia",
         "Skin discoloration",
         "Immediate numbness"
       ],
@@ -129,7 +129,7 @@
     {
       "inquiry": "What severe environmental hazard has accelerated dramatically along the shores of the Dead Sea since the 1990s as freshwater dissolves subsurface salt beds?",
       "options": [
-        "Thousands of catastrophic collapse sinkholes",
+        "Collapse sinkholes",
         "Toxic volcanic ash clouds",
         "Tsunami waves",
         "Permafrost thaw"
@@ -140,7 +140,7 @@
     {
       "inquiry": "What valuable industrial agricultural mineral is extracted on a massive scale from extensive evaporation evaporation pans at the southern end of the Dead Sea?",
       "options": [
-        "Potash (potassium chloride)",
+        "Potash",
         "Bauxite",
         "Copper sulfate",
         "Cobalt carbonate"
@@ -195,8 +195,8 @@
     {
       "inquiry": "What small crustacean thrives in vast numbers in the saline waters of the Great Salt Lake, sustaining a multi-million-dollar aquaculture cyst harvest?",
       "options": [
-        "Brine shrimp (Artemia)",
-        "Krill",
+        "Brine shrimp",
+        "Antarctic krill",
         "Daphnia",
         "Copepod"
       ],
@@ -426,8 +426,8 @@
     {
       "inquiry": "What dramatic environmental blunder occurred in 1980 when Soviet authorities built a solid dam blocking Caspian Sea water from flowing into Garabogazköl?",
       "options": [
-        "The lagoon completely dried out into a barren salt bowl that blew toxic salt dust across Central Asia",
-        "The Caspian Sea overflowed its dikes",
+        "The lagoon dried into a salt bowl that blew toxic dust",
+        "The Caspian Sea overflowed its dikes and flooded nearby towns",
         "An earthquake shattered the barrier",
         "Freshwater flooded the desert"
       ],
@@ -514,9 +514,9 @@
     {
       "inquiry": "What optical illusion is famously frequent across the scorching, salt-encrusted expanses of North African chotts like Chott el Djerid during summer midday heat?",
       "options": [
-        "Inferior mirages (fata morgana / water illusions)",
+        "Inferior mirages",
         "Solar halos",
-        "Auroral lights",
+        "Polar aurora displays",
         "Moonbows"
       ],
       "score": 0,
@@ -558,10 +558,10 @@
     {
       "inquiry": "Which aquatic insect species, equipped with microscopic hairs that trap an underwater diving bubble of air, thrives in millions along the shores of California's Mono Lake?",
       "options": [
-        "Alkali fly (Ephydra hians)",
+        "Alkali fly",
         "Brine shrimp",
         "Mayfly",
-        "Water strider"
+        "Pond water strider"
       ],
       "score": 0,
       "total": 0
@@ -855,10 +855,10 @@
     {
       "inquiry": "Which endemic, scaleless cyprinid carp species, known locally as Huangyu, undertakes dramatic upstream spawning migrations from the saline waters of Lake Qinghai?",
       "options": [
-        "Qinghai naked carp (Gymnocypris przewalskii)",
+        "Qinghai naked carp",
         "Grass carp",
         "Silver carp",
-        "Bighead carp"
+        "Yangtze bighead carp"
       ],
       "score": 0,
       "total": 0
@@ -965,7 +965,7 @@
     {
       "inquiry": "What is the primary scientific reason why predatory fish and aquatic plants cannot survive in hypersaline terminal lakes like the Dead Sea or the Great Salt Lake?",
       "options": [
-        "Excessive osmotic pressure causes rapid cellular dehydration and desiccation",
+        "Osmotic stress dehydrates their cells",
         "Lack of sunlight penetration below one centimeter",
         "Complete absence of liquid water molecules",
         "High boiling temperatures of the water"
@@ -1097,10 +1097,10 @@
     {
       "inquiry": "What famous natural wonder occurred around the ancient Dead Sea according to the Book of Genesis, associated with the destruction of Sodom and Gomorrah?",
       "options": [
-        "Lot's wife turning into a pillar of salt",
+        "Lot's wife became a pillar of salt",
         "The parting of the waters",
         "A seven-year drought",
-        "A deluge lasting 40 days"
+        "A deluge lasting forty days and nights"
       ],
       "score": 0,
       "total": 0
@@ -1120,9 +1120,9 @@
       {
         "inquiry": "Dans quelle vallée de rift tectonique majeure se situe la mer Morte, née du mouvement coulissant entre les plaques africaine et arabique ?",
         "options": [
-          "La faille du Levant (vallée du Rift du Jourdain)",
+          "La faille du Levant",
           "Le rift est-africain",
-          "Le rift du Baïkal",
+          "Le rift du Baïkal en Sibérie",
           "Le fossé rhénan"
         ]
       },
@@ -1147,8 +1147,8 @@
       {
         "inquiry": "Quel phénomène physique spectaculaire ressenti par les baigneurs dans la mer Morte est causé par sa densité exceptionnelle de 1,24 kg par litre ?",
         "options": [
-          "Une flottabilité naturelle sans effort et l'impossibilité de couler",
-          "Une hypothermie rapide",
+          "Une flottabilité sans effort",
+          "Une hypothermie d'apparition rapide",
           "Une décoloration de la peau",
           "Un engourdissement immédiat"
         ]
@@ -1210,7 +1210,7 @@
       {
         "inquiry": "Quel grave danger environnemental s'est accéléré le long des rives de la mer Morte depuis les années 1990 suite à la dissolution du sel souterrain par l'eau douce ?",
         "options": [
-          "Des milliers d'effondrements soudains en dolines",
+          "Des dolines d'effondrement",
           "Des nuages de cendres volcaniques",
           "Des vagues de tsunamis",
           "La fonte du pergélisol"
@@ -1219,7 +1219,7 @@
       {
         "inquiry": "Quel précieux minerai agricole industriel est extrait à grande échelle dans les vastes bassins d'évaporation de la partie sud de la mer Morte ?",
         "options": [
-          "La potasse (chlorure de potassium)",
+          "La potasse",
           "La bauxite",
           "Le sulfate de cuivre",
           "Le carbonate de cobalt"
@@ -1264,8 +1264,8 @@
       {
         "inquiry": "Quel petit crustacé prolifère en nombre immense dans les eaux salées du Grand Lac Salé, faisant l'objet d'une récolte commerciale de kystes ?",
         "options": [
-          "L'artémie (Artemia salina)",
-          "Le krill",
+          "L'artémie",
+          "Le krill antarctique",
           "La daphnie",
           "Le copépode"
         ]
@@ -1453,8 +1453,8 @@
       {
         "inquiry": "Quelle grave erreur environnementale a été commise en 1980 lorsque les autorités soviétiques ont érigé un barrage bloquant les eaux de la Caspienne vers le Garabogazköl ?",
         "options": [
-          "La lagune s'est totalement asséchée en cuvette de sel soufflant des poussières toxiques",
-          "La mer Caspienne a débordé de ses digues",
+          "La lagune s'est asséchée en cuvette de sel soufflant des poussières",
+          "La mer Caspienne a débordé de ses digues et inondé les villes voisines",
           "Un séisme a brisé la barrière",
           "De l'eau douce a inondé le désert"
         ]
@@ -1525,7 +1525,7 @@
       {
         "inquiry": "Quelle illusion d'optique est fréquente sur les étendues brûlantes des chotts nord-africains comme le Chott el-Jérid pendant les fortes chaleurs estivales ?",
         "options": [
-          "Des mirages inférieurs (illusions de plans d'eau)",
+          "Des mirages inférieurs",
           "Des halos solaires",
           "Des aurores polaires",
           "Des arcs-en-ciel lunaires"
@@ -1561,10 +1561,10 @@
       {
         "inquiry": "Quelle espèce d'insecte aquatique, dotée de poils microscopiques emprisonnant une bulle d'air protectrice pour plonger, pullule sur les rives du lac Mono en Californie ?",
         "options": [
-          "La mouche alcaline (Ephydra hians)",
+          "La mouche alcaline",
           "L'artémie",
           "L'éphémère",
-          "Le gerris"
+          "Le gerris des étangs"
         ]
       },
       {
@@ -1804,10 +1804,10 @@
       {
         "inquiry": "Quelle espèce endémique de carpe sans écailles, connue sous le nom de Huangyu, entreprend d'impressionnantes migrations de fraie depuis les eaux salées du lac Qinghai ?",
         "options": [
-          "La carpe nue du Qinghai (Gymnocypris przewalskii)",
+          "La carpe nue du Qinghai",
           "La carpe herbivore",
           "La carpe argentée",
-          "La carpe à grosse tête"
+          "La carpe à grosse tête du Yangtsé"
         ]
       },
       {
@@ -1894,7 +1894,7 @@
       {
         "inquiry": "Quelle est la principale raison scientifique pour laquelle les poissons prédateurs et plantes ne peuvent survivre dans des lacs hypersalins comme la mer Morte ?",
         "options": [
-          "Une pression osmotique excessive provoquant une déshydratation cellulaire fatale",
+          "Le stress osmotique déshydrate leurs cellules",
           "L'absence totale de pénétration de la lumière sous un centimètre",
           "L'absence totale de molécules d'eau liquide",
           "Une température d'ébullition permanente de l'eau"
@@ -2002,10 +2002,10 @@
       {
         "inquiry": "Quel célèbre récit de la Genèse dans la tradition biblique est associé à la région de la mer Morte et à la destruction de Sodome et Gomorrhe ?",
         "options": [
-          "La transformation de la femme de Loth en statue de sel",
+          "La femme de Loth changée en statue de sel",
           "L'ouverture des eaux",
           "Une sécheresse de sept ans",
-          "Un déluge durant 40 jours"
+          "Un déluge de quarante jours et quarante nuits"
         ]
       }
     ]

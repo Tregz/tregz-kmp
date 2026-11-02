@@ -19,7 +19,7 @@
     {
       "inquiry": "During which geological boundary did the colossal volcanic eruptions of the Deccan Traps take place around 66 million years ago?",
       "options": [
-        "Cretaceous-Paleogene (K-Pg) boundary",
+        "Cretaceous-Paleogene boundary",
         "Permian-Triassic boundary",
         "Triassic-Jurassic boundary",
         "Devonian-Carboniferous boundary"
@@ -63,8 +63,8 @@
     {
       "inquiry": "Which major mountain pass in the Western Ghats separates the Nilgiri Hills to the north from the Anaimalai Hills to the south?",
       "options": [
-        "Palakkad Gap (Palghat Gap)",
-        "Thal Ghat",
+        "Palakkad Gap",
+        "Shencottah Gap",
         "Bhor Ghat",
         "Amboli Ghat"
       ],
@@ -85,7 +85,7 @@
     {
       "inquiry": "Where does the Godavari River originate in the Brahmagiri mountains of Maharashtra?",
       "options": [
-        "Trimbakeshwar near Nashik",
+        "Trimbakeshwar",
         "Mahabaleshwar",
         "Talakaveri",
         "Amarkantak"
@@ -140,7 +140,7 @@
     {
       "inquiry": "Which fertile dark volcanic clay soil, ideal for growing cotton, covers vast expanses of the Deccan Traps?",
       "options": [
-        "Regur soil (Black cotton soil)",
+        "Regur soil",
         "Laterite soil",
         "Alluvial silt",
         "Red loamy soil"
@@ -217,7 +217,7 @@
     {
       "inquiry": "What UNESCO World Heritage complex of 34 rock-cut caves near Chhatrapati Sambhajinagar (Aurangabad) features Buddhist, Hindu, and Jain temples?",
       "options": [
-        "Ellora Caves (Verul)",
+        "Ellora Caves",
         "Ajanta Caves",
         "Elephanta Caves",
         "Karla Caves"
@@ -228,7 +228,7 @@
     {
       "inquiry": "What colossal monolithic rock-cut Hindu temple in Cave 16 at Ellora was carved top-down from a single basalt cliff face?",
       "options": [
-        "Kailash Temple (Kailasanatha)",
+        "Kailasa Temple",
         "Dashavatara Temple",
         "Rameshwar Temple",
         "Indra Sabha"
@@ -319,7 +319,7 @@
         "Muhammad bin Tughluq",
         "Alauddin Khalji",
         "Feroz Shah Tughlaq",
-        "Iltutmish"
+        "Ghiyath al-Din Tughluq"
       ],
       "score": 0,
       "total": 0
@@ -371,7 +371,7 @@
     {
       "inquiry": "What unique mountain grassland and stunted evergreen cloud forest mosaic covers the high crests of the southern Western Ghats?",
       "options": [
-        "Shola-grassland ecosystem",
+        "Shola grasslands",
         "Terai grassland",
         "Deodar forest",
         "Sundarbans mangrove"
@@ -382,7 +382,7 @@
     {
       "inquiry": "Which plant species endemic to the shola grasslands blooms en masse only once every 12 years, turning the hills purple-blue?",
       "options": [
-        "Neelakurinji (Strobilanthes kunthiana)",
+        "Neelakurinji",
         "Brahma Kamal",
         "Rhododendron arboreum",
         "Flame of the forest"
@@ -393,7 +393,7 @@
     {
       "inquiry": "Which endangered, stocky wild mountain goat species is endemic to the high cliffs of the Nilgiri and Anaimalai hills in the Western Ghats?",
       "options": [
-        "Nilgiri tahr (Nilgiritragus hylocrius)",
+        "Nilgiri tahr",
         "Himalayan tahr",
         "Markhor",
         "Bharal (Blue sheep)"
@@ -404,8 +404,8 @@
     {
       "inquiry": "Which endangered primate with a distinctive silver-white mane framing its black face is endemic to the rainforest canopies of the Western Ghats?",
       "options": [
-        "Lion-tailed macaque (Macaca silenus)",
-        "Golden langur",
+        "Lion-tailed macaque",
+        "Black-footed gray langur",
         "Nilgiri langur",
         "Bonnet macaque"
       ],
@@ -492,7 +492,7 @@
     {
       "inquiry": "Which mountain range in Karnataka is legendary as the birthplace of coffee cultivation in India, brought by a 17th-century Sufi saint from Yemen?",
       "options": [
-        "Baba Budangiri (Chikmagalur)",
+        "Baba Budangiri",
         "Nilgiri Hills",
         "Cardamom Hills",
         "Biligiriranga Hills"
@@ -503,7 +503,7 @@
     {
       "inquiry": "What mountain range in the southern Western Ghats at the junction of Tamil Nadu, Kerala, and Karnataka is named the 'Blue Mountains'?",
       "options": [
-        "Nilgiri Mountains",
+        "Nilgiri Hills",
         "Anaimalai Hills",
         "Palani Hills",
         "Cardamom Hills"
@@ -536,9 +536,9 @@
     {
       "inquiry": "Which indigenous pastoral tribal group native to the Nilgiri plateau is famous for its barrel-vaulted huts and sacred water buffalo culture?",
       "options": [
-        "Toda people",
+        "Todas",
         "Badagas",
-        "Kotan",
+        "Kotas",
         "Kurumbas"
       ],
       "score": 0,
@@ -569,7 +569,7 @@
     {
       "inquiry": "Which famous tiger reserve and protected wildlife sanctuary in the Cardamom Hills is centered around an artificial lake created in 1895?",
       "options": [
-        "Periyar National Park (Thekkady)",
+        "Periyar National Park",
         "Bandipur National Park",
         "Nagarhole National Park",
         "Mudumalai National Park"
@@ -580,10 +580,10 @@
     {
       "inquiry": "What isolated conical mountain peak in the southern Western Ghats at 1,868 meters is revered as the abode of the sage Agastya?",
       "options": [
-        "Agasthyarkoodam (Agasthyamalai)",
+        "Agasthyarkoodam",
         "Chembra Peak",
         "Meghamalai",
-        "Kottiyoor"
+        "Mullayanagiri Peak"
       ],
       "score": 0,
       "total": 0
@@ -591,7 +591,7 @@
     {
       "inquiry": "What high-altitude tropical rainforest valley in Kerala was saved from a proposed hydroelectric dam in the 1970s by a historic environmental campaign?",
       "options": [
-        "Silent Valley National Park",
+        "Silent Valley",
         "Eravikulam National Park",
         "Mathikettan Shola",
         "Pampadum Shola"
@@ -624,7 +624,7 @@
     {
       "inquiry": "What rare astronomical observatory was established at Kodaikanal in 1899 to study the sun and discovered the Evershed effect?",
       "options": [
-        "Kodaikanal Solar Observatory",
+        "Kodaikanal Observatory",
         "Vainu Bappu Observatory",
         "Udaipur Solar Observatory",
         "IUCAA Girawali Observatory"
@@ -635,7 +635,7 @@
     {
       "inquiry": "Which sacred Hindu pilgrimage mountain temple dedicated to Lord Murugan stands in the foothills of the Palani range?",
       "options": [
-        "Palani Murugan Temple",
+        "Palani Temple",
         "Tiruchendur Temple",
         "Swamimalai Temple",
         "Thiruthani Temple"
@@ -767,9 +767,9 @@
     {
       "inquiry": "What extensive mangrove wetland ecosystem lies at the mouth of the Godavari River in Andhra Pradesh, home to fishing cats and smooth-coated otters?",
       "options": [
-        "Coringa Wildlife Sanctuary",
+        "Coringa mangroves",
         "Sundarbans",
-        "Bhitarkanika",
+        "Bhitarkanika mangroves",
         "Pichavaram"
       ],
       "score": 0,
@@ -790,7 +790,7 @@
       "inquiry": "What traditional metal handicraft of Bidar involves inlaying pure silver wire into an blackened alloy of zinc and copper?",
       "options": [
         "Bidriware",
-        "Dhokra",
+        "Dhokra casting",
         "Tarkashi",
         "Koftgari"
       ],
@@ -833,7 +833,7 @@
     {
       "inquiry": "What iconic stone architectural monument stands in the courtyard of the Vijaya Vittala Temple in Hampi?",
       "options": [
-        "Stone Chariot (Garuda Shrine)",
+        "Stone Chariot",
         "Musical Pillars Hall",
         "Elephant Stables",
         "Lotus Mahal"
@@ -844,10 +844,10 @@
     {
       "inquiry": "What fascinating acoustic property do the carved granite pillars of the Ranga Mandapa at Vittala Temple in Hampi possess?",
       "options": [
-        "Musical pillars producing musical notes when tapped",
+        "Musical notes when tapped",
         "Ultrasound resonance",
         "Sound dampening suction",
-        "Whispering conduit tubes"
+        "Hidden whispering conduit tubes"
       ],
       "score": 0,
       "total": 0
@@ -932,8 +932,8 @@
     {
       "inquiry": "What fragrant wood harvested sustainably in the dry deciduous forests of Karnataka has made Mysore the historical sandal city?",
       "options": [
-        "Indian sandalwood (Santalum album)",
-        "Rosewood",
+        "Sandalwood",
+        "Indian rosewood",
         "Teak",
         "Red sanders"
       ],
@@ -965,7 +965,7 @@
     {
       "inquiry": "What gold mining region in southeastern Karnataka, known as KGF, was historically one of the deepest gold mines in the world?",
       "options": [
-        "Kolar Gold Fields (KGF)",
+        "Kolar Gold Fields",
         "Hutti Gold Mines",
         "Ramagiri Gold Field",
         "Bellary Mines"
@@ -1053,10 +1053,10 @@
     {
       "inquiry": "What precious gemstone mining region along the Krishna and Godavari valleys made the Golconda Sultanate legendary for wealth?",
       "options": [
-        "Kollur Mine (Golconda diamonds)",
+        "Kollur Mine",
         "Panna Mine",
         "Ratnapura",
-        "Kimberley"
+        "Kimberley Big Hole"
       ],
       "score": 0,
       "total": 0
@@ -1120,7 +1120,7 @@
       {
         "inquiry": "À quelle limite géologique majeure les gigantesques éruptions des trapps du Deccan ont-elles eu lieu il y a environ 66 millions d'années ?",
         "options": [
-          "Limite Crétacé-Paléogène (K-Pg)",
+          "Limite Crétacé-Paléogène",
           "Limite Permien-Trias",
           "Limite Trias-Jurassique",
           "Limite Dévonien-Carbonifère"
@@ -1156,8 +1156,8 @@
       {
         "inquiry": "Quelle trouée majeure des Ghats occidentaux sépare les collines des Nilgiris au nord des collines des Anaimalai au sud ?",
         "options": [
-          "Trouée de Palakkad (Palghat Gap)",
-          "Thal Ghat",
+          "Trouée de Palakkad",
+          "Trouée de Shencottah",
           "Bhor Ghat",
           "Amboli Ghat"
         ]
@@ -1174,7 +1174,7 @@
       {
         "inquiry": "Où la rivière Godavari prend-elle sa source dans les monts Brahmagiri du Maharashtra ?",
         "options": [
-          "Trimbakeshwar près de Nashik",
+          "Trimbakeshwar",
           "Mahabaleshwar",
           "Talakaveri",
           "Amarkantak"
@@ -1219,7 +1219,7 @@
       {
         "inquiry": "Quel sol volcanique noir fertile et argileux issu de l'altération des basaltes est idéal pour la culture du coton sur le Deccan ?",
         "options": [
-          "Sol régur (terre noire à coton)",
+          "Sol régur",
           "Sol latéritique",
           "Limon alluvial",
           "Sol rouge sablonneux"
@@ -1282,7 +1282,7 @@
       {
         "inquiry": "Quel complexe de 34 temples troglodytiques taillés dans le basalte près d'Aurangabad réunit sanctuaires bouddhistes, hindous et jaïns ?",
         "options": [
-          "Grottes d'Ellora (Verul)",
+          "Grottes d'Ellora",
           "Grottes d'Ajanta",
           "Grottes d'Elephanta",
           "Grottes de Karla"
@@ -1291,7 +1291,7 @@
       {
         "inquiry": "Quel gigantesque temple hindou monolithique sculpté de haut en bas dans une seule falaise basaltique est le joyau d'Ellora ?",
         "options": [
-          "Temple de Kailash (Kailasanatha)",
+          "Temple de Kailash",
           "Temple Dashavatara",
           "Temple Rameshwar",
           "Indra Sabha"
@@ -1366,7 +1366,7 @@
           "Muhammad bin Tughluq",
           "Alauddin Khalji",
           "Feroz Shah Tughlaq",
-          "Iltutmish"
+          "Ghiyath al-Din Tughluq"
         ]
       },
       {
@@ -1408,7 +1408,7 @@
       {
         "inquiry": "Quel écosystème mosaïque d'altitude unique associe prairies d'estives et îlots de forêts de nuages dans les Ghats du Sud ?",
         "options": [
-          "Écosystème Shola-grassland",
+          "Sholas et prairies",
           "Prairies du Teraï",
           "Forêt de déodars",
           "Mangrove des Sundarbans"
@@ -1417,7 +1417,7 @@
       {
         "inquiry": "Quelle fleur endémique des pelouses sholas ne fleurit spectaculairement qu'une fois tous les 12 ans, bleuisant les collines ?",
         "options": [
-          "Neelakurinji (Strobilanthes kunthiana)",
+          "Neelakurinji",
           "Brahma Kamal",
           "Rhododendron arboreum",
           "Flamme de la forêt"
@@ -1426,7 +1426,7 @@
       {
         "inquiry": "Quel caprin sauvage trapu et menacé est endémique des parois rocheuses des Nilgiris et Anaimalai dans les Ghats du Sud ?",
         "options": [
-          "Tahr des Nilgiris (Nilgiritragus hylocrius)",
+          "Tahr des Nilgiris",
           "Tahr de l'Himalaya",
           "Markhor",
           "Bharal (Mouton bleu)"
@@ -1435,8 +1435,8 @@
       {
         "inquiry": "Quel singe arboricole menacé reconnaissable à sa crinière blanc argenté est endémique des forêts denses des Ghats occidentaux ?",
         "options": [
-          "Macaque ouandérou (Macaca silenus)",
-          "Entelle doré",
+          "Macaque ouandérou",
+          "Entelle à pieds noirs",
           "Semnopithèque des Nilgiris",
           "Macaque à bonnet"
         ]
@@ -1507,7 +1507,7 @@
       {
         "inquiry": "Quel massif montagneux du Karnataka est le berceau historique du café en Inde, introduit au XVIIe siècle par un saint soufi ?",
         "options": [
-          "Baba Budangiri (Chikmagalur)",
+          "Baba Budangiri",
           "Collines des Nilgiris",
           "Collines des Cardamomes",
           "Collines de Biligiriranga"
@@ -1516,7 +1516,7 @@
       {
         "inquiry": "Quel massif montagneux au carrefour du Tamil Nadu, du Kerala et du Karnataka est surnommé les 'Montagnes bleues' ?",
         "options": [
-          "Monts Nilgiris (Nilgiri)",
+          "Monts Nilgiris",
           "Collines des Anaimalai",
           "Collines des Palani",
           "Collines des Cardamomes"
@@ -1534,7 +1534,7 @@
       {
         "inquiry": "Quel chemin de fer de montagne historique à crémaillère classé à l'UNESCO gravit les pentes des Nilgiris jusqu'à Ooty ?",
         "options": [
-          "Chemin de fer de montagne des Nilgiris",
+          "Train de montagne des Nilgiris",
           "Chemin de fer himalayen de Darjeeling",
           "Ligne Kalka-Shimla",
           "Chemin de fer de Matheran"
@@ -1543,7 +1543,7 @@
       {
         "inquiry": "Quelle communauté pastorale autochtone des Nilgiris est célèbre pour ses huttes traditionnelles en berceau et son culte du buffle ?",
         "options": [
-          "Peuple Toda",
+          "Todas",
           "Badagas",
           "Kotas",
           "Kurumbas"
@@ -1570,7 +1570,7 @@
       {
         "inquiry": "Quelle réserve de tigres et d'éléphants renommée du Kerala s'organise autour d'un grand lac créé par le barrage de Mullaperiyar en 1895 ?",
         "options": [
-          "Parc national de Periyar (Thekkady)",
+          "Parc national de Periyar",
           "Parc national de Bandipur",
           "Parc national de Nagarhole",
           "Parc national de Mudumalai"
@@ -1579,16 +1579,16 @@
       {
         "inquiry": "Quel pic conique isolé du sud des Ghats à 1 868 mètres est révéré comme la demeure mythique du sage Agastya et un trésor de plantes ayurvédiques ?",
         "options": [
-          "Agasthyarkoodam (Agasthyamalai)",
+          "Agasthyarkoodam",
           "Pic Chembra",
           "Meghamalai",
-          "Kottiyoor"
+          "Pic de Mullayanagiri"
         ]
       },
       {
         "inquiry": "Quelle vallée de forêt ombrophile préservée du Kerala a été sauvée d'un projet de barrage dans les années 1970 par une mobilisation écologique pionnière ?",
         "options": [
-          "Parc national de Silent Valley",
+          "Silent Valley",
           "Parc national d'Eravikulam",
           "Mathikettan Shola",
           "Pampadum Shola"
@@ -1615,7 +1615,7 @@
       {
         "inquiry": "Quel observatoire astronomique solaire fondé en 1899 à Kodaikanal a permis la découverte de l'effet Evershed dans les taches solaires ?",
         "options": [
-          "Observatoire solaire de Kodaikanal",
+          "Observatoire de Kodaikanal",
           "Observatoire Vainu Bappu",
           "Observatoire solaire d'Udaipur",
           "Observatoire Girawali"
@@ -1624,7 +1624,7 @@
       {
         "inquiry": "Quel grand sanctuaire hindou dédié à Murugan s'élève au sommet d'une colline au pied du massif de Palani au Tamil Nadu ?",
         "options": [
-          "Temple Murugan de Palani",
+          "Temple de Palani",
           "Temple de Tiruchendur",
           "Temple de Swamimalai",
           "Temple de Thiruthani"
@@ -1732,9 +1732,9 @@
       {
         "inquiry": "Quelle grande réserve de mangrove à l'embouchure de la Godavari en Andhra Pradesh abrite le chat pêcheur et la loutre ?",
         "options": [
-          "Sanctuaire de faune de Coringa",
+          "Mangroves de Coringa",
           "Sundarbans",
-          "Bhitarkanika",
+          "Mangroves de Bhitarkanika",
           "Pichavaram"
         ]
       },
@@ -1750,8 +1750,8 @@
       {
         "inquiry": "Quel artisanat d'art séculaire de Bidar consiste à incruster de purs fils d'argent dans un alliage de zinc et de cuivre noirci ?",
         "options": [
-          "Art bidri (Bidriware)",
-          "Dhokra",
+          "Art bidri",
+          "Fonte dhokra",
           "Tarkashi",
           "Koftgari"
         ]
@@ -1786,7 +1786,7 @@
       {
         "inquiry": "Quel monument architectural sculpté en forme de char processionnel trône dans la cour du temple Vittala à Hampi ?",
         "options": [
-          "Char en pierre (sanctuaire de Garuda)",
+          "Char en pierre",
           "Salle des piliers musicaux",
           "Écuries des éléphants",
           "Lotus Mahal"
@@ -1795,10 +1795,10 @@
       {
         "inquiry": "Quelle propriété acoustique extraordinaire possèdent les piliers monolithiques en granit du temple Vittala à Hampi ?",
         "options": [
-          "Piliers musicaux résonnant comme des instruments de musique lorsqu'on les frappe",
+          "Notes de musique quand on les frappe",
           "Résonance à ultrasons",
           "Absorption phonique totale",
-          "Conduits acoustiques"
+          "Conduits acoustiques chuchotants dissimulés"
         ]
       },
       {
@@ -1867,8 +1867,8 @@
       {
         "inquiry": "Quel bois précieux odorant emblématique des forêts sèches du Karnataka a valu à Mysore son titre de cité du bois de santal ?",
         "options": [
-          "Santal blanc (Santalum album)",
-          "Palissandre",
+          "Santal",
+          "Palissandre indien",
           "Teck",
           "Santal rouge"
         ]
@@ -1894,9 +1894,9 @@
       {
         "inquiry": "Quel bassin minier au sud-est du Karnataka a abrité l'une des mines d'or les plus profondes au monde descendant à plus de 3 000 mètres ?",
         "options": [
-          "Champs aurifères de Kolar (KGF)",
+          "Champs aurifères de Kolar",
           "Mines d'or de Hutti",
-          "Gisement de Ramagiri",
+          "Gisement aurifère de Ramagiri",
           "Mines de Bellary"
         ]
       },
@@ -1966,10 +1966,10 @@
       {
         "inquiry": "Quel bassin alluvionnaire de la vallée de la Krishna fournissait les plus purs diamants de type IIa de la cour de Golconde ?",
         "options": [
-          "Mines de Kollur (diamants de Golconde)",
+          "Mines de Kollur",
           "Mine de Panna",
           "Ratnapura",
-          "Kimberley"
+          "Big Hole de Kimberley"
         ]
       },
       {

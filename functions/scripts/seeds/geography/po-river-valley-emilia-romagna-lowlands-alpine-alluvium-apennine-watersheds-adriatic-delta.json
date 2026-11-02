@@ -43,7 +43,7 @@
       "options": [
         "Po Plain (Pianura Padana)",
         "Tuscan Plain",
-        "Campanian Plain",
+        "Campanian Plain (Terra di Lavoro)",
         "Tavoliere delle Puglie"
       ],
       "score": 0,
@@ -65,7 +65,7 @@
       "options": [
         "Northern Apennines",
         "Julian Alps",
-        "Dinaric Alps",
+        "Dinaric Alps of the Balkans",
         "Maritime Alps"
       ],
       "score": 0,
@@ -231,7 +231,7 @@
         "Dora Riparia",
         "Dora Baltea",
         "Tanaro",
-        "Maira"
+        "Stura di Lanzo"
       ],
       "score": 0,
       "total": 0
@@ -283,8 +283,8 @@
     {
       "inquiry": "What traditional protected vinegar aged in wooden barrels has been produced in Modena and Reggio Emilia for centuries?",
       "options": [
-        "Traditional Balsamic Vinegar (Aceto Balsamico Tradizionale)",
-        "Sherry vinegar",
+        "Traditional Balsamic Vinegar",
+        "Sherry vinegar (Vinagre de Jerez)",
         "Apple cider vinegar",
         "Wine vinegar"
       ],
@@ -503,7 +503,7 @@
     {
       "inquiry": "Which Italian statesman and Prime Minister of Piedmont-Sardinia championed the construction of the Cavour Canal?",
       "options": [
-        "Camillo Benso, Count of Cavour",
+        "Camillo Cavour",
         "Giuseppe Garibaldi",
         "Giuseppe Mazzini",
         "Victor Emmanuel II"
@@ -602,8 +602,8 @@
     {
       "inquiry": "What bronze equestrian statues created by Francesco Mochi in the 17th century grace the Piazza Cavalli in Piacenza?",
       "options": [
-        "Monuments to Ranuccio and Alessandro Farnese",
-        "Marcus Aurelius statues",
+        "Alessandro and Ranuccio Farnese",
+        "Statues of Emperor Marcus Aurelius",
         "Gattamelata statues",
         "Colleoni statues"
       ],
@@ -767,7 +767,7 @@
     {
       "inquiry": "What rare relict population of red deer inhabits the ancient oak forest of Gran Bosco della Mesola in the Po Delta?",
       "options": [
-        "Mesola red deer (Cervus elaphus corsicanus/mesolae)",
+        "Mesola red deer",
         "Alpine ibex",
         "Apennine chamois",
         "Fallow deer"
@@ -800,10 +800,10 @@
     {
       "inquiry": "Why were the constant-temperature waters of fontanili historically crucial for agriculture in the Po plain?",
       "options": [
-        "They kept winter water-meadows (marcite) thawed for continuous fodder growth",
+        "They kept winter water-meadows (marcite) unfrozen for fodder",
         "They powered geothermal turbines",
         "They were used for salt boiling",
-        "They flooded rice paddies with boiling water"
+        "They supplied mineral salts that fertilized the rice paddies"
       ],
       "score": 0,
       "total": 0
@@ -888,7 +888,7 @@
     {
       "inquiry": "What is the grand ducal palace in Colorno near Parma nicknamed because of its sprawling French-style gardens?",
       "options": [
-        "Versailles of the Dukes of Parma (Reggia di Colorno)",
+        "The Versailles of Parma",
         "Little Schönbrunn",
         "Italian Escorial",
         "Fontainebleau on the Po"
@@ -954,7 +954,7 @@
     {
       "inquiry": "Which hillside church south of Bologna is connected to the city by the world's longest continuous portico, spanning 3.8 kilometers?",
       "options": [
-        "Sanctuary of the Madonna di San Luca",
+        "Sanctuary of San Luca",
         "Basilica of San Petronio",
         "Church of San Domenico",
         "San Michele in Bosco"
@@ -976,7 +976,7 @@
     {
       "inquiry": "What complex of seven interconnected medieval and Romanesque churches in Bologna is known as the Seven Churches (Sette Chiese)?",
       "options": [
-        "Basilica of Santo Stefano",
+        "Santo Stefano",
         "San Petronio",
         "San Domenico",
         "San Francesco"
@@ -998,7 +998,7 @@
     {
       "inquiry": "What large, cooked Italian pork sausage flavored with whole black peppercorns and pistachios originates in Bologna?",
       "options": [
-        "Mortadella Bologna",
+        "Mortadella",
         "Cotechino",
         "Zampone",
         "Salame Felino"
@@ -1032,7 +1032,7 @@
       "inquiry": "What flatbread baked on a hot griddle is the quintessential street food of the Romagna coastline and hills?",
       "options": [
         "Piadina Romagnola",
-        "Focaccia ligure",
+        "Focaccia di Recco",
         "Gnocco fritto",
         "Tigella"
       ],
@@ -1042,10 +1042,10 @@
     {
       "inquiry": "What puff of fried dough served warm with cured meats and soft cheeses is a classic culinary staple of Emilia?",
       "options": [
-        "Gnocco fritto (or Crescentina)",
+        "Gnocco fritto",
         "Piadina",
         "Farinata",
-        "Panigaccio"
+        "Panigaccio di Podenzana"
       ],
       "score": 0,
       "total": 0
@@ -1067,7 +1067,7 @@
         "Republic of San Marino",
         "Principality of Monaco",
         "Vatican City",
-        "Liechtenstein"
+        "Principality of Liechtenstein"
       ],
       "score": 0,
       "total": 0
@@ -1086,7 +1086,7 @@
     {
       "inquiry": "Which high-speed railway and modern bridge viaduct designed by Santiago Calatrava crosses the Po plain near Reggio Emilia?",
       "options": [
-        "Mediopadana Station and Calatrava Bridges",
+        "Mediopadana Station",
         "Milano Rogoredo",
         "Bologna Centrale Underground",
         "Piacenza Viaduct"
@@ -1140,7 +1140,7 @@
         "options": [
           "Plaine du Pô (Pianura Padana)",
           "Plaine toscane",
-          "Plaine campanienne",
+          "Plaine campanienne (Terra di Lavoro)",
           "Tavoliere delle Puglie"
         ]
       },
@@ -1158,7 +1158,7 @@
         "options": [
           "Apennin septentrional",
           "Alpes juliennes",
-          "Alpes dinariques",
+          "Alpes dinariques des Balkans",
           "Alpes maritimes"
         ]
       },
@@ -1264,7 +1264,7 @@
       {
         "inquiry": "Quel affluent issu du lac Majeur est le plus abondant tributaire du Pô en débit moyen ?",
         "options": [
-          "Tessin (Ticino)",
+          "Tessin",
           "Adda",
           "Oglio",
           "Tanaro"
@@ -1282,7 +1282,7 @@
       {
         "inquiry": "Quelle rivière torrentielle glaciaire draine le mont Blanc à travers la vallée d'Aoste pour se jeter dans le Pô ?",
         "options": [
-          "Doire Baltée (Dora Baltea)",
+          "Doire Baltée",
           "Doire Ripaire",
           "Stura di Demonte",
           "Toce"
@@ -1291,10 +1291,10 @@
       {
         "inquiry": "Quel affluent issu du col de Montgenèvre traverse Turin avant de confluer avec le Pô ?",
         "options": [
-          "Doire Ripaire (Dora Riparia)",
+          "Doire Ripaire",
           "Doire Baltée",
           "Tanaro",
-          "Maira"
+          "Stura di Lanzo"
         ]
       },
       {
@@ -1336,8 +1336,8 @@
       {
         "inquiry": "Quel vinaigre traditionnel vieilli en fûts de bois nobles est élaboré depuis des siècles à Modène et Reggio d'Émilie ?",
         "options": [
-          "Vinaigre balsamique traditionnel (Aceto Balsamico Tradizionale)",
-          "Vinaigre de Xérès",
+          "Vinaigre balsamique traditionnel",
+          "Vinaigre de Xérès (Vinagre de Jerez)",
           "Vinaigre de cidre",
           "Vinaigre de vin"
         ]
@@ -1345,7 +1345,7 @@
       {
         "inquiry": "Quel jambon cru affiné renommé provient des collines apennines autour de Langhirano dans la province de Parme ?",
         "options": [
-          "Jambon de Parme (Prosciutto di Parma)",
+          "Jambon de Parme",
           "Jambon de San Daniele",
           "Jambon de Bayonne",
           "Jambon ibérique"
@@ -1570,7 +1570,7 @@
       {
         "inquiry": "Quel monastère chartreux fondé en 1396 par Gian Galeazzo Visconti s'élève au nord de Pavie dans la plaine ?",
         "options": [
-          "Chartreuse de Pavie (Certosa di Pavia)",
+          "Chartreuse de Pavie",
           "Abbaye de Chiaravalle",
           "Abbaye de Morimondo",
           "Chartreuse San Martino"
@@ -1588,7 +1588,7 @@
       {
         "inquiry": "Quel port fluvial historique sur la rive droite du Pô en Émilie est dominé par l'imposant palais Farnèse ?",
         "options": [
-          "Plaisance (Piacenza)",
+          "Plaisance",
           "Parme",
           "Reggio d'Émilie",
           "Fidenza"
@@ -1597,8 +1597,8 @@
       {
         "inquiry": "Quelles statues équestres baroques en bronze de Francesco Mochi ornent la Piazza Cavalli à Plaisance ?",
         "options": [
-          "Statues d'Alexandre et Ranuce Farnèse",
-          "Statues de Marc Aurèle",
+          "Alexandre et Ranuce Farnèse",
+          "Statues de l'empereur Marc Aurèle",
           "Statues de Gattamelata",
           "Statues de Colleoni"
         ]
@@ -1732,7 +1732,7 @@
       {
         "inquiry": "Quelle sous-espèce autochtone relique de cerf vit dans la forêt protégée du Gran Bosco della Mesola dans le delta ?",
         "options": [
-          "Cerf de la Mesola (Cervus elaphus mesolae)",
+          "Cerf de la Mesola",
           "Bouquetin des Alpes",
           "Chamois des Apennins",
           "Daim d'Europe"
@@ -1759,10 +1759,10 @@
       {
         "inquiry": "Pourquoi les eaux à température constante des fontanili étaient-elles capitales pour les prairies d'hiver (marcite) ?",
         "options": [
-          "Elles empêchaient le gel et assuraient du fourrage vert toute l'année",
+          "Elles empêchaient le gel des prés d'hiver (marcite) pour le fourrage",
           "Elles entraînaient des turbines géothermiques",
           "Elles servaient à cuire le sel",
-          "Elles chauffaient les rizières"
+          "Elles apportaient des sels minéraux qui fertilisaient les rizières"
         ]
       },
       {
@@ -1831,7 +1831,7 @@
       {
         "inquiry": "Quel somptueux palais ducal à Colorno près de Parme est surnommé le Petit Versailles des ducs de Parme ?",
         "options": [
-          "Palais royal de Colorno (Reggia di Colorno)",
+          "Le Versailles de Parme",
           "Le Petit Schönbrunn",
           "L'Escurial italien",
           "Fontainebleau sur le Pô"
@@ -1885,7 +1885,7 @@
       {
         "inquiry": "Quel sanctuaire perché sur la colline au sud de Bologne est relié à la ville par le plus long portique couvert au monde (3,8 km) ?",
         "options": [
-          "Sanctuaire de la Madonna di San Luca",
+          "Sanctuaire de San Luca",
           "Basilique San Petronio",
           "Église San Domenico",
           "San Michele in Bosco"
@@ -1903,7 +1903,7 @@
       {
         "inquiry": "Quel ensemble remarquable de sept sanctuaires médiévaux imbriqués à Bologne est surnommé les Sept Églises (Sette Chiese) ?",
         "options": [
-          "Basilique Santo Stefano",
+          "Santo Stefano",
           "San Petronio",
           "San Domenico",
           "San Francesco"
@@ -1921,7 +1921,7 @@
       {
         "inquiry": "Quelle grande charcuterie cuite pur porc aux grains de poivre et pistaches est originaire de la ville de Bologne ?",
         "options": [
-          "Mortadelle de Bologne (Mortadella)",
+          "Mortadelle",
           "Cotechino",
           "Zampone",
           "Saucisson de Felino"
@@ -1948,8 +1948,8 @@
       {
         "inquiry": "Quelle galette de blé fine cuite sur plaque de fonte est le pain emblématique de la Romagne et de la côte adriatique ?",
         "options": [
-          "Piadina romagnole (Piadina Romagnola)",
-          "Focaccia ligure",
+          "Piadina romagnole",
+          "Focaccia di Recco",
           "Gnocco fritto",
           "Tigella"
         ]
@@ -1957,10 +1957,10 @@
       {
         "inquiry": "Quel beignet salé croustillant et gonflé à la friture accompagne traditionnellement la charcuterie en Émilie ?",
         "options": [
-          "Gnocco fritto (ou Crescentina)",
+          "Gnocco fritto",
           "Piadina",
           "Farinata",
-          "Panigaccio"
+          "Panigaccio di Podenzana"
         ]
       },
       {
@@ -1978,7 +1978,7 @@
           "République de Saint-Marin",
           "Principauté de Monaco",
           "Cité du Vatican",
-          "Liechtenstein"
+          "Principauté de Liechtenstein"
         ]
       },
       {
@@ -1993,7 +1993,7 @@
       {
         "inquiry": "Quelle gare ferroviaire futuriste et ponts haubanés ont été conçus par Santiago Calatrava près de Reggio d'Émilie ?",
         "options": [
-          "Gare Reggio Emilia AV Mediopadana",
+          "Gare AV Mediopadana",
           "Milano Rogoredo",
           "Gare souterraine de Bologne",
           "Viaduc de Plaisance"

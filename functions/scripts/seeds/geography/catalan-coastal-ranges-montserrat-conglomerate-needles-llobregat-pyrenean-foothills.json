@@ -35,10 +35,10 @@
     {
       "inquiry": "What does the Catalan name Montserrat literally mean?",
       "options": [
-        "Serrated (sawn) mountain",
+        "Serrated mountain",
         "Holy mountain",
         "Mountain of salt",
-        "Black mountain"
+        "Mountain of the Moors"
       ],
       "score": 0,
       "total": 0
@@ -71,7 +71,7 @@
         "Alluvial fan-delta",
         "Deep-ocean trench",
         "Desert dune field",
-        "Glacial moraine"
+        "Glacial moraine ridge"
       ],
       "score": 0,
       "total": 0
@@ -79,7 +79,7 @@
     {
       "inquiry": "Which mineral cement binds the pebbles of the Montserrat conglomerate together?",
       "options": [
-        "Calcite (calcium carbonate)",
+        "Calcite",
         "Halite",
         "Pyrite",
         "Volcanic glass"
@@ -91,8 +91,8 @@
       "inquiry": "Which kind of pebble dominates the Montserrat conglomerate?",
       "options": [
         "Limestone pebbles",
-        "Basalt pebbles",
         "Obsidian pebbles",
+        "Volcanic basalt pebbles",
         "Coal pebbles"
       ],
       "score": 0,
@@ -115,7 +115,7 @@
         "Santa Maria de Montserrat",
         "Poblet",
         "Santes Creus",
-        "Santa Maria de Ripoll"
+        "Santa Maria de Vilabertran"
       ],
       "score": 0,
       "total": 0
@@ -178,8 +178,8 @@
     {
       "inquiry": "What is the Escolania de Montserrat?",
       "options": [
-        "One of Europe's oldest boys' choirs",
-        "A mountaineering club",
+        "A centuries-old boys' choir",
+        "A mountaineering and climbing club",
         "A pilgrim hostel",
         "A printing workshop"
       ],
@@ -211,8 +211,8 @@
     {
       "inquiry": "What is the Llibre Vermell de Montserrat?",
       "options": [
-        "A 14th-century manuscript of pilgrims' songs and dances",
-        "An 18th-century land register",
+        "A 14th-century songbook of pilgrims",
+        "An 18th-century land register of the abbey's estates",
         "A map of the massif",
         "A monks' cookbook"
       ],
@@ -244,9 +244,9 @@
     {
       "inquiry": "What does the legend of the Timbaler del Bruc recount?",
       "options": [
-        "A drummer whose echoing beats among the cliffs made the French fear a large army",
+        "A drummer whose echoes made the French fear a large army",
         "A shepherd who rolled boulders onto Roman legions",
-        "A monk who rang the abbey bells to warn of floods",
+        "A monk who rang the abbey bells to warn the valley of floods",
         "A miller who blocked the Llobregat with his dam"
       ],
       "score": 0,
@@ -255,7 +255,7 @@
     {
       "inquiry": "What kind of railway climbs from Monistrol de Montserrat up to the monastery?",
       "options": [
-        "A cogwheel rack railway",
+        "A rack railway",
         "A monorail",
         "A maglev line",
         "A cable-hauled tram"
@@ -321,8 +321,8 @@
     {
       "inquiry": "Which process mainly sculpted the needles of Montserrat?",
       "options": [
-        "Erosion of the calcite cement by water and frost",
-        "Glacial plucking",
+        "Water and frost erosion",
+        "Glacial plucking by ice sheets",
         "Volcanic blasting",
         "Longshore drift"
       ],
@@ -421,7 +421,7 @@
       "inquiry": "Which lowland separates the Coastal and Pre-Coastal ranges and includes the Vallès and the Penedès?",
       "options": [
         "The Pre-Coastal Depression",
-        "The Cerdanya basin",
+        "The Cerdanya tectonic basin",
         "The Empordà plain",
         "The Ebro Delta"
       ],
@@ -489,7 +489,7 @@
         "Palaeozoic granites and schists",
         "Eocene conglomerates",
         "Reef limestones",
-        "Basaltic lavas"
+        "Recent basaltic lava flows"
       ],
       "score": 0,
       "total": 0
@@ -541,7 +541,7 @@
     {
       "inquiry": "Which church crowns the summit of Tibidabo?",
       "options": [
-        "Temple Expiatori del Sagrat Cor",
+        "Sacred Heart Temple",
         "Sagrada Família",
         "Santa Maria del Mar",
         "Basílica de la Mercè"
@@ -662,8 +662,8 @@
     {
       "inquiry": "Which tectonic process formed the horst-and-graben structure of the Catalan Coastal Ranges?",
       "options": [
-        "Neogene extension linked to the opening of the Valencia Trough",
-        "Collision with the Alps",
+        "Neogene rifting tied to the Valencia Trough",
+        "Compression from the collision of the Alpine belt",
         "Glacial scouring",
         "Hotspot volcanism"
       ],
@@ -684,8 +684,8 @@
     {
       "inquiry": "Where does the Llobregat rise?",
       "options": [
-        "Fonts del Llobregat, near Castellar de n'Hug",
-        "Aigüestortes lake",
+        "Near Castellar de n'Hug",
+        "A lake in Aigüestortes National Park",
         "Vall d'Aran",
         "Ebro Delta"
       ],
@@ -750,10 +750,10 @@
     {
       "inquiry": "Which Roman monument of the Via Augusta stands beside the Devil's Bridge at Martorell?",
       "options": [
-        "A triumphal arch, popularly called Hannibal's Arch",
+        "A triumphal arch",
         "A lighthouse",
         "An amphitheatre",
-        "An aqueduct"
+        "A Roman aqueduct bridge"
       ],
       "score": 0,
       "total": 0
@@ -838,10 +838,10 @@
     {
       "inquiry": "What purpose did the 19th-century industrial colonies along the Llobregat mainly serve?",
       "options": [
-        "Textile mills powered by the river, with worker housing",
+        "River-powered textile mills",
         "Salt export",
         "Wine pressing",
-        "Shipbuilding"
+        "Shipbuilding for the Barcelona yards"
       ],
       "score": 0,
       "total": 0
@@ -904,8 +904,8 @@
     {
       "inquiry": "Why was the Llobregat's lower course diverted south in the early 2000s?",
       "options": [
-        "To make room for the expansion of the Port of Barcelona",
-        "To feed the Ebro canal",
+        "To let the Port of Barcelona expand",
+        "To feed the irrigation canals of the Ebro Delta",
         "To avoid the airport runway",
         "To create a ski lake"
       ],
@@ -959,7 +959,7 @@
     {
       "inquiry": "Which broad term designates the ranges lying south of the Axial Pyrenees in Catalonia?",
       "options": [
-        "The Pre-Pyrenees (Prepirineu)",
+        "The Pre-Pyrenees",
         "The Betic Cordillera",
         "The Iberian System",
         "The Cantabrian Mountains"
@@ -1014,8 +1014,8 @@
     {
       "inquiry": "How is Pedraforca's limestone mass explained geologically?",
       "options": [
-        "A limestone thrust sheet transported southward",
-        "A volcanic plug",
+        "A thrust sheet moved southward",
+        "The eroded neck of an old andesite volcano",
         "A glacial moraine",
         "A salt dome"
       ],
@@ -1083,7 +1083,7 @@
         "Late Cretaceous to Oligocene",
         "Cambrian to Silurian",
         "Triassic to Early Jurassic",
-        "Pliocene to Holocene"
+        "Late Pliocene to the Holocene"
       ],
       "score": 0,
       "total": 0
@@ -1103,7 +1103,7 @@
       "inquiry": "In what setting did the salt of Cardona accumulate?",
       "options": [
         "An Eocene evaporitic basin",
-        "A Triassic desert wadi",
+        "A Triassic desert wadi system",
         "A Quaternary glacier lake",
         "A Miocene volcanic crater"
       ],
@@ -1134,10 +1134,10 @@
       {
         "inquiry": "Que signifie littéralement le nom catalan Montserrat ?",
         "options": [
-          "Montagne dentelée (sciée)",
+          "Montagne dentelée",
           "Montagne sainte",
           "Montagne de sel",
-          "Montagne noire"
+          "Montagne des Maures"
         ]
       },
       {
@@ -1164,13 +1164,13 @@
           "Un cône alluvial deltaïque",
           "Une fosse océanique profonde",
           "Un champ de dunes désertiques",
-          "Une moraine glaciaire"
+          "Une crête de moraine glaciaire"
         ]
       },
       {
         "inquiry": "Quel ciment minéral lie entre eux les galets du conglomérat de Montserrat ?",
         "options": [
-          "La calcite (carbonate de calcium)",
+          "La calcite",
           "La halite",
           "La pyrite",
           "Le verre volcanique"
@@ -1180,8 +1180,8 @@
         "inquiry": "Quel type de galets domine dans le conglomérat de Montserrat ?",
         "options": [
           "Des galets calcaires",
-          "Des galets de basalte",
           "Des galets d'obsidienne",
+          "Des galets de basalte volcanique",
           "Des galets de charbon"
         ]
       },
@@ -1200,7 +1200,7 @@
           "Santa Maria de Montserrat",
           "Poblet",
           "Santes Creus",
-          "Santa Maria de Ripoll"
+          "Santa Maria de Vilabertran"
         ]
       },
       {
@@ -1251,8 +1251,8 @@
       {
         "inquiry": "Qu'est-ce que l'Escolania de Montserrat ?",
         "options": [
-          "L'un des plus anciens chœurs de garçons d'Europe",
-          "Un club d'alpinisme",
+          "Un chœur de garçons très ancien",
+          "Un club d'alpinisme et d'escalade",
           "Un hospice de pèlerins",
           "Un atelier d'imprimerie"
         ]
@@ -1278,8 +1278,8 @@
       {
         "inquiry": "Qu'est-ce que le Llibre Vermell de Montserrat ?",
         "options": [
-          "Un manuscrit du XIVe siècle de chants et danses de pèlerins",
-          "Un cadastre du XVIIIe siècle",
+          "Un recueil de chants de pèlerins du XIVe siècle",
+          "Un cadastre des domaines de l'abbaye du XVIIIe siècle",
           "Une carte du massif",
           "Un livre de cuisine des moines"
         ]
@@ -1305,9 +1305,9 @@
       {
         "inquiry": "Que raconte la légende du Timbaler del Bruc ?",
         "options": [
-          "Un tambour dont les roulements répercutés par les falaises firent croire aux Français à une grande armée",
+          "Un tambour dont l'écho fit croire aux Français à une grande armée",
           "Un berger qui fit rouler des rochers sur les légions romaines",
-          "Un moine qui sonna les cloches de l'abbaye pour prévenir des crues",
+          "Un moine qui sonna les cloches de l'abbaye pour prévenir la vallée des crues",
           "Un meunier qui barra le Llobregat avec son barrage"
         ]
       },
@@ -1368,8 +1368,8 @@
       {
         "inquiry": "Quel processus a principalement sculpté les aiguilles de Montserrat ?",
         "options": [
-          "L'érosion du ciment calcitique par l'eau et le gel",
-          "L'arrachement glaciaire",
+          "L'érosion par l'eau et le gel",
+          "L'arrachement glaciaire par les calottes",
           "Le soufflage volcanique",
           "La dérive littorale"
         ]
@@ -1450,7 +1450,7 @@
         "inquiry": "Quelle dépression sépare les chaînes littorale et prélittorale et inclut le Vallès et le Penedès ?",
         "options": [
           "La dépression prélittorale",
-          "Le bassin de la Cerdagne",
+          "Le bassin tectonique de la Cerdagne",
           "La plaine de l'Empordà",
           "Le delta de l'Èbre"
         ]
@@ -1506,7 +1506,7 @@
           "Des granites et schistes paléozoïques",
           "Des conglomérats éocènes",
           "Des calcaires récifaux",
-          "Des laves basaltiques"
+          "Des coulées de laves basaltiques récentes"
         ]
       },
       {
@@ -1548,7 +1548,7 @@
       {
         "inquiry": "Quelle église couronne le sommet du Tibidabo ?",
         "options": [
-          "Le Temple expiatoire du Sacré-Cœur",
+          "Le Temple du Sacré-Cœur",
           "La Sagrada Família",
           "Santa Maria del Mar",
           "La basilique de la Mercè"
@@ -1647,8 +1647,8 @@
       {
         "inquiry": "Quel processus tectonique a formé la structure en horsts et grabens des chaînes côtières catalanes ?",
         "options": [
-          "L'extension néogène liée à l'ouverture du sillon de Valence",
-          "La collision avec les Alpes",
+          "Le rifting néogène lié au sillon de Valence",
+          "La compression liée à la collision de la chaîne alpine",
           "L'érosion glaciaire",
           "Le volcanisme de point chaud"
         ]
@@ -1665,8 +1665,8 @@
       {
         "inquiry": "Où le Llobregat prend-il sa source ?",
         "options": [
-          "Aux Fonts del Llobregat, près de Castellar de n'Hug",
-          "Au lac d'Aigüestortes",
+          "Près de Castellar de n'Hug",
+          "Dans un lac du parc national d'Aigüestortes",
           "Dans le Val d'Aran",
           "Dans le delta de l'Èbre"
         ]
@@ -1719,10 +1719,10 @@
       {
         "inquiry": "Quel monument romain de la Via Augusta se dresse près du pont du Diable à Martorell ?",
         "options": [
-          "Un arc de triomphe, populairement appelé arc d'Hannibal",
+          "Un arc de triomphe",
           "Un phare",
           "Un amphithéâtre",
-          "Un aqueduc"
+          "Un pont-aqueduc romain"
         ]
       },
       {
@@ -1791,10 +1791,10 @@
       {
         "inquiry": "À quoi servaient principalement les colonies industrielles du XIXe siècle le long du Llobregat ?",
         "options": [
-          "Des filatures actionnées par la rivière, avec logements ouvriers",
+          "Des filatures mues par la rivière",
           "L'exportation du sel",
           "Le pressurage du vin",
-          "La construction navale"
+          "La construction navale pour les chantiers de Barcelone"
         ]
       },
       {
@@ -1845,8 +1845,8 @@
       {
         "inquiry": "Pourquoi le cours inférieur du Llobregat a-t-il été détourné vers le sud au début des années 2000 ?",
         "options": [
-          "Pour faire place à l'agrandissement du port de Barcelone",
-          "Pour alimenter le canal de l'Èbre",
+          "Pour agrandir le port de Barcelone",
+          "Pour alimenter les canaux d'irrigation du delta de l'Èbre",
           "Pour éviter la piste de l'aéroport",
           "Pour créer un lac de ski"
         ]
@@ -1890,7 +1890,7 @@
       {
         "inquiry": "Quel terme général désigne les chaînes situées au sud des Pyrénées axiales en Catalogne ?",
         "options": [
-          "Les Pré-Pyrénées (Prepirineu)",
+          "Les Pré-Pyrénées",
           "La cordillère Bétique",
           "Le Système ibérique",
           "La cordillère Cantabrique"
@@ -1935,8 +1935,8 @@
       {
         "inquiry": "Comment la masse calcaire du Pedraforca s'explique-t-elle géologiquement ?",
         "options": [
-          "Une nappe de charriage calcaire déplacée vers le sud",
-          "Un neck volcanique",
+          "Une nappe de charriage déplacée vers le sud",
+          "Le neck érodé d'un ancien volcan andésitique",
           "Une moraine glaciaire",
           "Un dôme de sel"
         ]
@@ -1992,7 +1992,7 @@
           "Du Crétacé supérieur à l'Oligocène",
           "Du Cambrien au Silurien",
           "Du Trias au Jurassique inférieur",
-          "Du Pliocène à l'Holocène"
+          "Du Pliocène supérieur à l'Holocène"
         ]
       },
       {
@@ -2008,7 +2008,7 @@
         "inquiry": "Dans quel contexte le sel de Cardona s'est-il accumulé ?",
         "options": [
           "Un bassin évaporitique éocène",
-          "Un oued désertique triasique",
+          "Un système d'oueds désertiques triasiques",
           "Un lac glaciaire quaternaire",
           "Un cratère volcanique miocène"
         ]

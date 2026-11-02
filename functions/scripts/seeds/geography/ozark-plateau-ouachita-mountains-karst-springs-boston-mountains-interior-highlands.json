@@ -9,8 +9,8 @@
       "inquiry": "Which major highland physiographic region forms the only substantial mountainous area between the Rocky Mountains and the Appalachian Mountains?",
       "options": [
         "U.S. Interior Highlands",
-        "Black Hills",
-        "Edwards Plateau",
+        "Black Hills of South Dakota",
+        "Edwards Plateau of Texas",
         "Laurentian Upland"
       ],
       "score": 0,
@@ -30,7 +30,7 @@
     {
       "inquiry": "What is the highest point in both the state of Arkansas and the entire U.S. Interior Highlands?",
       "options": [
-        "Mount Magazine (2,753 Ft)",
+        "Mount Magazine",
         "Rich Mountain",
         "Taum Sauk Mountain",
         "Mount Nebo"
@@ -52,8 +52,8 @@
     {
       "inquiry": "What ancient Precambrian igneous mountain core in southeastern Missouri contains the highest elevation in Missouri?",
       "options": [
-        "St. Francois Mountains (Taum Sauk Mountain)",
-        "Boston Mountains",
+        "St. Francois Mountains",
+        "Boston Mountains of Arkansas",
         "Ouachita Mountains",
         "Kiamichi Mountains"
       ],
@@ -63,7 +63,7 @@
     {
       "inquiry": "Which free-flowing river in northern Arkansas was designated in 1972 as the first National River in the United States?",
       "options": [
-        "Buffalo National River",
+        "Buffalo River",
         "Current River",
         "Ouachita River",
         "Eleven Point River"
@@ -74,10 +74,10 @@
     {
       "inquiry": "Which national park unit established in Missouri in 1964 was the first national park area designated to protect a wild river system?",
       "options": [
-        "Ozark National Scenic Riverways (Current and Jacks Fork Rivers)",
+        "Ozark National Scenic Riverways",
         "New River Gorge",
-        "Buffalo River",
-        "Chattahoochee River"
+        "Buffalo National River",
+        "Chattahoochee River National Recreation Area"
       ],
       "score": 0,
       "total": 0
@@ -96,10 +96,10 @@
     {
       "inquiry": "What rare micro-crystalline sedimentary rock found in the Ouachita Mountains was quarried by indigenous peoples and used for sharpening stones?",
       "options": [
-        "Arkansas Novaculite (Whetstone Chert)",
-        "Obsidian",
+        "Arkansas Novaculite",
+        "Volcanic Obsidian Glass",
         "Pumice",
-        "Granite"
+        "Pink Granite"
       ],
       "score": 0,
       "total": 0
@@ -173,7 +173,7 @@
     {
       "inquiry": "What striking geologic feature in the St. Francois Mountains of Missouri consists of giant rounded red granite boulders weathered along joint fractures?",
       "options": [
-        "Elephant Rocks State Park",
+        "Elephant Rocks",
         "Garden of the Gods",
         "Brimham Rocks",
         "Devil's Tower"
@@ -184,7 +184,7 @@
     {
       "inquiry": "What local Ozark geological term describes a narrow canyon where a river is forced through hard igneous rock, creating pools and chutes?",
       "options": [
-        "Shut-in (e.g., Johnson's Shut-Ins)",
+        "Shut-in",
         "Arroyo",
         "Coulee",
         "Slot Canyon"
@@ -206,10 +206,10 @@
     {
       "inquiry": "Which critically endangered giant aquatic salamander, reaching over two feet in length, is endemic to clean karst streams of the Ozark Plateau?",
       "options": [
-        "Ozark Hellbender (Cryptobranchus Bishopi)",
+        "Ozark Hellbender",
         "Mudpuppy",
         "Axolotl",
-        "Tiger Salamander"
+        "Eastern Tiger Salamander"
       ],
       "score": 0,
       "total": 0
@@ -217,8 +217,8 @@
     {
       "inquiry": "Which tiny, eyeless freshwater fish species is uniquely adapted to living in the subterranean limestone aquifers and caves of the Ozarks?",
       "options": [
-        "Ozark Cavefish (Amblyopsis Rosae)",
-        "Blind Cave Tetra",
+        "Ozark Cavefish",
+        "Blind Mexican Cave Tetra",
         "Kentucky Cave Shrimp",
         "Cave Sculpin"
       ],
@@ -242,7 +242,7 @@
         "Lake of the Ozarks",
         "Table Rock Lake",
         "Truman Lake",
-        "Bull Shoals Lake"
+        "Bull Shoals Reservoir"
       ],
       "score": 0,
       "total": 0
@@ -283,10 +283,10 @@
     {
       "inquiry": "What large native evergreen tree species dominates the dry cherty ridges and pine-oak woodlands of the Ouachita Mountains?",
       "options": [
-        "Shortleaf Pine (Pinus Echinata)",
+        "Shortleaf Pine",
         "Longleaf Pine",
         "Eastern White Pine",
-        "Ponderosa Pine"
+        "Western Ponderosa Pine"
       ],
       "score": 0,
       "total": 0
@@ -294,7 +294,7 @@
     {
       "inquiry": "Which endangered woodpecker species depends on mature fire-maintained shortleaf pine savannas in the Ouachita National Forest?",
       "options": [
-        "Red-cockaded Woodpecker (Leuconotopicus Borealis)",
+        "Red-cockaded Woodpecker",
         "Ivory-billed Woodpecker",
         "Pileated Woodpecker",
         "Downy Woodpecker"
@@ -382,7 +382,7 @@
     {
       "inquiry": "Which large herd of wild ungulates was successfully reintroduced to the upper Buffalo River valley around Boxley in the 1980s?",
       "options": [
-        "Rocky Mountain Elk (Cervus Canadensis)",
+        "Rocky Mountain Elk",
         "Bison",
         "Bighorn Sheep",
         "Pronghorn Antelope"
@@ -426,7 +426,7 @@
     {
       "inquiry": "What world-class American art museum designed by Moshe Safdie is nestled in a natural ravine in Bentonville, Arkansas?",
       "options": [
-        "Crystal Bridges Museum of American Art",
+        "Crystal Bridges Museum",
         "Nelson-Atkins Museum",
         "Saint Louis Art Museum",
         "Philbrook Museum"
@@ -437,9 +437,9 @@
     {
       "inquiry": "What unique geological feature at Crater of Diamonds State Park in the southern foothills of the Ouachitas allows visitors to prospect for real diamonds?",
       "options": [
-        "Eroded Volcanic Lamproite Pipe",
+        "Volcanic Lamproite Pipe",
         "Kimberlite Caldera",
-        "Meteorite Impact Crater",
+        "Ancient Meteorite Impact Crater",
         "Glacial Esker Bed"
       ],
       "score": 0,
@@ -460,7 +460,7 @@
       "inquiry": "What is the mineral name of the lead ore that was extensively mined from the Cambrian dolomites of the southeastern Missouri Ozarks?",
       "options": [
         "Galena (Lead Sulfide)",
-        "Sphalerite",
+        "Sphalerite (Zinc Sulfide)",
         "Hematite",
         "Bauxite"
       ],
@@ -470,9 +470,9 @@
     {
       "inquiry": "Which wild river in the southeastern Missouri Ozarks joins the Black River and is celebrated for spring-fed canoe float trips?",
       "options": [
-        "Eleven Point National Wild and Scenic River",
+        "Eleven Point River",
         "Current River",
-        "Meramec River",
+        "North Fork of the White River",
         "Gasconade River"
       ],
       "score": 0,
@@ -484,7 +484,7 @@
         "Natural Bridge of Arkansas",
         "Alabaster Caverns Bridge",
         "Devil's Bridge",
-        "Rock Bridge"
+        "Rock Bridge Canyon (Alabama)"
       ],
       "score": 0,
       "total": 0
@@ -492,7 +492,7 @@
     {
       "inquiry": "What mountain pass road in the Boston Mountains between Jasper and Ponca is nicknamed the 'Little Grand Canyon of the Ozarks'?",
       "options": [
-        "Arkansas Highway 7 Scenic Byway",
+        "Highway 7 Scenic Byway",
         "Route 66",
         "Pig Trail Scenic Byway",
         "Talimena Drive"
@@ -525,7 +525,7 @@
     {
       "inquiry": "Which 223-mile long-distance backpacking trail traverses the spine of the Ouachita Mountains from Talimena State Park in Oklahoma to Pinnacle Mountain in Arkansas?",
       "options": [
-        "Ouachita National Recreation Trail",
+        "Ouachita Trail",
         "Ozark Highlands Trail",
         "Centennial Trail",
         "Ozark Trail"
@@ -559,7 +559,7 @@
       "inquiry": "What is the primary bedrock composition of the Salem Plateau in the northern and eastern Ozarks?",
       "options": [
         "Ordovician Dolomite and Chert",
-        "Precambrian Granite",
+        "Precambrian Granite and Rhyolite",
         "Cretaceous Chalk",
         "Tertiary Basalt"
       ],
@@ -571,7 +571,7 @@
       "options": [
         "Gasconade River",
         "Current River",
-        "Meramec River",
+        "Jacks Fork River",
         "Osage River"
       ],
       "score": 0,
@@ -580,8 +580,8 @@
     {
       "inquiry": "What is the distinctive blue-green color of large Ozark karst springs caused by?",
       "options": [
-        "Dissolved Calcium Carbonate Minerals and Deep Water Optical Absorption",
-        "Copper Sulfate Contamination",
+        "Dissolved Carbonates and Light Absorption",
+        "Copper Sulfate Leaching from Old Mine Tailings",
         "Industrial Dye Runoff",
         "Suspended Clay Colloids"
       ],
@@ -635,7 +635,7 @@
     {
       "inquiry": "What mountain pass along the Arkansas-Oklahoma state line crosses Rich Mountain, the second highest peak in Arkansas?",
       "options": [
-        "Rich Mountain Gap (Winding Stair Gap)",
+        "Rich Mountain Gap",
         "Boston Mountain Pass",
         "Magazine Pass",
         "Springfield Gap"
@@ -646,8 +646,8 @@
     {
       "inquiry": "Which historic lodge atop Rich Mountain in western Arkansas is famously known for its eccentric 'Queen Wilhelmina' origin?",
       "options": [
-        "Queen Wilhelmina State Park Lodge (Castle in the Sky)",
-        "Mather Lodge",
+        "Queen Wilhelmina Lodge",
+        "Mather Lodge (Petit Jean)",
         "Ozark Mountain Inn",
         "Crescent Hotel"
       ],
@@ -679,10 +679,10 @@
     {
       "inquiry": "What temperature do the thermal waters emerging naturally from Hot Springs Mountain reach on average?",
       "options": [
-        "143 Degrees Fahrenheit (62 Degrees Celsius)",
-        "98 Degrees Fahrenheit",
-        "212 Degrees Fahrenheit",
-        "180 Degrees Fahrenheit"
+        "About 143 °F (62 °C)",
+        "About 98 °F (37 °C)",
+        "About 212 °F (100 °C)",
+        "About 180 °F (82 °C)"
       ],
       "score": 0,
       "total": 0
@@ -690,9 +690,9 @@
     {
       "inquiry": "How long ago did the rainwater currently emerging from the thermal springs of Hot Springs National Park fall as precipitation?",
       "options": [
-        "Approximately 4,000 Years Ago",
+        "About 4,000 Years Ago",
         "Less Than One Year Ago",
-        "100,000 Years Ago",
+        "About 100,000 Years Ago",
         "Millions of Years Ago"
       ],
       "score": 0,
@@ -723,7 +723,7 @@
     {
       "inquiry": "Which glass chapel, also designed by E. Fay Jones, stands on a pine bluff above Lake Bella Vista in northwest Arkansas?",
       "options": [
-        "Mildred B. Cooper Memorial Chapel",
+        "Cooper Memorial Chapel",
         "Thorncrown Chapel",
         "Anthony Chapel",
         "Baughman Center"
@@ -756,8 +756,8 @@
     {
       "inquiry": "What is the primary cold-water fish stocked in massive numbers below the dams of the White River basin in the Ozarks?",
       "options": [
-        "Rainbow Trout and Brown Trout",
-        "Largemouth Bass",
+        "Rainbow and Brown Trout",
+        "Largemouth and Spotted Bass",
         "Channel Catfish",
         "Bluegill"
       ],
@@ -811,7 +811,7 @@
     {
       "inquiry": "What mountain range in eastern Oklahoma forms the westernmost extension of the Ouachita Mountains?",
       "options": [
-        "Kiamichi Mountains (and Sans Bois Mountains)",
+        "Kiamichi Mountains",
         "Arbuckle Mountains",
         "Wichita Mountains",
         "Cookson Hills"
@@ -833,7 +833,7 @@
     {
       "inquiry": "What scenic lake in the foothills of the Kiamichi Mountains in Oklahoma is famed for cypress knees and clear waters?",
       "options": [
-        "Broken Bow Lake (Beavers Bend)",
+        "Broken Bow Lake",
         "Lake Eufaula",
         "Grand Lake o' the Cherokees",
         "Lake Texoma"
@@ -857,7 +857,7 @@
       "options": [
         "St. Francois Mountains",
         "Boston Mountains",
-        "Ouachita Mountains",
+        "Ouachita Mountains of Arkansas",
         "Shawnee Hills"
       ],
       "score": 0,
@@ -869,7 +869,7 @@
         "Taum Sauk Reservoir Failure",
         "Teton Dam Collapse",
         "Johnstown Flood",
-        "Bagnell Dam Breach"
+        "Clearwater Dam Embankment Breach"
       ],
       "score": 0,
       "total": 0
@@ -890,7 +890,7 @@
       "options": [
         "Hemmed-in Hollow Falls",
         "Mina Sauk Falls",
-        "Eden Falls",
+        "Twin Falls of Richland Creek",
         "Cedar Falls"
       ],
       "score": 0,
@@ -910,7 +910,7 @@
     {
       "inquiry": "What unique acoustic instrument of the zither family, carved from native walnut or cherry wood, is handcrafted in the Ozarks?",
       "options": [
-        "Ozark Appalchian Mountain Dulcimer",
+        "Mountain Dulcimer",
         "Banjo",
         "Autoharp",
         "Mandolin"
@@ -932,10 +932,10 @@
     {
       "inquiry": "Which mineral crystal found in world-class quality in quartz veins throughout the Ouachita Mountains draws rockhounds to Mount Ida, Arkansas?",
       "options": [
-        "Quartz Crystals (Rock Crystal)",
+        "Quartz Crystals",
         "Amethyst",
         "Emerald",
-        "Turquoise"
+        "Rhodochrosite Crystals"
       ],
       "score": 0,
       "total": 0
@@ -965,7 +965,7 @@
     {
       "inquiry": "Which tributary of the Ouachita River flows from the Cossatot Mountains and features the treacherous Class IV rapids known as Cossatot Falls?",
       "options": [
-        "Cossatot River (River of Skull Crusher)",
+        "Cossatot River",
         "Caddo River",
         "Little Missouri River",
         "Saline River"
@@ -978,7 +978,7 @@
       "options": [
         "Skull Crusher",
         "Sweet Water",
-        "Hidden Spring",
+        "Hidden Cold Spring",
         "Red Earth"
       ],
       "score": 0,
@@ -1020,10 +1020,10 @@
     {
       "inquiry": "What natural wetland type is found in perched depression bogs on high sandstone plateaus of the Boston Mountains?",
       "options": [
-        "Upland Sandstone Acid Seep Bogs",
+        "Sandstone Acid Seep Bogs",
         "Salt Marshes",
         "Mangrove Swamps",
-        "Estuarine Mudflats"
+        "Coastal Estuarine Mudflats"
       ],
       "score": 0,
       "total": 0
@@ -1033,7 +1033,7 @@
       "options": [
         "White River National Wildlife Refuge",
         "Felsenthal National Wildlife Refuge",
-        "Cache River Refuge",
+        "Cache River National Wildlife Refuge",
         "Holla Bend Refuge"
       ],
       "score": 0,
@@ -1055,7 +1055,7 @@
       "options": [
         "Ultisols and Alfisols",
         "Gelisols",
-        "Aridisols",
+        "Aridisols and Entisols",
         "Andisols"
       ],
       "score": 0,
@@ -1097,10 +1097,10 @@
     {
       "inquiry": "Which indigenous nation's ancestral homelands included the southern Ozark plateau and Ouachita Mountains before 19th-century removals?",
       "options": [
-        "Osage Nation (and Caddo Nation)",
+        "Osage and Caddo Nations",
         "Inuit",
         "Navajo",
-        "Seminole"
+        "Seminole and Miccosukee Tribes"
       ],
       "score": 0,
       "total": 0
@@ -1111,9 +1111,9 @@
       {
         "inquiry": "Quelle grande region montagneuse constitue le seul relief notable entre les Rocheuses et les Appalaches ?",
         "options": [
-          "Les Hautes Terres Interieures des Etats-Unis",
-          "Les Black Hills",
-          "Le Plateau d'Edwards",
+          "Les Hautes Terres Interieures",
+          "Les Black Hills du Dakota du Sud",
+          "Le Plateau d'Edwards au Texas",
           "Les Hautes Terres Laurentiennes"
         ]
       },
@@ -1129,7 +1129,7 @@
       {
         "inquiry": "Quel est le point culminant de l'Arkansas et de l'ensemble des Hautes Terres Interieures des Etats-Unis ?",
         "options": [
-          "Le Mont Magazine (2 753 Pieds / 839 m)",
+          "Le Mont Magazine",
           "Le Mont Rich",
           "Le Mont Taum Sauk",
           "Le Mont Nebo"
@@ -1147,8 +1147,8 @@
       {
         "inquiry": "Quel coeur montagneux magmatique precambrien du sud-est du Missouri abrite le point culminant de l'Etat ?",
         "options": [
-          "Les Monts Saint-Francois (Mont Taum Sauk)",
-          "Les Monts Boston",
+          "Les Monts Saint-Francois",
+          "Les Monts Boston de l'Arkansas",
           "Les Monts Ouachita",
           "Les Monts Kiamichi"
         ]
@@ -1156,7 +1156,7 @@
       {
         "inquiry": "Quelle riviere sauvage du nord de l'Arkansas a ete classee en 1972 comme la premiere Riviere Nationale des Etats-Unis ?",
         "options": [
-          "La Buffalo National River",
+          "La Riviere Buffalo",
           "La Riviere Current",
           "La Riviere Ouachita",
           "La Riviere Eleven Point"
@@ -1165,10 +1165,10 @@
       {
         "inquiry": "Quel site du parc national cree dans le Missouri en 1964 fut le premier a proteger un reseau de rivieres sauvages ?",
         "options": [
-          "L'Ozark National Scenic Riverways (Current et Jacks Fork)",
+          "L'Ozark National Scenic Riverways",
           "Les Gorges de la New River",
-          "La Riviere Buffalo",
-          "La Riviere Chattahoochee"
+          "La Buffalo National River",
+          "L'Aire Nationale de Loisirs de la Chattahoochee"
         ]
       },
       {
@@ -1183,10 +1183,10 @@
       {
         "inquiry": "Quelle roche sedimentaire microcristalline des Ouachita servait aux peuples autochtones et a fabriquer des pierres a affûter ?",
         "options": [
-          "La Novaculite de l'Arkansas (Chert d'Affûtage)",
-          "L'obsidienne",
+          "La Novaculite de l'Arkansas",
+          "Le Verre Volcanique d'Obsidienne",
           "La Pierre Ponce",
-          "Le Granite"
+          "Le Granite Rose"
         ]
       },
       {
@@ -1246,7 +1246,7 @@
       {
         "inquiry": "Quelle curiosite geologique des monts Saint-Francois au Missouri se compose de blocs geants arrondis de granite rouge ?",
         "options": [
-          "Le Parc d'Etat d'Elephant Rocks",
+          "Elephant Rocks",
           "Le Jardin des Dieux",
           "Brimham Rocks",
           "La Tour du Diable"
@@ -1255,7 +1255,7 @@
       {
         "inquiry": "Quel terme local des Ozarks designe un etroit defile ou une riviere s'engouffre dans des roches magmatiques en formant des vasques ?",
         "options": [
-          "Un Shut-in (ex. Johnson's Shut-Ins)",
+          "Un Shut-in",
           "Un Arroyo",
           "Une Coulee",
           "Un Slot Canyon"
@@ -1273,18 +1273,18 @@
       {
         "inquiry": "Quelle salamandre aquatique geante menacee de plus de 60 cm est endemique des cours d'eau karstiques clairs du plateau des Ozarks ?",
         "options": [
-          "Le Menopome des Ozarks (Cryptobranchus Bishopi)",
+          "Le Menopome des Ozarks",
           "Le Necturus Tachete",
           "L'Axolotl",
-          "La Salamandre Tigree"
+          "La Salamandre Tigree de l'Est"
         ]
       },
       {
         "inquiry": "Quel petit poisson d'eau douce aveugle est adapte a la vie dans les nappes souterraines et grottes calcaires des Ozarks ?",
         "options": [
-          "Le Poisson Aveugle des Ozarks (Amblyopsis Rosae)",
-          "Le Tetra Cavernicole",
-          "La Crevette Aveugle",
+          "Le Poisson Aveugle des Ozarks",
+          "Le Tetra Cavernicole Mexicain",
+          "La Crevette Aveugle du Kentucky",
           "Le Chabot des Cavernes"
         ]
       },
@@ -1303,7 +1303,7 @@
           "Le Lac des Ozarks",
           "Le Lac Table Rock",
           "Le Lac Truman",
-          "Le Lac Bull Shoals"
+          "Le Reservoir de Bull Shoals"
         ]
       },
       {
@@ -1336,16 +1336,16 @@
       {
         "inquiry": "Quel grand conifere indigene domine les cretes seches et forets de pins et chenes des monts Ouachita ?",
         "options": [
-          "Le Pin a Courtes Aiguilles (Pinus Echinata)",
+          "Le Pin a Courtes Aiguilles",
           "Le Pin des Marais",
           "Le Pin Blanc d'Amerique",
-          "Le Pin Ponderosa"
+          "Le Pin Ponderosa de l'Ouest"
         ]
       },
       {
         "inquiry": "Quel pic-bois menace depend des savanes de pins a courtes aiguilles entretenues par le feu dans la foret nationale d'Ouachita ?",
         "options": [
-          "Le Pic a Face Blanche (Leuconotopicus Borealis)",
+          "Le Pic a Face Blanche",
           "Le Pic a Bec d'Ivoire",
           "Le Grand Pic",
           "Le Pic Mineur"
@@ -1417,10 +1417,10 @@
       {
         "inquiry": "Quel grand ongule sauvage a ete reintroduit avec succes dans la haute vallee de la Buffalo River autour de Boxley dans les annees 1980 ?",
         "options": [
-          "Le Wapiti des Rocheuses (Cervus Canadensis)",
+          "Le Wapiti des Rocheuses",
           "Le Bison d'Amerique",
           "Le Mouflon Canadien",
-          "L'Antilope d'Amerique"
+          "L'Antilope d'Amerique (Pronghorn)"
         ]
       },
       {
@@ -1453,7 +1453,7 @@
       {
         "inquiry": "Quel grand musee d'art americain concu par Moshe Safdie est niche dans un vallon boise a Bentonville en Arkansas ?",
         "options": [
-          "Le Musee Crystal Bridges d'Art Americain",
+          "Le Musee Crystal Bridges",
           "Le Musee Nelson-Atkins",
           "Le Musee d'Art de Saint-Louis",
           "Le Musee Philbrook"
@@ -1462,9 +1462,9 @@
       {
         "inquiry": "Quelle formation geologique du parc de Crater of Diamonds au pied des Ouachita permet au public de chercher de vrais diamants ?",
         "options": [
-          "Une Cheminee Volcanique de Lamproite Erodee",
+          "Une Cheminee Volcanique de Lamproite",
           "Une Caldeira de Kimberlite",
-          "Un Cratere d'Impact Meteoritique",
+          "Un Ancien Cratere d'Impact Meteoritique",
           "Un Lit d'Esker Glaciaire"
         ]
       },
@@ -1481,7 +1481,7 @@
         "inquiry": "Quel est le nom mineral du principal minerai de plomb extrait des dolomies cambriennes du sud-est des Ozarks ?",
         "options": [
           "La Galene (Sulfure de Plomb)",
-          "La Sphalérite",
+          "La Sphalérite (Sulfure de Zinc)",
           "L'hematite",
           "La Bauxite"
         ]
@@ -1489,9 +1489,9 @@
       {
         "inquiry": "Quel cours d'eau sauvage du sud-est des Ozarks se jette dans la Black River et est renomme pour les descentes en canoe ?",
         "options": [
-          "L'Eleven Point National Wild and Scenic River",
+          "La Riviere Eleven Point",
           "La Riviere Current",
-          "La Riviere Meramec",
+          "La North Fork de la White River",
           "La Riviere Gasconade"
         ]
       },
@@ -1501,13 +1501,13 @@
           "Le Pont Naturel de l'Arkansas",
           "Le Pont d'Alabaster",
           "Le Pont du Diable",
-          "Le Pont de Roche"
+          "Le Canyon de Rock Bridge (Alabama)"
         ]
       },
       {
         "inquiry": "Quelle route panoramique a travers les monts Boston entre Jasper et Ponca est surnommee la 'Scenic 7' ?",
         "options": [
-          "L'Arkansas Highway 7 Scenic Byway",
+          "La Highway 7 Scenic Byway",
           "La Route 66",
           "La Pig Trail Scenic Byway",
           "La Talimena Drive"
@@ -1534,7 +1534,7 @@
       {
         "inquiry": "Quel sentier de grande randonnee de 358 km longe la crete des Ouachita depuis l'Oklahoma jusqu'a Pinnacle Mountain en Arkansas ?",
         "options": [
-          "L'Ouachita National Recreation Trail",
+          "L'Ouachita Trail",
           "L'Ozark Highlands Trail",
           "Le Centennial Trail",
           "L'Ozark Trail"
@@ -1562,7 +1562,7 @@
         "inquiry": "Quelle est la composition geologique dominante du plateau de Salem dans le nord et l'est des Ozarks ?",
         "options": [
           "La Dolomie et le Chert de l'Ordovicien",
-          "Le Granite Precambrien",
+          "Le Granite et la Rhyolite du Precambrien",
           "La Craie du Cretace",
           "Le Basalte du Tertiaire"
         ]
@@ -1572,15 +1572,15 @@
         "options": [
           "La Riviere Gasconade",
           "La Riviere Current",
-          "La Riviere Meramec",
+          "La Riviere Jacks Fork",
           "La Riviere Osage"
         ]
       },
       {
         "inquiry": "Quelle est la cause de la teinte turquoise et bleu profond des grandes sources karstiques des Ozarks ?",
         "options": [
-          "Les Mineraux Carbones Dissous et l'Absorption Optique de l'Eau Pure",
-          "Une Contamination au Sulfate de Cuivre",
+          "Les Carbonates Dissous et l'Absorption de la Lumiere",
+          "Le Lessivage de Sulfate de Cuivre des Anciens Residus Miniers",
           "Des Colorants Industriels",
           "Des Colloides d'Argile en Suspension"
         ]
@@ -1624,7 +1624,7 @@
       {
         "inquiry": "Quel col montagneux a la frontiere Arkansas-Oklahoma franchit le mont Rich, deuxieme sommet d'Arkansas ?",
         "options": [
-          "Le Col de Rich Mountain (Winding Stair Gap)",
+          "Le Col de Rich Mountain",
           "Le Col des Monts Boston",
           "Le Col du Mont Magazine",
           "Le Col de Springfield"
@@ -1633,8 +1633,8 @@
       {
         "inquiry": "Quel pavillon historique perche au sommet du mont Rich est celebre sous le nom de reine Wilhelmine des Pays-Bas ?",
         "options": [
-          "Le Pavillon de Queen Wilhelmina (Chateau dans le Ciel)",
-          "Le Pavillon Mather",
+          "Le Pavillon Queen Wilhelmina",
+          "Le Pavillon Mather (Petit Jean)",
           "L'Ozark Mountain Inn",
           "L'Hotel Crescent"
         ]
@@ -1660,10 +1660,10 @@
       {
         "inquiry": "Quelle est la temperature moyenne des eaux thermales jaillissant naturellement a Hot Springs Mountain ?",
         "options": [
-          "62 Degres Celsius (143 °F)",
-          "37 Degres Celsius",
-          "100 Degres Celsius",
-          "82 Degres Celsius"
+          "Environ 62 °C (143 °F)",
+          "Environ 37 °C (98 °F)",
+          "Environ 100 °C (212 °F)",
+          "Environ 82 °C (180 °F)"
         ]
       },
       {
@@ -1671,7 +1671,7 @@
         "options": [
           "Environ 4 000 Ans",
           "Moins d'Un An",
-          "100 000 Ans",
+          "Environ 100 000 Ans",
           "Des Millions d'Annees"
         ]
       },
@@ -1723,8 +1723,8 @@
       {
         "inquiry": "Quel poisson d'eau froide est eleve et relâché en grand nombre en aval des barrages du bassin de la White River ?",
         "options": [
-          "La Truite Arc-en-Ciel et la Truite Fario",
-          "L'achigan a Grande Bouche",
+          "Les Truites Arc-en-Ciel et Fario",
+          "L'achigan a Grande Bouche et Tachete",
           "Le Poisson-chat de Chenal",
           "Le Crapet Arlequin"
         ]
@@ -1768,7 +1768,7 @@
       {
         "inquiry": "Quel massif montagneux dans l'est de l'Oklahoma forme le prolongement occidental des monts Ouachita ?",
         "options": [
-          "Les Monts Kiamichi (et Sans Bois)",
+          "Les Monts Kiamichi",
           "Les Monts Arbuckle",
           "Les Monts Wichita",
           "Les Collines de Cookson"
@@ -1786,7 +1786,7 @@
       {
         "inquiry": "Quel lac pittoresque au pied des monts Kiamichi en Oklahoma est celebre pour ses cypres chauves et ses eaux limpides ?",
         "options": [
-          "Le Lac Broken Bow (Beavers Bend)",
+          "Le Lac Broken Bow",
           "Le Lac Eufaula",
           "Le Grand Lac des Cherokees",
           "Le Lac Texoma"
@@ -1806,7 +1806,7 @@
         "options": [
           "Les Monts Saint-Francois",
           "Les Monts Boston",
-          "Les Monts Ouachita",
+          "Les Monts Ouachita de l'Arkansas",
           "Les Collines de Shawnee"
         ]
       },
@@ -1816,7 +1816,7 @@
           "La Rupture du Reservoir de Taum Sauk",
           "L'effondrement du Barrage Teton",
           "L'inondation de Johnstown",
-          "La Breche du Barrage Bagnell"
+          "La Breche de la Digue du Barrage Clearwater"
         ]
       },
       {
@@ -1824,23 +1824,23 @@
         "options": [
           "Les Chutes de Mina Sauk",
           "Les Grand Falls",
-          "Hemmed-in Hollow Falls",
+          "Les Chutes de Hemmed-in Hollow",
           "Falling Spring"
         ]
       },
       {
         "inquiry": "Quelle cascade est la plus haute chute entre les Rocheuses et les Appalaches, tombant de 64 m dans les gorges de la Buffalo River ?",
         "options": [
-          "Hemmed-in Hollow Falls",
+          "Les Chutes de Hemmed-in Hollow",
           "Les Chutes de Mina Sauk",
-          "Eden Falls",
+          "Les Chutes Jumelles de Richland Creek",
           "Cedar Falls"
         ]
       },
       {
         "inquiry": "Quelle cascade spectaculaire du parc de Petit Jean plonge de 29 m depuis un rebord de gres dans un canyon boise ?",
         "options": [
-          "Les Chutes de Cedar Falls",
+          "Cedar Falls",
           "Les Chutes de Mina Sauk",
           "High Bank Mills Falls",
           "Pam's Grotto"
@@ -1849,7 +1849,7 @@
       {
         "inquiry": "Quel instrument de musique a cordes de la famille des cithares, sculpte en noyer, est traditionnellement fabrique dans les Ozarks ?",
         "options": [
-          "Le Dulcimer des Ozarks",
+          "Le Dulcimer de Montagne",
           "Le Banjo",
           "L'autoharpe",
           "La Mandoline"
@@ -1858,19 +1858,19 @@
       {
         "inquiry": "Quelle creature folklorique legendaire des collines sauvages des Ozarks est decrite comme un monstre poilu et cornu au cri terrifiant ?",
         "options": [
-          "Le Hurleur des Ozarks (Ozark Howler)",
+          "Le Hurleur des Ozarks",
           "L'Homme-Phalene",
           "Le Jackalope",
-          "Le Diable de Jersey"
+          "Le Diable du New Jersey"
         ]
       },
       {
         "inquiry": "Quel cristal mineral d'une purete exceptionnelle extrait des filons des monts Ouachita attire les collectionneurs a Mount Ida ?",
         "options": [
-          "Le Cristal de Quartz (Cristal de Roche)",
+          "Les Cristaux de Quartz",
           "L'amethyste",
           "L'emeraude",
-          "La Turquoise"
+          "Les Cristaux de Rhodochrosite"
         ]
       },
       {
@@ -1886,7 +1886,7 @@
         "inquiry": "Quelle riviere des monts Ouachita est renommee pour ses eaux limpides et la peche a l'achigan a petite bouche ?",
         "options": [
           "La Riviere Caddo",
-          "L'Arkansas",
+          "La Riviere Arkansas",
           "La Red River",
           "Le Missouri"
         ]
@@ -1894,9 +1894,9 @@
       {
         "inquiry": "Quel affluent de l'Ouachita traversant les monts Cossatot presente les redoutables rapides de Cossatot Falls ?",
         "options": [
-          "La Riviere Cossatot (Casse-Crâne)",
+          "La Riviere Cossatot",
           "La Riviere Caddo",
-          "La Little Missouri",
+          "La Riviere Little Missouri",
           "La Riviere Saline"
         ]
       },
@@ -1905,7 +1905,7 @@
         "options": [
           "Casseur de Crânes",
           "Eau Douce",
-          "Source Cachee",
+          "Source Froide Cachee",
           "Terre Rouge"
         ]
       },
@@ -1939,10 +1939,10 @@
       {
         "inquiry": "Quel type de zone humide naturelle se forme dans des cuvettes suspendues sur les hauts plateaux de gres des monts Boston ?",
         "options": [
-          "Les Tourbieres Acides de Suintement sur Gres",
+          "Les Tourbieres Acides sur Gres",
           "Les Marais Salants",
           "Les Mangroves",
-          "Les Estrans Vaseux"
+          "Les Vasieres Estuariennes Cotieres"
         ]
       },
       {
@@ -1950,7 +1950,7 @@
         "options": [
           "Le Refuge Faunique National de White River",
           "Le Refuge Faunique de Felsenthal",
-          "Le Refuge de Cache River",
+          "Le Refuge Faunique National de Cache River",
           "Le Refuge d'Holla Bend"
         ]
       },
@@ -1960,7 +1960,7 @@
           "La Riviere Ouachita",
           "La Riviere Caddo",
           "La Riviere Saline",
-          "La Little Missouri"
+          "La Riviere Little Missouri"
         ]
       },
       {
@@ -1968,7 +1968,7 @@
         "options": [
           "Les Ultisols et Alfisols",
           "Les Gelisols",
-          "Les Aridisols",
+          "Les Aridisols et Entisols",
           "Les Andisols"
         ]
       },
@@ -2002,10 +2002,10 @@
       {
         "inquiry": "Quelles nations autochtones avaient leur territoire ancestral dans les Ozarks meridionaux et les monts Ouachita ?",
         "options": [
-          "La Nation Osage (et la Nation Caddo)",
+          "Les Nations Osage et Caddo",
           "Les Inuits",
           "Les Navajos",
-          "Les Seminoles"
+          "Les Seminoles et les Miccosukees"
         ]
       }
     ]

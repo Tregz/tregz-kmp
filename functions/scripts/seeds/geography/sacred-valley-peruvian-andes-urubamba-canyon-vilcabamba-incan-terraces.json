@@ -153,7 +153,7 @@
       "options": [
         "Up to about 15 °C",
         "Less than 1 °C",
-        "About 40 °C",
+        "Roughly 40 °C or more",
         "Exactly 0 °C"
       ],
       "score": 0,
@@ -198,7 +198,7 @@
         "Chinchero",
         "Calca",
         "Lamay",
-        "Coya"
+        "Ollantaytambo"
       ],
       "score": 0,
       "total": 0
@@ -207,7 +207,7 @@
       "inquiry": "What famous colonial structure in Chinchero stands on Inca foundations?",
       "options": [
         "A church built over an Inca palace",
-        "A cathedral over an Inca prison",
+        "A cathedral raised over an Inca prison",
         "A fort over a granary",
         "A bridge over a road"
       ],
@@ -262,7 +262,7 @@
       "inquiry": "What does the word intihuatana, found at Pisac and Machu Picchu, mean?",
       "options": [
         "Hitching post of the sun",
-        "House of the moon",
+        "Nightly resting place of the moon",
         "Gate of the clouds",
         "Seat of the king"
       ],
@@ -339,7 +339,7 @@
       "inquiry": "What is a qollqa?",
       "options": [
         "An Inca storehouse",
-        "A ceremonial robe",
+        "A ceremonial feather robe",
         "A hanging bridge",
         "A copper tool"
       ],
@@ -382,10 +382,10 @@
     {
       "inquiry": "What is chicha de jora?",
       "options": [
-        "A fermented maize beverage",
+        "A fermented maize drink",
         "A potato stew",
         "A coca tea",
-        "A quinoa porridge"
+        "A sweetened quinoa porridge"
       ],
       "score": 0,
       "total": 0
@@ -537,7 +537,7 @@
       "inquiry": "What does Phuyupatamarca, an Inca Trail site, mean in Quechua?",
       "options": [
         "Town above the clouds",
-        "Fortress of the condor",
+        "Fortress of the great condor",
         "House of the puma",
         "Garden of the sun"
       ],
@@ -627,7 +627,7 @@
         "Agustín Lizárraga",
         "Melchor Arteaga",
         "Manuel Chávez",
-        "Hernando de Soto"
+        "Francisco de Carvajal"
       ],
       "score": 0,
       "total": 0
@@ -648,7 +648,7 @@
       "options": [
         "Huayna Picchu",
         "Salkantay",
-        "Ausangate",
+        "Machu Picchu Mountain",
         "Pumasillo"
       ],
       "score": 0,
@@ -713,7 +713,7 @@
       "inquiry": "What is the official name of the Peruvian town commonly called Aguas Calientes?",
       "options": [
         "Machupicchu Pueblo",
-        "Villa Urubamba",
+        "Villa Santa Teresa",
         "Pueblo Sagrado",
         "Huayna Town"
       ],
@@ -756,7 +756,7 @@
     {
       "inquiry": "Who was the Inca ruler installed by Francisco Pizarro in 1533 who later rebelled against the Spanish?",
       "options": [
-        "Manco Inca Yupanqui",
+        "Manco Inca",
         "Sayri Túpac",
         "Titu Cusi",
         "Paullu Inca"
@@ -877,7 +877,7 @@
     {
       "inquiry": "Which son of Manco Inca ruled Vilcabamba from 1560 until his death in 1571?",
       "options": [
-        "Titu Cusi Yupanqui",
+        "Titu Cusi",
         "Sayri Túpac",
         "Paullu Inca",
         "Atahualpa"
@@ -913,7 +913,7 @@
         "Martín Hurtado de Arbieto",
         "Gonzalo Pizarro",
         "Pedro de Alvarado",
-        "Francisco de Orellana"
+        "Francisco Hernández Girón"
       ],
       "score": 0,
       "total": 0
@@ -932,7 +932,7 @@
     {
       "inquiry": "What does Salkantay roughly mean in Quechua?",
       "options": [
-        "Wild or savage",
+        "Savage",
         "Golden crown",
         "White queen",
         "Father of ice"
@@ -946,7 +946,7 @@
         "Mollepata",
         "Lamay",
         "Calca",
-        "Yucay"
+        "Huarocondo"
       ],
       "score": 0,
       "total": 0
@@ -978,7 +978,7 @@
       "options": [
         "Choquequirao",
         "Pikillaqta",
-        "Kuelap",
+        "Huánuco Pampa",
         "Sillustani"
       ],
       "score": 0,
@@ -1022,7 +1022,7 @@
       "options": [
         "The Apurímac canyon",
         "The Colca canyon",
-        "The Cotahuasi canyon",
+        "The Cotahuasi River canyon",
         "The Marañón canyon"
       ],
       "score": 0,
@@ -1045,7 +1045,7 @@
         "The Matsigenka",
         "The Aymara",
         "The Uros",
-        "The Asháninka"
+        "The Shipibo-Conibo"
       ],
       "score": 0,
       "total": 0
@@ -1230,7 +1230,7 @@
         "options": [
           "Jusqu'à environ 15 °C",
           "Moins de 1 °C",
-          "Environ 40 °C",
+          "Environ 40 °C ou plus",
           "Exactement 0 °C"
         ]
       },
@@ -1267,14 +1267,14 @@
           "Chinchero",
           "Calca",
           "Lamay",
-          "Coya"
+          "Ollantaytambo"
         ]
       },
       {
         "inquiry": "Quelle célèbre construction coloniale de Chinchero repose sur des fondations incas ?",
         "options": [
           "Une église bâtie sur un palais inca",
-          "Une cathédrale bâtie sur une prison inca",
+          "Une cathédrale élevée sur une prison inca",
           "Un fort bâti sur un grenier",
           "Un pont bâti sur une route"
         ]
@@ -1319,7 +1319,7 @@
         "inquiry": "Que signifie le mot intihuatana, présent à Pisac et à Machu Picchu ?",
         "options": [
           "Poteau d'attache du soleil",
-          "Maison de la lune",
+          "Lieu de repos nocturne de la lune",
           "Porte des nuages",
           "Siège du roi"
         ]
@@ -1382,7 +1382,7 @@
         "inquiry": "Qu'est-ce qu'une qollqa ?",
         "options": [
           "Un entrepôt inca",
-          "Une robe cérémonielle",
+          "Une robe cérémonielle de plumes",
           "Un pont suspendu",
           "Un outil en cuivre"
         ]
@@ -1420,7 +1420,7 @@
           "Une boisson de maïs fermenté",
           "Un ragoût de pommes de terre",
           "Une infusion de coca",
-          "Une bouillie de quinoa"
+          "Une bouillie de quinoa sucrée"
         ]
       },
       {
@@ -1544,7 +1544,7 @@
         "inquiry": "Que signifie Phuyupatamarca, site du Chemin de l'Inca, en quechua ?",
         "options": [
           "Ville au-dessus des nuages",
-          "Forteresse du condor",
+          "Forteresse du grand condor",
           "Maison du puma",
           "Jardin du soleil"
         ]
@@ -1561,7 +1561,7 @@
       {
         "inquiry": "Par quelle porte les randonneurs du Chemin de l'Inca passent-ils pour leur première vue de Machu Picchu à l'aube ?",
         "options": [
-          "Intipunku, la Porte du Soleil",
+          "Intipunku, Porte du Soleil",
           "La Puerta del Sol de Cusco",
           "La porte de Kuélap",
           "L'arc de Santa Catalina"
@@ -1618,7 +1618,7 @@
           "Agustín Lizárraga",
           "Melchor Arteaga",
           "Manuel Chávez",
-          "Hernando de Soto"
+          "Francisco de Carvajal"
         ]
       },
       {
@@ -1635,7 +1635,7 @@
         "options": [
           "Huayna Picchu",
           "Salkantay",
-          "Ausangate",
+          "La montagne Machu Picchu",
           "Pumasillo"
         ]
       },
@@ -1660,7 +1660,7 @@
       {
         "inquiry": "Quelle technique de construction caractérise les plus beaux murs de Machu Picchu ?",
         "options": [
-          "La maçonnerie en pierre de taille sans mortier",
+          "La pierre de taille sans mortier",
           "La brique cuite au mortier de chaux",
           "Le béton damé",
           "La charpente en bois"
@@ -1688,7 +1688,7 @@
         "inquiry": "Quel est le nom officiel de la ville péruvienne communément appelée Aguas Calientes ?",
         "options": [
           "Machupicchu Pueblo",
-          "Villa Urubamba",
+          "Villa Santa Teresa",
           "Pueblo Sagrado",
           "Huayna Town"
         ]
@@ -1723,7 +1723,7 @@
       {
         "inquiry": "Quel souverain inca, installé par Francisco Pizarro en 1533, se rebella ensuite contre les Espagnols ?",
         "options": [
-          "Manco Inca Yupanqui",
+          "Manco Inca",
           "Sayri Túpac",
           "Titu Cusi",
           "Paullu Inca"
@@ -1750,7 +1750,7 @@
       {
         "inquiry": "Quelle chaîne de montagnes donne son nom au dernier refuge inca ?",
         "options": [
-          "La cordillère de Vilcabamba",
+          "Les monts Vilcabamba",
           "La Cordillère Blanche",
           "La cordillère Huayhuash",
           "La Cordillère Centrale"
@@ -1822,7 +1822,7 @@
       {
         "inquiry": "Quel fils de Manco Inca régna sur Vilcabamba de 1560 à sa mort en 1571 ?",
         "options": [
-          "Titu Cusi Yupanqui",
+          "Titu Cusi",
           "Sayri Túpac",
           "Paullu Inca",
           "Atahualpa"
@@ -1852,7 +1852,7 @@
           "Martín Hurtado de Arbieto",
           "Gonzalo Pizarro",
           "Pedro de Alvarado",
-          "Francisco de Orellana"
+          "Francisco Hernández Girón"
         ]
       },
       {
@@ -1879,7 +1879,7 @@
           "Mollepata",
           "Lamay",
           "Calca",
-          "Yucay"
+          "Huarocondo"
         ]
       },
       {
@@ -1905,7 +1905,7 @@
         "options": [
           "Choquequirao",
           "Pikillaqta",
-          "Kuélap",
+          "Huánuco Pampa",
           "Sillustani"
         ]
       },
@@ -1941,7 +1941,7 @@
         "options": [
           "Le canyon de l'Apurímac",
           "Le canyon du Colca",
-          "Le canyon de Cotahuasi",
+          "Le canyon du río Cotahuasi",
           "Le canyon du Marañón"
         ]
       },
@@ -1960,7 +1960,7 @@
           "Les Matsigenka",
           "Les Aymaras",
           "Les Uros",
-          "Les Asháninka"
+          "Les Shipibo-Conibo"
         ]
       },
       {

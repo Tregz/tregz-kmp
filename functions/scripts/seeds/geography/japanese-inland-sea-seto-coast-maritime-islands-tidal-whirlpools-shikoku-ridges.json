@@ -10,7 +10,7 @@
       "options": [
         "Seto Inland Sea (Setonaikai)",
         "Sea of Japan (Nihonkai)",
-        "East China Sea",
+        "East China Sea (Higashi Shinakai)",
         "Sea of Okhotsk"
       ],
       "score": 0,
@@ -30,9 +30,9 @@
     {
       "inquiry": "What natural hydrodynamic factor causes the powerful Naruto whirlpools (Naruto no uzushio)?",
       "options": [
-        "Tidal level differences between the Seto Inland Sea and the Pacific Ocean",
-        "Underwater hydrothermal volcanic vents",
-        "Submarine tectonic subduction",
+        "Tidal level gap between the Inland Sea and the Pacific",
+        "Hydrothermal volcanic vents on the floor of the strait",
+        "Submarine tectonic subduction along the Nankai Trough",
         "Tsunami wave resonance"
       ],
       "score": 0,
@@ -63,7 +63,7 @@
     {
       "inquiry": "According to the ancient Kojiki mythology, which island was the first island created by the gods Izanagi and Izanami?",
       "options": [
-        "Awaji Island (Onogoroshima)",
+        "Awaji Island",
         "Honshu",
         "Kyushu",
         "Sado Island"
@@ -96,7 +96,7 @@
     {
       "inquiry": "Which triennial contemporary art festival transforms dozens of islands and coastal ports across the Seto Inland Sea?",
       "options": [
-        "Setouchi Triennale (Setouchi International Art Festival)",
+        "Setouchi Triennale",
         "Echigo-Tsumari Art Triennial",
         "Yokohama Triennale",
         "Aichi Triennale"
@@ -140,7 +140,7 @@
     {
       "inquiry": "What natural sandbar on Shodoshima appears only twice a day at low tide, famous as a romantic walking spot?",
       "options": [
-        "Angel Road (Tenshi no Sanpomichi)",
+        "Angel Road",
         "Amanohashidate",
         "Enoshima sandspit",
         "Miho no Matsubara"
@@ -151,7 +151,7 @@
     {
       "inquiry": "Which sacred island in Hiroshima Bay is famed for the floating vermilion torii gate of Itsukushima Shrine?",
       "options": [
-        "Miyajima (Itsukushima)",
+        "Miyajima",
         "Atatajima",
         "Nomi Island",
         "Kurahashijima"
@@ -184,7 +184,7 @@
     {
       "inquiry": "What small wild ungulate species roams freely among visitors on the beaches and streets of Miyajima?",
       "options": [
-        "Sika deer (Cervus nippon)",
+        "Sika deer",
         "Japanese serow",
         "Wild boar",
         "Formosan sika"
@@ -217,7 +217,7 @@
     {
       "inquiry": "What preserved skeletal ruin standing at the confluence of the Motoyasu and Ota rivers in Hiroshima is a UNESCO World Heritage site?",
       "options": [
-        "Atomic Bomb Dome (Genbaku Dome)",
+        "Atomic Bomb Dome",
         "Peace Pagoda",
         "Hiroshima Castle",
         "Children's Peace Monument"
@@ -261,7 +261,7 @@
     {
       "inquiry": "Which small island in the Seto Inland Sea near Takehara is famously inhabited by hundreds of feral, friendly rabbits?",
       "options": [
-        "Okunoshima (Rabbit Island)",
+        "Okunoshima",
         "Tashirojima",
         "Aoshima",
         "Sarushima"
@@ -272,7 +272,7 @@
     {
       "inquiry": "What dark military role did Okunoshima play during World War II before becoming a wildlife refuge?",
       "options": [
-        "Secret poison gas manufacturing facility",
+        "Secret poison gas factory",
         "Biological weapon storage",
         "Kamikaze pilot training base",
         "Submarine refitting dock"
@@ -294,7 +294,7 @@
     {
       "inquiry": "What series of double-deck road-and-rail bridges opened in 1988 directly connects Okayama Prefecture on Honshu to Kagawa Prefecture on Shikoku?",
       "options": [
-        "Great Seto Bridge (Seto Ohashi)",
+        "Great Seto Bridge",
         "Akashi Kaikyo Bridge",
         "Kurushima Kaikyo Bridge",
         "Tatara Bridge"
@@ -327,10 +327,10 @@
     {
       "inquiry": "Which historic canal district in Kurashiki features white-walled merchant storehouses (kura) preserved from the Edo period?",
       "options": [
-        "Kurashiki Bikan Historical Quarter",
+        "Kurashiki Bikan Quarter",
         "Gion Quarter",
         "Higashi Chaya",
-        "Kakunodate"
+        "Kakunodate Samurai District"
       ],
       "score": 0,
       "total": 0
@@ -349,7 +349,7 @@
     {
       "inquiry": "What world-renowned feudal castle with gleaming white plaster walls overlooks the northeastern shore of the Seto region at Himeji?",
       "options": [
-        "Himeji Castle (White Heron Castle)",
+        "Himeji Castle",
         "Matsumoto Castle",
         "Hikone Castle",
         "Inuyama Castle"
@@ -371,9 +371,9 @@
     {
       "inquiry": "What historic traditional daimyo strolling garden in Takamatsu on Shikoku is praised as a Special Place of Scenic Beauty?",
       "options": [
-        "Ritsurin Garden (Ritsurin Koen)",
+        "Ritsurin Garden",
         "Korakuen",
-        "Sankeien",
+        "Sankeien Garden",
         "Kokoen"
       ],
       "score": 0,
@@ -393,7 +393,7 @@
     {
       "inquiry": "What pilgrimage route comprising 88 sacred Buddhist temples circles the perimeter of Shikoku Island?",
       "options": [
-        "Shikoku 88 Temple Pilgrimage (Shikoku Henro)",
+        "Shikoku Henro",
         "Kumano Kodo",
         "Nakasendo Trail",
         "Saigoku Kannon Pilgrimage"
@@ -404,10 +404,10 @@
     {
       "inquiry": "Which revered Buddhist monk and founder of Shingon Buddhism established the spiritual circuit of the Shikoku Pilgrimage?",
       "options": [
-        "Kobo Daishi (Kukai)",
+        "Kobo Daishi",
         "Saicho",
         "Honen",
-        "Nichiren"
+        "Nichiren Daishonin"
       ],
       "score": 0,
       "total": 0
@@ -492,7 +492,7 @@
     {
       "inquiry": "What low concrete bridges without parapets are built across the Shimanto River, designed to be submerged safely during floods?",
       "options": [
-        "Chinkabashi (Submersible bridges)",
+        "Chinkabashi",
         "Kazurabashi",
         "Meganebashi",
         "Kintaikyo"
@@ -734,7 +734,7 @@
     {
       "inquiry": "Which maritime channel separates western Shikoku from eastern Kyushu, connecting the Seto Inland Sea with the Pacific?",
       "options": [
-        "Bungo Channel (Bungo Suido)",
+        "Bungo Channel",
         "Kii Channel",
         "Kanmon Strait",
         "Tsushima Strait"
@@ -745,7 +745,7 @@
     {
       "inquiry": "Which channel connects the eastern Seto Inland Sea with the Pacific Ocean between Shikoku and the Kii Peninsula of Honshu?",
       "options": [
-        "Kii Channel (Kii Suido)",
+        "Kii Channel",
         "Bungo Channel",
         "Naruto Strait",
         "Akashi Strait"
@@ -756,7 +756,7 @@
     {
       "inquiry": "What narrow, heavily trafficked strait separates southwestern Honshu (Shimonoseki) from northern Kyushu (Kitakyushu)?",
       "options": [
-        "Kanmon Strait (Shimonoseki Strait)",
+        "Kanmon Strait",
         "Tsushima Strait",
         "Bungo Channel",
         "Akashi Strait"
@@ -789,7 +789,7 @@
     {
       "inquiry": "What small crustacean found in the Kanmon Strait has shell patterns resembling a grimacing samurai warrior face?",
       "options": [
-        "Heikegani (Heike crab / Dorippe japonica)",
+        "Heikegani",
         "Spider crab",
         "Horseshoe crab",
         "Blue crab"
@@ -833,10 +833,10 @@
     {
       "inquiry": "What is the primary climate characteristic of the Seto Inland Sea basin, sheltered by the Chugoku and Shikoku mountains?",
       "options": [
-        "Warm temperate with low rainfall and abundant sunshine (Setouchi climate)",
-        "Heavy snow country (Yukiguni)",
-        "Tropical monsoon with heavy cyclones",
-        "Subarctic maritime"
+        "Mild, sunny and dry (Setouchi climate)",
+        "Heavy snowfall country climate (Yukiguni)",
+        "Tropical monsoon with frequent heavy cyclones",
+        "Cold, foggy subarctic maritime"
       ],
       "score": 0,
       "total": 0
@@ -866,7 +866,7 @@
     {
       "inquiry": "What medieval seafaring guilds and pirate syndicates controlled navigation and collected transit tolls across the Seto Inland Sea?",
       "options": [
-        "Murakami Suigun (Naval clans)",
+        "Murakami Suigun",
         "Wokou pirates",
         "Barbaresques",
         "Corsairs of Kii"
@@ -910,7 +910,7 @@
     {
       "inquiry": "Which celebrated hill shrine in Kagawa Prefecture, approached by a grueling climb of 1,368 stone steps, is dedicated to the guardian deity of seafarers?",
       "options": [
-        "Kotohira-gu (Konpira-san)",
+        "Kotohira-gu",
         "Dazaifu Tenmangu",
         "Fushimi Inari-taisha",
         "Izumo Taisha"
@@ -921,9 +921,9 @@
     {
       "inquiry": "What is the oldest surviving authentic Kabuki playhouse in Japan, built in 1835 in the town of Kotohira?",
       "options": [
-        "Kanamaru-za (Kyu Kotohiraza)",
+        "Kanamaru-za",
         "Minami-za",
-        "Kabuki-za",
+        "Kabuki-za of Ginza",
         "Uchiko-za"
       ],
       "score": 0,
@@ -943,7 +943,7 @@
     {
       "inquiry": "What traditional high-value vegetable wax product extracted from the berries of the haze tree made Uchiko famous worldwide in the Meiji era?",
       "options": [
-        "Japan wax (Mokuro)",
+        "Japan wax",
         "Beeswax",
         "Paraffin wax",
         "Carnauba wax"
@@ -1009,7 +1009,7 @@
     {
       "inquiry": "What traditional craft product produced in Marugame accounts for approximately 90 percent of Japan's domestic bamboo fans?",
       "options": [
-        "Uchiwa (Round bamboo flat fans)",
+        "Uchiwa (round fans)",
         "Sensu (Folding fans)",
         "Washi umbrellas",
         "Bamboo flutes"
@@ -1031,7 +1031,7 @@
     {
       "inquiry": "Which island in the Seto Inland Sea is known as Cat Island due to its large population of freely roaming felines outnumbering residents?",
       "options": [
-        "Aoshima (and Sanagi Island)",
+        "Aoshima",
         "Naoshima",
         "Okunoshima",
         "Awaji"
@@ -1064,8 +1064,8 @@
     {
       "inquiry": "Which marine mammal species, once common in the Seto Inland Sea, is celebrated as a cultural mascot and subject of strict regional conservation?",
       "options": [
-        "Finless porpoise (Sunameri)",
-        "Sea otter",
+        "Finless porpoise",
+        "Pacific white-sided dolphin",
         "Dugong",
         "Humpback whale"
       ],
@@ -1075,8 +1075,8 @@
     {
       "inquiry": "What prized sea bream species caught in the fast-flowing tidal straits of Naruto and Akashi is the supreme celebratory fish in Japanese cuisine?",
       "options": [
-        "Madai (Red seabream / Naruto-tai)",
-        "Kurodai",
+        "Madai (red seabream)",
+        "Kurodai (black seabream)",
         "Hamachi",
         "Suzuki"
       ],
@@ -1113,7 +1113,7 @@
         "options": [
           "Mer intérieure de Seto (Setonaikai)",
           "Mer du Japon (Nihonkai)",
-          "Mer de Chine orientale",
+          "Mer de Chine orientale (Higashi Shinakai)",
           "Mer d'Okhotsk"
         ]
       },
@@ -1129,8 +1129,8 @@
       {
         "inquiry": "Quel facteur hydrodynamique engendre les spectaculaires tourbillons marins de Naruto (Naruto no uzushio) ?",
         "options": [
-          "Le dénivelé de marée entre la mer intérieure et l'océan Pacifique",
-          "Des cheminées volcaniques sous-marines",
+          "Le dénivelé de marée entre la mer intérieure et le Pacifique",
+          "Des cheminées volcaniques hydrothermales sur le fond du détroit",
           "La subduction tectonique",
           "La résonance d'ondes de tsunamis"
         ]
@@ -1156,7 +1156,7 @@
       {
         "inquiry": "D'après la mythologie shinto du Kojiki, quelle île fut la toute première terre créée par les divinités Izanagi et Izanami ?",
         "options": [
-          "Île d'Awaji (Onogoroshima)",
+          "Île d'Awaji",
           "Honshu",
           "Kyushu",
           "Île de Sado"
@@ -1219,7 +1219,7 @@
       {
         "inquiry": "Quel tombolo sableux sur Shodoshima n'émerge qu'à marée basse, réputé pour porter bonheur aux amoureux qui le franchissent ?",
         "options": [
-          "Angel Road (Tenshi no Sanpomichi)",
+          "Angel Road",
           "Amanohashidate",
           "Cordon d'Enoshima",
           "Miho no Matsubara"
@@ -1228,7 +1228,7 @@
       {
         "inquiry": "Quelle île sacrée de la baie d'Hiroshima est mondialement connue pour le grand torii vermillon 'flottant' du sanctuaire d'Itsukushima ?",
         "options": [
-          "Miyajima (Itsukushima)",
+          "Miyajima",
           "Atatajima",
           "Île Nomi",
           "Kurahashijima"
@@ -1255,7 +1255,7 @@
       {
         "inquiry": "Quel cervidé sauvage sacré vit en liberté au contact des promeneurs sur les berges et les ruelles de Miyajima ?",
         "options": [
-          "Cerf sika (Cervus nippon)",
+          "Cerf sika",
           "Saro du Japon",
           "Sanglier",
           "Sika de Formose"
@@ -1282,7 +1282,7 @@
       {
         "inquiry": "Quel édifice ruiné préservé au confluent des rivières Motoyasu et Ota à Hiroshima est classé au patrimoine mondial de l'UNESCO ?",
         "options": [
-          "Dôme de Genbaku (Dôme de la bombe atomique)",
+          "Dôme de Genbaku",
           "Pagode de la paix",
           "Château d'Hiroshima",
           "Monument de la paix des enfants"
@@ -1318,7 +1318,7 @@
       {
         "inquiry": "Quelle île de la mer intérieure près de Takehara est réputée dans le monde entier pour sa colonie de centaines de lapins en liberté ?",
         "options": [
-          "Okunoshima (l'île aux lapins)",
+          "Okunoshima",
           "Tashirojima",
           "Aoshima",
           "Sarushima"
@@ -1327,7 +1327,7 @@
       {
         "inquiry": "Quelle fonction militaire secrète Okunoshima occupait-elle durant la Seconde Guerre mondiale avant de devenir un refuge animalier ?",
         "options": [
-          "Usine clandestine de fabrication de gaz toxiques",
+          "Usine secrète de gaz toxiques",
           "Stockage d'armes bactériologiques",
           "Base d'entraînement kamikaze",
           "Base de sous-marins de poche"
@@ -1345,7 +1345,7 @@
       {
         "inquiry": "Quel ensemble monumental de ponts mixtes fer-route inauguré en 1988 relie directement la préfecture d'Okayama à celle de Kagawa ?",
         "options": [
-          "Grand pont de Seto (Seto Ohashi)",
+          "Grand pont de Seto",
           "Pont Akashi-Kaikyo",
           "Pont Kurushima-Kaikyo",
           "Pont de Tatara"
@@ -1372,10 +1372,10 @@
       {
         "inquiry": "Quel quartier historique le long d'un canal à Kurashiki est bordé d'anciens greniers de marchands (kura) blanchis à la chaux ?",
         "options": [
-          "Quartier historique de Kurashiki Bikan",
+          "Quartier Bikan de Kurashiki",
           "Quartier de Gion",
           "Higashi Chaya",
-          "Kakunodate"
+          "Quartier des samouraïs de Kakunodate"
         ]
       },
       {
@@ -1390,7 +1390,7 @@
       {
         "inquiry": "Quel chef-d'œuvre de l'architecture féodale japonaise aux façades blanches immaculées veille sur la plaine de Harima à Himeji ?",
         "options": [
-          "Château d'Himeji (Château du Héron blanc)",
+          "Château d'Himeji",
           "Château de Matsumoto",
           "Château de Hikone",
           "Château d'Inuyama"
@@ -1408,9 +1408,9 @@
       {
         "inquiry": "Quel splendide jardin féodal de promenade seigneuriale à Takamatsu sur l'île de Shikoku est orné de pins centenaires sculptés ?",
         "options": [
-          "Jardin Ritsurin (Ritsurin Koen)",
+          "Jardin Ritsurin",
           "Korakuen",
-          "Sankeien",
+          "Jardin Sankeien",
           "Kokoen"
         ]
       },
@@ -1426,7 +1426,7 @@
       {
         "inquiry": "Quel pèlerinage bouddhiste circulaire reliant 88 temples sacrés fait le tour complet de l'île de Shikoku sur 1 200 km ?",
         "options": [
-          "Pèlerinage de Shikoku (Shikoku Henro)",
+          "Pèlerinage de Shikoku",
           "Kumano Kodo",
           "Sentier du Nakasendo",
           "Pèlerinage de Saigoku"
@@ -1435,10 +1435,10 @@
       {
         "inquiry": "Quel moine érudit du IXe siècle fondateur du bouddhisme ésotérique Shingon est vénéré tout au long du pèlerinage de Shikoku ?",
         "options": [
-          "Kobo Daishi (Kukai)",
+          "Kobo Daishi",
           "Saicho",
           "Honen",
-          "Nichiren"
+          "Nichiren Daishonin"
         ]
       },
       {
@@ -1507,7 +1507,7 @@
       {
         "inquiry": "Quel type de ponts en béton sans garde-corps conçus pour être submergés sans dommage lors des crues franchit le Shimanto ?",
         "options": [
-          "Chinkabashi (ponts submersibles)",
+          "Chinkabashi",
           "Kazurabashi",
           "Meganebashi",
           "Kintaikyo"
@@ -1705,7 +1705,7 @@
       {
         "inquiry": "Quel chenal maritime profond sépare l'ouest de Shikoku de l'est de Kyushu, reliant la mer intérieure au Pacifique ?",
         "options": [
-          "Canal de Bungo (Bungo Suido)",
+          "Canal de Bungo",
           "Canal de Kii",
           "Détroit de Kanmon",
           "Détroit de Tsushima"
@@ -1714,7 +1714,7 @@
       {
         "inquiry": "Quel chenal sépare l'est de Shikoku de la péninsule de Kii sur Honshu, ouvrant la mer intérieure vers le Pacifique ?",
         "options": [
-          "Canal de Kii (Kii Suido)",
+          "Canal de Kii",
           "Canal de Bungo",
           "Détroit de Naruto",
           "Détroit d'Akashi"
@@ -1723,7 +1723,7 @@
       {
         "inquiry": "Quel détroit maritime très fréquenté sépare l'extrémité sud de Honshu (Shimonoseki) du nord de Kyushu (Kitakyushu) ?",
         "options": [
-          "Détroit de Kanmon (Détroit de Shimonoseki)",
+          "Détroit de Kanmon",
           "Détroit de Tsushima",
           "Canal de Bungo",
           "Détroit d'Akashi"
@@ -1750,7 +1750,7 @@
       {
         "inquiry": "Quel petit crabe indigène du détroit de Kanmon présente sur sa carapace un relief évoquant le visage d'un guerrier samouraï courroucé ?",
         "options": [
-          "Crabe Heike (Heikegani)",
+          "Crabe Heike",
           "Crabe-araignée géant",
           "Limule",
           "Crabe bleu"
@@ -1786,10 +1786,10 @@
       {
         "inquiry": "Quel climat privilégié caractérise le bassin de la mer intérieure de Seto, protégé par les reliefs de Honshu et de Shikoku ?",
         "options": [
-          "Climat tempéré chaud, très ensoleillé et peu arrosé (climat de Setouchi)",
-          "Climat de haute neige (Yukiguni)",
-          "Mousson tropicale humide permanente",
-          "Climat maritime subarctique"
+          "Doux, ensoleillé et sec (climat de Setouchi)",
+          "Climat de pays de fortes neiges (Yukiguni)",
+          "Mousson tropicale avec cyclones fréquents et violents",
+          "Climat maritime subarctique froid et brumeux"
         ]
       },
       {
@@ -1813,7 +1813,7 @@
       {
         "inquiry": "Quels clans maritimes et corsaires féodaux contrôlaient la navigation et levaient des péages maritimes dans les détroits de Seto ?",
         "options": [
-          "Murakami Suigun (seigneurs de la mer)",
+          "Murakami Suigun",
           "Pirates Wakou",
           "Barbaresques",
           "Corsaires de Kii"
@@ -1849,7 +1849,7 @@
       {
         "inquiry": "Quel sanctuaire perché dans la préfecture de Kagawa, accessible par 1 368 marches de pierre, protège les marins et pêcheurs ?",
         "options": [
-          "Kotohira-gu (Konpira-san)",
+          "Kotohira-gu",
           "Dazaifu Tenmangu",
           "Fushimi Inari-taisha",
           "Izumo Taisha"
@@ -1858,9 +1858,9 @@
       {
         "inquiry": "Quel est le plus ancien théâtre traditionnel de kabuki encore debout au Japon, bâti en 1835 au pied du mont Zozu à Kotohira ?",
         "options": [
-          "Kanamaru-za (Kyu Kotohiraza)",
+          "Kanamaru-za",
           "Minami-za",
-          "Kabuki-za",
+          "Kabuki-za de Ginza",
           "Uchiko-za"
         ]
       },
@@ -1876,7 +1876,7 @@
       {
         "inquiry": "Quelle cire végétale précieuse extraite des fruits du sumacier a fait la fortune d'Uchiko et de ses maisons de maîtres à l'ère Meiji ?",
         "options": [
-          "Cire du Japon (Mokuro)",
+          "Cire du Japon",
           "Cire d'abeille",
           "Paraffine",
           "Cire de carnauba"
@@ -1930,7 +1930,7 @@
       {
         "inquiry": "Quel artisanat traditionnel de Marugame fournit près de 90 % de la production japonaise d'éventails plats ronds en bambou ?",
         "options": [
-          "Uchiwa (éventails plats)",
+          "Uchiwa (éventails ronds)",
           "Sensu (éventails pliants)",
           "Ombrelles en washi",
           "Flûtes de bambou"
@@ -1948,7 +1948,7 @@
       {
         "inquiry": "Quelle île de la mer intérieure est devenue virale sous le nom d'île aux chats en raison de sa colonie féline surpassant les habitants ?",
         "options": [
-          "Aoshima (et île Sanagi)",
+          "Aoshima",
           "Naoshima",
           "Okunoshima",
           "Awaji"
@@ -1975,8 +1975,8 @@
       {
         "inquiry": "Quel petit cétacé sans nageoire dorsale nageant dans les chenaux de la mer intérieure est un symbole écologique protégé de Seto ?",
         "options": [
-          "Marsouin aptère (Sunameri)",
-          "Loutre de mer",
+          "Marsouin aptère",
+          "Dauphin à flancs blancs du Pacifique",
           "Dugong",
           "Baleine à bosse"
         ]
@@ -1984,8 +1984,8 @@
       {
         "inquiry": "Quelle daurade royale pêchée dans les courants violents des détroits de Naruto et d'Akashi est le poisson de fête suprême au Japon ?",
         "options": [
-          "Madai (daurade rouge / Naruto-tai)",
-          "Kurodai",
+          "Madai (daurade rouge)",
+          "Kurodai (daurade noire)",
           "Hamachi",
           "Suzuki"
         ]

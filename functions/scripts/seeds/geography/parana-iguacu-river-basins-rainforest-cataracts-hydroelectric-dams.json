@@ -19,7 +19,7 @@
     {
       "inquiry": "Which iconic waterfall system, consisting of approximately 275 individual drops spanning nearly three kilometers along the Argentina-Brazil border, spills into the Paraná?",
       "options": [
-        "Iguazu Falls (Cataratas del Iguazú)",
+        "Iguazu Falls",
         "Angel Falls",
         "Victoria Falls",
         "Kaieteur Falls"
@@ -30,7 +30,7 @@
     {
       "inquiry": "What dramatic U-shaped chasm, plunging over eighty meters, forms the centerpiece and most powerful cataract of Iguazu Falls?",
       "options": [
-        "The Devil's Throat (Garganta del Diablo)",
+        "The Devil's Throat",
         "The Boiling Pot",
         "The Horseshoe Falls",
         "The Dragon's Maw"
@@ -52,7 +52,7 @@
     {
       "inquiry": "What colossal natural waterfall complex on the Paraná River, historically the greatest on Earth by water discharge volume, was submerged in 1982 by the Itaipu reservoir?",
       "options": [
-        "Guaíra Falls (Salto das Sete Quedas)",
+        "Guaíra Falls",
         "Iguazu Falls",
         "Paulo Afonso Falls",
         "Tequendama Falls"
@@ -76,7 +76,7 @@
       "options": [
         "Álvar Núñez Cabeza de Vaca",
         "Francisco Pizarro",
-        "Hernando de Soto",
+        "Hernando Arias de Saavedra",
         "Pedro de Mendoza"
       ],
       "score": 0,
@@ -96,7 +96,7 @@
     {
       "inquiry": "According to ancient Guarani mythology, which jealous serpentine river deity cleaved the earth in rage to create Iguazu Falls when the maiden Naipí fled with her warrior lover Tarobá?",
       "options": [
-        "Boi (M'Boi)",
+        "M'Boi",
         "Pachamama",
         "Viracocha",
         "Tupã"
@@ -107,7 +107,7 @@
     {
       "inquiry": "Which bird species is uniquely famous for darting through the torrential spray of Iguazu Falls to build its nests on the sheer rocky basalt cliffs hidden directly behind the roaring waterfalls?",
       "options": [
-        "The great dusky swift (Cypseloides senex)",
+        "The great dusky swift",
         "The toco toucan",
         "The harpy eagle",
         "The blue-crowned motmot"
@@ -118,9 +118,9 @@
     {
       "inquiry": "Which inquisitive ring-tailed mammal of the raccoon family is famous for boldly scavenging food from tourists along the observation walkways of Iguazú National Park?",
       "options": [
-        "The South American coati (Nasua nasua)",
+        "The ring-tailed coati",
         "The kinkajou",
-        "The olingo",
+        "The bushy-tailed olingo",
         "The crab-eating raccoon"
       ],
       "score": 0,
@@ -129,7 +129,7 @@
     {
       "inquiry": "What famous geopolitical area marks the confluence where the Iguazu River joins the Paraná River, uniting the borders of Argentina, Brazil, and Paraguay?",
       "options": [
-        "The Triple Frontier (Tríplice Fronteira / Tres Fronteras)",
+        "The Triple Frontier",
         "The Gran Chaco Corner",
         "The Golden Triangle",
         "The Pantanal Junction"
@@ -151,7 +151,7 @@
     {
       "inquiry": "What immense geological volcanic rock formation, formed by colossal Jurassic-Cretaceous flood basalts, provides the stepped bedrock over which Iguazu Falls cascades?",
       "options": [
-        "The Paraná Traps (Serra Geral Formation)",
+        "The Paraná Traps",
         "The Deccan Traps",
         "The Siberian Traps",
         "The Columbia River Basalt Group"
@@ -176,7 +176,7 @@
         "The Paraguay River",
         "The Uruguay River",
         "The Bermejo River",
-        "The Salado River"
+        "The Salado del Norte River"
       ],
       "score": 0,
       "total": 0
@@ -184,7 +184,7 @@
     {
       "inquiry": "What massive, highly prized predatory freshwater game fish, known as the 'tiger of the rivers' for its golden scales and fierce fighting ability, inhabits the Paraná basin?",
       "options": [
-        "The dorado (Salminus brasiliensis)",
+        "The dorado",
         "The piranha",
         "The peacock bass (tucunaré)",
         "The arapaima (pirarucu)"
@@ -195,7 +195,7 @@
     {
       "inquiry": "Which giant nocturnal predatory catfish species, characterized by tiger-like stripes and flattened shovelnose snouts, can exceed fifty kilograms in the deep channels of the Paraná?",
       "options": [
-        "The spotted surubí (Pseudoplatystoma corruscans)",
+        "The spotted surubí",
         "The redtail catfish",
         "The wels catfish",
         "The candiru"
@@ -207,7 +207,7 @@
       "inquiry": "Upon visiting Iguazu Falls in 1944, which United States First Lady famously exclaimed, 'Poor Niagara!', struck by the South American cataract's vast scale?",
       "options": [
         "Eleanor Roosevelt",
-        "Jackie Kennedy",
+        "Jacqueline Kennedy",
         "Mamie Eisenhower",
         "Lou Henry Hoover"
       ],
@@ -229,7 +229,7 @@
       "inquiry": "What tropical forest ecoregion, home to howler monkeys, jaguars, and hundreds of butterfly species, surrounds the Iguazu River and its cataracts?",
       "options": [
         "The Alto Paraná Atlantic Forest",
-        "The Amazonian Terra Firme",
+        "The Amazonian Terra Firme Forest",
         "The Caatinga Thorn Forest",
         "The Valdivian Rainforest"
       ],
@@ -239,7 +239,7 @@
     {
       "inquiry": "Which large toucan species with a brilliant orange-red beak and white throat is commonly observed flying across the forest canopy above Iguazu Falls?",
       "options": [
-        "The toco toucan (Ramphastos toco)",
+        "The toco toucan",
         "The keel-billed toucan",
         "The channel-billed toucan",
         "The emerald toucanet"
@@ -263,7 +263,7 @@
       "options": [
         "San Ignacio Miní",
         "Tiwanaku",
-        "Quilmes Ruins",
+        "The Ruins of Quilmes",
         "Machu Picchu"
       ],
       "score": 0,
@@ -272,8 +272,8 @@
     {
       "inquiry": "What autonomous communal settlements established by Jesuit missionaries between 1609 and 1767 protected hundreds of thousands of indigenous Guarani from slave raiders (Bandeirantes)?",
       "options": [
-        "Jesuit Reductions (Reducciones)",
-        "Encomiendas",
+        "Jesuit Reductions",
+        "Spanish Encomiendas",
         "Haciendas",
         "Bandeiras"
       ],
@@ -437,7 +437,7 @@
     {
       "inquiry": "What major suspension bridge over the Paraná River, opened in 1965, connects Foz do Iguaçu in Brazil with Ciudad del Este in Paraguay?",
       "options": [
-        "The Friendship Bridge (Ponte da Amizade)",
+        "The Friendship Bridge",
         "The Tancredo Neves Bridge",
         "The Rosario-Victoria Bridge",
         "The Encarnación-Posadas Bridge"
@@ -448,7 +448,7 @@
     {
       "inquiry": "Which international bridge spanning the Iguazu River connects Puerto Iguazú in Argentina with Foz do Iguaçu in Brazil?",
       "options": [
-        "The Tancredo Neves Bridge (Fraternity Bridge)",
+        "The Tancredo Neves Bridge",
         "The Friendship Bridge",
         "The Integración Bridge",
         "The San Roque González Bridge"
@@ -459,7 +459,7 @@
     {
       "inquiry": "Which national park protects the Argentine side of Iguazu Falls, designated a UNESCO World Heritage site in 1984?",
       "options": [
-        "Iguazú National Park (Parque Nacional Iguazú)",
+        "Iguazú National Park",
         "Iguaçu National Park",
         "Los Glaciares National Park",
         "Nahuel Huapi National Park"
@@ -470,7 +470,7 @@
     {
       "inquiry": "Which national park protects the Brazilian side of Iguazu Falls, designated a UNESCO World Heritage site in 1986?",
       "options": [
-        "Iguaçu National Park (Parque Nacional do Iguaçu)",
+        "Iguaçu National Park",
         "Tijuca National Park",
         "Serra dos Órgãos National Park",
         "Chapada dos Veadeiros National Park"
@@ -481,10 +481,10 @@
     {
       "inquiry": "Which scenic tourist walkway in Argentina's Iguazú National Park takes visitors over a kilometer across islands and channels directly to the brink of the Devil's Throat?",
       "options": [
-        "The Devil's Throat Walkway (Paseo Garganta del Diablo)",
+        "The Devil's Throat Walkway",
         "The Upper Circuit",
         "The Lower Circuit",
-        "The Macuco Trail"
+        "The Macuco Rainforest Trail"
       ],
       "score": 0,
       "total": 0
@@ -503,7 +503,7 @@
     {
       "inquiry": "Which large South American rodent, the second largest living rodent in the world after the capybara, lives along the marshy riverbanks of the Paraná basin?",
       "options": [
-        "The nutria (coypu / Myocastor coypus)",
+        "The coypu",
         "The agouti",
         "The pacarana",
         "The chinchilla"
@@ -514,8 +514,8 @@
     {
       "inquiry": "What semi-aquatic crocodilian species, characterized by a broad snout and dark bony hide, sunbathes along the backwaters and wetlands of the Paraná and Iguazu basins?",
       "options": [
-        "The broad-snouted caiman (Caiman latirostris)",
-        "The black caiman",
+        "The broad-snouted caiman",
+        "The Amazonian black caiman",
         "The spectacled caiman",
         "The Orinoco crocodile"
       ],
@@ -525,7 +525,7 @@
     {
       "inquiry": "Which nocturnal, semi-aquatic snake, among the heaviest and longest serpents on Earth, inhabits the slow-moving muddy tributaries of the lower Paraná basin?",
       "options": [
-        "The yellow anaconda (Eunectes notaeus)",
+        "The yellow anaconda",
         "The green anaconda",
         "The boa constrictor",
         "The bushmaster"
@@ -536,7 +536,7 @@
     {
       "inquiry": "What large, gregarious aquatic rodent, the biggest living rodent on Earth, is ubiquitous in large family herds along the islands and banks of the Paraná River?",
       "options": [
-        "The capybara (Hydrochoerus hydrochaeris)",
+        "The capybara",
         "The beaver",
         "The muskrat",
         "The porcupine"
@@ -580,7 +580,7 @@
     {
       "inquiry": "Which mineral mines near Puerto Iguazú in Misiones, Argentina, allow visitors to see open-cut and underground geode pockets filled with sparkling amethysts and agates in basalt?",
       "options": [
-        "Wanda Mines (Minas de Wanda)",
+        "Wanda Mines",
         "Potosí Mines",
         "Chuquicamata",
         "Serra Pelada"
@@ -591,7 +591,7 @@
     {
       "inquiry": "What remarkable 40-meter-tall waterfall on the Monday River near Ciudad del Este, Paraguay, plunges over basalt cliffs just before joining the Paraná River?",
       "options": [
-        "Monday Falls (Saltos del Monday)",
+        "Monday Falls",
         "Guaíra Falls",
         "Tequendama Falls",
         "Salto del Laja"
@@ -602,7 +602,7 @@
     {
       "inquiry": "What unique geological waterfall in the upper basin along the Uruguay River, stretching for nearly three kilometers, falls longitudinally parallel to the river's flow rather than across it?",
       "options": [
-        "Moconá Falls (Yucumã Falls)",
+        "Moconá Falls",
         "Iguazu Falls",
         "Salto Grande",
         "Paulo Afonso Falls"
@@ -613,7 +613,7 @@
     {
       "inquiry": "Which ancient conifer species with candelabra-shaped branches, critically endangered due to historical logging, dominates the cooler highland plateau fringes of the Paraná basin?",
       "options": [
-        "The Paraná pine (Araucaria angustifolia)",
+        "The Paraná pine",
         "The alerce",
         "The coast redwood",
         "The Scots pine"
@@ -624,8 +624,8 @@
     {
       "inquiry": "What national tree of Paraguay, renowned for its brilliant pink blossoms bursting in late winter across the Paraná basin, is known in Guarani as 'Tajy' ('The Tree of Strength')?",
       "options": [
-        "The pink lapacho (Handroanthus heptaphyllus)",
-        "The jacaranda",
+        "The pink lapacho",
+        "The blue jacaranda",
         "The ceibo",
         "The ombú"
       ],
@@ -635,7 +635,7 @@
     {
       "inquiry": "What national flower of Argentina and Uruguay, producing scarlet carmine blossoms on a thorny tree along the riverbanks of the lower Paraná, is widely planted in public plazas?",
       "options": [
-        "The ceibo (cockspur coral tree / Erythrina crista-galli)",
+        "The ceibo",
         "The lapacho",
         "The jacaranda",
         "The tipa"
@@ -646,7 +646,7 @@
     {
       "inquiry": "Which monumental tree species of the Atlantic Forest at Iguazu, reaching up to forty-five meters in height, was declared a National Natural Monument in Argentina?",
       "options": [
-        "Palo rosa (Aspidosperma polyneuron)",
+        "The palo rosa",
         "The kapok tree",
         "The Brazil nut tree",
         "The balsa tree"
@@ -657,7 +657,7 @@
     {
       "inquiry": "Which large island located inside the canyon of Iguazu Falls can be reached by ferry boat on the Argentine side when water levels are safe?",
       "options": [
-        "San Martín Island (Isla San Martín)",
+        "San Martín Island",
         "Wizard Island",
         "Grande Island",
         "Santa María Island"
@@ -712,7 +712,7 @@
     {
       "inquiry": "In October 2023, extreme El Niño rainfall surged the water flow over Iguazu Falls to over 24,000 cubic meters per second, approximately how many times its normal average flow?",
       "options": [
-        "Roughly 16 times its normal flow of about 1,500 m³/s",
+        "Roughly 16 times its normal flow",
         "Twice its normal flow",
         "One hundred times its normal flow",
         "Three times its normal flow"
@@ -769,7 +769,7 @@
       "options": [
         "The Zárate-Brazo Largo Bridges",
         "The Rosario-Victoria Bridge",
-        "The Friendship Bridge",
+        "The General Manuel Belgrano Bridge",
         "The San Roque González Bridge"
       ],
       "score": 0,
@@ -789,7 +789,7 @@
     {
       "inquiry": "Which bridge, opened in 1973, connects the northeastern Argentine city of Corrientes on the Paraná River with Resistencia, the capital of Chaco Province?",
       "options": [
-        "The General Manuel Belgrano Bridge",
+        "The General Belgrano Bridge",
         "The San Roque González Bridge",
         "The Paso de los Libres Bridge",
         "The Fraternity Bridge"
@@ -811,7 +811,7 @@
     {
       "inquiry": "Which major crop, heavily cultivated in Brazil, Argentina, and Paraguay across the fertile soils of the Paraná basin, represents the primary export cargo shipped down the river?",
       "options": [
-        "Soybeans (and soybean meal/oil)",
+        "Soybeans",
         "Coffee beans",
         "Bananas",
         "Sugarcane"
@@ -855,7 +855,7 @@
     {
       "inquiry": "Which large terrestrial mammalian carnivore, the biggest cat in the Americas, is a solitary apex predator in the dense jungle surrounding the Iguazu River?",
       "options": [
-        "The jaguar (Panthera onca)",
+        "The jaguar",
         "The cougar (puma)",
         "The ocelot",
         "The jaguarundi"
@@ -866,7 +866,7 @@
     {
       "inquiry": "Which spotted wild cat, smaller than a jaguar but larger than a house cat, hunts birds and rodents through the tree branches of the Iguazu rainforest?",
       "options": [
-        "The ocelot (Leopardus pardalis)",
+        "The ocelot",
         "The cheetah",
         "The serval",
         "The caracal"
@@ -877,7 +877,7 @@
     {
       "inquiry": "Which bizarre mammal with a long tubular snout and an enormous bushy tail uses powerful front claws to rip open termite mounds in the Paraná basin?",
       "options": [
-        "The giant anteater (Myrmecophaga tridactyla)",
+        "The giant anteater",
         "The giant armadillo",
         "The pangolin",
         "The aardvark"
@@ -888,7 +888,7 @@
     {
       "inquiry": "Which large semi-aquatic mustelid, known locally as 'ariranha', forms vocal family packs that hunt fish in the forested tributaries of the upper Paraná and Pantanal?",
       "options": [
-        "The giant otter (Pteronura brasiliensis)",
+        "The giant otter",
         "The sea otter",
         "The European otter",
         "The North American river otter"
@@ -899,7 +899,7 @@
     {
       "inquiry": "Which smaller solitary otter species, found along rocky streams and fast-flowing rivers of the Iguazu basin, feeds on crabs and small fish?",
       "options": [
-        "The neotropical river otter (Lontra longicaudis)",
+        "The neotropical otter",
         "The giant otter",
         "The smooth-coated otter",
         "The spotted-necked otter"
@@ -910,10 +910,10 @@
     {
       "inquiry": "Which large, noisy black bird of the curassow family with a pale bluish bill is an endangered canopy frugivore endemic to the Atlantic Forest of the Iguazu basin?",
       "options": [
-        "The black-fronted piping guan (Aburria jacutinga)",
+        "The black-fronted piping guan",
         "The hoatzin",
         "The chachalaca",
-        "The tinamou"
+        "The blue-throated piping guan"
       ],
       "score": 0,
       "total": 0
@@ -921,10 +921,10 @@
     {
       "inquiry": "What colorful butterfly, bearing a distinct pattern resembling the number '88' or '89' on the underside of its hindwings, is frequently seen resting along Iguazu footpaths?",
       "options": [
-        "The eighty-eight butterfly (Diaethria clymena)",
+        "The eighty-eight butterfly",
         "The monarch butterfly",
         "The blue morpho",
-        "The swallowtail butterfly"
+        "The tiger swallowtail butterfly"
       ],
       "score": 0,
       "total": 0
@@ -932,7 +932,7 @@
     {
       "inquiry": "Which dazzling electric-blue butterfly, with wings spanning up to twenty centimeters, flashes through the sunlit gaps of the Iguazu rainforest canopy?",
       "options": [
-        "The blue morpho (Morpho helenor)",
+        "The blue morpho",
         "The glasswing butterfly",
         "The postman butterfly",
         "The zebra longwing"
@@ -943,7 +943,7 @@
     {
       "inquiry": "What famous botanical garden bird sanctuary, located just outside the entrance to Brazil's Iguaçu National Park, protects rescued macaws, toucans, and harpy eagles?",
       "options": [
-        "Parque das Aves (Birds Park)",
+        "Parque das Aves",
         "Jardim Botânico de Curitiba",
         "Inhotim",
         "Zoo Luján"
@@ -965,7 +965,7 @@
     {
       "inquiry": "Which large predatory river turtle with an extraordinarily flattened shell and long snorkel-like neck lives camouflaged in the muddy weed beds of the Paraná basin?",
       "options": [
-        "The matamata (Chelus fimbriata)",
+        "The matamata",
         "The red-eared slider",
         "The leatherback turtle",
         "The green sea turtle"
@@ -976,7 +976,7 @@
     {
       "inquiry": "What type of traditional wooden boat, propelled by oars or small outboards, is used by artisanal fishers and islanders across the Paraná River delta and wetlands?",
       "options": [
-        "A canoa (or chalanita)",
+        "A canoa",
         "A gondola",
         "A kayak",
         "A dhow"
@@ -1020,7 +1020,7 @@
     {
       "inquiry": "Which national park on the Argentine side of the Paraná River protects pristine floodplain islands opposite the city of Diamante in Entre Ríos?",
       "options": [
-        "Pre-Delta National Park (Parque Nacional Pre-Delta)",
+        "Pre-Delta National Park",
         "Iguazú National Park",
         "Laguna Blanca National Park",
         "Calilegua National Park"
@@ -1031,7 +1031,7 @@
     {
       "inquiry": "What large, herbivorous fish of the serrasalmid family, equipped with human-like crushing teeth to feed on fallen palm fruits, is commercially fished in the Paraná River?",
       "options": [
-        "The pacu (Piaractus mesopotamicus)",
+        "The pacu",
         "The piranha",
         "The electric eel",
         "The lungfish"
@@ -1075,7 +1075,7 @@
     {
       "inquiry": "Which treaty signed in 1969 by Argentina, Bolivia, Brazil, Paraguay, and Uruguay promotes coordinated economic development and environmental stewardship across the river basin?",
       "options": [
-        "The Treaty of the River Plate Basin (Tratado de la Cuenca del Plata)",
+        "The River Plate Basin Treaty",
         "The Mercosur Agreement",
         "The Andean Pact",
         "The Amazon Cooperation Treaty"
@@ -1120,7 +1120,7 @@
       {
         "inquiry": "Quel ensemble spectaculaire d'environ 275 cascades s'étirant sur près de trois kilomètres à la frontière argentino-brésilienne se jette dans le Paraná ?",
         "options": [
-          "Les chutes d'Iguazú (Cataratas do Iguaçu)",
+          "Les chutes d'Iguazú",
           "Le Salto Ángel",
           "Les chutes Victoria",
           "Les chutes de Kaieteur"
@@ -1129,7 +1129,7 @@
       {
         "inquiry": "Quel gouffre monumental en forme de fer à cheval plongeant à plus de quatre-vingts mètres constitue le cœur assourdissant des chutes d'Iguazú ?",
         "options": [
-          "La gorge du Diable (Garganta del Diablo)",
+          "La gorge du Diable",
           "Le chaudron bouillonnant",
           "Les chutes du Fer-à-Cheval",
           "La gueule du Dragon"
@@ -1147,7 +1147,7 @@
       {
         "inquiry": "Quel ensemble de cascades titanesque sur le Paraná, historiquement le plus puissant au monde par son débit, a été englouti en 1982 par le lac de retenue d'Itaipu ?",
         "options": [
-          "Les chutes de Guaíra (Salto das Sete Quedas)",
+          "Les chutes de Guaíra",
           "Les chutes d'Iguazú",
           "Les chutes de Paulo Afonso",
           "Les chutes de Tequendama"
@@ -1167,7 +1167,7 @@
         "options": [
           "Álvar Núñez Cabeza de Vaca",
           "Francisco Pizarro",
-          "Hernando de Soto",
+          "Hernando Arias de Saavedra",
           "Pedro de Mendoza"
         ]
       },
@@ -1183,7 +1183,7 @@
       {
         "inquiry": "Selon la mythologie guarani, quel dieu serpent jaloux a fendu le lit du fleuve pour créer les chutes d'Iguazú quand la belle Naipí s'est enfuie avec le guerrier Tarobá ?",
         "options": [
-          "Boi (M'Boi)",
+          "M'Boi",
           "Pachamama",
           "Viracocha",
           "Tupã"
@@ -1192,25 +1192,25 @@
       {
         "inquiry": "Quel oiseau intrépide traverse les rideaux d'eau des chutes d'Iguazú pour aller bâtir ses nids sur les parois de basalte cachées derrière les trombes d'eau ?",
         "options": [
-          "Le martinet à tête grise (Cypseloides senex)",
+          "Le martinet à tête grise",
           "Le toucan toco",
           "La harpie féroce",
-          "Le motmot houting"
+          "Le motmot à couronne bleue"
         ]
       },
       {
         "inquiry": "Quel mammifère curieux de la famille des procyonidés à la queue annelée chaparde les en-cas des visiteurs sur les passerelles du parc national d'Iguazú ?",
         "options": [
-          "Le coati à queue annelée (Nasua nasua)",
+          "Le coati à queue annelée",
           "Le kinkajou",
-          "L'olingo",
+          "L'olingo à queue touffue",
           "Le raton crabier"
         ]
       },
       {
         "inquiry": "Quelle zone géopolitique célèbre marque le confluent de l'Iguazú et du Paraná, unissant les frontières de l'Argentine, du Brésil et du Paraguay ?",
         "options": [
-          "La Triple Frontière (Tríplice Fronteira / Tres Fronteras)",
+          "La Triple Frontière",
           "L'angle du Gran Chaco",
           "Le Triangle d'or",
           "Le carrefour du Pantanal"
@@ -1228,7 +1228,7 @@
       {
         "inquiry": "Quelle gigantesque formation géologique de trapps basaltiques d'époque mésozoïque forme le socle en gradins sur lequel se déversent les chutes d'Iguazú ?",
         "options": [
-          "Les trapps du Paraná (formation de Serra Geral)",
+          "Les trapps du Paraná",
           "Les trapps du Deccan",
           "Les trapps de Sibérie",
           "Le groupe basaltique du Columbia"
@@ -1249,13 +1249,13 @@
           "Le fleuve Paraguay",
           "Le fleuve Uruguay",
           "Le río Bermejo",
-          "Le río Salado"
+          "Le río Salado del Norte"
         ]
       },
       {
         "inquiry": "Quel grand poisson carnassier d'eau douce aux écailles dorées, surnommé le « tigre des rivières » pour sa combativité, peuple les eaux vives du bassin du Paraná ?",
         "options": [
-          "Le dorado (Salminus brasiliensis)",
+          "Le dorado",
           "Le piranha",
           "Le tucunaré (peacock bass)",
           "L'arapaima (pirarucu)"
@@ -1264,7 +1264,7 @@
       {
         "inquiry": "Quelle espèce géante de poisson-chat carnivore aux rayures tigrées et au museau en spatule peut dépasser cinquante kilos dans les fosses du Paraná ?",
         "options": [
-          "Le surubi tigré (Pseudoplatystoma corruscans)",
+          "Le surubi tigré",
           "Le poisson-chat à queue rouge",
           "Le silure glane",
           "Le candiru"
@@ -1274,7 +1274,7 @@
         "inquiry": "Lors de sa visite des chutes d'Iguazú en 1944, quelle Première dame des États-Unis s'est exclamée : « Pauvre Niagara ! », éblouie par l'immensité du site ?",
         "options": [
           "Eleanor Roosevelt",
-          "Jackie Kennedy",
+          "Jacqueline Kennedy",
           "Mamie Eisenhower",
           "Lou Henry Hoover"
         ]
@@ -1291,8 +1291,8 @@
       {
         "inquiry": "Quelle écorégion de forêt subtropicale humide, refuge du jaguar et de centaines d'espèces de papillons, enveloppe le bassin de l'Iguazú et ses chutes ?",
         "options": [
-          "La forêt atlantique du haut-Paraná (Alto Paraná Atlantic Forest)",
-          "La terra firme amazonienne",
+          "La forêt atlantique du haut-Paraná",
+          "La forêt amazonienne de terra firme",
           "La forêt d'épineux de la Caatinga",
           "La forêt valdivienne"
         ]
@@ -1300,7 +1300,7 @@
       {
         "inquiry": "Quel grand toucan au bec orangé spectaculaire et à la gorge blanche immaculée plane fréquemment au-dessus de la canopée des chutes d'Iguazú ?",
         "options": [
-          "Le toucan toco (Ramphastos toco)",
+          "Le toucan toco",
           "Le toucan à carène",
           "Le toucan ariel",
           "Le toucanet émeraude"
@@ -1327,8 +1327,8 @@
       {
         "inquiry": "Quelles cités communautaires autonomes fondées par les jésuites entre 1609 et 1767 protégeaient les Guaranis des raids d'esclavagistes (Bandeirantes) ?",
         "options": [
-          "Les réductions jésuites (reducciones)",
-          "Les encomiendas",
+          "Les réductions jésuites",
+          "Les encomiendas espagnoles",
           "Les haciendas",
           "Les bandeiras"
         ]
@@ -1345,7 +1345,7 @@
       {
         "inquiry": "Quelle infusion traditionnelle préparée à partir des feuilles d'Ilex paraguariensis et bue collectivement avec une paille filtrante (bombilla) est emblématique du bassin du Paraná ?",
         "options": [
-          "Le maté (yerba maté)",
+          "La yerba maté",
           "Le guarana",
           "L'infusion de coca",
           "Le lapacho"
@@ -1462,7 +1462,7 @@
       {
         "inquiry": "Quel pont routier international sur le fleuve Paraná, inauguré en 1965, relie Foz do Iguaçu au Brésil à Ciudad del Este au Paraguay ?",
         "options": [
-          "Le pont de l'Amitié (Ponte da Amizade / Puente de la Amistad)",
+          "Le pont de l'Amitié",
           "Le pont Tancredo Neves",
           "Le pont Rosario-Victoria",
           "Le pont San Roque González"
@@ -1471,7 +1471,7 @@
       {
         "inquiry": "Quel pont international au-dessus de la rivière Iguaçu relie Puerto Iguazú en Argentine à Foz do Iguaçu au Brésil ?",
         "options": [
-          "Le pont Tancredo Neves (pont de la Fraternité)",
+          "Le pont Tancredo Neves",
           "Le pont de l'Amitié",
           "Le pont de l'Intégration",
           "Le pont San Roque González"
@@ -1480,8 +1480,8 @@
       {
         "inquiry": "Quel parc national protège la rive argentine des chutes d'Iguazú, classé au patrimoine mondial de l'UNESCO en 1984 ?",
         "options": [
-          "Le parc national Iguazú (Argentine)",
-          "Le parc national Iguaçu (Brésil)",
+          "Le parc national Iguazú",
+          "Le parc national Iguaçu",
           "Le parc national Los Glaciares",
           "Le parc national Nahuel Huapi"
         ]
@@ -1489,7 +1489,7 @@
       {
         "inquiry": "Quel parc national protège la rive brésilienne des chutes d'Iguazú, inscrit au patrimoine mondial de l'UNESCO en 1986 ?",
         "options": [
-          "Le parc national de l'Iguaçu (Brésil)",
+          "Le parc national de l'Iguaçu",
           "Le parc national de Tijuca",
           "Le parc national de la Serra dos Órgãos",
           "Le parc national de la Chapada dos Veadeiros"
@@ -1498,10 +1498,10 @@
       {
         "inquiry": "Quelle passerelle du parc national d'Iguazú en Argentine franchit plus d'un kilomètre au-dessus des bras d'eau pour mener jusqu'au bord du gouffre de la gorge du Diable ?",
         "options": [
-          "La passerelle de la gorge du Diable (Paseo Garganta del Diablo)",
+          "La passerelle de la gorge du Diable",
           "Le circuit supérieur",
           "Le circuit inférieur",
-          "Le sentier Macuco"
+          "Le sentier Macuco en forêt tropicale"
         ]
       },
       {
@@ -1516,7 +1516,7 @@
       {
         "inquiry": "Quel grand rongeur semi-aquatique indigène d'Amérique du Sud, second en taille après le capybara, peuple les rives marécageuses du bassin du Paraná ?",
         "options": [
-          "Le ragondin (coypu / Myocastor coypus)",
+          "Le ragondin",
           "L'agouti",
           "Le pacarana",
           "Le chinchilla"
@@ -1525,8 +1525,8 @@
       {
         "inquiry": "Quel crocodilien semi-aquatique au museau large et arrondi se dore au soleil le long des bras morts et méandres du bassin du Paraná et de l'Iguazú ?",
         "options": [
-          "Le caïman à museau large (Caiman latirostris)",
-          "Le caïman noir",
+          "Le caïman à museau large",
+          "Le caïman noir d'Amazonie",
           "Le caïman à lunettes",
           "Le crocodile de l'Orénoque"
         ]
@@ -1534,7 +1534,7 @@
       {
         "inquiry": "Quel serpent aquatique constricteur trapu et puissant, cousin doré du grand anaconda vert, hante les marais et rivières du bas-Paraná ?",
         "options": [
-          "L'anaconda jaune (Eunectes notaeus)",
+          "L'anaconda jaune",
           "L'anaconda vert",
           "Le boa constricteur",
           "Le maître de la brousse"
@@ -1543,7 +1543,7 @@
       {
         "inquiry": "Quel mammifère rongeur semi-aquatique grégaire, le plus gros rongeur vivant du monde, vit en bandes familiales sur les bancs de sable et îles du Paraná ?",
         "options": [
-          "Le capybara (Hydrochoerus hydrochaeris)",
+          "Le capybara",
           "Le castor",
           "Le rat musqué",
           "Le porc-épic"
@@ -1579,7 +1579,7 @@
       {
         "inquiry": "Quelles mines proches de Puerto Iguazú en Argentine permettent d'observer des géodes géantes d'améthystes violettes et d'agates cristallisées dans le basalte ?",
         "options": [
-          "Les mines de Wanda (Minas de Wanda)",
+          "Les mines de Wanda",
           "Les mines de Potosí",
           "La mine de Chuquicamata",
           "La mine de Serra Pelada"
@@ -1588,7 +1588,7 @@
       {
         "inquiry": "Quelle cascade spectaculaire de quarante mètres de haut sur la rivière Monday au Paraguay plonge sur du basalte juste avant de rejoindre le Paraná ?",
         "options": [
-          "Les chutes du Monday (Saltos del Monday)",
+          "Les chutes du Monday",
           "Les chutes de Guaíra",
           "Les chutes de Tequendama",
           "Le Salto del Laja"
@@ -1597,7 +1597,7 @@
       {
         "inquiry": "Quelle cascade géologique insolite s'étirant sur trois kilomètres se déverse parallèlement à l'axe d'écoulement du fleuve dans une faille longitudinale ?",
         "options": [
-          "Les chutes du Moconá (Salto do Yucumã)",
+          "Les chutes du Moconá",
           "Les chutes d'Iguazú",
           "Le Salto Grande",
           "Les chutes de Paulo Afonso"
@@ -1606,7 +1606,7 @@
       {
         "inquiry": "Quel conifère préhistorique majestueux aux branches en candélabre domine les hauts plateaux tempérés bordant le bassin supérieur du Paraná ?",
         "options": [
-          "Le pin du Paraná (Araucaria angustifolia)",
+          "Le pin du Paraná",
           "L'alerce",
           "Le séquoia côtier",
           "Le pin sylvestre"
@@ -1615,8 +1615,8 @@
       {
         "inquiry": "Quel arbre national du Paraguay, réputé pour ses éclatantes fleurs roses à la fin de l'hiver, est appelé en guarani « tajy » (« l'arbre de la force ») ?",
         "options": [
-          "Le lapacho rose (Handroanthus heptaphyllus)",
-          "Le jacaranda",
+          "Le lapacho rose",
+          "Le jacaranda bleu",
           "Le ceibo",
           "L'ombú"
         ]
@@ -1624,7 +1624,7 @@
       {
         "inquiry": "Quelle fleur nationale de l'Argentine et de l'Uruguay, issue d'un arbre aux fleurs écarlates poussant sur les berges du bas-Paraná, orne de nombreuses places ?",
         "options": [
-          "Le ceibo (érythrine crête-de-coq / Erythrina crista-galli)",
+          "Le ceibo",
           "Le lapacho",
           "Le jacaranda",
           "Le tipa"
@@ -1633,7 +1633,7 @@
       {
         "inquiry": "Quel arbre géant de la forêt subtropicale d'Iguazú, s'élevant jusqu'à quarante-cinq mètres, a été déclaré Monument naturel national en Argentine ?",
         "options": [
-          "Le palo rosa (Aspidosperma polyneuron)",
+          "Le palo rosa",
           "Le fromager (kapokier)",
           "Le noyer du Brésil",
           "Le balsa"
@@ -1642,7 +1642,7 @@
       {
         "inquiry": "Quelle grande île rocheuse située au milieu du canyon des chutes d'Iguazú est accessible en bateau depuis la rive argentine quand le niveau de l'eau le permet ?",
         "options": [
-          "L'île San Martín (Isla San Martín)",
+          "L'île San Martín",
           "L'île Wizard",
           "L'île Grande",
           "L'île Santa María"
@@ -1687,9 +1687,9 @@
       {
         "inquiry": "En octobre 2023, des pluies torrentielles ont porté le débit des chutes d'Iguazú à plus de 24 000 m³/s, soit environ combien de fois son débit moyen ?",
         "options": [
-          "Environ 16 fois son débit moyen habituel d'environ 1 500 m³/s",
+          "Environ 16 fois son débit moyen",
           "Deux fois son débit moyen",
-          "Cent fois son débit moyen",
+          "Une centaine de fois son débit moyen",
           "Trois fois son débit moyen"
         ]
       },
@@ -1732,9 +1732,9 @@
       {
         "inquiry": "Quel grand complexe de ponts combinés rail-route inauguré en 1977 enjambe deux bras du delta du Paraná pour relier Buenos Aires à l'Entre Ríos ?",
         "options": [
-          "Le complexe pontonnier de Zárate-Brazo Largo",
+          "Les ponts de Zárate-Brazo Largo",
           "Le pont Rosario-Victoria",
-          "Le pont de l'Amitié",
+          "Le pont Général Manuel Belgrano",
           "Le pont San Roque González"
         ]
       },
@@ -1750,7 +1750,7 @@
       {
         "inquiry": "Quel pont franchissant le Paraná relie la ville de Corrientes à la capitale du Chaco, Resistencia ?",
         "options": [
-          "Le pont Général Manuel Belgrano",
+          "Le pont Général Belgrano",
           "Le pont San Roque González",
           "Le pont Paso de los Libres",
           "Le pont de la Fraternité"
@@ -1768,7 +1768,7 @@
       {
         "inquiry": "Quelle culture massivement produite au Brésil, en Argentine et au Paraguay sur les terres fertiles du Paraná constitue la principale cargaison d'exportation fluviale ?",
         "options": [
-          "Le soja (graines, farine et huile)",
+          "Le soja",
           "Le café",
           "La banane",
           "La canne à sucre"
@@ -1804,7 +1804,7 @@
       {
         "inquiry": "Quel grand félin solitaire, le plus imposant carnassier des Amériques, règne au sommet de la chaîne alimentaire dans la jungle entourant l'Iguazú ?",
         "options": [
-          "Le jaguar (Panthera onca)",
+          "Le jaguar",
           "Le puma",
           "L'ocelot",
           "Le jaguarondi"
@@ -1813,7 +1813,7 @@
       {
         "inquiry": "Quel félin sauvage tacheté aux yeux dorés, plus petit que le jaguar mais agile grimpeur, chasse oiseaux et rongeurs dans les branches de la jungle d'Iguazú ?",
         "options": [
-          "L'ocelot (Leopardus pardalis)",
+          "L'ocelot",
           "Le guépard",
           "Le serval",
           "Le caracal"
@@ -1822,7 +1822,7 @@
       {
         "inquiry": "Quel mammifère édenté au long museau en trompe et à la queue touffue déchire les termitières avec ses griffes puissantes dans le bassin du Paraná ?",
         "options": [
-          "Le tamanoir (fourmilier géant / Myrmecophaga tridactyla)",
+          "Le tamanoir",
           "Le tatou géant",
           "Le pangolin",
           "L'oryctérope"
@@ -1831,7 +1831,7 @@
       {
         "inquiry": "Quel grand mustélidé semi-aquatique très vocal, surnommé « loup des fleuves » (ariranha), chasse en hardes familiales dans les affluents du haut-Paraná ?",
         "options": [
-          "La loutre géante (Pteronura brasiliensis)",
+          "La loutre géante",
           "La loutre de mer",
           "La loutre d'Europe",
           "La loutre de rivière"
@@ -1840,7 +1840,7 @@
       {
         "inquiry": "Quelle petite loutre solitaire et discrète fréquente les cours d'eau rapides et rocailleux du bassin de l'Iguazú pour y capturer poissons et écrevisses ?",
         "options": [
-          "La loutre à longue queue (Lontra longicaudis)",
+          "La loutre à longue queue",
           "La loutre géante",
           "La loutre à pelage lisse",
           "La loutre à cou tacheté"
@@ -1849,25 +1849,25 @@
       {
         "inquiry": "Quel grand oiseau noir arboricole de la famille des cracidés, au bec bleuâtre et à gorge rouge, est un frugivore menacé typique de la forêt atlantique ?",
         "options": [
-          "La pénélope à front noir (jacutinga / Aburria jacutinga)",
+          "La pénélope à front noir",
           "L'hoazin",
           "L'ortalide",
-          "Le tinamou"
+          "La pénélope à gorge bleue"
         ]
       },
       {
         "inquiry": "Quel papillon diurne aux ailes inférieures ornées d'un motif évoquant le chiffre « 88 » ou « 89 » se pose fréquemment sur les rambardes humides à Iguazú ?",
         "options": [
-          "Le papillon 88 (Diaethria clymena)",
+          "Le papillon 88",
           "Le papillon monarque",
           "Le morpho bleu",
-          "Le machaon"
+          "Le grand porte-queue tigré"
         ]
       },
       {
         "inquiry": "Quel somptueux papillon aux reflets bleu métallique iridescent et d'une envergure de près de vingt centimètres virevolte dans les clairières ensoleillées d'Iguazú ?",
         "options": [
-          "Le morpho bleu (Morpho helenor)",
+          "Le morpho bleu",
           "Le papillon aux ailes de verre",
           "Le papillon facteur",
           "L'héliconius zébré"
@@ -1876,7 +1876,7 @@
       {
         "inquiry": "Quel célèbre parc zoologique et sanctuaire aviaire situé à l'entrée du parc brésilien d'Iguaçu réhabilite aras, toucans et harpies féroces rescapés du trafic ?",
         "options": [
-          "Le Parque das Aves (parc des oiseaux)",
+          "Le Parque das Aves",
           "Le jardin botanique de Curitiba",
           "Inhotim",
           "Le zoo de Luján"
@@ -1894,7 +1894,7 @@
       {
         "inquiry": "Quelle tortue d'eau douce carnivore à la carapace déchiquetée et au cou en forme de tuba se camoufle dans la vase des cours d'eau du Paraná ?",
         "options": [
-          "La matamata (Chelus fimbriata)",
+          "La matamata",
           "La tortue de Floride",
           "La tortue luth",
           "La tortue verte"
@@ -1903,7 +1903,7 @@
       {
         "inquiry": "Quelle embarcation traditionnelle en bois à fond plat est utilisée par les pêcheurs artisanaux et insulaires sur les bras calmes du delta du Paraná ?",
         "options": [
-          "La canoa (ou chalanita)",
+          "La canoa",
           "La gondole",
           "Le kayak",
           "Le boutre"
@@ -1948,7 +1948,7 @@
       {
         "inquiry": "Quel grand poisson herbivore du Paraná, doté d'une puissante dentition broyeuse pour concasser les fruits de palmiers tombés dans l'eau, est très apprécié en gastronomie ?",
         "options": [
-          "Le pacu (Piaractus mesopotamicus)",
+          "Le pacu",
           "Le piranha",
           "L'anguille électrique",
           "Le dipneuste"
@@ -1984,7 +1984,7 @@
       {
         "inquiry": "Quel traité international signé en 1969 par l'Argentine, la Bolivie, le Brésil, le Paraguay et l'Uruguay encadre la coopération sur le bassin du Río de la Plata et du Paraná ?",
         "options": [
-          "Le traité du bassin de la Plata (Tratado de la Cuenca del Plata)",
+          "Le traité du bassin de la Plata",
           "L'accord du Mercosur",
           "Le pacte andin",
           "Le traité de coopération amazonienne"

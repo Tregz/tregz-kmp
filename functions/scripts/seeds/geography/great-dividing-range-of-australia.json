@@ -44,7 +44,7 @@
         "Eucalyptus oil vapor",
         "Industrial smog",
         "Blue clay deposits",
-        "Ocean reflection"
+        "Reflection of the Pacific Ocean"
       ],
       "score": 0,
       "total": 0
@@ -55,7 +55,7 @@
         "Murray-Darling Basin",
         "Swan River",
         "Derwent River",
-        "Brisbane River"
+        "Hawkesbury-Nepean River"
       ],
       "score": 0,
       "total": 0
@@ -120,7 +120,7 @@
       "options": [
         "The Blue Mountains crossing",
         "The Great Northern Gap",
-        "The Hunter Valley pass",
+        "The Upper Hunter Valley pass",
         "The Monaro corridor"
       ],
       "score": 0,
@@ -129,7 +129,7 @@
     {
       "inquiry": "What is the name of the UNESCO World Heritage area in northern New South Wales famous for its ancient Gondwana rainforests along the Great Dividing Range?",
       "options": [
-        "Gondwana Rainforests of Australia",
+        "Gondwana Rainforests",
         "Eastern Green Belt",
         "Australian Tropical Peaks",
         "Ancient Ranges Biosphere"
@@ -152,7 +152,7 @@
       "inquiry": "What climatic phenomenon frequently occurs along the windward eastern slopes of the Great Dividing Range?",
       "options": [
         "Orographic precipitation",
-        "Desertification",
+        "Rain-shadow desertification",
         "Monsoonal typhoons",
         "Subtropical tornadoes"
       ],
@@ -239,7 +239,7 @@
     {
       "inquiry": "What geological feature forms the magnificent Grand Arch at Jenolan Caves in the Great Dividing Range?",
       "options": [
-        "Collapsed subterranean river cave",
+        "Collapsed river cave",
         "Ancient volcanic crater",
         "Glacial moraine",
         "Tectonic fault scar"
@@ -273,7 +273,7 @@
       "inquiry": "Which national park in Queensland protects the distinctive sandstone peaks and Aboriginal rock art of the Great Dividing Range?",
       "options": [
         "Blackdown Tableland National Park",
-        "Kakadu National Park",
+        "Kakadu National Park (Arnhem Land)",
         "Daintree National Park",
         "Uluru-Kata Tjuta National Park"
       ],
@@ -283,7 +283,7 @@
     {
       "inquiry": "What major geographical divide is defined by the Great Dividing Range?",
       "options": [
-        "Drainage divide between eastern and western river systems",
+        "Drainage divide between eastern and western rivers",
         "Climatic divide between tropical and polar zones",
         "Time zone boundary between eastern and central states",
         "Cultural boundary between Indigenous language groups"
@@ -305,8 +305,8 @@
     {
       "inquiry": "What is the predominant geological origin of the New England Tableland section of the Great Dividing Range?",
       "options": [
-        "Volcanic basalt flows over older sedimentary rocks",
-        "Pure limestone reef accumulation",
+        "Basalt over older sedimentary rocks",
+        "Uplifted marine limestone reef accumulation",
         "Glacial ice-sheet scouring",
         "Marine sand dune deposits"
       ],
@@ -371,7 +371,7 @@
     {
       "inquiry": "Which region of the Great Dividing Range is famous for its cool-climate vineyards and wine production in Victoria?",
       "options": [
-        "Yarra Valley and Macedon Ranges",
+        "Yarra Valley",
         "Barossa Valley",
         "Margaret River",
         "Hunter Valley"
@@ -417,7 +417,7 @@
       "options": [
         "Brisbane River",
         "Fitzroy River",
-        "Logan River",
+        "Logan-Albert River",
         "Burnett River"
       ],
       "score": 0,
@@ -506,7 +506,7 @@
         "Ngarigo and Wiradjuri",
         "Arrernte",
         "Noongar",
-        "Yolngu"
+        "Pitjantjatjara and Arrernte"
       ],
       "score": 0,
       "total": 0
@@ -594,7 +594,7 @@
         "MURRAY-DARLING BASIN",
         "SWAN RIVER",
         "DERWENT RIVER",
-        "ORME RIVER"
+        "HAWKESBURY-NEPEAN RIVER"
       ],
       "score": 0,
       "total": 0
@@ -624,8 +624,8 @@
     {
       "inquiry": "What geological process primarily formed the uplift of the Great Dividing Range?",
       "options": [
-        "TENTH CENTURY RIFTING AND CONTINENTAL COLLISION",
-        "MASSIVE METEORITE IMPACTS",
+        "RIFTING AND CONTINENTAL COLLISION",
+        "REPEATED MASSIVE METEORITE IMPACTS",
         "VOLCANIC HOTSPOTS ALONE",
         "WIND EROSION"
       ],
@@ -679,7 +679,7 @@
     {
       "inquiry": "The Great Dividing Range acts as a major climatic barrier separating which two weather patterns?",
       "options": [
-        "COASTAL MARINE CLIMATE AND INLAND ARID CLIMATE",
+        "COASTAL MARINE AND INLAND ARID",
         "TROPICAL MONSOON AND MEDITERRANEAN",
         "ARCTIC TUNDRA AND DESERT",
         "EQUATORIAL RAINFOREST AND POLAR"
@@ -692,7 +692,7 @@
       "options": [
         "SNOWY MOUNTAINS SCHEME",
         "GORDON RIVER DAM",
-        "ORD RIVER SCHEME",
+        "ORD RIVER IRRIGATION SCHEME",
         "WARRAGAMBA DAM"
       ],
       "score": 0,
@@ -800,7 +800,7 @@
     {
       "inquiry": "What geological feature creates the famous blue haze visible over the Blue Mountains portion of the range?",
       "options": [
-        "EUCALYPTUS OIL DROPLETS SCATTERING LIGHT",
+        "EUCALYPTUS OIL DROPLETS",
         "INDUSTRIAL SMOG FROM SYDNEY",
         "VOLCANIC ASH EMISSIONS",
         "SEA SALT AEROSOLS"
@@ -833,7 +833,7 @@
     {
       "inquiry": "What world heritage designation is held by several national parks spanning the Great Dividing Range subtropical rainforests?",
       "options": [
-        "GONDWANA RAINFORESTS OF AUSTRALIA",
+        "GONDWANA RAINFORESTS",
         "GREAT BARRIER REEF",
         "BLUE MOUNTAINS WILDERNESS AREA",
         "KAKADU WETLANDS"
@@ -846,7 +846,7 @@
       "options": [
         "MOUNT KOSCIUSZKO",
         "MOUNT TOWNSEND",
-        "MOUNT BOGONG",
+        "MOUNT BOGONG (VICTORIA)",
         "BIMBERI PEAK"
       ],
       "score": 0,
@@ -899,7 +899,7 @@
     {
       "inquiry": "The Great Dividing Range separates the eastern coastal plains from which major inland region?",
       "options": [
-        "THE GREAT AUSTRALIAN CENTRAL LOWLANDS",
+        "THE CENTRAL LOWLANDS",
         "THE NULLARBOR PLAIN",
         "THE GREAT VICTORIA DESERT",
         "THE KIMBERLEY PLATEAU"
@@ -910,7 +910,7 @@
     {
       "inquiry": "What is the unique geological nature of the Great Dividing Range compared to chains like the Himalayas?",
       "options": [
-        "IT IS A COMPLEX SYSTEM OF RANGES, PLATEAUS, AND ESCARPMENTS RATHER THAN A SINGLE RIDGE",
+        "IT IS A COMPLEX OF RANGES, PLATEAUS AND ESCARPMENTS",
         "IT IS FORMED ENTIRELY BY VOLCANIC ACTIVITY WITHIN THE LAST MILLION YEARS",
         "IT IS A SUBMERGED UNDERWATER MOUNTAIN RANGE",
         "IT CONSISTS EXCLUSIVELY OF CORAL REEFS THRUST UPWARD"
@@ -921,8 +921,8 @@
     {
       "inquiry": "What is the name of the section of the Great Dividing Range located in northern Queensland known for its ancient rainforests?",
       "options": [
-        "THE ATHERTON TABLELAND AND GREAT ESCARPMENT",
-        "THE MACDONNELL RANGES",
+        "THE ATHERTON TABLELAND",
+        "THE WEST MACDONNELL RANGES",
         "THE FLINDERS RANGES",
         "THE STIRLING RANGE"
       ],
@@ -932,8 +932,8 @@
     {
       "inquiry": "During which geological period did the initial significant uplifts forming the modern Great Dividing Range begin?",
       "options": [
-        "CARBONIFEROUS TO PERMIAN PERIODS",
-        "JURASSIC PERIOD",
+        "CARBONIFEROUS TO PERMIAN",
+        "MIDDLE TO LATE JURASSIC PERIOD",
         "QUATERNARY PERIOD",
         "CRETACEOUS PERIOD"
       ],
@@ -998,10 +998,10 @@
     {
       "inquiry": "Which Victorian sub-range of the Great Dividing Range is famous for its dramatic granite boulder formations like The Cathedral Range?",
       "options": [
-        "GREAT DIVIDING RANGE VICTORIAN HIGHLANDS",
+        "VICTORIAN HIGHLANDS",
         "HAMILTON PEAKS",
         "GRAMPIANS RANGES",
-        "STRZELECKI RANGES"
+        "STRZELECKI RANGES OF GIPPSLAND"
       ],
       "score": 0,
       "total": 0
@@ -1053,10 +1053,10 @@
     {
       "inquiry": "What geological process was primarily responsible for shaping the deep gorges and valleys of the Blue Mountains?",
       "options": [
-        "STREAM EROSION AND WEATHERING OF SANDSTONE",
+        "STREAM EROSION OF SANDSTONE",
         "GLACIAL ICE SHEET MOVEMENT",
         "MASSIVE METEORITE IMPACTS",
-        "MASSIVE OCEANIC TSUNAMIS"
+        "REPEATED MASSIVE OCEANIC TSUNAMIS"
       ],
       "score": 0,
       "total": 0
@@ -1141,7 +1141,7 @@
           "Vapeur d'huile d'eucalyptus",
           "Smog industriel",
           "Dépôts d'argile bleue",
-          "Réflexion de l'océan"
+          "Réflexion de l'océan Pacifique"
         ]
       },
       {
@@ -1150,7 +1150,7 @@
           "Bassin du Murray-Darling",
           "Fleuve Swan",
           "Rivière Derwent",
-          "Rivière Brisbane"
+          "Rivière Hawkesbury-Nepean"
         ]
       },
       {
@@ -1202,15 +1202,15 @@
         "inquiry": "Quel passage à travers la Grande chaîne de division a finalement été traversé avec succès par les explorateurs européens Blaxland, Wentworth et Lawson en 1813 ?",
         "options": [
           "La traversée des Blue Mountains",
-          "The Great Northern Gap",
-          "The Hunter Valley pass",
-          "The Monaro corridor"
+          "Le Great Northern Gap",
+          "Le col de la haute vallée de la Hunter",
+          "Le corridor du Monaro"
         ]
       },
       {
         "inquiry": "Quel est le nom de la zone classée au patrimoine mondial de l'UNESCO dans le nord de la Nouvelle-Galles du Sud, célèbre pour ses anciennes forêts tropicales du Gondwana le long de la Grande chaîne de division ?",
         "options": [
-          "Forêts humides gondwaniennes de l'Australie",
+          "Forêts gondwaniennes",
           "Eastern Green Belt",
           "Australian Tropical Peaks",
           "Ancient Ranges Biosphere"
@@ -1229,7 +1229,7 @@
         "inquiry": "Quel phénomène climatique se produit fréquemment le long des pentes orientales exposées au vent de la Grande chaîne de division ?",
         "options": [
           "Précipitations orographiques",
-          "Désertification",
+          "Désertification d'ombre pluviométrique",
           "Typhons moussoniques",
           "Tornades subtropicales"
         ]
@@ -1300,7 +1300,7 @@
       {
         "inquiry": "Quelle caractéristique géologique forme la magnifique Grand Arch aux grottes de Jenolan dans la Grande chaîne de division ?",
         "options": [
-          "Ancienne grotte fluviale souterraine effondrée",
+          "Grotte fluviale effondrée",
           "Cratère volcanique ancien",
           "Moraine glaciaire",
           "Escarpe de faille tectonique"
@@ -1328,7 +1328,7 @@
         "inquiry": "Quel parc national du Queensland protège les pics de grès distinctifs et l'art rupestre aborigène de la Grande chaîne de division ?",
         "options": [
           "Blackdown Tableland National Park",
-          "Kakadu National Park",
+          "Kakadu National Park (Arnhem Land)",
           "Daintree National Park",
           "Uluru-Kata Tjuta National Park"
         ]
@@ -1336,7 +1336,7 @@
       {
         "inquiry": "Quelle division géographique majeure est définie par la Grande chaîne de division ?",
         "options": [
-          "Ligne de partage des eaux entre les systèmes fluviaux orientaux et occidentaux",
+          "Ligne de partage des eaux entre l'est et l'ouest",
           "Division climatique entre les zones tropicale et polaire",
           "Limite de fuseau horaire entre les États de l'est et du centre",
           "Frontière culturelle entre les groupes linguistiques autochtones"
@@ -1354,8 +1354,8 @@
       {
         "inquiry": "Quelle est l'origine géologique prédominante de la section du plateau de New England de la Grande chaîne de division ?",
         "options": [
-          "Coulées de basalte volcanique sur des roches sédimentaires plus anciennes",
-          "Accumulation de récifs calcaires purs",
+          "Basalte recouvrant des roches sédimentaires",
+          "Accumulation de récifs calcaires marins soulevés",
           "Érosion par les calottes glaciaires",
           "Dépôts de dunes de sable marin"
         ]
@@ -1408,7 +1408,7 @@
       {
         "inquiry": "Quelle région de la Grande chaîne de division est célèbre pour ses vignobles de climat frais et sa production de vin dans le Victoria ?",
         "options": [
-          "Yarra Valley and Macedon Ranges",
+          "Yarra Valley",
           "Barossa Valley",
           "Margaret River",
           "Hunter Valley"
@@ -1446,7 +1446,7 @@
         "options": [
           "Rivière Brisbane",
           "Fleuve Fitzroy",
-          "Rivière Logan",
+          "Rivière Logan-Albert",
           "Rivière Burnett"
         ]
       },
@@ -1519,7 +1519,7 @@
           "Ngarigo et Wiradjuri",
           "Arrernte",
           "Noongar",
-          "Yolngu"
+          "Pitjantjatjara et Arrernte"
         ]
       },
       {
@@ -1591,7 +1591,7 @@
           "MURRAY-DARLING BASIN",
           "SWAN RIVER",
           "DERWENT RIVER",
-          "ORME RIVER"
+          "HAWKESBURY-NEPEAN RIVER"
         ]
       },
       {
@@ -1615,8 +1615,8 @@
       {
         "inquiry": "Quel processus géologique a principalement formé le soulèvement de la Grande chaîne de séparation ?",
         "options": [
-          "TENTH CENTURY RIFTING AND CONTINENTAL COLLISION",
-          "MASSIVE METEORITE IMPACTS",
+          "RIFTING AND CONTINENTAL COLLISION",
+          "REPEATED MASSIVE METEORITE IMPACTS",
           "VOLCANIC HOTSPOTS ALONE",
           "WIND EROSION"
         ]
@@ -1660,7 +1660,7 @@
       {
         "inquiry": "La Grande chaîne de séparation agit comme une barrière climatique majeure séparant quels deux régimes météorologiques ?",
         "options": [
-          "COASTAL MARINE CLIMATE AND INLAND ARID CLIMATE",
+          "COASTAL MARINE AND INLAND ARID",
           "TROPICAL MONSOON AND MEDITERRANEAN",
           "ARCTIC TUNDRA AND DESERT",
           "EQUATORIAL RAINFOREST AND POLAR"
@@ -1671,7 +1671,7 @@
         "options": [
           "SNOWY MOUNTAINS SCHEME",
           "GORDON RIVER DAM",
-          "ORD RIVER SCHEME",
+          "ORD RIVER IRRIGATION SCHEME",
           "WARRAGAMBA DAM"
         ]
       },
@@ -1759,7 +1759,7 @@
       {
         "inquiry": "Quelle caractéristique géologique crée la fameuse brume bleue visible au-dessus de la partie des montagnes Bleues de la chaîne ?",
         "options": [
-          "EUCALYPTUS OIL DROPLETS SCATTERING LIGHT",
+          "EUCALYPTUS OIL DROPLETS",
           "INDUSTRIAL SMOG FROM SYDNEY",
           "VOLCANIC ASH EMISSIONS",
           "SEA SALT AEROSOLS"
@@ -1786,7 +1786,7 @@
       {
         "inquiry": "Quelle désignation de patrimoine mondial est détenue par plusieurs parcs nationaux englobant les forêts tropicales humides de la Grande chaîne de séparation ?",
         "options": [
-          "GONDWANA RAINFORESTS OF AUSTRALIA",
+          "GONDWANA RAINFORESTS",
           "GREAT BARRIER REEF",
           "BLUE MOUNTAINS WILDERNESS AREA",
           "KAKADU WETLANDS"
@@ -1797,7 +1797,7 @@
         "options": [
           "MOUNT KOSCIUSZKO",
           "MOUNT TOWNSEND",
-          "MOUNT BOGONG",
+          "MOUNT BOGONG (VICTORIA)",
           "BIMBERI PEAK"
         ]
       },
@@ -1840,7 +1840,7 @@
       {
         "inquiry": "La Grande Chaîne Divisoire sépare les plaines côtières orientales de quelle grande région intérieure ?",
         "options": [
-          "THE GREAT AUSTRALIAN CENTRAL LOWLANDS",
+          "THE CENTRAL LOWLANDS",
           "THE NULLARBOR PLAIN",
           "THE GREAT VICTORIA DESERT",
           "THE KIMBERLEY PLATEAU"
@@ -1849,7 +1849,7 @@
       {
         "inquiry": "Quelle est la nature géologique unique de la Grande Chaîne Divisoire par rapport à des chaînes comme l'Himalaya ?",
         "options": [
-          "IT IS A COMPLEX SYSTEM OF RANGES, PLATEAUS, AND ESCARPMENTS RATHER THAN A SINGLE RIDGE",
+          "IT IS A COMPLEX OF RANGES, PLATEAUS AND ESCARPMENTS",
           "IT IS FORMED ENTIRELY BY VOLCANIC ACTIVITY WITHIN THE LAST MILLION YEARS",
           "IT IS A SUBMERGED UNDERWATER MOUNTAIN RANGE",
           "IT CONSISTS EXCLUSIVELY OF CORAL REEFS THRUST UPWARD"
@@ -1858,8 +1858,8 @@
       {
         "inquiry": "Quel est le nom de la section de la Grande Chaîne Divisoire située dans le nord du Queensland connue pour ses forêts tropicales anciennes ?",
         "options": [
-          "THE ATHERTON TABLELAND AND GREAT ESCARPMENT",
-          "THE MACDONNELL RANGES",
+          "THE ATHERTON TABLELAND",
+          "THE WEST MACDONNELL RANGES",
           "THE FLINDERS RANGES",
           "THE STIRLING RANGE"
         ]
@@ -1867,8 +1867,8 @@
       {
         "inquiry": "Au cours de quelle période géologique les premiers soulèvements importants formant la Grande Chaîne Divisoire moderne ont-ils commencé ?",
         "options": [
-          "CARBONIFEROUS TO PERMIAN PERIODS",
-          "JURASSIC PERIOD",
+          "CARBONIFEROUS TO PERMIAN",
+          "MIDDLE TO LATE JURASSIC PERIOD",
           "QUATERNARY PERIOD",
           "CRETACEOUS PERIOD"
         ]
@@ -1921,10 +1921,10 @@
       {
         "inquiry": "Quelle sous-chaîne victorienne de la Grande Chaîne Divisoire est célèbre pour ses formations spectaculaires de blocs de granit comme The Cathedral Range ?",
         "options": [
-          "GREAT DIVIDING RANGE VICTORIAN HIGHLANDS",
+          "VICTORIAN HIGHLANDS",
           "HAMILTON PEAKS",
           "GRAMPIANS RANGES",
-          "STRZELECKI RANGES"
+          "STRZELECKI RANGES OF GIPPSLAND"
         ]
       },
       {
@@ -1966,10 +1966,10 @@
       {
         "inquiry": "Quel processus géologique a été principalement responsable de la formation des gorges profondes et des vallées des Blue Mountains ?",
         "options": [
-          "STREAM EROSION AND WEATHERING OF SANDSTONE",
+          "STREAM EROSION OF SANDSTONE",
           "GLACIAL ICE SHEET MOVEMENT",
           "MASSIVE METEORITE IMPACTS",
-          "MASSIVE OCEANIC TSUNAMIS"
+          "REPEATED MASSIVE OCEANIC TSUNAMIS"
         ]
       },
       {
