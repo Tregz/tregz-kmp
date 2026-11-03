@@ -1,13 +1,13 @@
-# Authentic Quiz Pipeline Checkpoint (215 / 1,610)
+# Authentic Quiz Pipeline Checkpoint (219 / 1,610)
 
 ## Date & Session
-- **Date**: 2026-11-01 (previous update 2026-10-29)
+- **Date**: 2026-11-02 (previous updates 2026-11-01, 2026-10-29)
 - **Prior Conversation**: `d48613d0-c179-40ae-bea7-15d387d287e8` ([conversation link](conversation://d48613d0-c179-40ae-bea7-15d387d287e8))
 - **Artifact**: `authentic-quiz-pipeline.md`
 
 ## 1. Checkpoint Status
-- **Total Authentic Quizzes Checkpointed**: **215 / 1,610**
-- **Geography Checkpoint**: **210 / 230** (20 remaining in geography)
+- **Total Authentic Quizzes Checkpointed**: **219 / 1,610**
+- **Geography Checkpoint**: **214 / 230** (16 remaining in geography)
 - **Manifest Location**: `functions/scripts/seeds/.authentic-manifest.json`
 - **Catalog Source**: `functions/scripts/catalog-detailed.json`
 
@@ -24,19 +24,19 @@ Completed in the latest batches (authoring scripts in `functions/scripts/authori
 
 Authoring rule added: the correct option (index 0) must be strictly the longest in roughly 15–30% of questions (near 0% is the reverse giveaway); scripts print this ratio and fail above 35%.
 
-Next batch (catalog-detailed.json geography order):
-1. `Dallol Hydrothermal Area: Acid Pools, Sulfur Springs & Afar Depression` (`dallol-hydrothermal-area-acid-pools-sulfur-springs-and-afar-depression`) — #211
-2. `Lencois Maranhenses: White Sand Dunes & Rainwater Lagoons` (`lencois-maranhenses-white-sand-dunes-and-rainwater-lagoons`) — #212
-3. `Lake Titicaca: Andean Sacred Waters, Uros Islands & Tiwanaku` (`lake-titicaca-andean-sacred-waters-uros-islands-and-tiwanaku`) — #213
-4. `Wadi Rum: Mars Landscapes, Red Sandstone & Bedouin Wilderness` (`wadi-rum-mars-landscapes-red-sandstone-and-bedouin-wilderness`) — #214
+Batch #211–214 completed 2026-11-02: Dallol (`dallol-hydrothermal.js`; Danakil's Dallol facts avoided, Erta Ale limited to 3 new angles), Lençóis Maranhenses (`lencois-maranhenses.js`), Lake Titicaca (`lake-titicaca.js`; Ballivián, Candelaria, Sillustani, Waru Waru, 3,810 m, Desaguadero→Poopó avoided), Wadi Rum (`wadi-rum.js`; the Shara/Petra seed already uses most headline Wadi Rum facts, so this quiz goes to stratigraphy, films, Bedu heritage, wildlife). Each replaced a junk placeholder seed. A cross-batch similarity check found no repeats.
 
-Overlap notes for this batch: #211 Dallol vs authentic Danakil (6 Dallol questions there); #212 Lençóis vs Brazil/Amazon/deserts seeds; #213 Titicaca vs andes-mountains-and-high-altiplano, bolivian-altiplano-..., and altiplano-plateau-... (Ballivián paleolake, Candelaria, Sillustani, Puno and Juliaca already asked there); #214 Wadi Rum vs jordan-rift-valley-dead-sea-... and desert seeds.
+Next batch (catalog-detailed.json geography order):
+1. `milford-sound-fiordland-waterfalls-mitre-peak-and-glacial-valleys` — #215 (vs Southern Alps & Fiordland, which has 6 Milford questions)
+2. `pamir-mountains-roof-of-the-world-high-passes-and-glacial-valleys` — #216
+3. `bungle-bungles-purnululu-beehive-sandstone-domes-and-gorges` — #217
+4. `apostle-islands-lake-superior-sea-caves-lighthouses-and-sandspits` — #218
 
 Independent validator used for this batch: checks invariants plus cross-seed inquiry similarity (word Jaccard >= 0.5, or >= 0.3 with the same correct answer) against related authentic seeds; it caught 4 Tsingy questions repeating the Madagascar seed (Avenue of the Baobabs species, endemic baobab count, fosa family, giant jumping rat); a manual pass found 7 more (Mozambique Channel, Ambohimanga, Tsiribihina ferry, fosa at Kirindy, sifaka hopping, mouse lemurs, fady). All 11 were replaced, so similarity scores alone miss reworded repeats.
 
 Legacy backlog: 58 authentic quizzes written before the length rule have the correct option strictly longest in >35% of questions (worst: Pantanal 82%, Galapagos 80%, Sichuan 79%); rebalance distractors in a dedicated pass.
 
-Authoring tip: parallel authoring agents must use per-topic scratch subfolders (shared scratch filenames clashed once).
+Authoring tip: parallel authoring agents must use per-topic scratch subfolders (shared scratch filenames clashed once), and must change SLUG before the first run: a copied template SLUG once overwrote the Roraima seed.
 
 Overlap watch (subject exclusivity): Milford Sound (#215) vs Southern Alps & Fiordland (#190); Tsingy de Bemaraha (#207) vs Madagascar bioregions (#183); Dallol (#211) vs Danakil (#205); Patagonia (#202) vs Torres del Paine (#230).
 
