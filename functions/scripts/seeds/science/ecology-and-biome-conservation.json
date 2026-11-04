@@ -1,1106 +1,1112 @@
 {
   "name": "Ecology & Biome Conservation",
+  "nameFr": "Écologie et Préservation des Biomes",
   "slug": "ecology-and-biome-conservation",
   "category": "science",
+  "tags": [
+    "biology",
+    "ecology",
+    "conservation"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.628Z",
+  "created_at": "2026-11-03T21:36:43.044Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Which terrestrial biome is characterized by permafrost, extremely low temperatures, and dwarf shrub vegetation?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "The tundra",
+        "The temperate grassland",
+        "The chaparral",
+        "The tropical savanna"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Which biome is the largest continuous terrestrial biome on Earth, dominated by cold-tolerant coniferous gymnosperms?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "The taiga or boreal forest",
+        "The temperate deciduous forest",
+        "The tropical rainforest",
+        "The alpine grassland"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What seasonal phenomenon primarily characterizes dominant trees in temperate deciduous forests before winter sets in?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Leaf abscission",
+        "Continuous resin secretion",
+        "Complete root dormancy",
+        "Deep trunk hollow formation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Why are soils in tropical rainforests typically nutrient-poor despite supporting massive biomass and biodiversity?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Rapid uptake by plants and intense weathering leach nutrients away",
+        "Cold subterranean temperatures prevent organic decomposition",
+        "Anaerobic conditions stop fungal mineralization of litter",
+        "High soil salinity destroys all mineral cation exchange sites"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Which biome features an open tree canopy above continuous grasses and is shaped by recurrent seasonal fires and large herbivores?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "The tropical savanna",
+        "The temperate rainforest",
+        "The boreal taiga",
+        "The polar desert"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "What adaptation enables many chaparral shrubs to regenerate rapidly following periodic Mediterranean wildfires?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Heat-activated serotinous seeds and underground lignotubers",
+        "Rapid water transpiration through broad photosynthetic leaves",
+        "Subterranean bulb dormancy lasting several centuries",
+        "Aerial photosynthetic prop roots absorbing water vapor"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which soil order, noted for a thick, dark, organic-rich surface horizon, underlies many temperate prairies and steppes?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Mollisols",
+        "Oxisols",
+        "Aridisols",
+        "Gelisols"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "What is the primary climatological threshold that defines a terrestrial desert biome?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Annual precipitation of less than 250 millimetres",
+        "Mean summer temperatures exceeding 45 degrees Celsius",
+        "Complete absence of nocturnal cloud cover all year",
+        "Continuous gale-force surface winds throughout the winter"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "How does Crassulacean Acid Metabolism (CAM) enable desert succulents to minimize daytime water loss?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "By fixing carbon dioxide into organic acids exclusively at night",
+        "By releasing oxygen continuously during daylight hours",
+        "By keeping all epidermal lenticels permanently closed",
+        "By conducting carbon fixation exclusively within root hairs"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Where is the world's most extensive temperate rainforest biome located?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "The Pacific Northwest coast of North America",
+        "The central interior of the Eurasian continent",
+        "The northern Sahara margin along the Sahel belt",
+        "The southern tip of the southern African plateau"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What abiotic factor sets the ultimate upper elevation boundary for tree growth at the alpine treeline?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Insufficient growing-season warmth to form new woody tissue",
+        "Excessive atmospheric oxygen concentration at altitude",
+        "Heavy snow accumulation suffocating photosynthetic needles",
+        "Extreme competition from deep-rooted lowland grasses"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "How do epiphytic orchids and bromeliads obtain water and mineral nutrients high in the tropical rainforest canopy?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "From rainfall, atmospheric moisture, and airborne organic debris",
+        "By tapping deep into the host tree's xylem vascular vessels",
+        "Through symbiotic mycorrhizal links running into the forest floor",
+        "By absorbing mineral sap leaking from herbivore wounds on bark"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Which of the following is classified as a cold desert biome rather than a subtropical hot desert?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "The Gobi Desert",
+        "The Sonoran Desert",
+        "The Mojave Desert",
+        "The Thar Desert"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "What characteristic soil type, marked by acidic leachate and ash-gray upper horizons, dominates the taiga biome?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Podzols or spodosols",
+        "Chernozems or black earths",
+        "Vertisols with swelling clays",
+        "Oxisols rich in aluminum"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Why do arctic tundra ecosystems exhibit relatively low resilience to prolonged anthropogenic disturbance?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Slow metabolic rates and minimal species functional redundancy",
+        "Excessively rapid microbial decay exhausting soil organic matter",
+        "Extreme year-round evaporation causing pervasive soil salinity",
+        "Constant hyper-predation depleting primary consumer reserves"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "In the hierarchy of ecological organization, which level consists of all interacting populations of different species in a given area?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "The biological community",
+        "The local population",
+        "The abiotic landscape",
+        "The regional biome"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "What critical dimension distinguishes an ecosystem from a biological community?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "The inclusion of physical and chemical abiotic components",
+        "The strict restriction to photosynthetic autotrophic organisms",
+        "The exclusion of all microscopic decomposers and viruses",
+        "The requirement for permanent geographical borders"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "What ecological term denotes a transitional zone between two distinct biological communities or biomes?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "An ecotone",
+        "An ecotype",
+        "An ecological guild",
+        "An endemic refugium"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What term describes the unique environmental conditions and altered species composition found at the boundary between two adjacent habitats?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "The edge effect",
+        "The founder effect",
+        "The bottleneck effect",
+        "The rescue effect"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What constitutes the biosphere on Earth?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "The global sum of all ecosystems supporting living organisms",
+        "The upper atmospheric stratosphere where dormant fungal spores circulate",
+        "The crustal layer containing fossilized organic compounds",
+        "The polar ice sheets regulating planetary solar albedo"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What primarily determines the geographic distribution of terrestrial biomes across the globe?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Regional patterns of mean annual temperature and precipitation",
+        "Subterranean geothermal heat flow through continental plates",
+        "Variations in Earth's geomagnetic field strength over epochs",
+        "The historical migration pathways of ancient hominid tribes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "In community ecology, what is a guild?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "A group of species that exploit the same class of environmental resources in a similar way",
+        "A monophyletic taxonomic family sharing identical reproductive organs and floral symmetry",
+        "A flock of migratory birds flying together along a continental flyway",
+        "A symbiotic consortium of fungi and algae forming a single thallus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which criterion is required for a group of organisms to be formally defined as a single biological population?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "They belong to the same species and inhabit the same area at the same time",
+        "They consume exactly the same trophic guild of living prey items across all seasons",
+        "They possess completely identical genotypes across all genetic loci",
+        "They migrate simultaneously across continental boundaries twice a year"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Which of the following is categorized as a biotic factor within an ecosystem?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Symbiotic nitrogen-fixing soil bacteria",
+        "Soil mineral pore water pH",
+        "Dissolved atmospheric carbon dioxide",
+        "Solar photosynthetically active radiation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "In landscape ecology, what term designates the most extensive and connected landscape element that surrounds habitat patches?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "The matrix",
+        "The corridor",
+        "The stepping stone",
+        "The ecocline"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Which mathematical model describes population growth under ideal, unlimited environmental conditions?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Exponential growth",
+        "Logistic growth",
+        "Linear decay",
+        "Hyperbolic stabilization"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What does the parameter K represent in the standard Verhulst logistic growth equation?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The maximum population size that the environment can sustainably support",
+        "The minimum density required to avoid severe inbreeding depression",
+        "The intrinsic per capita rate of population increase under zero competition",
+        "The generation time separating parent organisms from mature offspring"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Which of the following limiting factors acts in a density-dependent manner on a wild population?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Infectious disease transmission",
+        "A catastrophic volcanic ash fall",
+        "An unseasonal killing frost",
+        "A tidal storm surge"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Which event exemplifies a density-independent control on population size?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "A severe drought drying out seasonal waterholes",
+        "Intra-specific territorial disputes over nest cavities",
+        "Increased transmission of intestinal helminth parasites",
+        "Starvation due to local overgrazing of palatable grasses"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Which life-history trait is characteristic of an r-selected species?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Producing large numbers of small offspring with minimal parental care",
+        "Late sexual maturity combined with prolonged juvenile dependency",
+        "High maternal energetic investment into single offspring",
+        "Extended adult lifespans and repeated annual breeding bouts"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which animal is an example of an organism exhibiting classic K-selected life-history characteristics?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The African savanna elephant",
+        "The gregarious migratory desert locust",
+        "The Atlantic oyster",
+        "The common housefly"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "What shape characterizes a Type I survivorship curve, as observed in humans and large mammals?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "High juvenile survival with mortality concentrated late in life",
+        "Constant mortality rate experienced equally across all age classes",
+        "Extremely high infant mortality followed by flat adult survival",
+        "Stepwise mortality peaks alternating with synchronized moults"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Which organism typically exhibits a Type II survivorship curve, showing a relatively constant death rate throughout life?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "Adult songbirds and small lizards",
+        "Pelagic bony fishes producing millions of eggs",
+        "Giant sequoia trees in montane forests",
+        "Marine bivalves spawning broadcast larvae"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Why do marine invertebrates like oysters typically exhibit a Type III survivorship curve?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Massive mortality occurs in planktonic larvae, but survivors live long lives",
+        "Adults die immediately after releasing their first clutch of eggs",
+        "Constant predation affects all life stages in equal proportion",
+        "Disease strikes only fully mature reproductive individuals"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "In the Lincoln-Petersen mark-recapture method, what is calculated from the ratio of marked to unmarked individuals in a second sample?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The total population size",
+        "The net primary productivity",
+        "The intrinsic carrying capacity",
+        "The average dispersal radius"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "What phenomenon occurs when individual biological fitness declines as population density falls below a critical threshold?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "The Allee effect",
+        "Competitive release",
+        "Trophic enrichment",
+        "Character displacement"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "In demographic life-table analysis, what constitutes a cohort?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "A group of individuals born during the same time interval",
+        "A cluster of species occupying identical ecological niches",
+        "An assemblage of predators hunting the same prey population",
+        "A seasonal flock migrating to the same wintering grounds"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "How did Richard Levins define a metapopulation in his classic 1969 ecological model?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "A population of local populations linked by occasional dispersal",
+        "A panmictic breeding swarm spanning an entire continent",
+        "A group of sterile clones incapable of sexual exchange",
+        "A permanent genetic hybrid zone between two subspecies"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "In Pulliam's source-sink demographic model, what characterizes a sink habitat patch?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Local reproduction is insufficient to balance local mortality without immigration",
+        "Emigration consistently exceeds local immigration over multiple years",
+        "Per capita resource abundance is the highest in the entire regional landscape",
+        "Predators are completely excluded by physical geographical barriers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "When a biological population reaches its environmental carrying capacity K under logistic growth, what value does its net growth rate dN/dt approach?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Zero",
+        "Plus infinity",
+        "Minus one",
+        "The value of r"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What does Gause's competitive exclusion principle state regarding two species competing for the exact same limiting resource?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "They cannot stably coexist indefinitely if other ecological factors remain constant",
+        "They will inevitably hybridize over generations to form an intermediate generalist lineage",
+        "One species will always mutate into a chemotrophic parasite of the other",
+        "Both populations will oscillate synchronously without any mortality"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "What is the primary difference between a species' fundamental niche and its realized niche?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "The realized niche is restricted by interspecific interactions like competition",
+        "The fundamental niche includes only subterranean microhabitats",
+        "The realized niche is measured only when all natural predators are artificially removed",
+        "The fundamental niche requires human agricultural intervention to exist"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What ecological mechanism did Robert MacArthur demonstrate among five sympatric warbler species feeding in the same spruce trees?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Resource partitioning through spatial foraging differentiation within tree crowns",
+        "Complete competitive exclusion causing four species to go locally extinct",
+        "Obligate mutualism involving cross-species regurgitation of insect prey",
+        "Parasitoid manipulation of warbler egg-laying behavior by spruce sawflies"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "What evolutionary process occurs when physical traits diverge more sharply in sympatric populations than in allopatric populations of competing species?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Character displacement",
+        "Stabilizing selection",
+        "Adaptive introgression",
+        "Directional drift"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "What happened to intertidal rocky community diversity when Robert Paine experimentally removed the predatory sea star Pisaster ochraceus?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Diversity plummeted as the blue mussel monopolized rock space and excluded others",
+        "Algal diversity skyrocketed because grazing sea urchin herbivores were totally wiped out",
+        "Barnacles diversified into dozens of new endemic species within months",
+        "Sponge biomass collapsed due to an explosion of parasitic flatworms"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "How is a keystone species formally defined in community ecology?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "A species whose impact on community structure is disproportionately large relative to its abundance",
+        "The single species possessing the highest total biomass within an ecosystem",
+        "The primary producer generating the greatest gross caloric yield per hectare",
+        "An apex scavenger feeding exclusively on decomposing vertebrate carcasses"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which animal is a classic allogenic ecosystem engineer that mechanically transforms its physical environment?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The North American beaver",
+        "The gray wolf",
+        "The sea otter",
+        "The North American bald eagle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Which organism acts as an autogenic ecosystem engineer by modifying the environment via its own living physical structure?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Scleractinian reef-building corals",
+        "Burrowing earthworms in forest loam",
+        "Carpenter ants excavating damp timber",
+        "Foraging wild boars turning forest soil"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "What ecological cascade occurred in Yellowstone National Park following the reintroduction of gray wolves in 1995?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "Reduced elk browsing allowed willow and aspen regeneration, stabilizing riverbanks",
+        "Beaver colonies collapsed completely due to direct wolf predation on kits",
+        "Coyote populations multiplied tenfold, eliminating all ground-nesting songbirds",
+        "Bison herds abandoned grazing entirely to forage in alpine coniferous forests"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "In community regulation, what distinguishes top-down control from bottom-up control?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Top-down is driven by predators, whereas bottom-up is regulated by nutrient and producer availability",
+        "Top-down operates exclusively in marine waters, whereas bottom-up occurs only on land",
+        "Top-down refers to solar radiation, while bottom-up refers to geothermal heat",
+        "Top-down controls only bacterial decomposition, while bottom-up controls herbivore genetics"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What does the classic Green World Hypothesis proposed by Hairston, Smith, and Slobodkin argue?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Predators keep herbivore populations low, preventing them from exhausting plant biomass",
+        "Herbivores consume every plant species equally until toxic secondary metabolites accumulate",
+        "Solar energy is so abundant that terrestrial plants can never suffer nutrient limitation",
+        "Fungal saprotrophs generate all atmospheric carbon dioxide required for plant growth"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What occurs in the phenomenon known as apparent competition between two non-competing prey species?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "An increase in one prey increases a shared predator, which suppresses the second prey",
+        "The two species directly fight over prime nesting territories during the annual breeding season",
+        "One prey produces chemical toxins that poison the food plant of the other",
+        "Both prey species mimic each other's mating calls, disrupting fertilization"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "In contrast to a keystone species, how is a numerically dominant species characterized in an ecological community?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "It possesses the highest abundance or biomass, physically shaping the community",
+        "It always occupies the very top trophic level as an apex hypercarnivore",
+        "It reproduces exclusively through asexual vegetative cloning",
+        "It exhibits the shortest generation time among all community members"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "What two distinct ecological components does the Shannon-Wiener diversity index combine to quantify community biodiversity?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Species richness and species evenness",
+        "Genetic heterozygosity and dispersal velocity",
+        "Trophic biomass and mean metabolic rate",
+        "Population density and geographical range size"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What does the concept of functional redundancy imply for ecosystem stability?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Multiple species perform similar ecological roles, buffering against species losses",
+        "Every single species in the ecosystem performs a completely unique biochemical function",
+        "Extinction of any one species invariably triggers total ecosystem collapse",
+        "Species diversity decreases ecosystem productivity due to competitive interference"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Which biological interaction represents an obligate mutualism where neither partner can survive independently in nature?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Reef-building corals and endosymbiotic dinoflagellates",
+        "Oxpeckers foraging for ticks on African cape buffalos",
+        "Honeybees collecting nectar from diverse meadow flowers",
+        "Hermit crabs carrying discarded snail shells on the seafloor"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "What two primary organismal groups form the composite symbiotic structure known as a lichen?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "A mycobiont fungus and a photosynthetic photobiont alga or cyanobacterium",
+        "A bryophyte moss and an endophytic actinobacterium",
+        "A gymnosperm seedling and an ectomycorrhizal basidiomycete",
+        "A colonial scleractinian coral polyp and an endolithic green microscopic chlorophyte"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "In a mycorrhizal symbiosis, what does the plant primarily provide to its fungal partner in exchange for phosphorus and water?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Carbon-rich carbohydrates produced through photosynthesis",
+        "Atmospheric gaseous nitrogen fixed by chlorophyll",
+        "Hardened lignin molecules for fungal spore walls",
+        "Secondary terpene and phenolic alkaloids designed to repel harmful soil nematodes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which relationship is a classic example of commensalism, where one organism benefits while the other is unaffected?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Epiphytic orchids anchoring on high rainforest tree limbs",
+        "Tapeworms absorbing predigested nutrients in mammal intestines",
+        "Nitrogen-fixing Rhizobium bacteria inside legume root nodules",
+        "Predatory lions hunting wildebeest on the open plains"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "How does a parasitoid fundamentally differ from a typical parasite?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "The parasitoid larva systematically consumes and ultimately kills its host",
+        "The parasitoid never reproduces sexually at any stage of its life cycle",
+        "The parasitoid only infects plant xylem sap rather than animal tissue",
+        "The parasitoid benefits the host organism by continuously synthesizing critical B vitamins"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "What defines Batesian mimicry in evolutionary ecology?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "A harmless, edible species mimics the warning signals of a noxious, toxic model",
+        "Multiple unpalatable species evolve convergent warning patterns to educate predators",
+        "A predator mimics the appearance of a harmless flower to ambush insect pollinators",
+        "A plant synthesizes floral pheromones that mimic female wasps to ensure pollination"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Which of the following is an example of Müllerian mimicry?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Two distinct unpalatable Heliconius butterfly species sharing identical wing patterns",
+        "A harmless hoverfly displaying bright yellow and black stripes resembling a stinging hornet",
+        "An anglerfish wiggling a fleshy dorsal lure to attract unsuspecting small prey",
+        "A desert horned lizard camouflaging perfectly against mottled sandstone gravel"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What is the primary ecological function of aposematic coloration in animals like poison dart frogs?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Warning visual predators of toxicity, foul taste, or painful chemical defenses",
+        "Absorbing ambient infrared radiation to maintain rapid muscle movements",
+        "Blending invisibly into bright tropical flowers to evade raptor detection",
+        "Attracting conspecific mates across vast distances through visual flashes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Why is mistletoe (Viscum album) classified as a hemiparasite rather than a holoparasite?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "It performs its own photosynthesis while drawing water and minerals from the host",
+        "It only parasitizes animals during larval stages before turning photosynthetic",
+        "It feeds exclusively on dead bark tissue without touching vascular streams",
+        "It requires two completely different tree hosts simultaneously to complete its annual life cycle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Which class of plant chemical defenses includes nicotine, morphine, caffeine, and atropine?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Nitrogenous alkaloids",
+        "Non-polar fatty waxes",
+        "Pectic polysaccharides",
+        "Structural lignins"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "How do clavicipitaceous fungal endophytes benefit pasture grasses like tall fescue?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "By synthesizing toxic alkaloids that deter herbivorous mammals and insect pests",
+        "By fixing atmospheric carbon dioxide during periods of intense drought",
+        "By replacing all root hairs with aerial photosynthetic hyphae",
+        "By converting soil heavy metals into essential sugars for the plant"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What ecological interaction occurs between cleaner wrasses and larger reef client fish?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Mutualism, where the wrasse feeds on ectoparasites while the client is groomed",
+        "Interspecific brood parasitism, where the wrasse deposits eggs in client gills",
+        "Commensalism, where only the client fish receives energetic benefits",
+        "Antagonistic parasitism, where the wrasse bites off pieces of living muscle tissue"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "What is the primary ecological defense function of glandular trichomes covering the foliage of many plants?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Deterring herbivorous insects through mechanical obstruction and sticky chemical exudates",
+        "Accelerating the evaporation of excess groundwater through modified stomatal pores",
+        "Attracting parasitic nematodes to fertilize the rhizosphere with organic nitrogen",
+        "Anchoring fragile climbing stems against violent tropical cyclone winds through aerial rootlets"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "How do condensed tannins in oak leaves protect the tree against folivorous herbivores?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "By binding and precipitating dietary proteins, drastically reducing digestibility",
+        "By generating high concentrations of lethal cyanide gas upon leaf contact",
+        "By causing fatal cardiac arrhythmias through inhibition of sodium channels",
+        "By attracting predatory wasps that systematically devour unhatched insect pupae"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Which bird behavior exemplifies obligate interspecific brood parasitism?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "The common cuckoo laying eggs in the nests of smaller songbirds for foster rearing",
+        "The bald eagle stealing fish from ospreys during mid-air flight maneuvers",
+        "The emperor penguin incubating an egg on its feet through the Antarctic winter",
+        "The European starling gathering in dense communal winter roosts of tens of thousands of individuals"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What mathematical relationship defines Net Primary Productivity (NPP) in terms of Gross Primary Productivity (GPP) and autotrophic respiration (Ra)?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "NPP equals GPP minus Ra",
+        "NPP equals GPP plus Ra",
+        "NPP equals GPP divided by Ra",
+        "NPP equals Ra minus GPP"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "According to Raymond Lindeman's trophic efficiency rule, approximately what percentage of energy is transferred from one trophic level to the next?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Roughly ten percent",
+        "Roughly fifty percent",
+        "Nearly ninety percent",
+        "Exactly one percent"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Why is an ecological pyramid of energy always upright and never inverted in any functional ecosystem?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "The Second Law of Thermodynamics dictates progressive energy loss as heat at each transfer",
+        "Primary consumers always outnumber primary producers in every stable ecosystem",
+        "Apex predators have higher reproductive rates than all lower trophic levels combined",
+        "Decomposers recycle one hundred percent of dissipated metabolic heat back into high-energy chemical bonds"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "In which ecosystem can an inverted ecological pyramid of biomass occur, where consumer biomass exceeds producer biomass at a given snapshot in time?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Open pelagic marine waters with fast-turnover phytoplankton",
+        "Temperate deciduous forests with massive oak and beech trees",
+        "Tropical grasslands with vast herds of migratory ungulates",
+        "Arctic tundra dominated by slow-growing dwarf willows and lichens"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which enzyme complex, irreversibly inhibited by molecular oxygen, catalyzes biological nitrogen fixation of atmospheric N2 into ammonia?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Nitrogenase",
+        "RuBisCO",
+        "Nitrate reductase",
+        "DNA polymerase"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Which genus of chemolithoautotrophic bacteria oxidizes nitrite into nitrate during the second stage of nitrification?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Nitrobacter",
+        "Nitrosomonas",
+        "Rhizobium",
+        "Clostridium"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Under what environmental conditions do denitrifying bacteria convert soil nitrates back into gaseous dinitrogen?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Anaerobic or waterlogged soils with available organic carbon",
+        "Hyper-arid desert soils with maximum exposure to atmospheric oxygen",
+        "Glacial ice surfaces subjected to intense ultraviolet radiation",
+        "High-salinity oceanic hydrothermal vents lacking organic matter"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "What distinguishes the global phosphorus cycle from the carbon and nitrogen biogeochemical cycles?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "It lacks a significant atmospheric gaseous phase and relies on sedimentary rock weathering",
+        "It is driven entirely by lightning strikes ionizing deep underground aquifers",
+        "It circulates exclusively through animal respiration without entering plant roots",
+        "It is confined to volcanic fumaroles without any interaction with the global oceans"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "How does increased absorption of anthropogenic atmospheric CO2 by the oceans impair marine calcifying organisms?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "It lowers seawater pH and reduces the saturation state of carbonate ions needed for shells",
+        "It completely depletes dissolved molecular nitrogen required for coral skeletal protein synthesis",
+        "It increases oceanic salinity to levels that crystallize marine invertebrate cell walls",
+        "It precipitates all dissolved iron into insoluble metal sheets on the ocean floor"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "What biochemical process converts organic nitrogen from dead organisms and excreta into inorganic ammonium ions?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Ammonification or mineralization",
+        "Biological nitrogen fixation",
+        "Industrial Haber-Bosch synthesis",
+        "Anaerobic denitrification"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which planetary reservoir holds the largest quantity of active carbon in the global carbon cycle over geological timescales?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Sedimentary carbonate rocks and deep ocean waters",
+        "The terrestrial leaf litter of boreal forests",
+        "The tropospheric gas column above the continents",
+        "The global biomass of soil-dwelling earthworms"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "What metabolic capability fundamentally defines a photoautotrophic primary producer?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Synthesizing organic molecules from inorganic carbon dioxide using light energy",
+        "Consuming herbivorous insects to assimilate essential amino acids and lipids",
+        "Fermenting decayed wood tissue in complete darkness to generate methane",
+        "Absorbing preformed ATP directly from rainwater percolating through soil pores"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What process causes persistent, fat-soluble toxins like DDT or methylmercury to reach their highest concentrations in apex predators?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Biomagnification along successive trophic levels",
+        "Eutrophication of stagnant coastal wetlands",
+        "Atmospheric distillation across ocean basins",
+        "Rapid metabolic catabolism in primary consumer liver tissue"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "What sequence of events causes hypoxia and dead zones in aquatic ecosystems following excessive agricultural runoff of nitrogen and phosphorus?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Algal blooms proliferate, then die and decompose, consuming dissolved oxygen",
+        "Plants absorb all dissolved oxygen directly through their roots during the day",
+        "Excess phosphorus poisons fish gills, causing instantaneous physical suffocation",
+        "Nitrates evaporate rapidly into clouds, depleting water column volume"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "How do detritivores like earthworms differ in their feeding mode from saprotrophic decomposers like fungi?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Detritivores ingest chunks of dead matter, whereas saprotrophs secrete enzymes for external digestion",
+        "Detritivores feed exclusively on living green plants, whereas saprotrophs consume animal bone",
+        "Detritivores are microscopic unicellular bacteria, whereas saprotrophs are large vertebrates",
+        "Detritivores fix atmospheric nitrogen, whereas saprotrophs absorb gaseous carbon monoxide"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which habitat condition initiates primary ecological succession?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "A newly formed volcanic lava flow completely devoid of soil and organic matter",
+        "An abandoned agricultural corn field covered with weed seeds and rich loam",
+        "A temperate pine forest where a crown fire destroyed the canopy but spared the soil",
+        "A riverbank where a seasonal flood washed away annual grasses but left root systems"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which organisms typically act as pioneer species on bare rock surfaces during early primary succession?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Crustose lichens and bryophyte mosses",
+        "Deep-rooted oak and hickory hardwood trees",
+        "Insectivorous sundews and pitcher plants",
+        "Clonal prairie grasses and leguminous shrubs"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Which event typically initiates secondary ecological succession rather than primary succession?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "A wildfire burning a mixed coniferous-deciduous forest",
+        "The gradual retreat of a continental ice sheet exposing scoured bedrock",
+        "The emergence of a brand-new oceanic volcanic island above sea level",
+        "The deposition of completely sterile crushed rock tailings from a deep mine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "In Connell and Slatyer's ecological succession models, what defines the facilitation mechanism?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Early colonizers modify the environment, making it more suitable for subsequent species",
+        "Early colonizers prevent any other species from establishing until disturbance kills them",
+        "Early species have no effect on later species, which simply tolerate harsher conditions",
+        "Later species actively pollinate pioneer shrubs to accelerate canopy closure"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "Under the inhibition model of succession, how do established pioneer species affect potential later colonizers?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "They suppress and prevent the establishment of later species until a disturbance removes them",
+        "They manufacture specialized nutrients required by late-successional climax trees",
+        "They release volatile pheromones that attract seed-dispersing frugivorous birds",
+        "They provide shade and frost protection that accelerates hardwood seedling germination"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "In classical ecological theory, what is a climax community?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "A stable, self-perpetuating community in equilibrium with prevailing regional climate",
+        "An unstable ephemeral assemblage dominated by r-selected annual pioneer weeds",
+        "An artificial monoculture maintained exclusively through repeated pesticide applications",
+        "A transitional ecotone located permanently between two divergent biomes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "What does Joseph Connell's Intermediate Disturbance Hypothesis predict regarding species diversity in a community?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Species diversity peaks at moderate frequencies and intensities of environmental disturbance",
+        "Species richness reaches its absolute maximum when disturbance is completely absent for millennia",
+        "Extreme and continuous catastrophe maximizes diversity by generating limitless open niches",
+        "Biological diversity is completely unaffected by physical disturbance regimes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "What adaptation is exhibited by serotinous pine cones, such as those of the lodgepole pine?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "They remain sealed with resin until the intense heat of a wildfire triggers seed release",
+        "They germinate while still attached to the parent branch before dropping into snow",
+        "They depend on subterranean burrowing rodents to crack open their woody scales",
+        "They float on oceanic salt currents for years before rooting on sandy beaches"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "In the MacArthur-Wilson equilibrium theory of island biogeography, which two factors primarily determine an island's equilibrium species richness?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Island area and distance from the mainland source pool",
+        "Mean annual ocean wave height and tidal amplitude",
+        "The depth of subterranean magma chambers beneath the island",
+        "The geological presence of limestone karst cave systems"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "According to Norman Myers' definition, what two criteria qualify a biogeographic region as a global biodiversity hotspot?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "At least 1,500 endemic vascular plant species and the loss of at least 70% of primary native vegetation",
+        "At least 10,000 endemic vertebrate wildlife species living in an entirely tropical equatorial rainforest climate",
+        "The presence of active volcanoes and continuous coral reefs around its borders",
+        "A human population density of less than one person per square kilometer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What is the main conservation objective of establishing ecological corridors between fragmented habitat patches?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Facilitating individual dispersal, gene flow, and seasonal migrations between isolated populations",
+        "Increasing the proportion of harsh edge habitat relative to protected core reserve area",
+        "Trapping all wild animals in a narrow enclosed channel for easier veterinary monitoring",
+        "Preventing native mammalian predators from chasing migratory ungulates across fragmented landscapes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "What dangerous feedback loop defines an extinction vortex in conservation genetics?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Small population size accelerates inbreeding and genetic drift, depressing fitness and shrinking size further",
+        "High genetic diversity triggers severe outbreeding depression that sterilizes all offspring",
+        "Excessively large population density leads to ferocious intra-species competition that completely halts reproduction",
+        "Hybridization between two unrelated genera causes immediate lethal polyploidy in embryos"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Which IUCN Red List category signifies that a species faces an extremely high risk of extinction in the wild in the immediate future?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Critically Endangered",
+        "Vulnerable or Near Threatened",
+        "Least Concern",
+        "Data Deficient"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What catastrophic ecological outcome resulted from the accidental introduction of the brown tree snake (Boiga irregularis) to Guam?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "The local extirpation of nearly all native forest bird species lacking anti-predator defenses",
+        "The complete ecological replacement of coastal mangrove forests by invasive freshwater cattails",
+        "A dramatic population explosion of native fruit bats due to snake venom immunity",
+        "The rapid extinction of all marine coral reef polyps around the island"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "When a continuous pristine rainforest is dissected into small fragments, what microclimatic shifts occur along the newly created forest edges?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Increased solar radiation, higher ambient temperatures, and desiccating wind exposure",
+        "Drastic cooling with permanent year-round frost and heavy snowpack accumulation",
+        "Complete darkness caused by immediate collapse of the surrounding canopy trees",
+        "Massive drops in surface wind velocity accompanied by permanent hundred percent humidity"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1115,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel biome terrestre est caractérisé par un pergélisol continu, de très basses températures et des arbustes nains ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "La toundra",
+          "La prairie tempérée",
+          "Le maquis méditerranéen",
+          "La savane tropicale"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quel biome constitue la plus vaste formation forestière terrestre continue de la planète, dominée par des conifères ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "La taïga ou forêt boréale",
+          "La forêt tempérée décidue",
+          "La forêt tropicale humide",
+          "La prairie alpine"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel phénomène saisonnier caractérise principalement les arbres dominants des forêts tempérées caducifoliées avant l'hiver ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "L'abscission foliaire",
+          "La sécrétion continue de résine",
+          "La dormance racinaire complète",
+          "Le creusement du tronc"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Pourquoi les sols des forêts tropicales humides sont-ils pauvres en nutriments malgré une biomasse colossale ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "L'assimilation rapide par les plantes et le lessivage épuisent le sol",
+          "Les températures souterraines glaciales bloquent la décomposition",
+          "Des conditions anoxiques empêchent la minéralisation fongique",
+          "Une forte salinité détruit tous les sites d'échange de cations"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quel biome présente une canopée clairsemée au-dessus d'un tapis continu d'herbacées et dépend des feux saisonniers réguliers ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "La savane tropicale",
+          "La forêt tempérée humide",
+          "La taïga boréale",
+          "Le désert polaire"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quelle adaptation permet à de nombreux arbustes du chaparral de se régénérer promptement après un incendie récurrent ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Des graines sérotineuses activées par le feu et des lignotubers",
+          "Une transpiration foliaire continue par de larges limbes",
+          "Une dormance bulbaire souterraine durant plusieurs siècles",
+          "Des racines adventices aériennes captant la vapeur d'eau"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel ordre de sol, remarquable pour son horizon superficiel sombre et riche en matière organique, caractérise les steppes ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Les mollisols",
+          "Les oxisols",
+          "Les aridisols",
+          "Les gélisols"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quel seuil climatologique fondamental définit l'appartenance d'une région au biome désertique ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Des précipitations annuelles inférieures à 250 millimètres",
+          "Des températures estivales moyennes dépassant 45 degrés Celsius",
+          "Une absence totale de couverture nuageuse durant la nuit",
+          "Des rafales de vent permanent balayant la surface l'hiver"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Comment le métabolisme acide crassulacéen (CAM) permet-il aux plantes succulentes de limiter leurs pertes hydriques ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "En fixant le dioxyde de carbone sous forme d'acides organiques la nuit",
+          "En libérant de l'oxygène en continu durant les heures de plein jour",
+          "En maintenant les lenticelles épidermiques hermétiquement closes",
+          "En réalisant la fixation du carbone exclusivement dans les racines"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Où se situe la plus vaste bande de forêt tempérée humide de la planète ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "La côte nord-ouest pacifique de l'Amérique du Nord",
+          "L'intérieur continental central du bouclier eurasien",
+          "La bordure nord-saharienne le long de la bande sahélienne",
+          "L'extrémité méridionale du plateau continental africain"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel facteur abiotique dicte la limite altitudinale supérieure de la forêt en milieu alpin ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Une chaleur saisonnière insuffisante pour édifier des tissus ligneux",
+          "Une concentration excessive d'oxygène atmosphérique en altitude",
+          "Une accumulation nivale étouffant les aiguilles photosynthétiques",
+          "Une compétition féroce exercée par les graminées de basse plaine"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Comment les orchidées et broméliacées épiphytes obtiennent-elles eau et minéraux au sommet de la canopée tropicale ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Par les précipitations, l'humidité ambiante et les poussières",
+          "En prélevant la sève brute dans les vaisseaux ligneux de l'arbre",
+          "Grâce à des cordons mycorhiziens plongeant jusqu'au sol forestier",
+          "En absorbant les exsudats de sève suintant des morsures d'insectes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Lequel des déserts suivants est classé comme un désert froid continental plutôt que subtropical chaud ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Le désert de Gobi",
+          "Le désert de Sonora",
+          "Le désert des Mojaves",
+          "Le désert du Thar"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quel type de sol caractéristique, marqué par un lessivage acide et un horizon supérieur gris cendré, domine la taïga ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Les podzols ou spodosols",
+          "Les tchernozioms ou terres noires",
+          "Les vertisols à argiles gonflantes",
+          "Les oxisols riches en aluminium"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Pourquoi les écosystèmes de la toundra arctique présentent-ils une faible résilience face aux perturbations humaines ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Des rythmes métaboliques lents et une faible redondance fonctionnelle",
+          "Une minéralisation microbienne trop rapide épuisant le substrat",
+          "Une évaporation annuelle extrême provoquant la salinisation du sol",
+          "Une prédation incessante décimant les consommateurs primaires"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Dans la hiérarchie écologique, quel niveau regroupe l'ensemble des populations de différentes espèces interagissant dans une zone ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "La communauté biologique",
+          "La population locale",
+          "Le paysage abiotique",
+          "Le biome régional"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quelle composante essentielle distingue un écosystème d'une communauté biologique ou biocénose ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "L'inclusion des facteurs physico-chimiques abiotiques du milieu",
+          "La restriction exclusive aux végétaux autotrophes chlorophylliens",
+          "L'exclusion des micro-organismes décomposeurs et des virus",
+          "L'obligation de posséder des frontières géographiques étanches"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quel terme écologique désigne une zone de transition progressive entre deux communautés biologiques ou biomes adjacents ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Un écotone",
+          "Un écotype",
+          "Une guilde écologique",
+          "Un refuge endémique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel concept décrit les conditions environnementales modifiées et la composition spécifique propre à la frontière de deux habitats ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "L'effet de lisière",
+          "L'effet fondateur",
+          "L'effet d'étranglement",
+          "L'effet de sauvetage"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Qu'englobe la biosphère terrestre dans son acception globale ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "L'ensemble de tous les écosystèmes planétaires abritant la vie",
+          "La couche haute de l'atmosphère où circulent des spores fongiques",
+          "L'écorce rocheuse profonde renfermant des hydrocarbures fossiles",
+          "Les calottes polaires contrôlant l'albédo solaire de la planète"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Qu'est-ce qui détermine principalement la répartition géographique des grands biomes terrestres sur le globe ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Les régimes régionaux de température et de précipitations annuelles",
+          "Le flux géothermique profond traversant les plaques continentales",
+          "Les variations d'intensité du champ géomagnétique planétaire",
+          "Les voies de migration historiques des tribus hominidées anciennes"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "En écologie des communautés, qu'appelle-t-on une guilde ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Un groupe d'espèces exploitant le même type de ressources de façon analogue",
+          "Une famille botanique partageant une symétrie florale rigoureusement identique",
+          "Un groupe d'oiseaux migrateurs voyageant de concert le long d'un couloir aérien",
+          "Un consortium symbiotique entre algues et champignons formant un thalle unique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel critère est requis pour qu'un ensemble d'organismes forme formellement une population biologique ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Appartenir à la même espèce et occuper le même espace au même moment",
+          "Consommer strictement les mêmes proies au fil de toutes les saisons",
+          "Posséder un patrimoine génétique rigoureusement identique sur chaque locus",
+          "Effectuer une migration transcontinentale coordonnée deux fois par an"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Lequel des éléments suivants est catégorisé comme un facteur biotique au sein d'un écosystème ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Les bactéries symbiotiques fixatrices d'azote",
+          "Le potentiel hydrogène de la solution du sol",
+          "Le dioxyde de carbone atmosphérique dissous",
+          "Le rayonnement solaire photosynthétiquement actif"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "En écologie du paysage, quel terme désigne l'élément continu et dominant qui enveloppe les îlots d'habitats fragmentés ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "La matrice",
+          "Le corridor",
+          "Le pas japonais",
+          "L'écocline"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quel modèle mathématique décrit la croissance d'une population placée dans des conditions idéales aux ressources illimitées ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "La croissance exponentielle",
+          "La croissance logistique",
+          "La décroissance linéaire",
+          "La stabilisation hyperbolique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Que représente le paramètre K dans l'équation classique de croissance logistique de Verhulst ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La taille maximale de population que le milieu peut soutenir durablement",
+          "Le seuil minimal évitant une dépression de consanguinité irréversible",
+          "Le taux intrinsèque d'accroissement par tête en l'absence de concurrence",
+          "L'intervalle de temps séparant les géniteurs de leur descendance adulte"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Lequel des facteurs limitants suivants agit de manière dépendante de la densité sur une population sauvage ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "La transmission d'une maladie infectieuse",
+          "La retombée destructrice de cendres volcaniques",
+          "Une gelée tardive printanière imprévue",
+          "Une onde de submersion marine violente"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel événement illustre une régulation indépendante de la densité sur l'effectif d'une population ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Une sécheresse sévère tarissant les points d'eau saisonniers",
+          "Des affrontements territoriaux pour les cavités de nidification",
+          "Une transmission accrue de vers nématodes intestinaux",
+          "Une famine due au surpâturage local des graminées tendres"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quel trait d'histoire de vie caractérise classiquement une espèce à stratégie r ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Une progéniture nombreuse et minuscule sans investissement parental",
+          "Une maturité sexuelle très tardive avec un sevrage prolongé",
+          "Un investissement énergétique maternel colossal par petit",
+          "Une longue espérance de vie adulte avec pontes répétées"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel animal représente un exemple classique d'organisme à stratégie démographique K ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "L'éléphant de savane africain",
+          "Le criquet pèlerin grégaire du désert",
+          "L'huître plate atlantique",
+          "La mouche domestique commune"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quel profil caractérise une courbe de survie de type I, telle qu'observée chez les humains et les grands mammifères ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Une forte survie juvénile avec une mortalité concentrée en fin de vie",
+          "Un taux de mortalité constant frappant indifféremment chaque classe d'âge",
+          "Une hécatombe juvénile précoce suivie d'une stabilisation adulte",
+          "Des pics de mortalité périodiques calqués sur des mues successives"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quel organisme présente typiquement une courbe de survie de type II, avec un taux de mortalité constant à tout âge ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Les passereaux adultes et les petits lézards",
+          "Les poissons osseux pélagiques libérant des millions d'œufs",
+          "Les séquoias géants des pentes montagneuses humides",
+          "Les bivalves marins expulsant leurs larves dans le plancton"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Pourquoi les invertébrés marins comme les huîtres affichent-ils une courbe de survie de type III ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Les larves subissent une mortalité massive, mais les rescapés vivent longtemps",
+          "Les adultes meurent tous sitôt leur première ponte accomplie",
+          "Une prédation permanente frappe également tous les stades de développement",
+          "Les pathologies n'infectent que les géniteurs pleinement matures"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Dans la méthode de capture-marquage-recapture de Lincoln-Petersen, que calcule-t-on à partir des individus marqués recapturés ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La taille totale de la population",
+          "La productivité primaire nette",
+          "La capacité de charge du milieu",
+          "Le rayon moyen de dispersion"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel phénomène survient lorsque la valeur sélective des individus diminue quand la densité passe sous un seuil critique ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "L'effet Allee",
+          "Le relâchement compétitif",
+          "L'enrichissement trophique",
+          "Le déplacement de caractères"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Dans une table de survie démographique, qu'appelle-t-on une cohorte ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Un groupe d'individus nés au cours du même intervalle de temps",
+          "Un groupe d'espèces occupant des niches écologiques indiscernables",
+          "Un ensemble de prédateurs ciblant la même population de proies",
+          "Un rassemblement d'oiseaux migrant vers le même quartier d'hivernage"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Comment Richard Levins a-t-il défini une métapopulation dans son modèle théorique de 1969 ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Une population de populations locales reliées par une dispersion occasionnelle",
+          "Un rassemblement reproducteur panmictique à l'échelle d'un continent entier",
+          "Un ensemble de clones stériles incapables de recombinaison génétique",
+          "Une zone d'hybridation permanente et stable entre deux sous-espèces"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Dans le modèle démographique source-puits de Pulliam, quelle propriété caractérise un habitat qualifié de puits ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "La reproduction locale ne compense pas la mortalité sans immigration",
+          "L'émigration dépasse systématiquement l'immigration locale chaque saison",
+          "Les ressources disponibles par tête y sont les plus abondantes du paysage",
+          "Les prédateurs naturels y sont exclus par des barrières physiques"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Lorsqu'une population atteint la capacité de charge K de son milieu en régime logistique, vers quelle valeur tend dN/dt ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Zéro",
+          "Plus l'infini",
+          "Moins un",
+          "La valeur de r"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Que stipule le principe d'exclusion compétitive de Gause concernant deux espèces rivalisant pour la même ressource limitante ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Elles ne peuvent coexister durablement si les autres facteurs restent constants",
+          "Elles s'hybrideront inévitablement pour donner naissance à une lignée généraliste",
+          "L'une des deux espèces mutera en un parasite chimiotrophe de sa concurrente",
+          "Les deux populations oscilleront en parfaite synchronie sans mortalité"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelle est la différence fondamentale entre la niche potentielle d'une espèce et sa niche réalisée ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "La niche réalisée est restreinte par les interactions biotiques comme la compétition",
+          "La niche potentielle ne concerne que les micro-habitats strictement souterrains",
+          "La niche réalisée n'apparaît que lorsque tous les prédateurs naturels sont éliminés",
+          "La niche potentielle nécessite l'intervention des pratiques agricoles humaines"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel mécanisme écologique Robert MacArthur a-t-il mis en évidence chez cinq fauvettes vivant dans les mêmes épicéas ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Un partage des ressources par différenciation spatiale dans la couronne des arbres",
+          "Une exclusion compétitive totale menant quatre espèces à l'extinction locale",
+          "Un mutualisme obligatoire fondé sur le nourrissage croisé des oisillons",
+          "Une manipulation parasitaire de la ponte des fauvettes par des mouches à scie"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quel processus évolutif survient lorsque des traits morphologiques divergent davantage en sympatrie qu'en allopatrie chez des espèces rivales ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Le déplacement de caractères",
+          "La sélection stabilisante",
+          "L'introgression adaptative",
+          "La dérive directionnelle"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Qu'est-il advenu de la diversité sur l'estran rocheux lorsque Robert Paine a retiré l'étoile de mer prédatrice Pisaster ochraceus ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "La diversité a chuté car la moule bleue a monopolisé l'espace disponible",
+          "La diversité des algues a bondi suite à l'éradication des oursins brouteurs",
+          "Les balanes se sont diversifiées en dizaines d'espèces endémiques en quelques mois",
+          "La biomasse des éponges s'est effondrée à cause d'une pullulation de vers plats"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Comment définit-on formellement une espèce clé de voûte en écologie des communautés ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Une espèce dont l'impact sur la communauté est disproportionné par rapport à sa biomasse",
+          "L'espèce unique qui rassemble la plus grande biomasse brute d'un écosystème",
+          "Le producteur primaire générant le rendement énergétique le plus élevé par hectare",
+          "Un charognard strict se nourrissant exclusivement de carcasses de vertébrés"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel animal constitue un ingénieur écologique allogénique modifiant mécaniquement son environnement abiotique ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le castor d'Amérique du Nord",
+          "Le loup gris d'Eurasie",
+          "La loutre de mer du Pacifique",
+          "Le pygargue à tête blanche"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quel organisme agit comme un ingénieur écologique autogénique en modifiant le milieu par sa propre structure vivante ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Les coraux constructeurs de récifs",
+          "Les vers de terre forant le sol forestier",
+          "Les fourmis charpentières creusant le bois",
+          "Les sangliers retournant la litière forestière"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quelle cascade trophique a été observée à Yellowstone après la réintroduction du loup gris en 1995 ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "La baisse du broutage des wapitis a permis la reprise des saules et stabilisé les berges",
+          "Les colonies de castors ont disparu sous l'effet d'une prédation accrue des loups",
+          "Les populations de coyotes ont décuplé, éliminant les oiseaux nichant au sol",
+          "Les troupeaux de bisons ont déserté les plaines pour se réfugier en haute montagne"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "En écologie trophique, qu'est-ce qui distingue le contrôle « top-down » du contrôle « bottom-up » ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Le top-down dépend des prédateurs, tandis que le bottom-up dépend des ressources et producteurs",
+          "Le top-down n'agit qu'en mer, tandis que le bottom-up s'applique aux milieux terrestres",
+          "Le top-down désigne le flux solaire, tandis que le bottom-up renvoie à la géothermie",
+          "Le top-down régit la décomposition, tandis que le bottom-up dicte la dérive génétique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Que soutient l'hypothèse de la Terre verte formulée par Hairston, Smith et Slobodkin (HSS) ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Les prédateurs limitent les herbivores, évitant l'épuisement de la biomasse végétale",
+          "Les herbivores broutent uniformément la végétation jusqu'à intoxication par tanins",
+          "L'énergie solaire est si abondante que les plantes ne manquent jamais de minéraux",
+          "Les champignons saprotrophes fournissent tout le carbone gazeux utile aux plantes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Que se passe-t-il lors d'une compétition apparente entre deux proies qui ne se disputent aucune ressource ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "La hausse d'une proie stimule un prédateur commun qui décime alors la seconde proie",
+          "Les deux espèces s'affrontent violemment pour conquérir les mêmes sites de ponte",
+          "L'une des deux proies sécrète une toxine empoisonnant la plante hôte de sa voisine",
+          "Les deux proies imitent leurs chants nuptiaux respectifs, perturbant la reproduction"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Par contraste avec une espèce clé de voûte, comment se caractérise une espèce dominante dans une communauté ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Elle possède la plus forte abondance ou biomasse, façonnant le milieu par son volume",
+          "Elle occupe invariablement le sommet du réseau trophique en tant qu'hypercarnivore",
+          "Elle se reproduit exclusivement par reproduction asexuée et clonage végétatif",
+          "Elle présente le cycle de vie le plus court parmi tous les membres du peuplement"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quelles composantes écologiques l'indice de diversité de Shannon-Wiener combine-t-il pour quantifier la biodiversité ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "La richesse spécifique et l'équitabilité des abondances",
+          "L'hétérozygotie génétique et la vitesse de dispersion",
+          "La biomasse trophique et le métabolisme basal moyen",
+          "La densité de population et la surface de distribution"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Qu'implique le concept de redondance fonctionnelle pour la stabilité d'un écosystème ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Plusieurs espèces exercent un rôle analogue, amortissant l'impact des extinctions",
+          "Chaque espèce assure une fonction biochimique strictement exclusive et irremplaçable",
+          "La disparition d'une seule population entraîne obligatoirement l'effondrement global",
+          "La biodiversité réduit la productivité en générant des interférences compétitives"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quelle interaction biologique illustre un mutualisme obligatoire où aucun des deux partenaires ne peut survivre seul ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Les coraux bâtisseurs et leurs dinoflagellés endosymbiotiques",
+          "Les piquebœufs cherchant des tiques sur les buffles africains",
+          "Les abeilles domestiques butinant diverses fleurs des prés",
+          "Les bernard-l'ermite logeant dans des coquilles de gastéropodes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quels sont les deux principaux groupes d'organismes dont l'association symbiotique forme un lichen ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Un champignon mycobiote et une algue ou cyanobactérie photobiote",
+          "Une mousse bryophyte et une actinobactérie endophyte filamenteuse",
+          "Une plantule de gymnosperme et un basidiomycète ectomycorhizien",
+          "Un polype corallien colonial et une chlorophyte verte endolithe"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Dans une symbiose mycorhizienne, que fournit principalement la plante à son champignon en échange de minéraux et d'eau ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Des glucides carbonés issus de la photosynthèse foliaire",
+          "De l'azote gazeux atmosphérique fixé par ses chloroplastes",
+          "Des molécules de lignine consolidant les parois sporales",
+          "Des terpènes répulsifs éloignant les nématodes du sol"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quelle relation fournit un exemple classique de commensalisme, où une espèce tire profit de l'hôte sans l'affecter ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Les orchidées épiphytes ancrées sur les branches hautes d'un arbre",
+          "Les ténias absorbant le chyme alimentaire dans l'intestin d'un mammifère",
+          "Les bactéries Rhizobium hébergées dans les nodosités de légumineuses",
+          "Les lions chassant en meute les gnous dans les plaines découvertes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "En quoi un parasitoïde diffère-t-il fondamentalement d'un parasite classique ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "La larve parasitoïde dévore et tue systématiquement son hôte à terme",
+          "Le parasitoïde est incapable de reproduction sexuée à tous les stades",
+          "Le parasitoïde s'attaque uniquement à la sève xylémienne des végétaux",
+          "Le parasitoïde apporte des vitamines essentielles améliorant la survie de l'hôte"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Qu'est-ce qui définit le mimétisme batésien en écologie évolutive ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Une espèce inoffensive et comestible imite l'aspect d'une espèce toxique",
+          "Plusieurs espèces non comestibles convergent vers un signal d'alerte commun",
+          "Un prédateur prend l'apparence d'une fleur inerte pour piéger des pollinisateurs",
+          "Une plante émet des phéromones de guêpe femelle pour assurer sa pollinisation"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Lequel des exemples suivants illustre le mimétisme müllérien ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Deux papillons Heliconius toxiques distincts partageant les mêmes motifs alaires",
+          "Un syrphe inoffensif arborant des rayures jaunes et noires semblables à celles d'un frelon",
+          "Une baudroie remuant son leurre charnu dorsal pour attirer de petits poissons crédules",
+          "Un lézard cornu des sables se fondant à la perfection sur les graviers d'un oued"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle est la fonction écologique principale de la coloration aposématique chez des grenouilles dendrobates ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Avertir les prédateurs d'une toxicité, d'un goût repoussant ou d'un venin cutané",
+          "Capter le rayonnement infrarouge pour accélérer la motricité musculaire",
+          "Se fondre mimétiquement dans les pétales vifs pour échapper aux rapaces",
+          "Guider les congénères sur de longues distances par des signaux nuptiaux"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Pourquoi le gui (Viscum album) est-il classé comme un hémiparasite et non un holoparasite ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Il réalise la photosynthèse mais prélève l'eau et les sels minéraux de son hôte",
+          "Il parasite des insectes au stade larvaire avant de développer des feuilles vertes",
+          "Il ne prélève que les pellicules d'écorce morte sans toucher aux vaisseaux",
+          "Il a besoin de deux arbres hôtes distincts pour accomplir son cycle biologique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quelle classe de défenses chimiques végétales regroupe la nicotine, la morphine, la caféine et l'atropine ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Les alcaloïdes azotés",
+          "Les cires cuticulaires lipidiques",
+          "Les polysaccharides pectiques",
+          "Les lignines structurelles"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Comment les champignons endophytes clavicipitacés profitent-ils aux graminées fourragères comme la fétuque ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "En produisant des alcaloïdes répulsifs contre les insectes et brouteurs",
+          "En fixant directement le dioxyde de carbone durant les épisodes arides",
+          "En remplaçant les poils absorbants par des hyphes photosynthétiques",
+          "En convertissant les métaux lourds du sol en glucides simples nutritifs"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle interaction écologique s'établit entre les labres nettoyeurs et les grands poissons coralliens clients ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Un mutualisme où le labre mange des ectoparasites tandis que le client est assaini",
+          "Un parasitisme de couvée où le labre dépose ses œufs dans les ouïes du client",
+          "Un commensalisme où seul le grand poisson client tire un avantage substantiel",
+          "Un parasitisme virulent où le labre découpe des lambeaux de chair musculaire"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quelle est la fonction défensive principale des trichomes glandulaires couvrant le feuillage de nombreuses plantes ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Repousser les insectes par barrière physique et sécrétions collantes ou toxiques",
+          "Accélérer l'évapotranspiration foliaire lors des périodes de canicule intense",
+          "Attirer des nématodes parasites afin d'enrichir la rhizosphère en azote organique",
+          "Ancrer solidement les tiges contre les bourrasques grâce à des vrilles ligneuses"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Comment les tanins condensés des feuilles de chêne protègent-ils l'arbre contre les herbivores défoliateurs ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "En précipitant les protéines alimentaires, réduisant grandement la digestibilité",
+          "En libérant de fortes concentrations de cyanure gazeux au moindre contact",
+          "En provoquant des arrêts cardiaques foudroyants par blocage des canaux sodiques",
+          "En attirant des guêpes parasitoïdes qui dévorent les larves avant l'éclosion"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quel comportement aviaire illustre un parasitisme de couvée interspécifique obligatoire ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Le coucou gris déposant ses œufs dans les nids de passereaux nourriciers",
+          "Le pygargue dérobant en plein vol les poissons capturés par les balbuzards",
+          "Le manchot empereur couvant son œuf unique sur ses pattes durant l'hiver polaire",
+          "L'étourneau sansonnet formant d'immenses dortoirs communautaires crépusculaires"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle relation mathématique définit la productivité primaire nette (PPN) à partir de la productivité brute (PPB) et de la respiration autotrophe (Ra) ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "La PPN est égale à la PPB moins Ra",
+          "La PPN est égale à la PPB plus Ra",
+          "La PPN est égale à la PPB divisée par Ra",
+          "La PPN est égale à Ra moins la PPB"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Selon la règle d'efficience trophique de Raymond Lindeman, quelle fraction approximative d'énergie passe d'un niveau au suivant ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Environ dix pour cent",
+          "Environ cinquante pour cent",
+          "Près de quatre-vingt-dix pour cent",
+          "Exactement un pour cent"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Pourquoi une pyramide écologique des énergies est-elle toujours droite et jamais inversée dans un écosystème naturel ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Le deuxième principe de la thermodynamique impose une perte d'énergie sous forme de chaleur",
+          "Les consommateurs primaires sont toujours plus nombreux que les végétaux producteurs",
+          "Les superprédateurs ont un taux de natalité supérieur à celui de tous leurs subordonnés",
+          "Les décomposeurs réinjectent l'intégralité de la chaleur perdue dans les liaisons chimiques"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Dans quel écosystème peut-on observer une pyramide des biomasses inversée à un instant donné ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Les eaux pélagiques marines où le phytoplancton a un renouvellement ultrarapide",
+          "Les forêts tempérées décidues peuplées de chênes et de hêtres séculaires",
+          "Les savanes tropicales accueillant de vastes troupeaux d'ongulés migrateurs",
+          "La toundra arctique dominée par des saules nains et des lichens à croissance lente"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel complexe enzymatique, inhibé de façon irréversible par l'oxygène gazeux, catalyse la fixation biologique du N2 en ammoniac ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La nitrogénase",
+          "La RuBisCO",
+          "La nitrate réductase",
+          "L'ADN polymérase"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel genre de bactéries chimiolithoautotrophes oxyde les nitrites en nitrates lors de la seconde étape de nitrification ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Nitrobacter",
+          "Nitrosomonas",
+          "Rhizobium",
+          "Clostridium"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Dans quelles conditions environnementales les bactéries dénitrifiantes transforment-elles les nitrates en diazote gazeux ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Des sols anoxiques ou saturés d'eau riches en carbone organique",
+          "Des sols désertiques arides exposés à une aération maximale",
+          "Des glaciers polaires soumis à un intense rayonnement ultraviolet",
+          "Des cheminées hydrothermales hypersalines dépourvues de matière organique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Qu'est-ce qui distingue le cycle biogéochimique du phosphore de ceux du carbone et de l'azote ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "L'absence de réservoir gazeux atmosphérique et sa dépendance aux roches sédimentaires",
+          "Sa dépendance exclusive aux impacts de foudre ionisant les nappes phréatiques",
+          "Sa circulation restreinte aux animaux sans absorption par les racines végétales",
+          "Son confinement aux fumerolles volcaniques sans aucun transit par les océans"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Comment l'absorption accrue de CO2 anthropique par les océans nuit-elle aux organismes marins calcificateurs ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "En diminuant le pH et la concentration en ions carbonate utiles aux coquilles",
+          "En épuisant le diazote dissous indispensable à la trame protéique corallienne",
+          "En augmentant la salinité jusqu'à faire éclater les parois des invertébrés",
+          "En précipitant tout le fer dissous sous forme de plaques métalliques inertes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel processus biochimique transforme l'azote organique des cadavres et déjections en ions ammonium inorganiques ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "L'ammonification ou minéralisation",
+          "La fixation biologique du diazote",
+          "La synthèse industrielle de Haber-Bosch",
+          "La dénitrification anaérobie"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quel réservoir planétaire renferme la plus grande quantité de carbone à l'échelle des temps géologiques ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Les roches sédimentaires carbonatées et les profondeurs océaniques",
+          "La litière foliaire de surface des forêts boréales",
+          "La colonne d'air troposphérique au-dessus des continents",
+          "La biomasse mondiale des vers de terre et nématodes du sol"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelle capacité métabolique définit fondamentalement un producteur primaire photoautotrophe ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Synthétiser de la matière organique à partir de CO2 grâce à l'énergie lumineuse",
+          "Consommer des insectes phytophages pour acquérir des acides aminés essentiels",
+          "Fermenter le bois en décomposition dans l'obscurité pour produire du méthane",
+          "Absorber de l'ATP dissous transporté par l'eau d'infiltration du sol"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel processus fait que des polluants persistants liposolubles comme le DDT atteignent leurs teneurs maximales chez les superprédateurs ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La bioamplification le long de la chaîne trophique",
+          "L'eutrophisation des zones humides côtières stagnantes",
+          "La distillation atmosphérique entre bassins océaniques",
+          "Le catabolisme hépatique chez les consommateurs primaires"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quel enchaînement d'événements engendre l'hypoxie des plans d'eau après un ruissellement massif d'engrais agricoles azotés et phosphatés ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Une prolifération algale suivie de décomposition microbienne consommatrice d'oxygène",
+          "Les macrophytes absorbent tout l'oxygène dissous par leurs racines en journée",
+          "L'excès de phosphore colmate les ouïes des poissons, causant une asphyxie immédiate",
+          "Les nitrates s'évaporent vers l'atmosphère en asséchant la colonne d'eau"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Comment les détritivores comme les vers de terre diffèrent-ils des décomposeurs saprotrophes comme les champignons ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Les détritivores ingèrent la matière morte, alors que les saprotrophes sécrètent des enzymes externes",
+          "Les détritivores broutent des herbes vivantes, tandis que les saprotrophes rongent les os",
+          "Les détritivores sont des bactéries unicellulaires, tandis que les saprotrophes sont des vertébrés",
+          "Les détritivores fixent l'azote gazeux, tandis que les saprotrophes respirent du monoxyde de carbone"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quelle situation initiale amorce une succession écologique primaire ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Une coulée de lave volcanique récente totalement dépourvue de sol et de matière vivante",
+          "Une friche agricole abandonnée pourvue d'une riche réserve de graines et d'humus",
+          "Une pinède où un incendie a calciné la canopée en préservant le sol sous-jacent",
+          "Une berge inondée ayant perdu ses herbes de surface mais gardé ses réseaux racinaires"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quels organismes agissent classiquement comme espèces pionnières sur de la roche nue lors d'une succession primaire ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Les lichens crustacés et les mousses bryophytes",
+          "Les arbres feuillus à enracinement profond comme les chênes",
+          "Les plantes carnivores à pièges passifs des tourbières",
+          "Les graminées prairiales clonales et les arbustes légumineux"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quel événement déclenche typiquement une succession écologique secondaire plutôt que primaire ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Un feu de forêt ravageant un massif forestier sans anéantir le sol",
+          "Le recul d'un glacier continental découvrant un socle rocheux poli et nu",
+          "L'émergence d'une île volcanique sous-marine jaillissant au milieu de l'océan",
+          "Le déversement de stériles miniers concassés et stériles issus d'une mine profonde"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Dans les modèles de succession de Connell et Slatyer, que désigne le modèle de facilitation ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Les pionniers modifient le milieu en le rendant favorable aux espèces suivantes",
+          "Les pionniers empêchent l'installation d'autres taxons jusqu'à leur propre mort",
+          "Les pionniers n'ont aucun effet sur les arrivants qui tolèrent mieux le milieu",
+          "Les espèces tardives pollinisent activement les arbustes pionniers pour hâter la fermeture"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Selon le modèle d'inhibition de la succession, quel effet les espèces déjà installées exercent-elles sur les suivantes ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Elles suppriment et bloquent l'installation des nouveaux arrivants jusqu'à leur élimination",
+          "Elles synthétisent des minéraux précieux indispensables aux arbres du stade climacique",
+          "Elles émettent des phéromones attirant les oiseaux disperseurs de graines forestières",
+          "Elles procurent un ombrage protecteur favorisant la germination des glands de chêne"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "En écologie classique, qu'est-ce qu'une communauté climacique ou climax ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Une communauté stable et pérenne en équilibre avec le climat régional dominant",
+          "Un assemblage éphémère et précaire dominé par des adventices pionnières à stratégie r",
+          "Une monoculture artificielle maintenue uniquement par des intrants phytosanitaires",
+          "Un écotone de lisière fluctuant en permanence entre deux biomes dissemblables"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Que prédit l'hypothèse de la perturbation intermédiaire de Joseph Connell concernant la diversité d'un peuplement ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "La diversité culmine à des fréquences et des intensités moyennes de perturbation",
+          "La richesse spécifique est maximale en l'absence totale de perturbation pendant des millénaires",
+          "Les catastrophes extrêmes et ininterrompues dopent la diversité en créant des places vides",
+          "La diversité biologique est totalement insensible aux régimes de perturbations physiques"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quelle adaptation présentent les cônes sérotineux de résineux comme le pin tordu ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Ils restent scellés par la résine jusqu'à ce que la chaleur d'un incendie libère les graines",
+          "Ils germent sur les rameaux de l'arbre parent avant de tomber sur le manteau neigeux",
+          "Ils dépendent de rongeurs fouisseurs pour briser mécaniquement leurs écailles dures",
+          "Ils dérivent sur les courants marins pendant des années avant d'échouer sur une plage"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Dans la théorie de la biogéographie insulaire de MacArthur et Wilson, quels facteurs dictent la richesse spécifique à l'équilibre ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "La superficie de l'île et son degré d'isolement par rapport au continent",
+          "La hauteur moyenne des vagues côtières et l'amplitude des marées quotidiennes",
+          "La profondeur des chambres magmatiques souterraines situées sous l'île",
+          "La présence géologique de réseaux de grottes karstiques calcaires"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Selon la définition de Norman Myers, quels critères qualifient une région de point chaud de biodiversité ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Au moins 1 500 plantes vasculaires endémiques et au moins 70 % d'habitat naturel originel perdu",
+          "Au moins 10 000 espèces de vertébrés terrestres endémiques et un climat exclusivement équatorial",
+          "La présence conjointe de volcans actifs et de récifs coralliens ceinturant la côte",
+          "Une densité démographique humaine inférieure à un habitant par kilomètre carré"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel est l'objectif premier de l'aménagement de corridors écologiques entre îlots d'habitats fragmentés ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Faciliter la dispersion, le flux génique et les migrations saisonnières entre îlots",
+          "Augmenter la proportion d'effets de lisière au détriment du cœur de réserve préservé",
+          "Canaliser la faune dans un couloir étroit pour simplifier le suivi vétérinaire",
+          "Empêcher les prédateurs indigènes de poursuivre les ongulés à travers le paysage"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quelle boucle de rétroaction négative définit le tourbillon d'extinction en biologie de la conservation ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "La petite taille favorise consanguinité et dérive, réduisant la valeur sélective et les effectifs",
+          "Une diversité génétique excessive provoque une dépression d'exogamie stérilisant les petits",
+          "Une densité d'individus démesurée engendre des conflits territoriaux permanents bloquant la reproduction",
+          "L'hybridation entre deux genres distants déclenche une polyploïdie embryonnaire létale"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quelle catégorie de la Liste rouge de l'UICN indique qu'une espèce est confrontée à un risque d'extinction extrêmement élevé à l'état sauvage ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "En danger critique d'extinction",
+          "Vulnérable ou espèce quasi menacée",
+          "Préoccupation mineure",
+          "Données insuffisantes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel désastre écologique a résulté de l'introduction accidentelle de la couleuvre brune (Boiga irregularis) à Guam ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "L'extinction locale de la quasi-totalité des oiseaux forestiers indigènes sans défense",
+          "Le remplacement écologique total des palétuviers de la mangrove par des massettes d'eau douce",
+          "Une pullulation spectaculaire des chauves-souris frugivores devenues immunes au venin",
+          "La disparition subite de tous les polypes coralliens des récifs entourant l'île"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Lorsqu'une forêt tropicale continue est fragmentée, quelles modifications microclimatiques s'opèrent le long des nouvelles lisières ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Une hausse de l'ensoleillement, des températures plus élevées et un vent asséchant",
+          "Un refroidissement brutal avec gelées permanentes et formation d'un épais manteau neigeux",
+          "Une obscurité totale provoquée par l'affaissement instantané de la haute canopée",
+          "Une chute drastique de la vitesse du vent couplée à une humidité saturée permanente"
         ]
       }
     ]

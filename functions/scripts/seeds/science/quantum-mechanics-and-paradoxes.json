@@ -1,1106 +1,1111 @@
 {
   "name": "Quantum Mechanics & Paradoxes",
+  "nameFr": "Mécanique Quantique et Paradoxes",
   "slug": "quantum-mechanics-and-paradoxes",
   "category": "science",
+  "tags": [
+    "physics",
+    "quantum"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.623Z",
+  "created_at": "2026-11-03T01:22:03.824Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "In which year did Max Planck introduce energy quanta to explain black-body radiation?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "In 1900",
+        "In 1887",
+        "In 1913",
+        "In 1925"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "The 'ultraviolet catastrophe' exposed the failure of which classical radiation law at high frequencies?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "The Rayleigh–Jeans law",
+        "The Stefan–Boltzmann law",
+        "Wien's displacement law",
+        "Kirchhoff's law of thermal radiation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "How did Planck himself describe his quantum hypothesis?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "As an act of desperation",
+        "As a proof of God's design",
+        "As an obvious triumph",
+        "As a mere unit conversion"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "According to Planck's relation, the energy of a quantum of light equals Planck's constant multiplied by what?",
       "options": [
+        "Its frequency",
+        "Its wavelength",
+        "The speed of light squared",
+        "Its mass"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Since the 2019 redefinition of the SI, the exact value of Planck's constant has been used to define which base unit?",
+      "options": [
+        "The kilogram",
+        "The metre",
+        "The second",
+        "The kelvin"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The reduced Planck constant, written h-bar, equals Planck's constant divided by what?",
+      "options": [
+        "Two pi",
+        "Pi",
+        "Four pi",
+        "The speed of light"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "For which work was Albert Einstein awarded the Nobel Prize in Physics?",
+      "options": [
+        "His explanation of the photoelectric effect",
+        "Special relativity",
+        "General relativity",
+        "His theory of Brownian motion"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In the photoelectric effect, what happens if light below the metal's threshold frequency is made much brighter?",
+      "options": [
+        "Still no electrons are emitted",
+        "Electrons are emitted with more energy",
+        "Electrons escape after a short delay",
+        "The metal begins to emit X-rays"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What name is given to the minimum energy needed to remove an electron from the surface of a metal?",
+      "options": [
+        "The work function",
+        "The binding quantum",
+        "The ionic threshold",
+        "The Fermi gap"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which American physicist, initially sceptical, confirmed Einstein's photoelectric equation experimentally in the mid-1910s?",
+      "options": [
+        "Robert Millikan",
+        "Arthur Compton",
+        "Albert Michelson",
+        "Clinton Davisson"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In 1917, Einstein described which process that later became the operating principle of the laser?",
+      "options": [
+        "Stimulated emission",
+        "Spontaneous fission",
+        "Thermionic emission",
+        "Cherenkov radiation"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which year did Niels Bohr publish his quantized model of the hydrogen atom?",
+      "options": [
+        "In 1913",
+        "In 1900",
+        "In 1905",
+        "In 1927"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In the Bohr model, which quantity of the orbiting electron comes only in whole multiples of h-bar?",
+      "options": [
+        "Its angular momentum",
+        "Its electric charge",
+        "Its rest mass",
+        "Its linear speed"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The visible spectral lines of hydrogen form a series named after which Swiss schoolteacher?",
+      "options": [
+        "Johann Balmer",
+        "Theodore Lyman",
+        "Friedrich Paschen",
+        "Johannes Rydberg"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Bohr principle states that quantum predictions must match classical physics for very large quantum numbers?",
+      "options": [
+        "The correspondence principle",
+        "The complementarity principle",
+        "The equivalence principle",
+        "The exclusion principle"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Bohr principle holds that wave and particle descriptions are mutually exclusive yet both needed for a full account?",
+      "options": [
+        "Complementarity",
+        "Correspondence",
+        "Superposition",
+        "Relativity"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "According to Louis de Broglie, a particle's wavelength equals Planck's constant divided by what?",
+      "options": [
+        "Its momentum",
+        "Its kinetic energy",
+        "Its charge",
+        "Its spin"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In what form did Louis de Broglie first put forward matter waves in 1924?",
+      "options": [
+        "In his doctoral thesis",
+        "In a Solvay Conference lecture",
+        "In a letter to Einstein",
+        "In a popular science book"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which 1927 experiment confirmed matter waves by diffracting electrons off a nickel crystal?",
+      "options": [
+        "The Davisson–Germer experiment",
+        "The Franck–Hertz experiment",
+        "The Stern–Gerlach experiment",
+        "The Michelson–Morley experiment"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why can electron microscopes resolve far finer detail than light microscopes?",
+      "options": [
+        "Fast electrons have a much shorter wavelength",
+        "Electrons travel faster than light in a vacuum",
+        "Electrons have no mass to disturb the sample",
+        "Magnetic lenses are free of all aberrations"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In the Compton effect, what happens to an X-ray photon's wavelength after it scatters off an electron?",
+      "options": [
+        "It becomes longer",
+        "It becomes shorter",
+        "It stays exactly the same",
+        "It drops to zero"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "On which North Sea island, where he went to recover from hay fever, did Werner Heisenberg develop matrix mechanics in 1925?",
+      "options": [
+        "Heligoland",
+        "Wangerooge",
+        "Texel",
+        "Föhr"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which physicist recognised that the arrays in Heisenberg's 1925 paper were matrices and then developed the theory with Pascual Jordan?",
+      "options": [
+        "Max Born",
+        "Wolfgang Pauli",
+        "Arnold Sommerfeld",
+        "David Hilbert"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which year did Erwin Schrödinger publish his wave equation?",
+      "options": [
+        "In 1926",
+        "In 1913",
+        "In 1921",
+        "In 1935"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "At which Swiss Alpine resort did Schrödinger work out his wave equation over the Christmas holidays of 1925?",
+      "options": [
+        "Arosa",
+        "Zermatt",
+        "Davos",
+        "Gstaad"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What did Schrödinger show in 1926 about wave mechanics and Heisenberg's matrix mechanics?",
+      "options": [
+        "They are mathematically equivalent",
+        "Matrix mechanics contains an error",
+        "They predict different hydrogen spectra",
+        "Only wave mechanics handles spin"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Greek letter is conventionally used to denote the wave function?",
+      "options": [
+        "Psi",
+        "Lambda",
+        "Omega",
+        "Sigma"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "According to the Born rule, the probability of finding a particle at a point is given by what?",
+      "options": [
+        "The squared magnitude of the wave function there",
+        "The phase of the wave function there",
+        "The wave function's value itself",
+        "The slope of the wave function there"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In quantum mechanics, the Hamiltonian operator corresponds to which observable?",
+      "options": [
+        "The total energy",
+        "The position",
+        "The angular momentum",
+        "The electric charge"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which kind of abstract mathematical space are quantum states described?",
+      "options": [
+        "Hilbert space",
+        "Minkowski space",
+        "Riemann space",
+        "Euclidean space"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "For a particle trapped in a one-dimensional infinite square well, the allowed energies grow in proportion to what?",
+      "options": [
+        "The square of the quantum number",
+        "The quantum number itself",
+        "The square root of the quantum number",
+        "The cube of the quantum number"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the lowest possible energy of a quantum harmonic oscillator of angular frequency omega?",
+      "options": [
+        "Half of h-bar times omega",
+        "Exactly zero",
+        "Twice h-bar times omega",
+        "Ten times h-bar times omega"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In the 1922 Stern–Gerlach experiment, beams of which atoms were sent through a non-uniform magnetic field?",
+      "options": [
+        "Silver",
         "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Hydrogen",
+        "Helium"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "What did Stern and Gerlach see on their detector plate, against classical expectations?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Two separate spots",
+        "One continuous smear",
+        "Three evenly spaced spots",
+        "No deflection at all"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which two young physicists in Leiden proposed in 1925 that the electron has an intrinsic spin?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "George Uhlenbeck and Samuel Goudsmit",
+        "Max Born and Pascual Jordan",
+        "James Franck and Gustav Hertz",
+        "Otto Stern and Walther Gerlach"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What is the spin quantum number of an electron?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "One half",
+        "Zero",
+        "One",
+        "Three halves"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "The Pauli exclusion principle forbids two identical particles of which class from occupying the same quantum state?",
       "options": [
-        "Iron",
+        "Fermions",
+        "Bosons",
+        "Photons",
+        "All massless particles"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which pressure, a consequence of the Pauli exclusion principle, holds a white dwarf star up against gravity?",
+      "options": [
+        "Electron degeneracy pressure",
+        "Radiation pressure",
+        "Thermal gas pressure",
+        "Magnetic pressure"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which physicist introduced the bra–ket notation widely used in quantum mechanics?",
+      "options": [
+        "Paul Dirac",
+        "John von Neumann",
+        "Wolfgang Pauli",
+        "Hermann Weyl"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which mathematician's 1932 book 'Mathematical Foundations of Quantum Mechanics' gave the theory a rigorous Hilbert-space footing?",
+      "options": [
+        "John von Neumann",
+        "David Hilbert",
+        "Hermann Weyl",
+        "Emmy Noether"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which year did Heisenberg formulate the uncertainty principle?",
+      "options": [
+        "In 1927",
+        "In 1913",
+        "In 1932",
+        "In 1945"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The uncertainty principle sets a lower limit on the product of the uncertainties in a particle's position and what?",
+      "options": [
+        "Its momentum",
+        "Its charge",
+        "Its mass",
+        "Its spin direction"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "According to modern quantum theory, what is the main origin of the uncertainty principle?",
+      "options": [
+        "The wave nature of quantum states",
+        "The clumsiness of measuring instruments",
+        "Random thermal noise in detectors",
+        "Gravitational disturbance by observers"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Who first performed a double-slit experiment with light, around 1801–1803, supporting its wave nature?",
+      "options": [
+        "Thomas Young",
+        "Isaac Newton",
+        "Christiaan Huygens",
+        "Augustin Fresnel"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "When electrons are sent through a double slit one at a time, what gradually appears on the screen after many arrivals?",
+      "options": [
+        "An interference pattern built dot by dot",
+        "Just two bright bands behind the slits",
+        "A single blurred spot at the centre",
+        "A uniform glow with no structure"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What happens to the interference pattern when a detector reveals which slit each particle passed through?",
+      "options": [
+        "It disappears",
+        "It becomes sharper",
+        "It shifts sideways",
+        "It doubles in number"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Akira Tonomura's celebrated 1989 film of single electrons building up an interference pattern was made at which Japanese company?",
+      "options": [
+        "Hitachi",
+        "Sony",
+        "Toshiba",
+        "Canon"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which physicist said that the double-slit experiment contains 'the only mystery' of quantum mechanics?",
+      "options": [
+        "Richard Feynman",
+        "Niels Bohr",
+        "Paul Dirac",
+        "Werner Heisenberg"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What name is given to the unresolved puzzle of how and why a measurement yields one definite outcome?",
+      "options": [
+        "The measurement problem",
+        "The hierarchy problem",
+        "The horizon problem",
+        "The three-body problem"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In the Copenhagen interpretation, what happens to the wave function when a measurement is made?",
+      "options": [
+        "It collapses to one outcome",
+        "It splits into separate worlds",
+        "It is guided by a pilot wave",
+        "It continues entirely unchanged"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Who proposed the 'relative state' formulation, later known as the many-worlds interpretation, in his 1957 thesis?",
+      "options": [
+        "Hugh Everett III",
+        "David Bohm",
+        "Bryce DeWitt",
+        "John Archibald Wheeler"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which physicist revived Louis de Broglie's pilot-wave idea in 1952 as a deterministic hidden-variable theory?",
+      "options": [
+        "David Bohm",
+        "Hugh Everett III",
+        "John von Neumann",
+        "Max Born"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In pilot-wave theory, what does a particle have at every moment, even when not observed?",
+      "options": [
+        "A definite position",
+        "No position at all",
+        "A position in every world",
+        "A position chosen by the observer"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which process, involving unavoidable interaction with the environment, explains why superpositions of everyday objects are never seen?",
+      "options": [
+        "Decoherence",
+        "Renormalization",
+        "Spontaneous emission",
+        "Thermal equilibrium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The quip 'Shut up and calculate!', often misattributed to Feynman, was coined by which physicist?",
+      "options": [
+        "N. David Mermin",
+        "Steven Weinberg",
+        "Paul Dirac",
+        "Freeman Dyson"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In Schrödinger's 1935 thought experiment, what event triggers the release of poison that may kill the cat?",
+      "options": [
+        "The decay of a radioactive atom",
+        "A photon passing a half-silvered mirror",
+        "A coin tossed by the observer",
+        "A sudden fall in temperature"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which poison did Schrödinger place in the flask of his famous thought experiment?",
+      "options": [
+        "Hydrocyanic acid",
+        "Arsenic trioxide",
+        "Strychnine",
+        "Hemlock"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What did Schrödinger mainly intend his cat thought experiment to show?",
+      "options": [
+        "The absurdity of applying superposition to everyday objects",
+        "That cats can sense quantum events before humans",
+        "That radioactive decay is fully predictable",
+        "That a live animal can be cloned by quantum effects"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which word did Schrödinger coin in 1935 for the linked states of particles that have interacted?",
+      "options": [
+        "Entanglement",
+        "Coherence",
+        "Superposition",
+        "Tunnelling"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What did the 1935 EPR paper by Einstein, Podolsky and Rosen argue about quantum mechanics?",
+      "options": [
+        "That its description of reality is incomplete",
+        "That it violates conservation of energy",
+        "That it is incompatible with special relativity's time dilation",
+        "That it is mathematically inconsistent"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which phrase did Einstein use in a 1947 letter to Max Born to mock the nonlocal effects of quantum theory?",
+      "options": [
+        "Spooky action at a distance",
+        "Ghostly dice of nature",
+        "Telepathic particles",
+        "Instant magic at a distance"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In Wigner's friend thought experiment, who is placed inside the sealed laboratory making a measurement?",
+      "options": [
+        "A friend of the outside observer",
+        "A cat",
+        "A robot",
+        "Eugene Wigner himself"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What does the quantum Zeno effect predict?",
+      "options": [
+        "Frequent measurement can freeze a system's evolution",
+        "Particles can be in two places only briefly",
+        "Measuring speed always halves it",
+        "Decay rates grow without limit when unobserved"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Who proposed the delayed-choice thought experiment, including a cosmic version using light bent by a distant galaxy?",
+      "options": [
+        "John Wheeler",
+        "Eugene Wigner",
+        "John Bell",
+        "Roger Penrose"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What does the Elitzur–Vaidman 'bomb tester' thought experiment of 1993 illustrate?",
+      "options": [
+        "Interaction-free measurement",
+        "Faster-than-light signalling",
+        "Quantum tunnelling of explosives",
+        "Time travel of photons"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What celestial object did Einstein have in mind when he asked Abraham Pais whether it exists only when someone looks at it?",
+      "options": [
+        "The Moon",
+        "The Sun",
+        "Polaris",
+        "Mars"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which city was the famous fifth Solvay Conference of 1927 held?",
+      "options": [
+        "Brussels",
+        "Copenhagen",
+        "Göttingen",
+        "Geneva"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What was the official theme of the 1927 Solvay Conference?",
+      "options": [
+        "Electrons and Photons",
+        "Radiation and Quanta",
+        "The Structure of Matter",
+        "Gravitation and Light"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Who was the only woman among the participants in the famous group photograph of the 1927 Solvay Conference?",
+      "options": [
+        "Marie Curie",
+        "Lise Meitner",
+        "Emmy Noether",
+        "Irène Joliot-Curie"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "To whom did Einstein write in 1926 that he was convinced 'He does not throw dice'?",
+      "options": [
+        "Max Born",
+        "Niels Bohr",
+        "Erwin Schrödinger",
+        "Max Planck"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "At the 1930 Solvay Conference, Bohr defeated Einstein's 'photon box' thought experiment by invoking which theory?",
+      "options": [
+        "Einstein's own general relativity",
+        "Newton's law of universal gravitation",
+        "Maxwell's electromagnetism",
+        "Boltzmann's statistical mechanics"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which year did John Stewart Bell publish his famous theorem on hidden variables?",
+      "options": [
+        "In 1964",
+        "In 1935",
+        "In 1952",
+        "In 1982"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What does Bell's theorem show?",
+      "options": [
+        "No local hidden-variable theory can reproduce all quantum predictions",
+        "Quantum mechanics is inconsistent with energy conservation",
+        "Hidden variables must exist in every quantum system",
+        "Entanglement allows faster-than-light messaging"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Local hidden-variable theories cap the CHSH quantity at 2; what is the maximum quantum mechanics allows, known as Tsirelson's bound?",
+      "options": [
+        "Two times the square root of two",
+        "Exactly three",
+        "Exactly four",
+        "Pi"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Where did Alain Aspect carry out his landmark Bell-test experiments of the early 1980s?",
+      "options": [
+        "Orsay, near Paris",
+        "Geneva, at CERN",
+        "Innsbruck, in Austria",
+        "Copenhagen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What key improvement did Aspect's 1982 experiment introduce over earlier Bell tests?",
+      "options": [
+        "Switching analyser settings while the photons were in flight",
+        "Using electrons instead of photons",
+        "Cooling the source to absolute zero",
+        "Separating detectors by over 1,000 kilometres"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which three physicists shared the 2022 Nobel Prize in Physics for experiments with entangled photons?",
+      "options": [
+        "Alain Aspect, John Clauser and Anton Zeilinger",
+        "Alain Aspect, John Bell and Anton Zeilinger",
+        "Serge Haroche, John Clauser and David Wineland",
+        "Alain Aspect, Roger Penrose and Anton Zeilinger"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The 'C' in the CHSH inequality, first tested in 1972, stands for which later Nobel laureate?",
+      "options": [
+        "John Clauser",
+        "Arthur Compton",
+        "Steven Chu",
+        "Eric Cornell"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Dutch university reported one of the first loophole-free Bell tests in 2015, using electron spins in diamond?",
+      "options": [
+        "Delft University of Technology",
+        "Leiden University",
+        "University of Amsterdam",
+        "Utrecht University"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which physicist explained alpha decay in 1928 as quantum tunnelling through the nuclear barrier?",
+      "options": [
+        "George Gamow",
+        "Enrico Fermi",
+        "Lise Meitner",
+        "Hans Bethe"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How does the probability of tunnelling through a barrier change as the barrier gets wider?",
+      "options": [
+        "It falls off exponentially",
+        "It rises steadily",
+        "It stays constant",
+        "It falls only linearly"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why does nuclear fusion in the Sun's core depend on quantum tunnelling?",
+      "options": [
+        "The core is too cool for protons to overcome their repulsion classically",
+        "Neutrinos must tunnel out of the Sun to carry energy",
+        "Light needs tunnelling to escape the solar surface",
+        "Gravity alone pushes nuclei through each other"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which two IBM Zurich researchers invented the scanning tunnelling microscope, sharing the 1986 Nobel Prize in Physics?",
+      "options": [
+        "Gerd Binnig and Heinrich Rohrer",
+        "Ernst Ruska and Max Knoll",
+        "Leo Esaki and Ivar Giaever",
+        "John Bardeen and Walter Brattain"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Using a scanning tunnelling microscope, IBM researchers famously spelled the company's logo with atoms of which element?",
+      "options": [
+        "Xenon",
         "Gold",
-        "Uranium",
-        "Sodium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
-      "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Chlorine?",
-      "options": [
-        "17",
-        "1",
-        "2",
-        "6"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
-      "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
-      "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Gold?",
-      "options": [
-        "79",
-        "92",
-        "11",
-        "17"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
-      "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
-      "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Uranium?",
-      "options": [
-        "92",
-        "11",
-        "17",
-        "1"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
-      "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
-      "options": [
-        "H",
-        "He",
-        "C",
-        "N"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Nitrogen?",
-      "options": [
-        "7",
-        "8",
-        "26",
-        "79"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
-      "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
-      "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Carbon?",
-      "options": [
-        "6",
-        "7",
-        "8",
-        "26"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
-      "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
-      "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Chlorine?",
-      "options": [
-        "17",
-        "1",
-        "2",
-        "6"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
-      "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Gold?",
-      "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Uranium?",
-      "options": [
-        "92",
-        "11",
-        "17",
-        "1"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
-      "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
-      "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Uranium?",
-      "options": [
-        "92",
-        "11",
-        "17",
-        "1"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
-      "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Helium?",
-      "options": [
-        "He",
-        "C",
-        "N",
-        "O"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Oxygen?",
-      "options": [
-        "8",
-        "26",
-        "79",
-        "92"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
-      "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
-      "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Nitrogen?",
-      "options": [
-        "7",
-        "8",
-        "26",
-        "79"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
-      "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
-      "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Helium?",
-      "options": [
-        "2",
-        "6",
-        "7",
-        "8"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
-      "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
-      "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Sodium?",
-      "options": [
-        "11",
-        "17",
-        "1",
-        "2"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
-      "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
-      "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Iron?",
-      "options": [
-        "26",
-        "79",
-        "92",
-        "11"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
-      "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
-      "options": [
-        "H",
-        "He",
-        "C",
-        "N"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Carbon?",
-      "options": [
-        "6",
-        "7",
-        "8",
-        "26"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
-      "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
+        "Silicon",
         "Carbon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "The first working laser, built by Theodore Maiman in 1960, used a crystal of which material?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Ruby",
+        "Quartz",
+        "Diamond",
+        "Emerald"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Magnetic resonance imaging (MRI) mainly detects the spin of the nuclei of which element in the body?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
-      "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
-      "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Helium?",
-      "options": [
-        "2",
-        "6",
-        "7",
-        "8"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
-      "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
-      "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Uranium?",
-      "options": [
-        "92",
-        "11",
-        "17",
-        "1"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
-      "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Iron?",
-      "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Gold?",
-      "options": [
-        "79",
-        "92",
-        "11",
-        "17"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
-      "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
-      "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Iron?",
-      "options": [
-        "26",
-        "79",
-        "92",
-        "11"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
-      "options": [
-        "Chlorine",
         "Hydrogen",
-        "Helium",
-        "Carbon"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Helium?",
-      "options": [
-        "He",
-        "C",
-        "N",
-        "O"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Carbon?",
-      "options": [
-        "6",
-        "7",
-        "8",
-        "26"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
-      "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
-      "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Hydrogen?",
-      "options": [
-        "1",
-        "2",
-        "6",
-        "7"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
-      "options": [
-        "Oxygen",
+        "Carbon",
         "Iron",
-        "Gold",
-        "Uranium"
+        "Phosphorus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Which physicist proposed in 1981 that quantum computers would be needed to simulate nature efficiently?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Richard Feynman",
+        "Alan Turing",
+        "John von Neumann",
+        "Claude Shannon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Which geometric picture represents the pure state of a single qubit as a point on a surface?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "The Bloch sphere",
+        "The Riemann sphere of light",
+        "The Poincaré disc",
+        "The Feynman circle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What task does Shor's algorithm, published in 1994, perform exponentially faster than the best known classical methods?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Factoring large integers",
+        "Sorting long lists",
+        "Searching unsorted databases",
+        "Multiplying large matrices"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "What kind of speedup does Grover's search algorithm offer over classical search of an unsorted list?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Quadratic",
+        "Exponential",
+        "Logarithmic",
+        "None at all"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Why is it misleading to say a quantum computer simply 'tries every answer at once'?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "A measurement yields only one outcome, so interference must favour the right one",
+        "Qubits can only ever hold a 0 or a 1",
+        "Quantum computers are slower than classical ones",
+        "Superposition is limited to two qubits"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "What was the name of the processor with which Google claimed quantum supremacy in 2019?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Sycamore",
+        "Willow",
+        "Eagle",
+        "Bristlecone"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "In 2019, Google claimed its 200-second quantum task would take the best classical supercomputer roughly how long?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "About 10,000 years",
+        "About 10 minutes",
+        "About 3 days",
+        "About 10 billion years"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Which theorem, proved in 1982, forbids making a perfect copy of an unknown quantum state?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "The no-cloning theorem",
+        "The no-hair theorem",
+        "Noether's theorem",
+        "The no-go theorem of Earnshaw"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Who devised the BB84 quantum key distribution protocol?",
+      "options": [
+        "Charles Bennett and Gilles Brassard",
+        "Whitfield Diffie and Martin Hellman",
+        "Ron Rivest and Adi Shamir",
+        "Artur Ekert and David Deutsch"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why can an eavesdropper on a BB84 quantum key exchange be detected?",
+      "options": [
+        "Measuring the photons disturbs their states and creates errors",
+        "Each photon carries a hidden digital signature",
+        "Eavesdroppers must break an RSA code first",
+        "Intercepted photons glow under ultraviolet light"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which 1991 quantum key distribution protocol, named after its author, uses entangled pairs and a Bell test?",
+      "options": [
+        "E91, by Artur Ekert",
+        "B92, by Charles Bennett",
+        "SARG04, by Valerio Scarani",
+        "RSA, by Ron Rivest"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why can quantum teleportation not send information faster than light?",
+      "options": [
+        "It needs classical bits sent by ordinary means",
+        "The entangled pair decays too quickly",
+        "It only works over a few millimetres",
+        "Photons slow down when teleported"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How many classical bits must be sent to teleport the state of one qubit?",
+      "options": [
+        "Two",
+        "One",
+        "Four",
+        "Eight"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which year did Anton Zeilinger's team in Innsbruck report one of the first experimental quantum teleportations of a photon's state?",
+      "options": [
+        "In 1997",
+        "In 1964",
+        "In 1982",
+        "In 2012"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "En quelle année Max Planck a-t-il introduit les quanta d'énergie pour expliquer le rayonnement du corps noir ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "En 1900",
+          "En 1887",
+          "En 1913",
+          "En 1925"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "La « catastrophe ultraviolette » a révélé l'échec de quelle loi classique du rayonnement aux hautes fréquences ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "La loi de Rayleigh-Jeans",
+          "La loi de Stefan-Boltzmann",
+          "La loi du déplacement de Wien",
+          "La loi de Kirchhoff du rayonnement thermique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Comment Planck lui-même a-t-il qualifié son hypothèse des quanta ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "D'acte de désespoir",
+          "De preuve d'un dessein divin",
+          "De triomphe évident",
+          "De simple conversion d'unités"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Selon la relation de Planck, l'énergie d'un quantum de lumière est égale à la constante de Planck multipliée par quoi ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Sa fréquence",
+          "Sa longueur d'onde",
+          "Le carré de la vitesse de la lumière",
+          "Sa masse"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Depuis la redéfinition du SI en 2019, la valeur exacte de la constante de Planck sert à définir quelle unité de base ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Le kilogramme",
+          "Le mètre",
+          "La seconde",
+          "Le kelvin"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "La constante de Planck réduite, notée h barre, est égale à la constante de Planck divisée par quoi ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Deux pi",
+          "Pi",
+          "Quatre pi",
+          "La vitesse de la lumière"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Pour quel travail Albert Einstein a-t-il reçu le prix Nobel de physique ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Son explication de l'effet photoélectrique",
+          "La relativité restreinte",
+          "La relativité générale",
+          "Sa théorie du mouvement brownien"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Dans l'effet photoélectrique, que se passe-t-il si une lumière de fréquence inférieure au seuil du métal est rendue bien plus intense ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Aucun électron n'est toujours émis",
+          "Les électrons sont émis avec plus d'énergie",
+          "Les électrons s'échappent après un court délai",
+          "Le métal se met à émettre des rayons X"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quel nom donne-t-on à l'énergie minimale nécessaire pour arracher un électron à la surface d'un métal ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Le travail de sortie",
+          "Le quantum de liaison",
+          "Le seuil ionique",
+          "Le gap de Fermi"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quel physicien américain, d'abord sceptique, a confirmé expérimentalement l'équation photoélectrique d'Einstein au milieu des années 1910 ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Robert Millikan",
+          "Arthur Compton",
+          "Albert Michelson",
+          "Clinton Davisson"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "En 1917, Einstein a décrit quel processus devenu plus tard le principe de fonctionnement du laser ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "L'émission stimulée",
+          "La fission spontanée",
+          "L'émission thermoïonique",
+          "Le rayonnement Tcherenkov"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "En quelle année Niels Bohr a-t-il publié son modèle quantifié de l'atome d'hydrogène ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "En 1913",
+          "En 1900",
+          "En 1905",
+          "En 1927"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Dans le modèle de Bohr, quelle grandeur de l'électron en orbite n'existe qu'en multiples entiers de h barre ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Son moment cinétique",
+          "Sa charge électrique",
+          "Sa masse au repos",
+          "Sa vitesse linéaire"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Les raies spectrales visibles de l'hydrogène forment une série portant le nom de quel professeur suisse ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Johann Balmer",
+          "Theodore Lyman",
+          "Friedrich Paschen",
+          "Johannes Rydberg"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel principe de Bohr affirme que les prédictions quantiques doivent rejoindre la physique classique pour de très grands nombres quantiques ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le principe de correspondance",
+          "Le principe de complémentarité",
+          "Le principe d'équivalence",
+          "Le principe d'exclusion"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quel principe de Bohr affirme que les descriptions ondulatoire et corpusculaire s'excluent mutuellement tout en étant toutes deux nécessaires ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "La complémentarité",
+          "La correspondance",
+          "La superposition",
+          "La relativité"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Selon Louis de Broglie, la longueur d'onde d'une particule est égale à la constante de Planck divisée par quoi ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Sa quantité de mouvement",
+          "Son énergie cinétique",
+          "Sa charge",
+          "Son spin"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Sous quelle forme Louis de Broglie a-t-il d'abord avancé les ondes de matière en 1924 ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Dans sa thèse de doctorat",
+          "Dans une conférence au congrès Solvay",
+          "Dans une lettre à Einstein",
+          "Dans un livre de vulgarisation"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quelle expérience de 1927 a confirmé les ondes de matière en diffractant des électrons sur un cristal de nickel ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "L'expérience de Davisson et Germer",
+          "L'expérience de Franck et Hertz",
+          "L'expérience de Stern et Gerlach",
+          "L'expérience de Michelson et Morley"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Pourquoi les microscopes électroniques distinguent-ils des détails bien plus fins que les microscopes optiques ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Les électrons rapides ont une longueur d'onde bien plus courte",
+          "Les électrons vont plus vite que la lumière dans le vide",
+          "Les électrons n'ont pas de masse pour perturber l'échantillon",
+          "Les lentilles magnétiques sont exemptes de toute aberration"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Dans l'effet Compton, qu'arrive-t-il à la longueur d'onde d'un photon X après sa diffusion sur un électron ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Elle s'allonge",
+          "Elle raccourcit",
+          "Elle reste exactement la même",
+          "Elle tombe à zéro"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Sur quelle île de la mer du Nord, où il soignait son rhume des foins, Werner Heisenberg a-t-il élaboré la mécanique matricielle en 1925 ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Heligoland",
+          "Wangerooge",
+          "Texel",
+          "Föhr"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel physicien a reconnu que les tableaux de l'article de Heisenberg de 1925 étaient des matrices, avant de développer la théorie avec Pascual Jordan ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Max Born",
+          "Wolfgang Pauli",
+          "Arnold Sommerfeld",
+          "David Hilbert"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "En quelle année Erwin Schrödinger a-t-il publié son équation d'onde ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "En 1926",
+          "En 1913",
+          "En 1921",
+          "En 1935"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Dans quelle station alpine suisse Schrödinger a-t-il mis au point son équation d'onde pendant les vacances de Noël 1925 ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Arosa",
+          "Zermatt",
+          "Davos",
+          "Gstaad"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Qu'a montré Schrödinger en 1926 au sujet de la mécanique ondulatoire et de la mécanique matricielle de Heisenberg ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Elles sont mathématiquement équivalentes",
+          "La mécanique matricielle contient une erreur",
+          "Elles prédisent des spectres de l'hydrogène différents",
+          "Seule la mécanique ondulatoire traite le spin"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle lettre grecque désigne conventionnellement la fonction d'onde ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Psi",
+          "Lambda",
+          "Oméga",
+          "Sigma"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Selon la règle de Born, la probabilité de trouver une particule en un point est donnée par quoi ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Le carré du module de la fonction d'onde en ce point",
+          "La phase de la fonction d'onde en ce point",
+          "La valeur même de la fonction d'onde",
+          "La pente de la fonction d'onde en ce point"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "En mécanique quantique, l'opérateur hamiltonien correspond à quelle observable ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "L'énergie totale",
+          "La position",
+          "Le moment cinétique",
+          "La charge électrique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Dans quel type d'espace mathématique abstrait les états quantiques sont-ils décrits ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "L'espace de Hilbert",
+          "L'espace de Minkowski",
+          "L'espace de Riemann",
+          "L'espace euclidien"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Pour une particule piégée dans un puits de potentiel infini à une dimension, les énergies permises croissent proportionnellement à quoi ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Au carré du nombre quantique",
+          "Au nombre quantique lui-même",
+          "À la racine carrée du nombre quantique",
+          "Au cube du nombre quantique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quelle est l'énergie la plus basse possible d'un oscillateur harmonique quantique de pulsation oméga ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "La moitié de h barre fois oméga",
+          "Exactement zéro",
+          "Deux fois h barre fois oméga",
+          "Dix fois h barre fois oméga"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Dans l'expérience de Stern et Gerlach de 1922, des faisceaux de quels atomes ont traversé un champ magnétique non uniforme ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "D'argent",
+          "D'or",
+          "D'hydrogène",
+          "D'hélium"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Qu'ont observé Stern et Gerlach sur leur plaque, contrairement aux attentes classiques ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Deux taches séparées",
+          "Une traînée continue",
+          "Trois taches régulièrement espacées",
+          "Aucune déviation"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quels deux jeunes physiciens de Leyde ont proposé en 1925 que l'électron possède un spin intrinsèque ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "George Uhlenbeck et Samuel Goudsmit",
+          "Max Born et Pascual Jordan",
+          "James Franck et Gustav Hertz",
+          "Otto Stern et Walther Gerlach"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel est le nombre quantique de spin d'un électron ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Un demi",
+          "Zéro",
+          "Un",
+          "Trois demis"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Le principe d'exclusion de Pauli interdit à deux particules identiques de quelle classe d'occuper le même état quantique ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Les fermions",
+          "Les bosons",
+          "Les photons",
+          "Toutes les particules sans masse"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quelle pression, conséquence du principe d'exclusion de Pauli, soutient une naine blanche contre la gravité ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "La pression de dégénérescence des électrons",
+          "La pression de radiation",
+          "La pression thermique du gaz",
+          "La pression magnétique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel physicien a introduit la notation bra-ket largement utilisée en mécanique quantique ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Paul Dirac",
+          "John von Neumann",
+          "Wolfgang Pauli",
+          "Hermann Weyl"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quel mathématicien a donné à la théorie un cadre rigoureux d'espace de Hilbert dans son livre de 1932, « Les Fondements mathématiques de la mécanique quantique » ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "John von Neumann",
+          "David Hilbert",
+          "Hermann Weyl",
+          "Emmy Noether"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "En quelle année Heisenberg a-t-il formulé le principe d'incertitude ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "En 1927",
+          "En 1913",
+          "En 1932",
+          "En 1945"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Le principe d'incertitude impose une limite inférieure au produit des incertitudes sur la position d'une particule et sur quoi ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Sa quantité de mouvement",
+          "Sa charge",
+          "Sa masse",
+          "L'orientation de son spin"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Selon la théorie quantique moderne, quelle est l'origine principale du principe d'incertitude ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La nature ondulatoire des états quantiques",
+          "La maladresse des instruments de mesure",
+          "Le bruit thermique aléatoire des détecteurs",
+          "La perturbation gravitationnelle des observateurs"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Qui a le premier réalisé une expérience des fentes de Young avec la lumière, vers 1801–1803, en faveur de sa nature ondulatoire ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Thomas Young",
+          "Isaac Newton",
+          "Christiaan Huygens",
+          "Augustin Fresnel"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Lorsque des électrons traversent une double fente un par un, qu'apparaît-il peu à peu sur l'écran après de nombreuses arrivées ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Une figure d'interférence construite point par point",
+          "Juste deux bandes brillantes derrière les fentes",
+          "Une seule tache floue au centre",
+          "Une lueur uniforme sans structure"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Qu'advient-il de la figure d'interférence lorsqu'un détecteur révèle par quelle fente chaque particule est passée ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Elle disparaît",
+          "Elle devient plus nette",
+          "Elle se décale latéralement",
+          "Elle se dédouble"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Le célèbre film d'Akira Tonomura de 1989, montrant des électrons uniques formant une figure d'interférence, a été réalisé dans quelle entreprise japonaise ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Hitachi",
+          "Sony",
+          "Toshiba",
+          "Canon"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quel physicien a affirmé que l'expérience des fentes de Young contient « le seul mystère » de la mécanique quantique ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Richard Feynman",
+          "Niels Bohr",
+          "Paul Dirac",
+          "Werner Heisenberg"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel nom donne-t-on à l'énigme non résolue de savoir comment et pourquoi une mesure donne un résultat unique ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Le problème de la mesure",
+          "Le problème de la hiérarchie",
+          "Le problème de l'horizon",
+          "Le problème à trois corps"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Dans l'interprétation de Copenhague, qu'arrive-t-il à la fonction d'onde lors d'une mesure ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Elle s'effondre sur un seul résultat",
+          "Elle se scinde en mondes séparés",
+          "Elle est guidée par une onde pilote",
+          "Elle continue sans aucun changement"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Qui a proposé la formulation des « états relatifs », connue plus tard sous le nom d'interprétation des mondes multiples, dans sa thèse de 1957 ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Hugh Everett III",
+          "David Bohm",
+          "Bryce DeWitt",
+          "John Archibald Wheeler"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel physicien a relancé en 1952 l'idée d'onde pilote de Louis de Broglie sous la forme d'une théorie déterministe à variables cachées ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "David Bohm",
+          "Hugh Everett III",
+          "John von Neumann",
+          "Max Born"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Dans la théorie de l'onde pilote, que possède une particule à chaque instant, même sans être observée ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Une position définie",
+          "Aucune position",
+          "Une position dans chaque monde",
+          "Une position choisie par l'observateur"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quel processus, lié à l'interaction inévitable avec l'environnement, explique pourquoi on n'observe jamais de superpositions d'objets du quotidien ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "La décohérence",
+          "La renormalisation",
+          "L'émission spontanée",
+          "L'équilibre thermique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "La boutade « Tais-toi et calcule ! », souvent attribuée à tort à Feynman, est due à quel physicien ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "N. David Mermin",
+          "Steven Weinberg",
+          "Paul Dirac",
+          "Freeman Dyson"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Dans l'expérience de pensée de Schrödinger de 1935, quel événement déclenche la libération du poison qui peut tuer le chat ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "La désintégration d'un atome radioactif",
+          "Un photon traversant un miroir semi-réfléchissant",
+          "Une pièce lancée par l'observateur",
+          "Une chute soudaine de température"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quel poison Schrödinger a-t-il placé dans la fiole de sa célèbre expérience de pensée ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "L'acide cyanhydrique",
+          "Le trioxyde d'arsenic",
+          "La strychnine",
+          "La ciguë"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Que Schrödinger voulait-il surtout montrer avec son expérience de pensée du chat ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "L'absurdité d'appliquer la superposition aux objets du quotidien",
+          "Que les chats perçoivent les événements quantiques avant les humains",
+          "Que la désintégration radioactive est entièrement prévisible",
+          "Qu'un animal vivant peut être cloné par des effets quantiques"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel terme Schrödinger a-t-il forgé en 1935 pour désigner les états liés de particules ayant interagi ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "L'intrication",
+          "La cohérence",
+          "La superposition",
+          "L'effet tunnel"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Que soutenait l'article EPR d'Einstein, Podolsky et Rosen de 1935 au sujet de la mécanique quantique ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Que sa description de la réalité est incomplète",
+          "Qu'elle viole la conservation de l'énergie",
+          "Qu'elle est incompatible avec la dilatation du temps de la relativité restreinte",
+          "Qu'elle est mathématiquement incohérente"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quelle expression Einstein a-t-il employée dans une lettre de 1947 à Max Born pour railler les effets non locaux de la théorie quantique ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Action fantôme à distance",
+          "Dés fantomatiques de la nature",
+          "Particules télépathiques",
+          "Magie instantanée à distance"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Dans l'expérience de pensée de l'ami de Wigner, qui se trouve dans le laboratoire fermé et effectue une mesure ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Un ami de l'observateur extérieur",
+          "Un chat",
+          "Un robot",
+          "Eugene Wigner lui-même"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Que prédit l'effet Zénon quantique ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Des mesures fréquentes peuvent figer l'évolution d'un système",
+          "Les particules ne peuvent être en deux endroits que brièvement",
+          "Mesurer une vitesse la réduit toujours de moitié",
+          "Les taux de désintégration croissent sans limite sans observation"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Qui a proposé l'expérience de pensée à choix retardé, y compris une version cosmique utilisant la lumière déviée par une galaxie lointaine ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "John Wheeler",
+          "Eugene Wigner",
+          "John Bell",
+          "Roger Penrose"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Qu'illustre l'expérience de pensée du « testeur de bombes » d'Elitzur et Vaidman de 1993 ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "La mesure sans interaction",
+          "La communication plus rapide que la lumière",
+          "L'effet tunnel des explosifs",
+          "Le voyage dans le temps des photons"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "À quel astre Einstein pensait-il lorsqu'il demanda à Abraham Pais s'il n'existe que lorsqu'on le regarde ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "La Lune",
+          "Le Soleil",
+          "L'étoile Polaire",
+          "Mars"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Dans quelle ville s'est tenu le célèbre cinquième congrès Solvay de 1927 ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Bruxelles",
+          "Copenhague",
+          "Göttingen",
+          "Genève"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quel était le thème officiel du congrès Solvay de 1927 ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Électrons et photons",
+          "Le rayonnement et les quanta",
+          "La structure de la matière",
+          "La gravitation et la lumière"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Qui était la seule femme parmi les participants de la célèbre photo de groupe du congrès Solvay de 1927 ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Marie Curie",
+          "Lise Meitner",
+          "Emmy Noether",
+          "Irène Joliot-Curie"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "À qui Einstein a-t-il écrit en 1926 qu'il était convaincu que « Lui ne joue pas aux dés » ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Max Born",
+          "Niels Bohr",
+          "Erwin Schrödinger",
+          "Max Planck"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Au congrès Solvay de 1930, Bohr a réfuté l'expérience de pensée de la « boîte à photons » d'Einstein en invoquant quelle théorie ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "La relativité générale d'Einstein lui-même",
+          "La gravitation universelle de Newton",
+          "L'électromagnétisme de Maxwell",
+          "La mécanique statistique de Boltzmann"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "En quelle année John Stewart Bell a-t-il publié son célèbre théorème sur les variables cachées ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "En 1964",
+          "En 1935",
+          "En 1952",
+          "En 1982"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Que montre le théorème de Bell ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Aucune théorie locale à variables cachées ne peut reproduire toutes les prédictions quantiques",
+          "La mécanique quantique est incompatible avec la conservation de l'énergie",
+          "Des variables cachées doivent exister dans tout système quantique",
+          "L'intrication permet d'envoyer des messages plus vite que la lumière"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Les théories locales à variables cachées plafonnent la quantité CHSH à 2 ; quel est le maximum permis par la mécanique quantique, appelé borne de Tsirelson ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Deux fois la racine carrée de deux",
+          "Exactement trois",
+          "Exactement quatre",
+          "Pi"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Où Alain Aspect a-t-il mené ses expériences de test de Bell décisives du début des années 1980 ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "À Orsay, près de Paris",
+          "À Genève, au CERN",
+          "À Innsbruck, en Autriche",
+          "À Copenhague"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quelle amélioration décisive l'expérience d'Aspect de 1982 a-t-elle apportée par rapport aux tests de Bell antérieurs ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Le changement des réglages des analyseurs pendant le vol des photons",
+          "L'emploi d'électrons au lieu de photons",
+          "Le refroidissement de la source au zéro absolu",
+          "La séparation des détecteurs de plus de 1 000 kilomètres"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quels trois physiciens ont partagé le prix Nobel de physique 2022 pour des expériences sur des photons intriqués ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Alain Aspect, John Clauser et Anton Zeilinger",
+          "Alain Aspect, John Bell et Anton Zeilinger",
+          "Serge Haroche, John Clauser et David Wineland",
+          "Alain Aspect, Roger Penrose et Anton Zeilinger"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Le « C » de l'inégalité CHSH, testée pour la première fois en 1972, désigne quel futur lauréat du prix Nobel ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "John Clauser",
+          "Arthur Compton",
+          "Steven Chu",
+          "Eric Cornell"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quelle université néerlandaise a publié en 2015 l'un des premiers tests de Bell sans échappatoire, à l'aide de spins électroniques dans le diamant ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "L'université de technologie de Delft",
+          "L'université de Leyde",
+          "L'université d'Amsterdam",
+          "L'université d'Utrecht"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel physicien a expliqué en 1928 la désintégration alpha comme un effet tunnel à travers la barrière nucléaire ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "George Gamow",
+          "Enrico Fermi",
+          "Lise Meitner",
+          "Hans Bethe"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Comment la probabilité de franchir une barrière par effet tunnel évolue-t-elle quand la barrière s'élargit ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Elle décroît exponentiellement",
+          "Elle augmente régulièrement",
+          "Elle reste constante",
+          "Elle ne décroît que linéairement"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Pourquoi la fusion nucléaire au cœur du Soleil dépend-elle de l'effet tunnel ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Le cœur est trop froid pour que les protons surmontent classiquement leur répulsion",
+          "Les neutrinos doivent sortir du Soleil par effet tunnel pour emporter l'énergie",
+          "La lumière a besoin de l'effet tunnel pour quitter la surface solaire",
+          "La gravité seule fait traverser les noyaux les uns dans les autres"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quels deux chercheurs d'IBM Zurich ont inventé le microscope à effet tunnel et partagé le prix Nobel de physique 1986 ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Gerd Binnig et Heinrich Rohrer",
+          "Ernst Ruska et Max Knoll",
+          "Leo Esaki et Ivar Giaever",
+          "John Bardeen et Walter Brattain"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "À l'aide d'un microscope à effet tunnel, des chercheurs d'IBM ont écrit le logo de l'entreprise avec des atomes de quel élément ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Le xénon",
+          "L'or",
+          "Le silicium",
+          "Le carbone"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Le premier laser fonctionnel, construit par Theodore Maiman en 1960, utilisait un cristal de quel matériau ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Le rubis",
+          "Le quartz",
+          "Le diamant",
+          "L'émeraude"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "L'imagerie par résonance magnétique (IRM) détecte principalement le spin des noyaux de quel élément dans le corps ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "L'hydrogène",
+          "Le carbone",
+          "Le fer",
+          "Le phosphore"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel physicien a proposé en 1981 qu'il faudrait des ordinateurs quantiques pour simuler efficacement la nature ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Richard Feynman",
+          "Alan Turing",
+          "John von Neumann",
+          "Claude Shannon"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quelle représentation géométrique figure l'état pur d'un qubit unique comme un point sur une surface ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "La sphère de Bloch",
+          "La sphère de Riemann de la lumière",
+          "Le disque de Poincaré",
+          "Le cercle de Feynman"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quelle tâche l'algorithme de Shor, publié en 1994, effectue-t-il exponentiellement plus vite que les meilleures méthodes classiques connues ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "La factorisation de grands entiers",
+          "Le tri de longues listes",
+          "La recherche dans des bases non triées",
+          "La multiplication de grandes matrices"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quel type d'accélération l'algorithme de recherche de Grover offre-t-il par rapport à la recherche classique dans une liste non triée ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Quadratique",
+          "Exponentielle",
+          "Logarithmique",
+          "Aucune"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Pourquoi est-il trompeur de dire qu'un ordinateur quantique « essaie toutes les réponses à la fois » ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Une mesure ne donne qu'un résultat, donc l'interférence doit favoriser le bon",
+          "Les qubits ne peuvent contenir qu'un 0 ou un 1",
+          "Les ordinateurs quantiques sont plus lents que les classiques",
+          "La superposition est limitée à deux qubits"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quel était le nom du processeur avec lequel Google a revendiqué la suprématie quantique en 2019 ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Sycamore",
+          "Willow",
+          "Eagle",
+          "Bristlecone"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "En 2019, Google a affirmé que sa tâche quantique de 200 secondes prendrait environ combien de temps au meilleur superordinateur classique ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Environ 10 000 ans",
+          "Environ 10 minutes",
+          "Environ 3 jours",
+          "Environ 10 milliards d'années"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quel théorème, démontré en 1982, interdit de faire une copie parfaite d'un état quantique inconnu ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Le théorème de non-clonage",
+          "Le théorème de calvitie",
+          "Le théorème de Noether",
+          "Le théorème d'Earnshaw"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Qui a conçu le protocole de distribution quantique de clés BB84 ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Charles Bennett et Gilles Brassard",
+          "Whitfield Diffie et Martin Hellman",
+          "Ron Rivest et Adi Shamir",
+          "Artur Ekert et David Deutsch"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Pourquoi un espion lors d'un échange de clé quantique BB84 peut-il être détecté ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Mesurer les photons perturbe leurs états et crée des erreurs",
+          "Chaque photon porte une signature numérique cachée",
+          "Les espions doivent d'abord casser un code RSA",
+          "Les photons interceptés brillent sous ultraviolet"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quel protocole de distribution quantique de clés de 1991, nommé d'après son auteur, utilise des paires intriquées et un test de Bell ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "E91, d'Artur Ekert",
+          "B92, de Charles Bennett",
+          "SARG04, de Valerio Scarani",
+          "RSA, de Ron Rivest"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Pourquoi la téléportation quantique ne permet-elle pas d'envoyer de l'information plus vite que la lumière ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Elle exige des bits classiques transmis par des moyens ordinaires",
+          "La paire intriquée se désintègre trop vite",
+          "Elle ne fonctionne que sur quelques millimètres",
+          "Les photons ralentissent lorsqu'ils sont téléportés"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Combien de bits classiques faut-il transmettre pour téléporter l'état d'un qubit ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Deux",
+          "Un",
+          "Quatre",
+          "Huit"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "En quelle année l'équipe d'Anton Zeilinger à Innsbruck a-t-elle publié l'une des premières téléportations quantiques expérimentales de l'état d'un photon ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "En 1997",
+          "En 1964",
+          "En 1982",
+          "En 2012"
         ]
       }
     ]

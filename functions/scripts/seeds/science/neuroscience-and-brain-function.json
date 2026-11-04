@@ -1,1106 +1,1111 @@
 {
   "name": "Neuroscience & Brain Function",
+  "nameFr": "Neurosciences et Cerveau",
   "slug": "neuroscience-and-brain-function",
   "category": "science",
+  "tags": [
+    "neuroscience",
+    "brain"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.623Z",
+  "created_at": "2026-11-03T01:22:03.582Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Which part of a neuron carries electrical impulses away from the cell body?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "The axon",
+        "The dendrite",
+        "The nucleolus",
+        "The synaptic cleft"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "What fatty sheath insulates many axons and speeds up nerve conduction?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Myelin",
+        "Keratin",
+        "Collagen",
+        "Elastin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What are the small regularly spaced gaps in the myelin sheath of an axon called?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Nodes of Ranvier",
+        "Islets of Langerhans",
+        "Nissl bodies",
+        "Purkinje fibres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "What name is given to the way an impulse jumps from node to node along a myelinated axon?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Saltatory conduction",
+        "Retrograde transport",
+        "Synaptic pruning",
+        "Electrotonic decay"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Which glial cells produce the myelin sheath in the brain and spinal cord?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Oligodendrocytes",
+        "Schwann cells",
+        "Microglia",
+        "Ependymal cells"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Which glial cells myelinate axons in the peripheral nervous system?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Schwann cells",
+        "Oligodendrocytes",
+        "Astrocytes",
+        "Microglia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which glial cells act as the brain's resident immune cells, engulfing debris and pathogens?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Microglia",
+        "Astrocytes",
+        "Schwann cells",
+        "Oligodendrocytes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Recent cell counts suggest what ratio of glial cells to neurons in the human brain?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "About one to one",
+        "About ten to one",
+        "About fifty to one",
+        "About one to twenty"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Why does white matter in the brain look white?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Its axons are wrapped in fatty myelin",
+        "It contains no blood vessels",
+        "Its neurons store calcium crystals",
+        "It is filled with cerebrospinal fluid"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "What is the narrow gap between a nerve terminal and the cell it signals to called?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "The synaptic cleft",
+        "The axon hillock",
+        "The node of Ranvier",
+        "The neural groove"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which British physiologist introduced the word synapse in 1897?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Charles Sherrington",
+        "John Hughlings Jackson",
+        "Edgar Adrian",
+        "Alan Hodgkin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "In most neurons, where is the action potential typically triggered?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "At the axon hillock and initial segment",
+        "At the tips of the dendrites",
+        "Inside the nucleus",
+        "At the synaptic vesicles"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "What is the typical resting membrane potential of a neuron?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "About −70 millivolts",
+        "About +120 millivolts",
+        "About −700 millivolts",
+        "About −7 volts"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "The rapid rising phase of an action potential is caused by an influx of which ions?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Sodium ions",
+        "Potassium ions",
+        "Chloride ions",
+        "Magnesium ions"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What does the all-or-none principle state about action potentials?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "They fire at full strength or not at all",
+        "Their size grows with stimulus strength",
+        "They travel in both directions at once",
+        "They occur only in sensory neurons"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Hodgkin and Huxley worked out the ionic basis of the action potential using the giant axon of which animal?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "The squid",
+        "The octopus",
+        "The lobster",
+        "The earthworm"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Which Australian scientist shared the 1963 Nobel Prize with Hodgkin and Huxley for his work on synapses?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "John Eccles",
+        "Bernard Katz",
+        "Howard Florey",
+        "Macfarlane Burnet"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which pufferfish toxin causes paralysis by blocking voltage-gated sodium channels?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Tetrodotoxin",
+        "Strychnine",
+        "Botulinum toxin",
+        "Ricin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "About how fast can impulses travel along the fastest myelinated human axons?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "About 120 metres per second",
+        "About 1 metre per second",
+        "About 12,000 metres per second",
+        "About 300,000 kilometres per second"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "In Otto Loewi's 1921 frog-heart experiment, the chemical he called Vagusstoff was later identified as what?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Acetylcholine",
+        "Adrenaline",
+        "Histamine",
+        "Glycine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Botulinum toxin (Botox) paralyses muscles by preventing the release of which neurotransmitter?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Acetylcholine",
+        "Dopamine",
+        "Serotonin",
+        "Glutamate"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "What is the main excitatory neurotransmitter in the human brain?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Glutamate",
+        "GABA",
+        "Glycine",
+        "Histamine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What is the main inhibitory neurotransmitter in the human brain?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "GABA",
+        "Glutamate",
+        "Aspartate",
+        "Noradrenaline"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Benzodiazepines such as diazepam calm the brain mainly by enhancing which receptors?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "GABA-A receptors",
+        "Dopamine D2 receptors",
+        "Nicotinic receptors",
+        "Opioid receptors"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Parkinson's disease results mainly from the loss of dopamine-producing neurons in which structure?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "The substantia nigra",
+        "The locus coeruleus",
+        "The raphe nuclei",
+        "The dentate gyrus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Because dopamine cannot cross the blood–brain barrier, which precursor drug is given to treat Parkinson's disease?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Levodopa",
+        "Haloperidol",
+        "Fluoxetine",
+        "Lithium"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which protein is the main component of the Lewy bodies found in Parkinson's disease?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Alpha-synuclein",
+        "Tau",
+        "Huntingtin",
+        "Myelin basic protein"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Under what title did James Parkinson publish his 1817 description of the disease now named after him?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "An Essay on the Shaking Palsy",
+        "On the Falling Sickness",
+        "A Treatise on Melancholy",
+        "Observations on Chorea"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "How does cocaine raise dopamine levels in the synapse?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "By blocking the dopamine reuptake transporter",
+        "By mimicking dopamine at its receptors",
+        "By destroying dopamine-degrading enzymes",
+        "By stimulating new dopamine neurons"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Which structure in the ventral striatum is a central hub of the brain's dopamine reward circuit?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "The nucleus accumbens",
+        "The red nucleus",
+        "The olivary nucleus",
+        "The caudate tail"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which small blue-tinged nucleus in the pons is the brain's main source of noradrenaline?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The locus coeruleus",
+        "The substantia nigra",
+        "The nucleus accumbens",
+        "The mammillary body"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "The word endorphin is a contraction of which phrase?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Endogenous morphine",
+        "Endocrine dolphin",
+        "Endogenous dopamine",
+        "Endodermal orphanin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Which drug rapidly reverses an opioid overdose by blocking opioid receptors?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Naloxone",
+        "Methadone",
+        "Atropine",
+        "Ketamine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Caffeine keeps us alert mainly by blocking receptors for which molecule?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Adenosine",
+        "Dopamine",
+        "Melatonin",
+        "Serotonin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Damage to Broca's area typically causes difficulty with what?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Producing fluent speech",
+        "Understanding spoken words",
+        "Recognising familiar faces",
+        "Keeping one's balance"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Why was Paul Broca's famous patient Louis Victor Leborgne nicknamed Tan?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "It was the only syllable he could say",
+        "He had worked as a leather tanner",
+        "His skin was unusually dark",
+        "It came from his initials"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "In which year did Paul Broca present the case of Tan and link speech to the left frontal lobe?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "In 1861",
+        "In 1789",
+        "In 1911",
+        "In 1953"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "In which lobe of the brain is Wernicke's area located?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "The temporal lobe",
+        "The frontal lobe",
+        "The occipital lobe",
+        "The insular lobe"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "In most right-handed people, which hemisphere is dominant for language?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "The left hemisphere",
+        "The right hemisphere",
+        "Both hemispheres equally",
+        "Neither: language is in the cerebellum"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "The hippocampus owes its name to its resemblance to which animal?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "A seahorse",
+        "A hippopotamus",
+        "A horseshoe crab",
+        "A snail"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "The amygdala, central to fear processing, takes its name from the Greek word for what?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Almond",
+        "Walnut",
+        "Olive",
+        "Cherry"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Which brain region contains more than half of all the brain's neurons, despite making up only about a tenth of its volume?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "The cerebellum",
+        "The thalamus",
+        "The prefrontal cortex",
+        "The brainstem"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which sense largely bypasses the thalamus on its way to the cerebral cortex?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Smell",
+        "Hearing",
+        "Vision",
+        "Touch"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Which brain structure acts as the body's thermostat, regulating core temperature, hunger and thirst?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "The hypothalamus",
+        "The pineal gland",
+        "The cerebellum",
+        "The amygdala"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Which group of deep nuclei, including the striatum, is central to movement control and affected in both Parkinson's and Huntington's diseases?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "The basal ganglia",
+        "The cranial nerve nuclei",
+        "The vestibular nuclei",
+        "The mammillary bodies"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "Which three parts make up the human brainstem?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Midbrain, pons and medulla oblongata",
+        "Thalamus, pons and cerebellum",
+        "Midbrain, thalamus and hypothalamus",
+        "Pons, cerebellum and spinal cord"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What is the largest bundle of nerve fibres connecting the two cerebral hemispheres?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The corpus callosum",
+        "The anterior commissure",
+        "The internal capsule",
+        "The optic chiasm"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "In which lobe is the primary somatosensory cortex, which processes touch, located?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "The parietal lobe",
+        "The frontal lobe",
+        "The temporal lobe",
+        "The occipital lobe"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "The left motor cortex mainly controls movements of which part of the body?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "The right side of the body",
+        "The left side of the body",
+        "Only the head and neck",
+        "Only the internal organs"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "How many cell layers does the human neocortex typically have?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "Six",
+        "Two",
+        "Four",
+        "Twelve"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "On what basis did Korbinian Brodmann divide the cerebral cortex into numbered areas in 1909?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Differences in cellular architecture",
+        "Patterns of blood supply",
+        "Electrical stimulation results",
+        "The shape of the skull above them"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "What passed through Phineas Gage's skull in his 1848 accident?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "An iron tamping rod",
+        "A railway spike",
+        "A musket ball",
+        "A wooden fence post"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Phineas Gage's change in personality is linked to damage to which lobe?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "The frontal lobe",
+        "The occipital lobe",
+        "The temporal lobe",
+        "The parietal lobe"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "Henry Molaison (H.M.) had parts of both medial temporal lobes removed in 1953 to treat what?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Severe epilepsy",
+        "A brain tumour",
+        "Schizophrenia",
+        "Chronic migraine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What ability did H.M. lose after his operation?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Forming new long-term conscious memories",
+        "Recalling his childhood",
+        "Understanding language",
+        "Recognising colours"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Which motor task could H.M. still improve at over days, revealing a separate procedural memory system?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Mirror drawing",
+        "Juggling three balls",
+        "Touch typing",
+        "Riding a unicycle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which Montreal psychologist became famous for her studies of H.M.?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Brenda Milner",
+        "Elizabeth Loftus",
+        "Anne Treisman",
+        "Mary Ainsworth"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "What was the name of the patient whose case Alois Alzheimer described in 1906?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Auguste Deter",
+        "Bertha Pappenheim",
+        "Emma Eckstein",
+        "Ida Bauer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which two scientists shared the 1906 Nobel Prize for their work on the structure of the nervous system?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Camillo Golgi and Santiago Ramón y Cajal",
+        "Charles Sherrington and Edgar Adrian",
+        "Ivan Pavlov and Ilya Mechnikov",
+        "Robert Koch and Paul Ehrlich"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Which theory, opposed to Cajal's neuron doctrine, did Camillo Golgi defend?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "The reticular theory of a continuous network",
+        "The humoral theory of the four temperaments",
+        "The phrenological theory of brain organs",
+        "The vitalist theory of nervous fluid"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Wilder Penfield mapped the cortex by electrically stimulating the brains of awake patients at which institute?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "The Montreal Neurological Institute",
+        "The Salpêtrière Hospital",
+        "The Karolinska Institute",
+        "The Pasteur Institute"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Which body parts appear enormous on Penfield's sensory homunculus?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "The hands and lips",
+        "The back and thighs",
+        "The feet and knees",
+        "The chest and shoulders"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "In which year did Roger Sperry receive the Nobel Prize for his split-brain research?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "In 1981",
+        "In 1936",
+        "In 1958",
+        "In 2004"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Which discredited 19th-century practice, founded by Franz Joseph Gall, claimed to read character from bumps on the skull?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Phrenology",
+        "Physiognomy",
+        "Mesmerism",
+        "Graphology"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Which Portuguese neurologist received the 1949 Nobel Prize for the prefrontal leucotomy, now widely condemned?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Egas Moniz",
+        "Walter Freeman",
+        "Julius Wagner-Jauregg",
+        "Ugo Cerletti"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Mirror neurons, which fire both when acting and when watching others act, were discovered in monkeys in which Italian city?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Parma",
+        "Turin",
+        "Naples",
+        "Venice"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which neuroscientist popularised the mirror box to relieve phantom limb pain?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "V. S. Ramachandran",
+        "Oliver Sacks",
+        "Antonio Damasio",
+        "Michael Gazzaniga"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "A 2005 study found single neurons in the human medial temporal lobe that responded to photos of which actress?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Jennifer Aniston",
+        "Meryl Streep",
+        "Nicole Kidman",
+        "Catherine Zeta-Jones"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What does neuroplasticity refer to?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "The brain's ability to rewire itself through experience",
+        "The brain's flexible jelly-like texture",
+        "The growth of the skull during childhood",
+        "Plastic implants used in neurosurgery"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "Which psychologist proposed in 1949 that connections strengthen between neurons that fire together?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Donald Hebb",
+        "B. F. Skinner",
+        "Jean Piaget",
+        "Karl Lashley"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Long-term potentiation, a cellular model of memory, was first described in 1973 in which brain structure?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The hippocampus",
+        "The cerebellum",
+        "The olfactory bulb",
+        "The spinal cord"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Eric Kandel won the 2000 Nobel Prize partly for memory research on which simple animal?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "The sea slug Aplysia",
+        "The nematode C. elegans",
+        "The fruit fly Drosophila",
+        "The zebrafish"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "A famous 2000 study found that London taxi drivers had an enlarged rear part of which brain structure?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "The hippocampus",
+        "The amygdala",
+        "The visual cortex",
+        "The corpus callosum"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "The 2014 Nobel Prize honoured the discovery of place cells and grid cells, which together form what?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "The brain's inner positioning system",
+        "The brain's colour-vision pathway",
+        "The reflex arc of the knee",
+        "The sleep-wake switch"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Remembering how to ride a bicycle is an example of which type of memory?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Procedural memory",
+        "Episodic memory",
+        "Semantic memory",
+        "Autobiographical memory"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "George Miller's classic 1956 paper on short-term memory capacity was titled The Magical Number what?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Seven, plus or minus two",
+        "Three, plus or minus one",
+        "Twelve, plus or minus four",
+        "Twenty, plus or minus five"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "REM sleep was first described in 1953 by Eugene Aserinsky and which sleep researcher?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Nathaniel Kleitman",
+        "William Dement",
+        "Michel Jouvet",
+        "Allan Hobson"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "What happens to most skeletal muscles during REM sleep?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "They are temporarily paralysed",
+        "They contract rhythmically",
+        "They become fully rigid",
+        "They warm up to burn fat"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which slow, high-amplitude EEG waves dominate the deepest stage of non-REM sleep?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Delta waves",
+        "Alpha waves",
+        "Beta waves",
+        "Gamma waves"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "About how long does one full sleep cycle typically last in adults?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "About 90 minutes",
+        "About 10 minutes",
+        "About 4 hours",
+        "About 8 hours"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Which waste-clearance system of the brain, described in 2012, works mainly during sleep?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "The glymphatic system",
+        "The portal system",
+        "The reticuloendothelial system",
+        "The limbic system"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "The suprachiasmatic nucleus, the body's master clock, is named for lying just above which structure?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "The optic chiasm",
+        "The pituitary stalk",
+        "The fourth ventricle",
+        "The corpus callosum"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "The 2017 Nobel Prize for the molecular mechanisms of circadian rhythms was based mainly on studies of which organism?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The fruit fly",
+        "The house mouse",
+        "Baker's yeast",
+        "The zebrafish"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Which German psychiatrist recorded the first human electroencephalogram (EEG) in 1924?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Hans Berger",
+        "Emil Kraepelin",
+        "Alois Alzheimer",
+        "Carl Wernicke"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Functional MRI usually detects brain activity indirectly through changes in what?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Blood oxygenation",
+        "Skull temperature",
+        "Electrical fields at the scalp",
+        "Bone density"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "In PET brain scans, what does the abbreviation PET stand for?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "Positron emission tomography",
+        "Photon energy transmission",
+        "Proton excitation testing",
+        "Peripheral electrical tracing"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which protein forms the neurofibrillary tangles found inside neurons in Alzheimer's disease?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Tau",
+        "Alpha-synuclein",
+        "Huntingtin",
+        "Prion protein"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Drugs such as donepezil, used in Alzheimer's disease, inhibit which enzyme?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Acetylcholinesterase",
+        "Monoamine oxidase",
+        "Dopa decarboxylase",
+        "Tyrosine hydroxylase"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Under which name, referring to its jerky dance-like movements, was Huntington's disease long known?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Huntington's chorea",
+        "Huntington's ataxia",
+        "Huntington's dystonia",
+        "Huntington's tremor"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which American folk singer, author of This Land Is Your Land, died of Huntington's disease?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "Woody Guthrie",
+        "Pete Seeger",
+        "Lead Belly",
+        "Ramblin' Jack Elliott"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "In the United States, ALS is often named after which baseball player?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Lou Gehrig",
+        "Babe Ruth",
+        "Joe DiMaggio",
+        "Jackie Robinson"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "What is prosopagnosia?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "An inability to recognise faces",
+        "A fear of crowded places",
+        "A loss of the sense of smell",
+        "An inability to read words"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "What causes most strokes?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "A blocked artery cutting off blood flow",
+        "A burst artery bleeding into the brain",
+        "A viral infection of the meninges",
+        "A sudden excess of dopamine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "About how many neurons does the adult human brain contain?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "About 86 billion",
+        "About 8 billion",
+        "About 860 billion",
+        "About 2 trillion"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "About how much does an adult human brain weigh?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "About 1.4 kilograms",
+        "About 400 grams",
+        "About 3.5 kilograms",
+        "About 6 kilograms"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Although it is only about 2% of body mass, roughly what share of the body's resting energy does the brain use?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "About 20%",
+        "About 2%",
+        "About 50%",
+        "About 75%"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which animal has the heaviest brain of any living species?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "The sperm whale",
+        "The African elephant",
+        "The blue whale",
+        "The orca"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "What mainly forms the blood–brain barrier?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Tight junctions between capillary endothelial cells",
+        "A layer of bone around each blood vessel",
+        "The thick outer dura mater",
+        "A coat of myelin on the arteries"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What does brain imaging show about the popular claim that we use only 10% of our brains?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "It is a myth: virtually all regions are active",
+        "It is true while we are asleep",
+        "It is true for adults over sixty",
+        "It applies only to the right hemisphere"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "What have large brain-imaging studies found about the idea of left-brained and right-brained personalities?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "No evidence that people use one hemisphere more",
+        "Left-brained people are mostly artists",
+        "Right-brained people have bigger brains",
+        "Most people use only their left hemisphere"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quelle partie d'un neurone conduit l'influx nerveux loin du corps cellulaire ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "L'axone",
+          "La dendrite",
+          "Le nucléole",
+          "La fente synaptique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quelle gaine lipidique isole de nombreux axones et accélère la conduction nerveuse ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "La myéline",
+          "La kératine",
+          "Le collagène",
+          "L'élastine"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Comment appelle-t-on les petites interruptions régulières de la gaine de myéline d'un axone ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Les nœuds de Ranvier",
+          "Les îlots de Langerhans",
+          "Les corps de Nissl",
+          "Les fibres de Purkinje"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Comment nomme-t-on le passage de l'influx de nœud en nœud le long d'un axone myélinisé ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "La conduction saltatoire",
+          "Le transport rétrograde",
+          "L'élagage synaptique",
+          "La décroissance électrotonique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quelles cellules gliales produisent la gaine de myéline dans l'encéphale et la moelle épinière ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Les oligodendrocytes",
+          "Les cellules de Schwann",
+          "Les cellules microgliales",
+          "Les cellules épendymaires"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quelles cellules gliales myélinisent les axones du système nerveux périphérique ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Les cellules de Schwann",
+          "Les oligodendrocytes",
+          "Les astrocytes",
+          "Les cellules microgliales"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelles cellules gliales jouent le rôle de cellules immunitaires résidentes du cerveau en éliminant débris et agents pathogènes ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Les cellules microgliales",
+          "Les astrocytes",
+          "Les cellules de Schwann",
+          "Les oligodendrocytes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Selon des comptages récents, quel est le rapport entre cellules gliales et neurones dans le cerveau humain ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Environ un pour un",
+          "Environ dix pour un",
+          "Environ cinquante pour un",
+          "Environ un pour vingt"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Pourquoi la substance blanche du cerveau paraît-elle blanche ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Ses axones sont entourés de myéline grasse",
+          "Elle ne contient aucun vaisseau sanguin",
+          "Ses neurones stockent des cristaux de calcium",
+          "Elle est remplie de liquide cérébrospinal"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Comment appelle-t-on l'étroit espace entre une terminaison nerveuse et la cellule qu'elle stimule ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "La fente synaptique",
+          "Le cône d'émergence",
+          "Le nœud de Ranvier",
+          "La gouttière neurale"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel physiologiste britannique a introduit le mot synapse en 1897 ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Charles Sherrington",
+          "John Hughlings Jackson",
+          "Edgar Adrian",
+          "Alan Hodgkin"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Dans la plupart des neurones, où le potentiel d'action est-il généralement déclenché ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Au cône d'émergence et au segment initial",
+          "À l'extrémité des dendrites",
+          "À l'intérieur du noyau",
+          "Dans les vésicules synaptiques"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quel est le potentiel de membrane de repos typique d'un neurone ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Environ −70 millivolts",
+          "Environ +120 millivolts",
+          "Environ −700 millivolts",
+          "Environ −7 volts"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "La phase ascendante rapide du potentiel d'action est due à l'entrée de quels ions ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Les ions sodium",
+          "Les ions potassium",
+          "Les ions chlorure",
+          "Les ions magnésium"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Que dit la loi du tout ou rien à propos des potentiels d'action ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Ils se déclenchent pleinement ou pas du tout",
+          "Leur amplitude croît avec le stimulus",
+          "Ils se propagent dans les deux sens à la fois",
+          "Ils n'existent que dans les neurones sensitifs"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Hodgkin et Huxley ont élucidé les bases ioniques du potentiel d'action grâce à l'axone géant de quel animal ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Le calmar",
+          "La pieuvre",
+          "Le homard",
+          "Le ver de terre"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quel scientifique australien a partagé le prix Nobel 1963 avec Hodgkin et Huxley pour ses travaux sur les synapses ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "John Eccles",
+          "Bernard Katz",
+          "Howard Florey",
+          "Macfarlane Burnet"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelle toxine du poisson-globe provoque une paralysie en bloquant les canaux sodiques voltage-dépendants ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "La tétrodotoxine",
+          "La strychnine",
+          "La toxine botulique",
+          "La ricine"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "À quelle vitesse approximative l'influx circule-t-il dans les axones myélinisés humains les plus rapides ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Environ 120 mètres par seconde",
+          "Environ 1 mètre par seconde",
+          "Environ 12 000 mètres par seconde",
+          "Environ 300 000 kilomètres par seconde"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Dans l'expérience de 1921 d'Otto Loewi sur un cœur de grenouille, la substance qu'il nomma Vagusstoff fut ensuite identifiée comme quoi ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "L'acétylcholine",
+          "L'adrénaline",
+          "L'histamine",
+          "La glycine"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "La toxine botulique (Botox) paralyse les muscles en empêchant la libération de quel neurotransmetteur ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "L'acétylcholine",
+          "La dopamine",
+          "La sérotonine",
+          "Le glutamate"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quel est le principal neurotransmetteur excitateur du cerveau humain ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Le glutamate",
+          "Le GABA",
+          "La glycine",
+          "L'histamine"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel est le principal neurotransmetteur inhibiteur du cerveau humain ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Le GABA",
+          "Le glutamate",
+          "L'aspartate",
+          "La noradrénaline"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Les benzodiazépines comme le diazépam calment le cerveau surtout en renforçant quels récepteurs ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Les récepteurs GABA-A",
+          "Les récepteurs D2 de la dopamine",
+          "Les récepteurs nicotiniques",
+          "Les récepteurs opioïdes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "La maladie de Parkinson résulte surtout de la perte des neurones à dopamine de quelle structure ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "La substance noire",
+          "Le locus coeruleus",
+          "Les noyaux du raphé",
+          "Le gyrus denté"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "La dopamine ne franchissant pas la barrière hémato-encéphalique, quel précurseur administre-t-on contre la maladie de Parkinson ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "La lévodopa",
+          "L'halopéridol",
+          "La fluoxétine",
+          "Le lithium"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle protéine est le principal constituant des corps de Lewy observés dans la maladie de Parkinson ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "L'alpha-synucléine",
+          "La protéine tau",
+          "La huntingtine",
+          "La protéine basique de la myéline"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Sous quel titre James Parkinson publia-t-il en 1817 sa description de la maladie qui porte aujourd'hui son nom ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Un essai sur la paralysie agitante",
+          "Sur le haut mal",
+          "Un traité de la mélancolie",
+          "Observations sur la chorée"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Comment la cocaïne augmente-t-elle la dopamine dans la synapse ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "En bloquant le transporteur de recapture de la dopamine",
+          "En imitant la dopamine sur ses récepteurs",
+          "En détruisant les enzymes qui dégradent la dopamine",
+          "En stimulant de nouveaux neurones à dopamine"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quelle structure du striatum ventral est un carrefour central du circuit dopaminergique de la récompense ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Le noyau accumbens",
+          "Le noyau rouge",
+          "Le noyau olivaire",
+          "La queue du noyau caudé"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel petit noyau bleuté du pont est la principale source de noradrénaline du cerveau ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le locus coeruleus",
+          "La substance noire",
+          "Le noyau accumbens",
+          "Le corps mamillaire"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Le mot endorphine est la contraction de quelle expression ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Morphine endogène",
+          "Dauphin endocrinien",
+          "Dopamine endogène",
+          "Orphanine endodermique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quel médicament inverse rapidement une surdose d'opioïdes en bloquant les récepteurs opioïdes ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "La naloxone",
+          "La méthadone",
+          "L'atropine",
+          "La kétamine"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "La caféine nous maintient éveillés surtout en bloquant les récepteurs de quelle molécule ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "L'adénosine",
+          "La dopamine",
+          "La mélatonine",
+          "La sérotonine"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Une lésion de l'aire de Broca entraîne généralement une difficulté à faire quoi ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Produire un langage fluide",
+          "Comprendre les mots entendus",
+          "Reconnaître les visages familiers",
+          "Garder l'équilibre"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Pourquoi le célèbre patient de Paul Broca, Louis Victor Leborgne, était-il surnommé Tan ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "C'était la seule syllabe qu'il pouvait prononcer",
+          "Il avait travaillé comme tanneur",
+          "Sa peau était inhabituellement foncée",
+          "C'était formé de ses initiales"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "En quelle année Paul Broca présenta-t-il le cas de Tan et relia-t-il la parole au lobe frontal gauche ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "En 1861",
+          "En 1789",
+          "En 1911",
+          "En 1953"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Dans quel lobe du cerveau se trouve l'aire de Wernicke ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Le lobe temporal",
+          "Le lobe frontal",
+          "Le lobe occipital",
+          "Le lobe de l'insula"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Chez la plupart des droitiers, quel hémisphère est dominant pour le langage ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "L'hémisphère gauche",
+          "L'hémisphère droit",
+          "Les deux hémisphères à parts égales",
+          "Aucun : le langage siège dans le cervelet"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "L'hippocampe doit son nom à sa ressemblance avec quel animal ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Un cheval de mer",
+          "Un hippopotame",
+          "Une limule",
+          "Un escargot"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "L'amygdale cérébrale, centrale dans le traitement de la peur, tire son nom du mot grec désignant quoi ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "L'amande",
+          "La noix",
+          "L'olive",
+          "La cerise"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quelle région contient plus de la moitié des neurones du cerveau tout en ne représentant qu'environ un dixième de son volume ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Le cervelet",
+          "Le thalamus",
+          "Le cortex préfrontal",
+          "Le tronc cérébral"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel sens contourne en grande partie le thalamus pour atteindre le cortex cérébral ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "L'odorat",
+          "L'ouïe",
+          "La vue",
+          "Le toucher"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quelle structure cérébrale sert de thermostat à l'organisme et régule température centrale, faim et soif ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "L'hypothalamus",
+          "La glande pinéale",
+          "Le cervelet",
+          "L'amygdale"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel ensemble de noyaux profonds, dont le striatum, est central dans le contrôle du mouvement et touché par les maladies de Parkinson et de Huntington ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Les ganglions de la base",
+          "Les noyaux des nerfs crâniens",
+          "Les noyaux vestibulaires",
+          "Les corps mamillaires"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quelles trois parties composent le tronc cérébral humain ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Le mésencéphale, le pont et le bulbe rachidien",
+          "Le thalamus, le pont et le cervelet",
+          "Le mésencéphale, le thalamus et l'hypothalamus",
+          "Le pont, le cervelet et la moelle épinière"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel est le plus grand faisceau de fibres nerveuses reliant les deux hémisphères cérébraux ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le corps calleux",
+          "La commissure antérieure",
+          "La capsule interne",
+          "Le chiasma optique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Dans quel lobe se trouve le cortex somatosensoriel primaire, qui traite le toucher ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Le lobe pariétal",
+          "Le lobe frontal",
+          "Le lobe temporal",
+          "Le lobe occipital"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Le cortex moteur gauche commande surtout les mouvements de quelle partie du corps ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Le côté droit du corps",
+          "Le côté gauche du corps",
+          "Uniquement la tête et le cou",
+          "Uniquement les organes internes"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Combien de couches cellulaires compte généralement le néocortex humain ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Six",
+          "Deux",
+          "Quatre",
+          "Douze"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Sur quelle base Korbinian Brodmann divisa-t-il en 1909 le cortex cérébral en aires numérotées ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Les différences d'architecture cellulaire",
+          "Les schémas de vascularisation",
+          "Les résultats de stimulations électriques",
+          "La forme du crâne au-dessus d'elles"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Qu'est-ce qui traversa le crâne de Phineas Gage lors de son accident de 1848 ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Une barre de bourrage en fer",
+          "Un crampon de chemin de fer",
+          "Une balle de mousquet",
+          "Un piquet de clôture en bois"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Le changement de personnalité de Phineas Gage est lié à une lésion de quel lobe ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Le lobe frontal",
+          "Le lobe occipital",
+          "Le lobe temporal",
+          "Le lobe pariétal"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Henry Molaison (H.M.) subit en 1953 l'ablation d'une partie des deux lobes temporaux médians pour traiter quoi ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Une épilepsie sévère",
+          "Une tumeur cérébrale",
+          "La schizophrénie",
+          "Une migraine chronique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quelle capacité H.M. perdit-il après son opération ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Former de nouveaux souvenirs conscients durables",
+          "Se rappeler son enfance",
+          "Comprendre le langage",
+          "Reconnaître les couleurs"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Dans quelle tâche motrice H.M. pouvait-il encore progresser au fil des jours, révélant une mémoire procédurale distincte ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Le dessin en miroir",
+          "Le jonglage à trois balles",
+          "La dactylographie",
+          "Le monocycle"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quelle psychologue de Montréal est devenue célèbre pour ses études sur H.M. ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Brenda Milner",
+          "Elizabeth Loftus",
+          "Anne Treisman",
+          "Mary Ainsworth"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Comment s'appelait la patiente dont Alois Alzheimer décrivit le cas en 1906 ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Auguste Deter",
+          "Bertha Pappenheim",
+          "Emma Eckstein",
+          "Ida Bauer"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quels deux scientifiques ont partagé le prix Nobel 1906 pour leurs travaux sur la structure du système nerveux ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Camillo Golgi et Santiago Ramón y Cajal",
+          "Charles Sherrington et Edgar Adrian",
+          "Ivan Pavlov et Ilia Metchnikov",
+          "Robert Koch et Paul Ehrlich"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quelle théorie, opposée à la doctrine du neurone de Cajal, Camillo Golgi défendait-il ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "La théorie réticulaire d'un réseau continu",
+          "La théorie humorale des quatre tempéraments",
+          "La théorie phrénologique des organes cérébraux",
+          "La théorie vitaliste du fluide nerveux"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Dans quel institut Wilder Penfield cartographia-t-il le cortex en stimulant le cerveau de patients éveillés ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "L'Institut neurologique de Montréal",
+          "L'hôpital de la Salpêtrière",
+          "L'Institut Karolinska",
+          "L'Institut Pasteur"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quelles parties du corps apparaissent énormes sur l'homoncule sensoriel de Penfield ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Les mains et les lèvres",
+          "Le dos et les cuisses",
+          "Les pieds et les genoux",
+          "La poitrine et les épaules"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "En quelle année Roger Sperry reçut-il le prix Nobel pour ses recherches sur le cerveau divisé ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "En 1981",
+          "En 1936",
+          "En 1958",
+          "En 2004"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quelle pratique discréditée du XIXe siècle, fondée par Franz Joseph Gall, prétendait lire le caractère dans les bosses du crâne ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "La phrénologie",
+          "La physiognomonie",
+          "Le mesmérisme",
+          "La graphologie"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel neurologue portugais reçut le prix Nobel 1949 pour la leucotomie préfrontale, aujourd'hui largement condamnée ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Egas Moniz",
+          "Walter Freeman",
+          "Julius Wagner-Jauregg",
+          "Ugo Cerletti"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Les neurones miroirs, actifs quand on agit comme quand on voit autrui agir, ont été découverts chez le singe dans quelle ville italienne ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Parme",
+          "Turin",
+          "Naples",
+          "Venise"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel neuroscientifique a popularisé la boîte à miroir pour soulager la douleur du membre fantôme ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "V. S. Ramachandran",
+          "Oliver Sacks",
+          "Antonio Damasio",
+          "Michael Gazzaniga"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Une étude de 2005 a trouvé, dans le lobe temporal médian humain, des neurones isolés réagissant aux photos de quelle actrice ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Jennifer Aniston",
+          "Meryl Streep",
+          "Nicole Kidman",
+          "Catherine Zeta-Jones"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Que désigne la neuroplasticité ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "La capacité du cerveau à se remodeler par l'expérience",
+          "La texture souple et gélatineuse du cerveau",
+          "La croissance du crâne pendant l'enfance",
+          "Les implants en plastique de neurochirurgie"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quel psychologue proposa en 1949 que les connexions se renforcent entre neurones qui s'activent ensemble ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Donald Hebb",
+          "B. F. Skinner",
+          "Jean Piaget",
+          "Karl Lashley"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "La potentialisation à long terme, modèle cellulaire de la mémoire, fut décrite pour la première fois en 1973 dans quelle structure ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "L'hippocampe",
+          "Le cervelet",
+          "Le bulbe olfactif",
+          "La moelle épinière"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Eric Kandel reçut le prix Nobel 2000 en partie pour ses recherches sur la mémoire chez quel animal simple ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "La limace de mer aplysie",
+          "Le nématode C. elegans",
+          "La drosophile",
+          "Le poisson-zèbre"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Une célèbre étude de 2000 a montré que les chauffeurs de taxi londoniens avaient la partie postérieure de quelle structure plus développée ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "L'hippocampe",
+          "L'amygdale",
+          "Le cortex visuel",
+          "Le corps calleux"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Le prix Nobel 2014 a récompensé la découverte des cellules de lieu et des cellules de grille, qui forment ensemble quoi ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Le système de localisation interne du cerveau",
+          "La voie de la vision des couleurs",
+          "L'arc réflexe du genou",
+          "L'interrupteur veille-sommeil"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Se rappeler comment faire du vélo est un exemple de quel type de mémoire ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La mémoire procédurale",
+          "La mémoire épisodique",
+          "La mémoire sémantique",
+          "La mémoire autobiographique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Le célèbre article de George Miller (1956) sur la capacité de la mémoire à court terme s'intitulait Le nombre magique quoi ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Sept, plus ou moins deux",
+          "Trois, plus ou moins un",
+          "Douze, plus ou moins quatre",
+          "Vingt, plus ou moins cinq"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Le sommeil paradoxal (REM) fut décrit en 1953 par Eugene Aserinsky et quel chercheur du sommeil ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Nathaniel Kleitman",
+          "William Dement",
+          "Michel Jouvet",
+          "Allan Hobson"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Que deviennent la plupart des muscles squelettiques pendant le sommeil paradoxal ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Ils sont temporairement paralysés",
+          "Ils se contractent en rythme",
+          "Ils deviennent totalement rigides",
+          "Ils chauffent pour brûler les graisses"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quelles ondes EEG lentes et amples dominent le stade le plus profond du sommeil non paradoxal ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Les ondes delta",
+          "Les ondes alpha",
+          "Les ondes bêta",
+          "Les ondes gamma"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Combien de temps dure environ un cycle de sommeil complet chez l'adulte ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Environ 90 minutes",
+          "Environ 10 minutes",
+          "Environ 4 heures",
+          "Environ 8 heures"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quel système d'élimination des déchets du cerveau, décrit en 2012, fonctionne surtout pendant le sommeil ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Le système glymphatique",
+          "Le système porte",
+          "Le système réticulo-endothélial",
+          "Le système limbique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Le noyau suprachiasmatique, horloge principale de l'organisme, doit son nom à sa position juste au-dessus de quelle structure ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Le chiasma optique",
+          "La tige pituitaire",
+          "Le quatrième ventricule",
+          "Le corps calleux"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Le prix Nobel 2017 sur les mécanismes moléculaires des rythmes circadiens reposait surtout sur l'étude de quel organisme ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La mouche du vinaigre",
+          "La souris domestique",
+          "La levure de boulanger",
+          "Le poisson-zèbre"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quel psychiatre allemand enregistra le premier électroencéphalogramme (EEG) humain en 1924 ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Hans Berger",
+          "Emil Kraepelin",
+          "Alois Alzheimer",
+          "Carl Wernicke"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "L'IRM fonctionnelle détecte généralement l'activité cérébrale de façon indirecte par des variations de quoi ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "L'oxygénation du sang",
+          "La température du crâne",
+          "Les champs électriques du cuir chevelu",
+          "La densité osseuse"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Dans l'examen cérébral appelé TEP (PET en anglais), que signifie le sigle ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Tomographie par émission de positons",
+          "Transmission d'énergie photonique",
+          "Test d'excitation protonique",
+          "Traçage électrique périphérique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle protéine forme les enchevêtrements neurofibrillaires présents dans les neurones lors de la maladie d'Alzheimer ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La protéine tau",
+          "L'alpha-synucléine",
+          "La huntingtine",
+          "La protéine prion"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Des médicaments comme le donépézil, utilisés contre la maladie d'Alzheimer, inhibent quelle enzyme ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "L'acétylcholinestérase",
+          "La monoamine oxydase",
+          "La dopa décarboxylase",
+          "La tyrosine hydroxylase"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Sous quel nom, évoquant ses mouvements saccadés semblables à une danse, la maladie de Huntington a-t-elle longtemps été connue ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "La chorée de Huntington",
+          "L'ataxie de Huntington",
+          "La dystonie de Huntington",
+          "Le tremblement de Huntington"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quel chanteur folk américain, auteur de This Land Is Your Land, est mort de la maladie de Huntington ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Woody Guthrie",
+          "Pete Seeger",
+          "Lead Belly",
+          "Ramblin' Jack Elliott"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Aux États-Unis, la SLA porte souvent le nom de quel joueur de baseball ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Lou Gehrig",
+          "Babe Ruth",
+          "Joe DiMaggio",
+          "Jackie Robinson"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Qu'est-ce que la prosopagnosie ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "L'incapacité à reconnaître les visages",
+          "La peur des lieux bondés",
+          "La perte de l'odorat",
+          "L'incapacité à lire les mots"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quelle est la cause de la plupart des accidents vasculaires cérébraux ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Une artère bouchée privant le cerveau de sang",
+          "Une artère rompue saignant dans le cerveau",
+          "Une infection virale des méninges",
+          "Un excès soudain de dopamine"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Combien de neurones contient environ le cerveau humain adulte ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Environ 86 milliards",
+          "Environ 8 milliards",
+          "Environ 860 milliards",
+          "Environ 2 000 milliards"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Combien pèse environ un cerveau humain adulte ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Environ 1,4 kilogramme",
+          "Environ 400 grammes",
+          "Environ 3,5 kilogrammes",
+          "Environ 6 kilogrammes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Bien qu'il ne représente qu'environ 2 % de la masse corporelle, quelle part de l'énergie de repos le cerveau consomme-t-il ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Environ 20 %",
+          "Environ 2 %",
+          "Environ 50 %",
+          "Environ 75 %"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quel animal possède le cerveau le plus lourd de toutes les espèces vivantes ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Le cachalot",
+          "L'éléphant d'Afrique",
+          "La baleine bleue",
+          "L'orque"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Qu'est-ce qui forme principalement la barrière hémato-encéphalique ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Les jonctions serrées entre cellules endothéliales des capillaires",
+          "Une couche d'os autour de chaque vaisseau",
+          "L'épaisse dure-mère externe",
+          "Une couche de myéline sur les artères"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Que montre l'imagerie cérébrale à propos de l'idée reçue selon laquelle nous n'utilisons que 10 % de notre cerveau ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "C'est un mythe : presque toutes les régions sont actives",
+          "C'est vrai pendant le sommeil",
+          "C'est vrai chez les plus de soixante ans",
+          "Cela ne concerne que l'hémisphère droit"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Qu'ont montré de vastes études d'imagerie au sujet des personnalités « cerveau gauche » et « cerveau droit » ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Aucune preuve qu'on utilise davantage un hémisphère",
+          "Les « cerveaux gauches » sont surtout des artistes",
+          "Les « cerveaux droits » ont un plus gros cerveau",
+          "La plupart n'utilisent que l'hémisphère gauche"
         ]
       }
     ]

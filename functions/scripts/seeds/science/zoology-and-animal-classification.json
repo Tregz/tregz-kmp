@@ -1,1106 +1,1111 @@
 {
   "name": "Zoology & Animal Classification",
+  "nameFr": "Zoologie et Classification Animale",
   "slug": "zoology-and-animal-classification",
   "category": "science",
+  "tags": [
+    "zoology",
+    "animals"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.626Z",
+  "created_at": "2026-11-03T01:30:40.560Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "The mnemonic 'King Philip came over for good soup' helps students remember what?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "The order of the main taxonomic ranks",
+        "The order of the planets from the Sun",
+        "The sequence of geological periods",
+        "The order of the metric prefixes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which sequence lists the main taxonomic ranks from broadest to narrowest?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Kingdom, phylum, class, order, family, genus, species",
+        "Kingdom, class, phylum, order, genus, family, species",
+        "Kingdom, phylum, order, class, family, genus, species",
+        "Kingdom, phylum, class, family, order, genus, species"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which taxonomic rank sits directly above genus?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Family",
+        "Order",
+        "Class",
+        "Species"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Which rank, placed above kingdom, was introduced by Carl Woese and colleagues in 1990?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Domain",
+        "Superphylum",
+        "Empire",
+        "Clade"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Which kingdom are animals most closely related to?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Fungi",
+        "Plants",
+        "Bacteria",
+        "Archaea"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Which single-celled organisms are considered the closest living relatives of animals?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Choanoflagellates",
+        "Amoebae",
+        "Diatoms",
+        "Ciliates"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which naturalist is credited with popularizing two-part scientific names for species?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Carl Linnaeus",
+        "Georges Cuvier",
+        "The Comte de Buffon",
+        "John Ray"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "The 10th edition of which work is the official starting point of zoological nomenclature?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Systema Naturae",
+        "Species Plantarum",
+        "On the Origin of Species",
+        "Historia Animalium"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "In which year was the 10th edition of Systema Naturae published?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "In 1758",
+        "In 1735",
+        "In 1801",
+        "In 1859"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Which class name did Linnaeus coin in 1758, moving whales into it?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Mammalia",
+        "Cetacea",
+        "Pisces",
+        "Vertebrata"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What does a binomial scientific name consist of?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "A genus name followed by a specific epithet",
+        "A family name followed by a genus name",
+        "An order name followed by a species number",
+        "A common name followed by a Latin name"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "How is a species name such as Homo sapiens conventionally printed?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "In italics, genus capitalized, epithet lowercase",
+        "In bold, both words capitalized",
+        "In capitals, inside quotation marks",
+        "In plain type, both words lowercase"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "What does a third word in a name like Canis lupus familiaris indicate?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "A subspecies",
+        "A hybrid",
+        "A breed registry",
+        "A fossil form"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Which body issues the rules for the scientific names of animals?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "The International Commission on Zoological Nomenclature",
+        "The International Union for Conservation of Nature",
+        "The International Botanical Congress",
+        "The Linnean Society of London"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Under the Principle of Priority, which name is valid when one species received several names?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The oldest available name",
+        "The most widely used name",
+        "The name chosen by a vote",
+        "The longest descriptive name"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "What is a holotype?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "The single specimen designated as the name-bearer of a species",
+        "The first individual of a species ever seen alive",
+        "The largest known specimen of a species",
+        "A photograph that replaces a lost specimen"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Whose own remains are often cited as the type specimen of Homo sapiens?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Carl Linnaeus",
+        "Charles Darwin",
+        "Edward Drinker Cope",
+        "Georges Cuvier"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "What is a name such as Gorilla gorilla, with identical genus and species words, called?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "A tautonym",
+        "A homonym",
+        "A synonym",
+        "A basionym"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Tautonyms are allowed for animals but forbidden under the naming code for which group?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Plants",
+        "Insects",
+        "Birds",
+        "Fish"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Which animal bears the tautonymous name Bufo bufo?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "The common toad",
+        "The fire salamander",
+        "The edible frog",
+        "The European tree frog"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What is the scientific name of the lion?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Panthera leo",
+        "Panthera onca",
+        "Panthera pardus",
+        "Acinonyx jubatus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "What does the Latin name Homo sapiens mean?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Wise man",
+        "Upright man",
+        "Handy man",
+        "Thinking ape"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which animal's scientific name, Ursus maritimus, means 'sea bear'?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The polar bear",
+        "The walrus",
+        "The sea otter",
+        "The leopard seal"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Which ancient Greek philosopher wrote the History of Animals and is often called the father of zoology?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Aristotle",
+        "Plato",
+        "Pythagoras",
+        "Hippocrates"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Which French naturalist coined the term 'invertebrate'?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Jean-Baptiste Lamarck",
+        "Georges Cuvier",
+        "Étienne Geoffroy Saint-Hilaire",
+        "René Réaumur"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "Which German entomologist founded cladistics, or phylogenetic systematics?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Willi Hennig",
+        "Ernst Haeckel",
+        "Ernst Mayr",
+        "Karl von Frisch"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which group of animals did Charles Darwin study for about eight years before publishing on evolution?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Barnacles",
+        "Finches",
+        "Earthworms",
+        "Beetles"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "To which phylum do sponges belong?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Porifera",
+        "Cnidaria",
+        "Ctenophora",
+        "Placozoa"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "What are the flagellated cells that drive water through a sponge called?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Choanocytes",
+        "Cnidocytes",
+        "Chromatophores",
+        "Osteocytes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "What are the stinging cells that define the phylum Cnidaria called?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Cnidocytes",
+        "Choanocytes",
+        "Melanocytes",
+        "Hepatocytes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What are the two body forms found in the cnidarian life cycle?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Polyp and medusa",
+        "Larva and pupa",
+        "Nymph and imago",
+        "Tadpole and adult"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Comb jellies, which swim with rows of beating cilia, form which separate phylum?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Ctenophora",
+        "Cnidaria",
+        "Tunicata",
+        "Rotifera"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "The Portuguese man o' war is not a true jellyfish. What is it?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "A colonial siphonophore",
+        "A comb jelly",
+        "A floating sea slug",
+        "A free-living sea anemone"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "What can the so-called immortal jellyfish, Turritopsis dohrnii, do?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Revert from a medusa to a polyp stage",
+        "Regrow its body from a single cell",
+        "Live without oxygen indefinitely",
+        "Clone itself by splitting in half"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "How many embryonic germ layers do cnidarians have?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Two",
+        "One",
+        "Three",
+        "Four"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Which third germ layer, absent in cnidarians, defines triploblastic animals?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "The mesoderm",
+        "The ectoderm",
+        "The endoderm",
+        "The epidermis"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What is the large group of animals with a left and right side and a head end called?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Bilateria",
+        "Radiata",
+        "Parazoa",
+        "Diploblastica"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "What is a coelom?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "A fluid-filled body cavity lined by mesoderm",
+        "The hollow nerve cord of chordates",
+        "A sac that stores eggs in molluscs",
+        "The chamber of a sponge where water exits"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Tapeworms and planarians belong to which phylum?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Platyhelminthes",
+        "Nematoda",
+        "Annelida",
+        "Nemertea"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Flatworms are acoelomates. What does that mean?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "They lack a true body cavity",
+        "They lack a nervous system",
+        "They lack a digestive tract",
+        "They lack any symmetry"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Roundworms such as Ascaris belong to which phylum?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Nematoda",
+        "Annelida",
+        "Platyhelminthes",
+        "Rotifera"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Leeches belong to which phylum?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Annelida",
+        "Platyhelminthes",
+        "Nematoda",
+        "Mollusca"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Octopuses belong to which phylum?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Mollusca",
+        "Cnidaria",
+        "Echinodermata",
+        "Arthropoda"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What is the tooth-covered, tongue-like feeding organ of most molluscs called?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "The radula",
+        "The siphon",
+        "The mantle",
+        "The byssus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Which living cephalopod still has an external, chambered shell?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "The nautilus",
+        "The cuttlefish",
+        "The vampire squid",
+        "The argonaut octopus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "Which animal is the heaviest known invertebrate?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "The colossal squid",
+        "The giant clam",
+        "The Japanese spider crab",
+        "The lion's mane jellyfish"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "An ocean quahog clam nicknamed Ming was found to be about how old?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "About 500 years",
+        "About 150 years",
+        "About 1,500 years",
+        "About 5,000 years"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Which is the largest animal phylum by number of described species?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Arthropoda",
+        "Mollusca",
+        "Chordata",
+        "Nematoda"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "What does the name 'arthropod' mean?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Jointed foot",
+        "Hard shell",
+        "Many legs",
+        "Split body"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "Arthropods and nematodes are grouped together in which clade of moulting animals?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Ecdysozoa",
+        "Lophotrochozoa",
+        "Deuterostomia",
+        "Radiata"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which class of animals contains by far the most described species?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Insects",
+        "Arachnids",
+        "Crustaceans",
+        "Bony fish"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Which order of insects is the most species-rich?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Beetles",
+        "Butterflies and moths",
+        "Flies",
+        "Ants, bees and wasps"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Horseshoe crabs are most closely related to which animals?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Spiders and scorpions",
+        "Crabs and lobsters",
+        "Trilobites",
+        "Barnacles and shrimp"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Woodlice, also called pill bugs, are which kind of arthropod?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Crustaceans",
+        "Insects",
+        "Myriapods",
+        "Arachnids"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "How do millipedes differ from centipedes in their legs?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Two pairs per body segment rather than one",
+        "Six legs in total rather than eight",
+        "Jointed legs rather than soft ones",
+        "Legs only at the front rather than all along"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Sea cucumbers belong to which phylum?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Echinodermata",
+        "Mollusca",
+        "Cnidaria",
+        "Annelida"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Which hydraulic system powers the tube feet of starfish and sea urchins?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "The water vascular system",
+        "The lymphatic system",
+        "The tracheal system",
+        "The hemal sinus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "What symmetry do adult echinoderms usually show, despite having bilateral larvae?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Five-part radial symmetry",
+        "Bilateral symmetry",
+        "Spherical symmetry",
+        "Eight-part radial symmetry"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which of these animals is most closely related to humans?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "A starfish",
+        "An octopus",
+        "A lobster",
+        "An earthworm"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "In deuterostome embryos, what does the first opening, the blastopore, become?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "The anus",
+        "The mouth",
+        "The gill slits",
+        "The navel"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which group contains molluscs, annelids and arthropods?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Protostomes",
+        "Deuterostomes",
+        "Radiates",
+        "Sponges"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Which flexible supporting rod gives the phylum Chordata its name?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "The notochord",
+        "The spinal cord",
+        "The backbone",
+        "The sternum"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Sea squirts, whose tadpole-like larvae have a notochord, belong to which phylum?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Chordata",
+        "Mollusca",
+        "Porifera",
+        "Cnidaria"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Which living vertebrates lack jaws?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Lampreys and hagfish",
+        "Sharks and rays",
+        "Sturgeons and paddlefish",
+        "Eels and moray eels"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What do reptiles, birds and mammals share that defines the amniotes?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "An egg with protective membranes around the embryo",
+        "A four-chambered heart",
+        "A body covered in scales",
+        "Internal gills during development"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "Which legless, burrowing animals are amphibians rather than snakes or worms?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Caecilians",
+        "Slow worms",
+        "Amphisbaenians",
+        "Blind snakes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "New Zealand's tuatara looks like a lizard but is the sole survivor of which reptile order?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Rhynchocephalia",
+        "Squamata",
+        "Crocodilia",
+        "Testudines"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Why is the traditional class Reptilia considered paraphyletic?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "It excludes birds, which descend from reptiles",
+        "It includes amphibians by mistake",
+        "It groups animals with no common ancestor",
+        "It contains both cold- and warm-blooded animals"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "In cladistic terms, birds are living members of which group?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "Dinosaurs",
+        "Pterosaurs",
+        "Crocodilians",
+        "Lizards"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "Which living fish are the closest relatives of four-limbed vertebrates?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Lungfish",
+        "Coelacanths",
+        "Sturgeons",
+        "Bichirs"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which museum curator spotted a living coelacanth in a trawler's catch in South Africa in 1938?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Marjorie Courtenay-Latimer",
+        "Mary Anning",
+        "Rosalind Franklin",
+        "Dian Fossey"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Before 1938, coelacanths were thought to have died out at about the same time as which animals?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "The non-avian dinosaurs",
+        "The trilobites",
+        "The woolly mammoths",
+        "The first amphibians"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "Which two traits together define mammals?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Hair and mammary glands",
+        "Live birth and lungs",
+        "Warm blood and a backbone",
+        "Teeth and external ears"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Which group of mammals lays eggs?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Monotremes",
+        "Marsupials",
+        "Placentals",
+        "Xenarthrans"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "The name 'monotreme' refers to which anatomical feature?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "A single opening for waste and reproduction",
+        "A single tooth in adults",
+        "A single bone in the middle ear",
+        "A single nipple on the belly"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Why are whales classified as mammals rather than fish?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "They breathe air and nurse their young with milk",
+        "They have scales and lay eggs",
+        "They live in salt water",
+        "They have a cartilaginous skeleton"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which land animals are the closest living relatives of whales?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Hippopotamuses",
+        "Elephants",
+        "Seals",
+        "Manatees"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Manatees and dugongs are most closely related to which animals?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Elephants",
+        "Seals",
+        "Walruses",
+        "Dolphins"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which is the largest order of mammals by number of species?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Rodents",
+        "Bats",
+        "Primates",
+        "Carnivorans"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Rabbits and hares are not rodents. Which order do they belong to?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Lagomorpha",
+        "Insectivora",
+        "Hyracoidea",
+        "Scandentia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "The koala is often called a koala bear. What is it really?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "A marsupial",
+        "A true bear",
+        "A primate",
+        "A rodent"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "The giant panda belongs to which family?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "The bears",
+        "The raccoons",
+        "The red pandas",
+        "The civets"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Hyenas look dog-like, but which animals are they more closely related to?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Cats",
+        "Dogs",
+        "Bears",
+        "Weasels"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Which is the largest animal known to have ever lived?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "The blue whale",
+        "Argentinosaurus",
+        "The whale shark",
+        "Megalodon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Which mammal is usually cited as the smallest by body mass, at around 2 grams?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "The Etruscan shrew",
+        "The harvest mouse",
+        "The pygmy marmoset",
+        "The pygmy jerboa"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "What is the approximate top sprinting speed of the cheetah?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "About 100 km/h",
+        "About 50 km/h",
+        "About 160 km/h",
+        "About 220 km/h"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which animal is the fastest of all, exceeding 300 km/h in a hunting dive?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The peregrine falcon",
+        "The golden eagle",
+        "The common swift",
+        "The white-throated needletail"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Which vertebrate is thought to be the longest-lived, with estimates of around 400 years?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "The Greenland shark",
+        "The bowhead whale",
+        "The Galápagos giant tortoise",
+        "The koi carp"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "How did scientists estimate the age of Greenland sharks?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "Radiocarbon dating of the eye lens",
+        "Counting growth rings in the vertebrae",
+        "Measuring the wear of their teeth",
+        "Counting scars on the fins"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Into which dormant, dried-out state can tardigrades enter to survive extreme conditions?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "The tun state",
+        "Hibernation",
+        "Estivation",
+        "Torpor"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Roughly how many species of living organisms have been formally described?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "About 2 million",
+        "About 200,000",
+        "About 20 million",
+        "About 200 million"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Roughly what share of described animal species are invertebrates?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "About 95 percent",
+        "About 50 percent",
+        "About 70 percent",
+        "About 25 percent"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "About how many animal phyla are generally recognized today?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "About 35",
+        "About 9",
+        "About 120",
+        "About 400"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Which biologist championed the biological species concept based on interbreeding?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Ernst Mayr",
+        "Willi Hennig",
+        "Thomas Huxley",
+        "Alfred Russel Wallace"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Why are horses and donkeys treated as separate species even though they can mate?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Their hybrid offspring, mules, are usually sterile",
+        "They live on different continents",
+        "They have different numbers of legs",
+        "Their offspring are always stillborn"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "What are cryptic species?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Species that look alike but are genetically distinct",
+        "Species known only from fossils",
+        "Species that hide by camouflage",
+        "Species described from a single sighting"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Which mitochondrial gene is the standard DNA barcode for identifying animals?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Cytochrome c oxidase subunit I",
+        "The 16S ribosomal RNA gene",
+        "Cytochrome b",
+        "The ITS region"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "In 2021 the IUCN assessed Africa's elephants as two species. Which are they?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "The savanna elephant and the forest elephant",
+        "The desert elephant and the bush elephant",
+        "The Asian elephant and the savanna elephant",
+        "The pygmy elephant and the forest elephant"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What is a monophyletic group, or clade?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "An ancestor and all of its descendants",
+        "Animals that share a habitat",
+        "Species that look alike by convergence",
+        "An ancestor and only some descendants"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "In cladistics, what is a shared derived character used to define a clade called?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "A synapomorphy",
+        "A plesiomorphy",
+        "An autapomorphy",
+        "A homoplasy"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Le moyen mnémotechnique anglais « King Philip came over for good soup » aide à retenir quoi ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "L'ordre des principaux rangs taxonomiques",
+          "L'ordre des planètes depuis le Soleil",
+          "La suite des périodes géologiques",
+          "L'ordre des préfixes métriques"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelle suite donne les principaux rangs taxonomiques du plus large au plus étroit ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Règne, embranchement, classe, ordre, famille, genre, espèce",
+          "Règne, classe, embranchement, ordre, genre, famille, espèce",
+          "Règne, embranchement, ordre, classe, famille, genre, espèce",
+          "Règne, embranchement, classe, famille, ordre, genre, espèce"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel rang taxonomique se situe juste au-dessus du genre ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La famille",
+          "L'ordre",
+          "La classe",
+          "L'espèce"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quel rang, placé au-dessus du règne, a été introduit par Carl Woese et ses collègues en 1990 ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Le domaine",
+          "Le super-embranchement",
+          "L'empire",
+          "Le clade"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "De quel règne les animaux sont-ils le plus proches ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Les champignons",
+          "Les plantes",
+          "Les bactéries",
+          "Les archées"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quels organismes unicellulaires sont considérés comme les plus proches parents vivants des animaux ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Les choanoflagellés",
+          "Les amibes",
+          "Les diatomées",
+          "Les ciliés"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel naturaliste est reconnu pour avoir généralisé les noms scientifiques en deux parties ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Carl von Linné",
+          "Georges Cuvier",
+          "Le comte de Buffon",
+          "John Ray"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "La 10e édition de quel ouvrage est le point de départ officiel de la nomenclature zoologique ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Systema Naturae",
+          "Species Plantarum",
+          "L'Origine des espèces",
+          "Historia Animalium"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "En quelle année la 10e édition de Systema Naturae a-t-elle été publiée ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "En 1758",
+          "En 1735",
+          "En 1801",
+          "En 1859"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quel nom de classe Linné a-t-il créé en 1758, en y plaçant les baleines ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Mammalia",
+          "Cetacea",
+          "Pisces",
+          "Vertebrata"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "De quoi se compose un nom scientifique binominal ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Un nom de genre suivi d'une épithète spécifique",
+          "Un nom de famille suivi d'un nom de genre",
+          "Un nom d'ordre suivi d'un numéro d'espèce",
+          "Un nom vernaculaire suivi d'un nom latin"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Comment un nom d'espèce comme Homo sapiens est-il imprimé par convention ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "En italique, genre en majuscule, épithète en minuscule",
+          "En gras, les deux mots en majuscule",
+          "En capitales, entre guillemets",
+          "En romain, les deux mots en minuscule"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Qu'indique le troisième mot d'un nom comme Canis lupus familiaris ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Une sous-espèce",
+          "Un hybride",
+          "Un registre de race",
+          "Une forme fossile"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quel organisme fixe les règles des noms scientifiques des animaux ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "La Commission internationale de nomenclature zoologique",
+          "L'Union internationale pour la conservation de la nature",
+          "Le Congrès international de botanique",
+          "La Société linnéenne de Londres"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Selon le principe de priorité, quel nom est valide quand une espèce en a reçu plusieurs ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le plus ancien nom disponible",
+          "Le nom le plus utilisé",
+          "Le nom choisi par un vote",
+          "Le nom descriptif le plus long"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Qu'est-ce qu'un holotype ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Le spécimen unique désigné comme porte-nom d'une espèce",
+          "Le premier individu d'une espèce jamais vu vivant",
+          "Le plus grand spécimen connu d'une espèce",
+          "Une photographie remplaçant un spécimen perdu"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Les restes de quel savant sont souvent cités comme spécimen type d'Homo sapiens ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Carl von Linné",
+          "Charles Darwin",
+          "Edward Drinker Cope",
+          "Georges Cuvier"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Comment appelle-t-on un nom comme Gorilla gorilla, dont le genre et l'espèce sont identiques ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Un tautonyme",
+          "Un homonyme",
+          "Un synonyme",
+          "Un basionyme"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Les tautonymes sont permis pour les animaux mais interdits par le code de nomenclature de quel groupe ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Les plantes",
+          "Les insectes",
+          "Les oiseaux",
+          "Les poissons"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel animal porte le nom tautonyme Bufo bufo ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Le crapaud commun",
+          "La salamandre tachetée",
+          "La grenouille verte",
+          "La rainette verte"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quel est le nom scientifique du lion ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Panthera leo",
+          "Panthera onca",
+          "Panthera pardus",
+          "Acinonyx jubatus"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Que signifie le nom latin Homo sapiens ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Homme sage",
+          "Homme debout",
+          "Homme habile",
+          "Singe pensant"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel animal a pour nom scientifique Ursus maritimus, c'est-à-dire « ours marin » ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "L'ours blanc",
+          "Le morse",
+          "La loutre de mer",
+          "Le léopard de mer"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quel philosophe grec a écrit l'Histoire des animaux et passe souvent pour le père de la zoologie ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Aristote",
+          "Platon",
+          "Pythagore",
+          "Hippocrate"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel naturaliste français a créé le terme « invertébré » ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Jean-Baptiste de Lamarck",
+          "Georges Cuvier",
+          "Étienne Geoffroy Saint-Hilaire",
+          "René de Réaumur"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quel entomologiste allemand a fondé la cladistique, ou systématique phylogénétique ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Willi Hennig",
+          "Ernst Haeckel",
+          "Ernst Mayr",
+          "Karl von Frisch"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel groupe d'animaux Charles Darwin a-t-il étudié pendant environ huit ans avant de publier sur l'évolution ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Les balanes",
+          "Les pinsons",
+          "Les vers de terre",
+          "Les coléoptères"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "À quel embranchement appartiennent les éponges ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Les porifères",
+          "Les cnidaires",
+          "Les cténophores",
+          "Les placozoaires"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Comment s'appellent les cellules flagellées qui font circuler l'eau dans une éponge ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Les choanocytes",
+          "Les cnidocytes",
+          "Les chromatophores",
+          "Les ostéocytes"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Comment s'appellent les cellules urticantes qui définissent les cnidaires ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Les cnidocytes",
+          "Les choanocytes",
+          "Les mélanocytes",
+          "Les hépatocytes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelles sont les deux formes corporelles du cycle de vie des cnidaires ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le polype et la méduse",
+          "La larve et la nymphe",
+          "La nymphe et l'imago",
+          "Le têtard et l'adulte"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Les cténaires, qui nagent grâce à des rangées de cils battants, forment quel embranchement distinct ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Les cténophores",
+          "Les cnidaires",
+          "Les tuniciers",
+          "Les rotifères"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "La galère portugaise n'est pas une vraie méduse. Qu'est-ce que c'est ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Un siphonophore colonial",
+          "Un cténophore",
+          "Une limace de mer flottante",
+          "Une anémone de mer libre"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Que peut faire la méduse dite immortelle, Turritopsis dohrnii ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Revenir du stade méduse au stade polype",
+          "Reformer son corps à partir d'une cellule",
+          "Vivre indéfiniment sans oxygène",
+          "Se cloner en se coupant en deux"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Combien de feuillets embryonnaires possèdent les cnidaires ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Deux",
+          "Un",
+          "Trois",
+          "Quatre"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel troisième feuillet, absent chez les cnidaires, définit les animaux triploblastiques ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Le mésoderme",
+          "L'ectoderme",
+          "L'endoderme",
+          "L'épiderme"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Comment appelle-t-on le grand groupe d'animaux dotés d'un côté gauche, d'un côté droit et d'une tête ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Les bilatériens",
+          "Les radiaires",
+          "Les parazoaires",
+          "Les diploblastiques"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Qu'est-ce qu'un cœlome ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Une cavité corporelle remplie de liquide bordée de mésoderme",
+          "Le cordon nerveux creux des cordés",
+          "Un sac où les mollusques stockent leurs œufs",
+          "La chambre d'éponge par où sort l'eau"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Les ténias et les planaires appartiennent à quel embranchement ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Les plathelminthes",
+          "Les nématodes",
+          "Les annélides",
+          "Les némertes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Les vers plats sont acœlomates. Qu'est-ce que cela signifie ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Ils n'ont pas de vraie cavité corporelle",
+          "Ils n'ont pas de système nerveux",
+          "Ils n'ont pas de tube digestif",
+          "Ils n'ont aucune symétrie"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Les vers ronds comme Ascaris appartiennent à quel embranchement ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Les nématodes",
+          "Les annélides",
+          "Les plathelminthes",
+          "Les rotifères"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Les sangsues appartiennent à quel embranchement ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Les annélides",
+          "Les plathelminthes",
+          "Les nématodes",
+          "Les mollusques"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Les pieuvres appartiennent à quel embranchement ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Les mollusques",
+          "Les cnidaires",
+          "Les échinodermes",
+          "Les arthropodes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Comment s'appelle l'organe d'alimentation en forme de langue garni de dents de la plupart des mollusques ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "La radula",
+          "Le siphon",
+          "Le manteau",
+          "Le byssus"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel céphalopode actuel possède encore une coquille externe cloisonnée ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Le nautile",
+          "La seiche",
+          "Le calmar vampire",
+          "L'argonaute"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quel animal est l'invertébré le plus lourd connu ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Le calmar colossal",
+          "Le bénitier géant",
+          "Le crabe-araignée géant",
+          "La méduse à crinière de lion"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Une palourde d'Islande surnommée Ming s'est révélée âgée d'environ combien d'années ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Environ 500 ans",
+          "Environ 150 ans",
+          "Environ 1 500 ans",
+          "Environ 5 000 ans"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quel est le plus grand embranchement animal en nombre d'espèces décrites ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Les arthropodes",
+          "Les mollusques",
+          "Les cordés",
+          "Les nématodes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Que signifie le nom « arthropode » ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Pied articulé",
+          "Coque dure",
+          "Nombreuses pattes",
+          "Corps divisé"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Les arthropodes et les nématodes sont réunis dans quel clade d'animaux qui muent ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Les ecdysozoaires",
+          "Les lophotrochozoaires",
+          "Les deutérostomiens",
+          "Les radiaires"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle classe d'animaux compte de loin le plus d'espèces décrites ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Les insectes",
+          "Les arachnides",
+          "Les crustacés",
+          "Les poissons osseux"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quel ordre d'insectes est le plus riche en espèces ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Les coléoptères",
+          "Les lépidoptères",
+          "Les diptères",
+          "Les hyménoptères"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "De quels animaux les limules sont-elles le plus proches ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Les araignées et les scorpions",
+          "Les crabes et les homards",
+          "Les trilobites",
+          "Les balanes et les crevettes"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Les cloportes sont quel type d'arthropode ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Des crustacés",
+          "Des insectes",
+          "Des myriapodes",
+          "Des arachnides"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "En quoi les pattes des mille-pattes diplopodes diffèrent-elles de celles des chilopodes ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Deux paires par segment au lieu d'une",
+          "Six pattes au total au lieu de huit",
+          "Pattes articulées au lieu de molles",
+          "Pattes à l'avant au lieu de tout le long"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Les holothuries, ou concombres de mer, appartiennent à quel embranchement ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Les échinodermes",
+          "Les mollusques",
+          "Les cnidaires",
+          "Les annélides"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quel système hydraulique actionne les pieds ambulacraires des étoiles de mer et des oursins ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Le système aquifère",
+          "Le système lymphatique",
+          "Le système trachéen",
+          "Le sinus hémal"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quelle symétrie présentent en général les échinodermes adultes, malgré des larves bilatérales ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Une symétrie radiaire d'ordre cinq",
+          "Une symétrie bilatérale",
+          "Une symétrie sphérique",
+          "Une symétrie radiaire d'ordre huit"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Lequel de ces animaux est le plus proche parent des humains ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Une étoile de mer",
+          "Une pieuvre",
+          "Un homard",
+          "Un ver de terre"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Chez l'embryon des deutérostomiens, que devient la première ouverture, le blastopore ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "L'anus",
+          "La bouche",
+          "Les fentes branchiales",
+          "Le nombril"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quel groupe réunit les mollusques, les annélides et les arthropodes ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Les protostomiens",
+          "Les deutérostomiens",
+          "Les radiaires",
+          "Les éponges"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quelle tige de soutien souple donne son nom à l'embranchement des cordés ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "La notochorde",
+          "La moelle épinière",
+          "La colonne vertébrale",
+          "Le sternum"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Les ascidies, dont la larve en forme de têtard possède une notochorde, appartiennent à quel embranchement ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Les cordés",
+          "Les mollusques",
+          "Les porifères",
+          "Les cnidaires"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quels vertébrés actuels n'ont pas de mâchoires ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Les lamproies et les myxines",
+          "Les requins et les raies",
+          "Les esturgeons et les spatulaires",
+          "Les anguilles et les murènes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Qu'ont en commun les reptiles, les oiseaux et les mammifères qui définit les amniotes ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Un œuf à membranes protégeant l'embryon",
+          "Un cœur à quatre cavités",
+          "Un corps couvert d'écailles",
+          "Des branchies internes durant le développement"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quels animaux fouisseurs sans pattes sont des amphibiens et non des serpents ou des vers ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Les cécilies",
+          "Les orvets",
+          "Les amphisbènes",
+          "Les typhlops"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Le sphénodon de Nouvelle-Zélande ressemble à un lézard mais est le seul survivant de quel ordre de reptiles ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Les rhynchocéphales",
+          "Les squamates",
+          "Les crocodiliens",
+          "Les tortues"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Pourquoi la classe traditionnelle des reptiles est-elle considérée comme paraphylétique ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Elle exclut les oiseaux, qui descendent des reptiles",
+          "Elle inclut par erreur les amphibiens",
+          "Elle regroupe des animaux sans ancêtre commun",
+          "Elle contient des animaux à sang froid et chaud"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "En termes cladistiques, les oiseaux sont les membres actuels de quel groupe ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Les dinosaures",
+          "Les ptérosaures",
+          "Les crocodiliens",
+          "Les lézards"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quels poissons actuels sont les plus proches parents des vertébrés à quatre membres ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Les dipneustes",
+          "Les cœlacanthes",
+          "Les esturgeons",
+          "Les polyptères"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle conservatrice de musée a repéré un cœlacanthe vivant dans la prise d'un chalutier sud-africain en 1938 ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Marjorie Courtenay-Latimer",
+          "Mary Anning",
+          "Rosalind Franklin",
+          "Dian Fossey"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Avant 1938, on pensait que les cœlacanthes avaient disparu à peu près en même temps que quels animaux ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Les dinosaures non aviens",
+          "Les trilobites",
+          "Les mammouths laineux",
+          "Les premiers amphibiens"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quels deux traits réunis définissent les mammifères ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Les poils et les glandes mammaires",
+          "La viviparité et les poumons",
+          "Le sang chaud et la colonne vertébrale",
+          "Les dents et les oreilles externes"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quel groupe de mammifères pond des œufs ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Les monotrèmes",
+          "Les marsupiaux",
+          "Les placentaires",
+          "Les xénarthres"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Le nom « monotrème » fait référence à quel trait anatomique ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Une ouverture unique pour les déjections et la reproduction",
+          "Une dent unique chez l'adulte",
+          "Un seul os dans l'oreille moyenne",
+          "Une seule mamelle sur le ventre"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Pourquoi les baleines sont-elles classées parmi les mammifères et non les poissons ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Elles respirent de l'air et allaitent leurs petits",
+          "Elles ont des écailles et pondent des œufs",
+          "Elles vivent en eau salée",
+          "Elles ont un squelette cartilagineux"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quels animaux terrestres sont les plus proches parents actuels des baleines ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Les hippopotames",
+          "Les éléphants",
+          "Les phoques",
+          "Les lamantins"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "De quels animaux les lamantins et les dugongs sont-ils le plus proches ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Les éléphants",
+          "Les phoques",
+          "Les morses",
+          "Les dauphins"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel est le plus grand ordre de mammifères en nombre d'espèces ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Les rongeurs",
+          "Les chauves-souris",
+          "Les primates",
+          "Les carnivores"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Les lapins et les lièvres ne sont pas des rongeurs. À quel ordre appartiennent-ils ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Les lagomorphes",
+          "Les insectivores",
+          "Les hyracoïdes",
+          "Les scandentiens"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "On parle parfois d'ours koala. Qu'est-ce que le koala en réalité ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Un marsupial",
+          "Un véritable ours",
+          "Un primate",
+          "Un rongeur"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Le panda géant appartient à quelle famille ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Les ours",
+          "Les ratons laveurs",
+          "Les petits pandas",
+          "Les civettes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Les hyènes ressemblent à des chiens, mais de quels animaux sont-elles plus proches ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Des félins",
+          "Des chiens",
+          "Des ours",
+          "Des belettes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quel est le plus grand animal ayant jamais vécu, à notre connaissance ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "La baleine bleue",
+          "Argentinosaurus",
+          "Le requin-baleine",
+          "Le mégalodon"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quel mammifère est généralement cité comme le plus petit en masse, avec environ 2 grammes ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "La pachyure étrusque",
+          "Le rat des moissons",
+          "Le ouistiti pygmée",
+          "La gerboise pygmée"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quelle est la vitesse de pointe approximative du guépard en sprint ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Environ 100 km/h",
+          "Environ 50 km/h",
+          "Environ 160 km/h",
+          "Environ 220 km/h"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel animal est le plus rapide de tous, dépassant 300 km/h en piqué de chasse ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le faucon pèlerin",
+          "L'aigle royal",
+          "Le martinet noir",
+          "Le martinet épineux"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quel vertébré serait le plus longévif, avec des estimations d'environ 400 ans ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Le requin du Groenland",
+          "La baleine boréale",
+          "La tortue géante des Galápagos",
+          "La carpe koï"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Comment les scientifiques ont-ils estimé l'âge des requins du Groenland ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Par datation au carbone 14 du cristallin",
+          "En comptant les anneaux des vertèbres",
+          "En mesurant l'usure des dents",
+          "En comptant les cicatrices des nageoires"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Dans quel état de dormance déshydratée les tardigrades peuvent-ils entrer pour survivre à des conditions extrêmes ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "L'état de tonnelet",
+          "L'hibernation",
+          "L'estivation",
+          "La torpeur"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Environ combien d'espèces d'êtres vivants ont été formellement décrites ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Environ 2 millions",
+          "Environ 200 000",
+          "Environ 20 millions",
+          "Environ 200 millions"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Environ quelle part des espèces animales décrites sont des invertébrés ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Environ 95 %",
+          "Environ 50 %",
+          "Environ 70 %",
+          "Environ 25 %"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Environ combien d'embranchements animaux sont généralement reconnus aujourd'hui ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Environ 35",
+          "Environ 9",
+          "Environ 120",
+          "Environ 400"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quel biologiste a défendu le concept biologique d'espèce fondé sur l'interfécondité ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Ernst Mayr",
+          "Willi Hennig",
+          "Thomas Huxley",
+          "Alfred Russel Wallace"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Pourquoi le cheval et l'âne sont-ils des espèces distinctes bien qu'ils puissent s'accoupler ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Leurs hybrides, les mulets, sont généralement stériles",
+          "Ils vivent sur des continents différents",
+          "Ils n'ont pas le même nombre de pattes",
+          "Leurs petits sont toujours mort-nés"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Que sont des espèces cryptiques ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Des espèces semblables en apparence mais génétiquement distinctes",
+          "Des espèces connues seulement par des fossiles",
+          "Des espèces qui se cachent par camouflage",
+          "Des espèces décrites d'après une seule observation"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quel gène mitochondrial sert de code-barres ADN standard pour identifier les animaux ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "La sous-unité I de la cytochrome c oxydase",
+          "Le gène de l'ARN ribosomique 16S",
+          "Le cytochrome b",
+          "La région ITS"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "En 2021, l'UICN a évalué les éléphants d'Afrique comme deux espèces. Lesquelles ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "L'éléphant de savane et l'éléphant de forêt",
+          "L'éléphant du désert et l'éléphant de brousse",
+          "L'éléphant d'Asie et l'éléphant de savane",
+          "L'éléphant pygmée et l'éléphant de forêt"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Qu'est-ce qu'un groupe monophylétique, ou clade ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Un ancêtre et tous ses descendants",
+          "Des animaux partageant un habitat",
+          "Des espèces semblables par convergence",
+          "Un ancêtre et une partie de ses descendants"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "En cladistique, comment appelle-t-on un caractère dérivé partagé qui définit un clade ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Une synapomorphie",
+          "Une plésiomorphie",
+          "Une autapomorphie",
+          "Une homoplasie"
         ]
       }
     ]

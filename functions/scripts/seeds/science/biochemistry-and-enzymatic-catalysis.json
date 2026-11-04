@@ -1,1106 +1,1111 @@
 {
   "name": "Biochemistry & Enzymatic Catalysis",
+  "nameFr": "Biochimie et Catalyse Enzymatique",
   "slug": "biochemistry-and-enzymatic-catalysis",
   "category": "science",
+  "tags": [
+    "biochemistry",
+    "enzymes"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.630Z",
+  "created_at": "2026-11-04T02:12:42.220Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "How do biological enzymes accelerate the rate of chemical reactions without altering overall thermodynamic equilibrium?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "By lowering the activation energy barrier of the transition state",
+        "By shifting the chemical equilibrium constant toward products",
+        "By increasing the net standard Gibbs free energy change of the reaction",
+        "By raising the thermal kinetic energy of reactant substrate molecules"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Which thermodynamic parameter remains completely unchanged when an uncatalyzed reaction is accelerated by an enzyme?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "The standard Gibbs free energy change of the reaction",
+        "The Gibbs free energy of activation for the forward step",
+        "The rate constant of the catalyzed forward reaction",
+        "The half-life of the transition state complex"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which model of enzyme-substrate binding, proposed by Daniel Koshland in 1958, posits that the enzyme active site undergoes conformational realignment upon binding its substrate?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The induced-fit model",
+        "The lock-and-key model",
+        "The concerted symmetry model",
+        "The sequential displacement model"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "According to transition state theory first applied to enzymology by Linus Pauling, what is the primary determinant of enzymatic catalytic power?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Preferential and tighter binding to the transition state compared to the ground state substrate",
+        "Rapid covalent immobilization of reacting substrate molecules on peripheral allosteric regulatory domains",
+        "Electrostatically repelling product molecules from entering nearby hydration shells",
+        "Maintaining an inflexible crystalline geometry throughout catalytic turnover"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "What catalytic mechanism relies on the precise structural positioning of reacting functional groups to increase their effective local concentration?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Approximation and orientation catalysis",
+        "General acid-base proton transfer catalysis",
+        "Transient covalent intermediate catalysis",
+        "Metal ion coordination redox catalysis"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Why are non-catalytic amino acid residues situated away from the catalytic cleft essential for optimal enzyme functionality?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "They maintain the three-dimensional tertiary scaffold that correctly positions active site residues",
+        "They participate directly in nucleophilic attacks on the substrate carbonyl backbone during transition state turnover",
+        "They form covalent crosslinks with circulating plasma transport proteins",
+        "They synthesize prosthetic cofactors de novo during structural denaturation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What catalytic strategy is illustrated by the transient formation of a covalent enzyme-substrate intermediate during bond cleavage?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Covalent or nucleophilic catalysis",
+        "Electrostatic transition-state destabilization",
+        "Solvent-assisted entropy trapping",
+        "Steric ground-state strain amplification"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "How does ground-state destabilization of the enzyme-substrate complex contribute to accelerating reaction rates?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "It decreases the activation energy gap between the ES complex and the transition state",
+        "It raises the thermal unfolding stability of the unliganded native enzyme structure in aqueous solution",
+        "It prevents the release of products into the bulk surrounding aqueous solvent",
+        "It permanently hydrolyzes structural disulfide bonds within the catalytic pocket"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Which amino acid side chain frequently serves as both a proton donor and a proton acceptor in active sites near physiological pH?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Histidine, because its imidazole ring has a pKa close to neutrality (~6.0)",
+        "Arginine, because its guanidinium group is permanently deprotonated at pH 7.4",
+        "Aspartate, because its carboxylate group remains strictly protonated in neutral buffers",
+        "Leucine, because its branched aliphatic chain donates protons via inductive effects"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "What thermodynamic penalty must be overcome by favorable enzyme-substrate binding interactions during catalytic complex assembly?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "The loss of translational and rotational configurational entropy of the reacting partners",
+        "The gain in conformational entropy resulting from backbone peptide bond isomerization",
+        "The endothermic enthalpy of bulk water crystallization around polar side chains",
+        "The spontaneous conversion of standard chemical enthalpy into mechanical torque"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What does the Michaelis constant (Km) represent in steady-state Michaelis-Menten enzyme kinetics?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The substrate concentration at which the initial reaction velocity reaches half of Vmax",
+        "The maximum initial velocity achieved by the enzyme at saturating substrate levels",
+        "The rate constant for the catalytic conversion of enzyme-bound substrate into free product",
+        "The equilibrium constant for the dissociation of enzyme-inhibitor complexes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Which mathematical assumption underpins Briggs and Haldane's steady-state derivation of the Michaelis-Menten equation?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "The concentration of the enzyme-substrate complex remains approximately constant over time",
+        "The substrate is rapidly depleted into equilibrium products long before the initial velocity measurement begins",
+        "The rate constant for product formation is infinitely greater than substrate binding",
+        "The total enzyme concentration significantly exceeds the initial substrate concentration"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "What catalytic property is quantified by the turnover number (kcat) of an enzyme?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "The number of substrate molecules converted to product per active site per unit of time",
+        "The affinity of the unliganded enzyme active pocket for allosteric activators",
+        "The number of active subunits present within a multimeric holoenzyme assembly",
+        "The activation energy barrier required to ionize catalytic water molecules in the active site"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Why is the ratio kcat / Km defined as the catalytic efficiency or specificity constant of an enzyme?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "It reflects both catalytic turnover rate and substrate binding affinity at low substrate concentrations",
+        "It equals the asymptotic slope of the velocity curve when substrate concentration approaches infinite saturation",
+        "It measures the precise stoichiometric ratio of product molecules synthesized per ATP consumed",
+        "It dictates whether the enzyme functions via a sequential or double-displacement mechanism"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What theoretical upper ceiling limits the catalytic efficiency (kcat / Km) of a kinetically perfected enzyme?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The diffusion-controlled collision rate of enzyme and substrate in aqueous solution (~10^8 to 10^9 M^-1 s^-1)",
+        "The maximum theoretical propagation velocity of light through dense macromolecular aqueous cytosolic matrices",
+        "The maximum vibrational frequency of covalent peptide amide carbonyl bonds",
+        "The rate of spontaneous water autodissociation into hydronium and hydroxide ions"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "In a Lineweaver-Burk double-reciprocal plot (1/V versus 1/S), what does the x-intercept represent?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "The negative reciprocal of the Michaelis constant (-1 / Km)",
+        "The reciprocal of the maximum velocity (1 / Vmax)",
+        "The negative reciprocal of the maximum velocity (-1 / Vmax)",
+        "The slope ratio of the double-reciprocal plot (Km / Vmax)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "In a Lineweaver-Burk double-reciprocal plot, what does the y-intercept represent?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "The reciprocal of the maximum reaction velocity (1 / Vmax)",
+        "The negative reciprocal of the Michaelis constant (-1 / Km)",
+        "The ratio of maximum velocity to Michaelis constant (Vmax / Km)",
+        "The catalytic specificity constant (kcat / Km)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "What plotting method graphs V versus V / S and provides a more uniform distribution of experimental error than the Lineweaver-Burk plot?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "The Eadie-Hofstee plot",
+        "The Scatchard binding curve",
+        "The Michaelis saturation hyperbola",
+        "The Ramachandran dihedral projection"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What is the reaction order with respect to substrate when substrate concentration is substantially lower than Km (S << Km)?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "First-order kinetics, where velocity is directly proportional to substrate concentration",
+        "Zero-order kinetics, where reaction velocity is completely independent of substrate levels",
+        "Second-order kinetics, where velocity varies inversely with the square of substrate level",
+        "Fractional half-order kinetics, governed by diffusion across cytoplasmic membranes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What is the reaction order with respect to substrate when substrate concentration is vastly higher than Km (S >> Km)?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Zero-order kinetics, where the reaction velocity approaches Vmax and becomes independent of S",
+        "First-order kinetics, where the reaction velocity increases linearly with additional concentrations of substrate",
+        "Second-order kinetics, characterized by exponential acceleration of product yield",
+        "Third-order kinetics, where reaction velocity depends on triple collisions"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "How does a classical competitive inhibitor affect the kinetic parameters Km and Vmax of an enzyme?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "It increases the apparent Km without altering the maximum velocity Vmax",
+        "It decreases the maximum velocity Vmax without altering the Michaelis constant Km",
+        "It decreases both apparent Km and Vmax in equal stoichiometric proportions",
+        "It increases both apparent Km and Vmax simultaneously across all substrate levels"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Why can competitive inhibition be completely overcome by adding sufficiently high concentrations of natural substrate?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Substrate molecules outcompete inhibitor molecules for reversible binding to the same active site",
+        "Excess substrate molecules covalently cleave the inhibitor into inactive monomeric metabolites within the active cleft",
+        "Substrate promotes the proteolytic degradation of the inhibitor via the 20S proteasome",
+        "High substrate levels trigger allosteric occlusion of the secondary regulatory binding site"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which pattern of kinetic parameter changes uniquely diagnosticates an uncompetitive inhibitor?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Both apparent Km and Vmax decrease by the exact same mathematical factor (alpha prime)",
+        "Apparent Km increases while maximum velocity Vmax remains strictly invariant across all inhibitor concentrations",
+        "Vmax decreases while apparent Km remains completely unaffected by inhibitor binding",
+        "Apparent Km increases while Vmax decreases as independent non-identical functions"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "To which molecular species does an uncompetitive inhibitor exclusively bind during catalytic turnover?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Exclusively to the pre-formed enzyme-substrate (ES) complex",
+        "Exclusively to the free, unliganded enzyme (E) active site cleft",
+        "Exclusively to the released product molecule in bulk aqueous solvent",
+        "Exclusively to metal cofactors dissolved in the mitochondrial intermembrane space"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "In a Lineweaver-Burk plot, what visual pattern of double-reciprocal lines is produced by varying concentrations of an uncompetitive inhibitor?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "A series of parallel lines with identical slopes (Km / Vmax)",
+        "A series of lines intersecting on the vertical y-axis at 1 / Vmax",
+        "A series of lines intersecting on the horizontal x-axis at -1 / Km",
+        "A series of radial lines diverging from the origin coordinates (0, 0)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "How does a pure non-competitive inhibitor (where binding affinities for E and ES are identical) alter enzyme kinetic parameters?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "It decreases Vmax while leaving the apparent Michaelis constant Km completely unchanged",
+        "It increases apparent Km while leaving the maximum velocity Vmax completely unchanged",
+        "It decreases apparent Km while simultaneously increasing maximum velocity Vmax",
+        "It increases both apparent Km and Vmax in exact direct proportion to inhibitor concentration"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "In a Lineweaver-Burk plot, where do the reciprocal lines intersect in the presence of varying concentrations of a pure non-competitive inhibitor?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "On the horizontal x-axis to the left of the origin at -1 / Km",
+        "On the vertical y-axis above the origin at 1 / Vmax",
+        "In the upper right quadrant of positive values",
+        "At the precise origin point of coordinates (0, 0)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "What type of enzyme inhibition is exemplified by mechanism-based suicide inhibitors that undergo catalytic activation before permanently inactivating the enzyme?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Irreversible covalent inhibition",
+        "Classical competitive reversible inhibition",
+        "Pure uncompetitive reversible inhibition",
+        "Linear mixed non-competitive inhibition"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Which active-site amino acid residue in cyclooxygenase (COX-1 and COX-2) is irreversibly acetylated by aspirin (acetylsalicylic acid)?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "A specific catalytic serine residue",
+        "A conserved active-site cysteine residue",
+        "An invariant regulatory glutamate residue",
+        "A basic proton-shuttling lysine residue"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Which antibiotic irreversibly inhibits bacterial cell-wall transpeptidase by mimicking the D-Ala-D-Ala terminus of bacterial peptidoglycan precursor peptides?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Penicillin",
+        "Tetracycline",
+        "Streptomycin",
+        "Ciprofloxacin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which three amino acid residues constitute the canonical catalytic triad found in the active site of chymotrypsin and related serine proteases?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Serine, histidine, and aspartate",
+        "Serine, glutamate, and lysine",
+        "Cysteine, histidine, and asparagine",
+        "Threonine, arginine, and aspartate"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "What specific catalytic role is performed by the invariant aspartate residue in the catalytic triad of serine proteases?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "It polarizes and electrostatically positions histidine to act as a potent general base",
+        "It launches the initial nucleophilic attack on the scissile peptide bond carbonyl carbon",
+        "It donates a hydride ion to regenerate the catalytic serine hydroxyl group",
+        "It coordinates a catalytic zinc divalent cation within the specificity pocket"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "What structural microenvironment in chymotrypsin stabilizes the high-energy oxyanion tetrahedral intermediate formed during peptide cleavage?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "The oxyanion hole, formed by backbone amide NH groups of Gly193 and Ser195",
+        "The aromatic hydrophobic binding pocket lined by Phe41 and Trp141",
+        "The zinc coordination sphere comprising three invariant histidine imidazoles",
+        "The peripheral salt bridge connecting Asp189 with basic surface arginines"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "Which covalent intermediate is formed between the enzyme and the substrate during the catalytic cycle of chymotrypsin before hydrolysis occurs?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "An acyl-enzyme intermediate esterified to the catalytic serine residue",
+        "A phosphorylated anhydride intermediate anchored to the catalytic histidine residue",
+        "A thioester intermediate linked to an invariant cysteine sulfur atom",
+        "A Schiff base imine intermediate conjugated to a catalytic lysine epsilon-amino group"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What structural feature of trypsin's S1 specificity pocket determines its enzymatic preference for cleaving after basic residues (Lys, Arg)?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "An aspartate residue (Asp189) at the base of the pocket that forms a favorable salt bridge",
+        "A hydrophobic cleft lined with bulky valine and threonine residues that exclude charged chains",
+        "A catalytic zinc ion coordinated by three histidines that binds basic guanidinium groups",
+        "A neutral glycine cage that forms hydrogen bonds exclusively with aromatic side chains"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Why does elastase preferentially cleave peptide bonds following small, uncharged amino acids like alanine and glycine?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Its S1 pocket is shallow and sterically occluded by bulky valine and threonine side chains",
+        "Its S1 pocket contains two positively charged arginine residues that repel large residues",
+        "Its active site requires covalent interaction with small hydrocarbon rings to achieve turnover",
+        "Its catalytic serine is shielded by an essential calcium bridge unless alanine binds"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "What divalent metal cofactor is coordinated by three histidine residues in the active site of carbonic anhydrase to catalyze water hydration of CO2?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Zinc (Zn2+)",
+        "Magnesium (Mg2+)",
+        "Copper (Cu2+)",
+        "Manganese (Mn2+)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "How does the active-site zinc ion accelerate the hydration of carbon dioxide in human carbonic anhydrase?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "By lowering the pKa of coordinated water from 14 to approximately 7, generating a potent nucleophilic hydroxide ion",
+        "By directly oxidizing molecular carbon dioxide into carbon monoxide and gaseous oxygen",
+        "By donating electrons to destabilize the covalent carbon-oxygen double bonds of carbonic acid",
+        "By coordinating bicarbonate ions to prevent their spontaneous diffusion out of red blood cells"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which catalytic mechanism is utilized by lysozyme to hydrolyze beta-1,4-glycosidic bonds in bacterial cell-wall peptidoglycan?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "General acid-base catalysis and covalent catalysis involving Glu35 and Asp52 residues",
+        "Metal-assisted coordination involving active-site magnesium and calcium cations",
+        "Radical abstraction of anomeric hydrogen atoms driven by cobalamin cofactors",
+        "Direct pyrophosphorylation of N-acetylglucosamine driven by cytoplasmic ATP"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What structural distortion is imposed upon the sugar ring at site D of lysozyme to facilitate bond cleavage?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Distortion from a stable chair conformation into a strained half-chair or sofa conformation",
+        "Spontaneous non-enzymatic cleavage into an acyclic polyhydroxy aldehyde intermediate in aqueous solution",
+        "Epimerization of all hydroxyl substituents from equatorial to axial orientations",
+        "Coordination with a peripheral tryptophan side chain forming a stable hemiacetal bridge"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which vitamin serves as the dietary biosynthetic precursor for the hydride-transfer coenzymes NAD+ and NADP+?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Niacin (vitamin B3)",
+        "Thiamine (vitamin B1)",
+        "Riboflavin (vitamin B2)",
+        "Pantothenic acid (vitamin B5)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "What chemical entity is transferred to the nicotinamide ring of NAD+ when it is reduced to NADH by dehydrogenases?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "A hydride ion (one proton and two electrons)",
+        "Two separate protons and one electron",
+        "A free radical hydroxyl group",
+        "A neutral hydrogen molecule gas"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which dietary vitamin is the metabolic precursor of flavin mononucleotide (FMN) and flavin adenine dinucleotide (FAD)?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Riboflavin (vitamin B2)",
+        "Pyridoxine (vitamin B6)",
+        "Folic acid (vitamin B9)",
+        "Biotin (vitamin B7)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "What key chemical advantage do flavin coenzymes (FAD/FMN) possess over nicotinamide coenzymes (NAD+/NADP+)?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "They can participate in both one-electron and two-electron transfer reactions via a stable semiquinone radical intermediate",
+        "They cross biological phospholipid bilayer membranes completely freely without requiring specific transmembrane transport proteins",
+        "They form irreversible covalent bonds with molecular oxygen to generate stable endoperoxides",
+        "They function exclusively at acidic pH values below 2.0 inside gastric fluids"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Which enzyme cofactor, derived from vitamin B1 (thiamine), is essential for the decarboxylation of alpha-keto acids and for transketolase reactions?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Thiamine pyrophosphate (TPP)",
+        "Tetrahydrofolate (THF)",
+        "Pyridoxal 5'-phosphate (PLP)",
+        "Cobalamin coenzyme"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Which cofactor forms a covalent Schiff base intermediate with amino acid substrates during enzymatic transamination and decarboxylation reactions?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Pyridoxal 5'-phosphate (PLP, derived from vitamin B6)",
+        "Coenzyme A (derived from pantothenic acid and carrying an active thiol group)",
+        "Biotin (derived from vitamin B7)",
+        "Lipoic acid (lipoamide)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which vitamin serves as the covalently tethered prosthetic group that carries activated carbon dioxide (bicarbonate) in carboxylation reactions?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Biotin (vitamin B7)",
+        "Ascorbic acid (vitamin C)",
+        "Menadione (vitamin K)",
+        "Tocopherol (vitamin E)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "What high-energy chemical bond links an acyl group to the terminal sulfhydryl moiety of coenzyme A?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "A thioester bond",
+        "A phosphodiester bond",
+        "An ester bond",
+        "An ether bond"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Which two enzymatic reactions in human biochemistry strictly require cobalamin (vitamin B12) as an essential coenzyme?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Methionine synthase and methylmalonyl-CoA mutase",
+        "Pyruvate carboxylase and mitochondrial acetyl-CoA carboxylase",
+        "Glycogen phosphorylase and alanine transaminase",
+        "Citrate synthase and isocitrate dehydrogenase"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "What cofactor acts as a universal donor of one-carbon units at various oxidation states in nucleotide and amino acid biosynthesis?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Tetrahydrofolate (THF)",
+        "Thiamine pyrophosphate (TPP)",
+        "Coenzyme Q10 (ubiquinone)",
+        "Flavin adenine dinucleotide (FAD)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What functional hallmark distinguishes allosteric enzymes displaying positive cooperativity from classical Michaelis-Menten enzymes?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "A sigmoidal (S-shaped) velocity versus substrate curve rather than a hyperbolic curve",
+        "A linear double-reciprocal Lineweaver-Burk plot passing through the origin",
+        "Complete insensitivity to ambient temperature and hydrogen ion concentration",
+        "Strict adherence to first-order kinetics at all accessible substrate concentrations"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "What does a Hill coefficient greater than one (nH > 1) indicate regarding substrate binding to a multimeric enzyme?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Positive cooperativity, where substrate binding to one subunit increases affinity in adjacent subunits",
+        "Negative cooperativity, where substrate binding progressively weakens affinity across remaining vacant active sites",
+        "Completely independent, non-cooperative binding across all functional active subunits",
+        "Irreversible allosteric inactivation following initial substrate coordination"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "According to the Monod-Wyman-Changeux (MWC) concerted model of allostery, what constraint governs the conformational states of enzyme subunits?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "All subunits must simultaneously transition between the low-affinity T state and high-affinity R state in a concerted manner",
+        "Subunits change their tertiary conformation sequentially one at a time as each individual substrate molecule binds to the site",
+        "Subunits alternate permanently between active monomeric and inactive multimeric oligomers",
+        "Conformational transitions require the covalent phosphorylation of all active sites"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "How does the Koshland-Némethy-Filmer (KNF) sequential model of allostery differ from the concerted MWC model?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "It permits hybrid conformational states where some subunits are in the T state while others are in the R state",
+        "It requires all subunits to adopt identical quaternary geometries at all times without experiencing intermediate states",
+        "It asserts that allosteric regulation is physically impossible in multimeric homooligomers",
+        "It posits that substrate binding induces the complete covalent dissociation of catalytic subunits"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which nucleotide serves as an allosteric inhibitor of bacterial aspartate transcarbamoylase (ATCase) to mediate end-product feedback inhibition of pyrimidine synthesis?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Cytidine triphosphate (CTP)",
+        "Adenosine triphosphate (ATP)",
+        "Guanosine triphosphate (GTP)",
+        "Uridine monophosphate (UMP)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Which nucleotide acts as a potent allosteric activator of aspartate transcarbamoylase (ATCase), signaling a high purine-to-pyrimidine ratio?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Adenosine triphosphate (ATP)",
+        "Cytidine triphosphate (CTP)",
+        "Inosine monophosphate (IMP)",
+        "Thymidine triphosphate (TTP)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "What allosteric metabolite is the most potent physiological activator of phosphofructokinase-1 (PFK-1) in mammalian liver cells?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Fructose-2,6-bisphosphate",
+        "Glucose-1,6-bisphosphate",
+        "Phosphoenolpyruvate",
+        "Glyceraldehyde-3-phosphate"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "How does elevated intracellular ATP affect the catalytic activity of phosphofructokinase-1 (PFK-1)?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "It acts as an allosteric inhibitor by binding to a distinct regulatory site, lowering affinity for fructose-6-phosphate",
+        "It acts as an irreversible suicide inhibitor by permanently phosphorylating the catalytic serine",
+        "It accelerates reaction velocity by displacing inhibitory citrate from all active centers",
+        "It drives the dissociation of the active tetramer into completely inactive solitary monomers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What term designates an allosteric effector that is structurally identical to the natural substrate of the enzyme?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "A homotropic effector",
+        "A heterotropic effector",
+        "A prosthetic effector",
+        "An isosteric effector"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "What term designates an allosteric regulatory molecule that is chemically distinct from the substrate of the target enzyme?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "A heterotropic effector",
+        "A homotropic effector",
+        "A co-substrate cofactor",
+        "A stereospecific enantiomer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which primary Enzyme Commission class (EC 1) catalyzes oxidation-reduction reactions, such as alcohol dehydrogenase?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Oxidoreductases",
+        "Transferases transferring specific functional chemical groups between molecules",
+        "Hydrolases cleaving bonds with water",
+        "Lyases forming double bonds"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "To which Enzyme Commission class (EC 2) do kinases, which transfer a terminal phosphate group from ATP to specific acceptor molecules, belong?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Transferases",
+        "Ligases requiring nucleoside triphosphate hydrolysis for bond formation",
+        "Isomerases rearranging molecular geometry",
+        "Hydrolases cleaving ester linkages"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which primary Enzyme Commission class (EC 3) catalyzes the cleavage of covalent bonds by the hydrolytic addition of water?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Hydrolases",
+        "Lyases",
+        "Ligases",
+        "Oxidoreductases"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "How do lyases (EC 4) differ fundamentally from hydrolases (EC 3) in their mechanism of covalent bond cleavage?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Lyases cleave bonds by elimination without hydrolysis or oxidation, often creating double bonds or rings",
+        "Lyases strictly require ATP hydrolysis to supply mechanical energy for bond cleavage",
+        "Lyases transfer functional groups directly between two independent macromolecular substrates",
+        "Lyases exclusively cleave high-energy phosphoanhydride bonds in circulating nucleotides"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Which Enzyme Commission class (EC 5) catalyzes structural rearrangements within a single molecule without changing its net empirical formula?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Isomerases",
+        "Lyases",
+        "Transferases",
+        "Ligases"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which Enzyme Commission class (EC 6) catalyzes the covalent joining of two molecules coupled with the hydrolysis of a pyrophosphate bond in ATP?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "Ligases (synthetases)",
+        "Synthases (lyases forming or breaking bonds without high-energy nucleotides)",
+        "Hydrolases hydrolyzing macromolecular bonds",
+        "Transferases moving functional chemical moieties"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which recently established Enzyme Commission class (EC 7) catalogs enzymes that catalyze the movement of ions or molecules across biological membranes?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Translocases",
+        "Permeases transporting ions or polar solutes across biological membranes",
+        "Polymerases synthesizing nucleic acid chains",
+        "Conjugases linking glutathione to xenobiotics"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "What distinguishes a synthase from a synthetase in standard biochemical nomenclature?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "A synthetase requires nucleoside triphosphate hydrolysis (such as ATP) to catalyze bond formation, while a synthase does not",
+        "A synthase exclusively operates inside cell nuclei, whereas a synthetase is restricted to extracellular fluids",
+        "A synthetase catalyzes depolymerization of polysaccharides, whereas a synthase builds polynucleotide chains",
+        "A synthase is strictly composed of ribonucleic acid, whereas a synthetase is exclusively a polypeptide"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "In the systematic Enzyme Commission identifier EC 2.7.1.1 (hexokinase), what does the second digit (7) represent?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "The subclass indicating transfer of a phosphorus-containing group (phosphotransferase)",
+        "The main class indicating an oxidoreductase enzyme utilizing molecular oxygen",
+        "The sub-subclass identifying an alcohol group as the specific phosphoacceptor",
+        "The serial entry number designating hexokinase in the original historical registry"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "What type of reaction is catalyzed by triose phosphate isomerase (EC 5.3.1.1) in the glycolytic pathway?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "The reversible interconversion of dihydroxyacetone phosphate and glyceraldehyde-3-phosphate",
+        "The phosphorylation of fructose-6-phosphate to fructose-1,6-bisphosphate using ATP",
+        "The oxidative decarboxylation of pyruvate to acetyl-CoA coupled to NAD+ reduction",
+        "The irreversible condensation of oxaloacetate with acetyl-CoA to yield citrate"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What fundamental principle was established by Christian Anfinsen's classic ribonuclease A denaturation and refolding experiments in 1961?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The primary amino acid sequence contains all the intrinsic information required to dictate the native three-dimensional tertiary fold",
+        "Protein folding cannot proceed without continuous ATP hydrolysis catalyzed by molecular chaperones",
+        "Disulfide bonds must be enzymatically pre-formed in the Golgi apparatus before folding can initiate",
+        "Denatured polypeptide backbones permanently aggregate into amyloid fibrils upon removal of urea"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What paradox, formulated by Cyrus Levinthal in 1969, demonstrated that protein folding cannot occur through random sampling of all possible conformations?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Levinthal's paradox, showing that random search through astronomical conformational states would require billions of years",
+        "The Fermi paradox, showing that molecular collisions exceed thermal equilibrium thresholds",
+        "The Gibbs-Duhem paradox, showing that chemical potentials cannot sum to zero in water",
+        "The Loschmidt reversibility paradox, demonstrating microscopic violations of entropy in folding chains"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "What energetic force provides the dominant driving thermodynamic impetus for globular protein folding in aqueous solution?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "The hydrophobic effect, driven by the favorable increase in entropy of surrounding water molecules as nonpolar surfaces bury",
+        "The direct covalent crosslinking of lysine residues with adjacent aspartate side chains",
+        "The endothermic heat of vaporization of structural water molecules from the core",
+        "The electrostatic repulsion between basic histidines in the solvent-exposed shell"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "What partially structured folding intermediate possesses native-like secondary structure and general compactness but lacks fixed tertiary side-chain packing?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "The molten globule state",
+        "The random coil aggregate",
+        "The cross-beta amyloid fibril",
+        "The native crystalline state"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which molecular chaperone machine forms a cylindrical barrel complex that captures unfolded polypeptides and folds them within an ATP-dependent chamber in E. coli?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The GroEL-GroES chaperonin system",
+        "The trigger factor ribosome-associated complex",
+        "The 26S proteasome regulatory lid complex",
+        "The signal recognition particle ribonucleoprotein"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Which enzyme accelerates protein folding by catalyzing the reversible breaking and reforming of disulfide bonds in the endoplasmic reticulum?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Protein disulfide isomerase (PDI)",
+        "Peptidyl prolyl cis-trans isomerase (PPIase)",
+        "Glutathione peroxidase (GPx)",
+        "Endoplasmic reticulum oxidoreductin 1 (ERO1)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Why is the cis-trans isomerization of peptide bonds preceding proline residues frequently a rate-limiting step in protein folding?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "The partial double-bond character of the peptide bond creates a high activation energy barrier (~20 kcal/mol) for rotational isomerization",
+        "Proline residues permanently form covalent ester crosslinks with surrounding water molecules",
+        "The pyrrolidine side chain is cleaved by endopeptidases whenever it adopts a trans configuration",
+        "Proline lacks an alpha-amino nitrogen atom required to stabilize alpha-helical hydrogen bonds"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which enzyme family catalyzes the rotation around X-Pro peptide bonds to accelerate slow folding steps?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Peptidyl prolyl cis-trans isomerases (PPIases, such as cyclophilins and FKBP)",
+        "Protein disulfide isomerases (PDIs)",
+        "Ubiquitin-activating enzymes (E1 ligases)",
+        "Endopeptidases of the caspase family"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which heat shock protein family recognizes and binds short exposed hydrophobic peptide segments on nascent chains to prevent premature aggregation?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "The Hsp70 family (such as bacterial DnaK)",
+        "The Hsp90 family of steroid-receptor stabilizers",
+        "The small heat shock crystallin family",
+        "The Hsp100 disaggregase hexameric family"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What thermodynamic model describes protein folding as a downhill trajectory along a funnel-shaped free energy surface toward the lowest energy native state?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "The folding funnel landscape model",
+        "The all-or-none cooperative lattice model",
+        "The nucleation-condensation transition theory",
+        "The random-walk conformational chain model"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "What functional term designates an inactive enzyme precursor that requires irreversible proteolytic cleavage to achieve catalytic competence?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "A zymogen or proenzyme",
+        "An apoenzyme devoid of its essential non-protein prosthetic cofactor",
+        "A holoenzyme assembled with its complete prosthetic group",
+        "An isozyme displaying distinct electrophoretic mobility"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which intestinal brush-border enzyme initiates the activation of the pancreatic zymogen cascade by proteolytically converting trypsinogen into active trypsin?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Enteropeptidase (enterokinase)",
+        "Pepsin synthesized and secreted as pepsinogen by gastric chief cells",
+        "Aminopeptidase N localized to intestinal microvilli",
+        "Chymotrypsin stored as chymotrypsinogen in secretory vesicles"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Why is pancreatic trypsin inhibitor synthesized in secretory acinar cells alongside digestive zymogens?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "To inhibit prematurely activated trypsin and prevent lethal autodigestion of pancreatic tissue (pancreatitis)",
+        "To accelerate the secretion of pancreatic amylase and lipase into the pancreatic duct",
+        "To neutralize acidic gastric juices entering the proximal duodenum through the pyloric sphincter",
+        "To cleave storage proglucagon into bioactive glucagon within secretory granules"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Which post-translational modification involves the reversible transfer of a gamma-phosphate group from ATP to specific serine, threonine, or tyrosine residues?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Protein phosphorylation catalyzed by protein kinases",
+        "Protein methylation catalyzed by SAM-dependent methyltransferases",
+        "Protein ubiquitination catalyzed by HECT-domain E3 ligases",
+        "Protein palmitoylation mediated by thioester acyltransferases"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Which enzymes reverse the action of protein kinases by catalyzing the hydrolytic removal of phosphate groups from phosphorylated amino acid residues?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Protein phosphatases",
+        "Protein phosphorylases",
+        "Phosphodiesterases",
+        "Phospholipases"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "What sequential three-enzyme cascade mediates the covalent attachment of ubiquitin to target proteins designated for proteasomal degradation?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "E1 activating enzyme, E2 conjugating enzyme, and E3 ubiquitin ligase",
+        "E1 phosphorylase, E2 dephosphorylase, and E3 proteasome isomerase",
+        "E1 endopeptidase, E2 exopeptidase, and E3 carboxyterminal carboxypeptidase",
+        "E1 amidase, E2 transaminase, and E3 decarboxylase"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which specific lysine linkage in polyubiquitin chains classically targets proteins for recognition and degradation by the 26S proteasome?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Lysine-48 (K48) polyubiquitination",
+        "Lysine-63 (K63) polyubiquitination",
+        "Lysine-11 (K11) polyubiquitination",
+        "Lysine-29 (K29) polyubiquitination"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "What catalytic core structure within the eukaryotic 26S proteasome harbors the threonine protease active sites responsible for peptide bond cleavage?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "The 20S cylindrical core particle composed of four stacked heptameric rings",
+        "The 19S regulatory particle comprising six AAA+ ATPase chaperone subunits",
+        "The nuclear export signal receptor embedded within the peripheral outer envelope",
+        "The translocon channel spanning the rough endoplasmic reticulum membrane"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Which blood coagulation protease cascade component is cleaved and activated by factor Xa in the prothrombinase complex to generate active thrombin?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Prothrombin (factor II)",
+        "Fibrinogen (factor I)",
+        "Tissue factor (factor III)",
+        "Antihemophilic factor (factor VIII)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "What critical post-translational modification, dependent on vitamin K, is required for blood clotting factors (II, VII, IX, X) to bind calcium and membrane surfaces?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Gamma-carboxylation of specific glutamic acid residues to form gamma-carboxyglutamate (Gla)",
+        "Hydroxylation of proline residues to form 4-hydroxyproline within collagen motifs",
+        "N-terminal myristoylation allowing direct insertion into platelet plasma membranes",
+        "Sulfation of conserved tyrosine residues within the catalytic serine triad"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What discovery by Thomas Cech and Sidney Altman in the early 1980s earned them the 1989 Nobel Prize in Chemistry and fundamentally revised the definition of enzymes?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The discovery of catalytic RNA molecules (ribozymes) capable of accelerating biochemical reactions",
+        "The discovery of catalytic antibodies (abzymes) engineered to bind transition state analogs",
+        "The isolation of artificial peptide enzymes synthesized entirely from D-amino acid enantiomers",
+        "The crystallization of the first synthetic organometallic enzyme mimicking cytochrome P450"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What cellular macromolecular complex provides the most prominent biological example of a ribozyme catalyzing peptide bond synthesis?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "The large ribosomal subunit, where 23S/28S rRNA forms the peptidyl transferase center",
+        "The spliceosome U1 snRNP complex, which recognizes the 5' splice junction of pre-mRNAs",
+        "The telomerase reverse transcriptase enzyme, which elongates eukaryotic chromosome ends",
+        "The signal recognition particle, which pauses translation during endoplasmic reticulum targeting"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "What catalytic RNA-protein complex processes the 5' leader sequence of precursor transfer RNA molecules, where the RNA subunit itself is the catalytic moiety?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Ribonuclease P (RNase P)",
+        "Ribonuclease A (RNase A)",
+        "Ribonuclease H (RNase H)",
+        "DICER endoribonuclease"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "What is a catalytic antibody (abzyme) and how is it generated to catalyze specific chemical reactions?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "An antibody elicited against a stable transition state analog that acts as a complementary artificial catalyst",
+        "A monoclonal antibody conjugated to colloidal platinum nanoparticles to perform non-specific chemical redox cleavage",
+        "A polyclonal antibody that permanently denatures all circulating proteases via allosteric binding",
+        "A synthetic immunoglobulin designed to bind ground-state substrate molecules with sub-picomolar affinity"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which optical property of reduced nicotinamide adenine dinucleotide (NADH) allows direct continuous spectrophotometric monitoring of dehydrogenase reactions?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "NADH strongly absorbs ultraviolet light at 340 nm, whereas oxidized NAD+ exhibits virtually no absorbance at this wavelength",
+        "NADH emits green bioluminescence at 520 nm when illuminated by circular polarized ambient daylight",
+        "NADH displays optical rotary dispersion exclusively when bound to allosteric dehydrogenase subunits",
+        "NADH rotates the plane of plane-polarized light only in the presence of saturating pyruvate"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "What physical phenomenon is measured by surface plasmon resonance (SPR) to determine kinetic association (kon) and dissociation (koff) rate constants?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Changes in the refractive index near a noble metal sensor surface upon macromolecular binding",
+        "Changes in the electrical impedance across a planar synthetic lipid bilayer",
+        "Changes in the radioactive scintillation decay rate of phosphorus-32 labeled ligands",
+        "Changes in the fluorescence polarization of fluorescein-tagged peptides in solution"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "What thermodynamic parameters are directly measured in a single titration experiment using isothermal titration calorimetry (ITC)?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "The binding enthalpy (Delta H), association constant (Ka), and reaction stoichiometry (n)",
+        "The kinetic activation energy (Ea) and molecular diffusion coefficient (D)",
+        "The standard reduction potential (E0') and turnover number (kcat)",
+        "The isoelectric point (pI) and mass-to-charge ratio (m/z) of the complex"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "Which biophysical technique measures differential absorption of left- and right-circularly polarized light to determine protein secondary structure content (alpha-helices and beta-sheets)?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Circular dichroism (CD) spectroscopy",
+        "Nuclear magnetic resonance (NMR) spectroscopy",
+        "X-ray crystallography",
+        "Differential scanning calorimetry (DSC)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What analytical method separates proteins in a pH gradient according to their net electric charge until each reaches its isoelectric point (pI)?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Isoelectric focusing (IEF)",
+        "Sodium dodecyl sulfate polyacrylamide gel electrophoresis (SDS-PAGE)",
+        "Size-exclusion gel filtration chromatography",
+        "Hydrophobic interaction chromatography"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Why does sodium dodecyl sulfate polyacrylamide gel electrophoresis (SDS-PAGE) separate denatured proteins almost purely on the basis of their molecular mass?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "SDS coats polypeptide chains uniformly with negative charges (~1.4 g SDS per gram of protein), imparting a uniform charge-to-mass ratio and eliminating shape variations",
+        "SDS converts all basic lysine and arginine side chains into neutral amide residues",
+        "SDS hydrolyzes internal peptide bonds into identical dipeptide units that migrate uniformly",
+        "SDS covalently crosslinks aromatic residues to the polyacrylamide matrix, retarding smaller chains"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Comment les enzymes biologiques accélèrent-elles les réactions chimiques sans modifier l'équilibre thermodynamique global ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "En abaissant la barrière d'énergie d'activation de l'état de transition",
+          "En déplaçant la constante d'équilibre chimique vers les produits",
+          "En augmentant la variation d'énergie libre standard de Gibbs de la réaction",
+          "En élevant l'énergie cinétique thermique des molécules de substrat"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quel paramètre thermodynamique demeure strictement inchangé lorsqu'une réaction non catalysée est accélérée par une enzyme ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "La variation d'énergie libre standard de Gibbs de la réaction",
+          "L'énergie libre d'activation de Gibbs pour l'étape directe",
+          "La constante de vitesse de la réaction directe catalysée",
+          "La demi-vie du complexe de l'état de transition"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel modèle de liaison enzyme-substrat, proposé par Daniel Koshland en 1958, postule que le site actif subit un réarrangement conformationnel lors de la fixation du substrat ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Le modèle de l'ajustement induit",
+          "Le modèle de la clé et de la serrure",
+          "Le modèle concerté de symétrie",
+          "Le modèle du déplacement séquentiel"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Selon la théorie de l'état de transition appliquée à l'enzymologie par Linus Pauling, quel est le déterminant fondamental du pouvoir catalytique d'une enzyme ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Une affinité préférentielle et plus forte pour l'état de transition que pour le substrat à l'état fondamental",
+          "L'immobilisation covalente rapide des réactifs sur des domaines régulateurs allostériques périphériques de l'enzyme",
+          "La répulsion électrostatique des produits hors des couches d'hydratation environnantes",
+          "Le maintien d'une géométrie cristalline rigide tout au long du cycle catalytique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel mécanisme catalytique repose sur le positionnement structural précis des groupes fonctionnels pour accroître leur concentration locale effective ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "La catalyse par approximation et orientation",
+          "La catalyse acido-basique générale par transfert de protons",
+          "La catalyse par intermédiaire covalent transitoire",
+          "La catalyse par coordination redox d'ions métalliques"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Pourquoi des résidus d'acides aminés non catalytiques éloignés de la fente catalytique sont-ils indispensables au fonctionnement enzymatique ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Ils maintiennent l'architecture tertiaire tridimensionnelle positionnant les résidus du site actif",
+          "Ils participent directement à l'attaque nucléophile sur le squelette carbonylé du substrat lors du cycle catalytique",
+          "Ils forment des liaisons covalentes avec les protéines plasmatiques circulantes",
+          "Ils synthétisent des cofacteurs prosthétiques de novo lors de la dénaturation"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle stratégie catalytique est illustrée par la formation transitoire d'un intermédiaire covalent enzyme-substrat lors du clivage d'une liaison ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La catalyse covalente ou nucléophile",
+          "La déstabilisation électrostatique de l'état de transition",
+          "Le piégeage entropique assisté par le solvant",
+          "L'amplification stérique des contraintes fondamentales"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Comment la déstabilisation de l'état fondamental du complexe enzyme-substrat contribue-t-elle à accélérer la réaction ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Elle réduit l'écart d'énergie d'activation entre le complexe ES et l'état de transition",
+          "Elle augmente la stabilité thermique de la structure native de l'enzyme libre en solution aqueuse physiologique",
+          "Elle empêche la libération des produits formés dans le solvant aqueux environnant",
+          "Elle hydrolyse définitivement les ponts disulfures au sein de la poche catalytique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quelle chaîne latérale d'acide aminé agit fréquemment comme donneur et accepteur de protons dans les sites actifs au pH physiologique ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "L'histidine, car son cycle imidazole possède un pKa proche de la neutralité (~6,0)",
+          "L'arginine, car son groupe guanidinium est déprotoné en permanence à pH 7,4",
+          "L'aspartate, car son groupement carboxylate reste strictement protoné à pH neutre",
+          "La leucine, car sa chaîne aliphatique ramifiée cède des protons par effet inductif"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quelle pénalité thermodynamique doit être surmontée par les interactions favorables de liaison lors de la formation du complexe catalytique ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "La perte d'entropie conformationnelle translationnelle et rotationnelle des réactifs",
+          "Le gain d'entropie conformationnelle issu de l'isomérisation des liaisons peptidiques",
+          "L'enthalpie endothermique de cristallisation de l'eau autour des chaînes polaires",
+          "La conversion spontanée de l'enthalpie chimique standard en couple mécanique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Que représente la constante de Michaelis (Km) dans la cinétique enzymatique de Michaelis-Menten à l'état quasi-stationnaire ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "La concentration en substrat pour laquelle la vitesse initiale atteint la moitié de Vmax",
+          "La vitesse initiale maximale atteinte par l'enzyme à saturation complète du substrat",
+          "La constante de vitesse de conversion catalytique du substrat lié en produit libre",
+          "La constante d'équilibre de dissociation des complexes enzyme-inhibiteur"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quelle hypothèse mathématique sous-tend la dérivation de l'équation de Michaelis-Menten à l'état quasi-stationnaire par Briggs et Haldane ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "La concentration du complexe enzyme-substrat demeure approximativement constante au cours du temps",
+          "Le substrat est rapidement épuisé en produits d'équilibre bien avant le début des mesures cinétiques initiales",
+          "La constante de formation du produit est infiniment supérieure à celle de liaison du substrat",
+          "La concentration totale en enzyme dépasse largement la concentration initiale de substrat"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quelle propriété catalytique est quantifiée par le turnover ou constante catalytique (kcat) d'une enzyme ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Le nombre de molécules de substrat converties en produit par site actif par unité de temps",
+          "L'affinité de la poche active de l'enzyme non liée pour les activateurs allostériques",
+          "Le nombre de sous-unités actives présentes au sein d'une assemblée d'holoenzyme multimérique",
+          "La barrière d'énergie d'activation requise pour ioniser les molécules d'eau catalytiques"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Pourquoi le rapport kcat / Km est-il défini comme l'efficacité catalytique ou constante de spécificité d'une enzyme ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Il reflète à la fois la vitesse catalytique et l'affinité de liaison à faible concentration de substrat",
+          "Il est égal à la pente asymptotique de la courbe de vitesse lorsque le substrat approche la saturation complète",
+          "Il mesure le rapport stœchiométrique exact de molécules de produit formées par ATP consommé",
+          "Il dicte si l'enzyme fonctionne selon un mécanisme séquentiel ou à double déplacement"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quelle limite supérieure théorique plafonne l'efficacité catalytique (kcat / Km) d'une enzyme cinétiquement parfaite ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La vitesse de collision contrôlée par la diffusion en solution aqueuse (~10^8 à 10^9 M^-1 s^-1)",
+          "La vitesse maximale théorique de propagation de la lumière à travers la matrice cytosolique macromoléculaire dense",
+          "La fréquence maximale de vibration des liaisons amides peptidiques intramoléculaires",
+          "La vitesse de dissociation spontanée de l'eau en ions hydronium et hydroxyde"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Sur une représentation en double inverse de Lineweaver-Burk (1/V en fonction de 1/S), que représente l'ordonnée à l'origine sur l'axe des abscisses ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "L'inverse négatif de la constante de Michaelis (-1 / Km)",
+          "L'inverse de la vitesse maximale (1 / Vmax)",
+          "L'inverse négatif de la vitesse maximale (-1 / Vmax)",
+          "Le rapport de pente de la droite de Lineweaver-Burk (Km / Vmax)"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Sur une représentation en double inverse de Lineweaver-Burk, que représente l'intersection de la droite avec l'axe des ordonnées ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "L'inverse de la vitesse maximale de réaction (1 / Vmax)",
+          "L'inverse négatif de la constante de Michaelis (-1 / Km)",
+          "Le rapport de la vitesse maximale sur le Km (Vmax / Km)",
+          "La constante de spécificité catalytique (kcat / Km)"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quel graphique représentant V en fonction de V / S offre une distribution d'erreurs expérimentales plus homogène que le tracé de Lineweaver-Burk ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Le tracé d'Eadie-Hofstee",
+          "La courbe de liaison de Scatchard",
+          "L'hyperbole de saturation de Michaelis",
+          "La projection dièdre de Ramachandran"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel est l'ordre de réaction par rapport au substrat lorsque sa concentration est très inférieure au Km (S << Km) ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Un ordre un, où la vitesse initiale est directement proportionnelle à la concentration en substrat",
+          "Un ordre zéro, où la vitesse de réaction est totalement indépendante du niveau de substrat",
+          "Un ordre deux, où la vitesse varie inversement avec le carré de la concentration de substrat",
+          "Un ordre demi-fractionnaire, gouverné par la diffusion membranaire cytoplasmique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quel est l'ordre de réaction par rapport au substrat lorsque sa concentration dépasse très largement le Km (S >> Km) ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Un ordre zéro, où la vitesse de réaction approche Vmax et devient indépendante de S",
+          "Un ordre un, où la vitesse initiale augmente de façon strictement linéaire avec tout apport de substrat additionnel",
+          "Un ordre deux, caractérisé par une accélération exponentielle du rendement",
+          "Un ordre trois, où la vitesse de réaction dépend de collisions triples simultanées"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Comment un inhibiteur compétitif classique modifie-t-il les paramètres cinétiques Km et Vmax d'une enzyme ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Il augmente le Km apparent sans modifier la vitesse maximale Vmax",
+          "Il diminue la vitesse maximale Vmax sans modifier la constante de Michaelis Km",
+          "Il diminue à la fois le Km apparent et la Vmax dans des proportions égales",
+          "Il augmente simultanément le Km apparent et la Vmax à toute concentration"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Pourquoi l'inhibition compétitive peut-elle être totalement levée en augmentant suffisamment la concentration en substrat naturel ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Les molécules de substrat supplantent l'inhibiteur par compétition réversible sur le site actif",
+          "L'excès de molécules de substrat clive de manière covalente l'inhibiteur en métabolites inactifs au sein de la fente active",
+          "Le substrat stimule la dégradation protéolytique de l'inhibiteur par le protéasome 20S",
+          "Les fortes doses de substrat provoquent l'occlusion allostérique du site régulateur"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle modification caractéristique des paramètres cinétiques diagnostique formellement un inhibiteur incompétitif ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Le Km apparent et la Vmax diminuent tous deux selon le même facteur mathématique (alpha prime)",
+          "Le Km apparent augmente tandis que la vitesse maximale Vmax demeure strictement constante à toute concentration",
+          "La Vmax diminue tandis que le Km apparent demeure totalement insensible à l'inhibiteur",
+          "Le Km apparent augmente tandis que la Vmax diminue selon des fonctions distinctes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "À quelle espèce moléculaire un inhibiteur incompétitif se lie-t-il exclusivement durant le cycle catalytique ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Exclusivement au complexe enzyme-substrat (ES) préformé",
+          "Exclusivement à la fente du site actif de l'enzyme libre (E) non liée",
+          "Exclusivement à la molécule de produit libérée dans le solvant aqueux environnant",
+          "Exclusivement aux cofacteurs métalliques dissous dans l'espace intermembranaire"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Sur un tracé de Lineweaver-Burk, quel profil visuel forment les droites en double inverse en présence d'un inhibiteur incompétitif ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Une série de droites parallèles possédant des pentes identiques (Km / Vmax)",
+          "Une série de droites sécantes sur l'axe vertical des ordonnées en 1 / Vmax",
+          "Une série de droites sécantes sur l'axe horizontal des abscisses en -1 / Km",
+          "Une série de droites radiales divergeant à partir de l'origine des coordonnées (0, 0)"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Comment un inhibiteur non compétitif pur (pour lequel les affinités pour E et ES sont identiques) modifie-t-il les paramètres cinétiques ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Il diminue Vmax tout en laissant la constante de Michaelis Km apparente inchangée",
+          "Il augmente le Km apparent tout en laissant la vitesse maximale Vmax inchangée",
+          "Il diminue le Km apparent tout en augmentant simultanément la vitesse maximale Vmax",
+          "Il augmente à la fois le Km apparent et la Vmax proportionnellement à sa concentration"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Sur un tracé de Lineweaver-Burk, où se coupent les droites obtenues en présence de concentrations croissantes d'un inhibiteur non compétitif pur ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Sur l'axe horizontal des abscisses à gauche de l'origine en -1 / Km",
+          "Sur l'axe vertical des ordonnées au-dessus de l'origine en 1 / Vmax",
+          "Dans le quadrant supérieur droit des valeurs strictement positives",
+          "Au point précis de l'origine des coordonnées (0, 0)"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quel type d'inhibition enzymatique est illustré par les inhibiteurs suicides basés sur le mécanisme qui subissent une activation catalytique avant d'inactiver l'enzyme ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "L'inhibition covalente irréversible",
+          "L'inhibition réversible compétitive classique",
+          "L'inhibition réversible incompétitive pure",
+          "L'inhibition non compétitive mixte linéaire"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel résidu d'acide aminé du site actif de la cyclooxygénase (COX-1 et COX-2) est acétylé de façon irréversible par l'aspirine (acide acétylsalicylique) ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Un résidu sérine catalytique spécifique",
+          "Un résidu cystéine conservé du site actif",
+          "Un résidu glutamate régulateur invariant",
+          "Un résidu lysine basique navette de protons"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quel antibiotique inhibe irréversiblement la transpeptidase bactérienne en mimant l'extrémité D-Ala-D-Ala des précurseurs du peptidoglycane pariétal ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "La pénicilline",
+          "La tétracycline",
+          "La streptomycine",
+          "La ciprofloxacine"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quels sont les trois acides aminés qui constituent la triade catalytique canonique du site actif de la chymotripsine et des sérine protéases apparentées ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "La sérine, l'histidine et l'aspartate",
+          "La sérine, le glutamate et la lysine",
+          "La cystéine, l'histidine et l'asparagine",
+          "La thréonine, l'arginine et l'aspartate"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quel rôle catalytique spécifique joue le résidu aspartate invariant de la triade catalytique des sérine protéases ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Il polarise et positionne électrostatiquement l'histidine pour agir comme base générale puissante",
+          "Il déclenche l'attaque nucléophile initiale sur le carbone carbonylé de la liaison peptidique",
+          "Il fournit un ion hydrure pour régénérer le groupement hydroxyle de la sérine catalytique",
+          "Il coordonne un cation divalent de zinc au sein de la poche de spécificité"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quel microenvironnement structural de la chymotripsine stabilise l'intermédiaire tétraédrique oxyanion de haute énergie lors du clivage peptidique ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Le trou oxyanion, formé par les groupements NH peptidiques de Gly193 et Ser195",
+          "La poche de liaison hydrophobe bordée par les résidus Phe41 et Trp141",
+          "La sphère de coordination du zinc comprenant trois imidazoles d'histidines",
+          "Le pont salin périphérique reliant Asp189 à des arginines basiques de surface"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quel intermédiaire covalent se forme entre l'enzyme et le substrat lors du cycle catalytique de la chymotripsine avant l'étape d'hydrolyse ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Un intermédiaire acyl-enzyme estérifié sur le résidu sérine catalytique",
+          "Un intermédiaire anhydride phosphorylé ancré sur l'histidine catalytique",
+          "Un intermédiaire thioester lié à un atome de soufre d'une cystéine invariante",
+          "Un intermédiaire imine de base de Schiff conjugué à l'amine d'une lysine"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quelle caractéristique structurale de la poche de spécificité S1 de la trypsine détermine sa préférence de clivage après les résidus basiques (Lys, Arg) ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Un résidu aspartate (Asp189) au fond de la poche formant un pont salin favorable",
+          "Une fente hydrophobe bordée de valines et thréonines volumineuses excluant les charges",
+          "Un ion zinc catalytique coordonné par trois histidines qui fixe les groupes guanidinium",
+          "Une cage de glycines neutres formant des liaisons hydrogène avec les chaînes aromatiques"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Pourquoi l'élastase clive-t-elle préférentiellement les liaisons peptidiques situées après de petits acides aminés neutres comme l'alanine et la glycine ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Sa poche S1 est peu profonde et encombrée par des chaînes latérales de valine et thréonine",
+          "Sa poche S1 contient deux résidus arginine chargés positivement qui repoussent les gros résidus",
+          "Son site actif nécessite une liaison covalente avec de petits carbures pour fonctionner",
+          "Sa sérine catalytique est masquée par un pont calcium essentiel sauf en présence d'alanine"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quel cofacteur métallique divalent est coordonné par trois résidus histidine dans le site actif de l'anhydrase carbonique pour catalyser l'hydratation du CO2 ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Le zinc (Zn2+)",
+          "Le magnésium (Mg2+)",
+          "Le cuivre (Cu2+)",
+          "Le manganèse (Mn2+)"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Comment l'ion zinc du site actif accélère-t-il l'hydratation du dioxyde de carbone dans l'anhydrase carbonique humaine ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "En abaissant le pKa de l'eau coordonnée de 14 à environ 7, formant un nucléophile hydroxyde puissant",
+          "En oxydant directement le dioxyde de carbone moléculaire en monoxyde de carbone et oxygène gazeux",
+          "En cédant des électrons pour déstabiliser les doubles liaisons carbone-oxygène de l'acide carbonique",
+          "En coordonnant les ions bicarbonate pour empêcher leur diffusion hors des globules rouges"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel mécanisme catalytique le lysozyme utilise-t-il pour hydrolyser les liaisons bêta-1,4-glycosidiques du peptidoglycane bactérien ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Une catalyse acido-basique générale et covalente impliquant les résidus Glu35 et Asp52",
+          "Une coordination assistée par des cations métalliques divalents de magnésium et calcium",
+          "Une abstraction radicalaire d'atomes d'hydrogène anomériques par la cobalamine",
+          "Une pyrophosphorylation directe de la N-acétylglucosamine par l'ATP cytosolique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quelle déformation structurale est imposée au cycle glucidique au sous-site D du lysozyme pour faciliter le clivage de la liaison ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Une distorsion d'une conformation chaise stable vers une conformation demi-chaise ou sofa sous contrainte",
+          "Un clivage spontané non enzymatique conduisant à la formation d'un aldéhyde polyhydroxylé acyclique en solution",
+          "Une épimérisation de tous les hydroxyles passant d'une orientation équatoriale à axiale",
+          "Une coordination avec un tryptophane périphérique formant un pont hémiacétal stable"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quelle vitamine constitue le précurseur biosynthétique alimentaire des coenzymes de transfert d'hydrure NAD+ et NADP+ ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "La niacine (vitamine B3)",
+          "La thiamine (vitamine B1)",
+          "La riboflavine (vitamine B2)",
+          "L'acide pantothénique (vitamine B5)"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quelle entité chimique est transférée sur le noyau nicotinamide du NAD+ lorsqu'il est réduit en NADH par les déshydrogénases ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Un ion hydrure (un proton et deux électrons)",
+          "Deux protons distincts et un électron",
+          "Un radical libre hydroxyle hautement réactif",
+          "Une molécule d'hydrogène gazeux neutre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle vitamine alimentaire est le précurseur métabolique du flavine mononucléotide (FMN) et du flavine adénine dinucléotide (FAD) ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La riboflavine (vitamine B2)",
+          "La pyridoxine (vitamine B6)",
+          "L'acide folique (vitamine B9)",
+          "La biotine (vitamine B7)"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quel avantage chimique majeur les coenzymes flaviniques (FAD/FMN) possèdent-ils par rapport aux coenzymes nicotinamidiques (NAD+/NADP+) ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Ils peuvent participer à des transferts d'un ou deux électrons via un intermédiaire radicalaire semiquinone stable",
+          "Ils traversent librement les bicouches membranaires phospholipidiques cellulaires sans nécessiter de transporteurs protéiques",
+          "Ils forment des liaisons covalentes irréversibles avec l'oxygène pour donner des endoperoxydes",
+          "Ils fonctionnent exclusivement à des valeurs de pH acide inférieures à 2,0 dans le suc gastrique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel cofacteur enzymatique, dérivé de la vitamine B1 (thiamine), est indispensable à la décarboxylation des alpha-cétoacides et aux réactions de la transcétolase ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Le thiamine pyrophosphate (TPP)",
+          "Le tétrahydrofolate (THF)",
+          "Le pyridoxal 5'-phosphate (PLP)",
+          "Le coenzyme cobalamine"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quel cofacteur forme un intermédiaire covalent de type base de Schiff avec les acides aminés lors des transaminations et décarboxylations enzymatiques ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Le pyridoxal 5'-phosphate (PLP, dérivé de la vitamine B6)",
+          "Le coenzyme A (dérivé de l'acide pantothénique et porteur d'un thiol actif)",
+          "La biotine (dérivée de la vitamine B7)",
+          "L'acide lipoïque (lipoamide)"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle vitamine sert de groupe prosthétique lié de façon covalente pour transporter le dioxyde de carbone activé lors des réactions de carboxylation ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La biotine (vitamine B7)",
+          "L'acide ascorbique (vitamine C)",
+          "La ménadione (vitamine K)",
+          "Le tocophérol (vitamine E)"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quelle liaison chimique de haute énergie relie un groupe acyle à la fonction sulfhydryle terminale du coenzyme A ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Une liaison thioester",
+          "Une liaison phosphodiester",
+          "Une liaison ester",
+          "Une liaison éther"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quelles sont les deux réactions enzymatiques de la biochimie humaine qui requièrent strictement la cobalamine (vitamine B12) comme coenzyme ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "La méthionine synthase et la méthylmalonyl-CoA mutase",
+          "La pyruvate carboxylase et l'acétyl-CoA carboxylase mitochondriale",
+          "La glycogène phosphorylase et l'alanine transaminase",
+          "La citrate synthase et l'isocitrate déshydrogénase"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quel cofacteur intervient comme donneur universel d'unités monocarbonées à divers états d'oxydation dans la synthèse des nucléotides et acides aminés ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Le tétrahydrofolate (THF)",
+          "Le thiamine pyrophosphate (TPP)",
+          "Le coenzyme Q10 (ubiquinone)",
+          "Le flavine adénine dinucléotide (FAD)"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle signature cinétique distingue les enzymes allostériques à coopérativité positive des enzymes michaeliennes classiques ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Une courbe de vitesse en fonction du substrat sigmoïde (en S) au lieu d'une hyperbole",
+          "Un tracé de Lineweaver-Burk linéaire passant exactement par l'origine des axes",
+          "Une insensibilité totale aux variations de température et de concentration en protons",
+          "Un respect strict d'une cinétique d'ordre un à toute concentration de substrat"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Qu'indique un coefficient de Hill strictement supérieur à un (nH > 1) concernant la liaison du substrat à une enzyme multimérique ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Une coopérativité positive, où la liaison du substrat à une sous-unité accroît l'affinité des autres",
+          "Une coopérativité négative, où la liaison du substrat affaiblit progressivement l'affinité des sites vacants restants",
+          "Une liaison totalement indépendante et non coopérative sur l'ensemble des sous-unités",
+          "Une inactivation allostérique irréversible consécutive à la coordination du substrat"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Selon le modèle concerté de Monod-Wyman-Changeux (MWC) de l'allostérie, quelle règle régit les états conformationnels des sous-unités enzymatiques ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Toutes les sous-unités basculent simultanément entre l'état T de faible affinité et l'état R de haute affinité",
+          "Les sous-unités changent de conformation de façon séquentielle et individuelle au fur et à mesure des liaisons de substrat",
+          "Les sous-unités alternent en permanence entre des monomères actifs et des oligomères inactifs",
+          "Les transitions conformationnelles nécessitent la phosphorylation covalente de chaque site actif"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "En quoi le modèle séquentiel de Koshland-Némethy-Filmer (KNF) de l'allostérie diffère-t-il du modèle concerté MWC ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Il autorise des états conformationnels hybrides où certaines sous-unités sont à l'état T et d'autres à l'état R",
+          "Il impose que toutes les sous-unités adoptent une géométrie quaternaire identique en tout temps sans état intermédiaire",
+          "Il affirme que la régulation allostérique est physiquement impossible dans les homooligomères",
+          "Il postule que la liaison du substrat provoque la dissociation covalente des sous-unités catalytiques"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel nucléotide agit comme inhibiteur allostérique de l'aspartate transcarbamylase (ATCase) bactérienne par rétro-inhibition finale de la synthèse pyrimidique ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le cytidine triphosphate (CTP)",
+          "L'adénosine triphosphate (ATP)",
+          "Le guanosine triphosphate (GTP)",
+          "L'uridine monophosphate (UMP)"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quel nucléotide agit comme puissant activateur allostérique de l'aspartate transcarbamylase (ATCase), signalant un ratio purines/pyrimidines élevé ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "L'adénosine triphosphate (ATP)",
+          "Le cytidine triphosphate (CTP)",
+          "L'inosine monophosphate (IMP)",
+          "Le thymidine triphosphate (TTP)"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quel métabolite allostérique est le plus puissant activateur physiologique de la phosphofructokinase-1 (PFK-1) dans les hépatocytes de mammifères ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Le fructose-2,6-bisphosphate",
+          "Le glucose-1,6-bisphosphate",
+          "Le phosphoénolpyruvate",
+          "Le glycéraldéhyde-3-phosphate"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Comment un taux élevé d'ATP intracellulaire module-t-il l'activité catalytique de la phosphofructokinase-1 (PFK-1) ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Il agit comme inhibiteur allostérique sur un site régulateur distinct, abaissant l'affinité pour le fructose-6-phosphate",
+          "Il agit comme inhibiteur suicide irréversible en phosphorylant de façon permanente la sérine catalytique",
+          "Il accélère la vitesse de réaction en délogeant le citrate inhibiteur de tous les centres actifs",
+          "Il provoque la dissociation du tétramère actif en monomères solitaires totalement inactifs"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel terme désigne un effecteur allostérique dont la structure chimique est identique au substrat naturel de l'enzyme ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Un effecteur homotrope",
+          "Un effecteur hétérotrope",
+          "Un effecteur prosthétique",
+          "Un effecteur isostérique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quel terme désigne une molécule régulatrice allostérique chimiquement distincte du substrat de l'enzyme cible ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Un effecteur hétérotrope",
+          "Un effecteur homotrope",
+          "Un cofacteur co-substrat",
+          "Un énantiomère stéréospécifique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quelle classe principale de la nomenclature de la Commission des Enzymes (EC 1) catalyse les réactions d'oxydoréduction, comme l'alcool déshydrogénase ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Les oxydoréductases",
+          "Les transférases transférant des groupes fonctionnels spécifiques entre molécules",
+          "Les hydrolases rompant des liaisons avec l'eau",
+          "Les lyases formant des doubles liaisons"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "À quelle classe de la Commission des Enzymes (EC 2) appartiennent les kinases, qui transfèrent un groupe phosphate de l'ATP vers un accepteur ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Les transférases",
+          "Les ligases nécessitant l'hydrolyse d'un nucléoside triphosphate pour l'union",
+          "Les isomérases réorganisant la géométrie moléculaire",
+          "Les hydrolases rompant les liaisons esters"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle classe principale de la Commission des Enzymes (EC 3) catalyse le clivage de liaisons covalentes par addition hydrolytique d'eau ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Les hydrolases",
+          "Les lyases",
+          "Les ligases",
+          "Les oxydoréductases"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "En quoi les lyases (EC 4) diffèrent-elles fondamentalement des hydrolases (EC 3) dans leur mode de clivage des liaisons covalentes ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Les lyases clivent les liaisons par élimination sans hydrolyse ni oxydation, formant souvent des doubles liaisons",
+          "Les lyases requièrent obligatoirement l'hydrolyse d'ATP pour fournir l'énergie de clivage",
+          "Les lyases transfèrent des groupements fonctionnels entre deux substrats macromoléculaires distincts",
+          "Les lyases clivent exclusivement les liaisons phosphoanhydrides de haute énergie des nucléotides"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quelle classe de la Commission des Enzymes (EC 5) catalyse des réarrangements structuraux au sein d'une même molécule sans altérer sa formule brute ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Les isomérases",
+          "Les lyases",
+          "Les transférases",
+          "Les ligases"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quelle classe de la Commission des Enzymes (EC 6) catalyse l'union covalente de deux molécules couplée à l'hydrolyse d'une liaison pyrophosphate de l'ATP ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Les ligases (synthétases)",
+          "Les synthases (lyases rompant des liaisons sans nucléosides de haute énergie)",
+          "Les hydrolases rompant des liaisons macromoléculaires",
+          "Les transférases transférant des groupements chimiques"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle classe récemment établie par la Commission des Enzymes (EC 7) regroupe les enzymes catalysant le transport d'ions ou de molécules à travers les membranes ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Les translocases",
+          "Les perméases transportant des solutés polaires à travers les membranes",
+          "Les polymérases assemblant les acides nucléiques",
+          "Les conjugases liant le glutathion aux xénobiotiques"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Qu'est-ce qui distingue une synthase d'une synthétase dans la nomenclature biochimique standard ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Une synthétase nécessite l'hydrolyse d'un nucléoside triphosphate (comme l'ATP) pour former une liaison, contrairement à une synthase",
+          "Une synthase fonctionne exclusivement dans le noyau cellulaire, alors qu'une synthétase est confinée au milieu extracellulaire",
+          "Une synthétase catalyse la dépolymérisation des polysaccharides, tandis qu'une synthase assemble des chaînes polynucléotidiques",
+          "Une synthase est strictement composée d'acide ribonucléique, alors qu'une synthétase est obligatoirement un polypeptide"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Dans l'identifiant systématique de la Commission des Enzymes EC 2.7.1.1 (hexokinase), que représente le second chiffre (7) ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "La sous-classe indiquant le transfert d'un groupement contenant du phosphore (phosphotransférase)",
+          "La classe principale indiquant une enzyme oxydoréductase utilisant l'oxygène moléculaire",
+          "La sous-sous-classe désignant un groupe alcool comme accepteur spécifique de phosphate",
+          "Le numéro d'ordre d'enregistrement historique désignant l'hexokinase dans le registre"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quel type de réaction est catalysé par la triose-phosphate isomérase (EC 5.3.1.1) dans la voie de la glycolyse ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "L'interconversion réversible du dihydroxyacétone-phosphate et du glycéraldéhyde-3-phosphate",
+          "La phosphorylation du fructose-6-phosphate en fructose-1,6-bisphosphate par l'ATP",
+          "La décarboxylation oxydative du pyruvate en acétyl-CoA couplée à la réduction du NAD+",
+          "La condensation irréversible de l'oxaloacétate et de l'acétyl-CoA produisant le citrate"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel principe fondamental a été démontré par les expériences classiques de dénaturation et repliement de la ribonucléase A de Christian Anfinsen en 1961 ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "La séquence primaire en acides aminés contient toute l'information nécessaire pour dicter le repliement tertiaire natif",
+          "Le repliement des protéines ne peut avoir lieu sans une hydrolyse continue d'ATP catalysée par des chaperons",
+          "Les ponts disulfures doivent être préalablement formés dans l'appareil de Golgi avant le repliement",
+          "Les chaînes polypeptidiques dénaturées s'agrègent irréversiblement en fibrilles amyloïdes dès l'élimination de l'urée"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel paradoxe, formulé par Cyrus Levinthal en 1969, a démontré que le repliement des protéines ne peut résulter d'une exploration aléatoire de toutes les conformations ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Le paradoxe de Levinthal, montrant qu'une recherche aléatoire parmi des états astronomiques prendrait des milliards d'années",
+          "Le paradoxe de Fermi, montrant que les collisions moléculaires dépassent l'équilibre thermique",
+          "Le paradoxe de Gibbs-Duhem, montrant que les potentiels chimiques ne peuvent s'annuler dans l'eau",
+          "Le paradoxe de Loschmidt, démontrant des violations microscopiques de l'entropie lors du repliement"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quelle force énergétique fournit le moteur thermodynamique dominant du repliement des protéines globulaires en solution aqueuse ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "L'effet hydrophobe, soutenu par l'augmentation d'entropie des molécules d'eau lors de l'enfouissement des surfaces apolaires",
+          "La réticulation covalente directe des résidus lysine avec les chaînes d'aspartate voisines",
+          "La chaleur endothermique de vaporisation des molécules d'eau structurales hors du cœur hydrophobe",
+          "La répulsion électrostatique entre histidines basiques au sein de l'écorce exposée au solvant"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quel intermédiaire de repliement partiellement structuré possède une structure secondaire quasi-native mais est dépourvu d'empilement tertiaire rigide ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "L'état de globule fondu",
+          "L'agrégat en pelote statistique",
+          "La fibrille amyloïde en feuillets croisés",
+          "L'état cristallin natif"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel système de chaperon moléculaire forme un complexe en tonneau cylindrique capturant les polypeptides dépliés dans une chambre dépendante de l'ATP chez E. coli ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le système de chaperonines GroEL-GroES",
+          "Le complexe ribosomique associé au facteur déclencheur",
+          "Le complexe régulateur du couvercle du protéasome 26S",
+          "La particule de reconnaissance du signal ribonucléoprotéique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quelle enzyme accélère le repliement protéique en catalysant la rupture et la reformation réversibles des ponts disulfures dans le réticulum endoplasmique ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "La protéine disulfure isomérase (PDI)",
+          "La peptidyl-prolyl cis-trans isomérase (PPIase)",
+          "La glutathion peroxydase (GPx)",
+          "L'endoplasmic reticulum oxidoreductin 1 (ERO1)"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Pourquoi l'isomérisation cis-trans des liaisons peptidiques précédant les résidus proline constitue-t-elle souvent une étape limitante du repliement protéique ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Le caractère de double liaison partielle du lien peptidique crée une barrière d'activation élevée (~20 kcal/mol) pour la rotation",
+          "Les résidus proline forment en permanence des liaisons esters covalentes avec les molécules d'eau",
+          "La chaîne pyrrolidine est clivée par des endopeptidases dès qu'elle adopte une géométrie trans",
+          "La proline est dépourvue de l'azote alpha-aminé requis pour stabiliser les liaisons hydrogène hélicoïdales"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelle famille d'enzymes catalyse la rotation autour des liaisons peptidiques X-Pro pour accélérer les étapes lentes du repliement protéique ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Les peptidyl-prolyl cis-trans isomérases (PPIases, comme les cyclophilines et FKBP)",
+          "Les protéine disulfure isomérases (PDI)",
+          "Les enzymes d'activation de l'ubiquitine (ligases E1)",
+          "Les endopeptidases de la famille des caspases"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quelle famille de protéines de choc thermique reconnaît et fixe les segments hydrophobes exposés sur les chaînes naissantes pour prévenir l'agrégation ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "La famille Hsp70 (comme DnaK chez les bactéries)",
+          "La famille Hsp90 stabilisant les récepteurs stéroïdiens",
+          "La famille des petites protéines chaperonnes cristallines",
+          "La famille des désagrégases hexamériques Hsp100"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quel modèle thermodynamique décrit le repliement des protéines comme une trajectoire descendante le long d'un entonnoir d'énergie libre vers l'état natif ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Le modèle de l'entonnoir d'énergie libre (folding funnel)",
+          "Le modèle de réseau coopératif du tout-ou-rien",
+          "La théorie de la transition par nucléation-condensation",
+          "Le modèle de la chaîne conformationnelle en marche aléatoire"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quel terme fonctionnel désigne un précurseur enzymatique inactif nécessitant un clivage protéolytique irréversible pour devenir catalytiquement actif ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Un zymogène ou proenzyme",
+          "Une apoenzyme dépourvue de son cofacteur catalytique non protéique essentiel",
+          "Une holoenzyme assemblée avec son groupe prosthétique complet",
+          "Une isozyme présentant une mobilité électrophorétique distincte"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelle enzyme de la bordure en brosse intestinale déclenche l'activation de la cascade des zymogènes pancréatiques en convertissant le trypsinogène en trypsine active ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "L'entéropeptidase (entérokinase)",
+          "La pepsine sécrétée sous forme de pepsinogène par les cellules principales",
+          "L'aminopeptidase N localisée sur les microvillosités intestinales",
+          "La chymotripsine stockée comme chymotrypsinogène pancréatique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Pourquoi l'inhibiteur pancréatique de trypsine est-il synthétisé dans les cellules acineuses aux côtés des zymogènes digestifs ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Pour inhiber toute trypsine activée prématurément et prévenir l'autodigestion mortelle du tissu pancréatique",
+          "Pour accélérer la sécrétion de l'amylase et de la lipase dans le canal de Wirsung",
+          "Pour neutraliser les sucs gastriques acides pénétrant dans le duodénum proximal",
+          "Pour cliver le proglucagon en glucagon bioactif au sein des vésicules de sécrétion"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quelle modification post-traductionnelle correspond au transfert réversible d'un phosphate gamma de l'ATP vers des résidus sérine, thréonine ou tyrosine spécifiques ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "La phosphorylation protéique catalysée par les protéines kinases",
+          "La méthylation protéique catalysée par des méthyltransférases dépendantes de la SAM",
+          "L'ubiquitination protéique catalysée par les ligases E3 à domaine HECT",
+          "La palmitoylation protéique médiée par des thioester acyltransférases"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quelles enzymes inversent l'action des protéines kinases en catalysant l'élimination hydrolytique des groupements phosphate des résidus phosphorylés ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Les protéines phosphatases",
+          "Les protéines phosphorylases",
+          "Les phosphodiestérases",
+          "Les phospholipases"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quelle cascade séquentielle de trois enzymes assure la liaison covalente de l'ubiquitine aux protéines cibles vouées à la dégradation protéasomale ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "L'enzyme d'activation E1, l'enzyme de conjugaison E2 et l'ubiquitine ligase E3",
+          "La phosphorylase E1, la déphosphorylase E2 et l'isomérase protéasomale E3",
+          "L'endopeptidase E1, l'exopeptidase E2 et la carboxypeptidase C-terminale E3",
+          "L'amidase E1, la transaminase E2 et la décarboxylase E3"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle liaison sur un résidu lysine spécifique d'une chaîne de polyubiquitine cible canoniquement les protéines vers le protéasome 26S pour dégradation ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La polyubiquitination sur la lysine-48 (K48)",
+          "La polyubiquitination sur la lysine-63 (K63)",
+          "La polyubiquitination sur la lysine-11 (K11)",
+          "La polyubiquitination sur la lysine-29 (K29)"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quelle structure centrale au sein du protéasome 26S eucaryote abrite les sites actifs thréonine protéases responsables du clivage des liaisons peptidiques ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "La particule centrale cylindrique 20S formée de quatre anneaux heptamériques empilés",
+          "La particule régulatrice 19S comprenant six sous-unités chaperonnes AAA+ ATPases",
+          "Le récepteur d'exportation nucléaire ancré au sein de l'enveloppe membranaire externe",
+          "Le canal du translocon traversant la membrane du réticulum endoplasmique rugueux"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quel composant de la cascade de la coagulation sanguine est clivé et activé par le facteur Xa au sein du complexe prothrombinase pour produire la thrombine active ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "La prothrombine (facteur II)",
+          "Le fibrinogène (facteur I)",
+          "Le facteur tissulaire (facteur III)",
+          "Le facteur antihémophilique (facteur VIII)"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quelle modification post-traductionnelle dépendante de la vitamine K permet aux facteurs de coagulation (II, VII, IX, X) de fixer le calcium et les membranes ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "La gamma-carboxylation de résidus d'acide glutamique formant du gamma-carboxyglutamate (Gla)",
+          "L'hydroxylation de résidus proline produisant de la 4-hydroxyproline dans le collagène",
+          "La myristoylation N-terminale permettant l'insertion directe dans la membrane plaquettaire",
+          "La sulfatation de résidus tyrosine conservés au sein de la triade catalytique sérine"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle découverte par Thomas Cech et Sidney Altman au début des années 1980 leur valut le prix Nobel de chimie 1989 et transforma la définition des enzymes ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "La découverte de molécules d'ARN catalytique (ribozymes) capables d'accélérer des réactions biochimiques",
+          "La découverte d'anticorps catalytiques (abzymes) conçus pour fixer des analogues de l'état de transition",
+          "L'isolement d'enzymes peptidiques artificielles composées entièrement d'énantiomères D",
+          "La cristallisation de la première enzyme organométallique synthétique mimant le cytochrome P450"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel complexe macromoléculaire cellulaire constitue l'exemple le plus spectaculaire d'un ribozyme catalysant la synthèse de liaisons peptidiques ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "La grande sous-unité du ribosome, où l'ARNr 23S/28S forme le centre peptidyl-transférase",
+          "Le complexe ribonucléoprotéique U1 du splicéosome reconnaissant la jonction 5' d'épissage",
+          "L'enzyme transcriptase inverse télomérase qui allonge les extrémités des chromosomes",
+          "La particule de reconnaissance du signal qui suspend la traduction lors du ciblage membranaire"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quel complexe ribonucléoprotéique mature l'extrémité 5' des précurseurs d'ARN de transfert, l'ARN constituant lui-même le centre catalytique ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "La ribonucléase P (RNase P)",
+          "La ribonucléase A (RNase A)",
+          "La ribonucléase H (RNase H)",
+          "L'endoribonucléase DICER"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Qu'est-ce qu'un anticorps catalytique (abzyme) et comment est-il obtenu pour catalyser des réactions chimiques spécifiques ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Un anticorps dirigé contre un analogue stable de l'état de transition agissant comme catalyseur artificiel",
+          "Un anticorps monoclonal conjugué à des nanoparticules de platine colloïdal pour réaliser des clivages redox",
+          "Un anticorps polyclonal dénaturant les protéases circulantes par liaison allostérique irréversible",
+          "Une immunoglobuline de synthèse conçue pour fixer les substrats avec une affinité sub-picomolaire"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quelle propriété optique du nicotinamide adénine dinucléotide réduit (NADH) permet de suivre les réactions de déshydrogénase par spectrophotométrie ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le NADH absorbe fortement la lumière ultraviolette à 340 nm, alors que le NAD+ oxydé n'absorbe pas à cette longueur d'onde",
+          "Le NADH émet une bioluminescence verte à 520 nm lorsqu'il est excité par la lumière polarisée",
+          "Le NADH présente une dispersion rotatoire optique uniquement lorsqu'il est lié à la déshydrogénase",
+          "Le NADH dévie le plan de la lumière polarisée exclusivement en présence de concentrations saturantes de pyruvate"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel phénomène physique est mesuré par la résonance des plasmons de surface (SPR) pour déterminer les constantes de vitesse d'association (kon) et dissociation (koff) ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Les variations de l'indice de réfraction à la surface d'un capteur métallique lors de la liaison",
+          "Les variations de l'impédance électrique à travers une bicouche lipidique artificielle plane",
+          "Les variations du taux de désintégration radioactive de ligands marqués au phosphore 32",
+          "Les variations de polarisation de fluorescence de peptides marqués par la fluorescéine"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quels paramètres thermodynamiques sont directement mesurés en une seule expérience par calorimétrie de titrage isotherme (ITC) ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "L'enthalpie de liaison (Delta H), la constante d'association (Ka) et la stœchiométrie (n)",
+          "L'énergie d'activation cinétique (Ea) et le coefficient de diffusion moléculaire (D)",
+          "Le potentiel standard d'oxydoréduction (E0') et la constante catalytique (kcat)",
+          "Le point isoélectrique (pI) et le rapport masse sur charge (m/z) du complexe formé"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quelle technique biophysique mesure l'absorption différentielle de la lumière polarisée circulairement gauche et droite pour déterminer les structures secondaires d'une protéine ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "La spectroscopie de dichroïsme circulaire (CD)",
+          "La spectroscopie de résonance magnétique nucléaire (RMN)",
+          "La cristallographie aux rayons X",
+          "La calorimétrie différentielle à balayage (DSC)"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quelle méthode analytique sépare les protéines le long d'un gradient de pH selon leur charge électrique nette jusqu'à atteindre leur point isoélectrique (pI) ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "La focalisation isoélectrique (IEF)",
+          "L'électrophorèse sur gel de polyacrylamide en présence de SDS (SDS-PAGE)",
+          "La chromatographie de filtration sur gel d'exclusion stérique",
+          "La chromatographie d'interaction hydrophobe"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Pourquoi l'électrophorèse SDS-PAGE sépare-t-elle les protéines dénaturées presque uniquement sur la base de leur masse moléculaire ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Le SDS tapisse uniformément les chaînes d'un excès de charges négatives (~1,4 g de SDS par gramme de protéine), conférant un rapport charge/masse uniforme",
+          "Le SDS transforme tous les résidus basiques de lysine et d'arginine en résidus amides neutres",
+          "Le SDS hydrolyse les liaisons peptidiques internes en fragments dipeptidiques migrant à vitesse égale",
+          "Le SDS réticule de façon covalente les résidus aromatiques à la matrice de polyacrylamide"
         ]
       }
     ]

@@ -1,1106 +1,1111 @@
 {
   "name": "Fluid Dynamics & Bernoulli Principle",
+  "nameFr": "Mécanique des Fluides et Théorème de Bernoulli",
   "slug": "fluid-dynamics-and-bernoulli-principle",
   "category": "science",
+  "tags": [
+    "physics",
+    "fluids"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.632Z",
+  "created_at": "2026-11-04T03:27:01.447Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What physical property of a fluid quantifies its internal resistance to gradual deformation by shear stress or tensile stress?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Dynamic viscosity (or absolute viscosity)",
+        "Thermal conductivity coefficient governing Fourier rate of conductive heat transfer",
+        "Mass density per unit volume",
+        "Isothermal bulk modulus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "How is kinematic viscosity (nu) mathematically defined in terms of dynamic viscosity (mu) and fluid density (rho)?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Kinematic viscosity equals dynamic viscosity divided by fluid density (nu = mu / rho)",
+        "Kinematic viscosity equals dynamic viscosity multiplied by fluid density (nu = mu * rho)",
+        "Kinematic viscosity equals the square root of dynamic viscosity over pressure (nu = sqrt(mu / P))",
+        "Kinematic viscosity equals fluid density divided by dynamic viscosity (nu = rho / mu)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What fundamental constitutive characteristic distinguishes an ideal Newtonian fluid from a non-Newtonian fluid?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Shear stress is strictly directly proportional to the local shear strain rate",
+        "Viscosity drops monotonically to zero as shear rate increases toward infinity",
+        "Yield stress must be exceeded before any plastic flow deformation can initiate",
+        "Viscosity increases indefinitely with prolonged duration of mechanical agitation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Which category of non-Newtonian fluids exhibits decreasing apparent viscosity under increasing applied shear strain rate?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Pseudoplastic (or shear-thinning) fluids, such as polymer solutions and blood",
+        "Dilatant (or shear-thickening) fluids, such as concentrated cornstarch suspensions",
+        "Bingham plastics, such as commercial toothpaste and heavy drilling muds",
+        "Thixotropic fluids, such as structural paints and specialized gels"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "What type of fluid behavior requires a finite threshold yield stress before continuous flow can occur?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "A Bingham plastic (or yield-stress fluid)",
+        "A Newtonian laminar liquid flowing with strictly constant proportional viscosity",
+        "A dilatant shear-thickening fluid",
+        "An inviscid superfluid Helium II"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "What thermodynamic thermodynamic modulus measures a fluid's relative resistance to uniform volumetric compression under pressure?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "The bulk modulus of elasticity (K = -V * dP/dV)",
+        "The Young's tensile elastic modulus (E)",
+        "The shear modulus of rigidity (G)",
+        "The Poisson lateral strain ratio (nu)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Under what Mach number threshold can a gas flow generally be treated as mathematically incompressible without significant density error?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Flow velocities below approximately Mach 0.3, where density variations remain under five percent",
+        "Flow velocities strictly below Mach 0.01 under cryogenic vacuum conditions without compressible pressure waves",
+        "Flow velocities ranging from Mach 1.0 to Mach 1.2 in transonic regimes",
+        "Flow velocities strictly above Mach 3.0 in hypersonic shock layers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "What interfacial phenomenon, caused by unbalanced cohesive intermolecular forces at a fluid surface, creates an effective surface tension?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Surface tension (gamma or sigma), measured in Joules per square meter or Newtons per meter",
+        "Thermodynamic vaporization enthalpy per mole required to transition into gaseous vapor phases",
+        "Viscous dissipation rate per unit volume",
+        "Capillary cavitation vapor pressure threshold"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Which classic equation describes the pressure differential across a curved fluid interface as a function of surface tension and principal radii?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "The Young-Laplace equation (Delta P = gamma * (1/R1 + 1/R2))",
+        "The Clausius-Clapeyron vapor pressure equation",
+        "The Navier-Cauchy elasticity equilibrium equation",
+        "The Darcy-Weisbach head loss pipe friction formula"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "What law calculates the height of capillary rise of a wetting liquid in a narrow vertical glass tube?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Jurin's law (h = 2 * gamma * cos(theta) / (rho * g * r))",
+        "Poiseuille's capillary volumetric flow law governing viscous pressure drops through cylindrical tubes",
+        "Torricelli's orifice efflux velocity law",
+        "Stokes' drag law for sinking spheres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What fundamental principle of fluid statics states that pressure applied to an enclosed incompressible fluid is transmitted undiminished in all directions?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Pascal's principle (or Pascal's law)",
+        "Archimedes' buoyancy principle",
+        "Bernoulli's stream conservation law",
+        "Stevin's hydrostatic balance law"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "What differential equation governs the variation of hydrostatic pressure with vertical depth z in a stationary fluid of uniform density rho?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "The relation dP / dz = -rho * g (the hydrostatic equation)",
+        "The relation dP / dz = +rho * g * z^2 accounting for quadratic vertical acceleration fields",
+        "The relation dP / dz = 1/2 * rho * v^2",
+        "The relation dP / dz = -mu * d^2u / dy^2"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "What buoyant force acts on an object completely or partially submerged in a static fluid, according to Archimedes' principle?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "An upward buoyant force strictly equal to the weight of the fluid volume displaced by the submerged object",
+        "A downward gravitational pull augmented by the surface area of the immersed geometry and viscous shear",
+        "A horizontal restorative force directly proportional to the dynamic viscosity of the surrounding medium",
+        "A buoyant uplift equal to the mass of the submerged body divided by gravitational acceleration"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Where does the line of action of Archimedes' buoyant force pass through in a submerged body?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "The center of buoyancy, which coincides with the geometric centroid of the displaced fluid volume",
+        "The center of mass of the dry un-submerged solid structure and its associated structural rigging frames",
+        "The lowest hydrodynamic stagnation point along the wet hull keel",
+        "The metacentric vertex located along the upper free surface"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What geometric point must remain strictly above the center of gravity (G) of a floating vessel to ensure positive initial transverse stability?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The transverse metacenter (M), yielding a positive metacentric height GM",
+        "The center of lateral hydrodynamic resistance along the submerged rudder profile and keel fin",
+        "The longitudinal center of floatation along the waterplane area",
+        "The center of dynamic pressure of the oncoming swell"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Where is the center of pressure located relative to the centroid of a planar surface submerged vertically in a liquid?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Always strictly below the centroid, because hydrostatic pressure increases linearly with depth",
+        "Always strictly above the centroid due to upward capillary attraction forces and interfacial meniscus curvature",
+        "Exactly coinciding with the geometric centroid regardless of liquid density or depth",
+        "Positioned at the free surface waterline directly along the vertical axis"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "What instrument uses a U-shaped liquid column to measure differential pressure between two fluid reservoirs?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "A U-tube manometer",
+        "A Bourdon tube gauge",
+        "A hot-wire anemometer",
+        "A piezoresistive transducer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "What atmospheric formula describes the exponential decrease of pressure with altitude in an isothermal ideal-gas atmosphere?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "The barometric formula (P(h) = P0 * exp(-M*g*h / (R*T)))",
+        "The van der Waals non-ideal gas equation of state accounting for molecular volume and intermolecular forces",
+        "The hydrostatic pressure prism integration rule",
+        "The Bernoulli total energy conservation equation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What geometric solid is constructed to calculate the resultant hydrostatic force and moment on a plane surface?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "A pressure prism, whose volume represents the total resultant force and whose centroid locates the center of pressure",
+        "A Mohr stress circle, representing the principal normal and shear tensions across transformed planar coordinate axes",
+        "A Hodograph sphere, representing local velocity vector orientations",
+        "A Kelvin circulation cylinder, enclosing total vorticity flux"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "How does hydrostatic pressure act relative to any submerged physical boundary surface?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Always perpendicular (normal) to the boundary surface at every point, with zero shear stress in static fluids",
+        "Parallel to the boundary surface in the direction of the local gravity vector, inducing boundary shear forces",
+        "At a forty-five degree incline matching the maximum shear stress trajectory",
+        "Exclusively along the vertical coordinate regardless of surface inclination"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "What is the fundamental difference between the Lagrangian and Eulerian descriptions of fluid motion?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Lagrangian tracks individual fluid particles moving through space, whereas Eulerian monitors flow properties at fixed spatial locations",
+        "Lagrangian applies strictly to inviscid compressible gases, whereas Eulerian applies exclusively to non-Newtonian dense plastic suspensions",
+        "Lagrangian requires rotating coordinate frames, whereas Eulerian assumes stationary Galilean observers",
+        "Lagrangian tracks pressure exclusively, whereas Eulerian tracks temperature and density exclusively"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "What curve in a flow field is everywhere tangent to the instantaneous local velocity vector at a given moment in time?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "A streamline",
+        "A pathline (trajectory)",
+        "A streakline",
+        "A timeline"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Under what operational flow condition do streamlines, pathlines, and streaklines become completely identical curves?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "In steady flow, where velocity and field properties at every spatial point are independent of time (d/dt = 0)",
+        "In fully turbulent boundary layer flow with high Reynolds numbers and localized intermittent turbulent burst events",
+        "In supersonic flow across curved oblique detached shock waves",
+        "In oscillatory peristaltic pumping through elastic conduits"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What vector operator expression represents the kinematic material (or convective) derivative D/Dt of a scalar field phi?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "D(phi) / Dt = d(phi)/dt + (u * grad)phi (the sum of local and convective acceleration)",
+        "D(phi) / Dt = d(phi)/dt * div(u) (représentant le produit de la dérivée temporelle et du taux de dilatation volumique) (representing the product of local time rate and volumetric dilatation rate)",
+        "D(phi) / Dt = curl(u * phi) - laplacian(phi)",
+        "D(phi) / Dt = d^2(phi)/dt^2 + 1/2 * u^2"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "What fundamental physical conservation law yields the continuity equation div(rho * u) + d(rho)/dt = 0 in fluid mechanics?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Conservation of mass",
+        "Conservation of linear momentum",
+        "Conservation of total kinetic energy",
+        "Conservation of angular momentum"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "What mathematical form does the continuity equation reduce to for an incompressible fluid whose density rho is constant?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "The divergence condition div(u) = 0 (the velocity field is solenoidal / divergence-free)",
+        "The irrotational condition curl(u) = 0 (the velocity field is strictly irrotational)",
+        "The uniformity condition grad(u) = 0 (the velocity magnitude is globally uniform)",
+        "The harmonic condition laplacian(u) = 0 (the velocity components satisfy Laplace's equation)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What scalar function psi identically satisfies the 2D incompressible continuity equation such that u = d(psi)/dy and v = -d(psi)/dx?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The Lagrange stream function (psi)",
+        "The velocity potential function (phi)",
+        "The acoustic displacement potential",
+        "The thermodynamic Gibbs free energy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "What vector quantity is defined as the curl of the velocity vector field (omega = curl(u)) in fluid mechanics?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Vorticity, representing twice the local angular rotation rate of a fluid element",
+        "Circulation, representing the closed contour line integral of the tangential velocity vector around an arbitrary closed curve",
+        "Helicity, representing the dot product of velocity and vorticity",
+        "Enstrophy, representing the square of the vorticity magnitude"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "What condition defines an irrotational flow field, allowing the velocity vector to be represented as the gradient of a velocity potential (u = grad(phi))?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Vorticity is identically zero everywhere in the flow field (curl(u) = 0)",
+        "Viscous dissipation exceeds turbulent kinetic energy production rates across the entire internal boundary layer region",
+        "The divergence of the velocity field is strictly negative",
+        "Mach number exceeds the local acoustic propagation threshold"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "What mathematical partial differential equation governs the velocity potential phi in an incompressible irrotational potential flow?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Laplace's equation (grad^2 phi = 0 or Delta phi = 0)",
+        "The Helmholtz acoustic wave equation for monochromatic harmonic perturbations",
+        "The Burgers non-linear diffusion equation",
+        "The Poisson equation with a source term"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What equation of motion governs the steady momentum balance of an inviscid (frictionless) fluid, forming the predecessor to Bernoulli's equation?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Euler's equation of motion (rho * (u * grad)u = -grad(P) + rho * g)",
+        "The Hagen-Poiseuille viscous pressure drop equation for steady cylindrical conduit laminar pipe flow",
+        "The Stokes-Einstein Brownian diffusivity equation",
+        "The Rayleigh-Plesset bubble cavitation equation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Under what conditions is Bernoulli's equation strictly conserved in its classic form (P + 1/2*rho*v^2 + rho*g*z = constant)?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Steady, incompressible, inviscid (frictionless) flow along a streamline without shaft work or heat transfer",
+        "Unsteady, highly compressible, viscous supersonic shock layer flow with non-equilibrium chemical dissociation reactions",
+        "Viscous turbulent boundary layer flow inside rough corrugated pipes",
+        "Isothermal Couette shear flow between counter-rotating cylinders"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "What does the term 1/2 * rho * v^2 represent in Bernoulli's equation?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "Dynamic pressure, representing kinetic energy per unit volume of fluid motion",
+        "Static pressure, representing thermodynamic isotropic compressive stress",
+        "Hydrostatic pressure head, representing gravitational potential energy",
+        "Stagnation pressure, representing the total reservoir pressure at zero velocity"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "What pressure is measured at a stagnation point where fluid velocity is brought to rest isentropically along a streamline?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Stagnation pressure (or total pressure), equal to static pressure plus dynamic pressure (P0 = P + 1/2*rho*v^2)",
+        "Vacuum gauge pressure, dropping below local barometric ambient pressure down to absolute zero reference levels",
+        "Vapor pressure, triggering spontaneous local boiling and cavitation bubbles",
+        "Critical acoustic pressure, matching the sonic throat choke pressure"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What physical instrument combines static pressure taps with an open forward stagnation tube to measure fluid flow velocity?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "A Pitot-static tube",
+        "An orifice plate differential meter",
+        "A vortex shedding flowmeter",
+        "A Coriolis mass flow sensor"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "What physical phenomenon describes the reduction in fluid static pressure that occurs when fluid velocity increases through a constricted pipe section?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "The Venturi effect",
+        "The Coanda wall attachment effect",
+        "The Magnus lateral deflection effect",
+        "The Marangoni surface tension effect"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "What classic law calculates the theoretical efflux speed of an ideal liquid exiting an open orifice under a fluid depth h?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Torricelli's law (v = sqrt(2 * g * h))",
+        "Hagen's capillary drainage law",
+        "Chezy's open channel velocity law",
+        "Darcy's porous filtration velocity law"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "What paradoxical result was derived by Jean le Rond d'Alembert in 1752 regarding the drag on a body moving at constant speed through an ideal inviscid fluid?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "D'Alembert's paradox, showing that net hydrodynamic drag is identically zero for steady potential flow past any closed body",
+        "The turbulence closure problem, proving that Reynolds shear stresses cannot be expressed analytically without closure models",
+        "The Kelvin-Helmholtz singularity, proving that vortex sheets disintegrate instantaneously",
+        "The Stokes paradox, showing that two-dimensional steady creeping flow past a cylinder has no solution"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What hydrodynamic phenomenon generates a lateral aerodynamic force on a rotating cylinder or sphere translating through a fluid?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "The Magnus effect, resulting from asymmetric velocity and pressure distribution caused by boundary layer spin",
+        "The Boussinesq thermal buoyancy drift, driving convective motion via temperature-dependent density differences",
+        "The Taylor-Proudman geostrophic rigidity column effect",
+        "The Sagnac relativistic phase shift effect"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What tendency causes a moving fluid jet to adhere to an adjacent curved solid surface rather than continuing in a straight trajectory?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "The Coanda effect",
+        "The Venturi suction effect",
+        "The Fanno frictional choking effect",
+        "The Rayleigh thermal deflection effect"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "What fundamental equations, formulated by Claude-Louis Navier and George Gabriel Stokes, express Newton's second law for viscous fluid motion?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "The Navier-Stokes equations (rho * Du/Dt = -grad(P) + mu * grad^2(u) + rho * g)",
+        "The Euler-Lagrange equations of stationary action for generalized conservative mechanical systems",
+        "The Maxwell-Boltzmann statistical transport equations",
+        "The Korteweg-de Vries non-linear solitary wave equations"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "What physical hypothesis relates viscous shear stress linearly to velocity gradients in the derivation of the Navier-Stokes equations?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Stokes' hypothesis for Newtonian fluids, assuming a linear isotropic stress-strain rate tensor relation",
+        "Hooke's elastic spring law for solid crystalline lattices, assuming linear displacement versus restorative force",
+        "Fourier's linear law of thermal heat conduction across interfaces",
+        "Fick's law of molecular species mass diffusion in porous media"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What fundamental boundary condition assumes that viscous fluid molecules in direct contact with a solid surface possess zero relative velocity to that surface?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The no-slip boundary condition (u_fluid = u_wall)",
+        "The free-slip tangential velocity condition along idealized frictionless slip boundaries",
+        "The Robin mixed impedance boundary condition",
+        "The Knudsen molecular Knudsen slip condition"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What classic exact solution of the Navier-Stokes equations describes steady laminar flow between two parallel infinite plates, one of which moves tangentially?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Planar Couette flow, exhibiting a linear velocity profile across the gap (u(y) = U * y / h)",
+        "Hagen-Poiseuille flow, exhibiting a parabolic axisymmetric velocity profile across circular conduit cross-sections",
+        "Blasius boundary layer flow, exhibiting an asymptotic error function profile",
+        "Von Karman swirling flow, exhibiting spiral centrifugal streamlines"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "What velocity profile characterizes fully developed laminar flow of a Newtonian fluid through a straight circular pipe (Hagen-Poiseuille flow)?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "A parabolic velocity profile, with maximum velocity on the centerline equal to twice the cross-sectional mean velocity",
+        "A perfectly uniform plug flow velocity profile across eighty percent of the pipe radius with thin boundary layers",
+        "A logarithmic velocity profile matching the universal law of the wall",
+        "A triangular velocity profile peaking at fifty percent of the radius"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "How does the volumetric flow rate Q scale with pipe radius r in the Hagen-Poiseuille equation for laminar flow?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Flow rate scales with the fourth power of the radius (Q proportional to r^4)",
+        "Flow rate scales linearly with the pipe radius (Q proportional to r)",
+        "Flow rate scales with the square root of the radius (Q proportional to sqrt(r))",
+        "Flow rate scales with the second power of the radius (Q proportional to r^2)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What term is given to extremely slow viscous flow where inertia forces are negligible compared to viscous forces (Reynolds number much less than 1)?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Creeping flow (or Stokes flow)",
+        "Hypersonic boundary layer flow",
+        "Inviscid potential circulation flow",
+        "Supercritical hydraulic jump flow"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "What famous formula calculates the viscous drag force F on a small sphere of radius r moving at slow velocity v through a fluid of viscosity mu (Stokes flow)?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Stokes' drag law (F_drag = 6 * pi * mu * r * v)",
+        "Newton's turbulent drag law (F_drag = 1/2 * rho * v^2 * C_d * A)",
+        "Oseen's second-order inertia corrected drag formula",
+        "Hadamard-Rybczynski internal droplet circulation formula"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What is the Millennium Prize problem associated with the 3D Navier-Stokes equations formulated by the Clay Mathematics Institute in 2000?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Proving whether smooth, physically reasonable mathematical solutions always exist globally in time for all initial conditions",
+        "Finding a closed-form universal analytical formula for the exact solution of turbulent pipe flow across all Reynolds numbers",
+        "Proving that the Reynolds number of a fluid can never exceed infinity",
+        "Proving that viscous dissipation violates the second law of thermodynamics"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "What is the physical meaning of the viscous dissipation function Phi in the fluid thermal energy equation?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "The rate at which mechanical kinetic energy is irreversibly converted into thermal internal energy via viscous friction",
+        "The rate of acoustic radiation generated by turbulent eddy collisions",
+        "The rate of entropy reduction during isentropic expansions",
+        "The thermal conduction flux diffusing across the solid boundary"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What theorem in dimensional analysis states that an equation involving n physical variables with k base physical dimensions can be reduced to (n - k) dimensionless groups?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The Buckingham Pi theorem",
+        "The Fourier dimensional homogeneity theorem",
+        "The Rayleigh method of dimensional exponents",
+        "The Vaschy-Vaschy algebraic reduction lemma"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "What physical ratio is represented by the Reynolds number (Re = rho * v * L / mu) in fluid mechanics?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "The ratio of inertial forces to viscous forces in the flow",
+        "The ratio of flow velocity to local speed of sound",
+        "The ratio of inertial forces to gravitational forces",
+        "The ratio of surface tension forces to pressure forces"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "What dimensionless number, defined as Fr = v / sqrt(g * L), governs open-channel flows and free-surface wave phenomena?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "The Froude number, representing the ratio of inertial forces to gravitational forces",
+        "The Weber number, representing the ratio of inertial forces to surface tension",
+        "The Mach number, representing the ratio of inertial forces to compressibility",
+        "The Euler number, representing the ratio of pressure drop to dynamic pressure"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "What dimensionless number, defined as Ma = v / c, characterizes the importance of fluid compressibility effects in high-speed flows?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "The Mach number, representing the ratio of flow velocity to the local speed of sound",
+        "The Knudsen number, representing the ratio of mean free path to length scale",
+        "The Strouhal number, representing the ratio of oscillatory frequency to convective speed",
+        "The Cauchy number, representing the ratio of inertial forces to elastic forces"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What dimensionless number, defined as We = rho * v^2 * L / gamma, governs droplet breakup, atomization, and bubble dynamics?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The Weber number, representing the ratio of inertial forces to interfacial surface tension forces",
+        "The Ohnesorge number, representing viscous forces over surface tension",
+        "The Bond number (or Eotvos number), representing gravitational forces over surface tension",
+        "The Capillary number, representing viscous forces over interfacial tension"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "What dimensionless number, defined as Ca = mu * v / gamma, characterizes the relative balance between viscous forces and capillary surface tension?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "The Capillary number (Ca)",
+        "The Marangoni thermal number (Ma)",
+        "The Morton fluid property number (Mo)",
+        "The Archimedes buoyancy number (Ar)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What dimensionless number, defined as St = f * L / v, characterizes periodic vortex shedding frequency f behind bluff bodies?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "The Strouhal number (St)",
+        "The Womersley pulsatile flow number (alpha)",
+        "The Rossby rotating flow number (Ro)",
+        "The Ekman planetary boundary number (Ek)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "What dimensionless number, defined as Pr = nu / alpha = mu * Cp / k, compares momentum diffusivity to thermal diffusivity?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "The Prandtl number (Pr)",
+        "The Schmidt mass transfer number (Sc)",
+        "The Lewis diffusion number (Le)",
+        "The Peclet convection number (Pe)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What dimensionless number, defined as Ra = Gr * Pr, determines the onset of natural thermal buoyancy-driven convection in fluids?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "The Rayleigh number (Ra)",
+        "The Grashof buoyancy number (Gr)",
+        "The Nusselt heat transfer coefficient (Nu)",
+        "The Richardson stratification number (Ri)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "What three similarity criteria must be satisfied between a scaled model and a full-size prototype to achieve complete hydrodynamic similitude?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Geometric similitude, kinematic similitude, and dynamic similitude",
+        "Volumetric similitude, thermal similitude, and acoustic similitude",
+        "Tensile similitude, elastic similitude, and plastic similitude",
+        "Chemical similitude, isotopic similitude, and magnetic similitude"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Who introduced the groundbreaking concept of the hydrodynamic boundary layer in 1904, revolutionizing fluid mechanics?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Ludwig Prandtl",
+        "Theodore von Karman",
+        "Osborne Reynolds",
+        "Heinrich Blasius"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "What physical definition specifies the nominal boundary layer thickness delta over a solid surface?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "The vertical distance from the wall where local flow velocity reaches ninety-nine percent of free-stream velocity (u = 0.99 * U_inf)",
+        "The location where shear stress drops strictly to zero within the inner sublayer",
+        "The distance where the local pressure equals ambient atmospheric static pressure",
+        "The distance where flow temperature equals the thermodynamic critical temperature"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What fictional thickness delta* measures the distance by which external streamlines are displaced away from a wall due to fluid deceleration?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Displacement thickness (delta* = integral(0 to inf, (1 - u/U_inf) dy))",
+        "Momentum thickness (theta = integral(0 to inf, u/U_inf * (1 - u/U_inf) dy))",
+        "Energy dissipation thickness (delta_3)",
+        "Enthalpy defect thickness (delta_h)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "What boundary layer thickness ratio, known as the shape factor H = delta* / theta, is used to diagnose imminent flow separation?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "The boundary layer shape factor H, with laminar values around 2.6 and turbulent values around 1.3 to 1.4",
+        "The skin friction velocity ratio u_tau / U_inf",
+        "The turbulent intermittency factor gamma_t",
+        "The Clauser pressure gradient parameter beta"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What mathematical condition along a solid surface marks the exact onset of boundary layer flow separation?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "The wall shear stress vanishes ((du/dy) at y = 0 equals zero), followed by reverse flow downstream",
+        "The local wall static pressure drops to zero gauge pressure",
+        "The flow velocity accelerates beyond the local sonic speed threshold",
+        "The turbulent kinetic energy drops identically to zero"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "What type of external pressure gradient causes fluid deceleration in a boundary layer and promotes premature boundary layer separation?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "An adverse pressure gradient (dP/dx > 0, where pressure increases downstream)",
+        "A favorable pressure gradient (dP/dx < 0, where pressure decreases downstream)",
+        "A zero pressure gradient (dP/dx = 0 along flat plates)",
+        "An isotropic hydrostatic pressure gradient (dP/dz = -rho*g)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What similarity solution, derived in 1908, solves the steady laminar boundary layer equations over a semi-infinite flat plate with zero pressure gradient?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The Blasius boundary layer solution",
+        "The Falkner-Skan wedge flow solution",
+        "The Thwaites momentum integral method",
+        "The Schlichting turbulent skin friction formula"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "What is the nominal critical Reynolds number (Re_crit = rho * v * D / mu) for transition from laminar to turbulent flow in smooth circular pipes?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Approximately 2300",
+        "Approximately 500",
+        "Approximately 50000",
+        "Approximately 1000000"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "What universal mathematical law describes the mean velocity profile u+ = 1/kappa * ln(y+) + B in the logarithmic overlap layer of turbulent wall-bounded flows?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "The universal law of the wall (von Karman logarithmic law)",
+        "The Hagen-Poiseuille parabolic wall velocity distribution",
+        "The Blasius fifth-power velocity profile law",
+        "The Kolmogorov -5/3 turbulent power spectrum law"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "What concept, formulated by Andrei Kolmogorov in 1941, describes the transfer of kinetic energy from large turbulent eddies down to viscous dissipative microscales?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "The turbulent energy cascade",
+        "The Kelvin circulation invariant theorem",
+        "The Taylor microscale convection freeze",
+        "The Richardson Richardson extrapolation method"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What theorem in potential aerodynamics establishes that the lift per unit span L' on a 2D body is directly proportional to circulation Gamma?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The Kutta-Joukowski theorem (L' = rho_inf * V_inf * Gamma)",
+        "The Lanchester-Prandtl finite wing lifting line theory",
+        "The Betz aerodynamic rotor thrust momentum theorem",
+        "The D'Alembert paradox virtual mass force theorem"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "What boundary condition at the sharp trailing edge of an airfoil dictates the physical amount of circulation required for smooth flow departure?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "The Kutta condition, ensuring that flow leaves the sharp trailing edge smoothly without infinite velocity singularities",
+        "The no-slip zero velocity wall condition",
+        "The Helmholtz vortex sheet conservation condition",
+        "The Rankine-Hugoniot sonic shock jump condition"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "What form of aerodynamic drag is uniquely created on a three-dimensional finite-span wing as an unavoidable byproduct of generating lift?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Induced drag (or vortex drag), caused by trailing wingtip vortices and downwash",
+        "Form drag (or pressure drag), caused by wake separation across bluff bodies",
+        "Skin friction drag, caused by shear stresses across the wetted area",
+        "Wave drag, caused by transonic shock wave formation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "What wing planform geometry minimizes induced drag for a given aspect ratio according to Prandtl's lifting-line theory?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "An elliptical lift distribution (and elliptical wing planform)",
+        "A forward-swept sharp delta planform",
+        "A rectangular constant-chord planform",
+        "A circular ring-wing annular planform"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What geometric parameter of an aerodynamic wing is defined as the ratio of the square of the wingspan b to the total wing area S (AR = b^2 / S)?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Aspect ratio (AR)",
+        "Taper ratio (lambda)",
+        "Sweepback angle (Lambda)",
+        "Dihedral angle (Gamma)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What device, mounted vertically at the tip of an aircraft wing, diffuses wingtip vortices and reduces induced drag?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "A winglet (or blended wingtip device)",
+        "A leading-edge Krueger flap",
+        "A trailing-edge Fowler flap",
+        "A vortex generator vane array"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What aerodynamic phenomenon occurs when the angle of attack of an airfoil exceeds a critical threshold, causing catastrophic loss of lift?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Aerodynamic stall, caused by massive boundary layer separation over the upper suction surface",
+        "Aeroelastic flutter, caused by structural resonance with vortex shedding",
+        "Mach buffet, caused by shockwave boundary layer oscillations",
+        "Ground effect cushion, caused by trapped air pressure under the wing"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "What small aerodynamic vanes mounted on an aircraft wing surface re-energize a tired boundary layer by mixing high-momentum free-stream fluid into the wall region?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Vortex generators (turbulators)",
+        "Trim tabs and servo tabs",
+        "Static discharge wicks",
+        "Boundary layer suction perforations"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What pattern of alternating, staggered vortices is shed periodically in the wake of a bluff cylindrical body at Reynolds numbers between ~47 and 100000?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "A von Karman vortex street",
+        "A Rankine vortex core array",
+        "A Taylor-Couette cellular swirl",
+        "A Kelvin-Helmholtz billow train"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "What aerodynamic law relates the pressure coefficient Cp at low Mach numbers to its incompressible value via the Prandtl-Glauert compressibility transformation?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "The Prandtl-Glauert rule (Cp = Cp,incompressible / sqrt(1 - Ma^2))",
+        "The Karman-Tsien hodograph transformation formula",
+        "The Laitone transonic correction relation",
+        "The Ackeret supersonic linear pressure coefficient formula"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "What thermodynamic formula calculates the speed of sound c in an ideal gas of heat capacity ratio gamma, gas constant R, and absolute temperature T?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "The speed formula c = sqrt(gamma * R * T)",
+        "The linear product c = gamma * R * T",
+        "The hydrodynamic relation c = sqrt(2 * P / rho)",
+        "The temperature quotient c = R * T / sqrt(gamma)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "What converging-diverging nozzle geometry, invented by Carl Gustaf de Laval in 1888, accelerates a subsonic compressible gas to supersonic speeds?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "A de Laval nozzle",
+        "A Venturi restriction tube",
+        "A Borda-Carnot sudden expansion nozzle",
+        "A Pitot stagnation diffuser"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What thermodynamic condition occurs at the narrowest cross-section (throat) of a choked de Laval nozzle operating at design conditions?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Sonic conditions (Mach 1.0), where mass flow rate reaches its maximum theoretical ceiling",
+        "Hypersonic conditions (Mach 5.0) with localized plasma ionization",
+        "Subsonic stagnation conditions with zero bulk fluid motion",
+        "Complete isothermal condensation into a liquid aerosol stream"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "What fundamental jump conditions, derived in the 19th century, relate fluid properties across a thin normal shock wave in compressible flow?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "The Rankine-Hugoniot jump relations",
+        "The Navier-Stokes boundary equations",
+        "The Euler-Bernoulli beam relations",
+        "The Saint-Venant shallow water equations"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "How do static pressure, temperature, and entropy change across a normal shock wave in supersonic flow?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Pressure, temperature, and entropy all increase abruptly, while flow Mach number drops from supersonic to subsonic",
+        "Pressure drops to zero while temperature and entropy remain strictly conserved",
+        "Entropy decreases abruptly while velocity accelerates to hypersonic levels",
+        "Temperature drops while pressure increases isentropically without friction"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "What type of isentropic continuous expansion process accelerates a supersonic flow around a convex corner without shock wave formation?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "A Prandtl-Meyer expansion fan",
+        "A von Neumann regular shock reflection",
+        "A Taylor-Maccoll conical shock cone",
+        "A Rayleigh thermal choking line"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What half-angle mu describes the conical shock wave envelope generated by an object moving at supersonic Mach number Ma?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The Mach angle (mu = arcsin(1 / Ma))",
+        "The Prandtl angle (nu_pm = arccos(Ma))",
+        "The Brewster reflection angle (theta_b)",
+        "The Taylor deflection angle (beta)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "What idealized one-dimensional compressible flow model analyzes gas flow through a constant-area duct with friction but zero heat transfer?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Fanno flow",
+        "Rayleigh flow",
+        "Couette flow",
+        "Poiseuille flow"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "What idealized one-dimensional compressible flow model analyzes gas flow through a constant-area duct with heat addition/rejection but zero friction?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Rayleigh flow",
+        "Fanno flow",
+        "Stokes flow",
+        "Hele-Shaw flow"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "What aerodynamic sonic boom component is created at ground level by the sharp pressure signature of a supersonic aircraft in flight?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "An N-wave pressure signature, featuring an abrupt shock rise, linear expansion, and abrupt recompression shock",
+        "A sinusoidal acoustic tone oscillating at the Helmholtz acoustic frequency",
+        "A continuous ultrasonic white noise rumble without distinct wave fronts",
+        "A solitary negative depression trough trailing behind the aircraft wake"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What abrupt open-channel flow phenomenon transitions a rapid supercritical shallow stream into a deep subcritical tranquil flow?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "A hydraulic jump",
+        "A Kelvin-Helmholtz billow",
+        "A hydraulic ram surge",
+        "A vena contracta pinch"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "What flow condition is characterized by a Froude number strictly equal to 1 (Fr = 1) in open-channel hydraulics?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Critical flow, where specific energy reaches its absolute minimum for a given volumetric flow rate",
+        "Supercritical flow, where surface gravity waves cannot propagate upstream",
+        "Subcritical flow, where gravitational inertia dominates momentum flux",
+        "Stagnant hydrostatic equilibrium with zero free-surface slope"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "What empirical formula, widely used in civil engineering, calculates the average velocity of uniform steady flow in open channels?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Manning's equation (v = (1/n) * R_h^(2/3) * S^(1/2))",
+        "The Hazen-Williams pressurized pipe formula",
+        "The Darcy-Weisbach head loss friction factor formula",
+        "The Colebrook-White turbulent roughness equation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "What hydrodynamic instability occurs at the sheared horizontal interface between two fluid layers moving at different velocities?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "The Kelvin-Helmholtz instability, forming breaking vortex billows and rolls",
+        "The Rayleigh-Taylor instability, caused by heavy fluid resting on light fluid",
+        "The Plateau-Rayleigh instability, causing liquid jets to break into droplets",
+        "The Saffman-Taylor viscous fingering instability in porous media"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What hydrodynamic instability develops when a heavier dense fluid layer is placed on top of a lighter, less dense fluid under gravity?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The Rayleigh-Taylor instability, forming interpenetrating plumes and mushroom-shaped bubbles",
+        "The Richtmyer-Meshkov instability, triggered by impulsive shock passage across interfaces",
+        "The Benard-Marangoni thermocapillary convection cell instability",
+        "The Crow instability, causing mutual coupling and looping of wingtip vortex pairs"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "What surface wave regime occurs when water depth h is significantly greater than half the wavelength lambda (h > lambda / 2)?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Deep-water gravity waves, where wave phase speed is independent of depth (c = sqrt(g * lambda / (2*pi)))",
+        "Shallow-water long waves, where wave phase speed depends only on water depth (c = sqrt(g * h))",
+        "Capillary ripples, where surface tension dominates gravitational restoring forces",
+        "Solitary waves (solitons), governed by balance between dispersion and non-linearity"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What mathematical non-linear partial differential equation models solitary water waves (solitons) in shallow channels?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "The Korteweg-de Vries (KdV) equation",
+        "The nonlinear Schrodinger equation (NLSE)",
+        "The Kadomtsev-Petviashvili 2D wave equation",
+        "The Boussinesq weakly dispersive water wave system"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "What pressure surge phenomenon, also called water hammer, occurs in a pipeline when fluid flow is abruptly stopped by closing a valve?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Hydraulic water hammer, generating acoustic shock pressure waves that traverse the pipe at the speed of sound",
+        "Vortical cavitational implosion, eroding metal valve seats through micro-jetting",
+        "Peristaltic pipe resonance, caused by laminar boundary layer detachment",
+        "Static head siphonage, causing atmospheric backflow through upstream reservoirs"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What dimensionless number determines the transition between surface gravity waves and surface capillary waves (ripples)?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "The Bond number (or Eotvos number), comparing gravitational body forces to surface tension forces",
+        "The Froude number, comparing convective inertia to gravitational acceleration",
+        "The Reynolds number, comparing dynamic inertia to molecular viscous dissipation",
+        "The Mach number, comparing wave velocity to acoustic bulk elasticity"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "What rotating fluid instability creates toroidal counter-rotating vortex cells between two concentric cylinders with an inner rotating cylinder?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Taylor-Couette flow (Taylor vortex instability)",
+        "Von Karman swirling vortex breakdown",
+        "Rayleigh-Benard thermal convection rolls",
+        "Poiseuille pipe core swirl instability"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quelle grandeur physique quantifie la résistance interne d'un fluide à une déformation par contrainte de cisaillement ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "La viscosité dynamique (ou viscosité absolue)",
+          "Le coefficient de conductivité thermique régissant le transfert conducteur selon Fourier",
+          "La masse volumique par unité de volume",
+          "Le module de compressibilité isotherme"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Comment la viscosité cinématique (nu) est-elle définie mathématiquement à partir de la viscosité dynamique (mu) et de la masse volumique (rho) ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "La viscosité cinématique est égale au quotient de la viscosité dynamique par la masse volumique (nu = mu / rho)",
+          "La viscosité cinématique est égale au produit de la viscosité dynamique par la masse volumique (nu = mu * rho)",
+          "La viscosité cinématique est égale à la racine carrée du rapport viscosité sur pression (nu = sqrt(mu / P))",
+          "La viscosité cinématique est égale au quotient de la masse volumique par la viscosité dynamique (nu = rho / mu)"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle caractéristique constitutive fondamentale distingue un fluide newtonien d'un fluide non newtonien ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La contrainte de cisaillement est directement proportionnelle au taux de déformation",
+          "La viscosité s'annule de manière monotone lorsque le taux de cisaillement tend vers l'infini",
+          "Un seuil de contrainte initial doit être franchi avant tout écoulement plastique",
+          "La viscosité croît indéfiniment avec la durée d'application de l'agitation mécanique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quelle catégorie de fluides non newtoniens voit sa viscosité apparente diminuer sous l'effet d'une augmentation du cisaillement ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Les fluides rhéofluidifiants (ou pseudoplastiques), comme les solutions de polymères et le sang",
+          "Les fluides rhéoépaississants (ou dilatants), comme les suspensions concentrées d'amidon de maïs",
+          "Les plastiques de Bingham, comme les pâtes dentifrices et les boues de forage",
+          "Les fluides thixotropes, comme certaines peintures et gels de silice"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel comportement rhéologique exige le dépassement d'un seuil de contrainte d'écoulement pour commencer à se déformer ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Un plastique de Bingham (ou fluide à seuil)",
+          "Un liquide laminaire newtonien s'écoulant avec une viscosité proportionnelle constante",
+          "Un fluide dilatant rhéoépaississant",
+          "Un superfluide parfait d'hélium liquide II"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quel module thermodynamique mesure la résistance relative d'un fluide à une compression volumique sous l'effet de la pression ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Le module d'élasticité volumique (K = -V * dP/dV)",
+          "Le module de traction d'Young (E)",
+          "Le module de rigidité transversale (G)",
+          "Le coefficient de déformation latérale de Poisson (nu)"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "En dessous de quel nombre de Mach l'écoulement d'un gaz peut-il être considéré comme incompressible avec une erreur négligeable ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Une vitesse d'écoulement inférieure à environ Mach 0,3, où la variation de masse volumique reste sous 5 %",
+          "Une vitesse d'écoulement strictement inférieure à Mach 0,01 sous vide cryogénique sans ondes compressibles",
+          "Une vitesse d'écoulement comprise entre Mach 1,0 et Mach 1,2 en régime transsonique",
+          "Une vitesse d'écoulement strictement supérieure à Mach 3,0 dans l'onde de choc hypersonique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quel phénomène d'interface, causé par l'asymétrie des forces intermoléculaires en surface d'un liquide, engendre la tension superficielle ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "La tension superficielle (gamma ou sigma), mesurée en joules par mètre carré ou newtons par mètre",
+          "L'enthalpie thermodynamique de vaporisation par mole nécessaire à la transition vers la phase gazeuse",
+          "Le taux de dissipation visqueuse par unité de volume",
+          "Le seuil de pression de vapeur saturante pour la cavitation"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quelle équation classique relie la différence de pression de part et d'autre d'une interface courbe à la tension superficielle et aux rayons de courbure ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "L'équation de Young-Laplace (Delta P = gamma * (1/R1 + 1/R2))",
+          "La relation de pression de vapeur saturante de Clausius-Clapeyron",
+          "L'équation d'équilibre élastique de Navier-Cauchy",
+          "La formule de perte de charge linéaire de Darcy-Weisbach"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quelle loi permet de calculer la hauteur d'ascension capillaire d'un liquide mouillant dans un tube de verre vertical ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "La loi de Jurin (h = 2 * gamma * cos(theta) / (rho * g * r))",
+          "La loi d'écoulement volumique capillaire de Poiseuille régissant la perte de charge visqueuse en tube",
+          "La loi de vidange d'un réservoir de Torricelli",
+          "La loi de traînée visqueuse de Stokes pour une sphère"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel principe fondamental de l'hydrostatique stipule qu'une pression appliquée à un fluide confiné se transmet intégralement dans toutes les directions ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le principe de Pascal (ou loi de Pascal)",
+          "Le principe de flottabilité d'Archimède",
+          "La loi de conservation de Bernoulli",
+          "Le théorème d'équilibre hydrostatique de Stevin"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quelle équation différentielle régit la variation de la pression hydrostatique en fonction de l'altitude z dans un fluide de masse volumique rho au repos ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "La relation dP / dz = -rho * g (l'équation hydrostatique fondamentale)",
+          "La relation dP / dz = +rho * g * z^2 tenant compte d'un champ d'accélération verticale quadratique",
+          "La relation dP / dz = 1/2 * rho * v^2",
+          "La relation dP / dz = -mu * d^2u / dy^2"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quelle force de poussée s'exerce sur un corps totalement ou partiellement immergé dans un fluide au repos selon le principe d'Archimède ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Une poussée verticale vers le haut rigoureusement égale au poids du fluide déplacé par le corps immergé",
+          "Une traction gravitationnelle vers le bas amplifiée par l'aire de la surface mouillée et le frottement",
+          "Une force de rappel horizontale proportionnelle à la viscosité dynamique du milieu ambiant",
+          "Une force ascensionnelle égale à la masse du corps immergé divisée par l'accélération terrestre"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Par quel point géométrique passe la ligne d'action de la poussée d'Archimède sur un corps immergé ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Le centre de carène (ou centre de poussée), coïncidant avec le centre de gravité du volume de fluide déplacé",
+          "Le centre de gravité matériel de la structure solide sèche et de ses apparaux d'armement structurels supérieurs",
+          "Le point d'arrêt hydrodynamique le plus bas situé le long de la quille",
+          "Le sommet métacentrique situé au niveau de la surface libre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel point géométrique doit se situer strictement au-dessus du centre de gravité (G) d'un navire flottant pour garantir sa stabilité transversale ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le métacentre transversal (M), assurant une hauteur métacentrique GM positive",
+          "Le centre de dérive hydrodynamique situé sur le safran du gouvernail et le plan de quille immergé",
+          "Le centre de flottaison longitudinal de la surface de flottaison",
+          "Le centre de poussée dynamique de la houle incidente"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Où se situe le centre de poussée hydrostatique par rapport au centre de gravité d'une surface plane immergée verticalement dans un liquide ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Toujours strictement en dessous du centre de gravité, car la pression hydrostatique croît avec la profondeur",
+          "Toujours strictement au-dessus du centre de gravité sous l'effet des forces capillaires et de la courbure du ménisque",
+          "Exactement confondu avec le centre de gravité quelle que soit la profondeur d'immersion",
+          "Au niveau exact de la ligne de flottaison de la surface libre sur l'axe vertical"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quel instrument utilise une colonne de liquide en tube coudé pour mesurer une différence de pression entre deux réservoirs ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Un manomètre à tube en U",
+          "Un manomètre métallique à tube de Bourdon",
+          "Un anémomètre à fil chaud",
+          "Un capteur piézorésistif à membrane"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quelle formule décrit la décroissance exponentielle de la pression en fonction de l'altitude dans une atmosphère isotherme de gaz parfait ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "La formule du nivellement barométrique (P(h) = P0 * exp(-M*g*h / (R*T)))",
+          "L'équation d'état des gaz réels de van der Waals tenant compte du covolume et des forces d'attraction",
+          "La méthode d'intégration du prisme de pression hydrostatique",
+          "L'équation de conservation de l'énergie totale de Bernoulli"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel volume géométrique permet de déterminer graphiquement l'intensité et le point d'application de la résultante des forces de pression ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Le prisme des pressions, dont le volume donne la force totale et le centroïde indique le centre de poussée",
+          "Le cercle de Mohr des contraintes, représentant les tensions principales normales et de cisaillement sur les facettes",
+          "L'hodographe des vitesses, représentant l'orientation du vecteur vitesse",
+          "Le cylindre de circulation de Kelvin, intégrant le flux total de vorticité"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Comment la pression hydrostatique s'exerce-t-elle par rapport à une paroi solide immergée quelconque ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Toujours perpendiculairement (normalement) à la paroi en chaque point, sans aucune contrainte de cisaillement au repos",
+          "Parallèlement à la paroi solide dans la direction du vecteur pesanteur local, créant un cisaillement tangentiel",
+          "Sous une inclinaison constante de 45 degrés correspondant au cisaillement maximal",
+          "Exclusivement selon l'axe vertical quelle que soit l'orientation de la paroi"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quelle est la différence conceptuelle entre les approches lagrangienne et eulérienne de la mécanique des fluides ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "L'approche lagrangienne suit les particules individuelles en mouvement, tandis que l'approche eulérienne observe le fluide en des points fixes",
+          "L'approche lagrangienne s'applique uniquement aux gaz parfaits compressibles, tandis que l'approche eulérienne traite les suspensions denses",
+          "L'approche lagrangienne requiert un repère en rotation, alors que l'approche eulérienne impose un repère galiléen fixe",
+          "L'approche lagrangienne calcule la pression, tandis que l'approche eulérienne calcule la température"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quelle courbe géométrique est partout tangente au vecteur vitesse instantané du fluide à un instant donné ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Une ligne de courant",
+          "Une trajectoire (pathline)",
+          "Une ligne d'émission (streakline)",
+          "Une ligne temporelle (timeline)"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Sous quelle condition d'écoulement les lignes de courant, les trajectoires et les lignes d'émission sont-elles strictement confondues ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "En écoulement stationnaire (permanent), où les propriétés du champ de vitesse sont indépendantes du temps (d/dt = 0)",
+          "En écoulement de couche limite turbulente à nombre de Reynolds élevé avec bouffées intermittentes de turbulence pariétale",
+          "En écoulement supersonique à travers des ondes de choc obliques détachées",
+          "En écoulement péristaltique oscillatoire dans des conduites élastiques"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quelle expression vectorielle représente la dérivée particulaire (ou matérielle) D/Dt d'un champ scalaire phi en mouvement ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "D(phi) / Dt = d(phi)/dt + (u * grad)phi (somme de la dérivée locale temporelle et du transport convectif)",
+          "D(phi) / Dt = d(phi)/dt * div(u)",
+          "D(phi) / Dt = rot(u * phi) - laplacien(phi)",
+          "D(phi) / Dt = d^2(phi)/dt^2 + 1/2 * u^2"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quel principe fondamental de conservation engendre l'équation de continuité div(rho * u) + d(rho)/dt = 0 en mécanique des fluides ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "La conservation de la masse",
+          "La conservation de la quantité de mouvement",
+          "La conservation de l'énergie cinétique totale",
+          "La conservation du moment cinétique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "À quelle forme mathématique se réduit l'équation de continuité pour un fluide incompressible de masse volumique constante ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "La condition de divergence div(u) = 0 (le champ de vitesse est à divergence nulle ou solénoïdal)",
+          "La condition de rotationnel rot(u) = 0 (le champ de vitesse est rigoureusement irrotationnel)",
+          "La condition d'uniformité grad(u) = 0 (le vecteur vitesse est spatialement uniforme)",
+          "La condition harmonique laplacien(u) = 0 (les composantes de vitesse satisfont l'équation de Laplace)"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle fonction scalaire psi vérifie identiquement l'équation de continuité 2D incompressible telle que u = d(psi)/dy et v = -d(psi)/dx ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La fonction de courant de Lagrange (psi)",
+          "Le potentiel des vitesses (phi)",
+          "Le potentiel de déplacement acoustique",
+          "L'enthalpie libre thermodynamique de Gibbs"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quelle grandeur vectorielle est définie comme le rotationnel du champ de vitesse (omega = rot(u)) en mécanique des fluides ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "La vorticité (ou tourbillon), valant le double de la vitesse angulaire locale de l'élément de fluide",
+          "La circulation, représentant l'intégrale de contour fermée de la vitesse tangentielle le long d'une courbe fermée quelconque",
+          "L'hélicité, représentant le produit scalaire de la vitesse et de la vorticité",
+          "L'enstrophie, représentant le carré de la norme du tourbillon"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quelle condition caractérise un écoulement irrotationnel, permettant d'exprimer la vitesse sous forme du gradient d'un potentiel (u = grad(phi)) ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Le tourbillon est identiquement nul en tout point du fluide (rot(u) = 0)",
+          "La dissipation visqueuse dépasse les taux de production d'énergie turbulente sur l'ensemble de la couche limite interne",
+          "La divergence du champ de vitesse est strictement négative",
+          "Le nombre de Mach franchit le seuil de propagation acoustique locale"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quelle équation aux dérivées partielles régit le potentiel des vitesses phi dans un écoulement potentiel incompressible et irrotationnel ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "L'équation de Laplace (Delta phi = 0 ou nabla^2 phi = 0)",
+          "L'équation d'onde acoustique de Helmholtz pour des perturbations harmoniques monochromatiques",
+          "L'équation non linéaire de Burgers avec diffusion",
+          "L'équation de Poisson avec terme source externe"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle équation de quantité de mouvement régit l'écoulement permanent d'un fluide parfait non visqueux, précurseur du théorème de Bernoulli ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "L'équation d'Euler des fluides parfaits (rho * (u * grad)u = -grad(P) + rho * g)",
+          "L'équation de perte de charge visqueuse de Hagen-Poiseuille pour un écoulement laminaire en conduite cylindrique",
+          "L'équation de diffusion brownienne de Stokes-Einstein",
+          "L'équation de cavitation de bulle de Rayleigh-Plesset"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Sous quelles hypothèses rigoureuses la forme classique du théorème de Bernoulli (P + 1/2*rho*v^2 + rho*g*z = constante) s'applique-t-elle ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Un écoulement permanent, incompressible, non visqueux (fluide parfait) le long d'une ligne de courant sans travail d'arbre",
+          "Un écoulement instationnaire, hautement compressible et visqueux à travers une onde de choc avec dissociation chimique",
+          "Un écoulement turbulent visqueux de couche limite dans des conduites rugueuses",
+          "Un écoulement de cisaillement de Couette entre deux cylindres coaxiaux en rotation"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Que représente le terme 1/2 * rho * v^2 dans l'équation de Bernoulli ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "La pression dynamique, représentant l'énergie cinétique par unité de volume de fluide",
+          "La pression statique, représentant la contrainte isotrope de compression thermodynamique",
+          "La charge piézométrique hydrostatique, représentant l'énergie potentielle gravitationnelle",
+          "La pression d'arrêt (ou de stagnation), représentant la pression totale à vitesse nulle"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quelle pression mesure-t-on au point d'arrêt où la vitesse d'écoulement s'annule de manière isentropique le long d'une ligne de courant ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "La pression d'arrêt (ou pression totale), égale à la pression statique majorée de la pression dynamique",
+          "La pression de vide relatif, descendant sous la pression barométrique ambiante jusqu'au zéro absolu de référence",
+          "La pression de vapeur saturante, déclenchant une ébullition locale spontanée",
+          "La pression acoustique critique, correspondant au col sonique étranglé"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel instrument associe des prises de pression statique et un tube d'arrêt frontal pour déterminer la vitesse locale d'un écoulement ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le tube de Pitot-statique (ou antenne de Prandtl)",
+          "Le débitmètre à diaphragme déprimogène",
+          "Le débitmètre à effet vortex",
+          "Le débitmètre massique à effet Coriolis"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel phénomène physique décrit la chute de pression statique qui accompagne l'accélération d'un fluide traversant un rétrécissement de conduite ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "L'effet Venturi",
+          "L'effet Coanda d'attachement pariétal",
+          "L'effet Magnus de déflexion transversale",
+          "L'effet Marangoni induit par la tension superficielle"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quelle loi classique calcule la vitesse théorique d'éjection d'un liquide parfait s'écoulant par un orifice situé à une profondeur h ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "La loi de Torricelli (v = sqrt(2 * g * h))",
+          "La loi de vidange capillaire de Hagen",
+          "La loi d'écoulement à surface libre de Chézy",
+          "La loi de filtration en milieu poreux de Darcy"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quel résultat paradoxal Jean le Rond d'Alembert a-t-il démontré en 1752 concernant la traînée d'un corps se déplaçant dans un fluide parfait ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Le paradoxe de d'Alembert, établissant que la traînée nette est identiquement nulle en écoulement potentiel permanent",
+          "Le problème de fermeture de la turbulence, démontrant l'absence de solution analytique aux tensions de Reynolds sans modèle",
+          "La singularité de Kelvin-Helmholtz, prédisant la désintégration instantanée de toute nappe tourbillonnaire",
+          "Le paradoxe de Stokes, montrant l'inexistence de solution stationnaire 2D autour d'un cylindre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel phénomène hydrodynamique engendre une force transversale de portance sur un cylindre ou une sphère en rotation dans un écoulement ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "L'effet Magnus, résultant d'une asymétrie de vitesse et de pression créée par l'entraînement de la couche limite",
+          "La dérive thermique de poussée d'Archimède de Boussinesq, générant la convection par écarts de masse volumique",
+          "L'effet de colonne rigide géostrophique de Taylor-Proudman",
+          "Le déphasage optique relativiste de l'effet Sagnac"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quelle tendance conduit un jet de fluide en mouvement à épouser une surface solide convexe voisine plutôt qu'à suivre une trajectoire rectiligne ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "L'effet Coanda",
+          "L'effet d'aspiration Venturi",
+          "L'effet de blocage par frottement de Fanno",
+          "L'effet de déflexion thermique de Rayleigh"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quelles équations fondamentales, établies par Navier et Stokes, traduisent la deuxième loi de Newton pour un fluide visqueux en mouvement ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Les équations de Navier-Stokes (rho * Du/Dt = -grad(P) + mu * Delta(u) + rho * g)",
+          "Les équations d'Euler-Lagrange de l'action stationnaire pour des systèmes mécaniques conservatifs généralisés",
+          "Les équations de transport statistique de Maxwell-Boltzmann",
+          "Les équations non linéaires de propagation de Korteweg-de Vries"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quelle hypothèse physique relie linéairement la contrainte visqueuse aux gradients de vitesse dans les équations de Navier-Stokes ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "L'hypothèse de Stokes pour les fluides newtoniens, postulant un tenseur des contraintes visqueuses isotrope et linéaire",
+          "La loi d'élasticité linéaire de Hooke pour les réseaux cristallins, reliant proportionnellement la contrainte à la déformation élastique",
+          "La loi de conduction thermique de Fourier appliquée aux interfaces de contact",
+          "La loi de diffusion moléculaire de Fick dans les milieux poreux"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle condition aux limites fondamentale impose que les molécules de fluide au contact direct d'une paroi solide ont une vitesse relative nulle ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La condition de non-glissement à la paroi (u_fluide = u_paroi)",
+          "La condition de glissement parfait tangentiel sans aucun frottement pariétal sur parois idéales",
+          "La condition mixte d'impédance acoustique de Robin",
+          "La condition de saut de vitesse moléculaire de Knudsen"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quelle solution exacte des équations de Navier-Stokes décrit l'écoulement laminaire permanent entre deux plaques planes parallèles dont l'une est en mouvement ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "L'écoulement de Couette plan, présentant un profil de vitesse linéaire dans l'entrefer (u(y) = U * y / h)",
+          "L'écoulement de Hagen-Poiseuille, caractérisé par un profil parabolique de révolution dans une section circulaire",
+          "L'écoulement de couche limite de Blasius, modélisé par une fonction d'autosimilarité",
+          "L'écoulement tourbillonnaire de von Kármán induit par un disque tournant"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel profil de vitesse caractérise l'écoulement laminaire établi d'un fluide newtonien dans une conduite cylindrique rectiligne (Hagen-Poiseuille) ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Un profil de vitesse parabolique, avec une vitesse maximale axiale égale au double de la vitesse moyenne",
+          "Un profil d'écoulement bouchon plat occupant 80 % du rayon intérieur du tube avec couches limites pariétales fines",
+          "Un profil de vitesse logarithmique régi par la loi universelle de paroi",
+          "Un profil triangulaire présentant une pointe à mi-rayon de la conduite"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Comment le débit volumique Q varie-t-il en fonction du rayon r de la conduite dans la loi de Hagen-Poiseuille en régime laminaire ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Le débit est proportionnel à la puissance 4 du rayon (Q proportionnel à r^4)",
+          "Le débit varie de manière strictement linéaire avec le rayon (Q proportionnel à r)",
+          "Le débit varie comme la racine carrée du rayon (Q proportionnel à sqrt(r))",
+          "Le débit est proportionnel au carré du rayon de la conduite (Q proportionnel à r^2)"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Comment qualifie-t-on un écoulement visqueux très lent où les forces d'inertie sont négligeables devant les forces visqueuses (Reynolds << 1) ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Un écoulement rampant (ou écoulement de Stokes)",
+          "Un écoulement de couche limite hypersonique",
+          "Un écoulement potentiel de circulation parfaite",
+          "Un écoulement hydraulique de ressaut supercritique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quelle formule célèbre exprime la force de traînée visqueuse s'exerçant sur une sphère de rayon r en translation lente à la vitesse v (écoulement de Stokes) ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "La loi de traînée de Stokes (F_traînée = 6 * pi * mu * r * v)",
+          "La loi de traînée turbulente de Newton (F_traînée = 1/2 * rho * v^2 * C_d * A)",
+          "La formule de correction d'inertie au second ordre d'Oseen",
+          "La formule de circulation interne de goutte de Hadamard-Rybczynski"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "En quoi consiste le problème du prix du millénaire de l'Institut Clay relatif aux équations de Navier-Stokes en 3D ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Démontrer si des solutions régulières de classe C-infini existent toujours globalement en temps pour toute condition initiale",
+          "Trouver une formule analytique exacte universelle décrivant la turbulence pleinement développée en conduite pour tout Reynolds",
+          "Démontrer qu'un nombre de Reynolds ne peut jamais diverger vers l'infini",
+          "Démontrer que la dissipation visqueuse contredit le second principe de la thermodynamique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quelle est la signification physique de la fonction de dissipation visqueuse Phi dans l'équation de l'énergie d'un fluide ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Le taux de conversion irréversible de l'énergie cinétique mécanique en énergie thermique par frottement visqueux",
+          "Le taux de rayonnement acoustique produit par la collision des tourbillons turbulents",
+          "Le taux de diminution d'entropie au cours des détentes isentropiques",
+          "Le flux de conduction thermique diffusant à travers la paroi solide"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel théorème d'analyse dimensionnelle affirme qu'une relation physique liant n variables à k dimensions fondamentales se réduit à (n - k) nombres sans dimension ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le théorème Pi de Buckingham (ou théorème de Vaschy-Buckingham)",
+          "Le principe d'homogénéité dimensionnelle de Fourier",
+          "La méthode des indices dimensionnels de Rayleigh",
+          "Le lemme de réduction algébrique des variables de Vaschy"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quel rapport de forces physiques est représenté par le nombre de Reynolds (Re = rho * v * L / mu) en mécanique des fluides ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Le rapport des forces d'inertie sur les forces visqueuses de l'écoulement",
+          "Le rapport de la vitesse d'écoulement sur la vitesse locale du son",
+          "Le rapport des forces d'inertie sur les forces gravitationnelles",
+          "Le rapport des forces de tension superficielle sur les forces de pression"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quel nombre sans dimension, défini par Fr = v / sqrt(g * L), régit les écoulements à surface libre et les vagues gravitaires ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Le nombre de Froude, représentant le rapport des forces d'inertie sur les forces de pesanteur",
+          "Le nombre de Weber, représentant le rapport des forces d'inertie sur la tension superficielle",
+          "Le nombre de Mach, représentant le rapport des forces d'inertie sur la compressibilité",
+          "Le nombre d'Euler, représentant le rapport de la perte de charge sur la pression dynamique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quel nombre sans dimension, défini par Ma = v / c, caractérise l'influence de la compressibilité du fluide dans les écoulements rapides ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Le nombre de Mach, représentant le rapport de la vitesse d'écoulement sur la vitesse du son",
+          "Le nombre de Knudsen, mesurant le rapport du libre parcours moyen à la dimension caractéristique",
+          "Le nombre de Strouhal, représentant la fréquence d'oscillation adimensionnelle",
+          "Le nombre de Cauchy, mesurant le rapport des forces d'inertie sur les forces élastiques"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel nombre sans dimension, défini par We = rho * v^2 * L / gamma, régit la pulvérisation, la fragmentation des gouttes et la formation des bulles ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le nombre de Weber, représentant le rapport des forces d'inertie sur les forces de tension superficielle",
+          "Le nombre d'Ohnesorge, reliant les forces visqueuses aux forces de tension de surface",
+          "Le nombre de Bond (ou d'Eötvös), comparant la gravité à la tension superficielle",
+          "Le nombre capillaire, mesurant le rapport des forces visqueuses sur la tension d'interface"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quel nombre adimensionnel, défini par Ca = mu * v / gamma, caractérise l'équilibre entre forces visqueuses et tension superficielle à une interface ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Le nombre capillaire (Ca)",
+          "Le nombre de Marangoni thermique (Ma)",
+          "Le nombre de Morton des propriétés du fluide (Mo)",
+          "Le nombre d'Archimède de flottabilité (Ar)"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quel nombre sans dimension, défini par St = f * L / v, caractérise la fréquence d'échappement tourbillonnaire périodique f derrière un obstacle ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Le nombre de Strouhal (St)",
+          "Le nombre d'écoulement pulsatile de Womersley (alpha)",
+          "Le nombre de rotation géostrophique de Rossby (Ro)",
+          "Le nombre de couche limite planétaire d'Ekman (Ek)"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quel nombre sans dimension, défini par Pr = nu / alpha = mu * Cp / k, compare la diffusivité de la quantité de mouvement à la diffusivité thermique ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Le nombre de Prandtl (Pr)",
+          "Le nombre de transfert de masse de Schmidt (Sc)",
+          "Le nombre de diffusion combinée de Lewis (Le)",
+          "Le nombre de convection thermique de Péclet (Pe)"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel nombre adimensionnel, défini par Ra = Gr * Pr, gouverne le déclenchement de la convection naturelle thermique dans un fluide au repos ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Le nombre de Rayleigh (Ra)",
+          "Le nombre de flottabilité de Grashof (Gr)",
+          "Le coefficient adimensionnel de transfert thermique de Nusselt (Nu)",
+          "Le nombre de stratification de Richardson (Ri)"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quels sont les trois critères de similitude fondamentaux devant être respectés entre une maquette et un prototype en soufflerie ou bassin d'essais ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "La similitude géométrique, la similitude cinématique et la similitude dynamique",
+          "La similitude volumétrique, la similitude thermique et la similitude acoustique",
+          "La similitude élastique, la similitude plastique et la similitude de traction",
+          "La similitude chimique, la similitude isotopique et la similitude magnétique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Qui a révolutionné la mécanique des fluides en 1904 en introduisant le concept fondamental de couche limite hydrodynamique ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Ludwig Prandtl",
+          "Theodore von Kármán",
+          "Osborne Reynolds",
+          "Heinrich Blasius"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quelle définition physique délimite l'épaisseur nominale delta d'une couche limite se développant sur une paroi solide ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "La distance normale à la paroi où la vitesse atteint 99 % de la vitesse de l'écoulement libre (u = 0,99 * U_inf)",
+          "La position où la contrainte de cisaillement s'annule strictement dans la sous-couche interne",
+          "La distance où la pression locale équivaut à la pression statique atmosphérique",
+          "La distance normale où la température rejoint la température critique thermodynamique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle épaisseur fictive delta* quantifie la distance dont les lignes de courant extérieures sont repoussées hors de la paroi par ralentissement du fluide ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "L'épaisseur de déplacement (delta* = intégrale de 0 à l'infini de (1 - u/U_inf) dy)",
+          "L'épaisseur de quantité de mouvement (theta = intégrale de u/U_inf * (1 - u/U_inf) dy)",
+          "L'épaisseur de dissipation d'énergie cinétique (delta_3)",
+          "L'épaisseur de déficit d'enthalpie thermique (delta_h)"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quel rapport d'épaisseurs, appelé facteur de forme H = delta* / theta, permet de détecter l'imminence d'un décollement de couche limite ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Le facteur de forme H, valant environ 2,6 en laminaire et descendant à environ 1,3 à 1,4 en régime turbulent",
+          "Le rapport de vitesse de frottement pariétal u_tau / U_inf",
+          "Le facteur d'intermittence turbulente gamma_t",
+          "Le paramètre de gradient de pression de Clauser beta"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quelle condition mathématique à la paroi signale l'apparition exacte d'un décollement de la couche limite ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "La contrainte de cisaillement à la paroi s'annule ((du/dy) en y = 0 est nul), entraînant un écoulement inverse à l'aval",
+          "La pression statique locale à la paroi chute à une valeur manométrique nulle",
+          "La vitesse de l'écoulement franchit localement le seuil de vitesse sonique",
+          "L'énergie cinétique turbulente s'annule identiquement sur la surface"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quel type de gradient de pression externe freine le fluide de la couche limite et favorise son décollement prématuré de la paroi ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Un gradient de pression défavorable (ou adverse, dP/dx > 0, où la pression augmente vers l'aval)",
+          "Un gradient de pression favorable (dP/dx < 0, où la pression diminue vers l'aval)",
+          "Un gradient de pression nul (dP/dx = 0 le long d'une plaque plane)",
+          "Un gradient de pression purement hydrostatique isotrope (dP/dz = -rho*g)"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle solution d'autosimilarité, démontrée en 1908, résout les équations de couche limite laminaire permanente sur une plaque plane sans gradient de pression ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La solution de couche limite de Blasius",
+          "La solution d'écoulement sur dièdre de Falkner-Skan",
+          "La méthode intégrale de quantité de mouvement de Thwaites",
+          "La formule de frottement turbulent de Schlichting"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quel est le nombre de Reynolds critique usuel (Re_crit = rho * v * D / mu) marquant la transition laminaire-turbulent dans une conduite circulaire lisse ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Environ 2 300",
+          "Environ 500",
+          "Environ 50 000",
+          "Environ 1 000 000"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quelle loi universelle décrit le profil de vitesse moyen u+ = 1/kappa * ln(y+) + B dans la zone logarithmique d'une couche limite turbulente pariétale ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "La loi universelle de paroi (loi logarithmique de von Kármán)",
+          "La distribution parabolique de vitesse de paroi de Hagen-Poiseuille",
+          "La loi de profil de vitesse en puissance 1/7 de Blasius",
+          "La loi spectrale turbulente en puissance -5/3 de Kolmogorov"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quel concept fondamental, formulé par Andreï Kolmogorov en 1941, décrit le transfert d'énergie cinétique des grands tourbillons vers les petites échelles visqueuses dissipatives ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "La cascade d'énergie turbulente",
+          "Le théorème d'invariance de circulation de Kelvin",
+          "L'hypothèse de gel de la turbulence de Taylor",
+          "La méthode d'extrapolation d'échelle de Richardson"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel théorème fondamental de l'aérodynamique potentielle établit que la portance par unité d'envergure L' est proportionnelle à la circulation Gamma ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le théorème de Kutta-Jukowski (L' = rho_inf * V_inf * Gamma)",
+          "La théorie des lignes portantes d'ailes de Lanchester-Prandtl",
+          "Le théorème d'impulsion de capture de rotor de Betz",
+          "Le théorème des forces de masse ajoutée de d'Alembert"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quelle condition physique au bord de fuite d'un profil aérodynamique détermine la valeur de la circulation requise pour un écoulement régulier ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "La condition de Kutta, assurant que l'écoulement quitte le bord de fuite effilé sans singularité de vitesse infinie",
+          "La condition d'adhérence pariétale de vitesse nulle",
+          "La condition de conservation de nappe tourbillonnaire de Helmholtz",
+          "La condition de saut sonique de Rankine-Hugoniot"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quelle composante de traînée aérodynamique naît inévitablement sur une aile d'envergure finie tridimensionnelle du fait de la génération de portance ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "La traînée induite (ou traînée de vortex), engendrée par la déflexion de l'air vers le bas et les tourbillons marginaux",
+          "La traînée de forme (ou de pression), issue du décollement du sillage sur un corps épais",
+          "La traînée de frottement pariétal, causée par les contraintes visqueuses tangentielles",
+          "La traînée d'onde, issue de la formation d'ondes de choc en régime transsonique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quelle forme en plan d'aile permet de minimiser la traînée induite pour un allongement donné selon la théorie des lignes portantes de Prandtl ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Une distribution de portance elliptique (et une forme en plan elliptique)",
+          "Une voilure en flèche inversée à profil delta aigu",
+          "Une voilure rectangulaire à corde constante sans effilement",
+          "Une voilure annulaire circulaire en anneau fermé"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel paramètre géométrique d'une voilure est défini par le rapport du carré de l'envergure b sur la surface alaire S (AR = b^2 / S) ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "L'allongement (Aspect Ratio ou AR)",
+          "Le rapport d'effilement (lambda)",
+          "L'angle de flèche du bord d'attaque (Lambda)",
+          "L'angle de dièdre géométrique (Gamma)"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel appendice aérodynamique monté à l'extrémité d'une aile atténue le tourbillon marginal et réduit la traînée induite ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Une ailette marginale (winglet)",
+          "Un bec de bord d'attaque Krueger",
+          "Un volet de courbure Fowler à fente",
+          "Un générateur de tourbillons de bord d'attaque"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quel phénomène aérodynamique survient lorsque l'angle d'incidence d'un profil dépasse un seuil critique, provoquant une chute brutale de portance ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Le décrochage aérodynamique, causé par le décollement massif de la couche limite à l'extrados",
+          "Le flottement aéroélastique, provoqué par la résonance aéroélastique avec le sillage",
+          "Le tremblement de Mach, engendré par l'oscillation des ondes de choc transsoniques",
+          "L'effet de sol, causé par la surpression d'air emprisonnée sous la voilure"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelles petites ailettes inclinées fixées sur l'extrados réénergisent la couche limite en y injectant du fluide rapide par tourbillons ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Les générateurs de tourbillons (vortex generators ou turbulateurs)",
+          "Les compensateurs aérodynamiques de gouverne (flettners)",
+          "Les déperditeurs de potentiel électrostatique",
+          "Les fentes d'aspiration d'air de couche limite"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel sillage d'allées tourbillonnaires alternées s'échappe périodiquement derrière un cylindre pour des nombres de Reynolds compris entre 47 et 100 000 ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "L'allée de tourbillons de von Kármán",
+          "Le réseau de tourbillons concentriques de Rankine",
+          "Les cellules tourbillonnaires de Taylor-Couette",
+          "Le train d'ondes de Kelvin-Helmholtz"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quelle règle aérodynamique classique corrige le coefficient de pression Cp d'un écoulement subsonique compressible à partir de sa valeur incompressible ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "La règle de compressibilité de Prandtl-Glauert (Cp = Cp,incompressible / sqrt(1 - Ma^2))",
+          "La formule de transformation hodographique de Kármán-Tsien",
+          "La relation de correction transsonique de Laitone",
+          "La formule du coefficient de pression supersonique linéaire d'Ackeret"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quelle formule thermodynamique permet de calculer la vitesse du son c dans un gaz parfait caractérisé par gamma, R et T ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "La formule de célérité c = sqrt(gamma * R * T)",
+          "La formule linéaire c = gamma * R * T",
+          "La relation hydrodynamique c = sqrt(2 * P / rho)",
+          "Le quotient thermique c = R * T / sqrt(gamma)"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelle géométrie de tuyère convergente-divergente, inventée par Carl Gustaf de Laval en 1888, permet d'accélérer un gaz jusqu'à des vitesses supersoniques ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Une tuyère de Laval (convergente-divergente)",
+          "Un tube déprimogène de Venturi",
+          "Une tuyère à élargissement brusque de Borda-Carnot",
+          "Un diffuseur de ralentissement de Pitot"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle condition thermodynamique règne au col (section minimale) d'une tuyère de Laval amorcée fonctionnant à son débit maximal ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Les conditions soniques (Mach 1,0), où le débit massique atteint son plafond critique de blocage",
+          "Les conditions hypersoniques (Mach 5,0) avec ionisation partielle",
+          "Les conditions d'arrêt subsonique avec vitesse moyenne nulle",
+          "Une condensation isotherme totale en un brouillard d'aérosol liquide"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quelles relations fondamentales de saut expriment la conservation de la masse, de la quantité de mouvement et de l'énergie à travers une onde de choc droite ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Les relations de saut de Rankine-Hugoniot",
+          "Les équations aux limites visqueuses de Navier-Stokes",
+          "Les équations de flexion d'Euler-Bernoulli",
+          "Les équations d'ondes longues de Saint-Venant"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Comment la pression statique, la température et l'entropie évoluent-elles à la traversée d'une onde de choc droite en régime supersonique ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "La pression statique, la température et l'entropie augmentent brusquement, tandis que le nombre de Mach devient subsonique",
+          "La pression chute brutalement tandis que la température et l'entropie restent rigoureusement constantes",
+          "L'entropie diminue brusquement tandis que la vitesse accélère vers des niveaux hypersoniques",
+          "La température chute tandis que la pression croît de façon isentropique sans frottement"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quel processus d'expansion continue et isentropique accélère un écoulement supersonique contournant un angle convexe sans créer d'onde de choc ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Un faisceau d'ondes de détente de Prandtl-Meyer",
+          "Une réflexion régulière d'onde de choc de von Neumann",
+          "Un cône de choc conique axisymétrique de Taylor-Maccoll",
+          "Une ligne d'échauffement critique de Rayleigh"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel demi-angle mu délimite le cône de Mach produit par un mobile se déplaçant à un nombre de Mach supersonique Ma ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "L'angle de Mach (mu = arcsin(1 / Ma))",
+          "L'angle de détente de Prandtl (nu_pm = arccos(Ma))",
+          "L'angle de réfraction limite de Brewster (theta_b)",
+          "L'angle de déviation de choc de Taylor (beta)"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quel modèle classique d'écoulement compressible 1D étudie l'écoulement dans une conduite de section constante avec frottement mais sans transfert thermique ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "L'écoulement de Fanno",
+          "L'écoulement de Rayleigh",
+          "L'écoulement de Couette",
+          "L'écoulement de Poiseuille"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quel modèle classique d'écoulement compressible 1D étudie l'écoulement dans une conduite de section constante avec apport de chaleur mais sans frottement ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "L'écoulement de Rayleigh",
+          "L'écoulement de Fanno",
+          "L'écoulement de Stokes",
+          "L'écoulement de Hele-Shaw"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quelle forme d'onde de pression caractérise le bang sonique perçu au sol lors du passage d'un aéronef supersonique en vol stabilisé ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Une signature de pression en onde en N, présentant un front de surpression, une détente linéaire et un choc de retour",
+          "Une onde acoustique purement sinusoïdale vibrant à la fréquence de Helmholtz",
+          "Un bruit blanc ultrasonore continu dépourvu de fronts d'ondes abrupts",
+          "Un creux de dépression solitaire négatif suivant le sillage de l'appareil"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel phénomène hydraulique spectaculaire fait passer brutalement un écoulement torrentiel supercritique à un écoulement fluvial sous-critique ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Un ressaut hydraulique",
+          "Une volute de Kelvin-Helmholtz",
+          "Un coup de bélier hydraulique",
+          "Une striction de veine fluide"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quelle condition d'écoulement est définie par un nombre de Froude strictement égal à 1 (Fr = 1) dans un canal à surface libre ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "L'écoulement critique, où l'énergie spécifique est rigoureusement minimale pour un débit volumique donné",
+          "L'écoulement torrentiel supercritique, où les ondes de surface ne peuvent remonter le courant",
+          "L'écoulement fluvial sous-critique, où la pesanteur l'emporte sur l'énergie cinétique",
+          "L'équilibre hydrostatique stagnant avec une pente de ligne d'eau nulle"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quelle formule empirique classique du génie civil permet de calculer la vitesse moyenne d'un écoulement uniforme dans un canal ouvert ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "La formule de Manning (ou équation de Manning-Strickler, v = (1/n) * R_h^(2/3) * S^(1/2))",
+          "La formule pour conduites sous pression de Hazen-Williams",
+          "La formule universelle de perte de charge de Darcy-Weisbach",
+          "L'équation implicite de rugosité turbulente de Colebrook-White"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quelle instabilité hydrodynamique se développe à l'interface cisaillée entre deux couches de fluides animées de vitesses relatives différentes ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "L'instabilité de Kelvin-Helmholtz, formant des enroulements tourbillonnaires en volutes",
+          "L'instabilité de Rayleigh-Taylor, issue de la superposition d'un fluide lourd sur un fluide léger",
+          "L'instabilité de Plateau-Rayleigh, brisant un jet liquide cylindrique en chapelet de gouttes",
+          "L'instabilité de digitations visqueuses de Saffman-Taylor en milieu poreux"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quelle instabilité hydrodynamique se produit lorsqu'un fluide dense repose sur un fluide plus léger dans le champ de pesanteur ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "L'instabilité de Rayleigh-Taylor, engendrant des panaches et des champignons de pénétration mutuelle",
+          "L'instabilité de Richtmyer-Meshkov, déclenchée par le passage impulsif d'un choc",
+          "L'instabilité de cellules de convection thermocapillaire de Bénard-Marangoni",
+          "L'instabilité de Crow, provoquant la reconnexion et l'oscillation des tourbillons marginaux"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel régime d'ondes de surface caractérise une houle se propageant sur un plan d'eau de profondeur h supérieure à la demi-longueur d'onde (h > lambda / 2) ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Les ondes de gravité en eau profonde, où la célérité est indépendante du fond (c = sqrt(g * lambda / (2*pi)))",
+          "Les ondes longues en eau peu profonde, où la célérité ne dépend que de la profondeur (c = sqrt(g * h))",
+          "Les rides capillaires, où la tension superficielle surpasse la force de rappel gravitaire",
+          "Les ondes solitaires (solitons), régies par l'équilibre entre dispersion et non-linéarité"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quelle équation aux dérivées partielles non linéaire modélise la propagation d'ondes solitaires (solitons) dans un canal peu profond ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "L'équation de Korteweg-de Vries (KdV)",
+          "L'équation de Schrödinger non linéaire (NLSE)",
+          "L'équation d'ondes bidimensionnelle de Kadomtsev-Petviashvili",
+          "Le système d'équations faiblement dispersives de Boussinesq"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quel phénomène de surpression transitoire violent (coup de bélier) se produit dans une canalisation lors de la fermeture brutale d'une vanne ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Le coup de bélier hydraulique, générant des ondes de choc élastiques se propageant à la vitesse du son",
+          "L'implosion de cavitation tourbillonnaire, érodant les sièges de soupape par micro-jets",
+          "La résonance péristaltique pariétale, issue du décollement laminaire de la couche limite",
+          "Le siphonnage de charge statique, aspirant l'air atmosphérique dans le réseau amont"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel nombre adimensionnel gouverne la transition entre les vagues de gravité et les rides capillaires de surface ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Le nombre de Bond (ou d'Eötvös), comparant les forces de pesanteur aux forces de tension de surface",
+          "Le nombre de Froude, comparant l'inertie convective à l'accélération de pesanteur",
+          "Le nombre de Reynolds, comparant l'inertie dynamique à la dissipation visqueuse",
+          "Le nombre de Mach, comparant la célérité d'onde à l'élasticité acoustique du fluide"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quelle instabilité hydrodynamique donne naissance à des tores tourbillonnaires contrarotatifs entre deux cylindres coaxiaux dont l'intérieur tourne ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "L'écoulement de Taylor-Couette (ou instabilité tourbillonnaire de Taylor)",
+          "L'éclatement de tourbillon tournoyant de von Kármán",
+          "Les rouleaux de convection thermique de Rayleigh-Bénard",
+          "L'instabilité de vrille au cœur d'un tube de Poiseuille"
         ]
       }
     ]

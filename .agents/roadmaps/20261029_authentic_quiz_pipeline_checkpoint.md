@@ -1,13 +1,16 @@
-# Authentic Quiz Pipeline Checkpoint (219 / 1,610)
+# Authentic Quiz Pipeline Checkpoint (271 / 1,610)
 
 ## Date & Session
-- **Date**: 2026-11-02 (previous updates 2026-11-01, 2026-10-29)
-- **Prior Conversation**: `d48613d0-c179-40ae-bea7-15d387d287e8` ([conversation link](conversation://d48613d0-c179-40ae-bea7-15d387d287e8))
+- **Date**: 2026-11-04 (previous updates 2026-11-03, 2026-11-02, 2026-11-01, 2026-10-29)
+- **Prior Conversation**: `9764b8a2-7f42-4278-8737-94a74edbddd7` ([conversation link](conversation://9764b8a2-7f42-4278-8737-94a74edbddd7))
+- **Current Conversation**: `c295b4fb-6898-4bdd-856e-56b2294087b3` ([conversation link](conversation://c295b4fb-6898-4bdd-856e-56b2294087b3))
 - **Artifact**: `authentic-quiz-pipeline.md`
 
 ## 1. Checkpoint Status
-- **Total Authentic Quizzes Checkpointed**: **219 / 1,610**
-- **Geography Checkpoint**: **214 / 230** (16 remaining in geography)
+- **Total Authentic Quizzes Checkpointed**: **271 / 1,610**
+- **Geography Checkpoint**: **230 / 230** (geography complete).
+- **Science Checkpoint**: **38 / 230** (topics 1–38 complete).
+- **History**: 1 / 230, **Cinema**: 2 / 230, **Music**: 0 / 230, **Literature**: 0 / 230, **Pop-Culture**: 0 / 230.
 - **Manifest Location**: `functions/scripts/seeds/.authentic-manifest.json`
 - **Catalog Source**: `functions/scripts/catalog-detailed.json`
 
@@ -19,18 +22,53 @@
 5. Zero duplicate inquiries, zero bracket prefixes (`[...]`) in inquiries.
 6. Execution Mode: Option A (in-session agent tokens, no external API calls to avoid 429 quota exhaustion).
 
-## 3. Immediate Next Topics in Geography
-Completed in the latest batches (authoring scripts in `functions/scripts/authoring/`): Amazon basin, Pampas, Korean peninsula, Pennines & Yorkshire Dales, Black Forest & Upper Rhine Graben, Ardennes & Meuse, Hawaiian volcanic chain, Lesser Sunda Islands, Madagascar bioregions (Tsingy capped at 5 questions to leave #207 room), Icelandic plateau, Cyclades, Sicily & Etna, Balearic Islands, Fiji, Society & Tuamotu, Southern Alps & Fiordland (Milford Sound capped at 6 questions to leave #215 room), Cretan highlands, Bahamas carbonate platform, Jamaica Blue Mountains, Puerto Rico Cordillera, Vancouver Island, Canary Islands, Faroe Islands, Appalachians, Scandinavian Caledonides, Atlas Maghreb, Socotra, Patagonia (Torres del Paine capped at 2), Okavango, Kamchatka, Danakil (Dallol capped at 6), Gal Oya, Tsingy de Bemaraha, Skeleton Coast, Altiplano Plateau (Titicaca kept to 2 questions: paleolake Ballivián and Puno's Candelaria; Atacama kept to 1: El Tatio), Roraima Tepui (Angel Falls kept to 5).
+## 3. Progress & Immediate Next Topics in Science
+- **Science #1–10**: solar-system, human-anatomy, particle-physics, genetics-dna, periodic-table, astrophysics-black-holes, organic-chemistry, cell-biology, neuroscience-brain, quantum-mechanics.
+- **Science #11–18 (Completed 2026-11-03)**:
+  - #11 `geology-and-earth-dynamics`: distractors rebalanced to fix length bias (EN 25%, FR 20%), validated, seed generated and manifest checkpointed.
+  - #12 `thermodynamics-and-heat-transfer`
+  - #13 `evolutionary-biology-and-natural-selection`
+  - #14 `immunology-and-white-blood-cells`
+  - #15 `botany-and-plant-kingdoms`
+  - #16 `optics-and-wave-properties-of-light`
+  - #17 `zoology-and-animal-classification`
+  - #18 `virology-and-viral-mechanisms`
 
-Authoring rule added: the correct option (index 0) must be strictly the longest in roughly 15–30% of questions (near 0% is the reverse giveaway); scripts print this ratio and fail above 35%.
+- **Science #19–26 (Completed 2026-11-03 via parallel subagents)**:
+  - #19 `oceanography-and-marine-ecosystems` (EN 28%, FR 31%)
+  - #20 `paleontology-and-fossil-records` (EN 22%, FR 20%)
+  - #21 `chemical-reactions-and-equilibrium` (EN 24%, FR 21%)
+  - #22 `ecology-and-biome-conservation` (EN 24%, FR 31%)
+  - #23 `electromagnetism-and-maxwell-equations` (EN 23%, FR 26%)
+  - #24 `meteorology-and-severe-weather` (EN 18%, FR 23%)
+  - #25 `space-exploration-missions-and-probes` (EN 21%, FR 31%)
+  - #26 `human-physiology-and-metabolism` (EN 23%, FR 24%)
 
-Batch #211–214 completed 2026-11-02: Dallol (`dallol-hydrothermal.js`; Danakil's Dallol facts avoided, Erta Ale limited to 3 new angles), Lençóis Maranhenses (`lencois-maranhenses.js`), Lake Titicaca (`lake-titicaca.js`; Ballivián, Candelaria, Sillustani, Waru Waru, 3,810 m, Desaguadero→Poopó avoided), Wadi Rum (`wadi-rum.js`; the Shara/Petra seed already uses most headline Wadi Rum facts, so this quiz goes to stratigraphy, films, Bedu heritage, wildlife). Each replaced a junk placeholder seed. A cross-batch similarity check found no repeats.
+- **Science #27–30 (Completed 2026-11-03)**:
+  - #27 `biochemistry-and-enzymatic-catalysis` (EN 23%, FR 22%)
+  - #28 `general-and-special-relativity` (EN 27%, FR 29%)
+  - #29 `plate-tectonics-and-seismic-activity` (EN 27%, FR 29%)
+  - #30 `mineralogy-and-gemstone-formations` (EN 29%, FR 25%)
 
-Next batch (catalog-detailed.json geography order):
-1. `milford-sound-fiordland-waterfalls-mitre-peak-and-glacial-valleys` — #215 (vs Southern Alps & Fiordland, which has 6 Milford questions)
-2. `pamir-mountains-roof-of-the-world-high-passes-and-glacial-valleys` — #216
-3. `bungle-bungles-purnululu-beehive-sandstone-domes-and-gorges` — #217
-4. `apostle-islands-lake-superior-sea-caves-lighthouses-and-sandspits` — #218
+- **Science #31–34 (Completed 2026-11-03)**:
+  - #31 `renewable-energy-and-photovoltaics` (EN 26%, FR 24%)
+  - #32 `fluid-dynamics-and-bernoulli-principle` (EN 31%, FR 30%)
+  - #33 `microbiology-and-bacterial-strains` (EN 29%, FR 26%)
+  - #34 `nuclear-physics-and-atomic-fission` (EN 32%, FR 30%)
+
+- **Science #35–38 (Completed 2026-11-04)**:
+  - #35 `entomology-and-insect-diversity` (EN 25%, FR 25%)
+  - #36 `exoplanets-and-habitable-zones` (EN 29%, FR 26%)
+  - #37 `mendelian-genetics-and-inheritance` (EN 25%, FR 29%)
+  - #38 `climatology-and-paleoclimate-science` (EN 24%, FR 32%)
+
+- **Immediate Next Batch in Science (#39–42 from catalog-detailed.json)**:
+  - #39 `molecular-biology-and-rna-translation`
+  - #40 `pharmacology-and-drug-mechanisms`
+  - #41 `fungi-and-mycology-networks`
+  - #42 `acoustics-and-sound-wave-mechanics`
+
+Authoring rule: the correct option (index 0) must be strictly the longest in roughly 15–30% of questions (near 0% is the reverse giveaway); scripts print this ratio and fail above 35%.
 
 Independent validator used for this batch: checks invariants plus cross-seed inquiry similarity (word Jaccard >= 0.5, or >= 0.3 with the same correct answer) against related authentic seeds; it caught 4 Tsingy questions repeating the Madagascar seed (Avenue of the Baobabs species, endemic baobab count, fosa family, giant jumping rat); a manual pass found 7 more (Mozambique Channel, Ambohimanga, Tsiribihina ferry, fosa at Kirindy, sifaka hopping, mouse lemurs, fady). All 11 were replaced, so similarity scores alone miss reworded repeats.
 

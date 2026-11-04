@@ -1,1106 +1,1111 @@
 {
   "name": "Botany & Plant Kingdoms",
+  "nameFr": "Botanique et Règne Végétal",
   "slug": "botany-and-plant-kingdoms",
   "category": "science",
+  "tags": [
+    "botany",
+    "plants"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.625Z",
+  "created_at": "2026-11-03T01:34:39.816Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which group of land plants lacks true vascular tissue and includes mosses, liverworts and hornworts?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Bryophytes",
+        "Pteridophytes",
+        "Gymnosperms",
+        "Angiosperms"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "In a moss, which generation forms the familiar, long-lived green leafy plant?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "The gametophyte",
+        "The sporophyte",
+        "The spore capsule",
+        "The prothallus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What are the clusters of spore cases on the underside of fern fronds called?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Sori",
+        "Strobili",
+        "Anthers",
+        "Catkins"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What is the tightly coiled young frond of a fern commonly called?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "A fiddlehead",
+        "A tendril",
+        "A spathe",
+        "A bract"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "What does the Greek-derived word 'gymnosperm' literally mean?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Naked seed",
+        "Hidden seed",
+        "Winged seed",
+        "Ancient seed"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "Which tree, with fan-shaped leaves and foul-smelling seeds, is the only living species of its entire division?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Ginkgo biloba",
+        "Wollemi pine",
+        "Monkey puzzle tree",
+        "Dawn redwood"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which genus of gnetophytes is the natural source of the stimulant ephedrine?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Ephedra",
+        "Gnetum",
+        "Welwitschia",
+        "Cycas"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "What feature of the seed sets angiosperms apart from gymnosperms?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "It develops enclosed inside an ovary",
+        "It forms bare on a cone scale",
+        "It has no embryo at all",
+        "It is always dispersed by wind"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "In the double fertilization of flowering plants, the second sperm nucleus fuses with two polar nuclei to form which tissue?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "The endosperm",
+        "The cotyledon",
+        "The seed coat",
+        "The pericarp"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "How many seed leaves, or cotyledons, does a monocot embryo have?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "One",
+        "Two",
+        "Three",
+        "Four"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What vein pattern do the leaves of most monocots, such as grasses, show?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Parallel veins",
+        "A branching net of veins",
+        "Veins forking in pairs",
+        "No visible veins"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Which of these crops is a monocot?",
       "options": [
+        "Wheat",
+        "Soybean",
+        "Potato",
+        "Cotton"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Daisies and sunflowers bear 'flowers' that are really heads of many tiny florets. Which family do they belong to?",
+      "options": [
+        "Asteraceae",
+        "Rosaceae",
+        "Fabaceae",
+        "Brassicaceae"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Wheat, rice, maize and bamboo all belong to which plant family?",
+      "options": [
+        "Poaceae",
+        "Arecaceae",
+        "Cyperaceae",
+        "Juncaceae"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Cabbage, broccoli, cauliflower, kale and Brussels sprouts are all cultivated forms of which single species?",
+      "options": [
+        "Brassica oleracea",
+        "Brassica rapa",
+        "Brassica napus",
+        "Sinapis alba"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which 1753 work by Carl Linnaeus is the formal starting point of botanical nomenclature?",
+      "options": [
+        "Species Plantarum",
+        "Systema Naturae",
+        "Philosophia Botanica",
+        "Hortus Cliffortianus"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "At which Swedish university did Linnaeus teach for most of his career?",
+      "options": [
+        "Uppsala",
+        "Lund",
+        "Stockholm",
+        "Gothenburg"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "On what was Linnaeus's 'sexual system' for classifying plants mainly based?",
+      "options": [
+        "The number and arrangement of stamens and pistils",
+        "The shape, size and arrangement of the leaves on the stem",
+        "The type of root",
+        "The colour of the fruit"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In botanical names such as Bellis perennis L., what does the abbreviation 'L.' stand for?",
+      "options": [
+        "Linnaeus",
+        "Latin",
+        "Lamarck",
+        "Lindley"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which pupil of Aristotle is often called the father of botany?",
+      "options": [
+        "Theophrastus",
+        "Dioscorides",
+        "Pliny the Elder",
+        "Galen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What does xylem mainly transport?",
+      "options": [
+        "Water and dissolved minerals from the roots",
+        "Sugars made in the leaves to the rest of the plant",
+        "Oxygen to the roots",
+        "Pollen to the flowers"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which pair of cells opens and closes each stoma on a leaf?",
+      "options": [
+        "Guard cells",
+        "Companion cells",
+        "Root hair cells",
+        "Palisade cells"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "On a typical broadleaf, where are stomata most numerous?",
+      "options": [
+        "On the lower surface",
+        "On the upper surface",
+        "Along the leaf stalk",
+        "Only at the leaf tip"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which layer of dividing cells produces new xylem and phloem, making a tree trunk thicker each year?",
+      "options": [
+        "The vascular cambium",
+        "The apical meristem",
+        "The root cap",
+        "The pericycle"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which two parts make up a stamen?",
+      "options": [
+        "The anther and the filament",
+        "The stigma and the style",
+        "The ovary and the ovule",
+        "The sepal and the petal"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which sticky part of the pistil receives pollen?",
+      "options": [
+        "The stigma",
+        "The style",
+        "The anther",
+        "The receptacle"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "After fertilization, what does the ovary of a flower develop into?",
+      "options": [
+        "The fruit",
+        "The seed",
+        "The seed coat",
+        "The cotyledon"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Holly and kiwifruit bear male and female flowers on separate plants. What are such species called?",
+      "options": [
+        "Dioecious",
+        "Monoecious",
+        "Perennial",
+        "Deciduous"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The oxygen released by photosynthesis comes from which molecule?",
+      "options": [
+        "Water",
+        "Carbon dioxide",
+        "Glucose",
+        "Chlorophyll"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why do most leaves look green?",
+      "options": [
+        "Chlorophyll absorbs red and blue light but reflects green",
+        "Chlorophyll absorbs green light more strongly than any other colour",
+        "Leaves contain green copper salts",
+        "Cell walls are coloured green"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which metal atom sits at the centre of a chlorophyll molecule?",
+      "options": [
+        "Magnesium",
         "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Copper",
+        "Zinc"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Which enzyme fixes carbon dioxide in the Calvin cycle and is often called the most abundant protein on Earth?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "RuBisCO",
+        "ATP synthase",
+        "Nitrogenase",
+        "Amylase"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Which of these crops is a classic C4 plant?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Maize",
+        "Wheat",
+        "Rice",
+        "Soybean"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "When do CAM plants such as cacti and pineapple mainly open their stomata?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "At night",
+        "Around midday",
+        "Only after rain",
+        "Continuously"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "The 'C' in CAM photosynthesis refers to which plant family?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "The stonecrop family (Crassulaceae)",
+        "The cactus family (Cactaceae)",
+        "The pineapple family",
+        "The agave family"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which Dutch-born physician showed in 1779 that plants 'restore' air only when exposed to light?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Jan Ingenhousz",
+        "Joseph Priestley",
+        "Jean Senebier",
+        "Antoni van Leeuwenhoek"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Which 17th-century Flemish scientist grew a willow in weighed soil for five years and concluded its gain in mass came from water?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Jan Baptist van Helmont",
+        "Robert Hooke",
+        "Marcello Malpighi",
+        "Nehemiah Grew"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What mainly pulls water up to the top of tall trees?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Transpiration pull acting on cohesive water columns",
+        "Root pressure alone",
+        "Active pumping by living cells lining the whole length of the xylem",
+        "Gravity drawing sap from the leaves"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "With which son did Charles Darwin publish The Power of Movement in Plants in 1880?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Francis",
+        "George",
+        "Leonard",
+        "Horace"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "In the Darwins' phototropism experiments, covering which part of a grass seedling stopped it from bending toward light?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "The tip",
+        "The base",
+        "The roots",
+        "The seed"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which Dutch botanist used agar blocks and oat seedlings in the 1920s to isolate the growth substance later named auxin?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Frits Went",
+        "Hugo de Vries",
+        "Peter Boysen Jensen",
+        "Nikolai Cholodny"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Why does a shoot bend toward a window?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Auxin builds up on the shaded side, which then grows faster",
+        "Light speeds up cell division on the brightly lit side of the stem",
+        "Water drains to the lit side",
+        "Chlorophyll pulls the stem toward light"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Gibberellins were discovered in Japan through which rice disease that makes seedlings grow abnormally tall?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Bakanae, the 'foolish seedling' disease",
+        "Rice blast",
+        "Tungro",
+        "Brown spot"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Fruits such as bananas and avocados, which keep ripening after harvest with a burst of ethylene and respiration, are called what?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Climacteric fruits",
+        "Parthenocarpic fruits",
+        "Aggregate fruits",
+        "Accessory fruits"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "Which hormone triggers stomata to close when a plant is short of water?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Abscisic acid",
+        "Auxin",
+        "Gibberellin",
+        "Cytokinin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Pinching out a plant's shoot tip makes it bushier because it removes the main source of which hormone?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Auxin",
+        "Ethylene",
+        "Abscisic acid",
+        "Jasmonic acid"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Poinsettias and chrysanthemums flower as nights lengthen in autumn. What are such plants called?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Short-day plants",
+        "Long-day plants",
+        "Day-neutral plants",
+        "Ephemeral plants"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What is the need for a long cold spell before flowering, as in winter wheat, called?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Vernalization",
+        "Etiolation",
+        "Senescence",
+        "Scarification"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which direction do most mature, flowering sunflower heads face?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "East",
+        "West",
+        "South",
+        "They follow the sun all day"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What is pollination by wind called?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Anemophily",
+        "Entomophily",
+        "Ornithophily",
+        "Hydrophily"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Wild agaves, including the blue agave used for tequila, are pollinated mainly by which animals?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Nectar-feeding bats",
+        "Hummingbirds",
+        "Honeybees",
+        "Hawk moths"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Bee orchids of the genus Ophrys lure male insects into trying to mate with the flower. What is this called?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Pseudocopulation",
+        "Nectar robbing",
+        "Buzz pollination",
+        "Self-pollination"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "From which Madagascan orchid's foot-long nectar spur did Darwin predict a moth with an enormous proboscis?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Angraecum sesquipedale",
+        "Vanilla planifolia",
+        "Phalaenopsis amabilis",
+        "Ophrys apifera"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "The flowers of a fig are hidden inside a closed, hollow structure. What is it called?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "A syconium",
+        "A capitulum",
+        "A catkin",
+        "A spadix"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "Bumblebees shake pollen out of tomato flowers by vibrating their flight muscles. What is this called?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Buzz pollination",
+        "Pseudocopulation",
+        "Anemophily",
+        "Nectar guiding"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Many flowers carry nectar-guide patterns that bees can see but people cannot. In which light are they visible?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Ultraviolet",
+        "Infrared",
+        "Far-red",
+        "Microwave"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Who, as an enslaved 12-year-old on Réunion in 1841, devised the hand-pollination method still used for vanilla?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Edmond Albius",
+        "Toussaint Louverture",
+        "Pierre Poivre",
+        "Jean-Baptiste Lislet Geoffroy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which invention did George de Mestral devise after studying burdock burrs clinging to his dog's fur?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Velcro",
+        "The zip fastener",
+        "The press stud",
+        "Duct tape"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "What is the feathery parachute on a dandelion seed called?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "The pappus",
+        "The aril",
+        "The testa",
+        "The hilum"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "What is the winged, spinning fruit of a maple tree called?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "A samara",
+        "A drupe",
+        "A capsule",
+        "A follicle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "How does the squirting cucumber, Ecballium elaterium, scatter its seeds?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "It shoots them out in a jet of liquid",
+        "It floats them away on rivers",
+        "It buries them with its stalk",
+        "It relies on ants alone"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which embryonic structure is usually the first to emerge from a germinating seed?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The radicle",
+        "The plumule",
+        "The cotyledon",
+        "The coleoptile"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "In pea seedlings the cotyledons stay below the soil surface. What is this type of germination called?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Hypogeal",
+        "Epigeal",
+        "Viviparous",
+        "Apomictic"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "A date palm nicknamed 'Methuselah' was grown in 2005 from a seed about 2,000 years old found at which site?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Masada",
+        "Petra",
+        "Jericho",
+        "Ein Gedi"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which Civil War general gave his name to the largest single-stem tree by volume?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "William T. Sherman",
+        "Ulysses S. Grant",
+        "Robert E. Lee",
+        "Stonewall Jackson"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What is the approximate height of Hyperion, the tallest known living tree?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "About 116 metres",
+        "About 86 metres",
+        "About 146 metres",
+        "About 176 metres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Pando, a single clonal organism of tens of thousands of stems in Utah, is a colony of which tree?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Quaking aspen",
+        "Paper birch",
+        "Lodgepole pine",
+        "Black cottonwood"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "What does the name 'Pando' mean in Latin?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "I spread",
+        "I endure",
+        "I grow",
+        "I tremble"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "In which Californian range does Methuselah, a Great Basin bristlecone pine nearly 5,000 years old, grow?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "The White Mountains",
+        "The Sierra Nevada",
+        "The San Gabriel Mountains",
+        "The Klamath Mountains"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Wolffia, the smallest flowering plant, belongs to which group of floating aquatic plants?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The duckweeds",
+        "The water hyacinths",
+        "The waterweeds",
+        "The water lilies"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Rafflesia arnoldii is a parasite with no leaves or roots. On vines of which genus does it live?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Tetrastigma",
+        "Passiflora",
+        "Piper",
+        "Clematis"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "The titan arum's giant 'flower' is really an inflorescence. What is its tall central column called?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "The spadix",
+        "The spathe",
+        "The raceme",
+        "The umbel"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "The titan arum, holder of the largest unbranched inflorescence, grows wild only on which island?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Sumatra",
+        "Borneo",
+        "New Guinea",
+        "Madagascar"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "The ribbed leaf of the giant Victoria water lily inspired which gardener's design for London's Crystal Palace?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Joseph Paxton",
+        "Capability Brown",
+        "Isambard Kingdom Brunel",
+        "John Nash"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Some bamboo species are the fastest-growing plants. Roughly how much can they grow in a single day?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Up to about 90 centimetres",
+        "Up to about 9 millimetres",
+        "Up to about 5 metres",
+        "Up to about 20 metres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "How does a Venus flytrap avoid snapping shut on a falling raindrop?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "A trigger hair must be touched twice within about 20 seconds",
+        "It closes only when the lobes sense the warmth of a living body",
+        "It needs sunlight on the lobes",
+        "It tastes the drop before closing"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "How do sundews capture insects?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "With sticky droplets on glandular tentacles",
+        "With snapping hinged lobes",
+        "With underwater suction bladders",
+        "With slippery pitfall traps"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Some Bornean pitcher plants, such as Nepenthes rajah, gain much of their nitrogen from what?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "The droppings of tree shrews",
+        "Fish trapped in floods",
+        "Rotting fruit",
+        "Bird eggs"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Why is European mistletoe described as a hemiparasite?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "It photosynthesizes but takes water and minerals from its host",
+        "It parasitizes only half of the branches of the host tree it grows on",
+        "It lives as a parasite for half of the year",
+        "It feeds only on fungi"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which leafless, often orange, twining parasite locates host plants partly by sensing their airborne chemicals?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Dodder",
+        "Mistletoe",
+        "Broomrape",
+        "Bindweed"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "What is the specialized organ that a parasitic plant uses to penetrate its host's tissues?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "A haustorium",
+        "A rhizoid",
+        "A stolon",
+        "A pneumatophore"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Rhizobia bacteria fix nitrogen inside which structures on the roots of legumes?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Root nodules",
+        "Root hairs",
+        "Lenticels",
+        "Root caps"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Which tiny floating fern is grown in rice paddies because it hosts nitrogen-fixing cyanobacteria?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Azolla",
+        "Salvinia",
+        "Marsilea",
+        "Lemna"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Under King George III, the naturalist Joseph Banks acted as unofficial director of which botanical garden?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "The Royal Botanic Gardens, Kew",
+        "The Chelsea Physic Garden",
+        "The Royal Botanic Garden Edinburgh",
+        "The Oxford Botanic Garden"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "Alexander von Humboldt's famous Naturgemälde mapped plant zones by altitude on which volcano?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Chimborazo",
+        "Cotopaxi",
+        "Popocatépetl",
+        "Teide"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which Italian university city has the oldest academic botanical garden still on its original site, founded in 1545?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Padua",
+        "Bologna",
+        "Florence",
+        "Naples"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Kew's Millennium Seed Bank, one of the largest wild-plant seed banks, is located at which site?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Wakehurst, West Sussex",
+        "Chelsea Physic Garden",
+        "Oxford Botanic Garden",
+        "Royal Botanic Garden Edinburgh"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Botanically, what are cotton fibres?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Hairs growing from the seed coat",
+        "Fibres from the stem bark",
+        "Strands from the leaf veins",
+        "Threads from the roots"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "The quinine-bearing genus Cinchona was named by Linnaeus after a countess who held which Spanish title?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Chinchón",
+        "Medinaceli",
+        "Alba",
+        "Olivares"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "When a rubber tree is tapped, latex flows from which specialized ducts in the bark?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Laticifers",
+        "Tracheids",
+        "Sieve tubes",
+        "Resin canals"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Which country is the world's largest producer of natural rubber today?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Thailand",
+        "Brazil",
+        "Malaysia",
+        "Nigeria"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "In Nix v. Hedden (1893), the US Supreme Court ruled that tomatoes should be taxed as what?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Vegetables",
+        "Fruits",
+        "Spices",
+        "Grains"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "What, botanically, are the small 'seeds' on the outside of a strawberry?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Achenes, each a true fruit",
+        "Unfertilized ovules",
+        "Dried stamens",
+        "Leaf glands"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which of these is botanically a berry?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Banana",
+        "Strawberry",
+        "Raspberry",
+        "Cherry"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "A pineapple forms from the fused fruits of many flowers. What type of fruit is it?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "A multiple fruit",
+        "An aggregate fruit",
+        "A drupe",
+        "A capsule"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Botanically, what kind of fruit is a coconut?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "A drupe",
+        "A true nut",
+        "A berry",
+        "A legume"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Botanically, what is the peanut?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "A legume that ripens underground",
+        "A true nut",
+        "A root tuber",
+        "A drupe"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What, botanically, is the 'trunk' of a banana plant?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "A pseudostem of tightly packed leaf sheaths",
+        "A woody trunk that thickens with growth rings each year",
+        "An aerial root",
+        "A swollen flower stalk"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Botanically, what is a potato?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "A stem tuber",
+        "A root tuber",
+        "A bulb",
+        "A rhizome"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "What angle between successive seeds or leaves produces the spiral patterns of a sunflower head?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Nitrogen?",
-      "options": [
-        "7",
-        "8",
-        "26",
-        "79"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
-      "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
-      "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Hydrogen?",
-      "options": [
-        "1",
-        "2",
-        "6",
-        "7"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
-      "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
-      "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Hydrogen?",
-      "options": [
-        "1",
-        "2",
-        "6",
-        "7"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
-      "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
-      "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Chlorine?",
-      "options": [
-        "17",
-        "1",
-        "2",
-        "6"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
-      "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
-      "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Oxygen?",
-      "options": [
-        "8",
-        "26",
-        "79",
-        "92"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
-      "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "About 137.5 degrees",
+        "About 90 degrees",
+        "About 120 degrees",
+        "About 180 degrees"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quel groupe de plantes terrestres, dépourvu de véritables tissus conducteurs, comprend les mousses, les hépatiques et les anthocérotes ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Les bryophytes",
+          "Les ptéridophytes",
+          "Les gymnospermes",
+          "Les angiospermes"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Chez une mousse, quelle génération forme la plante verte feuillée et durable que l'on connaît ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Le gamétophyte",
+          "Le sporophyte",
+          "La capsule sporifère",
+          "Le prothalle"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Comment appelle-t-on les amas de sporanges situés sous les frondes des fougères ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Les sores",
+          "Les strobiles",
+          "Les anthères",
+          "Les chatons"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Comment appelle-t-on couramment la jeune fronde enroulée d'une fougère ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Une crosse",
+          "Une vrille",
+          "Une spathe",
+          "Une bractée"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Que signifie littéralement le mot d'origine grecque « gymnosperme » ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Graine nue",
+          "Graine cachée",
+          "Graine ailée",
+          "Graine ancienne"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quel arbre aux feuilles en éventail et aux graines malodorantes est la seule espèce vivante de toute sa division ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Le ginkgo biloba",
+          "Le pin de Wollemi",
+          "Le désespoir des singes",
+          "Le métaséquoia"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel genre de gnétophytes est la source naturelle du stimulant éphédrine ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Ephedra",
+          "Gnetum",
+          "Welwitschia",
+          "Cycas"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quelle caractéristique de la graine distingue les angiospermes des gymnospermes ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Elle se forme enfermée dans un ovaire",
+          "Elle se forme à nu sur une écaille de cône",
+          "Elle ne contient aucun embryon",
+          "Elle est toujours dispersée par le vent"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Lors de la double fécondation des plantes à fleurs, le second noyau spermatique fusionne avec deux noyaux polaires pour former quel tissu ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "L'albumen",
+          "Le cotylédon",
+          "Le tégument",
+          "Le péricarpe"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Combien de feuilles embryonnaires, ou cotylédons, possède l'embryon d'une monocotylédone ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Un seul",
+          "Deux",
+          "Trois",
+          "Quatre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle nervation présentent les feuilles de la plupart des monocotylédones, comme les graminées ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Des nervures parallèles",
+          "Un réseau de nervures ramifiées",
+          "Des nervures fourchues par paires",
+          "Aucune nervure visible"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Laquelle de ces cultures est une monocotylédone ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Le blé",
+          "Le soja",
+          "La pomme de terre",
+          "Le coton"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Les marguerites et les tournesols portent des « fleurs » qui sont en réalité des capitules de nombreux fleurons. À quelle famille appartiennent-ils ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Les astéracées",
+          "Les rosacées",
+          "Les fabacées",
+          "Les brassicacées"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Le blé, le riz, le maïs et le bambou appartiennent tous à quelle famille ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Les poacées",
+          "Les arécacées",
+          "Les cypéracées",
+          "Les joncacées"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Le chou, le brocoli, le chou-fleur, le chou kale et le chou de Bruxelles sont tous des formes cultivées de quelle espèce unique ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Brassica oleracea",
+          "Brassica rapa",
+          "Brassica napus",
+          "Sinapis alba"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quel ouvrage de Carl von Linné, paru en 1753, est le point de départ officiel de la nomenclature botanique ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Species Plantarum",
+          "Systema Naturae",
+          "Philosophia Botanica",
+          "Hortus Cliffortianus"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Dans quelle université suédoise Linné a-t-il enseigné pendant l'essentiel de sa carrière ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Uppsala",
+          "Lund",
+          "Stockholm",
+          "Göteborg"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Sur quoi reposait principalement le « système sexuel » de classification des plantes de Linné ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Le nombre et la disposition des étamines et des pistils",
+          "La forme, la taille et la disposition des feuilles sur la tige",
+          "Le type de racine",
+          "La couleur du fruit"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Dans les noms botaniques comme Bellis perennis L., que signifie l'abréviation « L. » ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Linné",
+          "Latin",
+          "Lamarck",
+          "Lindley"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quel élève d'Aristote est souvent appelé le père de la botanique ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Théophraste",
+          "Dioscoride",
+          "Pline l'Ancien",
+          "Galien"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Que transporte principalement le xylème ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "L'eau et les minéraux dissous depuis les racines",
+          "Les sucres fabriqués dans les feuilles vers le reste de la plante",
+          "L'oxygène vers les racines",
+          "Le pollen vers les fleurs"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelle paire de cellules ouvre et ferme chaque stomate d'une feuille ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Les cellules de garde",
+          "Les cellules compagnes",
+          "Les poils absorbants",
+          "Les cellules palissadiques"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Sur une feuille typique de dicotylédone, où les stomates sont-ils les plus nombreux ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Sur la face inférieure",
+          "Sur la face supérieure",
+          "Le long du pétiole",
+          "Uniquement à la pointe"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quelle couche de cellules en division produit du nouveau xylème et du nouveau phloème, épaississant le tronc chaque année ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Le cambium vasculaire",
+          "Le méristème apical",
+          "La coiffe racinaire",
+          "Le péricycle"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quelles sont les deux parties d'une étamine ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "L'anthère et le filet",
+          "Le stigmate et le style",
+          "L'ovaire et l'ovule",
+          "Le sépale et le pétale"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quelle partie collante du pistil reçoit le pollen ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Le stigmate",
+          "Le style",
+          "L'anthère",
+          "Le réceptacle"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Après la fécondation, en quoi se transforme l'ovaire d'une fleur ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le fruit",
+          "La graine",
+          "Le tégument",
+          "Le cotylédon"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Le houx et le kiwi portent leurs fleurs mâles et femelles sur des plants distincts. Comment qualifie-t-on ces espèces ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Dioïques",
+          "Monoïques",
+          "Vivaces",
+          "Caduques"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "L'oxygène libéré par la photosynthèse provient de quelle molécule ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "L'eau",
+          "Le dioxyde de carbone",
+          "Le glucose",
+          "La chlorophylle"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Pourquoi la plupart des feuilles paraissent-elles vertes ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "La chlorophylle absorbe le rouge et le bleu mais réfléchit le vert",
+          "La chlorophylle absorbe la lumière verte plus que toute autre couleur",
+          "Les feuilles contiennent des sels de cuivre verts",
+          "Les parois cellulaires sont teintées de vert"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel atome métallique occupe le centre d'une molécule de chlorophylle ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le magnésium",
+          "Le fer",
+          "Le cuivre",
+          "Le zinc"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quelle enzyme fixe le dioxyde de carbone dans le cycle de Calvin et passe souvent pour la protéine la plus abondante sur Terre ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "La RuBisCO",
+          "L'ATP synthase",
+          "La nitrogénase",
+          "L'amylase"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Laquelle de ces cultures est une plante en C4 classique ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Le maïs",
+          "Le blé",
+          "Le riz",
+          "Le soja"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quand les plantes CAM, comme les cactus et l'ananas, ouvrent-elles principalement leurs stomates ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "La nuit",
+          "Vers midi",
+          "Seulement après la pluie",
+          "En permanence"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Le « C » de la photosynthèse CAM fait référence à quelle famille de plantes ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Les crassulacées",
+          "Les cactacées",
+          "Les broméliacées",
+          "Les agavacées"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quel médecin d'origine néerlandaise montra en 1779 que les plantes « purifient » l'air seulement à la lumière ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Jan Ingenhousz",
+          "Joseph Priestley",
+          "Jean Senebier",
+          "Antoni van Leeuwenhoek"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quel savant flamand du XVIIe siècle fit pousser un saule dans une terre pesée pendant cinq ans et conclut que sa prise de masse venait de l'eau ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Jean-Baptiste van Helmont",
+          "Robert Hooke",
+          "Marcello Malpighi",
+          "Nehemiah Grew"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Qu'est-ce qui fait principalement monter l'eau jusqu'au sommet des grands arbres ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "L'appel transpiratoire sur des colonnes d'eau cohésives",
+          "La seule poussée racinaire",
+          "Un pompage actif par des cellules vivantes sur toute la longueur du xylème",
+          "La gravité qui tire la sève des feuilles"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Avec lequel de ses fils Charles Darwin publia-t-il La Faculté motrice dans les plantes en 1880 ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Francis",
+          "George",
+          "Leonard",
+          "Horace"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Dans les expériences de phototropisme des Darwin, quelle partie d'une plantule de graminée fallait-il couvrir pour l'empêcher de se courber vers la lumière ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "La pointe",
+          "La base",
+          "Les racines",
+          "La graine"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel botaniste néerlandais utilisa des blocs de gélose et des plantules d'avoine dans les années 1920 pour isoler la substance de croissance plus tard appelée auxine ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Frits Went",
+          "Hugo de Vries",
+          "Peter Boysen Jensen",
+          "Nikolaï Kholodny"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Pourquoi une tige se courbe-t-elle vers une fenêtre ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "L'auxine s'accumule du côté ombragé, qui pousse alors plus vite",
+          "La lumière accélère la division cellulaire du côté éclairé de la tige",
+          "L'eau s'écoule vers le côté éclairé",
+          "La chlorophylle attire la tige vers la lumière"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Les gibbérellines furent découvertes au Japon grâce à quelle maladie du riz qui fait pousser les plantules de façon anormalement haute ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La bakanae, ou maladie des « plantules folles »",
+          "La pyriculariose",
+          "Le tungro",
+          "L'helminthosporiose"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Comment appelle-t-on les fruits comme la banane et l'avocat, qui continuent de mûrir après la récolte grâce à un pic d'éthylène et de respiration ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Les fruits climactériques",
+          "Les fruits parthénocarpiques",
+          "Les fruits agrégés",
+          "Les faux-fruits"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quelle hormone déclenche la fermeture des stomates quand une plante manque d'eau ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "L'acide abscissique",
+          "L'auxine",
+          "La gibbérelline",
+          "La cytokinine"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Pincer l'extrémité d'une tige rend la plante plus touffue, car on supprime la principale source de quelle hormone ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "L'auxine",
+          "L'éthylène",
+          "L'acide abscissique",
+          "L'acide jasmonique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Le poinsettia et le chrysanthème fleurissent quand les nuits s'allongent en automne. Comment appelle-t-on ces plantes ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Des plantes de jours courts",
+          "Des plantes de jours longs",
+          "Des plantes indifférentes",
+          "Des plantes éphémères"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Comment appelle-t-on le besoin d'une longue période de froid avant la floraison, comme chez le blé d'hiver ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "La vernalisation",
+          "L'étiolement",
+          "La sénescence",
+          "La scarification"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Vers quelle direction la plupart des capitules de tournesol en pleine floraison sont-ils tournés ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "L'est",
+          "L'ouest",
+          "Le sud",
+          "Ils suivent le soleil toute la journée"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Comment appelle-t-on la pollinisation par le vent ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "L'anémophilie",
+          "L'entomophilie",
+          "L'ornithophilie",
+          "L'hydrophilie"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Les agaves sauvages, dont l'agave bleu de la tequila, sont pollinisés surtout par quels animaux ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Des chauves-souris nectarivores",
+          "Des colibris",
+          "Des abeilles mellifères",
+          "Des sphinx"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Les orchidées du genre Ophrys incitent les insectes mâles à tenter de s'accoupler avec la fleur. Comment appelle-t-on ce phénomène ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "La pseudocopulation",
+          "Le vol de nectar",
+          "La pollinisation vibratile",
+          "L'autopollinisation"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "À partir de l'éperon nectarifère d'une trentaine de centimètres de quelle orchidée malgache Darwin prédit-il un papillon à trompe démesurée ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Angraecum sesquipedale",
+          "Vanilla planifolia",
+          "Phalaenopsis amabilis",
+          "Ophrys apifera"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Les fleurs d'une figue sont cachées dans une structure creuse et fermée. Comment l'appelle-t-on ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Un sycone",
+          "Un capitule",
+          "Un chaton",
+          "Un spadice"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Les bourdons font sortir le pollen des fleurs de tomate en faisant vibrer leurs muscles alaires. Comment appelle-t-on cela ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La pollinisation vibratile",
+          "La pseudocopulation",
+          "L'anémophilie",
+          "Le guidage nectarifère"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Beaucoup de fleurs portent des guides à nectar visibles par les abeilles mais pas par l'homme. Dans quelle lumière apparaissent-ils ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "L'ultraviolet",
+          "L'infrarouge",
+          "Le rouge lointain",
+          "Les micro-ondes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Qui, enfant esclave de 12 ans à La Réunion en 1841, mit au point la méthode de pollinisation manuelle encore utilisée pour la vanille ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Edmond Albius",
+          "Toussaint Louverture",
+          "Pierre Poivre",
+          "Jean-Baptiste Lislet Geoffroy"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quelle invention George de Mestral conçut-il après avoir étudié les capitules de bardane accrochés au poil de son chien ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Le Velcro",
+          "La fermeture éclair",
+          "Le bouton-pression",
+          "Le ruban adhésif toilé"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Comment appelle-t-on le parachute plumeux d'une graine de pissenlit ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "L'aigrette",
+          "L'arille",
+          "Le tégument",
+          "Le hile"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Comment appelle-t-on le fruit ailé et tournoyant de l'érable ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Une samare",
+          "Une drupe",
+          "Une capsule",
+          "Un follicule"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Comment le concombre d'âne, Ecballium elaterium, disperse-t-il ses graines ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Il les projette dans un jet de liquide",
+          "Il les laisse flotter sur les rivières",
+          "Il les enterre avec son pédoncule",
+          "Il s'en remet aux seules fourmis"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quelle structure de l'embryon sort généralement la première d'une graine en germination ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "La radicule",
+          "La gemmule",
+          "Le cotylédon",
+          "Le coléoptile"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Chez les plantules de pois, les cotylédons restent sous terre. Comment appelle-t-on ce type de germination ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Hypogée",
+          "Épigée",
+          "Vivipare",
+          "Apomictique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Un palmier dattier surnommé « Mathusalem » a germé en 2005 d'une graine vieille d'environ 2 000 ans trouvée sur quel site ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Massada",
+          "Pétra",
+          "Jéricho",
+          "Ein Gedi"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quel général de la guerre de Sécession a donné son nom au plus gros arbre à tronc unique en volume ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "William T. Sherman",
+          "Ulysses S. Grant",
+          "Robert E. Lee",
+          "Stonewall Jackson"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quelle est la hauteur approximative d'Hyperion, le plus grand arbre vivant connu ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Environ 116 mètres",
+          "Environ 86 mètres",
+          "Environ 146 mètres",
+          "Environ 176 mètres"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Pando, un organisme clonal unique de dizaines de milliers de troncs dans l'Utah, est une colonie de quel arbre ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le peuplier faux-tremble",
+          "Le bouleau à papier",
+          "Le pin tordu",
+          "Le peuplier de l'Ouest"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Que signifie le nom « Pando » en latin ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Je m'étends",
+          "J'endure",
+          "Je grandis",
+          "Je tremble"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Dans quel massif californien pousse Mathusalem, un pin Bristlecone vieux de près de 5 000 ans ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Les White Mountains",
+          "La Sierra Nevada",
+          "Les monts San Gabriel",
+          "Les monts Klamath"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "À quel groupe de plantes aquatiques flottantes appartient Wolffia, la plus petite plante à fleurs ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Les lentilles d'eau",
+          "Les jacinthes d'eau",
+          "Les élodées",
+          "Les nénuphars"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Rafflesia arnoldii est un parasite dépourvu de feuilles et de racines. Sur les lianes de quel genre vit-il ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Tetrastigma",
+          "Passiflora",
+          "Piper",
+          "Clematis"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "La « fleur » géante de l'arum titan est en réalité une inflorescence. Comment s'appelle sa haute colonne centrale ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Le spadice",
+          "La spathe",
+          "La grappe",
+          "L'ombelle"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "L'arum titan, détenteur de la plus grande inflorescence non ramifiée, ne pousse à l'état sauvage que sur quelle île ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Sumatra",
+          "Bornéo",
+          "La Nouvelle-Guinée",
+          "Madagascar"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "La feuille nervurée du nénuphar géant Victoria inspira à quel jardinier son projet de Crystal Palace à Londres ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Joseph Paxton",
+          "Capability Brown",
+          "Isambard Kingdom Brunel",
+          "John Nash"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Certaines espèces de bambou sont les plantes à la croissance la plus rapide. De combien peuvent-elles grandir en une journée ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Jusqu'à environ 90 centimètres",
+          "Jusqu'à environ 9 millimètres",
+          "Jusqu'à environ 5 mètres",
+          "Jusqu'à environ 20 mètres"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Comment la dionée attrape-mouche évite-t-elle de se refermer sur une goutte de pluie ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Un poil sensible doit être touché deux fois en une vingtaine de secondes",
+          "Elle ne se ferme que si ses lobes perçoivent la chaleur d'un corps vivant",
+          "Il faut du soleil sur ses lobes",
+          "Elle goûte la goutte avant de se fermer"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Comment les droséras capturent-ils les insectes ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Avec des gouttelettes collantes sur des tentacules glanduleux",
+          "Avec des lobes articulés qui claquent",
+          "Avec des utricules aspirantes sous l'eau",
+          "Avec des pièges glissants en forme d'urne"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Certaines népenthès de Bornéo, comme Nepenthes rajah, tirent une grande partie de leur azote de quoi ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Les excréments de toupayes",
+          "Des poissons piégés par les crues",
+          "Des fruits en décomposition",
+          "Des œufs d'oiseaux"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Pourquoi qualifie-t-on le gui d'Europe d'hémiparasite ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Il photosynthétise mais prélève l'eau et les minéraux de son hôte",
+          "Il ne parasite que la moitié des branches de l'arbre hôte sur lequel il pousse",
+          "Il ne vit en parasite que la moitié de l'année",
+          "Il se nourrit uniquement de champignons"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel parasite sans feuilles, souvent orangé et volubile, repère ses hôtes en partie en percevant leurs composés volatils ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "La cuscute",
+          "Le gui",
+          "L'orobanche",
+          "Le liseron"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Comment s'appelle l'organe spécialisé qu'une plante parasite utilise pour pénétrer les tissus de son hôte ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Un haustorium",
+          "Un rhizoïde",
+          "Un stolon",
+          "Un pneumatophore"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Les bactéries rhizobiums fixent l'azote dans quelles structures des racines des légumineuses ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Les nodosités",
+          "Les poils absorbants",
+          "Les lenticelles",
+          "Les coiffes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle minuscule fougère flottante cultive-t-on dans les rizières parce qu'elle héberge des cyanobactéries fixatrices d'azote ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "L'azolla",
+          "La salvinia",
+          "La marsilée",
+          "La lentille d'eau"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Sous le roi George III, le naturaliste Joseph Banks fut le directeur officieux de quel jardin botanique ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Les jardins botaniques royaux de Kew",
+          "Le Chelsea Physic Garden",
+          "Le jardin botanique royal d'Édimbourg",
+          "Le jardin botanique d'Oxford"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Le célèbre Naturgemälde d'Alexander von Humboldt représente les étages de végétation de quel volcan ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Le Chimborazo",
+          "Le Cotopaxi",
+          "Le Popocatépetl",
+          "Le Teide"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quelle ville universitaire italienne possède le plus ancien jardin botanique universitaire encore sur son site d'origine, fondé en 1545 ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Padoue",
+          "Bologne",
+          "Florence",
+          "Naples"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "La Millennium Seed Bank de Kew, l'une des plus grandes banques de graines de plantes sauvages, se trouve sur quel site ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Wakehurst, dans le Sussex de l'Ouest",
+          "Le Chelsea Physic Garden",
+          "Le jardin botanique d'Oxford",
+          "Le jardin botanique royal d'Édimbourg"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Botaniquement, que sont les fibres de coton ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Des poils issus du tégument de la graine",
+          "Des fibres de l'écorce de la tige",
+          "Des brins issus des nervures des feuilles",
+          "Des filaments provenant des racines"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Le genre Cinchona, source de la quinine, fut nommé par Linné d'après une comtesse portant quel titre espagnol ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Chinchón",
+          "Medinaceli",
+          "Albe",
+          "Olivares"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Lorsqu'on saigne un hévéa, le latex s'écoule de quels conduits spécialisés de l'écorce ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Les laticifères",
+          "Les trachéides",
+          "Les tubes criblés",
+          "Les canaux résinifères"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel pays est aujourd'hui le premier producteur mondial de caoutchouc naturel ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "La Thaïlande",
+          "Le Brésil",
+          "La Malaisie",
+          "Le Nigeria"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Dans l'arrêt Nix v. Hedden (1893), la Cour suprême des États-Unis décida que les tomates devaient être taxées comme quoi ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Des légumes",
+          "Des fruits",
+          "Des épices",
+          "Des céréales"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Botaniquement, que sont les petits « grains » à la surface d'une fraise ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Des akènes, chacun un vrai fruit",
+          "Des ovules non fécondés",
+          "Des étamines desséchées",
+          "Des glandes foliaires"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Lequel de ces fruits est botaniquement une baie ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "La banane",
+          "La fraise",
+          "La framboise",
+          "La cerise"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "L'ananas se forme à partir des fruits soudés de nombreuses fleurs. De quel type de fruit s'agit-il ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Un fruit multiple",
+          "Un fruit agrégé",
+          "Une drupe",
+          "Une capsule"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Botaniquement, quel type de fruit est la noix de coco ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Une drupe",
+          "Une vraie noix",
+          "Une baie",
+          "Une gousse"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Botaniquement, qu'est-ce que l'arachide ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Une légumineuse qui mûrit sous terre",
+          "Une vraie noix",
+          "Une racine tubéreuse",
+          "Une drupe"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Botaniquement, qu'est-ce que le « tronc » d'un bananier ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Un pseudo-tronc de gaines foliaires serrées",
+          "Un tronc ligneux qui s'épaissit chaque année de nouveaux cernes",
+          "Une racine aérienne",
+          "Une hampe florale renflée"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Botaniquement, qu'est-ce qu'une pomme de terre ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Un tubercule de tige",
+          "Une racine tubéreuse",
+          "Un bulbe",
+          "Un rhizome"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quel angle entre graines ou feuilles successives produit les motifs en spirale du capitule de tournesol ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Environ 137,5 degrés",
+          "Environ 90 degrés",
+          "Environ 120 degrés",
+          "Environ 180 degrés"
         ]
       }
     ]

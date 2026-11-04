@@ -1,1106 +1,1112 @@
 {
   "name": "Oceanography & Marine Ecosystems",
+  "nameFr": "Océanographie et Écosystèmes Marins",
   "slug": "oceanography-and-marine-ecosystems",
   "category": "science",
+  "tags": [
+    "oceanography",
+    "marine-biology",
+    "earth-science"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.627Z",
+  "created_at": "2026-11-03T21:32:36.031Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Which oceanic layer is characterised by a rapid decrease in water temperature with increasing depth?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "The thermocline",
+        "The halocline",
+        "The pycnocline",
+        "The chemocline"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Which layer of the ocean exhibits a steep vertical gradient in salinity?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "The halocline",
+        "The thermocline",
+        "The lysocline",
+        "The pycnocline"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What is the oceanic layer where water density increases most rapidly with depth called?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The pycnocline",
+        "The chemocline",
+        "The epipelagic zone",
+        "The mixed layer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "What is the naturally occurring horizontal layer in the ocean where low sound speed allows acoustic waves to travel thousands of kilometres?",
+      "options": [
+        "The SOFAR channel",
+        "The Ekman layer",
+        "The hadal conduit",
+        "The benthic boundary"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why does sound focus and propagate over tremendous distances within the SOFAR channel?",
+      "options": [
+        "Sound velocity reaches a minimum at that depth, refracting acoustic rays back into the channel core",
+        "Salinity reaches its maximum saturation point, eliminating acoustic dispersion across water masses",
+        "Hydrostatic pressure completely suppresses thermal vibration of dissolved salts",
+        "Dense plankton layers form reflective acoustic mirrors that guide low frequencies"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the maximum depth typically reached by the epipelagic or photic zone where photosynthesis can occur?",
+      "options": [
+        "About two hundred metres",
+        "About one thousand metres",
+        "About fifty metres",
+        "About four thousand metres"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which wavelength of visible sunlight penetrates deepest into clear open-ocean water?",
+      "options": [
+        "Blue light",
+        "Red light",
+        "Yellow light",
+        "Infrared light"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which color of visible sunlight is absorbed most rapidly within the first few metres of the ocean surface?",
+      "options": [
+        "Red light",
+        "Blue light",
+        "Green light",
+        "Violet light"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "At what temperature does pure fresh water reach its maximum density, unlike typical seawater which becomes denser until freezing?",
+      "options": [
+        "Four degrees Celsius",
+        "Zero degrees Celsius",
+        "Minus two degrees Celsius",
+        "Eight degrees Celsius"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the typical temperature range of the deep ocean water found beneath the main thermocline?",
+      "options": [
+        "Between zero and three degrees Celsius",
+        "Between ten and twelve degrees Celsius",
+        "Between twenty and twenty-five degrees Celsius",
+        "Below minus five degrees Celsius"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How much hydrostatic pressure is added for roughly every ten metres of descent in the ocean?",
+      "options": [
+        "About one atmosphere",
+        "About ten atmospheres",
+        "About one tenth of an atmosphere",
+        "About five atmospheres"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which physical process causes acoustic waves in seawater to bend when passing through layers of differing temperature and salinity?",
+      "options": [
+        "Refraction",
+        "Diffraction",
+        "Rarefaction",
+        "Reverberation"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the global density-driven ocean circulation system that redistributes heat around the planet commonly called?",
+      "options": [
+        "Thermohaline circulation",
+        "The Ekman transport",
+        "The Hadley circulation",
+        "The Walker circulation"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which two physical properties of seawater primarily govern its density and drive thermohaline circulation?",
+      "options": [
+        "Temperature and salinity",
+        "Pressure and dissolved oxygen",
+        "Viscosity and chlorophyll concentration",
+        "Alkalinity and turbidity"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which large system of ocean currents carries warm surface water northward in the Atlantic Ocean and sends cold water southward at depth?",
+      "options": [
+        "The Atlantic Meridional Overturning Circulation",
+        "The Antarctic Circumpolar Current",
+        "The Indian Ocean Dipole Gyre",
+        "The Pacific Decadal Current"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the net horizontal movement of water at ninety degrees to the prevailing wind direction called?",
+      "options": [
+        "Ekman transport",
+        "Geostrophic flow",
+        "Stokes drift",
+        "Poiseuille transport"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In the Northern Hemisphere, in which direction does net Ekman transport move relative to the prevailing wind?",
+      "options": [
+        "Ninety degrees to the right",
+        "Ninety degrees to the left",
+        "Forty-five degrees directly downwind",
+        "One hundred eighty degrees upwind"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which apparent force, caused by Earth's planetary rotation, deflects moving ocean currents to the right in the Northern Hemisphere?",
+      "options": [
+        "The Coriolis effect",
+        "The centrifugal force",
+        "The tidal tractive force",
+        "The Lorentz force"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What are the five large, circular wind-driven surface current systems that dominate the major ocean basins called?",
+      "options": [
+        "Oceanic gyres",
+        "Amphidromic loops",
+        "Abyssal eddies",
+        "Solitary solitons"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why are western boundary currents like the Gulf Stream and Kuroshio much narrower, deeper, and faster than eastern boundary currents?",
+      "options": [
+        "Western intensification caused by the latitudinal increase of the Coriolis parameter",
+        "Stronger benthic friction slowing down water masses along eastern margins",
+        "Equatorial trade winds generating huge underwater dams on eastern coasts",
+        "Submarine volcanoes blocking the northward flow on eastern continental slopes"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which ocean current flows completely around the globe from west to east without being obstructed by any continental landmass?",
+      "options": [
+        "The Antarctic Circumpolar Current",
+        "The North Atlantic Drift",
+        "The Agulhas Current",
+        "The Equatorial Countercurrent"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What oceanographic process lifts cold, dense, and nutrient-rich deep water toward the sunlit surface layer?",
+      "options": [
+        "Upwelling",
+        "Downwelling",
+        "Subduction",
+        "Entrainment"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which coastal mechanism drives the major marine upwelling zones along the coasts of Peru and California?",
+      "options": [
+        "Winds blowing parallel to the coast pushing surface waters offshore via Ekman transport",
+        "Massive underground freshwater aquifers discharging along the continental edge",
+        "Strong tidal bores carving deep underwater valleys into the shoreline",
+        "Dense ice shelves melting rapidly and releasing cold subterranean currents"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which periodic coupled ocean-atmosphere phenomenon in the tropical Pacific leads to weakened trade winds and unusually warm eastern equatorial waters?",
+      "options": [
+        "El Niño-Southern Oscillation",
+        "The North Atlantic Oscillation",
+        "The Indian Ocean Dipole",
+        "The Pacific Decadal Oscillation"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which exceptionally cold and saline water mass forms in Antarctic polynyas and sinks to carpet the abyssal floors of the world ocean?",
+      "options": [
+        "Antarctic Bottom Water",
+        "North Atlantic Deep Water",
+        "Mediterranean Intermediate Water",
+        "Circumpolar Surface Water"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What are the shallow, counter-rotating paired helical circulation cells oriented parallel to the wind called?",
+      "options": [
+        "Langmuir circulation",
+        "Kelvin waves",
+        "Rossby waves",
+        "Rayleigh-Bénard convection"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the gently sloping submerged fringe of a continent that extends from the shoreline to the shelf break called?",
+      "options": [
+        "The continental shelf",
+        "The continental slope",
+        "The continental rise",
+        "The abyssal plain"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which steep bathymetric feature connects the shallow continental shelf to the deep ocean floor?",
+      "options": [
+        "The continental slope",
+        "The continental rise",
+        "The abyssal hill",
+        "The mid-ocean ridge"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the thick wedge of sediment deposited at the base of the continental slope called?",
+      "options": [
+        "The continental rise",
+        "The submarine canyon",
+        "The trench outer swell",
+        "The fracture zone"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which underwater erosional features, often carved by ancient rivers and turbidity currents, deeply incise the continental slope?",
+      "options": [
+        "Submarine canyons",
+        "Guyot terraces",
+        "Mid-ocean rifts",
+        "Transform faults"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What are the vast, remarkably flat expanses of sediment-covered deep ocean floor found between three thousand and six thousand metres depth?",
+      "options": [
+        "Abyssal plains",
+        "Continental shelves",
+        "Guyot summits",
+        "Back-arc basins"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the continuous global underwater volcanic mountain chain that stretches over sixty-five thousand kilometres along divergent plate boundaries?",
+      "options": [
+        "The mid-ocean ridge system",
+        "The circum-Pacific trench belt",
+        "The continental rift zone",
+        "The Hawaiian-Emperor seamount chain"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is an isolated, flat-topped underwater volcanic mountain that was flattened by wave erosion before subsiding called?",
+      "options": [
+        "A guyot",
+        "A seamount",
+        "An atoll",
+        "A volcanic plug"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which extreme bathymetric depression, situated in the Mariana Trench, is recognized as the deepest point in the world ocean?",
+      "options": [
+        "Challenger Deep",
+        "Milwaukee Deep",
+        "The Java Trench",
+        "The Tonga Trench"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the approximate maximum depth recorded in the Mariana Trench at Challenger Deep?",
+      "options": [
+        "Roughly eleven thousand metres",
+        "Roughly six thousand metres",
+        "Roughly sixteen thousand metres",
+        "Roughly twenty-one thousand metres"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What are the fast-moving underwater avalanches of sediment and water that carve canyons and deposit turbidite beds called?",
+      "options": [
+        "Turbidity currents",
+        "Thermohaline cascades",
+        "Langmuir downwellings",
+        "Geostrophic avalanches"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What are the potato-sized mineral concretions rich in manganese, iron, nickel, and cobalt scattered across abyssal plains called?",
+      "options": [
+        "Polymetallic nodules",
+        "Barite chimlets",
+        "Phosphate oolites",
+        "Basaltic scoria"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which distinctive volcanic rock structures form when basaltic magma erupts directly into cold deep-sea water and solidifies rapidly?",
+      "options": [
+        "Pillow lavas",
+        "Columnar joints",
+        "Pumice rafts",
+        "Pahoehoe toes"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which biogenic deep-sea sediment is composed predominantly of the microscopic silica tests of diatoms and radiolarians?",
+      "options": [
+        "Siliceous ooze",
+        "Calcareous ooze",
+        "Red pelagic clay",
+        "Glacial marine till"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is a ring-shaped coral reef structure that encircles a central marine lagoon without any exposed volcanic summit called?",
+      "options": [
+        "An atoll",
+        "A barrier reef",
+        "A fringing reef",
+        "A patch reef"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which oceanic depth zone, extending from two hundred to one thousand metres, is commonly referred to as the twilight zone?",
+      "options": [
+        "The mesopelagic zone",
+        "The epipelagic zone",
+        "The bathypelagic zone",
+        "The abyssopelagic zone"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which pitch-black zone of the open ocean spans the water column between one thousand and four thousand metres?",
+      "options": [
+        "The bathypelagic zone",
+        "The mesopelagic zone",
+        "The abyssopelagic zone",
+        "The hadalpelagic zone"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which oceanic zone designates the extreme depths of ocean trenches below six thousand metres?",
+      "options": [
+        "The hadal zone",
+        "The abyssal zone",
+        "The bathyal zone",
+        "The littoral zone"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the zone of the marine pelagic water column directly overlying the continental shelf called?",
+      "options": [
+        "The neritic zone",
+        "The oceanic zone",
+        "The limnetic zone",
+        "The intertidal zone"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which comprehensive ecological realm encompasses the entire seafloor, from the high-tide splash zone to the hadal trenches?",
+      "options": [
+        "The benthic zone",
+        "The pelagic zone",
+        "The neustonic realm",
+        "The photic realm"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What ecological term describes marine organisms that drift with currents or swim too feebly to determine their horizontal trajectory?",
+      "options": [
+        "Plankton",
+        "Nekton",
+        "Benthos",
+        "Epifauna"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What term designates active marine swimmers capable of navigating freely against prevailing ocean currents, such as fish and cetaceans?",
+      "options": [
+        "Nekton",
+        "Plankton",
+        "Benthos",
+        "Meiofauna"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What are marine animals that live attached to or crawling upon the surface of seabed sediments and rocks called?",
+      "options": [
+        "Epifauna",
+        "Infauna",
+        "Meiofauna",
+        "Macroplankton"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What are microscopic benthic invertebrates that dwell in the interstitial spaces between grains of marine sand and sediment called?",
+      "options": [
+        "Meiofauna",
+        "Megafauna",
+        "Pleuston",
+        "Macrobenthos"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What term describes the specialized ecological community of organisms living right at the surface water-air boundary layer?",
+      "options": [
+        "The neuston",
+        "The benthos",
+        "The infauna",
+        "The periphyton"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the average salinity of open-ocean seawater across the globe?",
+      "options": [
+        "About thirty-five practical salinity units",
+        "About twenty-five practical salinity units",
+        "About forty-five practical salinity units",
+        "About fifteen practical salinity units"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which dissolved inorganic ion is by far the most abundant by mass in typical open seawater?",
+      "options": [
+        "Chloride",
+        "Sodium",
+        "Sulfate",
+        "Magnesium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which positively charged dissolved ion is the most abundant cation in open-ocean seawater?",
       "options": [
         "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Potassium",
+        "Calcium",
+        "Strontium"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Which principle states that the major ionic constituents of seawater maintain constant proportions to each other regardless of total salinity?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Forchhammer's principle of constant proportions",
+        "Le Chatelier's equilibrium principle",
+        "The Bernoulli hydrodynamic principle",
+        "Avogadro's gas law"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "What is the ocean depth below which the rate of calcium carbonate supply is matched and exceeded by its dissolution rate?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "The calcite compensation depth",
+        "The pycnocline threshold",
+        "The oxygen minimum horizon",
+        "The critical photic depth"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What is the primary driver of modern ocean acidification observed across world oceans?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The absorption of anthropogenic atmospheric carbon dioxide",
+        "Widespread agricultural nitrogen fertilizer runoff from rivers",
+        "Submarine volcanic eruptions venting hydrochloric gas",
+        "Acid mine drainage dispersing heavy sulfates into coastal seas"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Which chemical species becomes depleted as ocean acidification progresses, making it difficult for calcifying organisms to build shells?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Carbonate ions",
+        "Bicarbonate ions",
+        "Silicate ions",
+        "Sulfate ions"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Why does typical open seawater freeze at approximately minus 1.8 degrees Celsius rather than zero degrees Celsius?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Freezing point depression caused by dissolved salts",
+        "High hydrostatic pressure near the sea surface",
+        "Continuous kinetic motion caused by ocean swells",
+        "The presence of dissolved organic compounds"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "What is the ocean layer, typically between two hundred and one thousand metres, where biological respiration severely depletes dissolved oxygen?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "The oxygen minimum zone",
+        "The benthic nepheloid layer",
+        "The oligotrophic desert",
+        "The hadal trench axis"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "How does the exceptionally high specific heat capacity of seawater influence global weather and planetary climate?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "It allows oceans to store enormous thermal energy, moderating planetary temperature swings",
+        "It prevents warm tropical waters from ever evaporating into atmospheric moisture",
+        "It causes polar sea ice to melt completely during every summer season",
+        "It eliminates temperature gradients between the equator and poles"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What process expels dense, concentrated salt brine into surrounding seawater during the formation of sea ice?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Brine rejection",
+        "Sublimation",
+        "Cryoturbation",
+        "Osmotic pumping"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "What are the two predominant geological origins of dissolved salts present in the global ocean?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Continental rock weathering and hydrothermal fluid emissions",
+        "Meteoritic dust influx and solar wind irradiation",
+        "Volcanic ash fallout and deep glacial scouring",
+        "Bacterial synthesis and cosmic ray spallation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
-      "options": [
-        "79",
-        "92",
-        "11",
-        "17"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
-      "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
-      "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Gold?",
-      "options": [
-        "79",
-        "92",
-        "11",
-        "17"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
-      "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
-      "options": [
-        "H",
-        "He",
-        "C",
-        "N"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Nitrogen?",
-      "options": [
-        "7",
-        "8",
-        "26",
-        "79"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
-      "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
-      "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Hydrogen?",
-      "options": [
-        "1",
-        "2",
-        "6",
-        "7"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
-      "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
-      "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Helium?",
-      "options": [
-        "2",
-        "6",
-        "7",
-        "8"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
-      "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Gold?",
-      "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Gold?",
-      "options": [
-        "79",
-        "92",
-        "11",
-        "17"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
-      "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Iron?",
-      "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Iron?",
-      "options": [
-        "26",
-        "79",
-        "92",
-        "11"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
-      "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
-      "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Nitrogen?",
-      "options": [
-        "7",
-        "8",
-        "26",
-        "79"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
-      "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
-      "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Helium?",
-      "options": [
-        "2",
-        "6",
-        "7",
-        "8"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
-      "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Gold?",
-      "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Chlorine?",
-      "options": [
-        "17",
-        "1",
-        "2",
-        "6"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Which atmospheric gas is the most abundant by volume when dissolved in surface seawater, despite being largely non-reactive biologically?",
       "options": [
         "Nitrogen",
         "Oxygen",
-        "Iron",
-        "Gold"
+        "Carbon dioxide",
+        "Argon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "What was the average pH value of open-ocean surface seawater during the pre-industrial era?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "About 8.2",
+        "About 7.0",
+        "About 6.4",
+        "About 9.1"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "What vital geochemical function does the oceanic carbonate buffer system perform in seawater?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "It resists large swings in pH when acids or bases are added",
+        "It accelerates the precipitous sinking of particulate silica",
+        "It binds free sodium into insoluble halite crusts",
+        "It halts evaporation during hot tropical seasons"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which keystone predator plays a vital role in North Pacific kelp forests by controlling sea urchin populations?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The sea otter",
+        "The harbor seal",
+        "The leopard shark",
+        "The giant Pacific octopus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "What are the photosynthetic single-celled dinoflagellates that live symbiotically inside reef-building coral polyps called?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Zooxanthellae",
+        "Diatoms",
+        "Coccolithophores",
+        "Cyanobacteria"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "What primary environmental stressor triggers mass coral bleaching events on tropical reefs?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Prolonged elevated sea surface temperatures",
+        "Brief dips in surface salinity after rain",
+        "Subsurface volcanic carbon monoxide pulses",
+        "Heavy predation by migratory sea birds"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "What specialized aerial root structures allow mangrove trees to take up oxygen in anaerobic, waterlogged coastal soils?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Pneumatophores",
+        "Haustoria",
+        "Taproots",
+        "Propagules"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which energy-rich inorganic chemical fuels the chemosynthetic primary producers around deep-sea hydrothermal vents?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Hydrogen sulfide",
+        "Ferric oxide",
+        "Methane hydrate",
+        "Nitrous oxide"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Where do giant hydrothermal vent tubeworms, Riftia pachyptila, house their sulfur-oxidizing symbiotic bacteria?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "In the trophosome",
+        "In the plume",
+        "In the coelom",
+        "In the gut"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What are deep-sea ecosystems where methane and hydrogen sulfide seep slowly through sediment without high volcanic heat called?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Cold seeps",
+        "Black smokers",
+        "Guyot vents",
+        "White smokers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Which specialized genus of polychaete worms colonizes sunken whale skeletons on the deep seafloor to extract lipids from bones?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Osedax",
+        "Riftia",
+        "Alvinella",
+        "Nereis"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which biochemical reaction generates visible bioluminescent light in most marine organisms?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The oxidation of luciferin catalyzed by luciferase",
+        "The hydrolysis of rhodopsin by retinal isomerase",
+        "The cleavage of ATP by myosin heavy chains",
+        "The degradation of chlorophyll by oxygen radicals"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Which optical camouflage strategy involves mesopelagic animals emitting light from ventral photophores to match downwelling sunlight?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Counterillumination",
+        "Aposematic coloring",
+        "Disruptive mimicry",
+        "Transparency scattering"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What is the continuous downward shower of organic detritus sinking from surface waters into the deep ocean known as?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Marine snow",
+        "Planktonic dust",
+        "Benthic drift",
+        "Abyssal silt"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "What is the synchronized daily vertical transit of zooplankton and pelagic fish from the deep twilight zone to surface waters at dusk called?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Diel vertical migration",
+        "Seasonal tidal transit",
+        "Geostrophic dispersion",
+        "Anadromous migration"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What creates the false seafloor acoustic reflection known as the deep-scattering layer detected on marine sonars?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Millions of migrating mesopelagic fish and invertebrates with gas-filled swim bladders",
+        "Pockets of trapped subterranean petroleum rising slowly toward the continental slope",
+        "A continuous dense layer of sinking polymetallic sediment suspended in the thermocline",
+        "Submarine methane hydrate bubbles exploding periodically along continental rises"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Which coastal marine ecosystems are recognized as premier blue carbon sinks for their capacity to bury carbon in sediments for millennia?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Mangroves, salt marshes, and seagrass meadows",
+        "Open-ocean pelagic gyres and desert reefs",
+        "Sandy barrier beaches and gravel spits",
+        "Submerged volcanic guyots and ridges"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "How do microscopic coccolithophores influence global ocean chemistry and planetary climate?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "By secreting calcium carbonate plates called coccoliths that sink and export carbon to the deep sea",
+        "By generating massive toxic sulfide slicks that asphyxiate surrounding zooplankton",
+        "By consuming dissolved silica to build dense glassy frustules that rapidly fossilize",
+        "By converting dissolved molecular nitrogen directly into nitrous oxide greenhouse gas"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "What is the largest animal known to have ever existed on Earth, which feeds primarily on Antarctic krill?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "The blue whale",
+        "The fin whale",
+        "The sperm whale",
+        "The whale shark"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which physiological adaptation prevents the blood and tissues of Antarctic notothenioid fish from freezing in sub-zero seawater?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Antifreeze glycoproteins that inhibit ice crystal growth",
+        "Maintaining blood salt levels double that of ambient seawater",
+        "Continuous vigorous muscle shivering to maintain internal heat",
+        "A thick subcutaneous insulating layer of blubber beneath scales"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "What is the primary role of the biological carbon pump in the world ocean?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Transporting biologically fixed organic carbon from the sunlit surface to the deep ocean interior",
+        "Pumping dissolved carbon monoxide from volcanic trenches back into surface waters",
+        "Converting deep-sea methane clathrates into dissolved bicarbonate ions",
+        "Releasing trapped atmospheric carbon dioxide through respiration in coastal estuaries"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Which mineral precipitates give black smoker hydrothermal vent plumes their characteristic dark color?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Iron and copper sulfides",
+        "Calcium carbonate crystals",
+        "Barium sulfate deposits",
+        "Magnesium silicates"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Which compounds are predominantly responsible for the pale precipitates emitted by hydrothermal white smokers?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Compounds of barium, calcium, and silicon",
+        "Pure crystals of copper and nickel",
+        "Heavy deposits of ferric oxyhydroxide",
+        "Amorphous blobs of elemental sulfur"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "To which ancient evolutionary lineage of lobe-finned bony fishes do deep-sea coelacanths belong?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Sarcopterygii",
+        "Actinopterygii",
+        "Chondrichthyes",
+        "Agnatha"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "What chain of biological events commonly creates severe marine dead zones like that in the northern Gulf of Mexico?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Nutrient runoff fuels algal blooms, whose decomposition by aerobic bacteria depletes dissolved oxygen",
+        "Offshore oil seepages coat the surface layer, preventing atmospheric oxygen diffusion into water",
+        "Intense commercial bottom trawling pulverizes all benthic oxygen-producing organisms",
+        "Submarine mud volcanoes release heavy hydrogen cyanide gas that poisons local fisheries"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What are the tides with the greatest tidal range, occurring when the Earth, Moon, and Sun are aligned at new and full moons?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Spring tides",
+        "Neap tides",
+        "Diurnal tides",
+        "Apogean tides"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "What are the tides with the smallest tidal range, occurring when the Moon is in its first or third quarter?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Neap tides",
+        "Spring tides",
+        "Equinoctial tides",
+        "Perigean tides"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What are the geographical points in ocean basins where tidal amplitude is essentially zero, around which cotidal lines rotate?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Amphidromic points",
+        "Cotidal epicenters",
+        "Tidal nodes",
+        "Seiche pivots"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "How does an open-ocean tsunami wave behave physically as it crosses the deep ocean basin?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "As a shallow-water wave because its wavelength is vastly greater than the ocean depth",
+        "As a deep-water wave because its small wave height is dwarfed by water depth",
+        "As a purely acoustic wave governed by the compressibility of seawater",
+        "As an internal gravity wave oscillating within the main thermocline"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What is the physical process whereby a tsunami wave slows down and dramatically increases in height as it enters shallow coastal water?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Shoaling",
+        "Dispersion",
+        "Rarefaction",
+        "Thermal diffraction"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "What are abnormally large, spontaneous ocean surface waves formed by non-linear constructive wave interference called?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Rogue waves",
+        "Internal seiches",
+        "Tidal bores",
+        "Capillary crests"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which sub-surface waves propagate along density interfaces such as the pycnocline within the interior of the water column?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Internal waves",
+        "Capillary waves",
+        "Infragravity waves",
+        "Seismic sea swells"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "What is the primary restoring force acting on small ocean capillary waves with wavelengths under 1.7 centimetres?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Surface tension",
+        "Earth's gravity",
+        "The Coriolis acceleration",
+        "Hydrostatic pressure"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Which historic British naval expedition of 1872 to 1876 laid the scientific foundations of modern oceanography?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "The HMS Challenger expedition",
+        "The HMS Beagle voyage",
+        "The HMS Terror voyage",
+        "The HMS Endeavour expedition"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "In which bathyscaphe did Jacques Piccard and Don Walsh make the first historic human descent to the Challenger Deep in 1960?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "The Trieste",
+        "The Alvin",
+        "The Nautile",
+        "The Archimède"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which international observation network operates thousands of autonomous robotic profiling floats that drift across the global ocean?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The Argo program",
+        "The TOPEX constellation",
+        "The WOCE drifter array",
+        "The GLOSS tide gauge network"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "What standard oceanographic sampling instrument combines Niskin bottles with electronic sensors for conductivity, temperature, and depth?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "A CTD rosette",
+        "A Secchi carousel",
+        "A Nansen sledge",
+        "A bathythermograph winch"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Which simple white circular disk is lowered into ocean water to measure water clarity and the depth of light penetration?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Chlorine?",
-      "options": [
-        "17",
-        "1",
-        "2",
-        "6"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
-      "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Iron?",
-      "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Uranium?",
-      "options": [
-        "92",
-        "11",
-        "17",
-        "1"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
-      "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
-      "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Iron?",
-      "options": [
-        "26",
-        "79",
-        "92",
-        "11"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
-      "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "The Secchi disk",
+        "The Ekman plate",
+        "The Beaufort dial",
+        "The Forel-Ule disc"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1115,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quelle couche océanique se caractérise par une diminution rapide de la température de l'eau avec la profondeur ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "La thermocline",
+          "La halocline",
+          "La pycnocline",
+          "La chimiocline"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quelle couche de l'océan présente un fort gradient vertical de salinité ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "La halocline",
+          "La thermocline",
+          "La lysocline",
+          "La pycnocline"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Comment appelle-t-on la couche océanique où la masse volumique de l'eau augmente le plus rapidement avec la profondeur ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La pycnocline",
+          "La chimiocline",
+          "La zone épipélagique",
+          "La couche de mélange"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quel est le chenal acoustique naturel dans l'océan où la vitesse minimale du son permet aux ondes de parcourir des milliers de kilomètres ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Le canal SOFAR",
+          "La couche d'Ekman",
+          "Le chenal hadal",
+          "La couche limite benthique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Pourquoi le son se focalise-t-il et se propage-t-il sur d'immenses distances dans le canal SOFAR ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "La vitesse du son y atteint un minimum, réfractant les rayons acoustiques vers le centre du chenal",
+          "La salinité y atteint une saturation maximale, éliminant la dispersion des ondes sonores",
+          "La pression hydrostatique y annule complètement l'agitation thermique des sels dissous",
+          "Des nappes denses de plancton y forment des miroirs acoustiques réfléchissants"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quelle est la profondeur maximale généralement atteinte par la zone épipélagique ou euphotique où la photosynthèse est possible ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Environ deux cents mètres",
+          "Environ mille mètres",
+          "Environ cinquante mètres",
+          "Environ quatre mille mètres"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle longueur d'onde de la lumière visible pénètre le plus profondément dans une eau océanique claire ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La lumière bleue",
+          "La lumière rouge",
+          "La lumière jaune",
+          "Le rayonnement infrarouge"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quelle couleur de la lumière solaire visible est absorbée le plus rapidement dans les premiers mètres de la surface de l'océan ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "La lumière rouge",
+          "La lumière bleue",
+          "La lumière verte",
+          "La lumière violette"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "À quelle température l'eau douce pure atteint-elle sa densité maximale, contrairement à l'eau de mer qui se densifie jusqu'au gel ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Quatre degrés Celsius",
+          "Zéro degré Celsius",
+          "Moins deux degrés Celsius",
+          "Huit degrés Celsius"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quelle est la plage de température typique des eaux profondes de l'océan situées sous la thermocline principale ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Entre zéro et trois degrés Celsius",
+          "Entre dix et douze degrés Celsius",
+          "Entre vingt et vingt-cinq degrés Celsius",
+          "Sous moins cinq degrés Celsius"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle pression hydrostatique supplémentaire s'exerce environ tous les dix mètres de descente dans l'océan ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Environ une atmosphère",
+          "Environ dix atmosphères",
+          "Environ un dixième d'atmosphère",
+          "Environ cinq atmosphères"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel phénomène physique fait dévier les ondes acoustiques dans l'eau de mer lorsqu'elles traversent des couches de température et salinité variables ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "La réfraction",
+          "La diffraction",
+          "La raréfaction",
+          "La réverbération"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Comment nomme-t-on le système planétaire de circulation océanique mû par les gradients de densité qui redistribue la chaleur ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "La circulation thermohaline",
+          "Le transport d'Ekman",
+          "La circulation de Hadley",
+          "La circulation de Walker"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quelles sont les deux propriétés physiques de l'eau de mer qui gouvernent principalement sa masse volumique et animent la circulation thermohaline ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "La température et la salinité",
+          "La pression et l'oxygène dissous",
+          "La viscosité et la concentration en chlorophylle",
+          "L'alcalinité et la turbidité"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel grand système de courants transporte des eaux chaudes de surface vers le nord dans l'Atlantique et renvoie des eaux froides en profondeur ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La circulation méridienne de retournement de l'Atlantique",
+          "Le courant circumpolaire antarctique",
+          "Le gyre dipolaire de l'océan Indien",
+          "Le courant décadaire du Pacifique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Comment appelle-t-on le déplacement horizontal net d'eau à angle droit par rapport à la direction du vent dominant ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Le transport d'Ekman",
+          "L'écoulement géostrophique",
+          "La dérive de Stokes",
+          "Le transport de Poiseuille"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Dans l'hémisphère nord, vers quelle direction le transport net d'Ekman s'effectue-t-il par rapport au vent dominant ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "À quatre-vingt-dix degrés vers la droite",
+          "À quatre-vingt-dix degrés vers la gauche",
+          "À quarante-cinq degrés dans l'axe du vent",
+          "À cent quatre-vingts degrés face au vent"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quelle force apparente, causée par la rotation de la Terre, dévie les courants marins vers la droite dans l'hémisphère nord ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "La force de Coriolis",
+          "La force centrifuge",
+          "La force tractrice des marées",
+          "La force de Lorentz"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Comment nomme-t-on les cinq grands systèmes circulaires de courants de surface entraînés par le vent qui dominent les bassins océaniques ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Les gyres océaniques",
+          "Les boucles amphidromiques",
+          "Les tourbillons abyssaux",
+          "Les solitons solitaires"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Pourquoi les courants de bord ouest comme le Gulf Stream et le Kuroshio sont-ils bien plus étroits, profonds et rapides que les courants de bord est ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "L'intensification occidentale due à la variation en latitude du paramètre de Coriolis",
+          "Le frottement benthique accru ralentissant les masses d'eau le long des bordures orientales",
+          "Les alizés équatoriaux générant de vastes barrages sous-marins sur les côtes orientales",
+          "Des volcans sous-marins bloquant le flux septentrional sur les talus orientaux"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel courant marin tourne sans interruption d'ouest en est autour du globe sans être arrêté par aucune masse continentale ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Le courant circumpolaire antarctique",
+          "La dérive nord-atlantique",
+          "Le courant des Aiguilles",
+          "Le contre-courant équatorial"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quel processus océanographique fait remonter des eaux profondes, froides et riches en sels nutritifs vers la couche de surface ensoleillée ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "L'upwelling ou la remontée d'eau",
+          "Le downwelling ou la plongée d'eau",
+          "La subduction",
+          "L'entraînement turbulent"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel mécanisme côtier engendre les grandes zones d'upwelling le long des côtes du Pérou et de la Californie ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Des vents soufflant parallèlement à la côte chassant les eaux de surface vers le large par transport d'Ekman",
+          "Des aquifères d'eau douce souterrains colossaux débouchant au bord du plateau",
+          "De violents mascarets sculptant de profondes vallées sous-marines sur le littoral",
+          "Des barrières de glace en fusion rapide expulsant des courants froids sous-marins"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quel phénomène périodique couplé océan-atmosphère dans le Pacifique tropical entraîne l'affaiblissement des alizés et le réchauffement des eaux orientales ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "L'oscillation australe El Niño",
+          "L'oscillation nord-atlantique",
+          "Le dipôle de l'océan Indien",
+          "L'oscillation décennale du Pacifique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quelle masse d'eau exceptionnellement froide et dense se forme dans les polynies antarctiques et s'étale sur le plancher abyssal mondial ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "L'eau de fond antarctique",
+          "L'eau profonde nord-atlantique",
+          "L'eau intermédiaire méditerranéenne",
+          "L'eau de surface circumpolaire"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Comment nomme-t-on les cellules hélicoïdales de circulation superficielle couplées et contrarotatives alignées avec le vent ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "La circulation de Langmuir",
+          "Les ondes de Kelvin",
+          "Les ondes de Rossby",
+          "La convection de Rayleigh-Bénard"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Comment nomme-t-on la bordure immergée en pente douce d'un continent qui s'étend du rivage jusqu'à la rupture de pente ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le plateau continental",
+          "Le talus continental",
+          "Le glacis continental",
+          "La plaine abyssale"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quel relief bathymétrique abrupt relie le plateau continental peu profond aux grands fonds océaniques ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Le talus continental",
+          "Le glacis continental",
+          "La colline abyssale",
+          "La dorsale médio-océanique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Comment nomme-t-on l'épais prisme de sédiments accumulés au pied du talus continental ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Le glacis continental",
+          "Le canyon sous-marin",
+          "Le bourrelet externe de fosse",
+          "La zone de fracture"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quelles vallées sous-marines d'érosion, souvent creusées par des fleuves anciens et des courants de turbidité, entaillent le talus continental ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Les canyons sous-marins",
+          "Les terrasses de guyots",
+          "Les rifts médio-océaniques",
+          "Les failles transformantes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Comment appelle-t-on les immenses étendues plates et sédimentées des grands fonds océaniques situées entre trois mille et six mille mètres ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Les plaines abyssales",
+          "Les plateaux continentaux",
+          "Les sommets de guyots",
+          "Les bassins arrière-arc"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Comment nomme-t-on la chaîne continue de montagnes volcaniques sous-marines de plus de soixante-cinq mille kilomètres aux frontières divergentes ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Le système des dorsales médio-océaniques",
+          "La ceinture des fosses circum-pacifiques",
+          "La zone de rift continental",
+          "L'alignement volcanique Hawaï-Empereur"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Comment appelle-t-on un volcan sous-marin isolé au sommet aplati par l'érosion des vagues avant son affaissement ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Un guyot",
+          "Un mont sous-marin",
+          "Un atoll",
+          "Un culot volcanique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quelle dépression bathymétrique extrême, située dans la fosse des Mariannes, constitue le point le plus profond de l'océan mondial ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "La fosse Challenger",
+          "La fosse de Milwaukee",
+          "La fosse de Java",
+          "La fosse des Tonga"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quelle est la profondeur maximale approximative mesurée dans la fosse des Mariannes au niveau de l'abîme Challenger ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Environ onze mille mètres",
+          "Environ six mille mètres",
+          "Environ seize mille mètres",
+          "Environ vingt et un mille mètres"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Comment appelle-t-on ces avalanches sous-marines rapides d'eau et de sédiments qui creusent les canyons et déposent des turbidites ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Les courants de turbidité",
+          "Les cascades thermohalines",
+          "Les plongées de Langmuir",
+          "Les avalanches géostrophiques"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Comment nomme-t-on ces concrétions minérales de la taille d'une pomme de terre, riches en manganèse, fer et nickel, éparpillées sur les plaines abyssales ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Les nodules polymétalliques",
+          "Les cheminées de baryte",
+          "Les oolites de phosphate",
+          "Les scories basaltiques"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelles structures rocheuses volcaniques caractéristiques se forment quand du magma basaltique jaillit dans l'eau de mer froide et fige aussitôt ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Les laves en coussins",
+          "Les orgues volcaniques",
+          "Les radeaux de ponces",
+          "Les cordes de lave pahoehoe"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel sédiment biogène des grands fonds se compose principalement des squelettes siliceux microscopiques de diatomées et de radiolaires ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "La boue siliceuse",
+          "La boue calcaire",
+          "L'argile rouge pélagique",
+          "Le till glaciomarin"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Comment nomme-t-on un récif corallien annulaire qui enserre un lagon marin sans île volcanique centrale émergée ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Un atoll",
+          "Un récif barrière",
+          "Un récif frangeant",
+          "Un récif caillebotis"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quelle zone océanique, s'étendant de deux cents à mille mètres de profondeur, est couramment appelée la zone crépusculaire ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "La zone mésopélagique",
+          "La zone épipélagique",
+          "La zone bathypélagique",
+          "La zone abyssopélagique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quelle zone ténébreuse de l'océan ouvert occupe la colonne d'eau entre mille et quatre mille mètres de profondeur ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "La zone bathypélagique",
+          "La zone mésopélagique",
+          "La zone abyssopélagique",
+          "La zone hadopélagique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle zone océanique désigne les profondeurs extrêmes des fosses sous-marines au-delà de six mille mètres ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La zone hadale",
+          "La zone abyssale",
+          "La zone bathyale",
+          "La zone littorale"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Comment nomme-t-on la portion de la colonne d'eau marine pélagique située directement au-dessus du plateau continental ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "La zone néritique",
+          "La zone océanique",
+          "La zone limnétique",
+          "La zone intertidale"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quel domaine écologique global englobe l'ensemble du fond marin, de la zone des embruns jusqu'aux fosses hadales ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "La zone benthique",
+          "La zone pélagique",
+          "Le domaine neustonique",
+          "Le domaine photique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quel terme écologique désigne les organismes marins qui dérivent avec les courants ou nagent trop faiblement pour choisir leur trajectoire ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Le plancton",
+          "Le necton",
+          "Le benthos",
+          "L'épifaune"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel terme désigne les nageurs marins actifs capables de se déplacer librement à contre-courant, tels que les poissons et les cétacés ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le necton",
+          "Le plancton",
+          "Le benthos",
+          "La méiofaune"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Comment appelle-t-on les animaux marins qui vivent fixés ou mobiles à la surface des sédiments ou des roches du fond ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "L'épifaune",
+          "L'endofaune",
+          "La méiofaune",
+          "Le macroplancton"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Comment appelle-t-on les invertébrés benthiques microscopiques qui vivent dans les interstices entre les grains de sable et de sédiment ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "La méiofaune",
+          "La mégafaune",
+          "Le pleuston",
+          "Le macrobenthos"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quel terme désigne la communauté écologique spécialisée d'organismes vivant précisément à l'interface eau-air de surface ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Le neuston",
+          "Le benthos",
+          "L'endofaune",
+          "Le périphyton"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle est la salinité moyenne de l'eau de mer du grand large à travers le monde ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Environ trente-cinq unités pratiques de salinité",
+          "Environ vingt-cinq unités pratiques de salinité",
+          "Environ quarante-cinq unités pratiques de salinité",
+          "Environ quinze unités pratiques de salinité"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel ion inorganique dissous est de loin le plus abondant en masse dans l'eau de mer typique ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Le chlorure",
+          "Le sodium",
+          "Le sulfate",
+          "Le magnésium"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quel ion dissous chargé positivement est le cation le plus abondant dans l'eau de mer du large ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Le sodium",
+          "Le potassium",
+          "Le calcium",
+          "Le strontium"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quel principe affirme que les constituants ioniques majeurs de l'eau de mer conservent des proportions relatives constantes quelle que soit la salinité ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Le principe de Forchhammer sur les proportions constantes",
+          "Le principe d'équilibre de Le Chatelier",
+          "Le principe hydrodynamique de Bernoulli",
+          "La loi des gaz d'Avogadro"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Comment nomme-t-on la profondeur océanique sous laquelle le taux de dissolution du carbonate de calcium égale et dépasse son apport ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La profondeur de compensation des calcites",
+          "Le seuil de la pycnocline",
+          "L'horizon de minimum d'oxygène",
+          "La profondeur photique critique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel est le moteur principal de l'acidification contemporaine observée dans les océans du monde ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "L'absorption du dioxyde de carbone atmosphérique d'origine anthropique",
+          "Le ruissellement fluvial généralisé d'engrais azotés agricoles",
+          "Les éruptions volcaniques sous-marines libérant de l'acide chlorhydrique",
+          "Le drainage minier acide déversant de lourds sulfates sur les côtes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quelle espèce chimique se raréfie au fil de l'acidification océanique, gênant la fabrication des coquilles et squelettes des organismes ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Les ions carbonate",
+          "Les ions bicarbonate",
+          "Les ions silicate",
+          "Les ions sulfate"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Pourquoi l'eau de mer typique gèle-t-elle à environ moins 1,8 degré Celsius plutôt qu'à zéro degré Celsius ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "L'abaissement cryoscopique causé par les sels dissous",
+          "La forte pression hydrostatique près de la surface",
+          "L'agitation cinétique permanente due à la houle",
+          "La présence de substances organiques dissoutes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Comment nomme-t-on la couche océanique, située entre deux cents et mille mètres, où la respiration biologique épuise l'oxygène dissous ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "La zone de minimum d'oxygène",
+          "La couche néphéloïde benthique",
+          "Le désert oligotrophe",
+          "L'axe de fosse hadale"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "De quelle manière la capacité thermique massique très élevée de l'eau de mer influence-t-elle le climat planétaire ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Elle permet aux océans de stocker une énorme énergie thermique, modérant les écarts de température",
+          "Elle empêche les eaux chaudes tropicales de s'évaporer dans l'atmosphère",
+          "Elle entraîne la fonte intégrale de la banquise polaire à chaque été",
+          "Elle élimine les gradients de température entre l'équateur et les pôles"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quel processus rejette une saumure dense et concentrée en sel dans l'eau sous-jacente lors de la formation de la banquise ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "L'expulsion de saumure",
+          "La sublimation",
+          "La cryoturbation",
+          "Le pompage osmotique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quelles sont les deux origines géologiques prédominantes des sels minéraux dissous dans l'océan mondial ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "L'altération des roches continentales et les émissions hydrothermales",
+          "Les apports de poussières météoritiques et le vent solaire",
+          "Les retombées de cendres volcaniques et l'érosion glaciaire",
+          "La synthèse bactérienne et la spallation par rayons cosmiques"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel gaz atmosphérique est le plus abondant en volume une fois dissous dans l'eau de mer de surface, bien que peu réactif biologiquement ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "L'azote",
+          "L'oxygène",
+          "Le dioxyde de carbone",
+          "L'argon"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quelle était la valeur moyenne du pH des eaux de surface de l'océan ouvert à l'ère préindustrielle ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Environ 8,2",
+          "Environ 7,0",
+          "Environ 6,4",
+          "Environ 9,1"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quelle fonction géochimique vitale le système tampon des carbonates remplit-il dans l'eau de mer ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Il atténue les variations brusques de pH lors de l'ajout d'acides ou de bases",
+          "Il accélère la sédimentation rapide de la silice particulaire",
+          "Il piège le sodium libre sous forme de croûtes d'halite insolubles",
+          "Il bloque l'évaporation durant les saisons tropicales chaudes"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quel prédateur clé de voûte joue un rôle protecteur essentiel dans les forêts de kelp du Pacifique Nord en régulant les oursins ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "La loutre de mer",
+          "Le phoque commun",
+          "Le requin-léopard",
+          "La pieuvre géante du Pacifique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Comment nomme-t-on les dinoflagellés unicellulaires photosynthétiques qui vivent en symbiose dans les tissus des coraux bâtisseurs de récifs ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Les zooxanthelles",
+          "Les diatomées",
+          "Les coccolithophores",
+          "Les cyanobactéries"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quel stress environnemental majeur déclenche les épisodes de blanchissement massif des coraux sur les récifs tropicaux ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Des températures de surface de la mer durablement élevées",
+          "De brèves baisses de salinité après de fortes pluies",
+          "Des émissions sous-marines de monoxyde de carbone",
+          "Une prédation intense par des oiseaux marins migrateurs"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quelles racines aériennes spécialisées permettent aux palétuviers de capter l'oxygène dans les sols côtiers gorgés d'eau et anoxiques ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Les pneumatophores",
+          "Les suçoirs",
+          "Les racines pivotantes",
+          "Les propagules"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quel composé chimique inorganique énergétique alimente les producteurs primaires chimiosynthétiques autour des sources hydrothermales profondes ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Le sulfure d'hydrogène",
+          "L'oxyde ferrique",
+          "L'hydrate de méthane",
+          "Le protoxyde d'azote"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Où les vers tubicoles géants des sources hydrothermales, Riftia pachyptila, abritent-ils leurs bactéries symbiotiques sulfoxydantes ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Dans le trophosome",
+          "Dans le panache branchial",
+          "Dans le cœlome",
+          "Dans le tube digestif"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Comment nomme-t-on ces écosystèmes des fonds abyssaux où le méthane et les sulfures suintent lentement sans chaleur volcanique extrême ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Les suintements froids",
+          "Les fumeurs noirs",
+          "Les évents de guyots",
+          "Les fumeurs blancs"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quel genre spécialisé de vers polychètes colonise les squelettes de baleines coulés au fond des mers pour puiser les lipides des os ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Les vers Osedax",
+          "Les vers Riftia",
+          "Les vers Alvinella",
+          "Les néréis"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quelle réaction biochimique produit de la lumière bioluminescente visible chez la plupart des organismes marins ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "L'oxydation de la luciférine catalysée par la luciférase",
+          "L'hydrolyse de la rhodopsine par la rétinal-isomérase",
+          "Le clivage de l'ATP par les chaînes lourdes de myosine",
+          "La dégradation de la chlorophylle par les radicaux oxygénés"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quelle stratégie de camouflage optique voit les animaux mésopélagiques émettre de la lumière ventrale pour égaler la clarté descendante ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La contre-illumination",
+          "La coloration aposématique",
+          "Le mimétisme disruptif",
+          "La dispersion transparente"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Comment nomme-t-on la chute continue de détritus organiques qui descend de la surface vers les grands fonds marins ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "La neige marine",
+          "La poussière planctonique",
+          "La dérive benthique",
+          "Le limon abyssal"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Comment appelle-t-on le déplacement vertical synchronisé quotidien du zooplancton et des poissons montant en surface au crépuscule ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "La migration verticale nycthémérale",
+          "Le transit saisonnier des marées",
+          "La dispersion géostrophique",
+          "La migration anadrome"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Qu'est-ce qui produit ce faux écho acoustique de fond marin nommé couche diffusante profonde sur les sonars ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Des millions de poissons et d'invertébrés mésopélagiques munis de vessies natatoires",
+          "Des poches de pétrole sous-marin montant lentement vers la rupture de pente",
+          "Une nappe dense continue de particules polymétalliques en suspension",
+          "Des bulles d'hydrate de méthane éclatant le long des glacis continentaux"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quels écosystèmes marins côtiers sont reconnus comme des puits majeurs de carbone bleu pour leur enfouissement sédimentaire millénaire ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Les mangroves, les marais salants et les herbiers marins",
+          "Les gyres pélagiques du large et les récifs désertiques",
+          "Les plages sableuses et les flèches de graviers",
+          "Les guyots et les dorsales volcaniques sous-marines"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "De quelle façon les coccolithophores microscopiques influencent-ils la chimie des océans et le climat de la planète ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "En sécrétant des plaques de carbonate de calcium qui coulent et exportent du carbone vers les abysses",
+          "En produisant des nappes toxiques de sulfures qui asphyxient le zooplancton environnant",
+          "En consommant la silice dissoute pour bâtir des frustules de verre qui fossilisent",
+          "En convertissant l'azote dissous directement en protoxyde d'azote gazeux à effet de serre"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quel est le plus grand animal connu ayant jamais vécu sur Terre, qui se nourrit principalement de krill antarctique ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "La baleine bleue",
+          "Le rorqual commun",
+          "Le grand cachalot",
+          "Le requin-baleine"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelle adaptation physiologique empêche le sang et les tissus des poissons notothénioïdes antarctiques de geler dans l'eau sous zéro ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Des glycoprotéines antigel qui inhibent la croissance des cristaux de glace",
+          "Un taux de sels sanguins maintenu au double de celui de l'eau environnante",
+          "Des frissons musculaires permanents produisant une chaleur endogène",
+          "Une épaisse couche de graisse sous-cutanée protectrice sous les écailles"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel est le rôle principal de la pompe biologique de carbone dans l'océan mondial ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Transférer le carbone organique fixé par les êtres vivants de la surface vers l'océan profond",
+          "Refouler le monoxyde de carbone des fosses volcaniques vers les eaux de surface",
+          "Convertir les clathrates de méthane abyssaux en ions bicarbonate dissous",
+          "Libérer le dioxyde de carbone atmosphérique par la respiration des estuaires côtiers"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quels minéraux précipités confèrent aux panaches des fumeurs noirs hydrothermaux leur teinte sombre caractéristique ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Les sulfures de fer et de cuivre",
+          "Les cristaux de carbonate de calcium",
+          "Les dépôts de sulfate de baryum",
+          "Les silicates de magnésium"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quels composés sont principalement responsables des précipités clairs rejetés par les fumeurs blancs hydrothermaux ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Des composés de baryum, de calcium et de silicium",
+          "Des cristaux purs de cuivre et de nickel",
+          "De lourds dépôts d'oxyhydroxyde ferrique",
+          "Des amas amorphes de soufre élémentaire"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "À quelle lignée évolutive ancienne de poissons à nageoires charnues les cœlacanthes des grands fonds appartiennent-ils ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Les sarcoptérygiens",
+          "Les actinoptérygiens",
+          "Les chondrichtyens",
+          "Les agnathes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel enchaînement biologique crée couramment de graves zones mortes marines comme dans le nord du golfe du Mexique ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "L'apport d'engrais engendre des proliférations d'algues dont la décomposition bactérienne épuise l'oxygène",
+          "Des suintements d'hydrocarbures étalent un film empêchant l'oxygène de l'air de se dissoudre",
+          "Le chalutage de fond intensif pulvérise les organismes benthiques producteurs d'oxygène",
+          "Des volcans de boue sous-marins émettent du cyanure d'hydrogène qui asphyxie la faune"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Comment nomme-t-on les marées de plus grande amplitude, qui surviennent quand la Terre, la Lune et le Soleil sont alignés ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Les marées de vives-eaux",
+          "Les marées de mortes-eaux",
+          "Les marées diurnes",
+          "Les marées d'apogée"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Comment appelle-t-on les marées de plus faible amplitude, observées quand la Lune est en quadrature à son premier ou dernier quartier ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Les marées de mortes-eaux",
+          "Les marées de vives-eaux",
+          "Les marées d'équinoxe",
+          "Les marées de périgée"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Comment appelle-t-on les points nodaux dans les bassins océaniques où le marnage est quasi nul et autour desquels tournent les marées ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Les points amphidromiques",
+          "Les épicentres cotidaux",
+          "Les nœuds de marée",
+          "Les pivots de seiche"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Comment une onde de tsunami en plein large se comporte-t-elle physiquement en traversant le bassin océanique profond ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Comme une onde en eau peu profonde car sa longueur d'onde est bien supérieure à la profondeur",
+          "Comme une onde en eau profonde car sa faible cambrure est négligeable devant la profondeur",
+          "Comme une onde acoustique pure gouvernée par la compressibilité de l'eau de mer",
+          "Comme une onde interne oscillant au sein de la thermocline principale"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quel phénomène physique fait ralentir une onde de tsunami tout en augmentant spectaculairement sa hauteur en arrivant sur la côte ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "La surélévation par haut-fond ou shoaling",
+          "La dispersion",
+          "La raréfaction",
+          "La diffraction thermique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Comment nomme-t-on ces vagues de surface géantes et soudaines formées par interférence constructive non linéaire ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Les vagues scélérates",
+          "Les seiches internes",
+          "Les mascarets",
+          "Les crêtes capillaires"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quelles ondes sous-marines se propagent le long des discontinuités de densité comme la pycnocline au sein de la colonne d'eau ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Les ondes internes",
+          "Les ondes capillaires",
+          "Les ondes infragravitaires",
+          "Les houles sismiques"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quelle est la principale force de rappel qui s'exerce sur les petites ondelettes capillaires de moins de 1,7 centimètre ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La tension superficielle",
+          "La gravité terrestre",
+          "L'accélération de Coriolis",
+          "La pression hydrostatique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quelle expédition navale britannique historique de 1872 à 1876 a posé les fondations scientifiques de l'océanographie moderne ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "L'expédition du HMS Challenger",
+          "Le voyage du HMS Beagle",
+          "Le voyage du HMS Terror",
+          "L'expédition du HMS Endeavour"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "À bord de quel bathyscaphe Jacques Piccard et Don Walsh ont-ils accompli la première descente humaine dans la fosse Challenger en 1960 ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Le Trieste",
+          "L'Alvin",
+          "Le Nautile",
+          "L'Archimède"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quel réseau international d'observation déploie des milliers de flotteurs robotisés autonomes profilant l'océan mondial ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Le programme Argo",
+          "La constellation TOPEX",
+          "Le réseau de dériveurs WOCE",
+          "Le réseau marégraphique GLOSS"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel ensemble d'échantillonnage océanographique associe des bouteilles de Niskin à des capteurs de conductivité, température et profondeur ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Une rosette CTD",
+          "Un carrousel de Secchi",
+          "Un traîneau de Nansen",
+          "Un treuil bathythermographe"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel disque blanc circulaire est immergé dans l'eau de mer pour mesurer la transparence et la profondeur de pénétration lumineuse ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Le disque de Secchi",
+          "Le plateau d'Ekman",
+          "Le cadran de Beaufort",
+          "Le disque de Forel-Ule"
         ]
       }
     ]

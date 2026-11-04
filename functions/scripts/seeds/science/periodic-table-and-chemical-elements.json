@@ -1,356 +1,911 @@
 {
   "name": "Periodic Table & Chemical Elements",
+  "nameFr": "Tableau Périodique et Éléments Chimiques",
   "slug": "periodic-table-and-chemical-elements",
   "category": "science",
+  "tags": [
+    "chemistry",
+    "elements"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.621Z",
+  "created_at": "2026-11-03T01:22:02.559Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "In which year did Dmitri Mendeleev present his first periodic table of the elements?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "In 1869",
+        "In 1789",
+        "In 1905",
+        "In 1932"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "By which property did Mendeleev mainly order the elements in his 1869 table?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Atomic weight",
+        "Atomic number",
+        "Number of neutrons",
+        "Date of discovery"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Mendeleev left a gap for 'eka-aluminium'. Under which name was this element later discovered?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Gallium",
+        "Germanium",
+        "Scandium",
+        "Indium"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Which element turned out to be Mendeleev's predicted 'eka-silicon'?",
       "options": [
-        "Uranium",
+        "Germanium",
+        "Gallium",
+        "Arsenic",
+        "Selenium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element matched Mendeleev's predicted 'eka-boron'?",
+      "options": [
+        "Scandium",
+        "Yttrium",
+        "Titanium",
+        "Gallium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which French chemist discovered gallium in 1875, confirming one of Mendeleev's predictions?",
+      "options": [
+        "Paul-Émile Lecoq de Boisbaudran",
+        "Henri Moissan",
+        "Antoine Lavoisier",
+        "Louis Pasteur"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which German chemist discovered germanium in 1886?",
+      "options": [
+        "Clemens Winkler",
+        "Robert Bunsen",
+        "Fritz Haber",
+        "Justus von Liebig"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which British physicist used X-ray spectra in 1913 to show that elements should be ordered by atomic number?",
+      "options": [
+        "Henry Moseley",
+        "Ernest Rutherford",
+        "J. J. Thomson",
+        "William Crookes"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Henry Moseley was killed in 1915 during which First World War campaign?",
+      "options": [
+        "The Gallipoli campaign",
+        "The Battle of the Somme",
+        "The Battle of Verdun",
+        "The Battle of Jutland"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which German chemist grouped similar elements in 'triads', such as chlorine, bromine and iodine?",
+      "options": [
+        "Johann Wolfgang Döbereiner",
+        "Lothar Meyer",
+        "August Kekulé",
+        "Robert Bunsen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which English chemist compared the periodicity of the elements to musical octaves in the 1860s?",
+      "options": [
+        "John Newlands",
+        "John Dalton",
+        "Humphry Davy",
+        "William Prout"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which American chemist proposed in the 1940s that the heaviest elements form an actinide series below the lanthanides?",
+      "options": [
+        "Glenn T. Seaborg",
+        "Ernest Lawrence",
+        "Enrico Fermi",
+        "Linus Pauling"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element was named after Glenn Seaborg while he was still alive?",
+      "options": [
+        "Seaborgium",
+        "Lawrencium",
+        "Rutherfordium",
+        "Bohrium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element, number 101, honours the creator of the periodic table?",
+      "options": [
+        "Mendelevium",
+        "Nobelium",
+        "Lawrencium",
+        "Einsteinium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The year 2019 was proclaimed International Year of the Periodic Table to mark which anniversary?",
+      "options": [
+        "The 150th anniversary of Mendeleev's table",
+        "The bicentenary of Dalton's atomic theory",
+        "The centenary of the discovery of the neutron",
+        "The 50th anniversary of the first synthetic element"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What does the acronym IUPAC stand for?",
+      "options": [
+        "International Union of Pure and Applied Chemistry",
+        "International Union of Physics and Chemistry",
+        "Institute of Universal Periodic and Atomic Chemistry",
+        "International Unit for Particles and Atomic Constants"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Scottish chemist won the 1904 Nobel Prize in Chemistry for discovering the noble gases?",
+      "options": [
+        "William Ramsay",
+        "Joseph Black",
+        "James Dewar",
+        "Lord Kelvin"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How many chemical elements are officially named and confirmed in the periodic table today?",
+      "options": [
+        "One hundred and eighteen",
+        "One hundred and twelve",
+        "One hundred and twenty-four",
+        "Ninety-two"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What are the vertical columns of the periodic table called?",
+      "options": [
+        "Groups",
+        "Periods",
+        "Blocks",
+        "Shells"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Lithium, sodium and potassium belong to which family of elements?",
+      "options": [
+        "The alkali metals",
+        "The alkaline earth metals",
+        "The transition metals",
+        "The halogens"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Beryllium, magnesium, calcium and strontium belong to which family?",
+      "options": [
+        "The alkaline earth metals",
+        "The alkali metals",
+        "The rare-earth elements",
+        "The post-transition metals"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The word 'halogen', used for group 17, comes from Greek words meaning what?",
+      "options": [
+        "Salt former",
+        "Light bearer",
+        "Acid maker",
+        "Heavy stone"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the IUPAC group number of the noble gases?",
+      "options": [
+        "Group 18",
+        "Group 1",
+        "Group 8",
+        "Group 16"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The lanthanides and actinides make up which block of the periodic table?",
+      "options": [
+        "The f-block",
+        "The d-block",
+        "The s-block",
+        "The p-block"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Although placed in group 18, helium's electron configuration technically belongs to which block?",
+      "options": [
+        "The s-block",
+        "The p-block",
+        "The d-block",
+        "The f-block"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Together with the fifteen lanthanides, which two elements make up the rare-earth elements?",
+      "options": [
+        "Scandium and yttrium",
+        "Thorium and uranium",
+        "Titanium and zirconium",
+        "Gallium and indium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element sits at the top of group 1 but is not an alkali metal?",
+      "options": [
+        "Hydrogen",
+        "Helium",
+        "Lithium",
+        "Boron"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which of these elements is classed as a metalloid?",
+      "options": [
+        "Silicon",
         "Sodium",
+        "Sulfur",
+        "Scandium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which noble gas gives classic advertising tubes their red-orange glow?",
+      "options": [
+        "Neon",
+        "Argon",
+        "Xenon",
+        "Krypton"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which noble gas makes up nearly 1% of Earth's atmosphere?",
+      "options": [
+        "Argon",
+        "Neon",
+        "Helium",
+        "Krypton"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element is the most electronegative?",
+      "options": [
+        "Fluorine",
+        "Oxygen",
         "Chlorine",
+        "Nitrogen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The most widely used electronegativity scale is named after which chemist?",
+      "options": [
+        "Linus Pauling",
+        "Robert Mulliken",
+        "Gilbert Lewis",
+        "Svante Arrhenius"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How does atomic radius generally change from left to right across a period?",
+      "options": [
+        "It decreases",
+        "It increases",
+        "It stays the same",
+        "It doubles at each step"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element has the highest first ionisation energy of all?",
+      "options": [
+        "Helium",
+        "Fluorine",
+        "Neon",
         "Hydrogen"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Why do the alkali metals become more reactive going down the group?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "The outer electron is further from the nucleus and easier to lose",
+        "The atoms gain extra outer electrons",
+        "The nucleus holds fewer protons",
+        "The atoms become smaller and denser"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which halogen is a dark solid at room temperature that gives off a violet vapour?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "Iodine",
+        "Bromine",
+        "Chlorine",
+        "Astatine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What is the chemical symbol for sodium?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Na",
+        "So",
+        "Sd",
+        "Sn"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Which element has the chemical symbol K, from the Latin kalium?",
       "options": [
-        "Iron",
+        "Potassium",
+        "Krypton",
+        "Calcium",
+        "Cobalt"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element has the chemical symbol Au?",
+      "options": [
         "Gold",
+        "Silver",
+        "Aluminium",
+        "Argon"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country's name comes from the same Latin word as silver's symbol Ag?",
+      "options": [
+        "Argentina",
+        "Armenia",
+        "Algeria",
+        "Angola"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Lead's symbol Pb comes from the Latin plumbum. Which English trade name shares this root?",
+      "options": [
+        "Plumber",
+        "Plasterer",
+        "Potter",
+        "Pewterer"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Mercury's symbol Hg comes from hydrargyrum. What does this Greek-derived name mean?",
+      "options": [
+        "Water silver",
+        "Heavy water",
+        "Quick fire",
+        "Shining dawn"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The name 'tungsten' comes from Swedish words meaning what?",
+      "options": [
+        "Heavy stone",
+        "White metal",
+        "Wolf's foam",
+        "Hard iron"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element has the chemical symbol Sb, from the Latin stibium?",
+      "options": [
+        "Antimony",
+        "Bismuth",
+        "Strontium",
+        "Selenium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Copper's Latin name cuprum, behind its symbol Cu, refers to which island?",
+      "options": [
+        "Cyprus",
+        "Crete",
+        "Sardinia",
+        "Sicily"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element is named after Scandinavia?",
+      "options": [
+        "Scandium",
+        "Thulium",
+        "Ytterbium",
+        "Holmium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Holmium takes its name from the Latin name of which city?",
+      "options": [
+        "Stockholm",
+        "Helsinki",
+        "Oslo",
+        "Copenhagen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Lutetium is named after Lutetia, the Roman name of which city?",
+      "options": [
+        "Paris",
+        "Lyon",
+        "London",
+        "Lisbon"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Polonium was named after which country?",
+      "options": [
+        "Poland",
+        "Portugal",
+        "Prussia",
+        "Bohemia"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Element 96, curium, honours which scientists?",
+      "options": [
+        "Marie and Pierre Curie",
+        "Irène and Frédéric Joliot-Curie",
+        "Otto Hahn and Lise Meitner",
+        "Ernest Rutherford and Frederick Soddy"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Einsteinium and fermium were first identified in debris from what?",
+      "options": [
+        "The first hydrogen bomb test",
+        "A meteorite impact",
+        "A nuclear reactor meltdown",
+        "A supernova observation"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element honours the Austrian-born physicist who helped explain nuclear fission?",
+      "options": [
+        "Meitnerium",
+        "Hassium",
+        "Bohrium",
+        "Fermium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In 1868, where was helium first detected?",
+      "options": [
+        "In the spectrum of the Sun",
+        "In natural gas wells",
+        "In the air of a mine",
+        "In volcanic hot springs"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which French chemist gave oxygen its name?",
+      "options": [
+        "Antoine Lavoisier",
+        "Joseph-Louis Gay-Lussac",
+        "Claude Berthollet",
+        "Louis-Nicolas Vauquelin"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Chlorine's name comes from a Greek word describing what?",
+      "options": [
+        "Its pale green colour",
+        "Its sharp smell",
+        "Its ability to bleach",
+        "Its presence in sea salt"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Bromine's name comes from a Greek word meaning what?",
+      "options": [
+        "Stench",
+        "Brown",
+        "Liquid",
+        "Sea"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Technetium's name comes from a Greek word meaning what?",
+      "options": [
+        "Artificial",
+        "Skilful",
+        "Hidden",
+        "Unstable"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Neptunium and plutonium continued a planetary naming pattern begun by which element?",
+      "options": [
         "Uranium",
+        "Mercury",
+        "Thorium",
+        "Cerium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element's name comes from the German 'Kobold', a mischievous goblin of the mines?",
+      "options": [
+        "Cobalt",
+        "Nickel",
+        "Bismuth",
+        "Zinc"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In 1669, the Hamburg alchemist Hennig Brand discovered phosphorus by processing what?",
+      "options": [
+        "Urine",
+        "Bones",
+        "Sea water",
+        "Wood ash"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In 1807, Humphry Davy first isolated sodium and potassium using which technique?",
+      "options": [
+        "Electrolysis",
+        "Distillation",
+        "Smelting with charcoal",
+        "Fractional crystallisation"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which two chemists independently discovered oxygen in the 1770s?",
+      "options": [
+        "Carl Wilhelm Scheele and Joseph Priestley",
+        "Henry Cavendish and John Dalton",
+        "Antoine Lavoisier and Claude Berthollet",
+        "Humphry Davy and Michael Faraday"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which French chemist first isolated fluorine in 1886?",
+      "options": [
+        "Henri Moissan",
+        "Henri Becquerel",
+        "Marcellin Berthelot",
+        "Paul Sabatier"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Besides polonium, which element did Marie and Pierre Curie discover in 1898?",
+      "options": [
+        "Radium",
+        "Radon",
+        "Uranium",
+        "Actinium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Who discovered radioactivity in 1896 while studying uranium salts?",
+      "options": [
+        "Henri Becquerel",
+        "Wilhelm Röntgen",
+        "Pierre Curie",
+        "Ernest Rutherford"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Nihonium, element 113, was the first element discovered in which Asian country?",
+      "options": [
+        "Japan",
+        "China",
+        "South Korea",
+        "India"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Element 117, tennessine, is named after which US state?",
+      "options": [
+        "Tennessee",
+        "Texas",
+        "California",
+        "Kentucky"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element has the highest atomic number of all named elements?",
+      "options": [
+        "Oganesson",
+        "Tennessine",
+        "Livermorium",
+        "Moscovium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Moscovium, element 115, is named after what?",
+      "options": [
+        "The Moscow region",
+        "Moscow State University",
+        "The Moskva River",
+        "A Soviet physicist named Moskov"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which year did IUPAC approve the names nihonium, moscovium, tennessine and oganesson?",
+      "options": [
+        "In 2016",
+        "In 2006",
+        "In 1999",
+        "In 2022"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Element 105, dubnium, is named after a Russian town that hosts which institution?",
+      "options": [
+        "The Joint Institute for Nuclear Research",
+        "The Kurchatov Institute",
+        "The Russian Academy of Sciences",
+        "The Baikonur Cosmodrome"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Darmstadtium, element 110, is named after the German city that hosts which laboratory?",
+      "options": [
+        "The GSI Helmholtz Centre for Heavy Ion Research",
+        "CERN",
+        "The Max Planck Institute for Chemistry",
+        "The DESY synchrotron"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What name is given to a predicted region of relatively longer-lived superheavy nuclei?",
+      "options": [
+        "The island of stability",
+        "The valley of decay",
+        "The belt of nuclides",
+        "The sea of instability"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Of the four element names approved in 2016, which one honours a person rather than a place?",
+      "options": [
+        "Oganesson",
+        "Nihonium",
+        "Moscovium",
+        "Tennessine"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Isotopes of the same element differ in their number of which particle?",
+      "options": [
+        "Neutrons",
+        "Protons",
+        "Electrons",
+        "Photons"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the name of the hydrogen isotope with one proton and one neutron?",
+      "options": [
+        "Deuterium",
+        "Tritium",
+        "Protium",
+        "Helium-3"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The unified atomic mass unit is defined as one-twelfth of the mass of an atom of which isotope?",
+      "options": [
+        "Carbon-12",
+        "Hydrogen-1",
+        "Oxygen-16",
+        "Helium-4"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element has the largest number of stable isotopes, with ten?",
+      "options": [
+        "Tin",
+        "Lead",
+        "Iron",
+        "Xenon"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which metal is liquid at a standard room temperature of about 20 °C?",
+      "options": [
+        "Mercury",
+        "Gallium",
+        "Lead",
         "Sodium"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Which is the only non-metallic element that is liquid at room temperature?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Sodium?",
-      "options": [
-        "11",
-        "17",
-        "1",
-        "2"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
-      "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
-      "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Uranium?",
-      "options": [
-        "92",
-        "11",
-        "17",
-        "1"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
-      "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Iron?",
-      "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Gold?",
-      "options": [
-        "79",
-        "92",
-        "11",
-        "17"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
-      "options": [
-        "Sodium",
+        "Bromine",
+        "Iodine",
         "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Phosphorus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Which metal has the highest melting point, at about 3,400 °C?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Oxygen?",
-      "options": [
-        "8",
-        "26",
-        "79",
-        "92"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
-      "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
-      "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Nitrogen?",
-      "options": [
-        "7",
-        "8",
-        "26",
-        "79"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
-      "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
-      "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Sodium?",
-      "options": [
-        "11",
-        "17",
-        "1",
-        "2"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
-      "options": [
-        "Oxygen",
+        "Tungsten",
         "Iron",
+        "Platinum",
+        "Titanium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element is generally cited as the densest naturally occurring element?",
+      "options": [
+        "Osmium",
+        "Lead",
         "Gold",
         "Uranium"
       ],
@@ -358,749 +913,199 @@
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Iodine is essential for making the hormones of which gland?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "The thyroid",
+        "The pancreas",
+        "The adrenal glands",
+        "The pituitary"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
-      "options": [
-        "11",
-        "17",
-        "1",
-        "2"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
-      "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Iron?",
-      "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Iron?",
-      "options": [
-        "26",
-        "79",
-        "92",
-        "11"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Which element was released as a poison gas in the first large-scale gas attack at Ypres in 1915?",
       "options": [
         "Chlorine",
+        "Fluorine",
+        "Bromine",
+        "Nitrogen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The Washington Monument is capped with a small pyramid of which metal, a precious rarity when installed in 1884?",
+      "options": [
+        "Aluminium",
+        "Platinum",
+        "Titanium",
+        "Silver"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Bronze is chiefly an alloy of copper and which other element?",
+      "options": [
+        "Tin",
+        "Zinc",
+        "Iron",
+        "Nickel"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element is the most abundant in the universe?",
+      "options": [
         "Hydrogen",
         "Helium",
+        "Oxygen",
         "Carbon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Which element is the second most abundant in the universe?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Carbon?",
-      "options": [
-        "6",
-        "7",
-        "8",
-        "26"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
-      "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
-      "options": [
-        "H",
-        "He",
-        "C",
-        "N"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Nitrogen?",
-      "options": [
-        "7",
-        "8",
-        "26",
-        "79"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
-      "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
-      "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Sodium?",
-      "options": [
-        "11",
-        "17",
-        "1",
-        "2"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
-      "options": [
-        "Nitrogen",
+        "Helium",
         "Oxygen",
-        "Iron",
-        "Gold"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
-      "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Chlorine?",
-      "options": [
-        "17",
-        "1",
-        "2",
-        "6"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
-      "options": [
-        "Helium",
         "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Neon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
-      "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Iron?",
-      "options": [
-        "26",
-        "79",
-        "92",
-        "11"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
-      "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Helium?",
-      "options": [
-        "He",
-        "C",
-        "N",
-        "O"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Iron?",
-      "options": [
-        "26",
-        "79",
-        "92",
-        "11"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
-      "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Helium?",
-      "options": [
-        "He",
-        "C",
-        "N",
-        "O"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Nitrogen?",
-      "options": [
-        "7",
-        "8",
-        "26",
-        "79"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
-      "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
-      "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Sodium?",
-      "options": [
-        "11",
-        "17",
-        "1",
-        "2"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Which element is the most abundant by mass in Earth's crust?",
       "options": [
         "Oxygen",
+        "Silicon",
         "Iron",
-        "Gold",
-        "Uranium"
+        "Aluminium"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Which is the most abundant metal in Earth's crust?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Uranium?",
-      "options": [
-        "92",
-        "11",
-        "17",
-        "1"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
-      "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
-      "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Iron?",
-      "options": [
-        "26",
-        "79",
-        "92",
-        "11"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
-      "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
-      "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Iron?",
-      "options": [
-        "26",
-        "79",
-        "92",
-        "11"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
-      "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
-      "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Nitrogen?",
-      "options": [
-        "7",
-        "8",
-        "26",
-        "79"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
-      "options": [
+        "Aluminium",
         "Iron",
-        "Gold",
-        "Uranium",
+        "Calcium",
         "Sodium"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Considering the whole planet, core included, which element makes up the largest share of Earth's mass?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Hydrogen?",
-      "options": [
-        "1",
-        "2",
-        "6",
-        "7"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
-      "options": [
-        "Nitrogen",
-        "Oxygen",
         "Iron",
-        "Gold"
+        "Oxygen",
+        "Silicon",
+        "Magnesium"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Which element accounts for the largest share of the human body's mass?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Uranium?",
-      "options": [
-        "92",
-        "11",
-        "17",
-        "1"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
-      "options": [
-        "Helium",
+        "Oxygen",
         "Carbon",
-        "Nitrogen",
-        "Oxygen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
-      "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Oxygen?",
-      "options": [
-        "8",
-        "26",
-        "79",
-        "92"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
-      "options": [
-        "Chlorine",
         "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Nitrogen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which naturally occurring element is often cited as the rarest in Earth's crust?",
+      "options": [
+        "Astatine",
+        "Francium",
+        "Rhenium",
+        "Iridium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which is the lightest element that has no stable isotope?",
+      "options": [
+        "Technetium",
+        "Promethium",
+        "Polonium",
+        "Radon"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which is the only lanthanide with no stable isotope?",
+      "options": [
+        "Promethium",
+        "Europium",
+        "Gadolinium",
+        "Lutetium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Since bismuth-209 was shown in 2003 to be very slightly radioactive, which is the heaviest element with stable isotopes?",
+      "options": [
+        "Lead",
+        "Gold",
+        "Mercury",
+        "Thallium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which radioactive element was used to poison the former Russian agent Alexander Litvinenko in London in 2006?",
+      "options": [
+        "Polonium",
+        "Plutonium",
+        "Thallium",
+        "Caesium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The 'Radium Girls' were poisoned in the 1920s while painting what with radium?",
+      "options": [
+        "Luminous watch dials",
+        "Porcelain dolls",
+        "Medical X-ray plates",
+        "Glow-in-the-dark road signs"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element has the highest atomic number found in significant amounts in nature?",
+      "options": [
+        "Uranium",
+        "Plutonium",
+        "Lead",
+        "Thorium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which slightly radioactive element is named after the Norse god of thunder?",
+      "options": [
+        "Thorium",
+        "Vanadium",
+        "Tantalum",
+        "Promethium"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "En quelle année Dmitri Mendeleïev présenta-t-il son premier tableau périodique des éléments ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "En 1869",
+          "En 1789",
+          "En 1905",
+          "En 1932"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Selon quelle propriété Mendeleïev ordonna-t-il principalement les éléments dans son tableau de 1869 ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "La masse atomique",
+          "Le numéro atomique",
+          "Le nombre de neutrons",
+          "La date de découverte"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Mendeleïev laissa une case vide pour l'« éka-aluminium ». Sous quel nom cet élément fut-il découvert plus tard ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Le gallium",
+          "Le germanium",
+          "Le scandium",
+          "L'indium"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quel élément s'est révélé être l'« éka-silicium » prédit par Mendeleïev ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Le germanium",
+          "Le gallium",
+          "L'arsenic",
+          "Le sélénium"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel élément correspondait à l'« éka-bore » prédit par Mendeleïev ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Le scandium",
+          "L'yttrium",
+          "Le titane",
+          "Le gallium"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quel chimiste français découvrit le gallium en 1875, confirmant l'une des prédictions de Mendeleïev ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Paul-Émile Lecoq de Boisbaudran",
+          "Henri Moissan",
+          "Antoine Lavoisier",
+          "Louis Pasteur"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel chimiste allemand découvrit le germanium en 1886 ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Clemens Winkler",
+          "Robert Bunsen",
+          "Fritz Haber",
+          "Justus von Liebig"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quel physicien britannique utilisa les spectres de rayons X en 1913 pour montrer que les éléments doivent être classés par numéro atomique ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Henry Moseley",
+          "Ernest Rutherford",
+          "J. J. Thomson",
+          "William Crookes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Henry Moseley fut tué en 1915 au cours de quelle campagne de la Première Guerre mondiale ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "La campagne des Dardanelles",
+          "La bataille de la Somme",
+          "La bataille de Verdun",
+          "La bataille du Jutland"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quel chimiste allemand regroupa des éléments semblables en « triades », comme le chlore, le brome et l'iode ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Johann Wolfgang Döbereiner",
+          "Lothar Meyer",
+          "August Kekulé",
+          "Robert Bunsen"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel chimiste anglais compara la périodicité des éléments aux octaves musicales dans les années 1860 ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "John Newlands",
+          "John Dalton",
+          "Humphry Davy",
+          "William Prout"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel chimiste américain proposa dans les années 1940 que les éléments les plus lourds forment une série des actinides sous les lanthanides ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Glenn T. Seaborg",
+          "Ernest Lawrence",
+          "Enrico Fermi",
+          "Linus Pauling"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quel élément fut nommé d'après Glenn Seaborg de son vivant ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Le seaborgium",
+          "Le lawrencium",
+          "Le rutherfordium",
+          "Le bohrium"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quel élément, le numéro 101, rend hommage au créateur du tableau périodique ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Le mendélévium",
+          "Le nobélium",
+          "Le lawrencium",
+          "L'einsteinium"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "L'année 2019 fut proclamée Année internationale du tableau périodique pour célébrer quel anniversaire ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Les 150 ans du tableau de Mendeleïev",
+          "Le bicentenaire de la théorie atomique de Dalton",
+          "Le centenaire de la découverte du neutron",
+          "Les 50 ans du premier élément synthétique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Que signifie le sigle anglais IUPAC, en français UICPA ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Union internationale de chimie pure et appliquée",
+          "Union internationale de physique et de chimie",
+          "Institut universel de chimie périodique et atomique",
+          "Unité internationale des particules et constantes atomiques"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quel chimiste écossais reçut le prix Nobel de chimie 1904 pour la découverte des gaz nobles ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "William Ramsay",
+          "Joseph Black",
+          "James Dewar",
+          "Lord Kelvin"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Combien d'éléments chimiques sont officiellement confirmés et nommés dans le tableau périodique aujourd'hui ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Cent dix-huit",
+          "Cent douze",
+          "Cent vingt-quatre",
+          "Quatre-vingt-douze"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Comment appelle-t-on les colonnes verticales du tableau périodique ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Les groupes",
+          "Les périodes",
+          "Les blocs",
+          "Les couches"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "À quelle famille d'éléments appartiennent le lithium, le sodium et le potassium ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Les métaux alcalins",
+          "Les métaux alcalino-terreux",
+          "Les métaux de transition",
+          "Les halogènes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "À quelle famille appartiennent le béryllium, le magnésium, le calcium et le strontium ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Les métaux alcalino-terreux",
+          "Les métaux alcalins",
+          "Les terres rares",
+          "Les métaux pauvres"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Le mot « halogène », utilisé pour le groupe 17, vient de mots grecs signifiant quoi ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Qui engendre le sel",
+          "Qui porte la lumière",
+          "Qui produit l'acide",
+          "Pierre lourde"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel est le numéro de groupe UICPA des gaz nobles ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Le groupe 18",
+          "Le groupe 1",
+          "Le groupe 8",
+          "Le groupe 16"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Les lanthanides et les actinides forment quel bloc du tableau périodique ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Le bloc f",
+          "Le bloc d",
+          "Le bloc s",
+          "Le bloc p"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Bien que placé dans le groupe 18, l'hélium a une configuration électronique qui relève de quel bloc ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Le bloc s",
+          "Le bloc p",
+          "Le bloc d",
+          "Le bloc f"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Avec les quinze lanthanides, quels deux éléments forment les terres rares ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Le scandium et l'yttrium",
+          "Le thorium et l'uranium",
+          "Le titane et le zirconium",
+          "Le gallium et l'indium"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel élément se trouve en haut du groupe 1 sans être un métal alcalin ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "L'hydrogène",
+          "L'hélium",
+          "Le lithium",
+          "Le bore"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Lequel de ces éléments est classé parmi les métalloïdes ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Le silicium",
+          "Le sodium",
+          "Le soufre",
+          "Le scandium"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quel gaz noble donne aux tubes publicitaires classiques leur lueur rouge orangé ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Le néon",
+          "L'argon",
+          "Le xénon",
+          "Le krypton"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quel gaz noble représente près de 1 % de l'atmosphère terrestre ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "L'argon",
+          "Le néon",
+          "L'hélium",
+          "Le krypton"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel élément est le plus électronégatif ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le fluor",
+          "L'oxygène",
+          "Le chlore",
+          "L'azote"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "L'échelle d'électronégativité la plus utilisée porte le nom de quel chimiste ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Linus Pauling",
+          "Robert Mulliken",
+          "Gilbert Lewis",
+          "Svante Arrhenius"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Comment le rayon atomique évolue-t-il en général de gauche à droite le long d'une période ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Il diminue",
+          "Il augmente",
+          "Il reste constant",
+          "Il double à chaque case"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quel élément possède la plus haute énergie de première ionisation de tous ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "L'hélium",
+          "Le fluor",
+          "Le néon",
+          "L'hydrogène"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Pourquoi les métaux alcalins deviennent-ils plus réactifs en descendant le groupe ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "L'électron externe est plus loin du noyau et plus facile à perdre",
+          "Les atomes gagnent des électrons externes supplémentaires",
+          "Le noyau contient moins de protons",
+          "Les atomes deviennent plus petits et plus denses"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quel halogène est un solide sombre à température ambiante qui dégage une vapeur violette ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "L'iode",
+          "Le brome",
+          "Le chlore",
+          "L'astate"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
-        "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
-        ]
-      },
-      {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
-        "options": [
-          "26",
-          "79",
-          "92",
-          "11"
-        ]
-      },
-      {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
-        "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
-        ]
-      },
-      {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
-        "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
-        ]
-      },
-      {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
-        "options": [
-          "H",
-          "He",
-          "C",
-          "N"
-        ]
-      },
-      {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
-        "options": [
-          "6",
-          "7",
-          "8",
-          "26"
-        ]
-      },
-      {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
-        "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
-        ]
-      },
-      {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
-        "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
-        ]
-      },
-      {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
-        "options": [
-          "H",
-          "He",
-          "C",
-          "N"
-        ]
-      },
-      {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
-        "options": [
-          "7",
-          "8",
-          "26",
-          "79"
-        ]
-      },
-      {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
-        "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
-        ]
-      },
-      {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
-        "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
-        ]
-      },
-      {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel est le symbole chimique du sodium ?",
         "options": [
           "Na",
-          "Cl",
-          "H",
-          "He"
+          "So",
+          "Sd",
+          "Sn"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quel élément a pour symbole chimique K, du latin kalium ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Le potassium",
+          "Le krypton",
+          "Le calcium",
+          "Le cobalt"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel élément a pour symbole chimique Au ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "L'or",
+          "L'argent",
+          "L'aluminium",
+          "L'argon"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Le nom de quel pays vient du même mot latin que le symbole Ag de l'argent ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "L'Argentine",
+          "L'Arménie",
+          "L'Algérie",
+          "L'Angola"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Le symbole Pb du plomb vient du latin plumbum. Quel métier français partage cette racine ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Plombier",
+          "Plâtrier",
+          "Potier",
+          "Peintre"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Le symbole Hg du mercure vient de hydrargyrum. Que signifie ce nom d'origine grecque ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Eau d'argent",
+          "Eau lourde",
+          "Feu vif",
+          "Aube brillante"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Le nom « tungstène » vient de mots suédois signifiant quoi ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Pierre lourde",
+          "Métal blanc",
+          "Écume de loup",
+          "Fer dur"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel élément a pour symbole chimique Sb, du latin stibium ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "L'antimoine",
+          "Le bismuth",
+          "Le strontium",
+          "Le sélénium"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Le nom latin du cuivre, cuprum, à l'origine de son symbole Cu, fait référence à quelle île ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Chypre",
+          "La Crète",
+          "La Sardaigne",
+          "La Sicile"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quel élément tire son nom de la Scandinavie ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Le scandium",
+          "Le thulium",
+          "L'ytterbium",
+          "L'holmium"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "L'holmium tire son nom du nom latin de quelle ville ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Stockholm",
+          "Helsinki",
+          "Oslo",
+          "Copenhague"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Le lutécium doit son nom à Lutèce, nom romain de quelle ville ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Paris",
+          "Lyon",
+          "Londres",
+          "Lisbonne"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Le polonium fut nommé d'après quel pays ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "La Pologne",
+          "Le Portugal",
+          "La Prusse",
+          "La Bohême"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "L'élément 96, le curium, rend hommage à quels scientifiques ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Marie et Pierre Curie",
+          "Irène et Frédéric Joliot-Curie",
+          "Otto Hahn et Lise Meitner",
+          "Ernest Rutherford et Frederick Soddy"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Dans quels débris l'einsteinium et le fermium furent-ils identifiés pour la première fois ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Ceux du premier essai de bombe H",
+          "Ceux d'un impact de météorite",
+          "Ceux d'une fusion de réacteur",
+          "Ceux observés dans une supernova"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quel élément rend hommage à la physicienne d'origine autrichienne qui contribua à expliquer la fission nucléaire ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Le meitnérium",
+          "Le hassium",
+          "Le bohrium",
+          "Le fermium"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "En 1868, où l'hélium fut-il détecté pour la première fois ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Dans le spectre du Soleil",
+          "Dans des puits de gaz naturel",
+          "Dans l'air d'une mine",
+          "Dans des sources volcaniques"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quel chimiste français donna son nom à l'oxygène ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Antoine Lavoisier",
+          "Joseph-Louis Gay-Lussac",
+          "Claude Berthollet",
+          "Louis-Nicolas Vauquelin"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Le nom du chlore vient d'un mot grec décrivant quoi ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Sa couleur vert pâle",
+          "Son odeur piquante",
+          "Son pouvoir blanchissant",
+          "Sa présence dans le sel marin"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Le nom du brome vient d'un mot grec signifiant quoi ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Puanteur",
+          "Brun",
+          "Liquide",
+          "Mer"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Le nom du technétium vient d'un mot grec signifiant quoi ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Artificiel",
+          "Habile",
+          "Caché",
+          "Instable"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Le neptunium et le plutonium ont prolongé une série de noms planétaires commencée par quel élément ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "L'uranium",
+          "Le mercure",
+          "Le thorium",
+          "Le cérium"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Le nom de quel élément vient de l'allemand « Kobold », un lutin malicieux des mines ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le cobalt",
+          "Le nickel",
+          "Le bismuth",
+          "Le zinc"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "En 1669, l'alchimiste de Hambourg Hennig Brand découvrit le phosphore en traitant quoi ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "De l'urine",
+          "Des os",
+          "De l'eau de mer",
+          "De la cendre de bois"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "En 1807, Humphry Davy isola pour la première fois le sodium et le potassium grâce à quelle technique ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "L'électrolyse",
+          "La distillation",
+          "La réduction au charbon de bois",
+          "La cristallisation fractionnée"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quels deux chimistes découvrirent indépendamment l'oxygène dans les années 1770 ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Carl Wilhelm Scheele et Joseph Priestley",
+          "Henry Cavendish et John Dalton",
+          "Antoine Lavoisier et Claude Berthollet",
+          "Humphry Davy et Michael Faraday"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel chimiste français isola le fluor pour la première fois en 1886 ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Henri Moissan",
+          "Henri Becquerel",
+          "Marcellin Berthelot",
+          "Paul Sabatier"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Outre le polonium, quel élément Marie et Pierre Curie découvrirent-ils en 1898 ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Le radium",
+          "Le radon",
+          "L'uranium",
+          "L'actinium"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Qui découvrit la radioactivité en 1896 en étudiant des sels d'uranium ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Henri Becquerel",
+          "Wilhelm Röntgen",
+          "Pierre Curie",
+          "Ernest Rutherford"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Le nihonium, élément 113, fut le premier élément découvert dans quel pays d'Asie ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Le Japon",
+          "La Chine",
+          "La Corée du Sud",
+          "L'Inde"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "L'élément 117, le tennesse, porte le nom de quel État américain ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Le Tennessee",
+          "Le Texas",
+          "La Californie",
+          "Le Kentucky"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel élément possède le numéro atomique le plus élevé de tous les éléments nommés ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "L'oganesson",
+          "Le tennesse",
+          "Le livermorium",
+          "Le moscovium"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Le moscovium, élément 115, doit son nom à quoi ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "La région de Moscou",
+          "L'université d'État de Moscou",
+          "La rivière Moskova",
+          "Un physicien soviétique nommé Moskov"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "En quelle année l'UICPA approuva-t-elle les noms nihonium, moscovium, tennesse et oganesson ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "En 2016",
+          "En 2006",
+          "En 1999",
+          "En 2022"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "L'élément 105, le dubnium, porte le nom d'une ville russe qui abrite quelle institution ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "L'Institut unifié de recherches nucléaires",
+          "L'Institut Kourtchatov",
+          "L'Académie des sciences de Russie",
+          "Le cosmodrome de Baïkonour"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Le darmstadtium, élément 110, porte le nom de la ville allemande qui abrite quel laboratoire ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Le centre GSI de recherche sur les ions lourds",
+          "Le CERN",
+          "L'institut Max-Planck de chimie",
+          "Le synchrotron DESY"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel nom donne-t-on à une région prédite de noyaux superlourds à durée de vie relativement plus longue ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "L'îlot de stabilité",
+          "La vallée de désintégration",
+          "La ceinture des nucléides",
+          "La mer d'instabilité"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Parmi les quatre noms d'éléments approuvés en 2016, lequel rend hommage à une personne plutôt qu'à un lieu ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "L'oganesson",
+          "Le nihonium",
+          "Le moscovium",
+          "Le tennesse"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Les isotopes d'un même élément diffèrent par leur nombre de quelle particule ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Les neutrons",
+          "Les protons",
+          "Les électrons",
+          "Les photons"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Comment s'appelle l'isotope de l'hydrogène doté d'un proton et d'un neutron ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Le deutérium",
+          "Le tritium",
+          "Le protium",
+          "L'hélium 3"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "L'unité de masse atomique unifiée est définie comme le douzième de la masse d'un atome de quel isotope ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Le carbone 12",
+          "L'hydrogène 1",
+          "L'oxygène 16",
+          "L'hélium 4"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quel élément possède le plus grand nombre d'isotopes stables, soit dix ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "L'étain",
+          "Le plomb",
+          "Le fer",
+          "Le xénon"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel métal est liquide à une température ambiante d'environ 20 °C ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le mercure",
+          "Le gallium",
+          "Le plomb",
+          "Le sodium"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel est le seul élément non métallique liquide à température ambiante ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Le brome",
+          "L'iode",
+          "Le chlore",
+          "Le phosphore"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quel métal a le point de fusion le plus élevé, environ 3 400 °C ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Le tungstène",
+          "Le fer",
+          "Le platine",
+          "Le titane"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quel élément est généralement cité comme l'élément naturel le plus dense ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "L'osmium",
+          "Le plomb",
+          "L'or",
+          "L'uranium"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "L'iode est indispensable à la fabrication des hormones de quelle glande ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La thyroïde",
+          "Le pancréas",
+          "Les surrénales",
+          "L'hypophyse"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel élément fut libéré comme gaz toxique lors de la première grande attaque au gaz, à Ypres en 1915 ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Le chlore",
+          "Le fluor",
+          "Le brome",
+          "L'azote"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Le Washington Monument est coiffé d'une petite pyramide de quel métal, rareté précieuse lors de sa pose en 1884 ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "L'aluminium",
+          "Le platine",
+          "Le titane",
+          "L'argent"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Le bronze est principalement un alliage de cuivre et de quel autre élément ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "L'étain",
+          "Le zinc",
+          "Le fer",
+          "Le nickel"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel élément est le plus abondant dans l'univers ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "L'hydrogène",
+          "L'hélium",
+          "L'oxygène",
+          "Le carbone"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quel élément est le deuxième plus abondant dans l'univers ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "L'hélium",
+          "L'oxygène",
+          "Le carbone",
+          "Le néon"
+        ]
+      },
+      {
+        "inquiry": "Quel élément est le plus abondant en masse dans la croûte terrestre ?",
+        "options": [
+          "L'oxygène",
+          "Le silicium",
+          "Le fer",
+          "L'aluminium"
+        ]
+      },
+      {
+        "inquiry": "Quel est le métal le plus abondant dans la croûte terrestre ?",
+        "options": [
+          "L'aluminium",
+          "Le fer",
+          "Le calcium",
+          "Le sodium"
+        ]
+      },
+      {
+        "inquiry": "Pour la planète entière, noyau compris, quel élément représente la plus grande part de la masse de la Terre ?",
+        "options": [
+          "Le fer",
+          "L'oxygène",
+          "Le silicium",
+          "Le magnésium"
+        ]
+      },
+      {
+        "inquiry": "Quel élément représente la plus grande part de la masse du corps humain ?",
+        "options": [
+          "L'oxygène",
+          "Le carbone",
+          "L'hydrogène",
+          "L'azote"
+        ]
+      },
+      {
+        "inquiry": "Quel élément naturel est souvent cité comme le plus rare de la croûte terrestre ?",
+        "options": [
+          "L'astate",
+          "Le francium",
+          "Le rhénium",
+          "L'iridium"
+        ]
+      },
+      {
+        "inquiry": "Quel est l'élément le plus léger à ne posséder aucun isotope stable ?",
+        "options": [
+          "Le technétium",
+          "Le prométhium",
+          "Le polonium",
+          "Le radon"
+        ]
+      },
+      {
+        "inquiry": "Quel est le seul lanthanide dépourvu d'isotope stable ?",
+        "options": [
+          "Le prométhium",
+          "L'europium",
+          "Le gadolinium",
+          "Le lutécium"
+        ]
+      },
+      {
+        "inquiry": "Depuis que le bismuth 209 s'est révélé très faiblement radioactif en 2003, quel est l'élément le plus lourd à posséder des isotopes stables ?",
+        "options": [
+          "Le plomb",
+          "L'or",
+          "Le mercure",
+          "Le thallium"
+        ]
+      },
+      {
+        "inquiry": "Quel élément radioactif servit à empoisonner l'ancien agent russe Alexandre Litvinenko à Londres en 2006 ?",
+        "options": [
+          "Le polonium",
+          "Le plutonium",
+          "Le thallium",
+          "Le césium"
+        ]
+      },
+      {
+        "inquiry": "Les « Radium Girls » furent empoisonnées dans les années 1920 en peignant quoi avec du radium ?",
+        "options": [
+          "Des cadrans de montres lumineux",
+          "Des poupées de porcelaine",
+          "Des plaques de radiographie",
+          "Des panneaux routiers phosphorescents"
+        ]
+      },
+      {
+        "inquiry": "Quel élément possède le numéro atomique le plus élevé parmi ceux présents en quantité notable dans la nature ?",
+        "options": [
+          "L'uranium",
+          "Le plutonium",
+          "Le plomb",
+          "Le thorium"
+        ]
+      },
+      {
+        "inquiry": "Quel élément faiblement radioactif porte le nom du dieu nordique du tonnerre ?",
+        "options": [
+          "Le thorium",
+          "Le vanadium",
+          "Le tantale",
+          "Le prométhium"
         ]
       }
     ]

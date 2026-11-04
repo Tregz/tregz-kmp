@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "tremenz-web",
+      "runtimeExecutable": "./gradlew",
+      "runtimeArgs": [":tremenz:shared:jsBrowserDevelopmentRun"],
+      "port": 8080
+    }
+  ]
+}

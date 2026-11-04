@@ -162,3 +162,36 @@ When generating comprehensive, authoritative, non-synthetic quizzes across scien
 - **Answer-length bias**: the correct option must be strictly the longest in roughly 15–30% of questions (near 0% is the reverse giveaway); scripts print the ratio and fail above 35%.
 - **Overlapping catalog topics**: cap shared sub-topics (e.g. Tsingy in Madagascar, Milford Sound in Southern Alps) so the dedicated quiz keeps its scope, and skim related authentic seeds to avoid repeated inquiries.
 - **Parallel agents**: give each agent its own scratch subfolder; re-run a script if a concurrent manifest write dropped its slug.
+
+---
+
+## 5. Parallel Subagent Authoring & Quality Assurance Protocol
+
+When authoring multiple authentic topics concurrently via autonomous subagents:
+
+1. **Per-Topic Scratch Workspace Isolation**:
+   - Each parallel subagent MUST work in its own isolated scratch directory: `scratch/<slug>/`.
+   - Never share common scratch file names (e.g., `scratch/part1.json`), which caused cross-agent overwrites and race conditions.
+   - Distinct `SLUG` constants must be validated before running authoring scripts to prevent overwriting existing seeds.
+
+2. **Concurrent Manifest Synchronization**:
+   - When multiple subagents complete topics simultaneously, writing to `seeds/.authentic-manifest.json` concurrently can drop keys.
+   - Subagents must check and reconcile `.authentic-manifest.json` after authoring or execute manifest updates sequentially.
+
+3. **Inquiry Similarity & Overlap Auditing**:
+   - Run cross-seed inquiry similarity checks: flag any question with word Jaccard index $\ge 0.5$ (or $\ge 0.3$ with matching correct answer) against already committed authentic seeds in the category.
+   - Always perform a semantic entity inspection for geographically or conceptually adjacent topics (e.g., *Oceanography* vs. *Marine Biology*, or *Electromagnetism* vs. *Optics*).
+
+4. **Multiplatform Verification Pipeline**:
+   ```bash
+   # 1. Verify SEO and schema graph invariants
+   node functions/scripts/test-seo-invariants.js
+
+   # 2. Re-export static HTML pre-rendered pages & sitemaps
+   node functions/scripts/export-static-html.js
+
+   # 3. Compile JS bundle & execute Compose Multiplatform test suite
+   ./gradlew :quiz:shared:jsDevelopmentExecutableCompileSync
+   ./gradlew :quiz:compose:allTests
+   ```
+

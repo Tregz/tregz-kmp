@@ -1,1106 +1,1111 @@
 {
   "name": "Particle Physics & Standard Model",
+  "nameFr": "Physique des Particules et Modèle Standard",
   "slug": "particle-physics-and-standard-model",
   "category": "science",
+  "tags": [
+    "physics",
+    "quantum"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.621Z",
+  "created_at": "2026-11-03T01:22:02.074Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "How many flavours of quark does the Standard Model contain?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Six",
+        "Four",
+        "Three",
+        "Eight"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Which is the heaviest known quark?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "The top quark",
+        "The bottom quark",
+        "The charm quark",
+        "The strange quark"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What is the electric charge of an up quark, in units of the elementary charge?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Plus two-thirds",
+        "Minus one-third",
+        "Plus one",
+        "Minus two-thirds"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What is the quark content of a proton?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Two up quarks and one down quark",
+        "Two down quarks and one up quark",
+        "Three up quarks",
+        "One up, one down and one strange quark"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Which two physicists independently proposed quarks in 1964?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Murray Gell-Mann and George Zweig",
+        "Richard Feynman and Julian Schwinger",
+        "Steven Weinberg and Abdus Salam",
+        "Enrico Fermi and Wolfgang Pauli"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "From which literary work did Murray Gell-Mann take the word \"quark\"?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Finnegans Wake by James Joyce",
+        "Ulysses by James Joyce",
+        "Alice's Adventures in Wonderland by Lewis Carroll",
+        "The Hunting of the Snark by Lewis Carroll"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What name did Gell-Mann give to his 1961 scheme for classifying hadrons into families?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The Eightfold Way",
+        "The Periodic Table of Hadrons",
+        "The Bootstrap Model",
+        "The Grand Unification"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Which baryon, predicted by Gell-Mann's classification, was discovered at Brookhaven in 1964?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "The Omega-minus",
+        "The Lambda",
+        "The Delta-plus-plus",
+        "The Sigma-zero"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "The J/psi meson, discovered in 1974, revealed the existence of which quark?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "The charm quark",
+        "The strange quark",
+        "The bottom quark",
+        "The top quark"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Why does the J/psi meson carry a double name?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Two teams found it at the same time and named it differently",
+        "It decays into two different particles",
+        "It was first predicted under another name",
+        "It exists in two different charge states"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which two physicists shared the 1976 Nobel Prize in Physics for discovering the J/psi?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Burton Richter and Samuel Ting",
+        "Leon Lederman and Melvin Schwartz",
+        "Jerome Friedman and Henry Kendall",
+        "Carlo Rubbia and Simon van der Meer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Which meson, discovered at Fermilab in 1977, revealed the bottom quark?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "The Upsilon",
+        "The J/psi",
+        "The kaon",
+        "The eta"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "At which collider was the top quark discovered in 1995?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "The Tevatron at Fermilab",
+        "The LHC at CERN",
+        "LEP at CERN",
+        "HERA at DESY"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "Which kind of SLAC experiment in the late 1960s first revealed point-like constituents inside the proton?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Deep inelastic electron scattering",
+        "Proton–antiproton collisions",
+        "Neutrino beam experiments",
+        "Cosmic-ray emulsion studies"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Most of the mass of a proton comes from what?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The energy of the strong interaction between quarks and gluons",
+        "The Higgs-given masses of its three quarks",
+        "Its positive electric charge",
+        "The neutrinos trapped inside it"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Which is the heaviest charged lepton?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "The tau",
+        "The muon",
+        "The electron",
+        "The positron"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Roughly how many times heavier than the electron is the proton?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "About 1,836 times",
+        "About 207 times",
+        "About 18 times",
+        "About 250,000 times"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Who discovered the electron in 1897 while studying cathode rays?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "J. J. Thomson",
+        "Ernest Rutherford",
+        "Robert Millikan",
+        "Niels Bohr"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What did J. J. Thomson originally call the particles we now call electrons?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Corpuscles",
+        "Quanta",
+        "Ions",
+        "Monads"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Which unexpected particle prompted Isidor Rabi to ask, \"Who ordered that?\"",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "The muon",
+        "The tau",
+        "The kaon",
+        "The positron"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Who led the discovery of the tau lepton at SLAC in the mid-1970s?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Martin Perl",
+        "Burton Richter",
+        "Leon Lederman",
+        "Frederick Reines"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Why do many cosmic-ray muons reach the ground even though their lifetime is only about 2 microseconds?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Relativistic time dilation",
+        "They are recreated by the atmosphere",
+        "The magnetic field of the Earth speeds them up",
+        "They travel faster than light"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which group of particles does not feel the strong force?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Leptons",
+        "Quarks",
+        "Baryons",
+        "Mesons"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Who first proposed the neutrino, in a 1930 letter, to rescue energy conservation in beta decay?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Wolfgang Pauli",
+        "Enrico Fermi",
+        "Paul Dirac",
+        "Lise Meitner"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Which physicist coined the Italian name \"neutrino\", meaning \"little neutral one\"?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Enrico Fermi",
+        "Ettore Majorana",
+        "Bruno Pontecorvo",
+        "Emilio Segrè"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Clyde Cowan and Frederick Reines first detected neutrinos in 1956 using which source?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "A nuclear reactor",
+        "A particle accelerator",
+        "The Sun",
+        "A supernova"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which laboratory hosted the 1962 experiment showing that the muon neutrino differs from the electron neutrino?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Brookhaven",
+        "Fermilab",
+        "CERN",
+        "SLAC"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Which flavour of neutrino was the last to be directly observed, by Fermilab's DONUT experiment in 2000?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "The tau neutrino",
+        "The muon neutrino",
+        "The electron neutrino",
+        "The sterile neutrino"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Measurements of the Z boson's decay width at LEP showed how many types of light neutrino exist?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Three",
+        "Two",
+        "Four",
+        "Six"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "Which phenomenon resolved the long-standing \"solar neutrino problem\"?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Neutrino oscillation",
+        "Neutrino decay into photons",
+        "A cooler solar core than expected",
+        "Absorption of neutrinos by the Earth"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What does the observation of neutrino oscillation prove about neutrinos?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "They have mass",
+        "They travel faster than light",
+        "They carry electric charge",
+        "They are made of quarks"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Which two physicists shared the 2015 Nobel Prize in Physics for discovering neutrino oscillations?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Takaaki Kajita and Arthur McDonald",
+        "Masatoshi Koshiba and Raymond Davis",
+        "François Englert and Peter Higgs",
+        "Frederick Reines and Martin Perl"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "How does the Super-Kamiokande detector see neutrinos?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "By Cherenkov light in a huge tank of ultrapure water",
+        "By tracks in a giant bubble chamber",
+        "By sparks in a gas-filled wire chamber",
+        "By heat pulses in frozen crystals"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "Which neutrino observatory instruments about a cubic kilometre of ice at the South Pole?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "IceCube",
+        "ANTARES",
+        "KM3NeT",
+        "Super-Kamiokande"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Besides gravity, through which fundamental force do neutrinos interact with matter?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The weak force",
+        "The strong force",
+        "The electromagnetic force",
+        "None at all"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "What turned out to explain the 2011 OPERA result that seemed to show faster-than-light neutrinos?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "A badly connected fibre-optic cable",
+        "A software rounding error",
+        "Interference from a nearby reactor",
+        "Muons mistaken for neutrinos"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Which particle carries the electromagnetic force?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "The photon",
+        "The gluon",
+        "The Z boson",
+        "The graviton"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which particles carry the strong force between quarks?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Gluons",
+        "Pions",
+        "Photons",
+        "W bosons"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "How many distinct gluons does quantum chromodynamics describe?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Eight",
+        "Three",
+        "Six",
+        "One"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Unlike photons, gluons carry which kind of charge, allowing them to interact with one another?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Colour charge",
+        "Electric charge",
+        "Weak hypercharge only",
+        "Lepton number"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Which particles carry the weak force?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "The W and Z bosons",
+        "The photon and the gluon",
+        "The pion and the kaon",
+        "The Higgs boson alone"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which of the four fundamental forces is not included in the Standard Model?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Gravity",
+        "The weak force",
+        "The strong force",
+        "Electromagnetism"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which Japanese physicist predicted, in 1935, a massive particle carrying the force between nucleons, later identified as the pion?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Hideki Yukawa",
+        "Shin'ichirō Tomonaga",
+        "Yoichiro Nambu",
+        "Makoto Kobayashi"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Which three physicists shared the 1979 Nobel Prize in Physics for electroweak unification?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Glashow, Salam and Weinberg",
+        "Gross, Politzer and Wilczek",
+        "Feynman, Schwinger and Tomonaga",
+        "Friedman, Kendall and Taylor"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "What did the Gargamelle bubble chamber at CERN discover in 1973?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Weak neutral currents",
+        "The J/psi meson",
+        "The W boson",
+        "The antiproton"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Which two men shared the 1984 Nobel Prize in Physics for the work leading to the W and Z discovery?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Carlo Rubbia and Simon van der Meer",
+        "Burton Richter and Samuel Ting",
+        "Peter Higgs and François Englert",
+        "Sheldon Glashow and Steven Weinberg"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which beam technique, devised by Simon van der Meer, made CERN's proton–antiproton collider possible?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Stochastic cooling",
+        "Strong focusing",
+        "Laser wakefield acceleration",
+        "Synchrotron damping"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "In beta-minus decay, what happens at the quark level?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "A down quark becomes an up quark by emitting a W− boson",
+        "An up quark becomes a down quark by emitting a Z boson",
+        "A strange quark becomes a charm quark by emitting a photon",
+        "A down quark becomes a top quark by emitting a gluon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What property, recognised by the 2004 Nobel Prize, means quarks interact more weakly at very short distances?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Asymptotic freedom",
+        "Colour confinement",
+        "Chiral symmetry",
+        "Renormalisability"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Why has no free, isolated quark ever been observed?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Colour confinement binds quarks inside hadrons",
+        "Quarks decay within a trillionth of a second",
+        "Quarks carry no electric charge",
+        "Quarks are too light to leave a track"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which three colour charges are used to label quarks in quantum chromodynamics?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Red, green and blue",
+        "Red, yellow and blue",
+        "Cyan, magenta and yellow",
+        "Black, white and grey"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "On what date did CERN announce the discovery of a Higgs-like boson?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "On 4 July 2012",
+        "On 10 September 2008",
+        "On 14 March 2010",
+        "On 11 February 2016"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Which two theorists shared the 2013 Nobel Prize in Physics for the Higgs mechanism?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "François Englert and Peter Higgs",
+        "Robert Brout and Peter Higgs",
+        "Tom Kibble and François Englert",
+        "Gerald Guralnik and Carl Hagen"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Approximately what is the mass of the Higgs boson, expressed as energy?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "About 125 GeV",
+        "About 12 MeV",
+        "About 2 GeV",
+        "About 1,500 GeV"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What is the spin of the Higgs boson?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Zero",
+        "One-half",
+        "One",
+        "Two"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Which physicist's book popularised the nickname \"the God particle\" for the Higgs boson?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Leon Lederman",
+        "Stephen Hawking",
+        "Richard Feynman",
+        "Carl Sagan"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What does the Higgs mechanism explain in the Standard Model?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "How the W and Z bosons and the fermions acquire mass",
+        "Why the proton never decays",
+        "Why gravity is so much weaker than other forces",
+        "How quarks acquire colour charge"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Besides decays into four leptons, which decay channel was key to the 2012 Higgs discovery?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Two photons",
+        "Two neutrinos",
+        "A single gluon",
+        "A proton and an antiproton"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Quarks and leptons, which have half-integer spin, belong to which class of particles?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Fermions",
+        "Bosons",
+        "Mesons",
+        "Hadrons"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Bosons, the particles with integer spin, are named after which physicist?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Satyendra Nath Bose",
+        "Niels Bohr",
+        "Max Born",
+        "Ludwig Boltzmann"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "What is a meson made of?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "A quark and an antiquark",
+        "Three quarks",
+        "Three antiquarks",
+        "Two leptons"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which particles, found in cosmic rays from 1947, led to the quantum number called strangeness?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Kaons",
+        "Pions",
+        "Muons",
+        "Positrons"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which of these quantities is conserved in every particle interaction observed so far?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Electric charge",
+        "Strangeness",
+        "Parity",
+        "The number of mesons"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Which experimental physicist demonstrated parity violation in the beta decay of cobalt-60 in 1957?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Chien-Shiung Wu",
+        "Lise Meitner",
+        "Maria Goeppert Mayer",
+        "Irène Joliot-Curie"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "In the decays of which particles was CP violation first discovered, in 1964?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Neutral kaons",
+        "Charged pions",
+        "Muons",
+        "B mesons"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "To explain CP violation, what did Makoto Kobayashi and Toshihide Maskawa predict in 1973?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "A third generation of quarks",
+        "The existence of the Higgs boson",
+        "A non-zero neutrino mass",
+        "An eighth gluon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which gauge symmetry group underlies the Standard Model?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "SU(3) × SU(2) × U(1)",
+        "SU(5)",
+        "SO(10)",
+        "E8 × E8"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Which exotic five-quark hadrons did the LHCb experiment report in 2015?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Pentaquarks",
+        "Glueballs",
+        "Leptoquarks",
+        "Dibaryons"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Which physicist's 1928 relativistic equation for the electron led to the prediction of antimatter?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "Paul Dirac",
+        "Erwin Schrödinger",
+        "Werner Heisenberg",
+        "Max Planck"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "With which instrument did Carl Anderson discover the positron in cosmic rays in 1932?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "A cloud chamber",
+        "A bubble chamber",
+        "A spark chamber",
+        "A Geiger counter"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which accelerator produced the first antiprotons, in 1955?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The Bevatron at Berkeley",
+        "The Cosmotron at Brookhaven",
+        "The Tevatron at Fermilab",
+        "The SPS at CERN"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What does an antihydrogen atom consist of?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "A positron bound to an antiproton",
+        "An electron bound to an antiproton",
+        "A positron bound to a proton",
+        "A neutrino bound to an antineutron"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "When a slow electron and positron annihilate, what is most commonly produced?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "Two gamma-ray photons",
+        "A neutron",
+        "A proton and a neutrino",
+        "A Higgs boson"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "Which medical imaging technique relies on positron annihilation?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Positron emission tomography (PET)",
+        "Magnetic resonance imaging (MRI)",
+        "X-ray computed tomography",
+        "Ultrasound"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which of these particles is its own antiparticle?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The photon",
+        "The electron",
+        "The neutron",
+        "The proton"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Which Soviet physicist set out, in 1967, the conditions needed to produce the universe's matter–antimatter asymmetry?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Andrei Sakharov",
+        "Lev Landau",
+        "Pyotr Kapitsa",
+        "Igor Kurchatov"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "In a Feynman diagram, what does a wavy line usually represent?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "A photon",
+        "A gluon",
+        "An electron",
+        "A quark"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "In a Feynman diagram, what does a fermion line whose arrow points backwards in time represent?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "An antiparticle",
+        "A virtual photon",
+        "A gluon",
+        "A Higgs boson"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "In which year was CERN founded?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "In 1954",
+        "In 1946",
+        "In 1971",
+        "In 1989"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "What is the approximate circumference of the Large Hadron Collider?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "About 27 kilometres",
+        "About 7 kilometres",
+        "About 87 kilometres",
+        "About 270 kilometres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Which collider previously occupied the tunnel now used by the LHC?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "The Large Electron–Positron Collider (LEP)",
+        "The Super Proton Synchrotron (SPS)",
+        "The Intersecting Storage Rings (ISR)",
+        "The Tevatron"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "To about what temperature are the LHC's superconducting dipole magnets cooled?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "About 1.9 kelvin",
+        "About 77 kelvin",
+        "About 20 kelvin",
+        "About 273 kelvin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What collision energy did LHC proton beams reach in Run 3, which began in 2022?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "About 13.6 TeV",
+        "About 1.96 TeV",
+        "About 209 GeV",
+        "About 100 TeV"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Which LHC experiment specialises in heavy-ion collisions and the quark–gluon plasma?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "ALICE",
+        "LHCb",
+        "ATLAS",
+        "TOTEM"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What does the CMS in the name of the LHC detector stand for?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Compact Muon Solenoid",
+        "Central Magnetic Spectrometer",
+        "Collider Measurement System",
+        "Combined Matter Scanner"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which is the largest LHC detector by volume?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "ATLAS",
+        "CMS",
+        "ALICE",
+        "LHCb"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Why do detectors such as ATLAS and CMS surround the collision point with powerful magnets?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "To bend charged tracks and measure momentum and charge",
+        "To slow down neutrinos so they can be detected",
+        "To keep the proton beams cold",
+        "To switch on the Higgs field"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Who invented the cyclotron in the early 1930s?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Ernest Lawrence",
+        "John Cockcroft",
+        "Robert Van de Graaff",
+        "Donald Glaser"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Which particle detector did Donald Glaser invent in 1952?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "The bubble chamber",
+        "The cloud chamber",
+        "The spark chamber",
+        "The wire chamber"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which giant US collider, under construction in Texas, was cancelled by Congress in 1993?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "The Superconducting Super Collider",
+        "The Relativistic Heavy Ion Collider",
+        "The International Linear Collider",
+        "The Tevatron"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What is one electronvolt?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The energy an electron gains crossing a potential difference of one volt",
+        "The charge carried by one electron",
+        "The mass of one electron",
+        "The voltage needed to ionise hydrogen"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "How many electronvolts make one GeV?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "One billion",
+        "One million",
+        "One thousand",
+        "One trillion"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "What is the rest energy of a proton?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "About 938 MeV",
+        "About 0.511 MeV",
+        "About 91 GeV",
+        "About 9 keV"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "What is the mean lifetime of a free neutron?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "About 15 minutes",
+        "About 2 microseconds",
+        "About 3 days",
+        "About 10 seconds"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which decay, predicted by grand unified theories, has Super-Kamiokande searched for without ever seeing it?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Proton decay",
+        "Neutron decay",
+        "Muon decay",
+        "Pion decay"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What does supersymmetry propose?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Every fermion has a boson partner and vice versa",
+        "Every particle has an antiparticle",
+        "Matter and antimatter are perfectly balanced",
+        "All forces have equal strength at low energy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "What is the hypothetical supersymmetric partner of the electron called?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "The selectron",
+        "The photino",
+        "The positron",
+        "The electrino"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which hypothetical particle, proposed to solve the strong CP problem, is also a dark matter candidate?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "The axion",
+        "The tachyon",
+        "The graviton",
+        "The muon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What does the dark matter acronym WIMP stand for?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Weakly Interacting Massive Particle",
+        "Wide Infrared Matter Probe",
+        "Weightless Invisible Matter Particle",
+        "Wave-Induced Mass Phenomenon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Which property of the muon has Fermilab's Muon g−2 experiment measured with extreme precision?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Its magnetic moment",
+        "Its lifetime",
+        "Its electric charge",
+        "Its colour charge"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Combien de saveurs de quarks le Modèle standard compte-t-il ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Six",
+          "Quatre",
+          "Trois",
+          "Huit"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quel est le plus lourd des quarks connus ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Le quark top",
+          "Le quark bottom",
+          "Le quark charmé",
+          "Le quark étrange"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle est la charge électrique d'un quark up, en unités de charge élémentaire ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Plus deux tiers",
+          "Moins un tiers",
+          "Plus un",
+          "Moins deux tiers"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quelle est la composition en quarks d'un proton ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Deux quarks up et un quark down",
+          "Deux quarks down et un quark up",
+          "Trois quarks up",
+          "Un quark up, un down et un étrange"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quels deux physiciens ont proposé indépendamment l'existence des quarks en 1964 ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Murray Gell-Mann et George Zweig",
+          "Richard Feynman et Julian Schwinger",
+          "Steven Weinberg et Abdus Salam",
+          "Enrico Fermi et Wolfgang Pauli"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "De quelle œuvre littéraire Murray Gell-Mann a-t-il tiré le mot « quark » ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Finnegans Wake de James Joyce",
+          "Ulysse de James Joyce",
+          "Alice au pays des merveilles de Lewis Carroll",
+          "La Chasse au Snark de Lewis Carroll"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel nom Gell-Mann a-t-il donné à sa classification des hadrons en familles, proposée en 1961 ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La Voie octuple",
+          "Le Tableau périodique des hadrons",
+          "Le Modèle du bootstrap",
+          "La Grande unification"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quel baryon, prédit par la classification de Gell-Mann, a été découvert à Brookhaven en 1964 ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "L'oméga moins",
+          "Le lambda",
+          "Le delta plus plus",
+          "Le sigma zéro"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Le méson J/psi, découvert en 1974, a révélé l'existence de quel quark ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Le quark charmé",
+          "Le quark étrange",
+          "Le quark bottom",
+          "Le quark top"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Pourquoi le méson J/psi porte-t-il un double nom ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Deux équipes l'ont découvert en même temps et l'ont nommé différemment",
+          "Il se désintègre en deux particules différentes",
+          "Il avait d'abord été prédit sous un autre nom",
+          "Il existe sous deux états de charge différents"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quels deux physiciens ont partagé le prix Nobel de physique 1976 pour la découverte du J/psi ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Burton Richter et Samuel Ting",
+          "Leon Lederman et Melvin Schwartz",
+          "Jerome Friedman et Henry Kendall",
+          "Carlo Rubbia et Simon van der Meer"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quel méson, découvert au Fermilab en 1977, a révélé le quark bottom ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "L'upsilon",
+          "Le J/psi",
+          "Le kaon",
+          "L'êta"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Dans quel collisionneur le quark top a-t-il été découvert en 1995 ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Le Tevatron du Fermilab",
+          "Le LHC du CERN",
+          "Le LEP du CERN",
+          "HERA au DESY"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quel type d'expérience au SLAC a révélé, à la fin des années 1960, des constituants ponctuels dans le proton ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "La diffusion profondément inélastique d'électrons",
+          "Les collisions proton–antiproton",
+          "Les expériences de faisceaux de neutrinos",
+          "L'étude d'émulsions exposées aux rayons cosmiques"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "D'où provient la majeure partie de la masse d'un proton ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "De l'énergie de l'interaction forte entre quarks et gluons",
+          "Des masses données par le Higgs à ses trois quarks",
+          "De sa charge électrique positive",
+          "Des neutrinos piégés à l'intérieur"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel est le plus lourd des leptons chargés ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Le tau",
+          "Le muon",
+          "L'électron",
+          "Le positon"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Combien de fois environ le proton est-il plus lourd que l'électron ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Environ 1 836 fois",
+          "Environ 207 fois",
+          "Environ 18 fois",
+          "Environ 250 000 fois"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Qui a découvert l'électron en 1897 en étudiant les rayons cathodiques ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "J. J. Thomson",
+          "Ernest Rutherford",
+          "Robert Millikan",
+          "Niels Bohr"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Comment J. J. Thomson appelait-il à l'origine les particules que l'on nomme aujourd'hui électrons ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Des corpuscules",
+          "Des quanta",
+          "Des ions",
+          "Des monades"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quelle particule inattendue a poussé Isidor Rabi à demander « Qui a commandé ça ? » ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Le muon",
+          "Le tau",
+          "Le kaon",
+          "Le positon"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Qui a dirigé la découverte du lepton tau au SLAC au milieu des années 1970 ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Martin Perl",
+          "Burton Richter",
+          "Leon Lederman",
+          "Frederick Reines"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Pourquoi de nombreux muons cosmiques atteignent-ils le sol alors que leur durée de vie n'est que d'environ 2 microsecondes ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "La dilatation relativiste du temps",
+          "L'atmosphère les recrée en chemin",
+          "Le champ magnétique terrestre les accélère",
+          "Ils vont plus vite que la lumière"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel groupe de particules n'est pas soumis à l'interaction forte ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Les leptons",
+          "Les quarks",
+          "Les baryons",
+          "Les mésons"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Qui a proposé le premier le neutrino, dans une lettre de 1930, pour sauver la conservation de l'énergie dans la désintégration bêta ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Wolfgang Pauli",
+          "Enrico Fermi",
+          "Paul Dirac",
+          "Lise Meitner"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel physicien a forgé le nom italien « neutrino », qui signifie « petit neutre » ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Enrico Fermi",
+          "Ettore Majorana",
+          "Bruno Pontecorvo",
+          "Emilio Segrè"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Clyde Cowan et Frederick Reines ont détecté les neutrinos pour la première fois en 1956 grâce à quelle source ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Un réacteur nucléaire",
+          "Un accélérateur de particules",
+          "Le Soleil",
+          "Une supernova"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel laboratoire a accueilli l'expérience de 1962 montrant que le neutrino muonique diffère du neutrino électronique ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Brookhaven",
+          "Le Fermilab",
+          "Le CERN",
+          "Le SLAC"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quelle saveur de neutrino a été la dernière observée directement, par l'expérience DONUT du Fermilab en 2000 ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Le neutrino tauique",
+          "Le neutrino muonique",
+          "Le neutrino électronique",
+          "Le neutrino stérile"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Les mesures de la largeur de désintégration du boson Z au LEP ont montré combien il existe de types de neutrinos légers ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Trois",
+          "Deux",
+          "Quatre",
+          "Six"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quel phénomène a résolu le vieux « problème des neutrinos solaires » ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "L'oscillation des neutrinos",
+          "La désintégration des neutrinos en photons",
+          "Un cœur solaire plus froid que prévu",
+          "L'absorption des neutrinos par la Terre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Que prouve l'observation de l'oscillation des neutrinos ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Qu'ils ont une masse",
+          "Qu'ils vont plus vite que la lumière",
+          "Qu'ils portent une charge électrique",
+          "Qu'ils sont faits de quarks"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quels deux physiciens ont partagé le prix Nobel de physique 2015 pour la découverte des oscillations de neutrinos ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Takaaki Kajita et Arthur McDonald",
+          "Masatoshi Koshiba et Raymond Davis",
+          "François Englert et Peter Higgs",
+          "Frederick Reines et Martin Perl"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Comment le détecteur Super-Kamiokande observe-t-il les neutrinos ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Par la lumière Tcherenkov dans une immense cuve d'eau ultrapure",
+          "Par les traces dans une chambre à bulles géante",
+          "Par des étincelles dans une chambre à fils remplie de gaz",
+          "Par des impulsions de chaleur dans des cristaux gelés"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quel observatoire de neutrinos instrumente environ un kilomètre cube de glace au pôle Sud ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "IceCube",
+          "ANTARES",
+          "KM3NeT",
+          "Super-Kamiokande"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Outre la gravitation, par quelle interaction fondamentale les neutrinos interagissent-ils avec la matière ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "L'interaction faible",
+          "L'interaction forte",
+          "L'interaction électromagnétique",
+          "Aucune"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Qu'est-ce qui expliquait finalement le résultat d'OPERA de 2011 semblant montrer des neutrinos plus rapides que la lumière ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Un câble à fibre optique mal branché",
+          "Une erreur d'arrondi logicielle",
+          "Les interférences d'un réacteur voisin",
+          "Des muons pris pour des neutrinos"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quelle particule transmet l'interaction électromagnétique ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Le photon",
+          "Le gluon",
+          "Le boson Z",
+          "Le graviton"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelles particules transmettent l'interaction forte entre les quarks ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Les gluons",
+          "Les pions",
+          "Les photons",
+          "Les bosons W"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Combien de gluons distincts la chromodynamique quantique décrit-elle ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Huit",
+          "Trois",
+          "Six",
+          "Un"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Contrairement aux photons, quel type de charge les gluons portent-ils, ce qui leur permet d'interagir entre eux ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Une charge de couleur",
+          "Une charge électrique",
+          "Seulement une hypercharge faible",
+          "Un nombre leptonique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quelles particules transmettent l'interaction faible ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Les bosons W et Z",
+          "Le photon et le gluon",
+          "Le pion et le kaon",
+          "Le boson de Higgs seul"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Laquelle des quatre interactions fondamentales n'est pas incluse dans le Modèle standard ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "La gravitation",
+          "L'interaction faible",
+          "L'interaction forte",
+          "L'électromagnétisme"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel physicien japonais a prédit en 1935 une particule massive transmettant la force entre nucléons, identifiée plus tard au pion ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Hideki Yukawa",
+          "Shin'ichirō Tomonaga",
+          "Yoichiro Nambu",
+          "Makoto Kobayashi"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quels trois physiciens ont partagé le prix Nobel de physique 1979 pour l'unification électrofaible ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Glashow, Salam et Weinberg",
+          "Gross, Politzer et Wilczek",
+          "Feynman, Schwinger et Tomonaga",
+          "Friedman, Kendall et Taylor"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Qu'a découvert la chambre à bulles Gargamelle au CERN en 1973 ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Les courants neutres faibles",
+          "Le méson J/psi",
+          "Le boson W",
+          "L'antiproton"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quels deux hommes ont partagé le prix Nobel de physique 1984 pour les travaux ayant mené à la découverte des W et Z ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Carlo Rubbia et Simon van der Meer",
+          "Burton Richter et Samuel Ting",
+          "Peter Higgs et François Englert",
+          "Sheldon Glashow et Steven Weinberg"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle technique de faisceau, conçue par Simon van der Meer, a rendu possible le collisionneur proton–antiproton du CERN ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le refroidissement stochastique",
+          "La focalisation forte",
+          "L'accélération par sillage laser",
+          "L'amortissement synchrotron"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Dans la désintégration bêta moins, que se passe-t-il au niveau des quarks ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Un quark down devient un quark up en émettant un boson W−",
+          "Un quark up devient un quark down en émettant un boson Z",
+          "Un quark étrange devient un quark charmé en émettant un photon",
+          "Un quark down devient un quark top en émettant un gluon"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quelle propriété, récompensée par le prix Nobel 2004, fait que les quarks interagissent plus faiblement à très courte distance ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "La liberté asymptotique",
+          "Le confinement de la couleur",
+          "La symétrie chirale",
+          "La renormalisabilité"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Pourquoi n'a-t-on jamais observé de quark libre et isolé ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Le confinement de la couleur lie les quarks dans les hadrons",
+          "Les quarks se désintègrent en un billionième de seconde",
+          "Les quarks n'ont pas de charge électrique",
+          "Les quarks sont trop légers pour laisser une trace"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelles trois charges de couleur servent à désigner les quarks en chromodynamique quantique ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Rouge, vert et bleu",
+          "Rouge, jaune et bleu",
+          "Cyan, magenta et jaune",
+          "Noir, blanc et gris"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "À quelle date le CERN a-t-il annoncé la découverte d'un boson semblable au boson de Higgs ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Le 4 juillet 2012",
+          "Le 10 septembre 2008",
+          "Le 14 mars 2010",
+          "Le 11 février 2016"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quels deux théoriciens ont partagé le prix Nobel de physique 2013 pour le mécanisme de Higgs ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "François Englert et Peter Higgs",
+          "Robert Brout et Peter Higgs",
+          "Tom Kibble et François Englert",
+          "Gerald Guralnik et Carl Hagen"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quelle est approximativement la masse du boson de Higgs, exprimée en énergie ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Environ 125 GeV",
+          "Environ 12 MeV",
+          "Environ 2 GeV",
+          "Environ 1 500 GeV"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel est le spin du boson de Higgs ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Zéro",
+          "Un demi",
+          "Un",
+          "Deux"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Le livre de quel physicien a popularisé le surnom de « particule de Dieu » pour le boson de Higgs ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Leon Lederman",
+          "Stephen Hawking",
+          "Richard Feynman",
+          "Carl Sagan"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Qu'explique le mécanisme de Higgs dans le Modèle standard ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Comment les bosons W et Z et les fermions acquièrent une masse",
+          "Pourquoi le proton ne se désintègre jamais",
+          "Pourquoi la gravitation est si faible",
+          "Comment les quarks acquièrent une charge de couleur"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "En plus des désintégrations en quatre leptons, quel canal de désintégration a été clé pour la découverte du Higgs en 2012 ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Deux photons",
+          "Deux neutrinos",
+          "Un seul gluon",
+          "Un proton et un antiproton"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Les quarks et les leptons, de spin demi-entier, appartiennent à quelle classe de particules ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Les fermions",
+          "Les bosons",
+          "Les mésons",
+          "Les hadrons"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Les bosons, particules de spin entier, doivent leur nom à quel physicien ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Satyendra Nath Bose",
+          "Niels Bohr",
+          "Max Born",
+          "Ludwig Boltzmann"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "De quoi est constitué un méson ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "D'un quark et d'un antiquark",
+          "De trois quarks",
+          "De trois antiquarks",
+          "De deux leptons"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelles particules, observées dans les rayons cosmiques à partir de 1947, ont conduit au nombre quantique appelé étrangeté ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Les kaons",
+          "Les pions",
+          "Les muons",
+          "Les positons"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Laquelle de ces grandeurs est conservée dans toutes les interactions de particules observées à ce jour ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La charge électrique",
+          "L'étrangeté",
+          "La parité",
+          "Le nombre de mésons"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quelle physicienne expérimentatrice a démontré en 1957 la violation de la parité dans la désintégration bêta du cobalt 60 ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Chien-Shiung Wu",
+          "Lise Meitner",
+          "Maria Goeppert Mayer",
+          "Irène Joliot-Curie"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Dans la désintégration de quelles particules la violation de CP a-t-elle été découverte en 1964 ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Les kaons neutres",
+          "Les pions chargés",
+          "Les muons",
+          "Les mésons B"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Pour expliquer la violation de CP, qu'ont prédit Makoto Kobayashi et Toshihide Maskawa en 1973 ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Une troisième génération de quarks",
+          "L'existence du boson de Higgs",
+          "Une masse non nulle des neutrinos",
+          "Un huitième gluon"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel groupe de symétrie de jauge sous-tend le Modèle standard ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "SU(3) × SU(2) × U(1)",
+          "SU(5)",
+          "SO(10)",
+          "E8 × E8"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quels hadrons exotiques à cinq quarks l'expérience LHCb a-t-elle annoncés en 2015 ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Les pentaquarks",
+          "Les boules de glu",
+          "Les leptoquarks",
+          "Les dibaryons"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "L'équation relativiste de l'électron, publiée en 1928 par quel physicien, a mené à la prédiction de l'antimatière ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Paul Dirac",
+          "Erwin Schrödinger",
+          "Werner Heisenberg",
+          "Max Planck"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Avec quel instrument Carl Anderson a-t-il découvert le positon dans les rayons cosmiques en 1932 ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Une chambre à brouillard",
+          "Une chambre à bulles",
+          "Une chambre à étincelles",
+          "Un compteur Geiger"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel accélérateur a produit les premiers antiprotons, en 1955 ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le Bevatron de Berkeley",
+          "Le Cosmotron de Brookhaven",
+          "Le Tevatron du Fermilab",
+          "Le SPS du CERN"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "De quoi est constitué un atome d'antihydrogène ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "D'un positon lié à un antiproton",
+          "D'un électron lié à un antiproton",
+          "D'un positon lié à un proton",
+          "D'un neutrino lié à un antineutron"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quand un électron et un positon lents s'annihilent, que produisent-ils le plus souvent ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Deux photons gamma",
+          "Un neutron",
+          "Un proton et un neutrino",
+          "Un boson de Higgs"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quelle technique d'imagerie médicale repose sur l'annihilation des positons ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "La tomographie par émission de positons (TEP)",
+          "L'imagerie par résonance magnétique (IRM)",
+          "La tomodensitométrie à rayons X",
+          "L'échographie"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Laquelle de ces particules est sa propre antiparticule ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le photon",
+          "L'électron",
+          "Le neutron",
+          "Le proton"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel physicien soviétique a énoncé en 1967 les conditions nécessaires pour produire l'asymétrie matière–antimatière de l'Univers ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Andreï Sakharov",
+          "Lev Landau",
+          "Piotr Kapitsa",
+          "Igor Kourtchatov"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Dans un diagramme de Feynman, que représente généralement une ligne ondulée ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Un photon",
+          "Un gluon",
+          "Un électron",
+          "Un quark"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Dans un diagramme de Feynman, que représente une ligne de fermion dont la flèche pointe vers le passé ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Une antiparticule",
+          "Un photon virtuel",
+          "Un gluon",
+          "Un boson de Higgs"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "En quelle année le CERN a-t-il été fondé ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "En 1954",
+          "En 1946",
+          "En 1971",
+          "En 1989"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quelle est la circonférence approximative du Grand collisionneur de hadrons ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Environ 27 kilomètres",
+          "Environ 7 kilomètres",
+          "Environ 87 kilomètres",
+          "Environ 270 kilomètres"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quel collisionneur occupait auparavant le tunnel aujourd'hui utilisé par le LHC ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Le grand collisionneur électron–positon (LEP)",
+          "Le Supersynchrotron à protons (SPS)",
+          "Les Anneaux de stockage à intersections (ISR)",
+          "Le Tevatron"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "À environ quelle température les aimants dipolaires supraconducteurs du LHC sont-ils refroidis ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Environ 1,9 kelvin",
+          "Environ 77 kelvins",
+          "Environ 20 kelvins",
+          "Environ 273 kelvins"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle énergie de collision les faisceaux de protons du LHC ont-ils atteinte lors du Run 3, commencé en 2022 ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Environ 13,6 TeV",
+          "Environ 1,96 TeV",
+          "Environ 209 GeV",
+          "Environ 100 TeV"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quelle expérience du LHC est spécialisée dans les collisions d'ions lourds et le plasma de quarks et de gluons ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "ALICE",
+          "LHCb",
+          "ATLAS",
+          "TOTEM"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Que signifie le sigle CMS, nom d'un détecteur du LHC ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Compact Muon Solenoid",
+          "Central Magnetic Spectrometer",
+          "Collider Measurement System",
+          "Combined Matter Scanner"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quel est le plus volumineux des détecteurs du LHC ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "ATLAS",
+          "CMS",
+          "ALICE",
+          "LHCb"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Pourquoi des détecteurs comme ATLAS et CMS entourent-ils le point de collision d'aimants puissants ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Pour courber les traces chargées et mesurer impulsion et charge",
+          "Pour ralentir les neutrinos afin de les détecter",
+          "Pour garder les faisceaux de protons froids",
+          "Pour activer le champ de Higgs"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Qui a inventé le cyclotron au début des années 1930 ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Ernest Lawrence",
+          "John Cockcroft",
+          "Robert Van de Graaff",
+          "Donald Glaser"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quel détecteur de particules Donald Glaser a-t-il inventé en 1952 ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "La chambre à bulles",
+          "La chambre à brouillard",
+          "La chambre à étincelles",
+          "La chambre à fils"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quel collisionneur géant américain, en construction au Texas, a été annulé par le Congrès en 1993 ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Le Supercollisionneur supraconducteur",
+          "Le Collisionneur d'ions lourds relativistes",
+          "Le Collisionneur linéaire international",
+          "Le Tevatron"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Qu'est-ce qu'un électronvolt ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "L'énergie acquise par un électron traversant une différence de potentiel d'un volt",
+          "La charge portée par un électron",
+          "La masse d'un électron",
+          "La tension nécessaire pour ioniser l'hydrogène"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Combien d'électronvolts y a-t-il dans un GeV ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Un milliard",
+          "Un million",
+          "Mille",
+          "Mille milliards"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quelle est l'énergie de masse d'un proton ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Environ 938 MeV",
+          "Environ 0,511 MeV",
+          "Environ 91 GeV",
+          "Environ 9 keV"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quelle est la durée de vie moyenne d'un neutron libre ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Environ 15 minutes",
+          "Environ 2 microsecondes",
+          "Environ 3 jours",
+          "Environ 10 secondes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quelle désintégration, prédite par les théories de grande unification, Super-Kamiokande a-t-il cherchée sans jamais l'observer ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La désintégration du proton",
+          "La désintégration du neutron",
+          "La désintégration du muon",
+          "La désintégration du pion"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Que propose la supersymétrie ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Chaque fermion a un partenaire boson et inversement",
+          "Chaque particule a une antiparticule",
+          "Matière et antimatière sont parfaitement équilibrées",
+          "Toutes les forces ont la même intensité à basse énergie"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Comment s'appelle le partenaire supersymétrique hypothétique de l'électron ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Le sélectron",
+          "Le photino",
+          "Le positon",
+          "L'électrino"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelle particule hypothétique, proposée pour résoudre le problème CP fort, est aussi candidate à la matière noire ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "L'axion",
+          "Le tachyon",
+          "Le graviton",
+          "Le muon"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Que signifie l'acronyme WIMP, désignant un candidat à la matière noire ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Particule massive interagissant faiblement",
+          "Sonde infrarouge de matière étendue",
+          "Particule de matière invisible sans poids",
+          "Phénomène de masse induit par une onde"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quelle propriété du muon l'expérience Muon g−2 du Fermilab a-t-elle mesurée avec une extrême précision ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Son moment magnétique",
+          "Sa durée de vie",
+          "Sa charge électrique",
+          "Sa charge de couleur"
         ]
       }
     ]

@@ -1,0 +1,79 @@
+# Tregz Quiz Generation, Authoring & Programmatic SEO Pipeline
+
+This directory contains the headless authoring engines, catalog generators, validation suites, and static HTML pre-rendering tools for the Tregz Quiz platform (`tregz.com`).
+
+---
+
+## 1. Directory Structure
+
+```
+functions/scripts/
+├── authoring/                 # Deterministic standalone authoring scripts for authentic 100-question topics
+├── generators/
+│   ├── bulk/                  # Algorithmic bulk quiz generation engine
+│   │   ├── catalog.js         # Master topic catalog per category
+│   │   ├── builder.js         # Schema validation (validateQuiz) and seed emission
+│   │   ├── core-generator.js  # Capitalization, distractor filtering, RNG utilities
+│   │   └── categories/        # Domain-specific generators (geography, history, science, etc.)
+├── seeds/                     # Production JSON seed files partitioned by category
+│   ├── .authentic-manifest.json # Tracking manifest for verified authentic seeds
+│   └── <category>/<slug>.json   # Canonical 100-question quiz seed files
+├── check-collisions.js        # Cross-category entity collision detection
+├── clean-quizzes.js           # Automated prefix removal and option capitalization linter
+├── export-static-html.js      # Zero-cold-start static HTML pre-renderer (SSG) & XML sitemap builder
+├── build-cdn-assets.js        # High-performance CDN metadata packaging
+├── upload-bulk.js             # Firestore production sync and batch update utility
+└── test-seo-invariants.js     # Automated validation suite for SEO, JSON-LD, and crawler compliance
+```
+
+---
+
+## 2. Invariants for Quiz Seeds
+
+All seed files (`seeds/<category>/<slug>.json`) must strictly comply with the following invariants:
+
+1. **Bilingual Parity**:
+   - Exactly 100 multiple-choice questions in `questions` (English).
+   - Exactly 100 corresponding translations in `strings.fr.questions` (French).
+   - Matching question IDs (`1` to `100`), identical option counts (4 per question), and valid explanations.
+
+2. **Clean Inquiries (No Prefixes/Disambiguators)**:
+   - Question strings must never contain bracketed topic identifiers (e.g. `[Cinema Q1]`) or synthetic disambiguators (`(#2)`).
+
+3. **Capitalized Answer Options**:
+   - Every answer option across English and French must start with an uppercase character.
+   - French articles and contractions must be capitalized (e.g. `"L'Atlantique"`, `"Le Jura"`, `"Les Andes"`).
+
+4. **Correct Answer Positioning & Length Bias Guard**:
+   - Index `0` is always the correct answer in the seed. Runtime clients shuffle choices upon display.
+   - The correct answer (`options[0]`) must not be systematically longer than distractors. The script checks answer-length bias: if `options[0]` is the longest option in >35% of questions, authoring fails. The target ratio is 15–30%.
+
+5. **Entity Exclusivity**:
+   - Run `node functions/scripts/check-collisions.js` before adding new topics to ensure zero overlap with existing quizzes.
+
+---
+
+## 3. Static Site Generation (SSG) & Programmatic SEO Pipeline
+
+To achieve zero-cold-start delivery and maximum search engine indexation, quizzes are pre-rendered into static HTML:
+
+```bash
+# Pre-render static HTML for all quizzes, category hubs, and sitemap-quizzes.xml:
+node functions/scripts/export-static-html.js
+```
+
+### Technical SEO & Crawlability Requirements
+- **Schema.org Structured Data**: Pre-rendered pages inject inline JSON-LD (`@type: "Quiz"`, `WebApplication`, `WebSite`) with safe unicode escaping (`\u003c`, `\u003e`, `\u0026`).
+- **Multilingual Alternates**: Bidirectional `hreflang` tags link English (`https://tregz.com/quiz/<slug>.html`) and French (`https://tregz.com/fr/quiz/<slug>.html`) counterparts, with `x-default` targeting English.
+- **AI Crawler Directives**: `robots.txt` explicitly authorizes modern AI ingestion agents (`PerplexityBot`, `GPTBot`, `ClaudeBot`, `Google-Extended`).
+- **Internal Link Graphs**: Category hubs and index pages provide pre-rendered anchor links (`<a href="...">`) to eliminate orphan leaf page crawl traps.
+
+---
+
+## 4. Automated Testing & Verification
+
+Run the automated SEO and metadata invariant test suite:
+
+```bash
+node functions/scripts/test-seo-invariants.js
+```

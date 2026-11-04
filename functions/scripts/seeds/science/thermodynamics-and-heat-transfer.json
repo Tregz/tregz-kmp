@@ -1,1106 +1,1111 @@
 {
   "name": "Thermodynamics & Heat Transfer",
+  "nameFr": "Thermodynamique et Transfert Thermique",
   "slug": "thermodynamics-and-heat-transfer",
   "category": "science",
+  "tags": [
+    "physics",
+    "thermodynamics"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.624Z",
+  "created_at": "2026-11-03T01:31:39.150Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Which law of thermodynamics states that two systems each in thermal equilibrium with a third are in equilibrium with each other?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "The zeroth law",
+        "The first law",
+        "The second law",
+        "The third law"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Which British physicist is credited with coining the term \"zeroth law\" in the 1930s?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Ralph Fowler",
+        "Arthur Eddington",
+        "James Jeans",
+        "Paul Dirac"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "The first law of thermodynamics is a statement of which principle?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Conservation of energy",
+        "Conservation of momentum",
+        "Increase of entropy",
+        "Conservation of mass"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "According to the Clausius statement of the second law, what cannot happen spontaneously?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Heat flowing from a colder body to a hotter one",
+        "Heat flowing from a hotter body to a colder one",
+        "Work being converted entirely into heat",
+        "A gas expanding freely into a vacuum"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Which statement of the second law forbids an engine that turns heat from a single reservoir entirely into work?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "The Kelvin–Planck statement",
+        "The Clausius statement",
+        "The Helmholtz–Mayer statement",
+        "The Fourier statement"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "According to the third law, what happens to the entropy of a perfect crystal as its temperature approaches absolute zero?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "It approaches zero",
+        "It becomes infinite",
+        "It doubles",
+        "It becomes strongly negative"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which German chemist formulated the heat theorem of 1906 that became the third law of thermodynamics?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Walther Nernst",
+        "Fritz Haber",
+        "Robert Bunsen",
+        "Wilhelm Ostwald"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "What does the third law imply about reaching absolute zero?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "It cannot be reached in a finite number of steps",
+        "It can be reached only in a perfect vacuum",
+        "It is naturally reached in deep space",
+        "It is reached whenever a gas is compressed"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Which German physician, while a ship's doctor in the tropics, was led to state the conservation of energy in 1842?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Julius Robert von Mayer",
+        "Hermann von Helmholtz",
+        "Justus von Liebig",
+        "Rudolf Virchow"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Which kind of thermodynamic system can exchange energy, but not matter, with its surroundings?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "A closed system",
+        "An open system",
+        "An isolated system",
+        "A porous system"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What is absolute zero on the Celsius scale?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Minus 273.15 degrees Celsius",
+        "Minus 100 degrees Celsius",
+        "Minus 459.67 degrees Celsius",
+        "Minus 373.15 degrees Celsius"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What is absolute zero on the Fahrenheit scale?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
+        "Minus 459.67 degrees Fahrenheit",
+        "Minus 273.15 degrees Fahrenheit",
+        "Minus 32 degrees Fahrenheit",
+        "Minus 212 degrees Fahrenheit"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Since 1967, how is the SI unit of thermodynamic temperature written?",
+      "options": [
+        "As the kelvin, symbol K, with no degree sign",
+        "As the degree Kelvin, with the symbol °K after the number",
+        "As the degree absolute, symbol °A",
+        "As the kelvin, symbol Kv"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What was unusual about Anders Celsius's original 1742 temperature scale?",
+      "options": [
+        "Water boiled at 0 and froze at 100",
+        "Its zero was the freezing point of mercury",
+        "It had one thousand divisions",
+        "It was based on human body temperature"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "At what temperature do the Celsius and Fahrenheit scales show the same number?",
+      "options": [
+        "Minus 40 degrees",
+        "Minus 32 degrees",
+        "Zero degrees",
+        "Minus 273 degrees"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which absolute temperature scale uses degrees the same size as Fahrenheit degrees?",
+      "options": [
+        "The Rankine scale",
+        "The Kelvin scale",
+        "The Réaumur scale",
+        "The Delisle scale"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What was Lord Kelvin's birth name?",
+      "options": [
+        "William Thomson",
+        "Joseph John Thomson",
+        "James Clerk Maxwell",
+        "William Rankine"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Lord Kelvin's title comes from which river that flows past the University of Glasgow?",
+      "options": [
+        "The Kelvin",
+        "The Clyde",
+        "The Tay",
+        "The Forth"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which year did William Thomson propose an absolute temperature scale?",
+      "options": [
+        "In 1848",
+        "In 1798",
+        "In 1905",
+        "In 1776"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "For which engineering project was William Thomson knighted in 1866?",
+      "options": [
+        "The transatlantic telegraph cable",
+        "The Suez Canal",
+        "The Forth railway bridge near Edinburgh",
+        "The London Underground"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Since 2019, the kelvin has been defined by fixing the exact value of which constant?",
+      "options": [
+        "The Boltzmann constant",
+        "The Planck constant",
+        "The Avogadro constant",
+        "The speed of light"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Who made the first reliable mercury thermometer, around 1714?",
+      "options": [
+        "Daniel Gabriel Fahrenheit",
+        "Anders Celsius",
+        "Galileo Galilei",
+        "Evangelista Torricelli"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In physics, what is heat?",
+      "options": [
+        "Energy transferred because of a temperature difference",
+        "The temperature of a body",
+        "The total internal energy stored within a body's molecules",
+        "A weightless fluid contained in hot bodies"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What was the name of the invisible, weightless fluid once thought to carry heat?",
+      "options": [
+        "Caloric",
+        "Phlogiston",
+        "Aether",
+        "Pneuma"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which observation led Count Rumford to doubt the caloric theory in 1798?",
+      "options": [
+        "Boring cannon barrels produced seemingly endless heat",
+        "Ice melted faster in sunlight",
+        "Steam engines lost noticeably more power during cold winters",
+        "Metals expanded when heated"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In Joule's paddle-wheel experiment, what drove the paddles that stirred the water?",
+      "options": [
+        "Falling weights",
+        "A steam engine",
+        "An electric motor",
+        "A water wheel"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What quantity did Joule's paddle-wheel experiment measure?",
+      "options": [
+        "The mechanical equivalent of heat",
+        "The specific heat of mercury",
+        "The speed of sound in water",
+        "The boiling point of water"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "James Prescott Joule's family ran what kind of business?",
+      "options": [
+        "A brewery",
+        "A cotton mill",
+        "A coal mine",
+        "A shipyard"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "About how many joules equal one thermochemical calorie?",
+      "options": [
+        "About 4.2 joules",
+        "About 1 joule",
+        "About 42 joules",
+        "About 1,000 joules"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "On American food labels, what does a \"Calorie\" with a capital C actually mean?",
+      "options": [
+        "A kilocalorie",
+        "A gram-calorie",
+        "A kilojoule",
+        "A thousand kilocalories"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The original calorie was the heat needed to raise the temperature of what by one degree Celsius?",
+      "options": [
+        "One gram of water",
+        "One kilogram of water",
+        "One litre of air",
+        "One gram of mercury"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "When you hold an ice cube in your hand, what actually happens?",
+      "options": [
+        "Heat flows from your hand into the ice",
+        "Cold flows from the ice into your hand",
+        "No energy is exchanged at all",
+        "The ice emits cold rays into your skin"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "About what is the specific heat capacity of liquid water?",
+      "options": [
+        "About 4,200 joules per kilogram per kelvin",
+        "About 900 joules per kilogram per kelvin",
+        "About 130 joules per kilogram per kelvin",
+        "About 42,000 joules per kilogram per kelvin"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why do coastal regions usually have milder temperatures than inland areas at the same latitude?",
+      "options": [
+        "Water's high specific heat buffers temperature swings",
+        "Sea air contains more oxygen, which stores heat for longer",
+        "Salt lowers the air's freezing point",
+        "Waves generate heat through friction"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "On a sunny day, why does a sea breeze blow from the sea towards the land?",
+      "options": [
+        "Land heats faster, so warm air rises over it and cooler sea air flows in",
+        "The sea heats up faster than the land",
+        "Earth's rotation pushes coastal air inland",
+        "Tides drag the air along with them"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What happens to the temperature of melting ice while it keeps absorbing heat at constant pressure?",
+      "options": [
+        "It stays at the melting point until all the ice has melted",
+        "It rises steadily as the added heat warms both the ice and the water",
+        "It drops slightly",
+        "It rises and falls in cycles"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Scottish chemist introduced the concept of latent heat in the 1760s?",
+      "options": [
+        "Joseph Black",
+        "James Watt",
+        "John Dalton",
+        "Humphry Davy"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Roughly how many times larger is water's latent heat of vaporization than its latent heat of fusion?",
+      "options": [
+        "About seven times",
+        "About the same",
+        "About twice",
+        "About fifty times"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why does steam at 100 °C usually cause worse burns than water at 100 °C?",
+      "options": [
+        "It releases latent heat as it condenses on the skin",
+        "It is actually far hotter",
+        "It contains dissolved acids",
+        "It penetrates deep into the skin's pores as a hot gas before cooling"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Reusable \"click\" hand warmers give off heat when which process occurs?",
+      "options": [
+        "Supersaturated sodium acetate crystallizes",
+        "Iron powder rusts",
+        "Water evaporates",
+        "A small battery discharges"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which mode of heat transfer can cross a vacuum?",
+      "options": [
+        "Radiation",
+        "Conduction",
+        "Convection",
+        "Advection"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Fourier's law describes which mode of heat transfer?",
+      "options": [
+        "Conduction",
+        "Convection",
+        "Radiation",
+        "Evaporation"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which 1822 work did Joseph Fourier set out his mathematical theory of heat conduction?",
+      "options": [
+        "The Analytical Theory of Heat",
+        "Reflections on the Motive Power of Fire",
+        "The Mechanical Theory of Heat",
+        "On the Equilibrium of Heterogeneous Substances"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "According to Newton's law of cooling, the rate at which a hot object cools is proportional to what?",
+      "options": [
+        "The temperature difference with its surroundings",
+        "The fourth power of its temperature",
+        "The square of its mass",
+        "The square root of its absolute temperature multiplied by its mass"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "By the Stefan–Boltzmann law, if a black body's absolute temperature doubles, its radiated power is multiplied by what?",
+      "options": [
+        "Sixteen",
+        "Two",
+        "Four",
+        "Eight"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What defines an ideal black body?",
+      "options": [
+        "It absorbs all radiation falling on it",
+        "It reflects all incoming light",
+        "It emits no radiation at all",
+        "It is coated with black paint"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which German physicist coined the term \"black body\" in 1860?",
+      "options": [
+        "Gustav Kirchhoff",
+        "Josef Stefan",
+        "Wilhelm Wien",
+        "Heinrich Hertz"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which of these surfaces has the lowest emissivity?",
+      "options": [
+        "Polished silver",
+        "Matt black paint",
+        "Human skin",
+        "Red brick"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Despite its name, how does a typical hot-water home radiator mainly heat a room?",
+      "options": [
+        "By convection",
+        "By radiation",
+        "By conduction through the floor",
+        "By evaporation"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why does a metal bench feel colder to the touch than a wooden one at the same temperature?",
+      "options": [
+        "Metal draws heat from the skin faster",
+        "Metal is actually at a lower temperature",
+        "Wood produces its own heat",
+        "Metal absorbs moisture from the air"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which natural material has the highest thermal conductivity at room temperature?",
+      "options": [
+        "Diamond",
+        "Copper",
+        "Silver",
         "Gold"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "Which ultralight material, mostly made of air, ranks among the best solid thermal insulators?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Silica aerogel",
+        "Balsa wood",
+        "Cork",
+        "Pumice"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Which Scottish scientist invented the vacuum flask in 1892?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "James Dewar",
+        "William Thomson",
+        "Joseph Black",
+        "Michael Faraday"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "In which country was the Thermos company founded in 1904?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Germany",
+        "United Kingdom",
+        "United States",
+        "Switzerland"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "In a vacuum flask, what is the main role of the silvered inner surfaces?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Reducing heat transfer by radiation",
+        "Reducing conduction through the glass",
+        "Stopping convection in the vacuum",
+        "Sterilizing the contents"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "In which year did Sadi Carnot publish Reflections on the Motive Power of Fire?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "In 1824",
+        "In 1769",
+        "In 1850",
+        "In 1905"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "A Carnot engine works between reservoirs at 600 K and 300 K. What is its maximum efficiency?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Fifty percent",
+        "Twenty-five percent",
+        "Seventy-five percent",
+        "One hundred percent"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "The ideal Carnot cycle consists of which four processes?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Two isothermal and two adiabatic",
+        "Two isobaric and two isochoric",
+        "Two isochoric and two adiabatic",
+        "Four isothermal"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "For a heat engine to reach 100 % efficiency, what temperature would its cold reservoir need?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Absolute zero",
+        "Zero degrees Celsius",
+        "The temperature of the hot reservoir",
+        "Room temperature"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Sadi Carnot's father Lazare was known by what nickname?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "The Organizer of Victory",
+        "The Incorruptible",
+        "The Little Corporal",
+        "The Bravest of the Brave"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Of what disease did Sadi Carnot die in 1832, aged 36?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Cholera",
+        "Tuberculosis",
+        "Smallpox",
+        "Typhoid"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Sadi Carnot was named after which Persian poet?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Saadi of Shiraz",
+        "Rumi",
+        "Omar Khayyam",
+        "Hafez"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Which theory of heat did Sadi Carnot rely on when writing his 1824 work?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "The caloric theory",
+        "The kinetic theory",
+        "The quantum theory",
+        "The wave theory"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Which French engineer revived Carnot's ideas in 1834 by drawing his cycle on a pressure–volume diagram?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Émile Clapeyron",
+        "Gaspard-Gustave Coriolis",
+        "Augustin Fresnel",
+        "Joseph Louis Gay-Lussac"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Which engine cycle models a typical four-stroke petrol engine?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "The Otto cycle",
+        "The Diesel cycle",
+        "The Rankine cycle",
+        "The Brayton cycle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What is the correct order of strokes in a four-stroke engine?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Intake, compression, power, exhaust",
+        "Compression, intake, exhaust, power",
+        "Intake, power, compression, exhaust",
+        "Power, intake, exhaust, compression"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "How is the fuel ignited in a running Diesel engine?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "By the heat of highly compressed air",
+        "By a spark plug",
+        "By a pilot flame kept burning inside each cylinder",
+        "By an electric arc"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "How did Rudolf Diesel die in 1913?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "He vanished overboard from a ship bound for England",
+        "He was killed by an engine explosion",
+        "He died in a motor car crash",
+        "He was executed for treason"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "What was the profession of Robert Stirling, who patented his hot-air engine in 1816?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Church minister",
+        "Locomotive driver",
+        "Brewer",
+        "Surgeon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which thermodynamic cycle describes most steam-turbine power stations?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The Rankine cycle",
+        "The Otto cycle",
+        "The Stirling cycle",
+        "The Diesel cycle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Jet engines and gas turbines are modelled by which ideal cycle?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "The Brayton cycle",
+        "The Rankine cycle",
+        "The Otto cycle",
+        "The Stirling cycle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "What was James Watt's key improvement to the Newcomen steam engine?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "A separate condenser",
+        "The piston",
+        "The coal-fired boiler",
+        "The beam"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "What was Thomas Newcomen's 1712 steam engine mainly used for?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Pumping water out of mines",
+        "Driving locomotives",
+        "Powering textile looms",
+        "Propelling ships"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which unit did James Watt introduce to market his engines?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Horsepower",
+        "The kilowatt-hour",
+        "The British thermal unit",
+        "The foot-pound"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "Leaving a refrigerator door open in a closed, insulated room will, over time, do what to the room?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Warm it slightly",
+        "Cool it noticeably",
+        "Leave its temperature unchanged",
+        "Cool it to the fridge's temperature"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "What does a heat pump's coefficient of performance (COP) of 3 mean?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "It delivers three units of heat per unit of work consumed",
+        "It is three times less efficient than an ordinary electric heater",
+        "It can run three hours on one charge",
+        "It heats three rooms at once"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which physicist co-patented an absorption refrigerator with Leó Szilárd in 1930?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Albert Einstein",
+        "Enrico Fermi",
+        "Niels Bohr",
+        "Max Born"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Who coined the word \"entropy\" in 1865?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Rudolf Clausius",
+        "Ludwig Boltzmann",
+        "Josiah Willard Gibbs",
+        "Lord Kelvin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "The word \"entropy\" was built on a Greek word meaning what?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Transformation",
+        "Disorder",
+        "Heat",
+        "Loss"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Which equation is engraved on Ludwig Boltzmann's tombstone in Vienna?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "S = k log W",
+        "E = mc²",
+        "PV = nRT",
+        "F = ma"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "In Boltzmann's formula S = k log W, what does W count?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "The microstates compatible with the macrostate",
+        "The work done by the system",
+        "The weight of the gas",
+        "The wavelength of emitted radiation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which astronomer coined the phrase \"arrow of time\" in 1927?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Arthur Eddington",
+        "Edwin Hubble",
+        "James Jeans",
+        "Fred Hoyle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "According to the second law, what happens to the total entropy of an isolated system over time?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "It never decreases",
+        "It always decreases",
+        "It stays exactly constant",
+        "It oscillates periodically"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "In Maxwell's famous thought experiment, what does the demon do?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Sorts fast and slow molecules through a trapdoor",
+        "Converts heat directly into light",
+        "Keeps a fire burning forever without needing any fuel",
+        "Reverses the flow of time"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Who gave Maxwell's imaginary sorting being the name \"demon\"?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Lord Kelvin",
+        "Maxwell himself",
+        "Ludwig Boltzmann",
+        "Leó Szilárd"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which principle, used to exorcise Maxwell's demon, says erasing one bit of information dissipates a minimum amount of heat?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Landauer's principle",
+        "Heisenberg's principle",
+        "Le Chatelier's principle",
+        "Pauli's principle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "A perpetual motion machine of the first kind would violate which law?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "The first law of thermodynamics",
+        "The second law of thermodynamics",
+        "The third law of thermodynamics",
+        "Newton's law of cooling"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "A ship powered solely by extracting heat from the ocean, with no colder reservoir, would be a perpetual motion machine of which kind?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "The second kind",
+        "The first kind",
+        "The third kind",
+        "The zeroth kind"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "In 1775, which institution resolved to stop examining proposals for perpetual motion machines?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "The Paris Academy of Sciences",
+        "The Royal Society of London",
+        "The US Patent Office",
+        "The Prussian Academy of Sciences"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What does the \"heat death\" of the universe describe?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "A state of maximum entropy with no usable temperature differences",
+        "The Sun swelling into a red giant",
+        "A universe collapsing into a hot singularity",
+        "Runaway global warming on Earth"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "How is enthalpy H defined in terms of internal energy U, pressure P and volume V?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "H = U + PV",
+        "H = U − PV",
+        "H = U − TS",
+        "H = PV − U"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "At constant temperature and pressure, a process is spontaneous when its change in Gibbs free energy is what?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Negative",
+        "Positive",
+        "Exactly zero",
+        "Equal to the enthalpy change"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "At which university did Josiah Willard Gibbs spend his whole career?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Yale",
+        "Harvard",
+        "Princeton",
+        "Columbia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Why do water droplets skitter across a very hot pan instead of boiling away at once?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "A layer of vapour insulates them from the pan",
+        "The hot metal repels water magnetically",
+        "Surface tension rises sharply with heat",
+        "The water freezes on contact"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "The Leidenfrost effect is named after a physician from which country who described it in 1756?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Germany",
+        "Netherlands",
+        "France",
+        "Sweden"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "What does a wind chill index estimate?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "How cold the air feels on exposed skin because of wind",
+        "The actual air temperature",
+        "The temperature at which dew forms on exposed surfaces at night",
+        "The air temperature at cloud level"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Where did Paul Siple and Charles Passel time the freezing of water to build the first wind chill measurements?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "In Antarctica",
+        "In Siberia",
+        "In Alaska",
+        "On Mount Everest"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Why does a bimetallic strip bend when heated?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Its two metals expand at different rates",
+        "One of its two metals begins to melt at the junction",
+        "Heat makes it magnetic",
+        "It loses mass as it warms"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Which clockmaker invented the bimetallic strip to compensate for temperature in his marine timekeepers?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "John Harrison",
+        "Christiaan Huygens",
+        "Thomas Tompion",
+        "Abraham-Louis Breguet"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "At about what temperature does liquid fresh water reach its maximum density?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Carbon?",
-      "options": [
-        "6",
-        "7",
-        "8",
-        "26"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
-      "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
-      "options": [
-        "H",
-        "He",
-        "C",
-        "N"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Hydrogen?",
-      "options": [
-        "1",
-        "2",
-        "6",
-        "7"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
-      "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Gold?",
-      "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Helium?",
-      "options": [
-        "2",
-        "6",
-        "7",
-        "8"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
-      "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
-      "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Sodium?",
-      "options": [
-        "11",
-        "17",
-        "1",
-        "2"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
-      "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
-      "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Uranium?",
-      "options": [
-        "92",
-        "11",
-        "17",
-        "1"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
-      "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Helium?",
-      "options": [
-        "He",
-        "C",
-        "N",
-        "O"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Oxygen?",
-      "options": [
-        "8",
-        "26",
-        "79",
-        "92"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
-      "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
-      "options": [
-        "H",
-        "He",
-        "C",
-        "N"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Carbon?",
-      "options": [
-        "6",
-        "7",
-        "8",
-        "26"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
-      "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
-      "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Helium?",
-      "options": [
-        "2",
-        "6",
-        "7",
-        "8"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
-      "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Gold?",
-      "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Chlorine?",
-      "options": [
-        "17",
-        "1",
-        "2",
-        "6"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
-      "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
-      "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Gold?",
-      "options": [
-        "79",
-        "92",
-        "11",
-        "17"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
-      "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "About 4 °C",
+        "About 0 °C",
+        "About 20 °C",
+        "About 100 °C"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quel principe de la thermodynamique affirme que deux systèmes en équilibre thermique avec un troisième sont en équilibre entre eux ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Le principe zéro",
+          "Le premier principe",
+          "Le deuxième principe",
+          "Le troisième principe"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quel physicien britannique est crédité d'avoir forgé l'expression « principe zéro » dans les années 1930 ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Ralph Fowler",
+          "Arthur Eddington",
+          "James Jeans",
+          "Paul Dirac"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Le premier principe de la thermodynamique exprime quel principe ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La conservation de l'énergie",
+          "La conservation de la quantité de mouvement",
+          "L'augmentation de l'entropie",
+          "La conservation de la masse"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Selon l'énoncé de Clausius du deuxième principe, que ne peut-il pas se produire spontanément ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Le passage de chaleur d'un corps froid vers un corps chaud",
+          "Le passage de chaleur d'un corps chaud vers un corps froid",
+          "La conversion intégrale de travail en chaleur",
+          "La détente libre d'un gaz dans le vide"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel énoncé du deuxième principe interdit un moteur qui transformerait intégralement en travail la chaleur d'une source unique ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "L'énoncé de Kelvin-Planck",
+          "L'énoncé de Clausius",
+          "L'énoncé de Helmholtz-Mayer",
+          "L'énoncé de Fourier"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Selon le troisième principe, que devient l'entropie d'un cristal parfait lorsque sa température tend vers le zéro absolu ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Elle tend vers zéro",
+          "Elle devient infinie",
+          "Elle double",
+          "Elle devient fortement négative"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel chimiste allemand formula en 1906 le théorème de la chaleur devenu le troisième principe de la thermodynamique ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Walther Nernst",
+          "Fritz Haber",
+          "Robert Bunsen",
+          "Wilhelm Ostwald"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Qu'implique le troisième principe quant à l'atteinte du zéro absolu ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Il est impossible de l'atteindre en un nombre fini d'étapes",
+          "On ne peut l'atteindre que dans un vide parfait",
+          "Il est atteint naturellement dans l'espace lointain",
+          "Il est atteint dès qu'on comprime un gaz"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel médecin allemand, alors médecin de bord sous les tropiques, fut amené à énoncer la conservation de l'énergie en 1842 ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Julius Robert von Mayer",
+          "Hermann von Helmholtz",
+          "Justus von Liebig",
+          "Rudolf Virchow"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quel type de système thermodynamique peut échanger de l'énergie, mais pas de matière, avec son environnement ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Un système fermé",
+          "Un système ouvert",
+          "Un système isolé",
+          "Un système poreux"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "À combien de degrés Celsius correspond le zéro absolu ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Moins 273,15 degrés Celsius",
+          "Moins 100 degrés Celsius",
+          "Moins 459,67 degrés Celsius",
+          "Moins 373,15 degrés Celsius"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "À combien de degrés Fahrenheit correspond le zéro absolu ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Moins 459,67 degrés Fahrenheit",
+          "Moins 273,15 degrés Fahrenheit",
+          "Moins 32 degrés Fahrenheit",
+          "Moins 212 degrés Fahrenheit"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Depuis 1967, comment s'écrit l'unité SI de température thermodynamique ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Le kelvin, symbole K, sans signe de degré",
+          "Le degré Kelvin, avec le symbole °K placé après le nombre",
+          "Le degré absolu, symbole °A",
+          "Le kelvin, symbole Kv"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quelle était la particularité de l'échelle de température originale d'Anders Celsius en 1742 ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "L'eau y bouillait à 0 et gelait à 100",
+          "Son zéro était le point de congélation du mercure",
+          "Elle comptait mille divisions",
+          "Elle reposait sur la température du corps humain"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "À quelle température les échelles Celsius et Fahrenheit indiquent-elles la même valeur ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Moins 40 degrés",
+          "Moins 32 degrés",
+          "Zéro degré",
+          "Moins 273 degrés"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quelle échelle de température absolue utilise des degrés de même taille que les degrés Fahrenheit ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "L'échelle Rankine",
+          "L'échelle Kelvin",
+          "L'échelle Réaumur",
+          "L'échelle Delisle"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quel était le nom de naissance de lord Kelvin ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "William Thomson",
+          "Joseph John Thomson",
+          "James Clerk Maxwell",
+          "William Rankine"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Le titre de lord Kelvin vient de quelle rivière qui passe près de l'université de Glasgow ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "La Kelvin",
+          "La Clyde",
+          "La Tay",
+          "Le Forth"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "En quelle année William Thomson proposa-t-il une échelle absolue de température ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "En 1848",
+          "En 1798",
+          "En 1905",
+          "En 1776"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Pour quel projet d'ingénierie William Thomson fut-il anobli en 1866 ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Le câble télégraphique transatlantique",
+          "Le canal de Suez",
+          "Le pont ferroviaire du Forth près d'Édimbourg",
+          "Le métro de Londres"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Depuis 2019, le kelvin est défini en fixant la valeur exacte de quelle constante ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "La constante de Boltzmann",
+          "La constante de Planck",
+          "La constante d'Avogadro",
+          "La vitesse de la lumière"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Qui fabriqua le premier thermomètre à mercure fiable, vers 1714 ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Daniel Gabriel Fahrenheit",
+          "Anders Celsius",
+          "Galilée",
+          "Evangelista Torricelli"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "En physique, qu'est-ce que la chaleur ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "De l'énergie transférée en raison d'une différence de température",
+          "La température d'un corps",
+          "L'énergie interne totale emmagasinée dans l'ensemble des molécules d'un corps",
+          "Un fluide impondérable contenu dans les corps chauds"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Comment s'appelait le fluide invisible et impondérable que l'on croyait autrefois porteur de la chaleur ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Le calorique",
+          "Le phlogistique",
+          "L'éther",
+          "Le pneuma"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quelle observation amena le comte Rumford à douter de la théorie du calorique en 1798 ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Le forage des canons produisait de la chaleur apparemment sans fin",
+          "La glace fondait plus vite au soleil",
+          "Les machines à vapeur perdaient nettement plus de puissance durant les hivers froids",
+          "Les métaux se dilataient sous l'effet de la chaleur"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Dans l'expérience de la roue à palettes de Joule, qu'est-ce qui entraînait les palettes brassant l'eau ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Des masses en chute",
+          "Une machine à vapeur",
+          "Un moteur électrique",
+          "Une roue hydraulique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle grandeur l'expérience de la roue à palettes de Joule a-t-elle mesurée ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "L'équivalent mécanique de la chaleur",
+          "La chaleur massique du mercure",
+          "La vitesse du son dans l'eau",
+          "Le point d'ébullition de l'eau"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quel type d'entreprise la famille de James Prescott Joule dirigeait-elle ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Une brasserie",
+          "Une filature de coton",
+          "Une mine de charbon",
+          "Un chantier naval"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "À combien de joules équivaut environ une calorie thermochimique ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Environ 4,2 joules",
+          "Environ 1 joule",
+          "Environ 42 joules",
+          "Environ 1 000 joules"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Sur les étiquettes alimentaires américaines, à quoi correspond en réalité une « Calorie » avec une majuscule ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Une kilocalorie",
+          "Une petite calorie",
+          "Un kilojoule",
+          "Mille kilocalories"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "La calorie était à l'origine la chaleur nécessaire pour élever de un degré Celsius la température de quoi ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Un gramme d'eau",
+          "Un kilogramme d'eau",
+          "Un litre d'air",
+          "Un gramme de mercure"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quand on tient un glaçon dans la main, que se passe-t-il réellement ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "De la chaleur passe de la main vers la glace",
+          "Du froid passe de la glace vers la main",
+          "Aucune énergie n'est échangée",
+          "La glace émet des rayons froids dans la peau"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quelle est environ la capacité thermique massique de l'eau liquide ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Environ 4 200 joules par kilogramme et par kelvin",
+          "Environ 900 joules par kilogramme et par kelvin",
+          "Environ 130 joules par kilogramme et par kelvin",
+          "Environ 42 000 joules par kilogramme et par kelvin"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Pourquoi les régions côtières ont-elles généralement des températures plus douces que l'intérieur des terres à la même latitude ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "La forte chaleur massique de l'eau amortit les variations",
+          "L'air marin, plus riche en oxygène, conserve plus longtemps la chaleur",
+          "Le sel abaisse le point de congélation de l'air",
+          "Les vagues produisent de la chaleur par frottement"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Par une journée ensoleillée, pourquoi la brise de mer souffle-t-elle de la mer vers la terre ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La terre chauffe plus vite, l'air chaud y monte et l'air marin plus frais le remplace",
+          "La mer se réchauffe plus vite que la terre",
+          "La rotation de la Terre pousse l'air côtier vers l'intérieur",
+          "Les marées entraînent l'air avec elles"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Que devient la température de la glace en train de fondre pendant qu'elle absorbe de la chaleur à pression constante ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Elle reste au point de fusion jusqu'à la fonte complète",
+          "Elle monte régulièrement, la chaleur réchauffant à la fois la glace et l'eau",
+          "Elle baisse légèrement",
+          "Elle monte et descend par cycles"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quel chimiste écossais introduisit la notion de chaleur latente dans les années 1760 ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Joseph Black",
+          "James Watt",
+          "John Dalton",
+          "Humphry Davy"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Environ combien de fois la chaleur latente de vaporisation de l'eau est-elle plus grande que sa chaleur latente de fusion ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Environ sept fois",
+          "À peu près autant",
+          "Environ deux fois",
+          "Environ cinquante fois"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Pourquoi la vapeur à 100 °C provoque-t-elle généralement des brûlures plus graves que l'eau à 100 °C ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Elle libère sa chaleur latente en se condensant sur la peau",
+          "Elle est en réalité bien plus chaude",
+          "Elle contient des acides dissous",
+          "Elle pénètre profondément dans les pores de la peau sous forme de gaz chaud"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Les chaufferettes réutilisables à « clic » dégagent de la chaleur lors de quel processus ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "La cristallisation d'acétate de sodium sursaturé",
+          "La rouille d'une poudre de fer",
+          "L'évaporation d'eau",
+          "La décharge d'une petite pile"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel mode de transfert thermique peut traverser le vide ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Le rayonnement",
+          "La conduction",
+          "La convection",
+          "L'advection"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "La loi de Fourier décrit quel mode de transfert thermique ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "La conduction",
+          "La convection",
+          "Le rayonnement",
+          "L'évaporation"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Dans quel ouvrage de 1822 Joseph Fourier exposa-t-il sa théorie mathématique de la conduction de la chaleur ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La Théorie analytique de la chaleur",
+          "Les Réflexions sur la puissance motrice du feu",
+          "La Théorie mécanique de la chaleur",
+          "De l'équilibre des substances hétérogènes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Selon la loi de refroidissement de Newton, la vitesse de refroidissement d'un objet chaud est proportionnelle à quoi ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "L'écart de température avec son environnement",
+          "La puissance quatrième de sa température",
+          "Le carré de sa masse",
+          "La racine carrée de sa température absolue multipliée par sa masse"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "D'après la loi de Stefan-Boltzmann, si la température absolue d'un corps noir double, sa puissance rayonnée est multipliée par combien ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Seize",
+          "Deux",
+          "Quatre",
+          "Huit"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Qu'est-ce qui définit un corps noir idéal ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Il absorbe tout le rayonnement qu'il reçoit",
+          "Il réfléchit toute la lumière incidente",
+          "Il n'émet aucun rayonnement",
+          "Il est recouvert de peinture noire"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel physicien allemand forgea l'expression « corps noir » en 1860 ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Gustav Kirchhoff",
+          "Josef Stefan",
+          "Wilhelm Wien",
+          "Heinrich Hertz"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Laquelle de ces surfaces a la plus faible émissivité ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "L'argent poli",
+          "La peinture noire mate",
+          "La peau humaine",
+          "La brique rouge"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Malgré son nom, comment un radiateur à eau chaude domestique chauffe-t-il principalement une pièce ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Par convection",
+          "Par rayonnement",
+          "Par conduction à travers le sol",
+          "Par évaporation"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Pourquoi un banc en métal paraît-il plus froid au toucher qu'un banc en bois à la même température ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Le métal évacue la chaleur de la peau plus vite",
+          "Le métal est réellement plus froid",
+          "Le bois produit sa propre chaleur",
+          "Le métal absorbe l'humidité de l'air"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel matériau naturel possède la plus forte conductivité thermique à température ambiante ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le diamant",
+          "Le cuivre",
+          "L'argent",
+          "L'or"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quel matériau ultraléger, composé surtout d'air, compte parmi les meilleurs isolants thermiques solides ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "L'aérogel de silice",
+          "Le bois de balsa",
+          "Le liège",
+          "La pierre ponce"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quel scientifique écossais inventa la bouteille isotherme à vide en 1892 ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "James Dewar",
+          "William Thomson",
+          "Joseph Black",
+          "Michael Faraday"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Dans quel pays la société Thermos fut-elle fondée en 1904 ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "L'Allemagne",
+          "Le Royaume-Uni",
+          "Les États-Unis",
+          "La Suisse"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Dans une bouteille isotherme, quel est le rôle principal des parois intérieures argentées ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Réduire les échanges par rayonnement",
+          "Réduire la conduction à travers le verre",
+          "Empêcher la convection dans le vide",
+          "Stériliser le contenu"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "En quelle année Sadi Carnot publia-t-il ses Réflexions sur la puissance motrice du feu ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "En 1824",
+          "En 1769",
+          "En 1850",
+          "En 1905"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Un moteur de Carnot fonctionne entre des sources à 600 K et 300 K. Quel est son rendement maximal ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Cinquante pour cent",
+          "Vingt-cinq pour cent",
+          "Soixante-quinze pour cent",
+          "Cent pour cent"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Le cycle de Carnot idéal se compose de quelles quatre transformations ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Deux isothermes et deux adiabatiques",
+          "Deux isobares et deux isochores",
+          "Deux isochores et deux adiabatiques",
+          "Quatre isothermes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Pour qu'un moteur thermique atteigne un rendement de 100 %, quelle température faudrait-il à sa source froide ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Le zéro absolu",
+          "Zéro degré Celsius",
+          "La température de la source chaude",
+          "La température ambiante"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Le père de Sadi Carnot, Lazare, était connu sous quel surnom ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "L'Organisateur de la victoire",
+          "L'Incorruptible",
+          "Le Petit Caporal",
+          "Le Brave des braves"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "De quelle maladie Sadi Carnot mourut-il en 1832, à 36 ans ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Le choléra",
+          "La tuberculose",
+          "La variole",
+          "La typhoïde"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Sadi Carnot doit son prénom à quel poète persan ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Saadi de Chiraz",
+          "Rûmî",
+          "Omar Khayyam",
+          "Hafez"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Sur quelle théorie de la chaleur Sadi Carnot s'appuyait-il en rédigeant son ouvrage de 1824 ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La théorie du calorique",
+          "La théorie cinétique",
+          "La théorie quantique",
+          "La théorie ondulatoire"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quel ingénieur français relança les idées de Carnot en 1834 en traçant son cycle dans un diagramme pression-volume ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Émile Clapeyron",
+          "Gaspard-Gustave Coriolis",
+          "Augustin Fresnel",
+          "Joseph Louis Gay-Lussac"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel cycle modélise un moteur à essence à quatre temps classique ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Le cycle d'Otto",
+          "Le cycle Diesel",
+          "Le cycle de Rankine",
+          "Le cycle de Brayton"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quel est l'ordre correct des temps d'un moteur à quatre temps ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Admission, compression, détente, échappement",
+          "Compression, admission, échappement, détente",
+          "Admission, détente, compression, échappement",
+          "Détente, admission, échappement, compression"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Comment le carburant s'enflamme-t-il dans un moteur Diesel en marche ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Par la chaleur de l'air fortement comprimé",
+          "Par une bougie d'allumage",
+          "Par une flamme pilote entretenue dans chaque cylindre",
+          "Par un arc électrique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Comment Rudolf Diesel mourut-il en 1913 ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Il disparut en mer depuis un navire en route vers l'Angleterre",
+          "Il fut tué par l'explosion d'un moteur",
+          "Il mourut dans un accident d'automobile",
+          "Il fut exécuté pour trahison"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quelle était la profession de Robert Stirling, qui breveta son moteur à air chaud en 1816 ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Pasteur",
+          "Conducteur de locomotive",
+          "Brasseur",
+          "Chirurgien"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quel cycle thermodynamique décrit la plupart des centrales à turbine à vapeur ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Le cycle de Rankine",
+          "Le cycle d'Otto",
+          "Le cycle de Stirling",
+          "Le cycle Diesel"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Les turboréacteurs et les turbines à gaz sont modélisés par quel cycle idéal ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le cycle de Brayton",
+          "Le cycle de Rankine",
+          "Le cycle d'Otto",
+          "Le cycle de Stirling"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quelle fut l'amélioration décisive apportée par James Watt à la machine à vapeur de Newcomen ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Un condenseur séparé",
+          "Le piston",
+          "La chaudière à charbon",
+          "Le balancier"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "À quoi servait principalement la machine à vapeur de Thomas Newcomen de 1712 ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Pomper l'eau des mines",
+          "Tracter des locomotives",
+          "Actionner des métiers à tisser",
+          "Propulser des navires"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quelle unité James Watt introduisit-il pour vendre ses machines ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Le cheval-vapeur",
+          "Le kilowattheure",
+          "La British thermal unit",
+          "Le pied-livre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Laisser la porte d'un réfrigérateur ouverte dans une pièce close et isolée va, à terme, faire quoi à la pièce ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La réchauffer légèrement",
+          "La refroidir nettement",
+          "Laisser sa température inchangée",
+          "La refroidir à la température du frigo"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Que signifie un coefficient de performance (COP) de 3 pour une pompe à chaleur ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Elle fournit trois unités de chaleur par unité de travail consommée",
+          "Elle est trois fois moins efficace qu'un radiateur électrique ordinaire",
+          "Elle fonctionne trois heures par recharge",
+          "Elle chauffe trois pièces à la fois"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quel physicien a co-breveté un réfrigérateur à absorption avec Leó Szilárd en 1930 ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Albert Einstein",
+          "Enrico Fermi",
+          "Niels Bohr",
+          "Max Born"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Qui forgea le mot « entropie » en 1865 ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Rudolf Clausius",
+          "Ludwig Boltzmann",
+          "Josiah Willard Gibbs",
+          "Lord Kelvin"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Le mot « entropie » a été formé sur un mot grec signifiant quoi ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "La transformation",
+          "Le désordre",
+          "La chaleur",
+          "La perte"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quelle équation est gravée sur la tombe de Ludwig Boltzmann à Vienne ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "S = k log W",
+          "E = mc²",
+          "PV = nRT",
+          "F = ma"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Dans la formule de Boltzmann S = k log W, que dénombre W ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Les micro-états compatibles avec le macro-état",
+          "Le travail fourni par le système",
+          "Le poids du gaz",
+          "La longueur d'onde du rayonnement émis"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quel astronome a forgé l'expression « flèche du temps » en 1927 ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Arthur Eddington",
+          "Edwin Hubble",
+          "James Jeans",
+          "Fred Hoyle"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Selon le deuxième principe, que devient au fil du temps l'entropie totale d'un système isolé ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Elle ne diminue jamais",
+          "Elle diminue toujours",
+          "Elle reste rigoureusement constante",
+          "Elle oscille périodiquement"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Dans la célèbre expérience de pensée de Maxwell, que fait le démon ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Il trie les molécules rapides et lentes par une trappe",
+          "Il convertit directement la chaleur en lumière",
+          "Il entretient indéfiniment un feu sans jamais avoir besoin de combustible",
+          "Il inverse le cours du temps"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Qui donna le nom de « démon » à l'être imaginaire de Maxwell ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Lord Kelvin",
+          "Maxwell lui-même",
+          "Ludwig Boltzmann",
+          "Leó Szilárd"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quel principe, invoqué pour exorciser le démon de Maxwell, affirme qu'effacer un bit d'information dissipe un minimum de chaleur ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Le principe de Landauer",
+          "Le principe de Heisenberg",
+          "Le principe de Le Chatelier",
+          "Le principe de Pauli"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Un mouvement perpétuel de première espèce violerait quel principe ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le premier principe de la thermodynamique",
+          "Le deuxième principe de la thermodynamique",
+          "Le troisième principe de la thermodynamique",
+          "La loi de refroidissement de Newton"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Un navire propulsé uniquement par la chaleur extraite de l'océan, sans source froide, serait un mouvement perpétuel de quelle espèce ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "De deuxième espèce",
+          "De première espèce",
+          "De troisième espèce",
+          "D'espèce zéro"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "En 1775, quelle institution décida de ne plus examiner les propositions de machines à mouvement perpétuel ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "L'Académie des sciences de Paris",
+          "La Royal Society de Londres",
+          "L'Office américain des brevets",
+          "L'Académie prussienne des sciences"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Que décrit la « mort thermique » de l'Univers ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Un état d'entropie maximale sans écarts de température exploitables",
+          "Le Soleil devenant une géante rouge",
+          "Un Univers s'effondrant en une singularité brûlante",
+          "Un réchauffement climatique incontrôlé sur Terre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Comment l'enthalpie H est-elle définie à partir de l'énergie interne U, de la pression P et du volume V ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "H = U + PV",
+          "H = U − PV",
+          "H = U − TS",
+          "H = PV − U"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "À température et pression constantes, un processus est spontané lorsque sa variation d'enthalpie libre de Gibbs est comment ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Négative",
+          "Positive",
+          "Exactement nulle",
+          "Égale à la variation d'enthalpie"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Dans quelle université Josiah Willard Gibbs fit-il toute sa carrière ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Yale",
+          "Harvard",
+          "Princeton",
+          "Columbia"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Pourquoi des gouttes d'eau glissent-elles sur une poêle très chaude au lieu de s'évaporer aussitôt ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Une couche de vapeur les isole de la poêle",
+          "Le métal chaud repousse l'eau magnétiquement",
+          "La tension superficielle augmente fortement avec la chaleur",
+          "L'eau gèle au contact"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "L'effet Leidenfrost porte le nom d'un médecin de quel pays, qui le décrivit en 1756 ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "L'Allemagne",
+          "Les Pays-Bas",
+          "La France",
+          "La Suède"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Qu'estime l'indice de refroidissement éolien ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "La sensation de froid sur la peau nue due au vent",
+          "La température réelle de l'air",
+          "La température à laquelle la rosée se forme la nuit sur les surfaces exposées",
+          "La température de l'air au niveau des nuages"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Où Paul Siple et Charles Passel chronométrèrent-ils la congélation de l'eau pour établir les premières mesures de refroidissement éolien ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "En Antarctique",
+          "En Sibérie",
+          "En Alaska",
+          "Sur l'Everest"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Pourquoi un bilame se courbe-t-il lorsqu'on le chauffe ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Ses deux métaux se dilatent différemment",
+          "L'un de ses deux métaux commence à fondre à la jonction",
+          "La chaleur le rend magnétique",
+          "Il perd de la masse en chauffant"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel horloger inventa le bilame pour compenser les effets de la température dans ses garde-temps de marine ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "John Harrison",
+          "Christiaan Huygens",
+          "Thomas Tompion",
+          "Abraham-Louis Breguet"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "À quelle température environ l'eau douce liquide atteint-elle sa densité maximale ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Environ 4 °C",
+          "Environ 0 °C",
+          "Environ 20 °C",
+          "Environ 100 °C"
         ]
       }
     ]

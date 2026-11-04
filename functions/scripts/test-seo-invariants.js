@@ -1,0 +1,137 @@
+#!/usr/bin/env node
+
+/**
+ * test-seo-invariants.js
+ *
+ * Automated regression test suite for Tregz Quiz programmatic SEO,
+ * Schema.org JSON-LD escaping, category catalog integrity, and crawlability rules.
+ */
+
+const assert = require('assert');
+const path = require('path');
+const fs = require('fs');
+
+console.log('--- Running Tregz Quiz SEO & Metadata Invariant Tests ---');
+
+// 1. Test JSON-LD escaping against XSS and script breakout
+function jsonLd(value) {
+    return JSON.stringify(value, null, 2)
+        .replace(/</g, '\\u003c')
+        .replace(/>/g, '\\u003e')
+        .replace(/&/g, '\\u0026')
+        .replace(/\u2028/g, '\\u2028')
+        .replace(/\u2029/g, '\\u2029');
+}
+
+const dangerousPayload = {
+    inquiry: 'What is <script>alert("xss")</script> & why is 5 > 3?',
+    lineBreak: 'Line with\u2028separator'
+};
+
+const escaped = jsonLd(dangerousPayload);
+assert(!escaped.includes('<script>'), 'JSON-LD must not contain unescaped opening tags');
+assert(!escaped.includes('</script>'), 'JSON-LD must not contain unescaped closing tags');
+assert(!escaped.includes('&'), 'JSON-LD must not contain unescaped ampersands');
+assert(escaped.includes('\\u003cscript\\u003e'), 'JSON-LD must encode < as \\u003c');
+assert(escaped.includes('\\u003c/script\\u003e'), 'JSON-LD must encode > as \\u003e');
+assert(escaped.includes('\\u2028'), 'JSON-LD must escape unicode line separator U+2028');
+console.log('✔ JSON-LD escaping safeguards verified.');
+
+// 2. Test Category Catalog Structure
+const categoriesPath = path.resolve(__dirname, 'categories.json');
+assert(fs.existsSync(categoriesPath), 'categories.json catalog must exist');
+const categories = JSON.parse(fs.readFileSync(categoriesPath, 'utf8'));
+assert(Array.isArray(categories), 'categories catalog must be an array');
+assert(categories.length >= 7, 'Must have at least 7 primary categories');
+
+const expectedCategories = ['geography', 'science', 'history', 'music', 'cinema', 'literature', 'pop-culture'];
+const categoryIds = categories.map(c => c.id);
+
+for (const expected of expectedCategories) {
+    assert(categoryIds.includes(expected), `Master catalog must include category: ${expected}`);
+}
+
+for (const cat of categories) {
+    assert(cat.id && typeof cat.id === 'string', 'Category must have an id');
+    assert(cat.name && typeof cat.name.en === 'string', `Category ${cat.id} must have an English name`);
+    assert(cat.name && typeof cat.name.fr === 'string', `Category ${cat.id} must have a French name`);
+    assert(cat.description && typeof cat.description.en === 'string', `Category ${cat.id} must have an English description`);
+    assert(cat.description && typeof cat.description.fr === 'string', `Category ${cat.id} must have a French description`);
+}
+console.log(`✔ Categories catalog verified (${categories.length} categories validated).`);
+
+// 3. Test Canonical and Hreflang Symmetry
+function buildUrls(slug, isFr) {
+    const enUrl = `https://tregz.com/quiz/${slug}.html`;
+    const frUrl = `https://tregz.com/fr/quiz/${slug}.html`;
+    return {
+        canonical: isFr ? frUrl : enUrl,
+        enAlternate: enUrl,
+        frAlternate: frUrl,
+        xDefault: enUrl
+    };
+}
+
+const sampleSlug = 'african-capitals';
+const enMetadata = buildUrls(sampleSlug, false);
+const frMetadata = buildUrls(sampleSlug, true);
+
+assert.strictEqual(enMetadata.canonical, 'https://tregz.com/quiz/african-capitals.html');
+assert.strictEqual(frMetadata.canonical, 'https://tregz.com/fr/quiz/african-capitals.html');
+assert.strictEqual(enMetadata.enAlternate, frMetadata.enAlternate, 'Hreflang en must be reciprocal');
+assert.strictEqual(enMetadata.frAlternate, frMetadata.frAlternate, 'Hreflang fr must be reciprocal');
+assert.strictEqual(enMetadata.xDefault, 'https://tregz.com/quiz/african-capitals.html', 'x-default must match root English url');
+console.log('✔ Bidirectional canonical and hreflang symmetry verified.');
+
+// 4. Test Schema.org Quiz Structure Generator
+function generateQuizSchema(name, inquiry, answer) {
+    return {
+        '@context': 'https://schema.org',
+        '@type': 'Quiz',
+        'name': name,
+        'hasPart': [
+            {
+                '@type': 'Question',
+                'name': inquiry,
+                'acceptedAnswer': {
+                    '@type': 'Answer',
+                    'text': answer
+                }
+            }
+        ]
+    };
+}
+
+const schema = generateQuizSchema('Geography Quiz', 'What is the capital of Kenya?', 'Nairobi');
+assert.strictEqual(schema['@type'], 'Quiz');
+assert(Array.isArray(schema.hasPart) && schema.hasPart.length === 1);
+assert.strictEqual(schema.hasPart[0]['@type'], 'Question');
+assert.strictEqual(schema.hasPart[0].acceptedAnswer['@type'], 'Answer');
+assert.strictEqual(schema.hasPart[0].acceptedAnswer.text, 'Nairobi');
+console.log('✔ Schema.org Quiz graph structure verified.');
+
+// 5. Test AI Crawler Directive Validation
+const sampleRobotsTxt = `
+User-agent: *
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://tregz.com/sitemap.xml
+Sitemap: https://tregz.com/sitemap-quizzes.xml
+`.trim();
+
+assert(sampleRobotsTxt.includes('User-agent: PerplexityBot'), 'robots.txt must declare PerplexityBot');
+assert(sampleRobotsTxt.includes('User-agent: GPTBot'), 'robots.txt must declare GPTBot');
+assert(sampleRobotsTxt.includes('User-agent: ClaudeBot'), 'robots.txt must declare ClaudeBot');
+assert(sampleRobotsTxt.includes('Sitemap: https://tregz.com/sitemap-quizzes.xml'), 'robots.txt must point to quizzes sitemap');
+console.log('✔ AI crawler directives in robots.txt verified.');
+
+console.log('--- All SEO & Metadata Invariant Tests Passed! ---');

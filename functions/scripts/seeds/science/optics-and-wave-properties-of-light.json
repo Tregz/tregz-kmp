@@ -1,1106 +1,1111 @@
 {
   "name": "Optics & Wave Properties of Light",
+  "nameFr": "Optique et Propriétés Ondulatoires de la Lumière",
   "slug": "optics-and-wave-properties-of-light",
   "category": "science",
+  "tags": [
+    "physics",
+    "optics"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.626Z",
+  "created_at": "2026-11-03T01:34:20.990Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Roughly how fast does light travel in a vacuum?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "About 300,000 kilometres per second",
+        "About 30,000 kilometres per second",
+        "About 3,000,000 kilometres per second",
+        "About 340 metres per second"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Why has the speed of light in vacuum been exactly 299,792,458 m/s since 1983?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "The metre was redefined from it",
+        "Lasers measured it with zero error",
+        "Einstein fixed the value in 1905",
+        "It follows from the value of pi"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which Danish astronomer showed in 1676 that light travels at a finite speed?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Ole Rømer",
+        "Tycho Brahe",
+        "Christiaan Huygens",
+        "Giovanni Domenico Cassini"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "The timing of eclipses of which moon of Jupiter allowed the first estimate of the speed of light?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Io",
+        "Europa",
+        "Ganymede",
+        "Callisto"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Which device did Hippolyte Fizeau use in 1849 to measure the speed of light between Suresnes and Montmartre?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "A rotating toothed wheel",
+        "A rotating mirror",
+        "A pendulum clock",
+        "A Michelson interferometer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "What did Léon Foucault show in 1850 with a rotating mirror, undermining Newton's particle theory of light?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Light travels more slowly in water than in air",
+        "Light travels faster in water than in air",
+        "Light speeds up near a magnet",
+        "Light has the same speed in every material"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "In 1907, Albert Michelson, famed for measuring the speed of light, became the first American to win a Nobel Prize in which category?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Physics",
+        "Chemistry",
+        "Physiology or Medicine",
+        "Literature"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "What did the 1887 Michelson–Morley experiment famously fail to detect?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Earth's motion through the luminiferous aether",
+        "The bending of starlight by the Sun",
+        "The pressure exerted by light",
+        "The polarisation of sunlight"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "About how long does light take to travel from the Moon to Earth?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "About 1.3 seconds",
+        "About 13 seconds",
+        "About 8 minutes",
+        "About a tenth of a second"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which Apollo mission left the first retroreflector on the Moon, still used to measure the Earth–Moon distance by laser?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "Apollo 11",
+        "Apollo 8",
+        "Apollo 13",
+        "Apollo 17"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which statement about the refractive index of a material is correct?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "It is the speed of light in vacuum divided by its speed in the material",
+        "It is the density of the material divided by that of water",
+        "It is the angle by which the material bends light",
+        "It is the fraction of light the material absorbs"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "According to the law of reflection, the angle of incidence equals which other angle?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "The angle of reflection",
+        "The angle of refraction",
+        "The critical angle",
+        "Brewster's angle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Snell's law links the sines of the angles of incidence and refraction to which property of the two media?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Their refractive indices",
+        "Their densities",
+        "Their temperatures",
+        "Their electrical conductivities"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Which 10th-century scholar of Baghdad described the law of refraction in a treatise on burning mirrors and lenses, centuries before Snell?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Ibn Sahl",
+        "Ibn al-Haytham",
+        "Al-Biruni",
+        "Al-Kindi"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What is the approximate refractive index of water for visible light?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "About 1.33",
+        "About 0.75",
+        "About 2.4",
+        "About 3.5"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "When a ray of light passes at an angle from air into glass, how does it bend?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Toward the normal",
+        "Away from the normal",
+        "Back toward the source",
+        "It does not bend at all"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Why does a swimming pool look shallower than it really is?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Light from the bottom bends as it leaves the water",
+        "Water absorbs the red light coming up from the bottom of the pool",
+        "The surface acts as a concave mirror",
+        "The eye cannot judge depth through water"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Total internal reflection can only occur when light travels in which direction?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "From a higher-index medium toward a lower-index one",
+        "From a lower-index medium toward a higher-index one",
+        "Perpendicular to the boundary",
+        "Between two media of equal index"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What is the approximate critical angle for light passing from water into air?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "About 49°",
+        "About 24°",
+        "About 12°",
+        "About 75°"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What is Snell's window?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "The circle through which an underwater viewer sees the whole sky",
+        "A stained-glass window that splits sunlight into colours",
+        "The range of wavelengths that pass through glass",
+        "A gap in the clouds that lets sunbeams through"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "In which year was Isaac Newton's book Opticks first published?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "In 1704",
+        "In 1666",
+        "In 1687",
+        "In 1750"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "In Newton's 'crucial experiment', what happened when a single colour from one prism passed through a second prism?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "It was bent again but did not change colour",
+        "It split into a new full spectrum",
+        "It turned back into white light",
+        "It was completely absorbed"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which colour of visible light is bent the most by a glass prism?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Violet",
+        "Red",
+        "Yellow",
+        "Green"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Newton is said to have divided the spectrum into seven colours partly by analogy with what?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "The seven notes of the musical scale",
+        "The seven days of the week",
+        "The seven wonders of the world",
+        "The seven hills of Rome"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "In the ROYGBIV sequence of spectral colours, which colour lies between blue and violet?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Indigo",
+        "Cyan",
+        "Magenta",
+        "Turquoise"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which lens defect, caused by dispersion, makes different colours come to a focus at different points?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "Chromatic aberration",
+        "Spherical aberration",
+        "Astigmatism",
+        "Barrel distortion"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Why did Isaac Newton build a reflecting telescope around 1668?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "To avoid the colour fringes produced by lenses",
+        "Because glass lenses were banned in England",
+        "To observe the Sun safely",
+        "To make the image upright"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "At roughly what angle from the point directly opposite the Sun does the primary rainbow appear?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "About 42°",
+        "About 22°",
+        "About 60°",
+        "About 90°"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Which colour forms the outer edge of a primary rainbow?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Red",
+        "Violet",
+        "Green",
+        "Blue"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Why are the colours of a secondary rainbow in reverse order?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "Light reflects twice inside each raindrop",
+        "It is a reflection of the primary bow in a lake",
+        "It forms in ice crystals instead of drops",
+        "It is produced by moonlight"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Alexander's dark band, the darker sky between the primary and secondary rainbows, is named after whom?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Alexander of Aphrodisias",
+        "Alexander the Great",
+        "Alexander von Humboldt",
+        "Alexander Graham Bell"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Where must the Sun be for you to see a rainbow in falling rain?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Behind you",
+        "Directly in front of you",
+        "Directly overhead",
+        "Below the horizon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "Which medieval German friar explained the rainbow around 1304 by experimenting with water-filled glass spheres?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Theodoric of Freiberg",
+        "Albertus Magnus",
+        "Roger Bacon",
+        "Robert Grosseteste"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "A lens with a focal length of 0.5 metres has a power of how many dioptres?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Two dioptres",
+        "Half a dioptre",
+        "Five dioptres",
+        "Fifty dioptres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which kind of lens corrects myopia (short-sightedness)?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "A diverging (concave) lens",
+        "A converging (convex) lens",
+        "A cylindrical lens",
+        "A bifocal prism"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "Which kind of lens corrects hyperopia (long-sightedness)?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "A converging lens",
+        "A diverging lens",
+        "A plane glass plate",
+        "A polarising filter"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "In an uncorrected short-sighted eye, where do distant objects come to a focus?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "In front of the retina",
+        "Behind the retina",
+        "Exactly on the retina",
+        "On the cornea"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Why are convex mirrors used as car wing mirrors and shop security mirrors?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "They give a wider field of view",
+        "They magnify distant objects",
+        "They produce real images",
+        "They eliminate all glare"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Where must an object be placed for a convex lens to work as a magnifying glass?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Closer to the lens than its focal point",
+        "Exactly at twice the focal length",
+        "Far beyond the focal point",
+        "Exactly at the focal point"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Augustin Fresnel's lens, made of concentric ridged rings, was first adopted in the 1820s for what use?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Lighthouses",
+        "Spectacles",
+        "Microscopes",
+        "Photographic cameras"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "In Young's double-slit experiment, what produces the dark fringes on the screen?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Waves from the two slits arriving out of step and cancelling",
+        "Shadows cast by the edges of the slits onto the screen behind them",
+        "Light absorbed by dust in the air",
+        "Gaps in the light source's emission"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "In a double-slit experiment, what happens to the fringes if red light replaces blue light?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "They spread farther apart",
+        "They move closer together",
+        "They disappear entirely",
+        "They stay exactly the same"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What produces the shifting colours of soap bubbles and oil films on water?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Thin-film interference",
+        "Rayleigh scattering",
+        "Fluorescence",
+        "Dispersion in a prism"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "An anti-reflective coating works best when its thickness is about what fraction of the light's wavelength in the coating?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "A quarter",
+        "A half",
+        "Exactly one wavelength",
+        "A hundredth"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Why do two separate ordinary light bulbs not produce a stable interference pattern?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Their light is not coherent",
+        "Their light is too bright",
+        "They emit only one colour each",
+        "Light from bulbs cannot overlap"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Thomas Young, of double-slit fame, also made early progress in deciphering what?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "The Egyptian hieroglyphs of the Rosetta Stone",
+        "The Linear B script of Crete",
+        "The Maya glyphs of Central America",
+        "The cuneiform tablets of Babylon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What does Huygens' principle state?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Every point on a wavefront acts as a source of secondary wavelets",
+        "Light always takes the path of least time",
+        "Light consists of particles of different sizes",
+        "The angle of incidence always equals the angle of reflection on any surface"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Which bright spot at the centre of a circular object's shadow did Poisson cite in 1818 as an absurd consequence of Fresnel's wave theory?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "The Arago spot",
+        "The Airy disk",
+        "The blind spot",
+        "The Brewster spot"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "The Airy disk is the bright central spot of the diffraction pattern produced by what?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "A circular aperture",
+        "A pair of narrow slits",
+        "A glass prism",
+        "A flat mirror"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Why can a telescope with a larger aperture resolve finer detail?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Its diffraction pattern is smaller",
+        "It collects more ultraviolet light",
+        "It reduces the speed of light",
+        "It removes chromatic aberration"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Why does the surface of a CD show rainbow colours?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Its closely spaced tracks act as a diffraction grating",
+        "Its plastic contains coloured dyes",
+        "It is coated with a thin prism layer",
+        "Its aluminium layer fluoresces"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Why can you hear someone around a corner but not see them?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Sound waves are far longer than light waves, so they diffract more",
+        "Sound travels faster than light",
+        "Light is absorbed by walls and furniture while sound passes straight through them",
+        "Sound waves are transverse"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Unlike a prism, which colour does a diffraction grating deflect the most?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "Red",
+        "Violet",
+        "Green",
+        "Blue"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "According to Malus's law, the intensity transmitted by a polariser depends on which function of the angle between polarisation and filter axis?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "The square of its cosine",
+        "Its sine",
+        "Its tangent",
+        "The square root of its cosine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What passes through two ideal polarising filters whose axes are crossed at 90°?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "No light at all",
+        "Half of the light",
+        "Only red light",
+        "All of the light"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "What is special about light reflected from glass at Brewster's angle?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "It is completely polarised",
+        "It is completely absorbed",
+        "It splits into a spectrum",
+        "It travels faster than normal"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which Scottish physicist, namesake of the polarising angle, also invented the kaleidoscope?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "David Brewster",
+        "James Clerk Maxwell",
+        "William Thomson",
+        "John Logie Baird"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "How do polarised sunglasses cut glare from water and roads?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "They block the horizontally polarised reflected light",
+        "They block all ultraviolet and infrared light coming from the sky",
+        "They reflect infrared away",
+        "They darken only the colour blue"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "In a typical LCD screen, what do the liquid crystals do to control each pixel's brightness?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Rotate the polarisation of light between two polarisers",
+        "Emit their own light whenever an electric current flows through them",
+        "Change colour when heated",
+        "Absorb electrons from the backlight"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "What does a clear crystal of Iceland spar famously do to text seen through it?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Shows it double",
+        "Shows it upside down",
+        "Makes it invisible",
+        "Colours it red"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Which Danish scientist first described double refraction in Iceland spar, in 1669?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Rasmus Bartholin",
+        "Ole Rømer",
+        "Nicolas Steno",
+        "Tycho Brahe"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Why can light be polarised while sound travelling through air cannot?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Light is a transverse wave, whereas sound in air is longitudinal",
+        "Light is faster than sound",
+        "Sound has no wavelength",
+        "Air molecules absorb any polarisation that sound waves acquire while travelling"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Roughly which range of wavelengths does the human eye perceive as visible light?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "About 380 to 750 nanometres",
+        "About 10 to 100 nanometres",
+        "About 1 to 10 micrometres",
+        "About 1 to 10 millimetres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Which of these types of electromagnetic radiation has the longest wavelength?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Radio waves",
+        "X-rays",
+        "Ultraviolet",
+        "Visible light"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "How did William Herschel discover infrared radiation in 1800?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "A thermometer beyond the red end of a spectrum warmed up",
+        "A photographic plate darkened in the dark",
+        "A compass needle swung whenever it was placed in a beam of sunlight",
+        "A gas glowed when heated"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "In a vacuum, how does the speed of X-rays compare with that of radio waves?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "They travel at the same speed",
+        "X-rays are much faster",
+        "Radio waves are much faster",
+        "X-rays are slightly slower"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Whose equations in the 1860s showed that light is an electromagnetic wave?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "James Clerk Maxwell",
+        "Michael Faraday",
+        "Heinrich Hertz",
+        "André-Marie Ampère"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Rayleigh scattering by air molecules grows stronger at shorter wavelengths in proportion to what?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "The inverse fourth power of the wavelength",
+        "The square of the wavelength",
+        "The inverse of the wavelength",
+        "The cube of the wavelength"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Violet light scatters even more than blue, so why does the daytime sky look blue?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "Sunlight has less violet, and our eyes are less sensitive to it",
+        "Violet light cannot reach the atmosphere",
+        "Oxygen molecules are blue in colour",
+        "The sky reflects the colour of the oceans covering most of the planet"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Why are sunsets often red and orange?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Sunlight crosses more air, which scatters away most of the blue",
+        "The Sun cools down in the evening",
+        "Dust emits red light at dusk",
+        "The atmosphere acts as a red filter once the air cools in the evening"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Why are clouds white rather than blue?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Their droplets scatter all visible wavelengths roughly equally",
+        "Water absorbs blue light completely",
+        "Clouds are made of white ice dust",
+        "They reflect the white surface of the Sun back down toward the ground"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "What is the name of the scattering by particles about as large as the wavelength, which makes clouds and haze look white?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Mie scattering",
+        "Rayleigh scattering",
+        "Raman scattering",
+        "Compton scattering"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Lord Rayleigh, who explained why the sky is blue, was born with what name?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "John William Strutt",
+        "William Thomson",
+        "John Tyndall",
+        "William Henry Bragg"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "In an inferior mirage, what is the shimmering 'water' seen on a hot road?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "A refracted image of the sky",
+        "Evaporating oil on the asphalt",
+        "Heat radiation made visible",
+        "A reflection of the Sun in the tar"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Who won a share of the 2009 Nobel Prize in Physics for work on transmitting light through optical fibres?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Charles Kao",
+        "Theodore Maiman",
+        "Arthur Ashkin",
+        "Steven Chu"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Which principle keeps light trapped inside an optical fibre?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Total internal reflection",
+        "Rayleigh scattering",
+        "Diffraction",
+        "Polarisation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "In an optical fibre, how does the core's refractive index compare with that of the surrounding cladding?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "It is higher",
+        "It is lower",
+        "It is exactly equal",
+        "It is zero"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Long-distance fibre-optic links mostly use infrared light of about what wavelength, where glass absorbs least?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "About 1,550 nanometres",
+        "About 450 nanometres",
+        "About 155 nanometres",
+        "About 15 millimetres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What does the acronym LASER stand for?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Light Amplification by Stimulated Emission of Radiation",
+        "Luminous Array of Synchronised Electron Rays",
+        "Light Absorption by Selective Energy Resonance",
+        "Linear Amplifier of Spectral Energy Radiation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "At which company's research laboratories did Theodore Maiman demonstrate the first laser in 1960?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Hughes Aircraft",
+        "Bell Labs",
+        "IBM",
+        "General Electric"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Charles Townes shared the 1964 Nobel Prize in Physics with which two Soviet physicists?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Nikolay Basov and Alexander Prokhorov",
+        "Lev Landau and Pyotr Kapitsa",
+        "Andrei Sakharov and Igor Tamm",
+        "Pavel Cherenkov and Ilya Frank"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Which microwave forerunner of the laser did Charles Townes and his team build in the 1950s?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "The maser",
+        "The klystron",
+        "The magnetron",
+        "The cyclotron"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "The classic red helium–neon laser emits light at about what wavelength?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "About 633 nanometres",
+        "About 405 nanometres",
+        "About 1,064 nanometres",
+        "About 10 micrometres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What does a camera obscura project onto the wall opposite its small hole?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "An inverted image of the scene outside",
+        "An upright, magnified image",
+        "A spectrum of rainbow colours",
+        "A shadow of the hole itself"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "What did Ibn al-Haytham (Alhazen) argue about vision in his Book of Optics?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "We see because light from objects enters the eye",
+        "The eye sends out rays that travel to objects and touch them",
+        "Vision happens in the heart",
+        "Light travels in curved lines"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "What type of eyepiece lens did Galileo's telescope use, giving an upright image?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "A diverging (concave) lens",
+        "A converging (convex) lens",
+        "A curved mirror",
+        "A glass prism"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Why are the world's largest optical telescopes reflectors rather than refractors?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Large mirrors can be supported from behind and show no colour fringing",
+        "Lenses cannot bring the faint light of very distant stars to a sharp focus",
+        "Mirrors are lighter than air",
+        "Refractors only work in daylight"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "A compound microscope with a 40× objective and a 10× eyepiece magnifies about how many times?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Four hundred times",
+        "Fifty times",
+        "Thirty times",
+        "Four thousand times"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "In which country did spectacles for reading first appear, around the 1280s?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Italy",
+        "China",
+        "England",
+        "Egypt"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Who first correctly explained, in 1604, that the eye forms an inverted image on the retina?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Johannes Kepler",
+        "Galileo Galilei",
+        "René Descartes",
+        "Leonardo da Vinci"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which part of the human eye provides most of its focusing power?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The cornea",
+        "The crystalline lens",
+        "The iris",
+        "The retina"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "The relaxed human eye has a total optical power of roughly how many dioptres?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "About 60",
+        "About 6",
+        "About 600",
+        "About 1.5"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "How does the human eye refocus between near and distant objects?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Ciliary muscles change the shape of the lens",
+        "The whole lens moves forward and backward, as in a camera",
+        "The cornea flattens and bulges",
+        "The pupil changes the focal length"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Astigmatism, usually caused by an unevenly curved cornea, is corrected with which kind of lens?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "A cylindrical (toric) lens",
+        "A plain diverging lens",
+        "A prism lens",
+        "A tinted flat lens"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Why does your vision blur when you open your eyes underwater without goggles?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The cornea loses most of its focusing power in water",
+        "Water presses on the eyeball and changes the shape of the retina",
+        "The pupil cannot open in water",
+        "Water blocks all red light"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Who received the 1971 Nobel Prize in Physics for inventing holography?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Dennis Gabor",
+        "Emmett Leith",
+        "Theodore Maiman",
+        "Gabriel Lippmann"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "What does a hologram record that an ordinary photograph does not?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "The phase of the light, through interference with a reference beam",
+        "The temperature of every part of the object at the moment of exposure",
+        "Only the infrared part of the light",
+        "The sound waves around the object"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "When a light source moves away from an observer, its light shifts toward which wavelengths?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Longer, redder wavelengths",
+        "Shorter, bluer wavelengths",
+        "It does not shift at all",
+        "Only ultraviolet wavelengths"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "The light of the Andromeda Galaxy is blueshifted. What does this tell astronomers?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "It is moving toward us",
+        "It is moving away from us",
+        "It contains mostly young blue stars",
+        "It is hotter than our galaxy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "In French, the Doppler shift of light is often called the Doppler–… effect, after which physicist who described it in 1848?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Hippolyte Fizeau",
+        "Léon Foucault",
+        "François Arago",
+        "Augustin Fresnel"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "À quelle vitesse approximative la lumière se propage-t-elle dans le vide ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Environ 300 000 kilomètres par seconde",
+          "Environ 30 000 kilomètres par seconde",
+          "Environ 3 000 000 de kilomètres par seconde",
+          "Environ 340 mètres par seconde"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Pourquoi la vitesse de la lumière dans le vide vaut-elle exactement 299 792 458 m/s depuis 1983 ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Le mètre a été redéfini à partir d'elle",
+          "Des lasers l'ont mesurée sans aucune erreur",
+          "Einstein a fixé cette valeur en 1905",
+          "Elle découle de la valeur de pi"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel astronome danois a montré en 1676 que la lumière se propage à une vitesse finie ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Ole Rømer",
+          "Tycho Brahe",
+          "Christiaan Huygens",
+          "Jean-Dominique Cassini"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Le chronométrage des éclipses de quel satellite de Jupiter a permis la première estimation de la vitesse de la lumière ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Io",
+          "Europe",
+          "Ganymède",
+          "Callisto"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel dispositif Hippolyte Fizeau a-t-il utilisé en 1849 pour mesurer la vitesse de la lumière entre Suresnes et Montmartre ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Une roue dentée tournante",
+          "Un miroir tournant",
+          "Une horloge à pendule",
+          "Un interféromètre de Michelson"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Qu'a montré Léon Foucault en 1850 avec un miroir tournant, affaiblissant la théorie corpusculaire de Newton ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "La lumière est plus lente dans l'eau que dans l'air",
+          "La lumière est plus rapide dans l'eau que dans l'air",
+          "La lumière accélère près d'un aimant",
+          "La lumière a la même vitesse dans tout matériau"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "En 1907, Albert Michelson, célèbre pour ses mesures de la vitesse de la lumière, devint le premier Américain lauréat d'un prix Nobel dans quelle catégorie ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La physique",
+          "La chimie",
+          "La physiologie ou médecine",
+          "La littérature"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Qu'est-ce que l'expérience de Michelson et Morley de 1887 n'a pas réussi à détecter ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Le mouvement de la Terre à travers l'éther luminifère",
+          "La déviation de la lumière des étoiles par le Soleil",
+          "La pression exercée par la lumière",
+          "La polarisation de la lumière solaire"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Combien de temps environ la lumière met-elle pour aller de la Lune à la Terre ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Environ 1,3 seconde",
+          "Environ 13 secondes",
+          "Environ 8 minutes",
+          "Environ un dixième de seconde"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quelle mission Apollo a déposé le premier rétroréflecteur sur la Lune, toujours utilisé pour mesurer la distance Terre-Lune au laser ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Apollo 11",
+          "Apollo 8",
+          "Apollo 13",
+          "Apollo 17"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle affirmation sur l'indice de réfraction d'un matériau est exacte ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "C'est la vitesse de la lumière dans le vide divisée par sa vitesse dans le matériau",
+          "C'est la masse volumique du matériau divisée par celle de l'eau",
+          "C'est l'angle dont le matériau dévie la lumière",
+          "C'est la fraction de lumière absorbée par le matériau"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Selon la loi de la réflexion, l'angle d'incidence est égal à quel autre angle ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "L'angle de réflexion",
+          "L'angle de réfraction",
+          "L'angle critique",
+          "L'angle de Brewster"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "La loi de Snell-Descartes relie les sinus des angles d'incidence et de réfraction à quelle propriété des deux milieux ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Leurs indices de réfraction",
+          "Leurs masses volumiques",
+          "Leurs températures",
+          "Leurs conductivités électriques"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quel savant de Bagdad du Xe siècle a décrit la loi de la réfraction dans un traité sur les miroirs et lentilles ardents, des siècles avant Snell ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Ibn Sahl",
+          "Ibn al-Haytham",
+          "Al-Biruni",
+          "Al-Kindi"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel est l'indice de réfraction approximatif de l'eau pour la lumière visible ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Environ 1,33",
+          "Environ 0,75",
+          "Environ 2,4",
+          "Environ 3,5"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Lorsqu'un rayon lumineux passe obliquement de l'air dans le verre, comment est-il dévié ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Vers la normale",
+          "En s'éloignant de la normale",
+          "Vers sa source",
+          "Il n'est pas dévié du tout"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Pourquoi une piscine paraît-elle moins profonde qu'elle ne l'est réellement ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "La lumière venant du fond est déviée en sortant de l'eau",
+          "L'eau absorbe la lumière rouge venant du fond du bassin et de ses parois",
+          "La surface agit comme un miroir concave",
+          "L'œil ne peut pas juger la profondeur à travers l'eau"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "La réflexion totale interne ne peut se produire que lorsque la lumière va dans quel sens ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "D'un milieu d'indice élevé vers un milieu d'indice plus faible",
+          "D'un milieu d'indice faible vers un milieu d'indice plus élevé",
+          "Perpendiculairement à l'interface",
+          "Entre deux milieux de même indice"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel est l'angle critique approximatif pour la lumière passant de l'eau dans l'air ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Environ 49°",
+          "Environ 24°",
+          "Environ 12°",
+          "Environ 75°"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Qu'est-ce que la fenêtre de Snell ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Le cercle par lequel un observateur sous l'eau voit tout le ciel",
+          "Un vitrail qui décompose la lumière du Soleil en couleurs",
+          "La gamme de longueurs d'onde qui traversent le verre",
+          "Une trouée dans les nuages laissant passer des rayons"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "En quelle année l'ouvrage Opticks d'Isaac Newton a-t-il été publié pour la première fois ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "En 1704",
+          "En 1666",
+          "En 1687",
+          "En 1750"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Dans l'« expérience cruciale » de Newton, qu'arrivait-il à une couleur isolée par un prisme lorsqu'elle traversait un second prisme ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Elle était à nouveau déviée sans changer de couleur",
+          "Elle se décomposait en un nouveau spectre complet",
+          "Elle redevenait de la lumière blanche",
+          "Elle était entièrement absorbée"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle couleur de la lumière visible est la plus déviée par un prisme de verre ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Le violet",
+          "Le rouge",
+          "Le jaune",
+          "Le vert"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Newton aurait divisé le spectre en sept couleurs en partie par analogie avec quoi ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Les sept notes de la gamme musicale",
+          "Les sept jours de la semaine",
+          "Les sept merveilles du monde",
+          "Les sept collines de Rome"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Dans la suite des couleurs du spectre de Newton, quelle couleur se trouve entre le bleu et le violet ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "L'indigo",
+          "Le cyan",
+          "Le magenta",
+          "Le turquoise"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quel défaut des lentilles, dû à la dispersion, fait converger les différentes couleurs en des points différents ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "L'aberration chromatique",
+          "L'aberration sphérique",
+          "L'astigmatisme",
+          "La distorsion en barillet"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Pourquoi Isaac Newton a-t-il construit un télescope à miroir vers 1668 ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Pour éviter les franges colorées des lentilles",
+          "Parce que les lentilles de verre étaient interdites en Angleterre",
+          "Pour observer le Soleil sans danger",
+          "Pour obtenir une image à l'endroit"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "À quel angle environ du point diamétralement opposé au Soleil apparaît l'arc-en-ciel principal ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Environ 42°",
+          "Environ 22°",
+          "Environ 60°",
+          "Environ 90°"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quelle couleur forme le bord extérieur d'un arc-en-ciel principal ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Le rouge",
+          "Le violet",
+          "Le vert",
+          "Le bleu"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Pourquoi les couleurs de l'arc-en-ciel secondaire sont-elles inversées ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "La lumière se réfléchit deux fois dans chaque goutte",
+          "C'est le reflet de l'arc principal dans un lac",
+          "Il se forme dans des cristaux de glace et non des gouttes",
+          "Il est produit par la lumière de la Lune"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "La bande sombre d'Alexandre, ciel plus sombre entre les arcs principal et secondaire, doit son nom à qui ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Alexandre d'Aphrodise",
+          "Alexandre le Grand",
+          "Alexander von Humboldt",
+          "Alexander Graham Bell"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Où doit se trouver le Soleil pour que l'on voie un arc-en-ciel sous la pluie ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Dans le dos de l'observateur",
+          "Juste en face de l'observateur",
+          "Juste au-dessus de la tête",
+          "Sous l'horizon"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quel moine allemand du Moyen Âge a expliqué l'arc-en-ciel vers 1304 en expérimentant avec des sphères de verre remplies d'eau ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Thierry de Freiberg",
+          "Albert le Grand",
+          "Roger Bacon",
+          "Robert Grosseteste"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Une lentille de distance focale 0,5 mètre a une vergence de combien de dioptries ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Deux dioptries",
+          "Une demi-dioptrie",
+          "Cinq dioptries",
+          "Cinquante dioptries"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel type de lentille corrige la myopie ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Une lentille divergente (concave)",
+          "Une lentille convergente (convexe)",
+          "Une lentille cylindrique",
+          "Un prisme bifocal"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quel type de lentille corrige l'hypermétropie ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Une lentille convergente",
+          "Une lentille divergente",
+          "Une lame de verre plane",
+          "Un filtre polarisant"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Dans un œil myope non corrigé, où se forme l'image des objets éloignés ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "En avant de la rétine",
+          "En arrière de la rétine",
+          "Exactement sur la rétine",
+          "Sur la cornée"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Pourquoi utilise-t-on des miroirs convexes comme rétroviseurs extérieurs et miroirs de surveillance ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Ils offrent un champ de vision plus large",
+          "Ils grossissent les objets éloignés",
+          "Ils produisent des images réelles",
+          "Ils suppriment tout éblouissement"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Où faut-il placer un objet pour qu'une lentille convexe fonctionne comme une loupe ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Plus près de la lentille que son foyer",
+          "Exactement au double de la distance focale",
+          "Bien au-delà du foyer",
+          "Exactement au foyer"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "La lentille d'Augustin Fresnel, formée d'anneaux concentriques en gradins, a d'abord été adoptée dans les années 1820 pour quel usage ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Les phares",
+          "Les lunettes de vue",
+          "Les microscopes",
+          "Les appareils photographiques"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Dans l'expérience des fentes de Young, qu'est-ce qui produit les franges sombres sur l'écran ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Des ondes des deux fentes arrivant en opposition de phase et s'annulant",
+          "Les ombres projetées par les bords des fentes sur l'écran situé derrière elles",
+          "La lumière absorbée par les poussières de l'air",
+          "Des interruptions dans l'émission de la source"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Dans une expérience des fentes de Young, qu'arrive-t-il aux franges si l'on remplace la lumière bleue par de la lumière rouge ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Elles s'écartent davantage",
+          "Elles se rapprochent",
+          "Elles disparaissent complètement",
+          "Elles restent exactement identiques"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Qu'est-ce qui produit les couleurs changeantes des bulles de savon et des films d'huile sur l'eau ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "L'interférence en lame mince",
+          "La diffusion Rayleigh",
+          "La fluorescence",
+          "La dispersion par un prisme"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Un revêtement antireflet est le plus efficace lorsque son épaisseur vaut environ quelle fraction de la longueur d'onde dans le revêtement ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Un quart",
+          "Une moitié",
+          "Exactement une longueur d'onde",
+          "Un centième"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Pourquoi deux ampoules ordinaires distinctes ne produisent-elles pas de figure d'interférence stable ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Leur lumière n'est pas cohérente",
+          "Leur lumière est trop intense",
+          "Chacune n'émet qu'une seule couleur",
+          "La lumière des ampoules ne peut pas se superposer"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Thomas Young, célèbre pour les fentes doubles, a aussi fait les premiers progrès dans le déchiffrement de quoi ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Les hiéroglyphes égyptiens de la pierre de Rosette",
+          "L'écriture linéaire B de Crète",
+          "Les glyphes mayas d'Amérique centrale",
+          "Les tablettes cunéiformes de Babylone"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Que dit le principe de Huygens ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Chaque point d'un front d'onde se comporte comme une source d'ondelettes secondaires",
+          "La lumière suit toujours le chemin le plus rapide",
+          "La lumière est faite de particules de tailles différentes",
+          "L'angle d'incidence est toujours égal à l'angle de réflexion, quelle que soit la surface"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quelle tache brillante au centre de l'ombre d'un objet circulaire Poisson a-t-il citée en 1818 comme conséquence absurde de la théorie de Fresnel ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "La tache d'Arago",
+          "La tache d'Airy",
+          "La tache aveugle",
+          "La tache de Brewster"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "La tache d'Airy est la tache centrale brillante de la figure de diffraction produite par quoi ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Une ouverture circulaire",
+          "Une paire de fentes étroites",
+          "Un prisme de verre",
+          "Un miroir plan"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Pourquoi un télescope de plus grande ouverture distingue-t-il des détails plus fins ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Sa figure de diffraction est plus petite",
+          "Il capte davantage d'ultraviolets",
+          "Il réduit la vitesse de la lumière",
+          "Il supprime l'aberration chromatique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Pourquoi la surface d'un CD montre-t-elle des couleurs irisées ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Ses pistes très rapprochées agissent comme un réseau de diffraction",
+          "Son plastique contient des colorants",
+          "Il est recouvert d'une fine couche prismatique",
+          "Sa couche d'aluminium est fluorescente"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Pourquoi peut-on entendre quelqu'un derrière un coin de mur sans le voir ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Les ondes sonores, bien plus longues que la lumière, diffractent davantage",
+          "Le son va plus vite que la lumière",
+          "Les murs et les meubles absorbent la lumière alors que le son les traverse directement",
+          "Les ondes sonores sont transversales"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Contrairement à un prisme, quelle couleur un réseau de diffraction dévie-t-il le plus ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Le rouge",
+          "Le violet",
+          "Le vert",
+          "Le bleu"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Selon la loi de Malus, l'intensité transmise par un polariseur dépend de quelle fonction de l'angle entre la polarisation et l'axe du filtre ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Le carré de son cosinus",
+          "Son sinus",
+          "Sa tangente",
+          "La racine carrée de son cosinus"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Que laisse passer un ensemble de deux polariseurs idéaux dont les axes sont croisés à 90° ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Aucune lumière",
+          "La moitié de la lumière",
+          "Uniquement la lumière rouge",
+          "Toute la lumière"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Qu'a de particulier la lumière réfléchie par du verre sous l'angle de Brewster ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Elle est totalement polarisée",
+          "Elle est totalement absorbée",
+          "Elle se décompose en spectre",
+          "Elle va plus vite que d'habitude"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quel physicien écossais, qui a donné son nom à l'angle de polarisation, a aussi inventé le kaléidoscope ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "David Brewster",
+          "James Clerk Maxwell",
+          "William Thomson",
+          "John Logie Baird"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Comment les lunettes de soleil polarisées réduisent-elles les reflets de l'eau et des routes ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Elles bloquent la lumière réfléchie polarisée horizontalement",
+          "Elles bloquent tous les ultraviolets et infrarouges venant du ciel",
+          "Elles renvoient les infrarouges",
+          "Elles n'assombrissent que le bleu"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Dans un écran LCD classique, que font les cristaux liquides pour régler la luminosité de chaque pixel ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Ils font tourner la polarisation de la lumière entre deux polariseurs",
+          "Ils émettent leur propre lumière dès qu'un courant électrique les traverse",
+          "Ils changent de couleur en chauffant",
+          "Ils absorbent les électrons du rétroéclairage"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Que fait un cristal limpide de spath d'Islande au texte vu à travers lui ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Il le dédouble",
+          "Il le renverse",
+          "Il le rend invisible",
+          "Il le colore en rouge"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quel savant danois a décrit le premier la double réfraction du spath d'Islande, en 1669 ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Rasmus Bartholin",
+          "Ole Rømer",
+          "Nicolas Sténon",
+          "Tycho Brahe"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Pourquoi la lumière peut-elle être polarisée, alors que le son dans l'air ne le peut pas ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "La lumière est une onde transversale, le son dans l'air une onde longitudinale",
+          "La lumière est plus rapide que le son",
+          "Le son n'a pas de longueur d'onde",
+          "Les molécules de l'air absorbent toute polarisation acquise par les ondes sonores en chemin"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle gamme approximative de longueurs d'onde l'œil humain perçoit-il comme lumière visible ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Environ 380 à 750 nanomètres",
+          "Environ 10 à 100 nanomètres",
+          "Environ 1 à 10 micromètres",
+          "Environ 1 à 10 millimètres"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Lequel de ces rayonnements électromagnétiques a la plus grande longueur d'onde ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Les ondes radio",
+          "Les rayons X",
+          "L'ultraviolet",
+          "La lumière visible"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Comment William Herschel a-t-il découvert le rayonnement infrarouge en 1800 ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Un thermomètre placé au-delà du rouge d'un spectre s'est réchauffé",
+          "Une plaque photographique a noirci dans l'obscurité",
+          "Une aiguille de boussole déviait chaque fois qu'on la plaçait au soleil",
+          "Un gaz s'est mis à briller en chauffant"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Dans le vide, comment la vitesse des rayons X se compare-t-elle à celle des ondes radio ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Ils vont à la même vitesse",
+          "Les rayons X sont bien plus rapides",
+          "Les ondes radio sont bien plus rapides",
+          "Les rayons X sont un peu plus lents"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Les équations de quel physicien ont montré dans les années 1860 que la lumière est une onde électromagnétique ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "James Clerk Maxwell",
+          "Michael Faraday",
+          "Heinrich Hertz",
+          "André-Marie Ampère"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "La diffusion Rayleigh par les molécules de l'air augmente aux courtes longueurs d'onde proportionnellement à quoi ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "L'inverse de la puissance quatrième de la longueur d'onde",
+          "Le carré de la longueur d'onde",
+          "L'inverse de la longueur d'onde",
+          "Le cube de la longueur d'onde"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Le violet est encore plus diffusé que le bleu ; pourquoi le ciel de jour paraît-il donc bleu ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "La lumière solaire contient moins de violet et nos yeux y sont moins sensibles",
+          "La lumière violette n'atteint pas l'atmosphère",
+          "Les molécules d'oxygène sont de couleur bleue",
+          "Le ciel reflète la couleur des océans qui recouvrent la majeure partie de la planète"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Pourquoi les couchers de soleil sont-ils souvent rouges et orangés ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "La lumière traverse plus d'air, qui en diffuse l'essentiel du bleu",
+          "Le Soleil se refroidit le soir",
+          "La poussière émet de la lumière rouge au crépuscule",
+          "L'atmosphère agit comme un filtre rouge dès que l'air se refroidit le soir"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Pourquoi les nuages sont-ils blancs plutôt que bleus ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Leurs gouttelettes diffusent toutes les couleurs à peu près également",
+          "L'eau absorbe complètement la lumière bleue",
+          "Les nuages sont faits de poussière de glace blanche",
+          "Ils renvoient vers le sol l'image blanche de la surface brillante du Soleil"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Comment s'appelle la diffusion par des particules de taille comparable à la longueur d'onde, qui rend les nuages et la brume blancs ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "La diffusion de Mie",
+          "La diffusion Rayleigh",
+          "La diffusion Raman",
+          "La diffusion Compton"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Lord Rayleigh, qui a expliqué la couleur bleue du ciel, est né sous quel nom ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "John William Strutt",
+          "William Thomson",
+          "John Tyndall",
+          "William Henry Bragg"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Dans un mirage inférieur, qu'est-ce que la « flaque d'eau » miroitante vue sur une route chaude ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Une image réfractée du ciel",
+          "De l'huile qui s'évapore du bitume",
+          "Le rayonnement thermique devenu visible",
+          "Un reflet du Soleil dans le goudron"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Qui a reçu une part du prix Nobel de physique 2009 pour ses travaux sur la transmission de la lumière dans les fibres optiques ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Charles Kao",
+          "Theodore Maiman",
+          "Arthur Ashkin",
+          "Steven Chu"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel principe maintient la lumière piégée dans une fibre optique ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "La réflexion totale interne",
+          "La diffusion Rayleigh",
+          "La diffraction",
+          "La polarisation"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Dans une fibre optique, comment l'indice de réfraction du cœur se compare-t-il à celui de la gaine ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Il est plus élevé",
+          "Il est plus faible",
+          "Il est exactement égal",
+          "Il est nul"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Les liaisons par fibre optique à longue distance utilisent surtout un infrarouge d'environ quelle longueur d'onde, où le verre absorbe le moins ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Environ 1 550 nanomètres",
+          "Environ 450 nanomètres",
+          "Environ 155 nanomètres",
+          "Environ 15 millimètres"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Que signifie l'acronyme anglais LASER ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Amplification de la lumière par émission stimulée de rayonnement",
+          "Faisceau lumineux de rayons d'électrons synchronisés",
+          "Absorption de la lumière par résonance énergétique sélective",
+          "Amplificateur linéaire du rayonnement énergétique spectral"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Dans les laboratoires de recherche de quelle entreprise Theodore Maiman a-t-il fait fonctionner le premier laser en 1960 ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Hughes Aircraft",
+          "Les Bell Labs",
+          "IBM",
+          "General Electric"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Charles Townes a partagé le prix Nobel de physique 1964 avec quels deux physiciens soviétiques ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Nikolaï Bassov et Alexandre Prokhorov",
+          "Lev Landau et Piotr Kapitsa",
+          "Andreï Sakharov et Igor Tamm",
+          "Pavel Tcherenkov et Ilia Frank"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quel précurseur micro-ondes du laser Charles Townes et son équipe ont-ils construit dans les années 1950 ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Le maser",
+          "Le klystron",
+          "Le magnétron",
+          "Le cyclotron"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Le laser hélium-néon rouge classique émet une lumière d'environ quelle longueur d'onde ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Environ 633 nanomètres",
+          "Environ 405 nanomètres",
+          "Environ 1 064 nanomètres",
+          "Environ 10 micromètres"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Que projette une camera obscura sur le mur opposé à son petit trou ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Une image renversée de la scène extérieure",
+          "Une image droite et agrandie",
+          "Un spectre aux couleurs de l'arc-en-ciel",
+          "L'ombre du trou lui-même"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Qu'a soutenu Ibn al-Haytham (Alhazen) au sujet de la vision dans son Livre d'optique ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Nous voyons parce que la lumière des objets entre dans l'œil",
+          "L'œil émet des rayons qui partent vers les objets et les touchent",
+          "La vision se produit dans le cœur",
+          "La lumière se propage en lignes courbes"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quel type d'oculaire la lunette de Galilée utilisait-elle, donnant une image droite ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Une lentille divergente (concave)",
+          "Une lentille convergente (convexe)",
+          "Un miroir courbe",
+          "Un prisme de verre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Pourquoi les plus grands télescopes optiques du monde sont-ils à miroir plutôt qu'à lentille ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Un grand miroir peut être soutenu par l'arrière et ne crée pas de franges colorées",
+          "Les lentilles ne peuvent pas focaliser nettement la faible lumière des étoiles très lointaines",
+          "Les miroirs sont plus légers que l'air",
+          "Les lunettes ne fonctionnent qu'en plein jour"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Un microscope composé avec un objectif 40× et un oculaire 10× grossit environ combien de fois ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Quatre cents fois",
+          "Cinquante fois",
+          "Trente fois",
+          "Quatre mille fois"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Dans quel pays les lunettes de lecture sont-elles apparues, vers les années 1280 ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "L'Italie",
+          "La Chine",
+          "L'Angleterre",
+          "L'Égypte"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Qui a le premier expliqué correctement, en 1604, que l'œil forme une image renversée sur la rétine ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Johannes Kepler",
+          "Galilée",
+          "René Descartes",
+          "Léonard de Vinci"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle partie de l'œil humain fournit l'essentiel de sa puissance de focalisation ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "La cornée",
+          "Le cristallin",
+          "L'iris",
+          "La rétine"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "L'œil humain au repos a une vergence totale d'environ combien de dioptries ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Environ 60",
+          "Environ 6",
+          "Environ 600",
+          "Environ 1,5"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Comment l'œil humain fait-il la mise au point entre objets proches et lointains ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Les muscles ciliaires modifient la forme du cristallin",
+          "Le cristallin entier avance et recule, comme dans un appareil photo",
+          "La cornée s'aplatit et se bombe",
+          "La pupille modifie la distance focale"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "L'astigmatisme, généralement dû à une cornée inégalement courbée, se corrige avec quel type de lentille ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Une lentille cylindrique (torique)",
+          "Une simple lentille divergente",
+          "Une lentille prismatique",
+          "Un verre plat teinté"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Pourquoi la vision devient-elle floue lorsqu'on ouvre les yeux sous l'eau sans lunettes ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La cornée perd l'essentiel de sa puissance dans l'eau",
+          "L'eau appuie sur le globe oculaire et déforme la rétine",
+          "La pupille ne peut pas s'ouvrir dans l'eau",
+          "L'eau bloque toute la lumière rouge"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Qui a reçu le prix Nobel de physique 1971 pour l'invention de l'holographie ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Dennis Gabor",
+          "Emmett Leith",
+          "Theodore Maiman",
+          "Gabriel Lippmann"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Qu'enregistre un hologramme qu'une photographie ordinaire n'enregistre pas ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "La phase de la lumière, par interférence avec un faisceau de référence",
+          "La température de chaque partie de l'objet au moment de la prise de vue",
+          "Seulement la partie infrarouge de la lumière",
+          "Les ondes sonores autour de l'objet"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quand une source lumineuse s'éloigne d'un observateur, sa lumière se décale vers quelles longueurs d'onde ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Des longueurs plus grandes, vers le rouge",
+          "Des longueurs plus courtes, vers le bleu",
+          "Elle ne se décale pas du tout",
+          "Uniquement vers l'ultraviolet"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "La lumière de la galaxie d'Andromède est décalée vers le bleu. Qu'en déduisent les astronomes ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Elle se rapproche de nous",
+          "Elle s'éloigne de nous",
+          "Elle contient surtout de jeunes étoiles bleues",
+          "Elle est plus chaude que notre galaxie"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "En français, le décalage Doppler de la lumière est souvent appelé effet Doppler-…, du nom de quel physicien qui l'a décrit en 1848 ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Hippolyte Fizeau",
+          "Léon Foucault",
+          "François Arago",
+          "Augustin Fresnel"
         ]
       }
     ]
