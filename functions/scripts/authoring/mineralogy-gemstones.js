@@ -9,523 +9,1613 @@ const MANIFEST_PATH = path.join(ROOT, 'seeds', '.authentic-manifest.json');
 
 // Each entry: [EN inquiry, EN options, FR inquiry, FR options]; options[0] is always correct.
 const Q = [
-  // 1-10: Mineral Criteria, Crystallography & Mohs Scale
-  ["What formal scientific definition establishes whether a naturally occurring solid substance qualifies as a true mineral?",
-    ["It must be a naturally occurring, inorganic solid with a definite chemical composition and an ordered internal crystalline structure", "It must be an organic compound formed through biological enzymatic cellular precipitation in shallow sedimentary ocean basins", "It must melt into liquid magma at temperatures below five hundred degrees Celsius at sea level atmospheric pressure", "It must contain elemental silicon and aluminum within a three-dimensional covalent lattice framework"],
-    "Quelle définition formelle établit si un solide naturel répond aux critères d'un véritable minéral ?",
-    ["C'est un solide inorganique naturel possédant une composition chimique définie et une structure cristalline ordonnée", "C'est un composé organique formé par précipitation biologique cellulaire active dans l'eau des bassins sédimentaires marins", "C'est une substance fondant en magma à une température inférieure à 500 degrés Celsius sous pression normale", "C'est un matériau contenant obligatoirement du silicium et de l'aluminium en réseau covalent"]],
-
-  ["Which mineral defines hardness level 1 (the softest benchmark mineral) on Friedrich Mohs' relative scratch hardness scale?",
-    ["Talc, a hydrous magnesium phyllosilicate sheet mineral easily scratched by a fingernail", "Gypsum, a hydrous calcium sulfate monoclinic mineral scratched by a copper coin", "Calcite, a calcium carbonate trigonal mineral with perfect rhombohedral cleavage", "Fluorite, a calcium fluoride cubic halide mineral scratched by a steel pocketknife"],
-    "Quel minéral définit le niveau de dureté 1 (le plus tendre) sur l'échelle de dureté de Mohs ?",
-    ["Le talc, un phyllosilicate de magnésium hydraté rayable facilement à l'ongle", "Le gypse, un sulfate de calcium hydraté monoclinique rayable au cuivre", "La calcite, un carbonate de calcium trigonal au clivage rhomboédrique parfait", "La fluorine, un halogénure cubique de fluorure de calcium rayable à la lame d'acier"]],
-
-  ["Which mineral defines hardness level 10 (the hardest naturally occurring mineral) on the Mohs hardness scale?",
-    ["Diamond, composed of tetrahedrally coordinated carbon atoms bonded by sp3 hybridized covalent bonds", "Corundum, composed of densely close-packed aluminum oxide octahedra displaying a Mohs scratch hardness of nine", "Topaz, an aluminum nesosilicate mineral containing fluorine and hydroxyl anions at hardness eight", "Quartz, a framework silicon dioxide tectosilicate displaying conchoidal fracture at hardness seven"],
-    "Quel minéral définit le niveau de dureté 10 (le plus dur des minéraux naturels) sur l'échelle de Mohs ?",
-    ["Le diamant, constitué d'atomes de carbone en réseau tétraédrique à liaisons covalentes sp3", "Le corindon, constitué d'octaèdres d'oxyde d'aluminium denses et compacts présentant une dureté de Mohs égale à neuf", "La topaze, un nésosilicate d'aluminium fluoré et hydroxylé de dureté Mohs huit", "Le quartz, un tectosilicate de dioxyde de silicium à cassure conchoïdale de dureté sept"]],
-
-  ["How many fundamental crystal systems categorize all three-dimensional periodic space lattices in mineral crystallography?",
-    ["Seven crystal systems (cubic, tetragonal, orthorhombic, hexagonal, trigonal, monoclinic, triclinic)", "Fourteen crystal systems matching the complete set of distinct three-dimensional space inversion point groups", "Thirty-two crystal systems corresponding to unique crystallographic Bravais space groups", "Two hundred and thirty crystal systems classified by screw axes and glide reflection planes"],
-    "Combien de systèmes cristallins fondamentaux regroupent l'ensemble des réseaux cristallins en minéralogie ?",
-    ["Sept systèmes cristallins (cubique, quadratique, orthorhombique, hexagonal, trigonal, monoclinique, triclinique)", "Quatorze systèmes cristallins correspondant à l'ensemble complet des groupes ponctuels d'inversion spatiale tridimensionnelle", "Trente-deux systèmes cristallins associés aux réseaux d'espace de Bravais", "Deux cent trente systèmes cristallins classés selon leurs axes hélicoïdaux et plans de glissement"]],
-
-  ["How many unique Bravais space lattices exist across the seven crystal systems in three-dimensional Euclidean space?",
-    ["Fourteen Bravais lattices", "Seven primitive unit lattices", "Thirty-two crystallographic lattices", "Two hundred and thirty point lattices"],
-    "Combien de réseaux de Bravais tridimensionnels distincts existent au sein des sept systèmes cristallins ?",
-    ["Quatorze réseaux de Bravais", "Sept réseaux unitaires primitifs", "Trente-deux réseaux cristallographiques", "Deux cent trente réseaux ponctuels"]],
-
-  ["What set of three integers (h, k, l) defines the spatial orientation of crystal faces and lattice planes relative to crystallographic axes?",
-    ["Miller indices", "Bravais vectors", "Pauling coordination numbers", "Euler rotational angles"],
-    "Quel triplet d'entiers (h, k, l) définit l'orientation spatiale des faces cristallines et des plans réticulaires ?",
-    ["Les indices de Miller", "Les vecteurs de Bravais", "Les nombres de coordination de Pauling", "Les angles de rotation d'Euler"]],
-
-  ["What fundamental physical equation relates the angle of X-ray diffraction theta to the spacing d between crystal lattice planes?",
-    ["Bragg's law: n * lambda = 2 * d * sin(theta)", "Snell's law: n_1 * sin(theta_1) = n_2 * sin(theta_2)", "The Beer-Lambert law: A = epsilon * c * l", "Curie's law: chi = C / T"],
-    "Quelle loi physique fondamentale relie l'angle de diffraction des rayons X thêta à la distance réticulaire d ?",
-    ["La loi de Bragg : n * lambda = 2 * d * sin(thêta)", "La loi de Snell-Descartes : n_1 * sin(thêta_1) = n_2 * sin(thêta_2)", "La loi de Beer-Lambert : A = epsilon * c * l", "La loi de Curie : chi = C / T"]],
-
-  ["What property describes the tendency of a crystal to split cleanly along definite structural crystallographic planes of weak bonding?",
-    ["Cleavage", "Conchoidal fracture", "Specific gravity heft", "Malleable tenacity"],
-    "Quelle propriété décrit la tendance d'un cristal à se fendre nettement selon des plans réticulaires de moindre cohésion ?",
-    ["Le clivage", "La cassure conchoïdale", "La densité relative", "La ténacité malléable"]],
-
-  ["What type of smooth, curved, shell-like fracture surface is characteristically exhibited by broken quartz and natural obsidian glass?",
-    ["Conchoidal fracture", "Basal micaceous cleavage", "Octahedral stepped parting", "Hackly fibrous rupture"],
-    "Quel type de cassure lisse, incurvée et striée comme une coquille caractérise le quartz et le verre volcanique d'obsidienne ?",
-    ["La cassure conchoïdale", "Le clivage basal micacé", "Le plan de partition octaédrique", "La rupture fibreuse déchiquetée"]],
-
-  ["What diagnostic mineral testing procedure observes the color of a mineral's finely pulverized powder rubbed across unglazed porcelain?",
-    ["The streak test", "The flame ionization test", "The hydrochloric acid fizz test", "The specific gravity hydrostatic test"],
-    "Quelle procédure diagnostique observe la couleur de la poudre fine d'un minéral frotté sur une plaque de porcelaine ?",
-    ["Le test du trait (ou trace)", "Le test de flamme par ionisation", "Le test d'effervescence à l'acide", "Le test de densité hydrostatique"]],
-
-  // 11-20: Optical Properties & Gemology
-  ["What optical phenomenon causes a single ray of unpolarized light entering an anisotropic crystal like calcite to split into two polarized rays?",
-    ["Birefringence (double refraction)", "Total internal chromatic reflection", "Diffuse Rayleigh scattering", "Optical circular dispersion"],
-    "Quel phénomène optique divise un rayon lumineux pénétrant dans un cristal anisotrope comme la calcite en deux rayons polarisés ?",
-    ["La biréfringence (double réfraction)", "La réflexion totale chromatique", "La diffusion de Rayleigh", "La dispersion circulaire optique"]],
-
-  ["Which variety of transparent, optical-grade calcite famously demonstrated double refraction to Erasmus Bartholin in 1669?",
-    ["Iceland spar (optical calcite)", "Dogtooth spar calcite", "Stalactitic travertine", "Chalk limestone"],
-    "Quelle variété de calcite optique transparente a permis à Erasmus Bartholin de découvrir la double réfraction en 1669 ?",
-    ["Le spath d'Islande", "La calcite en dents de chien", "Le travertin stalactitique", "La craie sédimentaire"]],
-
-  ["What optical property causes a gem mineral to display different colors when viewed along different crystallographic directions under polarized light?",
-    ["Pleochroism (dichroism or trichroism)", "Fluorescent mineral phosphorescence emission", "Triboluminescent flashing", "Paramagnetic Faraday rotation"],
-    "Quelle propriété optique fait apparaître différentes couleurs selon l'orientation cristallographique d'observation ?",
-    ["Le pléochroïsme (dichroïsme ou trichroïsme)", "La phosphorescence minérale fluorescente rémanente", "Le rayonnement triboluminescent", "La rotation de Faraday paramagnétique"]],
-
-  ["Which trichroic gemstone, discovered in the Merelani Hills of Tanzania in 1967, exhibits sapphire-blue, purple, and burgundy hues?",
-    ["Tanzanite, a vanadiferous variety of zoisite", "Tsavorite, a green variety of grossular garnet", "Benitoite, a barium titanium cyclosilicate", "Alexandrite, a chrysoberyl changing color under incandescent lamps"],
-    "Quelle gemme trichroïque, découverte en Tanzanie en 1967, présente des teintes bleu saphir, pourpre et bordeaux selon l'axe d'observation ?",
-    ["La tanzanite, une variété vanadifère de zoïsite", "La tsavorite, une variété verte de grenat grossulaire", "La bénitoïte, un cyclosilicate de baryum et titane", "L'alexandrite, un chrysobéryl changeant de couleur sous la lampe"]],
-
-  ["Which rare variety of chrysoberyl exhibits the celebrated alexandrite effect, appearing emerald-green in daylight and ruby-red under incandescent light?",
-    ["Alexandrite, colored by trace chromium (Cr3+) ions in octahedral coordination", "Cymophane, displaying a sharp, silvery chatoyant cat's eye light band across its cabochon dome", "Heliodor, colored yellow by trivalent ferric iron impurities", "Goshenite, the completely colorless pure beryl end-member"],
-    "Quelle variété rare de chrysobéryl apparaît vert émeraude à la lumière du jour et rouge rubis sous une lampe à incandescence ?",
-    ["L'alexandrite, colorée par des traces de chrome (Cr3+) en coordination octaédrique", "Le cymophane, montrant une ligne chatoyante argentée brillante en œil-de-chat sur son dôme", "L'héliodore, coloré en jaune par des impuretés de fer ferrique", "La goshénite, le pôle pur totalement incolore du béryl"]],
-
-  ["What optical phenomenon creates a bright, sharp slit of light resembling a feline pupil across polished cabochon gemstones like chrysoberyl?",
-    ["Chatoyancy (the cat's eye effect), caused by light reflecting off dense parallel needle inclusions", "Asterism, caused by intersecting three-dimensional microscopic rutile needle networks within the stone", "Adularescence, produced by light scattering from exsolution lamellae", "Labradorescence, generated by diffraction across sub-microscopic plagioclase lamellae"],
-    "Quel effet optique produit une fente lumineuse étroite semblable à une pupille de félin sur un cabochon comme le chrysobéryl ?",
-    ["La chatoyance (effet œil-de-chat), due à la réflexion sur des inclusions d'aiguilles parallèles", "L'astérisme, causé par l'entrecroisement tridimensionnel régulier d'aiguilles microscopiques de rutile", "L'adularescence, produite par la diffusion lumineuse sur des lamelles d'exsolution", "La labradorescence, générée par la diffraction sur des feuillets de plagioclase"]],
-
-  ["What star-like optical effect is displayed by star sapphires and star rubies when illuminated by a point light source?",
-    ["Asterism, caused by light reflection from microscopic rutile (silk) needles intersecting at 60-degree angles", "Aventurinescence, caused by bright optical reflections from macroscopic green fuchsite mica flakes dispersed in quartz", "Opalescence, produced by diffraction from ordered arrays of sub-microscopic silica spheres", "Tenebrescence, where minerals darken reversibly upon exposure to ultraviolet radiation"],
-    "Quel effet optique étoilé apparaît sur les saphirs et rubis étoilés sous un faisceau lumineux ponctuel ?",
-    ["L'astérisme, produit par la réflexion sur des aiguilles de rutile orientées à 60 degrés", "L'aventurinescence, produite par des reflets brillants sur des paillettes de mica fuchsite vertes dispersées", "L'opalescence, causée par la diffraction sur des billes de silice amorphe ordonnées", "La ténébrescence, où le minéral fonce réversiblement sous un rayonnement ultraviolet"]],
-
-  ["What unique optical phenomenon produces the spectral play-of-color flashing across the surface of precious opal?",
-    ["Diffraction of visible light passing through closely packed, ordered arrays of microscopic amorphous silica spheres", "Total internal chromatic reflection from dense networks of microscopic planar cleavage fractures within the silica", "Rayleigh scattering from dissolved colloidal copper nanoparticles", "Fluorescent emission triggered by ambient cosmic ray radiation"],
-    "Quel phénomène optique produit les feux spectraux chatoyants à la surface de l'opale noble ?",
-    ["La diffraction de la lumière visible par un empilement régulier de billes de silice microscopiques", "La réflexion totale interne chromatique sur des réseaux denses de plans de clivage microscopiques internes", "La diffusion de Rayleigh sur des nanoparticules colloïdales de cuivre métallique", "L'émission fluorescente stimulée par le rayonnement cosmique ambiant"]],
-
-  ["What gemstone optical property describes the separation of white light into its constituent spectral colors due to wavelength-dependent refractive indices?",
-    ["Dispersion (fire), with diamond exhibiting a high value of 0.044", "Birefringence, measured as the numerical difference between refractive indices", "Luminescence, measured by the spectral decay half-life of emitted photons", "Specific gravity, measured by the Archimedean fluid displacement method"],
-    "Quelle propriété optique des gemmes sépare la lumière blanche en ses couleurs spectrales selon la longueur d'onde ?",
-    ["La dispersion (le feu), le diamant présentant une valeur élevée de 0,044", "La biréfringence, définie comme l'écart numérique entre les indices de réfraction", "La luminescence, mesurée par la demi-vie de décroissance des photons émis", "La densité relative, mesurée par la poussée d'Archimède dans l'eau"]],
-
-  ["What shimmering bluish-white floating optical luster is characteristic of moonstone feldspar?",
-    ["Adularescence, caused by light scattering between alternating microscopic lamellae of orthoclase and albite", "Labradorescence, caused by complex optical interference across sub-microscopic exsolution lamellae in plagioclase", "Schiller effect, produced by sub-microscopic iron-bearing ilmenite plates in hypersthene", "Silky luster, produced by dense fibrous asbestos or gypsum chrysotile bundles"],
-    "Quel éclat optique flottant blanc bleuté est caractéristique de la pierre de lune (feldspath) ?",
-    ["L'adularescence, causée par la diffusion lumineuse entre lamelles alternées d'orthose et d'albite", "La labradorescence, causée par l'interférence optique complexe sur des lamelles d'exsolution submicroscopiques", "L'effet Schiller, causé par des plaquettes submicroscopiques d'ilménite dans l'hypersthène", "L'éclat soyeux, produit par des faisceaux fibreux d'amiante ou de gypse"]],
-
-  // 21-30: Silicate Classification & Crystal Chemistry
-  ["What fundamental coordination polyhedron forms the basic building block of all silicate minerals, comprising over 90 percent of Earth's crust?",
-    ["The silicon-oxygen tetrahedron [SiO4]4-, with a central silicon cation surrounded by four oxygen anions", "The aluminum-oxygen octahedron [AlO6]9-, with a central aluminum cation and six oxygens", "The magnesium-oxygen cube [MgO8]12-, coordinating divalent magnesium with eight oxygens", "The carbonate planar triangle [CO3]2-, coordinating central carbon with three coplanar oxygens"],
-    "Quel polyèdre de coordination fondamental forme la brique de base de tous les minéraux silicatés de la croûte ?",
-    ["Le tétraèdre silicium-oxygène [SiO4]4-, un silicium central entouré de quatre anions oxygène", "L'octaèdre aluminium-oxygène [AlO6]9-, un aluminium central entouré de six oxygènes", "Le cube magnésium-oxygène [MgO8]12-, un magnésium divalent entouré de huit oxygènes", "Le triangle plan carbonate [CO3]2-, un carbone central entouré de trois oxygènes coplanaires"]],
-
-  ["Which subclass of silicates (nesosilicates or orthosilicates) features completely independent (SiO4)4- tetrahedra connected only by intervening cations?",
-    ["Nesosilicates, exemplified by the olivine group (forsterite-fayalite) and garnet group", "Inosilicates, exemplified by continuous single-chain pyroxene and double-chain amphibole structures", "Phyllosilicates, exemplified by micas, talc, chlorite, and kaolinite clays", "Tectosilicates, exemplified by quartz, alkali feldspars, and plagioclase feldspars"],
-    "Quelle sous-classe de silicates (nésosilicates) comporte des tétraèdres (SiO4)4- isolés reliés uniquement par des cations intermédiaires ?",
-    ["Les nésosilicates, illustrés par le groupe de l'olivine (forstérite-fayalite) et les grenats", "Les inosilicates, illustrés par les structures continues de pyroxènes à chaîne simple et d'amphiboles", "Les phyllosilicates, illustrés par les micas, le talc, la chlorite et les argiles", "Les tectosilicates, illustrés par le quartz, les feldspaths alcalins et plagioclases"]],
-
-  ["Which mineral group represents a classic continuous solid solution series between magnesium-rich forsterite (Mg2SiO4) and iron-rich fayalite (Fe2SiO4)?",
-    ["The olivine group (peridot)", "The complex borosilicate tourmaline group", "The feldspar group", "The pyroxene group"],
-    "Quel groupe minéral forme une solution solide continue entre la forstérite magnésienne (Mg2SiO4) et la fayalite ferrifère (Fe2SiO4) ?",
-    ["Le groupe de l'olivine (péridot)", "Le groupe des borosilicates complexes de tourmaline", "Le groupe des feldspaths", "Le groupe des pyroxènes"]],
-
-  ["Which three common metamorphic minerals share the identical chemical formula Al2SiO5, forming a celebrated polymorphic aluminosilicate trio?",
-    ["Kyanite, sillimanite, and andalusite", "Zircon, sphene, and regional metamorphic staurolite", "Beryl, cordierite, and benitoite", "Topaz, tourmaline, and spodumene"],
-    "Quels sont les trois minéraux métamorphiques polymorphes partageant la même formule chimique Al2SiO5 ?",
-    ["Le disthène (cyanite), la sillimanite et l'andalousite", "Le zircon, le sphène et la staurotide métamorphique régionale", "Le béryl, la cordiérite et la bénitoïte", "La topaze, la tourmaline et le spodumène"]],
-
-  ["Which subclass of silicates (cyclosilicates) features silicon-oxygen tetrahedra linked into closed circular rings, such as (Si6O18)12-?",
-    ["Cyclosilicates, exemplified by beryl (Be3Al2Si6O18) and the tourmaline supergroup", "Sorosilicates, exemplified by epidote and zoisite featuring paired tetrahedra", "Inosilicates, exemplified by augite, diopside, jadeite, and enstatite", "Phyllosilicates, characterized by infinite two-dimensional sheets of hexagonal tetrahedra"],
-    "Quelle sous-classe de silicates (cyclosilicates) présente des tétraèdres associés en anneaux fermés comme (Si6O18)12- ?",
-    ["Les cyclosilicates, illustrés par le béryl (Be3Al2Si6O18) et les tourmalines", "Les sorosilicates, illustrés par l'épidote et la zoïsite à tétraèdres associés par paires", "Les inosilicates, illustrés par l'augite, le diopside, la jadéite et l'enstatite", "Les phyllosilicates, caractérisés par des feuillets bidimensionnels infinis de tétraèdres"]],
-
-  ["What structural distinction differentiates pyroxene chain silicates from amphibole chain silicates in mineralogy?",
-    ["Pyroxenes consist of single silicate chains with ~90-degree cleavage, while amphiboles consist of double chains with ~120-degree cleavage", "Pyroxenes consist of closed six-membered hexagonal rings, while amphiboles feature isolated tetrahedra linked by cations", "Pyroxenes contain essential hydroxyl groups (OH), whereas amphiboles are completely anhydrous", "Pyroxenes possess sheet-like basal cleavage, while amphiboles lack cleavage entirely"],
-    "Quelle distinction structurale sépare les pyroxènes des amphiboles au sein des silicates en chaîne ?",
-    ["Les pyroxènes forment des chaînes simples à clivage à ~90°, les amphiboles des chaînes doubles à clivage à ~120°", "Les pyroxènes forment des anneaux fermés à six sommets, tandis que les amphiboles possèdent des tétraèdres isolés", "Les pyroxènes contiennent des hydroxyles (OH), alors que les amphiboles sont strictement anhydres", "Les pyroxènes possèdent un clivage basal en feuillets, alors que les amphiboles n'ont aucun clivage"]],
-
-  ["Which subclass of silicates (phyllosilicates) features infinite two-dimensional planar sheets of tetrahedra, imparting perfect basal cleavage?",
-    ["Phyllosilicates, exemplified by muscovite, biotite, talc, and serpentine", "Tectosilicates, exemplified by cristobalite, tridymite, quartz, and coesite", "Nesosilicates, exemplified by grossular, pyrope, almandine, and spessartine", "Sorosilicates, exemplified by lawsonite, hemimorphite, and vesuvianite"],
-    "Quelle sous-classe de silicates (phyllosilicates) forme des feuillets plans continus conférant un clivage parfait ?",
-    ["Les phyllosilicates, illustrés par la muscovite, la biotite, le talc et la serpentine", "Les tectosilicates, illustrés par la cristobalite, la tridymite, le quartz et la coésite", "Les nésosilicates, illustrés par le grossulaire, le pyrope, l'almandin et la spessartine", "Les sorosilicates, illustrés par la lawsonite, l'hémimorphite et la vésuvianite"]],
-
-  ["Which subclass of silicates (tectosilicates) features a fully three-dimensional framework where every oxygen atom is shared between adjacent tetrahedra?",
-    ["Tectosilicates (framework silicates), comprising quartz and the feldspar group", "Inosilicates (chain silicates), comprising wollastonite, rhodonite, and pectolite", "Cyclosilicates (ring silicates), comprising axinite, beryl, and tourmaline", "Nesosilicates (island silicates), comprising olivine, zircon, and sphene"],
-    "Quelle sous-classe de silicates (tectosilicates) forme un réseau tridimensionnel où chaque oxygène est partagé par deux tétraèdres ?",
-    ["Les tectosilicates (silicates en charpente), comprenant le quartz et les feldspaths", "Les inosilicates (silicates en chaîne), comprenant la wollastonite, la rhodonite et la pectolite", "Les cyclosilicates (silicates cycliques), comprenant l'axinite, le béryl et la tourmaline", "Les nésosilicates (silicates insulaires), comprenant l'olivine, le zircon et le sphène"]],
-
-  ["Which mineral group is the single most abundant mineral group in Earth's crust, constituting roughly 60 percent of the crustal volume?",
-    ["The feldspar group (including alkali feldspars and plagioclase feldspars)", "The quartz group (including amethyst, citrine, and chalcedony)", "The mica group (including muscovite, phlogopite, and biotite)", "The carbonate group (including calcite, aragonite, and dolomite)"],
-    "Quel groupe minéral est le plus abondant de la croûte terrestre, constituant environ 60 % de son volume ?",
-    ["Le groupe des feldspaths (feldspaths alcalins et plagioclases)", "Le groupe du quartz (comprenant l'améthyste, la citrine et la calcédoine)", "Le groupe des micas (comprenant la muscovite, la phlogopite et la biotite)", "Le groupe des carbonates (comprenant la calcite, l'aragonite et la dolomite)"]],
-
-  ["What continuous solid solution series in the feldspar group spans from sodium-rich albite (NaAlSi3O8) to calcium-rich anorthite (CaAl2Si2O8)?",
-    ["The plagioclase feldspar series", "The alkali feldspar series", "The feldspathoid series", "The zeolite aluminosilicate series"],
-    "Quelle série de solution solide continue des feldspaths s'étend de l'albite sodique (NaAlSi3O8) à l'anorthite calcique (CaAl2Si2O8) ?",
-    ["La série des feldspaths plagioclases", "La série des feldspaths alcalins", "La série des feldspathoïdes", "La série des zéolites aluminosilicatées"]],
-
-  // 31-40: Non-Silicate Mineral Classes
-  ["Which non-silicate mineral class includes uncombined elemental minerals such as diamond, graphite, gold, silver, sulfur, and copper?",
-    ["Native elements", "Oxides and hydroxides", "Carbonates and borates", "Sulfides and sulfosalts"],
-    "Quelle classe de minéraux regroupe les éléments purs non combinés comme le diamant, le graphite, l'or, l'argent, le soufre et le cuivre ?",
-    ["Les éléments natifs", "Les oxydes et hydroxydes", "Les carbonates et borates", "Les sulfures et sulfosels"]],
-
-  ["What polymorphic relationship connects diamond and graphite, which possess radically different physical properties despite identical chemical formulas (pure carbon)?",
-    ["Allotropy (or polymorphism), where identical chemical composition crystallizes into distinct crystal structures", "Isomorphism, where distinct and unrelated chemical compositions crystallize into virtually identical crystal structures", "Epitaxy, where one crystalline phase overgrows a substrate with matching lattice parameters", "Pseudomorphism, where a mineral alters chemically while preserving the external geometric crystal shape"],
-    "Quelle relation cristallographique unit le diamant et le graphite, aux propriétés opposées malgré une formule chimique identique (carbone pur) ?",
-    ["L'allotropie (ou polymorphisme), une composition identique cristallisant en structures distinctes", "L'isomorphisme, des compositions chimiques distinctes et indépendantes adoptant un réseau cristallin identique", "L'épitaxie, une phase cristalline croissant en continuité sur un réseau support identique", "Le pseudomorphisme, un minéral altéré chimiquement conservant la géométrie externe originelle"]],
-
-  ["Which mineral class features metal cations combined with oxygen anions, including corundum (Al2O3), spinel (MgAl2O4), and hematite (Fe2O3)?",
-    ["Oxides", "Silicates", "Halides", "Phosphates"],
-    "Quelle classe minérale rassemble les cations métalliques combinés à l'oxygène, comme le corindon, le spinelle et l'hématite ?",
-    ["Les oxydes", "Les silicates", "Les halogénures", "Les phosphates"]],
-
-  ["What mineral formula and crystal system define corundum, the host mineral for precious ruby and sapphire gems?",
-    ["Al2O3 (aluminum oxide) in the trigonal (hexagonal scalenohedral) crystal system", "Be3Al2Si6O18 (beryllium aluminum silicate) in the hexagonal system", "MgAl2O4 (magnesium aluminum oxide) in the isometric cubic system", "BeAl2O4 (beryllium aluminate) in the orthorhombic crystal system"],
-    "Quelle formule chimique et quel système cristallin définissent le corindon, minéral hôte du rubis et du saphir ?",
-    ["Al2O3 (oxyde d'aluminium) dans le système cristallin trigonal", "Be3Al2Si6O18 (silicate d'aluminium et de béryllium) dans le système hexagonal", "MgAl2O4 (oxyde de magnésium et d'aluminium) dans le système cubique", "BeAl2O4 (aluminate de béryllium) dans le système orthorhombique"]],
-
-  ["Which mineral class is characterized by the triangular planar carbonate radical (CO3)2-, exemplified by calcite, aragonite, and malachite?",
-    ["Carbonates", "Sulfates", "Tungstates", "Arsenates"],
-    "Quelle classe minérale est caractérisée par le groupement anionique plan (CO3)2-, comme la calcite, l'aragonite et la malachite ?",
-    ["Les carbonates", "Les sulfates", "Les tungstates", "Les arséniates"]],
-
-  ["Which mineral class contains metal cations combined with sulfur (S2-), including pyrite (FeS2), galena (PbS), cinnabar (HgS), and sphalerite (ZnS)?",
-    ["Sulfides", "Sulfates", "Halides", "Borates"],
-    "Quelle classe minérale associe des cations métalliques au soufre (S2-), comme la pyrite, la galène, le cinabre et la sphaérite ?",
-    ["Les sulfures", "Les sulfates", "Les halogénures", "Les borates"]],
-
-  ["What mineral class features metal cations bonded to sulfate radicals (SO4)2-, exemplified by gypsum (CaSO4·2H2O) and barite (BaSO4)?",
-    ["Sulfates", "Sulfides", "Molybdates", "Vanadates"],
-    "Quelle classe minérale associe des métaux au radical sulfate (SO4)2-, comme le gypse (CaSO4·2H2O) et la baryte (BaSO4) ?",
-    ["Les sulfates", "Les sulfures", "Les molybdates", "Les vanadates"]],
-
-  ["Which mineral class is defined by halogen anions (F-, Cl-, Br-, I-) combined with alkali and alkaline earth cations, such as halite and fluorite?",
-    ["Halides", "Oxides", "Silicates", "Nitrates"],
-    "Quelle classe minérale réunit des anions halogènes (F-, Cl-, Br-, I-) et des cations alcalins, comme la halite et la fluorine ?",
-    ["Les halogénures", "Les oxydes", "Les silicates", "Les nitrates"]],
-
-  ["Which mineral class is defined by tetrahedral phosphate units (PO4)3-, exemplified by the apatite supergroup and turquoise?",
-    ["Phosphates", "Carbonates", "Tectosilicates", "Hydroxides"],
-    "Quelle classe minérale est caractérisée par l'anion tétraédrique (PO4)3-, comme le supergroupe de l'apatite et la turquoise ?",
-    ["Les phosphates", "Les carbonates", "Les tectosilicates", "Les hydroxydes"]],
-
-  ["What bright green copper carbonate hydroxide mineral Cu2CO3(OH)2 characteristically forms banded botryoidal crusts in oxidation zones of copper deposits?",
-    ["Malachite", "Azurite", "Chrysocolla", "Dioptase"],
-    "Quel carbonate basique de cuivre Cu2CO3(OH)2 vert vif forme des croûtes mamelonnées caractéristiques dans les zones d'oxydation ?",
-    ["La malachite", "L'azurite", "La chrysocolle", "La dioptase"]],
-
-  // 41-50: Diamond Formation & Kimberlite Pipes
-  ["In what geological environment do natural gem-quality diamonds crystallize deep within Earth's interior?",
-    ["In the upper mantle beneath ancient continental cratons at depths greater than 150 km and pressures exceeding 4.5 to 6 GPa", "Inside shallow granitic magma chambers located within continental collision orogenic belts at depths of two to five kilometers", "Along oceanic spreading ridges where basaltic magma chills rapidly against sub-zero polar seawater", "Within regional contact metamorphic aureoles adjacent to volcanic basaltic dike intrusions"],
-    "Dans quel environnement géologique les diamants naturels cristallisent-ils dans les profondeurs de la Terre ?",
-    ["Dans le manteau sous les cratons anciens à plus de 150 km de profondeur et sous plus de 4,5 à 6 GPa", "Dans des chambres magmatiques granitiques continentales peu profondes situées entre deux et cinq kilomètres", "Le long des dorsales océaniques où le basalte se refroidit au contact de l'eau polaire", "Dans les auréoles de métamorphisme de contact bordant des dykes basaltiques"]],
-
-  ["What volatile-rich, potassic ultramafic igneous rock erupts from the mantle at supersonic velocities, carrying diamond xenocrysts to the surface in carrot-shaped pipes?",
-    ["Kimberlite (and orangeite)", "Volcanic quartz-rich felsic rhyolite", "Andesite", "Komatiite"],
-    "Quelle roche magmatique ultramafique potassique très volatile monte à vitesse supersonique en cheminées diamantifères ?",
-    ["La kimberlite (et l'orangéite)", "La rhyolite felsique volcanique riche en silice", "L'andésite", "La komatiite"]],
-
-  ["Why must diamond-bearing kimberlitic magmas ascend from the mantle to Earth's surface within a few hours to days?",
-    ["To prevent diamonds from graphitizing into thermodynamically stable graphite under lower crustal temperatures and pressures", "To allow dissolved mantle carbon dioxide gas to crystallize into octahedral diamond crystals during atmospheric decompression", "To prevent radioactive uranium in the mantle from melting the diamond crystal lattice", "To avoid spontaneous oxidation of diamond into gaseous carbon monoxide upon contact with groundwater"],
-    "Pourquoi le magma kimberlitique doit-il remonter du manteau jusqu'à la surface en seulement quelques heures ou jours ?",
-    ["Pour empêcher le diamant de se transformer en graphite stable aux faibles pressions et hautes températures", "Pour permettre au dioxyde de carbone dissous dans le manteau de cristalliser en octaèdres lors de la décompression", "Pour empêcher l'uranium radioactif du manteau de fondre le réseau cristallin du diamant", "Pour éviter l'oxydation spontanée du diamant en monoxyde de carbone au contact de l'eau"]],
-
-  ["What ancient, tectonically stable continental regions possess the thick lithospheric keels (cratonic roots) necessary for diamond formation and preservation?",
-    ["Archean cratons (such as the Kaapvaal, Siberian, Slave, and Superior cratons)", "Active Cenozoic volcanic oceanic island arc systems located along subduction zones", "Young continental rift valleys like the Baikal Rift", "Oceanic abyssal plains underlain by young Jurassic basalt"],
-    "Quelles régions continentales très anciennes et stables possèdent les racines lithosphériques épaisses requises pour le diamant ?",
-    ["Les cratons archéens (comme ceux du Kaapvaal, de Sibérie, des Esclaves et du Supérieur)", "Les arcs insulaires volcaniques océaniques cénozoïques situés le long des zones de subduction", "Les rifts continentaux jeunes comme le rift du lac Baïkal", "Les plaines abyssales sous-tendues par des basaltes jurassiques"]],
-
-  ["What mineral inclusion found trapped inside natural diamonds provided proof of the deepest known origin (super-deep diamonds from the transition zone and lower mantle)?",
-    ["Bridgmanite (perovskite-structured MgSiO3) and ferropericlase", "Hydrothermal low-temperature quartz and muscovite mica flakes", "Halite and sylvite evaporite crystals", "Low-temperature kaolinite clay platelets"],
-    "Quel minéral piégé en inclusion dans des diamants a prouvé une origine mantellique ultra-profonde (manteau inférieur) ?",
-    ["La bridgmanite (MgSiO3 de structure pérovskite) et la ferropériclase", "Des paillettes hydrothermales de basse température de quartz et de mica muscovite", "Des cristaux de sel gemme (halite) et de sylvite", "Des plaquettes d'argile kaolinite de basse température"]],
-
-  ["What structural carbon impurity produces the intense yellow color in Type Ib and Type Ia Cape diamonds?",
-    ["Nitrogen atoms substituting for carbon in the crystal lattice", "Boron atoms substituting for carbon and creating electron holes", "Hydrogen molecules trapped in interstitial vacant octahedral cavities", "Sulfur clusters replacing pairs of adjacent carbon atoms"],
-    "Quelle impureté d'atomes de substitution produit la teinte jaune vive des diamants de type Ia et Ib ?",
-    ["Des atomes d'azote se substituant au carbone dans le réseau cristallin", "Des atomes de bore créant des trous électroniques dans le réseau", "Des molécules d'hydrogène piégées dans des cavités octaédriques vacantes", "Des agrégats de soufre remplaçant des paires d'atomes de carbone"]],
-
-  ["What trace element impurity imparts a vivid blue color to rare Type IIb diamonds, such as the famous Hope Diamond?",
-    ["Boron, which creates an electronic acceptor state that absorbs red light", "Cobalt, which generates intense, deep royal-blue crystal field absorption bands", "Copper, which coordinates with tetrahedral carbon vacancies", "Titanium, which induces blue valence charge transfer transitions"],
-    "Quel élément trace d'impureté confère sa couleur bleu vif aux rares diamants de type IIb comme le diamant Hope ?",
-    ["Le bore, qui crée un niveau accepteur électronique absorbant la lumière rouge", "Le cobalt, qui génère de profondes bandes d'absorption de champ cristallin bleu royal intenses", "Le cuivre, qui se coordonne aux lacunes tétraédriques du carbone", "Le titane, qui induit des transferts de charge de valence vers le bleu"]],
-
-  ["What physical mechanism generates the pink, red, and brown colors in Type IIa diamonds like the Pink Star diamond?",
-    ["Plastic deformation of the crystal lattice causing glide planes and optical defect color centers", "Trace chromium atoms substituting directly into carbon tetrahedral sites during mantle crystallization", "Sub-microscopic iron oxide particulate inclusions dispersed through the stone", "Irradiation by high-energy cosmic rays during modern alluvial weathering"],
-    "Quel mécanisme physique produit les couleurs rose, rouge et brune des diamants de type IIa comme le Pink Star ?",
-    ["Une déformation plastique du réseau créant des plans de glissement et centres colorés", "Des traces de chrome se substituant directement aux atomes de carbone tétraédriques dans le manteau", "Des particules d'oxyde de fer submicroscopiques dispersées dans la pierre", "Une irradiation par les rayons cosmiques lors de l'altération alluviale"]],
-
-  ["What industrial and synthetic method grows gem-quality diamonds from diamond seed plates under pressures exceeding 5 GPa and temperatures of ~1500°C?",
-    ["High-Pressure High-Temperature (HPHT) synthesis", "Chemical Vapor Deposition (CVD) at sub-atmospheric vacuum", "Hydrothermal autoclave crystallization from alkaline solutions", "Flux-fusion skull melting using radiofrequency induction"],
-    "Quel procédé industriel produit des diamants de synthèse de qualité gemme sous plus de 5 GPa et environ 1 500 °C ?",
-    ["La synthèse haute pression haute température (HPHT)", "Le dépôt chimique en phase vapeur (CVD) sous vide partiel", "La croissance hydrothermale en autoclave sous milieu alcalin", "La fusion en creuset froid par induction radiofréquence"]],
-
-  ["What modern diamond synthesis method deposits carbon atom by atom from a hydrocarbon methane gas plasma onto substrate wafers in a vacuum chamber?",
-    ["Chemical Vapor Deposition (CVD)", "High-Pressure High-Temperature (HPHT) anvil press", "Flame fusion Verneuil torch crystallization", "Czochralski crystal pulling from a molten seed"],
-    "Quel procédé moderne de synthèse dépose le carbone atome par atome à partir d'un plasma de méthane sous vide ?",
-    ["Le dépôt chimique en phase vapeur (CVD)", "La presse à enclumes haute pression haute température (HPHT)", "La fusion à la flamme par chalumeau de Verneuil", "Le tirage de monocristaux en bain fondu de Czochralski"]],
-
-  // 51-60: Pegmatites, Hydrothermal Gems & Beryl Varieties
-  ["What late-stage, volatile-rich granitic igneous rock features extraordinarily coarse-grained crystals, serving as the primary source for gem tourmalines, beryls, and topaz?",
-    ["A granitic pegmatite", "An alkaline basalt lava flow", "A peridotite mantle xenolith", "A rhyolitic obsidian dome"],
-    "Quelle roche magmatique résiduelle très riche en volatils possède des cristaux géants et constitue la source majeure de tourmalines, béryls et topazes ?",
-    ["Une pegmatite granitique", "Une coulée de lave basaltique alcaline", "Une xénolite mantellique de péridotite", "Un dôme d'obsidienne rhyolitique"]],
-
-  ["What chemical formula and cyclosilicate structure characterize the beryl mineral species?",
-    ["Be3Al2Si6O18 (beryllium aluminum cyclosilicate)", "Al2SiO4(F,OH)2 (aluminosilicate with fluorine)", "BeAl2O4 (beryllium aluminate oxide)", "Na(Li,Al)3Al6(BO3)3Si6O18(OH)4 (complex borosilicate)"],
-    "Quelle formule chimique et quelle structure de cyclosilicate caractérisent l'espèce minérale du béryl ?",
-    ["Be3Al2Si6O18 (cyclosilicate d'aluminium et de béryllium)", "Al2SiO4(F,OH)2 (nésosilicate d'aluminium fluoré)", "BeAl2O4 (aluminate d'aluminium et de béryllium)", "Na(Li,Al)3Al6(BO3)3Si6O18(OH)4 (borosilicate complexe)"]],
-
-  ["What trace element chromophore replaces aluminum in octahedral coordination to impart the lush green color of gem emerald?",
-    ["Chromium (Cr3+) and vanadium (V3+)", "Iron (Fe2+) and titanium (Ti4+)", "Manganese (Mn3+) and cobalt (Co2+)", "Copper (Cu2+) and nickel (Ni2+)"],
-    "Quel élément chromophore se substitue à l'aluminium en site octaédrique pour donner sa couleur verte à l'émeraude ?",
-    ["Le chrome (Cr3+) et le vanadium (V3+)", "Le fer (Fe2+) et le titane (Ti4+)", "Le manganèse (Mn3+) et le cobalt (Co2+)", "Le cuivre (Cu2+) et le nickel (Ni2+)"]],
-
-  ["Why are natural emeralds geochemically rare, requiring unusual geological juxtapositions to crystallize?",
-    ["Beryllium is concentrated in felsic crustal pegmatite melts, whereas chromium resides in ultramafic oceanic or mantle rocks", "Beryllium decomposes spontaneously into helium gas isotopes whenever exposed to circulating ambient groundwater fluids", "Chromium and aluminum cannot physically occupy the same crystallographic unit cell", "Beryl crystals dissolve instantly in any fluid containing dissolved silica"],
-    "Pourquoi l'émeraude est-elle géochimiquement rare et exige-t-elle des contextes géologiques exceptionnels pour se former ?",
-    ["Le béryllium est concentré dans les magmas felsiques crustaux, tandis que le chrome réside dans les roches ultramafiques", "Le béryllium se désintègre spontanément en isotopes d'hélium gazeux dès qu'il entre en contact avec l'eau souterraine", "Le chrome et l'aluminium ne peuvent physiquement coexister dans la même maille", "Les cristaux de béryl se dissolvent immédiatement dans les fluides riches en silice"]],
-
-  ["Which world-renowned emerald mining region in Colombia hosts unique sedimentary hydrothermal emeralds formed in black bituminous shales without pegmatites?",
-    ["Muzo and Chivor in the Eastern Cordillera of the Colombian Andes", "The Minas Gerais pegmatite district in the Brazilian shield", "The Mogok Stone Tract in the Shan metamorphic belt of Myanmar", "The Ural emerald belt along the Asbest shear zone in Russia"],
-    "Quel district minier de Colombie produit des émeraudes réputées dans des schistes noirs hydrothermaux sans apport de pegmatite ?",
-    ["Muzo et Chivor dans la Cordillère orientale des Andes colombiennes", "Le district pegmatitique de Minas Gerais dans le bouclier brésilien", "La vallée de Mogok dans la ceinture métamorphique de Birmanie", "La ceinture de l'Oural le long de la zone de cisaillement d'Asbest en Russie"]],
-
-  ["Which variety of beryl displays a pale blue to cyan color produced by divalent and trivalent iron impurities substituting into the crystal lattice?",
-    ["Aquamarine", "Morganite", "Heliodor", "Bixbite (red beryl)"],
-    "Quelle variété de béryl présente une couleur bleu clair à cyan causée par des impuretés de fer ferreux et ferrique ?",
-    ["L'aigue-marine", "La morganite", "L'héliodore", "La bixbite (béryl rouge)"]],
-
-  ["Which delicate pink to peach variety of beryl is colored by trace divalent manganese (Mn2+) ions?",
-    ["Morganite", "Aquamarine", "Goshenite", "Tsavorite"],
-    "Quelle variété de béryl rose tendre à pêche est colorée par des traces de manganèse divalent (Mn2+) ?",
-    ["La morganite", "L'aigue-marine", "La goshénite", "La tsavorite"]],
-
-  ["Which exceptionally rare red variety of beryl, colored by trivalent manganese (Mn3+), is found exclusively in volcanic rhyolites of Utah's Wah Wah Mountains?",
-    ["Red beryl (bixbite)", "Rubellite tourmaline", "Imperial topaz", "Padparadscha corundum"],
-    "Quelle variété de béryl rouge vif colorée par le manganèse Mn3+ se trouve dans les rhyolites des monts Wah Wah en Utah ?",
-    ["Le béryl rouge (bixbite)", "La tourmaline rubellite", "La topaze impériale", "Le corindon padparadscha"]],
-
-  ["Which complex cyclosilicate mineral group includes elbaite, schorl, and dravite, famous for its trigonal hemimorphic crystals displaying vibrant color zoning?",
-    ["The tourmaline group", "The hexagonal cyclosilicate beryl group", "The garnet group", "The pyroxene group"],
-    "Quel groupe de cyclosilicates comprend l'elbaïte, le schorl et la dravite, réputé pour ses prismes trigonaux zonés en couleur ?",
-    ["Le groupe des tourmalines", "Le groupe des cyclosilicates hexagonaux de béryl", "Le groupe des grenats", "Le groupe des pyroxènes"]],
-
-  ["Which legendary neon-blue to green variety of elbaite tourmaline, discovered in Paraíba, Brazil, in 1989, owes its electric color to trace copper and manganese?",
-    ["Paraíba tourmaline", "Indicolite tourmaline", "Rubellite tourmaline", "Watermelon tourmaline"],
-    "Quelle variété mythique de tourmaline elbaïte bleu néon découverte au Brésil en 1989 doit son éclat au cuivre et au manganèse ?",
-    ["La tourmaline Paraíba", "La tourmaline indicolite", "La tourmaline rubellite", "La tourmaline melon d'eau"]],
-
-  // 61-70: Corundum (Ruby & Sapphire) & Metamorphic Gems
-  ["What trace element replaces aluminum in the corundum crystal lattice to produce the vibrant red color of gem ruby?",
-    ["Chromium (Cr3+), occupying distorted octahedral sites", "Iron (Fe3+) coupled with titanium (Ti4+) intervalence charge transfer", "Cobalt (Co2+) substituting into tetrahedral coordination cavities", "Copper (Cu2+) combined with lead (Pb2+) interstitial color centers"],
-    "Quel élément trace remplace l'aluminium dans le corindon pour donner la couleur rouge écarlate du rubis ?",
-    ["Le chrome (Cr3+), occupant des sites octaédriques déformés", "Le fer (Fe3+) couplé au titane (Ti4+) par transfert de charge", "Le cobalt (Co2+) logé dans des cavités tétraédriques", "Le cuivre (Cu2+) combiné au plomb (Pb2+) en centres colorés"]],
-
-  ["What electronic mechanism between adjacent iron and titanium cations produces the vivid royal blue color in blue sapphire?",
-    ["Intervalence charge transfer (Fe2+ + Ti4+ -> Fe3+ + Ti3+) driven by absorption of red and yellow photons", "Isolated ligand-to-metal electronic charge transfer within pure aluminum vacancies in the corundum lattice", "Fluorescent emission stimulated by radioactive decay of trace thorium", "Rayleigh scattering of blue wavelengths from microscopic rutile needles"],
-    "Quel mécanisme électronique entre fer et titane produit le bleu saphir éclatant du corindon bleu ?",
-    ["Le transfert de charge par intervalence (Fe2+ + Ti4+ -> Fe3+ + Ti3+) absorbant le rouge", "Le transfert de charge électronique ligand-métal au sein de lacunes d'aluminium pur dans le corindon", "Une émission fluorescente stimulée par la désintégration de thorium", "La diffusion de Rayleigh de la lumière bleue sur des aiguilles de rutile"]],
-
-  ["What rare and highly prized pinkish-orange variety of corundum derives its name from the Sinhalese word for 'lotus blossom'?",
-    ["Padparadscha sapphire", "Imperial sapphire", "Rubellite corundum", "Kashmir cornflower sapphire"],
-    "Quelle variété rare et précieuse de corindon rose-orangé tire son nom du mot cinghalais signifiant fleur de lotus ?",
-    ["Le saphir padparadscha", "Le saphir impérial", "Le corindon rubellite", "Le saphir bleu de Ceylan"]],
-
-  ["In what metamorphic geological host rock did the world's most famous historic rubies, such as those from the Mogok Valley in Myanmar, crystallize?",
-    ["Metamorphosed pure marine limestones (marbles) formed during continental collisional orogeny", "Alkaline flood basalt flows erupted across oceanic plateau provinces", "Hydrated serpentine peridotites located within subduction trench mélanges", "Deep marine black shales enriched in organic carbon and pyrite nodules"],
-    "Dans quelle roche métamorphique les plus célèbres rubis historiques de Mogok en Birmanie ont-ils cristallisé ?",
-    ["Des calcaires marins purs métamorphisés en marbres lors d'une orogenèse continentale", "Des coulées de basaltes alcalins épanchées sur des plateaux océaniques", "Des serpentinites hydratées au cœur de mélanges de subduction", "Des schistes noirs marins profonds riches en matière organique et pyrite"]],
-
-  ["Why are marble-hosted rubies exceptionally low in iron impurities, resulting in intense red ultraviolet fluorescence under daylight?",
-    ["The original marine sedimentary limestone protolith contained virtually no iron, preventing iron from quenching ruby fluorescence", "High metamorphic temperatures boil off iron atoms as volatile ferric chloride vapor", "Iron atoms are preferentially absorbed into diamonds during regional granulite facies events", "Marble contains active organic chelating enzymes that remove all metallic iron cations"],
-    "Pourquoi les rubis issus de marbres sont-ils très pauvres en fer, ce qui décuple leur fluorescence rouge vif au soleil ?",
-    ["Le calcaire sédimentaire d'origine ne contenait presque pas de fer, évitant l'extinction de fluorescence", "La température métamorphique vaporise le fer sous forme de chlorure ferrique volatil", "Le fer est préférentiellement absorbé par les diamants lors du métamorphisme de haut grade", "Le marbre contient des chélatants organiques qui éliminent les cations de fer"]],
-
-  ["Which historic high-altitude Himalayan sapphire locality in India produced velvety cornflower-blue sapphires with minute tourmaline inclusions?",
-    ["The Zanskar Range in Kashmir (Padar district)", "The Ratnapura alluvial gravel beds in Sri Lanka", "The Pailin volcanic field in Cambodia", "The New England basalt sapphire fields in Australia"],
-    "Quel gisement himalayen historique d'altitude en Inde a produit des saphirs bleu bleuet veloutés légendaires ?",
-    ["Le district de Padar au Cachemire dans la chaîne de Zanskar", "Les alluvions gemmifères de Ratnapura au Sri Lanka", "Les champs basaltiques de Pailin au Cambodge", "Les gisements volcaniques de Nouvelle-Angleterre en Australie"]],
-
-  ["Which aluminum nesosilicate mineral Al2SiO4(F,OH)2, forming orthorhombic prismatic crystals at hardness 8, produces the prized orange-pink Imperial variety in Ouro Preto, Brazil?",
-    ["Topaz", "Spinel", "Grossular garnet", "Spodumene"],
-    "Quel nésosilicate d'aluminium Al2SiO4(F,OH)2 de dureté 8 produit la variété précieuse topaze impériale rose orangé à Ouro Preto au Brésil ?",
-    ["La topaze", "Le spinelle", "Le grenat grossulaire", "Le spodumène"]],
-
-  ["Which isometric oxide mineral MgAl2O4 was historically confused with ruby, famously exemplified by the Black Prince's Ruby set in the British Imperial State Crown?",
-    ["Red spinel", "Red almandine garnet", "Red bixbite beryl", "Red imperial zircon"],
-    "Quel oxyde cubique MgAl2O4 a été historiquement confondu avec le rubis, comme sur la couronne impériale britannique (Black Prince's Ruby) ?",
-    ["Le spinelle rouge", "Le grenat almandin rouge", "Le béryl bixbite rouge", "Le zircon impérial rouge"]],
-
-  ["What two distinct mineral species are both culturally and commercially termed 'jade'?",
-    ["Jadeite (a pyroxene inosilicate) and nephrite (an amphibole inosilicate)", "Chrysoberyl (an oxide) and benitoite (a cyclosilicate)", "Serpentine (a phyllosilicate) and prehnite (an inosilicate)", "Malachite (a carbonate) and turquoise (a phosphate)"],
-    "Quelles sont les deux espèces minérales distinctes commercialisées et reconnues sous le nom de jade ?",
-    ["La jadéite (pyroxène inosilicate) et la néphrite (amphibole inosilicate)", "Le chrysobéryl (oxyde) et la bénitoïte (cyclosilicate)", "La serpentine (phyllosilicate) et la prehnite (inosilicate)", "La malachite (carbonate) et la turquoise (phosphate)"]],
-
-  ["In what tectonic environment does precious jadeite (NaAlSi2O6) form, requiring high pressure and low temperature conditions?",
-    ["In subduction zones where oceanic crust undergoes high-pressure, low-temperature blueschist facies metamorphism", "In shallow continental volcanic calderas during explosive rhyolitic ash eruptions", "Along mid-ocean spreading ridges under low-pressure hydrothermal hydrothermal vents", "In contact metamorphic skarns adjacent to high-temperature basaltic lava flows"],
-    "Dans quel environnement tectonique la jadéite (NaAlSi2O6) cristallise-t-elle sous haute pression et basse température ?",
-    ["Dans les zones de subduction métamorphisées dans le faciès des schistes bleus", "Dans les caldeiras volcaniques lors d'éruptions rhyolitiques explosives", "Le long des dorsales médio-océaniques autour des sources hydrothermales", "Dans les skarns de métamorphisme de contact bordant des laves basaltiques"]],
-
-  // 71-80: Garnet Supergroup & Crystal Chemistry
-  ["What is the general chemical formula for the garnet group of nesosilicates, crystallizing in the isometric (cubic) system?",
-    ["X3Y2(SiO4)3, where X is a divalent cation (Ca, Mg, Fe, Mn) and Y is a trivalent cation (Al, Fe, Cr)", "XYSi2O6, where X and Y are alkali and alkaline earth cations in single chains", "X3Y2Si6O18, where six-membered rings coordinate with divalent transition metals", "XY2(AlSi3O10)(OH)2, forming two-dimensional sheet silicates with interlayer potassium"],
-    "Quelle formule chimique générale régit le groupe des grenats (nésosilicates) cristallisant dans le système cubique ?",
-    ["X3Y2(SiO4)3, où X est un cation divalent (Ca, Mg, Fe, Mn) et Y un cation trivalent (Al, Fe, Cr)", "XYSi2O6, où X et Y sont des cations alcalins disposés en chaînes simples", "X3Y2Si6O18, où des anneaux à six sommets coordonnent des métaux divalents", "XY2(AlSi3O10)(OH)2, formant des feuillets bidimensionnels à potassium"]],
-
-  ["Which pyralspite garnet species Mg3Al2(SiO4)3 is characteristically blood-red and forms in high-pressure mantle peridotites and eclogites?",
-    ["Pyrope garnet", "Grossular garnet", "Andradite garnet", "Uvarovite garnet"],
-    "Quel grenat de la série pyralspite Mg3Al2(SiO4)3 est rouge sang et cristallise dans les péridotites et éclogites du manteau ?",
-    ["Le grenat pyrope", "Le grenat grossulaire", "Le grenat andradite", "Le grenat ouvarovite"]],
-
-  ["Which iron-rich garnet Fe3Al2(SiO4)3 is the most common garnet species in regional metamorphic schists and gneisses?",
-    ["Almandine garnet", "Spessartine garnet", "Grossular garnet", "Demantoid garnet"],
-    "Quel grenat ferrifère Fe3Al2(SiO4)3 est l'espèce la plus répandue dans les schistes et gneiss métamorphiques régionaux ?",
-    ["Le grenat almandin", "Le grenat spessartine", "Le grenat grossulaire", "Le grenat démantoïde"]],
-
-  ["Which manganese-rich garnet Mn3Al2(SiO4)3 displays an intense mandarin-orange color and occurs in granitic pegmatites and manganese skarns?",
-    ["Spessartine garnet", "Uvarovite garnet", "Pyrope garnet", "Melanite garnet"],
-    "Quel grenat riche en manganèse Mn3Al2(SiO4)3 présente une couleur orange mandarine vive dans les pegmatites granitiques ?",
-    ["Le grenat spessartine", "Le grenat ouvarovite", "Le grenat pyrope", "Le grenat mélanite"]],
-
-  ["Which ugrandite garnet species Ca3Al2(SiO4)3 includes the celebrated green tsavorite gemstone colored by vanadium and chromium?",
-    ["Grossular garnet", "Pyrope garnet", "Almandine garnet", "Spessartine garnet"],
-    "Quel grenat de la série ugrandite Ca3Al2(SiO4)3 comprend la tsavorite verte colorée par le vanadium et le chrome ?",
-    ["Le grenat grossulaire", "Le grenat pyrope", "Le grenat almandin", "Le grenat spessartine"]],
-
-  ["Which rare, brilliant green variety of andradite garnet Ca3Fe2(SiO4)3 from the Ural Mountains exhibits higher dispersion than diamond (0.057)?",
-    ["Demantoid garnet", "Tsavorite garnet", "Hessonite garnet", "Rhodolite garnet"],
-    "Quelle variété rare et éclatante de grenat andradite vert d'Oural présente une dispersion supérieure à celle du diamant (0,057) ?",
-    ["Le grenat démantoïde", "Le grenat tsavorite", "Le grenat hessonite", "Le grenat rhodolite"]],
-
-  ["What diagnostic curved, fibrous mineral inclusion of chrysotile asbestos ('horsetail inclusion') identifies an authentic Russian demantoid garnet?",
-    ["A horsetail inclusion composed of curved fibrous chrysotile threads radiating from a chromite crystal", "A three-phase inclusion containing brine, carbon dioxide gas, and a halite daughter crystal", "A straight silk lattice of rutile needles intersecting at ninety-degree perpendicular angles", "A dendritic manganese oxide moss pattern growing along basal cleavage fractures"],
-    "Quelle inclusion fibreuse typique en queue de cheval (chrysotile) identifie formellement un grenat démantoïde de l'Oural ?",
-    ["Une inclusion en queue de cheval composée de fibres courbes rayonnant d'un cristal de chromite", "Une inclusion triphasée contenant de la saumure, du gaz CO2 et un cube de sel gemme", "Un réseau de soies de rutile rectilignes s'entrecroisant à angle droit", "Une dendrite d'oxyde de manganèse en mousse se développant le long des plans de clivage"]],
-
-  ["Which vivid emerald-green garnet species Ca3Cr2(SiO4)3 forms sparkling druses of tiny dodecahedral crystals in chromite deposits?",
-    ["Uvarovite garnet", "Topazolite garnet", "Almandine garnet", "Pyrope garnet"],
-    "Quel grenat vert émeraude Ca3Cr2(SiO4)3 forme de scintillantes druses de petits dodécaèdres dans les gisements de chromite ?",
-    ["Le grenat ouvarovite", "Le grenat topazolite", "Le grenat almandin", "Le grenat pyrope"]],
-
-  ["What popular purple-red intermediate garnet gemstone represents an isomorphic mixture of pyrope and almandine in an approximate 2:1 ratio?",
-    ["Rhodolite garnet", "Hessonite garnet", "Malaia garnet", "Tsavorite garnet"],
-    "Quel grenat rouge violacé très prisé correspond à un mélange isomorphe de pyrope et d'almandin dans un rapport 2:1 environ ?",
-    ["Le grenat rhodolite", "Le grenat hessonite", "Le grenat malaia", "Le grenat tsavorite"]],
-
-  ["What causes the rare color-change phenomenon observed in certain garnets from Madagascar and East Africa, shifting from blue-green to purple-red?",
-    ["Trace vanadium and chromium impurities balanced with low transmission windows in the green and red spectral regions", "Natural radioactive beta-particle emission from trapped monazite micro-inclusions", "Progressive solar heating altering the structural oxidation state of iron cations during observation", "Reversible structural phase transitions between cubic and tetragonal crystal classes under warm light"],
-    "Quelle est la cause du changement de couleur bleu-vert à rouge pourpre de certains grenats de Madagascar ?",
-    ["Des traces de vanadium et de chrome combinées à des fenêtres de transmission dans le vert et le rouge", "Une émission radioactive de particules bêta par des micro-inclusions de monazite", "Un échauffement solaire modifiant l'état d'oxydation des cations de fer au cours de la mesure", "Des transitions structurales réversibles entre les systèmes cubique et quadratique"]],
-
-  // 81-90: Quartz Varieties, Chalcedony & Secondary Gems
-  ["What polymorph of silicon dioxide (SiO2) is stable under Earth surface ambient conditions, forming trigonal prismatic crystals terminated by rhombohedra?",
-    ["Alpha-quartz (low quartz)", "Beta-cristobalite", "Coesite", "Stishovite"],
-    "Quel polymorphe du dioxyde de silicium (SiO2) est stable aux conditions ambiantes de surface sous forme de prismes trigonaux ?",
-    ["Le quartz alpha (quartz de basse température)", "La cristobalite bêta", "La coésite", "La stishovite"]],
-
-  ["What ultra-high-pressure polymorph of silica with rutile octahedral coordination (where silicon is coordinated by six oxygens) forms during meteorite impacts?",
-    ["Stishovite", "Tridymite", "Chalcedony", "Opal-CT"],
-    "Quel polymorphe de silice de très haute pression à coordination octaédrique (silicium hexacoordonné) naît des impacts météoritiques ?",
-    ["La stishovite", "La tridymite", "La calcédoine", "L'opale-CT"]],
-
-  ["What produces the purple to violet color in natural gem amethyst quartz?",
-    ["Trace ferric iron (Fe3+) substituting for silicon, followed by natural ionizing irradiation creating color centers (Fe4+)", "Trace manganese cations replacing silicon in tetrahedral sites without radiation", "Microscopic copper inclusions dispersed uniformly through the crystal lattice", "Charge transfer between titanium and cobalt in oxygen vacancies"],
-    "Quelle est l'origine de la couleur violette de l'améthyste naturelle ?",
-    ["Du fer ferrique (Fe3+) irradié par la radioactivité naturelle créant des centres colorés (Fe4+)", "Du manganèse se substituant au silicium dans les sites tétraédriques sans radiation", "Des inclusions microscopiques de cuivre réparties uniformément dans le réseau", "Un transfert de charge entre le titane et le cobalt au sein de lacunes d'oxygène"]],
-
-  ["What microcrystalline and cryptocrystalline fibrous variety of quartz forms nodules and geodes in volcanic and sedimentary rocks?",
-    ["Chalcedony (including agate and jasper)", "Pegmatitic smoky quartz", "Rock crystal quartz", "Metamorphic quartzite"],
-    "Quelle variété microcristalline fibreuse de quartz forme des géodes et nodules rubanés dans les roches volcaniques ?",
-    ["La calcédoine (comprenant l'agate et le jaspe)", "Le quartz enfumé pegmatitique", "Le cristal de roche transparent", "Le quartzite métamorphique"]],
-
-  ["What cryptocrystalline chalcedony variety features concentric, rhythmic banding of different colors deposited in volcanic gas vesicle cavities?",
-    ["Agate", "Obsidian", "Flint", "Chert"],
-    "Quelle variété de calcédoine présente des bandes concentriques rythmées de diverses couleurs déposées dans d'anciennes vésicules volcaniques ?",
-    ["L'agate", "L'obsidienne", "Le silex", "Le chert"]],
-
-  ["What mineraloid consists of hydrated amorphous silica spheres arranged in regular or irregular arrays with 3 to 21 percent water (SiO2·nH2O)?",
-    ["Opal", "Quartz", "Zircon", "Spinel"],
-    "Quel minéraloïde est constitué de billes de silice amorphe hydratée contenant de 3 à 21 % d'eau (SiO2·nH2O) ?",
-    ["L'opale", "Le quartz", "Le zircon", "Le spinelle"]],
-
-  ["Which country produces over 90 percent of the global supply of precious opal, famously sourced from Coober Pedy, Lightning Ridge, and Mintabie?",
-    ["Australia", "Brazil", "Ethiopia", "Mexico"],
-    "Quel pays produit plus de 90 % de l'offre mondiale d'opale noble, notamment à Coober Pedy et Lightning Ridge ?",
-    ["L'Australie", "Le Brésil", "L'Éthiopie", "Le Mexique"]],
-
-  ["Which hydrous copper aluminum phosphate mineral CuAl6(PO4)4(OH)8·4H2O forms cryptocrystalline sky-blue nodules in arid weathering zones?",
-    ["Turquoise", "Lapis lazuli", "Malachite", "Chrysocolla"],
-    "Quel phosphate hydraté de cuivre et d'aluminium CuAl6(PO4)4(OH)8·4H2O forme des nodules bleu ciel dans les zones d'altération arides ?",
-    ["La turquoise", "Le lapis-lazuli", "La malachite", "La chrysocolle"]],
-
-  ["What metamorphic rock prized since antiquity consists predominantly of the feldspathoid lazurite, together with calcite and sparkling golden pyrite specks?",
-    ["Lapis lazuli", "Sodalite rock", "Unakite granite", "Tiger's eye quartz"],
-    "Quelle roche métamorphique prisée depuis l'Antiquité est formée de lazurite bleue, de calcite blanche et de paillettes dorées de pyrite ?",
-    ["Le lapis-lazuli", "La sodalite massive", "Le granite unakite", "Le quartz œil-de-tigre"]],
-
-  ["What yellow-green pyroxene gemstone (LiAlSi2O6) forms transparent prismatic crystals in lithium-rich pegmatites alongside lilac kunzite?",
-    ["Hiddenite", "Diopside", "Augite", "Enstatite"],
-    "Quel pyroxène gemme jaune-vert (LiAlSi2O6) cristallise dans les pegmatites lithinifères aux côtés de la kunzite lilas ?",
-    ["L'hiddénite", "Le diopside", "L'augite", "L'enstatite"]],
-
-  // 91-100: Metamict Minerals, Placer Deposits & Gem Treatments
-  ["What geological process describes the progressive breakdown of a mineral's crystalline lattice into an amorphous state due to self-irradiation from radioactive decay?",
-    ["Metamictization, famously observed in uranium- and thorium-bearing zircon", "Hydrothermal leaching of alkali feldspars into kaolinite clay", "Dolomitization of shallow marine biogenic carbonate muds", "Exsolution unmixing of homogeneous solid solutions during slow cooling"],
-    "Quel processus détruit progressivement le réseau cristallin d'un minéral par auto-irradiation radioactive interne ?",
-    ["La métamictisation, observée dans les zircons riches en uranium et thorium", "Le lessivage hydrothermal des feldspaths en kaolinite", "La dolomitisation des boues carbonatées marines", "L'exsolution d'une solution solide au cours du refroidissement"]],
-
-  ["Why is zircon (ZrSiO4) indispensable in geochronology for dating Earth's oldest rocks and continental crust evolution?",
-    ["Zircon incorporates uranium into its crystal lattice while strongly rejecting lead during crystallization, functioning as a closed U-Pb radiometric clock", "Zircon undergoes spontaneous nuclear fusion that produces helium gas at a constant linear rate", "Zircon contains trapped atmospheric carbon-14 that remains stable for billions of years", "Zircon crystals exclusively form during geomagnetic dipole polarity reversal transitions"],
-    "Pourquoi le zircon (ZrSiO4) est-il l'outil roi de la géochronologie pour dater les plus vieilles roches de la croûte ?",
-    ["Le zircon incorpore l'uranium et rejette le plomb lors de sa croissance, formant un géochronomètre U-Pb étanche", "Le zircon réalise une fusion nucléaire spontanée libérant de l'hélium à vitesse constante", "Le zircon contient du carbone 14 atmosphérique piégé stable sur des milliards d'années", "Les cristaux de zircon ne se forment que lors des inversions magnétiques globales"]],
-
-  ["What oldest known terrestrial fragments of Earth's crust, dated to approximately 4.4 billion years ago, were discovered in the Jack Hills of Western Australia?",
-    ["Detrital zircon crystals", "Detrital diamond crystals", "Volcanic basalt pillow lavas", "Fossilized stromatolite mounds"],
-    "Quels plus anciens fragments connus de la croûte terrestre, datés de 4,4 milliards d'années, ont été trouvés dans les Jack Hills en Australie ?",
-    ["Des cristaux de zircon détritique", "Des cristaux de diamant détritique", "Des laves en coussins de basalte", "Des monticules de stromatolites fossiles"]],
-
-  ["What type of secondary sedimentary mineral deposit forms when heavy, weathering-resistant minerals like gold, diamond, ruby, and sapphire concentrate in river gravels?",
-    ["A placer deposit (alluvial gem gravel)", "An evaporite salt pan basin", "A banded iron formation (BIF)", "A contact metamorphic skarn"],
-    "Quel gisement sédimentaire secondaire concentre les minéraux denses et inaltérables comme l'or, le diamant et le saphir dans les rivières ?",
-    ["Un gisement alluvionnaire de type placer", "Un bassin d'évaporites de saline", "Une formation ferrifère rubanée (BIF)", "Un skarn de métamorphisme de contact"]],
-
-  ["Which island nation in the Indian Ocean is historically celebrated as the 'Island of Gems' (Ratna Dweepa) for its extraordinarily rich alluvial gem gravels (illam)?",
-    ["Sri Lanka", "Madagascar", "Iceland", "Cyprus"],
-    "Quelle nation insulaire de l'océan Indien est historiquement surnommée l'Île aux Gemmes pour ses alluvions gemmifères (illam) ?",
-    ["Le Sri Lanka", "Madagascar", "L'Islande", "Chypre"]],
-
-  ["What standard gemological enhancement heating process dissolves rutile silk needles and diffuses iron and titanium to enhance the blue color of sapphires?",
-    ["Thermal heat treatment in oxidizing or reducing furnaces at temperatures of 1200°C to 1800°C", "Gamma-ray nuclear reactor irradiation at cryogenic temperatures", "Hydrothermal autoclave acid leaching in pressurized quartz bombs", "Surface waxing with organic polymer resins at boiling water temperatures"],
-    "Quel traitement thermique dissout les aiguilles de rutile et diffuse le fer et le titane pour intensifier le bleu des saphirs ?",
-    ["Le traitement thermique en four réducteur ou oxydant entre 1 200 °C et 1 800 °C", "L'irradiation en réacteur nucléaire à température cryogénique", "Le lessivage acide en autoclave hydrothermal sous pression", "L'imprégnation de cire polymère à température d'ébullition"]],
-
-  ["What beryllium treatment technique, introduced in the early 2000s, diffuses light beryllium atoms into corundum crystal lattices to create orange and yellow colors?",
-    ["Beryllium lattice diffusion treatment", "Lead glass fracture filling", "Cobalt surface coating", "Paraffin oil clarity enhancement"],
-    "Quel procédé de diffusion apparu dans les années 2000 diffuse du béryllium dans le corindon pour créer des teintes orange et jaune ?",
-    ["Le traitement par diffusion thermique de béryllium", "Le remplissage de fractures au verre de plomb", "L'enduction de surface au cobalt", "L'imprégnation d'huile de paraffine"]],
-
-  ["What clarity enhancement treatment introduces high-refractive-index molten lead glass into heavily fractured ruby crystals to mask cracks?",
-    ["Lead-glass fracture filling", "Aniline dye staining", "Polymer resin coating", "Thermal laser drilling"],
-    "Quel traitement de clarté injecte du verre de plomb fondu de haut indice de réfraction dans les fissures d'un rubis pour les masquer ?",
-    ["Le remplissage des fractures au verre de plomb", "La teinture à l'aniline colorée", "Le vernissage par résine polymère", "Le perçage thermique au laser"]],
-
-  ["Which historical laboratory technique, patented by Auguste Verneuil in 1902, was the first commercially successful method to synthesize rubies and sapphires?",
-    ["The flame-fusion (Verneuil) process, dropping powdered alumina through an oxyhydrogen flame", "The hydrothermal growth process inside steel autoclaves", "The flux-melt growth method using lithium molybdate solvents", "The floating-zone laser crystal pulling technique"],
-    "Quel procédé historique breveté par Auguste Verneuil en 1902 fut le premier à synthétiser des rubis et saphirs à l'échelle industrielle ?",
-    ["Le procédé de fusion à la flamme de Verneuil faisant chuter de l'alumine dans une flamme", "Le procédé hydrothermale en autoclave d'acier", "La méthode par dissolution en fondant de molybdate de lithium", "La technique de tirage laser en zone flottante"]],
-
-  ["What optical instrument uses the critical angle of total internal reflection to measure the refractive index of flat-polished gemstones accurately?",
-    ["A gemological refractometer", "A polariscope with crossed polarizing filters", "A hydrostatic specific gravity balance", "A diffraction grating spectroscope"],
-    "Quel instrument mesure l'indice de réfraction d'une gemme polie en utilisant l'angle critique de réflexion totale interne ?",
-    ["Le réfractomètre gemmologique", "Le polariscope à filtres polarisants croisés", "La balance hydrostatique de densité relative", "Le spectroscope à réseau de diffraction"]]
+  [
+    "What is the formal scientific definition of a mineral in geology?",
+    [
+      "A naturally occurring inorganic solid with a definite chemical composition and ordered internal structure",
+      "Any naturally occurring crystalline or amorphous rock formed within the Earth's crust",
+      "A solid organic compound produced exclusively by biological geological processes",
+      "Any synthetic or natural crystalline substance having a uniform chemical makeup"
+    ],
+    "Quelle est la définition scientifique formelle d'un minéral en géologie ?",
+    [
+      "Un solide inorganique d'origine naturelle doté d'une composition chimique définie et d'une structure ordonnée",
+      "Toute roche cristalline ou amorphe d'origine naturelle formée au sein de la croûte terrestre",
+      "Un composé organique solide produit exclusivement par des processus géologiques biologiques",
+      "Toute substance cristalline synthétique ou naturelle possédant une composition chimique uniforme"
+    ]
+  ],
+  [
+    "Why is naturally formed volcanic obsidian glass classified as a mineraloid rather than a true mineral?",
+    [
+      "It lacks an ordered repetitive internal crystalline atomic lattice",
+      "Its bulk chemical composition varies too widely across different lava flows",
+      "It contains excessive traces of organic carbon from ancient plant matter",
+      "It is formed exclusively in subaqueous oceanic cooling environments"
+    ],
+    "Pourquoi le verre volcanique d'obsidienne naturelle est-il classé comme minéraloïde plutôt que comme véritable minéral ?",
+    [
+      "Il ne possède pas de réseau atomique cristallin interne ordonné et répétitif",
+      "Sa composition chimique globale varie trop d'une coulée de lave à l'autre",
+      "Il renferme des traces excessives de carbone organique issu de débris végétaux",
+      "Il se forme exclusivement dans des environnements de refroidissement sous-marins"
+    ]
+  ],
+  [
+    "Which naturally occurring native element is liquid at standard room temperature and pressure, making it an exceptional mineraloid?",
+    [
+      "Native mercury",
+      "Native bismuth",
+      "Native gallium",
+      "Native tellurium"
+    ],
+    "Quel élément natif naturel est liquide à température et pression ambiantes, ce qui en fait un minéraloïde exceptionnel ?",
+    [
+      "Le mercure natif",
+      "Le bismuth natif",
+      "Le gallium natif",
+      "Le tellure natif"
+    ]
+  ],
+  [
+    "What term describes minerals that share identical chemical formulas but possess fundamentally different crystal structures, such as diamond and graphite?",
+    [
+      "Polymorphs",
+      "Pseudomorphs",
+      "Isomorphs",
+      "Metamicts"
+    ],
+    "Quel terme désigne des minéraux qui partagent une formule chimique identique mais possèdent des structures cristallines différentes, comme le diamant et le graphite ?",
+    [
+      "Les polymorphes",
+      "Les pseudomorphes",
+      "Les isomorphes",
+      "Les métamictes"
+    ]
+  ],
+  [
+    "Which pair of calcium carbonate (CaCO3) minerals demonstrates polymorphism?",
+    [
+      "Calcite and aragonite",
+      "Dolomite and siderite",
+      "Anhydrite and gypsum",
+      "Fluorite and apatite"
+    ],
+    "Quelle paire de minéraux de carbonate de calcium (CaCO3) illustre le polymorphisme ?",
+    [
+      "La calcite et l'aragonite",
+      "La dolomite et la sidérite",
+      "L'anhydrite et le gypse",
+      "La fluorite et l'apatite"
+    ]
+  ],
+  [
+    "What is the smallest repeating spatial arrangement of atoms that displays the full symmetry of a crystal called?",
+    [
+      "A unit cell",
+      "A coordination polyhedron",
+      "A lattice node",
+      "A crystal habit"
+    ],
+    "Comment appelle-t-on le plus petit arrangement spatial répétitif d'atomes qui présente la symétrie complète d'un cristal ?",
+    [
+      "Une maille élémentaire",
+      "Un polyèdre de coordination",
+      "Un nœud de réseau",
+      "Un habitus cristallin"
+    ]
+  ],
+  [
+    "What phenomenon occurs when one mineral replaces another chemically while retaining the external crystal geometry of the original mineral?",
+    [
+      "Pseudomorphism",
+      "Polymorphism",
+      "Isomorphism",
+      "Epitaxy"
+    ],
+    "Quel phénomène se produit lorsqu'un minéral en remplace chimiquement un autre tout en conservant la géométrie cristalline externe d'origine ?",
+    [
+      "Le pseudomorphisme",
+      "Le polymorphisme",
+      "L'isomorphisme",
+      "L'épitaxie"
+    ]
+  ],
+  [
+    "What term describes the outward geometric shape or characteristic aggregate appearance that a mineral typically develops as it grows?",
+    [
+      "Crystal habit",
+      "Twinning plane",
+      "Cleavage system",
+      "Parting plane"
+    ],
+    "Quel terme décrit la forme géométrique externe ou l'apparence caractéristique d'agrégat qu'un minéral développe lors de sa croissance ?",
+    [
+      "L'habitus cristallin",
+      "Le plan de macle",
+      "Le système de clivage",
+      "Le plan de partition"
+    ]
+  ],
+  [
+    "Which crystal habit is characterized by rounded, grape-like or kidney-shaped hemispherical clusters, commonly seen in malachite and hematite?",
+    [
+      "Botryoidal",
+      "Acicular",
+      "Dendritic branching",
+      "Lamellar"
+    ],
+    "Quel habitus cristallin est caractérisé par des amas hémisphériques arrondis en forme de grappe de raisin ou de rein, typiques de la malachite et de l'hématite ?",
+    [
+      "Botryoïdal",
+      "Aciculaire",
+      "Dendritique",
+      "Lamellaire"
+    ]
+  ],
+  [
+    "Which crystal habit consists of slender, needle-like or hair-like crystals, such as those found in rutile inclusions?",
+    [
+      "Acicular",
+      "Tabular prisms",
+      "Equant grains",
+      "Platy sheets"
+    ],
+    "Quel habitus cristallin consiste en cristaux effilés en forme d'aiguille ou de cheveu, comme ceux observés dans les inclusions de rutile ?",
+    [
+      "Aciculaire",
+      "Tabulaire",
+      "Équidimensionnel",
+      "Lamellaire"
+    ]
+  ],
+  [
+    "How many fundamental crystal systems exist into which all crystalline minerals are categorized?",
+    [
+      "Seven crystal systems",
+      "Fourteen crystal systems",
+      "Six crystal systems",
+      "Thirty-two crystal systems"
+    ],
+    "Combien de systèmes cristallins fondamentaux regroupent l'ensemble des minéraux cristallisés ?",
+    [
+      "Sept systèmes cristallins",
+      "Quatorze systèmes cristallins",
+      "Six systèmes cristallins",
+      "Trente-deux systèmes cristallins"
+    ]
+  ],
+  [
+    "Which crystal system features three mutually perpendicular axes of equal length, giving it the highest degree of symmetry?",
+    [
+      "The isometric or cubic system",
+      "The tetragonal crystal system",
+      "The orthorhombic dipyramidal system",
+      "The hexagonal prism system"
+    ],
+    "Quel système cristallin comporte trois axes de même longueur perpendiculaires entre eux, lui conférant le plus haut degré de symétrie ?",
+    [
+      "Le système cubique ou isométrique",
+      "Le système quadratique ou tétragonal",
+      "Le système orthorhombique",
+      "Le système hexagonal"
+    ]
+  ],
+  [
+    "Which famous gemstone crystallizes in the isometric (cubic) system?",
+    [
+      "Diamond",
+      "Emerald",
+      "Ruby",
+      "Topaz"
+    ],
+    "Quelle gemme célèbre cristallise dans le système cubique ou isométrique ?",
+    [
+      "Le diamant",
+      "L'émeraude",
+      "Le rubis",
+      "La topaze"
+    ]
+  ],
+  [
+    "In which crystal system do minerals possess three mutually perpendicular axes where two are equal in length and the vertical c-axis is of different length?",
+    [
+      "The tetragonal system",
+      "The monoclinic system",
+      "The triclinic system",
+      "The trigonal system"
+    ],
+    "Dans quel système cristallin les minéraux possèdent-ils trois axes perpendiculaires dont deux de même longueur et un axe vertical de longueur différente ?",
+    [
+      "Le système quadratique ou tétragonal",
+      "Le système monoclinique",
+      "Le système triclinique",
+      "Le système trigonal"
+    ]
+  ],
+  [
+    "Which mineral crystallizes in the tetragonal system and is frequently used as a radiometric geochronometer due to its uranium content?",
+    [
+      "Zircon",
+      "Beryl",
+      "Corundum",
+      "Tourmaline"
+    ],
+    "Quel minéral cristallise dans le système quadratique et sert fréquemment de géochronomètre radiométrique grâce à son uranium ?",
+    [
+      "Le zircon",
+      "Le béryl",
+      "Le corindon",
+      "La tourmaline"
+    ]
+  ],
+  [
+    "Which crystal system possesses three mutually perpendicular axes that are all unequal in length?",
+    [
+      "The orthorhombic system",
+      "The monoclinic system",
+      "The isometric system",
+      "The triclinic system"
+    ],
+    "Quel système cristallin possède trois axes perpendiculaires entre eux qui sont tous de longueurs inégales ?",
+    [
+      "Le système orthorhombique",
+      "Le système monoclinique",
+      "Le système isométrique",
+      "Le système triclinique"
+    ]
+  ],
+  [
+    "Which crystal system has three axes of unequal length with two axes intersecting at ninety degrees and the third inclined at an oblique angle?",
+    [
+      "The monoclinic system",
+      "The triclinic system",
+      "The orthorhombic system",
+      "The hexagonal system"
+    ],
+    "Quel système cristallin comporte trois axes de longueurs inégales avec deux axes perpendiculaires et un troisième axe incliné à angle oblique ?",
+    [
+      "Le système monoclinique",
+      "Le système triclinique",
+      "Le système orthorhombique",
+      "Le système hexagonal"
+    ]
+  ],
+  [
+    "Which crystal system exhibits the lowest degree of symmetry, with three axes of unequal length intersecting at three mutually oblique, non-right angles?",
+    [
+      "The triclinic system",
+      "The monoclinic system",
+      "The trigonal system",
+      "The tetragonal system"
+    ],
+    "Quel système cristallin présente le plus bas degré de symétrie, avec trois axes inégaux se coupant selon trois angles obliques sans angle droit ?",
+    [
+      "Le système triclinique",
+      "Le système monoclinique",
+      "Le système trigonal",
+      "Le système quadratique"
+    ]
+  ],
+  [
+    "Which popular opaque blue-green phosphate gemstone crystallizes in the triclinic system?",
+    [
+      "Turquoise",
+      "Lapis lazuli",
+      "Malachite",
+      "Jadeite"
+    ],
+    "Quelle pierre gemme opaque bleu-vert de la famille des phosphates cristallise dans le système triclinique ?",
+    [
+      "La turquoise",
+      "Le lapis-lazuli",
+      "La malachite",
+      "La jadéite"
+    ]
+  ],
+  [
+    "What is an intergrowth of two or more crystals of the same species sharing specific lattice orientations across a symmetrical boundary called?",
+    [
+      "A crystal twin",
+      "A solid solution",
+      "A zoned aggregate",
+      "An inclusions cluster"
+    ],
+    "Comment appelle-t-on l'édifice de plusieurs cristaux d'une même espèce partageant une orientation selon un plan de symétrie défini ?",
+    [
+      "Une macle cristalline",
+      "Une solution solide",
+      "Un agrégat zoné",
+      "Un groupe d'inclusions"
+    ]
+  ],
+  [
+    "Who devised the scratch hardness scale in 1812 that remains standard in mineralogy and gemology?",
+    [
+      "Friedrich Mohs",
+      "James Dwight Dana",
+      "René Just Haüy",
+      "Norman L. Bowen"
+    ],
+    "Qui a conçu en 1812 l'échelle de dureté par rayure qui demeure une référence en minéralogie et gemmologie ?",
+    [
+      "Friedrich Mohs",
+      "James Dwight Dana",
+      "René Just Haüy",
+      "Norman L. Bowen"
+    ]
+  ],
+  [
+    "Which mineral defines a hardness of 1 on the Mohs scale, being soft enough to be easily scratched by a human fingernail?",
+    [
+      "Talc",
+      "Gypsum",
+      "Calcite",
+      "Graphite"
+    ],
+    "Quel minéral définit la dureté 1 sur l'échelle de Mohs, étant assez tendre pour être rayé par l'ongle humain ?",
+    [
+      "Le talc",
+      "Le gypse",
+      "La calcite",
+      "Le graphite"
+    ]
+  ],
+  [
+    "Which common mineral has a Mohs hardness of 7, serving as a vital threshold because airborne dust particles can scratch softer minerals?",
+    [
+      "Quartz",
+      "Orthoclase feldspar",
+      "Topaz",
+      "Apatite"
+    ],
+    "Quel minéral commun a une dureté de 7 sur l'échelle de Mohs, seuil déterminant car les poussières atmosphériques rayent les minéraux plus tendres ?",
+    [
+      "Le quartz",
+      "Le feldspath orthose",
+      "La topaze",
+      "L'apatite"
+    ]
+  ],
+  [
+    "What is the Mohs hardness of corundum, the mineral species that encompasses both ruby and sapphire?",
+    [
+      "Nine on the Mohs scale",
+      "Eight on the Mohs scale",
+      "Seven on the Mohs scale",
+      "Ten on the Mohs scale"
+    ],
+    "Quelle est la dureté sur l'échelle de Mohs du corindon, l'espèce minérale qui comprend le rubis et le saphir ?",
+    [
+      "Neuf sur l'échelle de Mohs",
+      "Huit sur l'échelle de Mohs",
+      "Sept sur l'échelle de Mohs",
+      "Dix sur l'échelle de Mohs"
+    ]
+  ],
+  [
+    "What property describes the tendency of a mineral to break smoothly along specific crystallographic planes of structural atomic weakness?",
+    [
+      "Cleavage",
+      "Fracture",
+      "Parting",
+      "Tenacity"
+    ],
+    "Quelle propriété décrit la tendance d'un minéral à se fendre nettement selon des plans cristallographiques de faiblesse atomique ?",
+    [
+      "Le clivage",
+      "La fracture",
+      "La partition",
+      "La ténacité"
+    ]
+  ],
+  [
+    "How many planes of perfect octahedral cleavage does diamond possess, allowing gem cutters to cleave rough crystals cleanly?",
+    [
+      "Four distinct cleavage planes",
+      "Two orthogonal cleavage planes",
+      "Six dodecahedral cleavage planes",
+      "Three rhombohedral cleavage planes"
+    ],
+    "Combien de plans de clivage octaédrique parfait le diamant possède-t-il, permettant aux tailleurs de fendre les cristaux bruts ?",
+    [
+      "Quatre plans de clivage distincts",
+      "Deux plans de clivage orthogonaux",
+      "Six plans de clivage dodécaédriques",
+      "Trois plans de clivage rhomboédriques"
+    ]
+  ],
+  [
+    "Which sheet silicate mineral exhibits perfect basal cleavage in one direction, allowing it to split into paper-thin, flexible sheets?",
+    [
+      "Muscovite mica",
+      "Tremolite amphibole",
+      "Enstatite pyroxene",
+      "Kyanite aluminosilicate"
+    ],
+    "Quel silicate en feuillets possède un clivage basal parfait dans une direction, lui permettant de se séparer en feuilles très minces et flexibles ?",
+    [
+      "Le mica muscovite",
+      "L'amphibole trémolite",
+      "Le pyroxène enstatite",
+      "Le disthène aluminosilicate"
+    ]
+  ],
+  [
+    "What curved, shell-like fracture surface with smooth concentric ridges is typical of quartz, glass, and obsidian when broken?",
+    [
+      "Conchoidal fracture",
+      "Fibrous or splintery fracture",
+      "Hackly jagged fracture",
+      "Uneven earthy fracture"
+    ],
+    "Quelle cassure courbe en forme de coquille aux crêtes concentriques lisses est typique du quartz, du verre et de l'obsidienne ?",
+    [
+      "La cassure conchoïdale",
+      "La cassure esquilleuse",
+      "La cassure hachée",
+      "La cassure terreuse"
+    ]
+  ],
+  [
+    "What mineral property describes its resistance to bending, breaking, crushing, or tearing, such as being malleable, sectile, or brittle?",
+    [
+      "Tenacity",
+      "Hardness",
+      "Cleavage",
+      "Cohesion"
+    ],
+    "Quelle propriété minérale décrit la résistance à la flexion, à la rupture ou à l'écrasement, comme le fait d'être malléable ou cassant ?",
+    [
+      "La ténacité",
+      "La dureté",
+      "Le clivage",
+      "La cohésion"
+    ]
+  ],
+  [
+    "Which native metal exhibits exceptional malleability and ductility, allowing a single gram to be beaten into a sheet covering nearly one square metre?",
+    [
+      "Native gold",
+      "Native copper",
+      "Native iron",
+      "Native platinum"
+    ],
+    "Quel métal natif présente une malléabilité et une ductilité exceptionnelles, permettant d'étirer un seul gramme en une feuille d'environ un mètre carré ?",
+    [
+      "L'or natif",
+      "Le cuivre natif",
+      "Le fer natif",
+      "Le platine natif"
+    ]
+  ],
+  [
+    "What is the streak of a mineral in diagnostic testing?",
+    [
+      "The color of its finely powdered residue when rubbed across an unglazed porcelain plate",
+      "The play of surface colors produced by light interference along thin internal cracks",
+      "The trail of luminescence emitted when the mineral is exposed to shortwave ultraviolet light",
+      "The change in body color observed when viewed under polarized transmitted light"
+    ],
+    "Qu'est-ce que le trait d'un minéral en analyse diagnostique ?",
+    [
+      "La couleur de sa poudre fine frottée sur une plaque de porcelaine non émaillée",
+      "Le jeu de couleurs de surface produit par interférence lumineuse dans des fissures internes",
+      "La traînée de luminescence émise lorsque le minéral est exposé aux ultraviolets courts",
+      "Le changement de teinte observé lors d'un examen en lumière transmise polarisée"
+    ]
+  ],
+  [
+    "Although pyrite is brassy yellow in color, what distinctive streak color does it leave on an unglazed porcelain streak plate?",
+    [
+      "Greenish-black to brownish-black",
+      "Bright metallic brassy yellow",
+      "Chalky white to pale gray",
+      "Deep reddish-brown to dark brown"
+    ],
+    "Bien que la pyrite soit jaune laiton, quelle couleur distinctive de trait laisse-t-elle sur une plaque de porcelaine ?",
+    [
+      "Noir verdâtre à noir brunâtre",
+      "Jaune doré métallique éclatant",
+      "Blanc crayeux pur",
+      "Brun rougeâtre profond"
+    ]
+  ],
+  [
+    "Which iron oxide mineral, often appearing silvery-black or metallic in specular form, always yields a diagnostic reddish-brown streak?",
+    [
+      "Hematite",
+      "Magnetite",
+      "Goethite",
+      "Ilmenite"
+    ],
+    "Quel minéral d'oxyde de fer, souvent noir argenté ou métallique à l'état spéculaire, donne toujours un trait brun rougeâtre diagnostique ?",
+    [
+      "L'hématite",
+      "La magnétite",
+      "La goethite",
+      "L'ilménite"
+    ]
+  ],
+  [
+    "Which type of luster describes minerals that shine with the brilliant, fiery optical reflection characteristic of diamond?",
+    [
+      "Adamantine luster",
+      "Vitreous luster",
+      "Resinous luster",
+      "Pearly luster"
+    ],
+    "Quel type d'éclat décrit les minéraux qui brillent d'un reflet optique éclatant et vif caractéristique du diamant ?",
+    [
+      "L'éclat adamantin",
+      "L'éclat vitreux",
+      "L'éclat résineux",
+      "L'éclat nacré"
+    ]
+  ],
+  [
+    "What is the most common luster among rock-forming silicate minerals, resembling the reflective sheen of broken glass?",
+    [
+      "Vitreous luster",
+      "Submetallic or earthy luster",
+      "Silky fibrous luster",
+      "Greasy or waxy luster"
+    ],
+    "Quel est l'éclat le plus commun parmi les silicates formant les roches, rappelant le reflet du verre brisé ?",
+    [
+      "L'éclat vitreux",
+      "L'éclat terreux",
+      "L'éclat soyeux",
+      "L'éclat cireux"
+    ]
+  ],
+  [
+    "What optical phenomenon is famously demonstrated by clear crystals of Iceland spar (optical calcite), producing a doubled image of text viewed through it?",
+    [
+      "Strong birefringence or double refraction",
+      "Anomalous dispersion of spectral colors",
+      "Total internal reflection across facets",
+      "Surface asterism caused by silk inclusions"
+    ],
+    "Quel phénomène optique est illustré par les cristaux transparents de spat d'Islande (calcite optique), dédoublant un texte vu à travers ?",
+    [
+      "Une forte biréfringence ou double réfraction",
+      "Une dispersion chromatique anomale",
+      "Une réflexion totale interne",
+      "Un astérisme de surface causé par des inclusions"
+    ]
+  ],
+  [
+    "Which mineral property is determined by comparing the weight of a mineral specimen in air to its weight when suspended in distilled water?",
+    [
+      "Specific gravity",
+      "Refractive index",
+      "Relative hardness",
+      "Optical dispersion"
+    ],
+    "Quelle propriété minérale est déterminée en comparant le poids d'un échantillon dans l'air à son poids immergé dans l'eau distillée ?",
+    [
+      "La densité relative ou gravité spécifique",
+      "L'indice de réfraction",
+      "La dureté relative",
+      "La dispersion optique"
+    ]
+  ],
+  [
+    "What is the phenomenon where a mineral absorbs invisible ultraviolet radiation and re-emits it as visible light of a longer wavelength?",
+    [
+      "Fluorescence",
+      "Phosphorescence",
+      "Thermoluminescence",
+      "Triboluminescence"
+    ],
+    "Quel phénomène se produit lorsqu'un minéral absorbe des ultraviolets invisibles et les réémet sous forme de lumière visible de plus grande longueur d'onde ?",
+    [
+      "La fluorescence",
+      "La phosphorescence",
+      "La thermoluminescence",
+      "La triboluminescence"
+    ]
+  ],
+  [
+    "Which halide mineral gave its name to the optical phenomenon of fluorescence due to its vivid blue glow under UV light?",
+    [
+      "Fluorite",
+      "Halite",
+      "Sylvite",
+      "Cryolite"
+    ],
+    "Quel minéral d'halogénure a donné son nom au phénomène de fluorescence en raison de sa lueur bleue sous lumière ultraviolette ?",
+    [
+      "La fluorite",
+      "La halite",
+      "La sylvine",
+      "La cryolite"
+    ]
+  ],
+  [
+    "What optical property describes a mineral's ability to separate white light into its spectral component colors, creating the 'fire' seen in faceted gems?",
+    [
+      "Dispersion",
+      "Birefringence",
+      "Pleochroism",
+      "Polarization"
+    ],
+    "Quelle propriété optique décrit la capacité d'un minéral à décomposer la lumière blanche en ses couleurs spectrales, créant les « feux » des gemmes ?",
+    [
+      "La dispersion",
+      "La biréfringence",
+      "Le pléochroïsme",
+      "La polarisation"
+    ]
+  ],
+  [
+    "What fundamental building block forms the structural framework of all silicate minerals?",
+    [
+      "A silicon-oxygen tetrahedron with one silicon cation surrounded by four oxygen anions",
+      "A silicon-oxygen octahedron with one silicon cation surrounded by six oxygen anions",
+      "A planar triangular unit composed of one silicon cation linked to three oxygen atoms",
+      "A cubic cage composed of alternating silicon and oxygen atoms in equal proportions"
+    ],
+    "Quel édifice structural fondamental constitue la base de tous les minéraux silicatés ?",
+    [
+      "Un tétraèdre silicium-oxygène formé d'un cation silicium entouré de quatre anions oxygène",
+      "Un octaèdre silicium-oxygène formé d'un cation silicium entouré de six anions oxygène",
+      "Une unité triangulaire plane composée d'un cation silicium lié à trois atomes d'oxygène",
+      "Une cage cubique composée d'atomes alternés de silicium et d'oxygène en proportions égales"
+    ]
+  ],
+  [
+    "Which silicate subclass, also known as orthosilicates, consists of completely isolated SiO4 tetrahedra bonded only by interstitial metal cations?",
+    [
+      "Nesosilicates",
+      "Sorosilicates",
+      "Cyclosilicates",
+      "Inosilicates"
+    ],
+    "Quelle sous-classe de silicates, également appelée orthosilicates, consiste en tétraèdres de SiO4 isolés liés uniquement par des cations métalliques ?",
+    [
+      "Les nésosilicates",
+      "Les sorosilicates",
+      "Les cyclosilicates",
+      "Les inosilicates"
+    ]
+  ],
+  [
+    "Which pair of minerals belongs to the nesosilicate (isolated tetrahedra) subclass?",
+    [
+      "Olivine and garnet",
+      "Beryl and tourmaline",
+      "Augite and hornblende",
+      "Quartz and orthoclase"
+    ],
+    "Quelle paire de minéraux appartient à la sous-classe des nésosilicates à tétraèdres isolés ?",
+    [
+      "L'olivine et le grenat",
+      "Le béryl et la tourmaline",
+      "L'augite et la hornblende",
+      "Le quartz et l'orthose"
+    ]
+  ],
+  [
+    "Which silicate subclass features paired silica tetrahedra sharing a single bridging oxygen atom, with an Si2O7 structural unit?",
+    [
+      "Sorosilicates",
+      "Phyllosilicates",
+      "Tectosilicates",
+      "Inosilicates"
+    ],
+    "Quelle sous-classe de silicates présente des tétraèdres associés par paires partageant un atome d'oxygène pontant avec un motif Si2O7 ?",
+    [
+      "Les sorosilicates",
+      "Les phyllosilicates",
+      "Les tectosilicates",
+      "Les inosilicates"
+    ]
+  ],
+  [
+    "Which silicate subclass consists of closed ring structures of three, four, or six tetrahedra sharing two oxygen atoms per tetrahedron?",
+    [
+      "Cyclosilicates",
+      "Nesosilicates",
+      "Phyllosilicates",
+      "Tectosilicates"
+    ],
+    "Quelle sous-classe de silicates est formée d'anneaux fermés de trois, quatre ou six tétraèdres partageant chacun deux oxygènes ?",
+    [
+      "Les cyclosilicates",
+      "Les nésosilicates",
+      "Les phyllosilicates",
+      "Les tectosilicates"
+    ]
+  ],
+  [
+    "Which precious gemstone species, boasting six-membered silica rings with chemical formula Be3Al2Si6O18, is a classic cyclosilicate?",
+    [
+      "Beryl",
+      "Spinel",
+      "Chrysoberyl",
+      "Topaz"
+    ],
+    "Quelle espèce de gemme précieuse, possédant des anneaux de silice à six membres et de formule Be3Al2Si6O18, est un cyclosilicate classique ?",
+    [
+      "Le béryl",
+      "Le spinelle",
+      "Le chrysobéryl",
+      "La topaze"
+    ]
+  ],
+  [
+    "How do pyroxenes and amphiboles differ structurally within the inosilicate (chain silicate) subclass?",
+    [
+      "Pyroxenes are single-chain silicates while amphiboles are double-chain silicates",
+      "Pyroxenes are ring silicates while amphiboles form continuous three-dimensional frameworks",
+      "Pyroxenes contain sheet layers while amphiboles consist of isolated tetrahedra",
+      "Pyroxenes are hydrated silicates while amphiboles are strictly anhydrous silicates"
+    ],
+    "En quoi les pyroxènes et les amphiboles diffèrent-ils structuralement au sein des inosilicates ou silicates en chaîne ?",
+    [
+      "Les pyroxènes sont des silicates à chaîne simple tandis que les amphiboles sont à chaîne double",
+      "Les pyroxènes sont des silicates en anneaux tandis que les amphiboles forment des réseaux tridimensionnels",
+      "Les pyroxènes contiennent des feuillets tandis que les amphiboles sont constitués de tétraèdres isolés",
+      "Les pyroxènes sont des silicates hydratés tandis que les amphiboles sont strictement anhydres"
+    ]
+  ],
+  [
+    "Which silicate subclass features continuous two-dimensional sheets of tetrahedra sharing three bridging oxygens, imparting basal cleavage?",
+    [
+      "Phyllosilicates",
+      "Tectosilicates",
+      "Sorosilicates",
+      "Nesosilicates"
+    ],
+    "Quelle sous-classe de silicates présente des feuillets bidimensionnels de tétraèdres partageant trois oxygènes pontants, conférant un clivage basal ?",
+    [
+      "Les phyllosilicates",
+      "Les tectosilicates",
+      "Les sorosilicates",
+      "Les nésosilicates"
+    ]
+  ],
+  [
+    "Which mineral group represents tectosilicates, where every single oxygen atom is shared between adjacent tetrahedra in a 3D framework?",
+    [
+      "Feldspars and quartz",
+      "Micas and chlorites",
+      "Pyroxenes and olivines",
+      "Garnets and epidotes"
+    ],
+    "Quel groupe minéral représente les tectosilicates, où chaque atome d'oxygène est partagé entre tétraèdres adjacents dans un réseau 3D ?",
+    [
+      "Les feldspaths et le quartz",
+      "Les micas et les chlorites",
+      "Les pyroxènes et les olivines",
+      "Les grenats et les épidotes"
+    ]
+  ],
+  [
+    "Which mineral family is the most abundant group in the Earth's continental crust, comprising over fifty percent of its total volume?",
+    [
+      "The feldspar family",
+      "The quartz family",
+      "The pyroxene family",
+      "The carbonate family"
+    ],
+    "Quelle famille de minéraux est la plus abondante dans la croûte continentale terrestre, représentant plus de cinquante pour cent de son volume ?",
+    [
+      "La famille des feldspaths",
+      "La famille du quartz",
+      "La famille des pyroxènes",
+      "La famille des carbonates"
+    ]
+  ],
+  [
+    "To which non-silicate mineral class do both ruby and sapphire belong chemically?",
+    [
+      "The oxide class",
+      "The silicate class",
+      "The carbonate class",
+      "The aluminate class"
+    ],
+    "À quelle classe minérale non silicatée le rubis et le saphir appartiennent-ils chimiquement ?",
+    [
+      "La classe des oxydes",
+      "La classe des silicates",
+      "La classe des carbonates",
+      "La classe des aluminates"
+    ]
+  ],
+  [
+    "What is the primary chemical formula of the oxide mineral corundum?",
+    [
+      "Al2O3",
+      "SiO2",
+      "BeAl2O4",
+      "MgAl2O4"
+    ],
+    "Quelle est la formule chimique principale du minéral d'oxyde corindon ?",
+    [
+      "Al2O3",
+      "SiO2",
+      "BeAl2O4",
+      "MgAl2O4"
+    ]
+  ],
+  [
+    "Which vibrant green copper carbonate hydroxide mineral has been prized as an ornamental stone and pigment since antiquity?",
+    [
+      "Malachite",
+      "Azurite",
+      "Chrysocolla",
+      "Dioptase"
+    ],
+    "Quel minéral de carbonate de cuivre basique d'un vert éclatant est apprécié comme pierre ornementale et pigment depuis l'Antiquité ?",
+    [
+      "La malachite",
+      "L'azurite",
+      "La chrysocolle",
+      "Le dioptase"
+    ]
+  ],
+  [
+    "Which deep blue carbonate mineral frequently occurs alongside green malachite in oxidized copper ore deposits?",
+    [
+      "Azurite",
+      "Lapis lazuli",
+      "Sodalite",
+      "Dumortierite"
+    ],
+    "Quel minéral de carbonate bleu profond se rencontre fréquemment aux côtés de la malachite verte dans les zones d'oxydation du cuivre ?",
+    [
+      "L'azurite",
+      "Le lapis-lazuli",
+      "La sodalite",
+      "La dumortiérite"
+    ]
+  ],
+  [
+    "What is the common name for iron disulfide (FeS2), a sulfide mineral famous for its brassy metallic luster that led to it being called fool's gold?",
+    [
+      "Pyrite",
+      "Chalcopyrite",
+      "Pyrrhotite",
+      "Marcasite"
+    ],
+    "Quel est le nom commun du disulfure de fer (FeS2), minéral sulfuré à l'éclat métallique jaune laiton surnommé « l'or des fous » ?",
+    [
+      "La pyrite",
+      "La chalcopyrite",
+      "La pyrrhotite",
+      "La marcassite"
+    ]
+  ],
+  [
+    "Which lead sulfide mineral crystallizes in metallic silver cubes with perfect cubic cleavage and serves as the world's primary ore of lead?",
+    [
+      "Galena",
+      "Sphalerite",
+      "Cinnabar",
+      "Stibnite"
+    ],
+    "Quel sulfure de plomb cristallise en cubes gris métallique à clivage cubique parfait et constitue le principal minerai de plomb ?",
+    [
+      "La galène",
+      "La sphalérite",
+      "Le cinabre",
+      "La stibine"
+    ]
+  ],
+  [
+    "Which sulfate mineral occurs as both fine-grained alabaster and giant transparent crystals known as selenite?",
+    [
+      "Gypsum",
+      "Barite",
+      "Celestine",
+      "Anhydrite"
+    ],
+    "Quel minéral sulfaté se présente aussi bien sous forme d'albâtre à grain fin que de grands cristaux transparents appelés sélénite ?",
+    [
+      "Le gypse",
+      "La barytine",
+      "La célestine",
+      "L'anhydrite"
+    ]
+  ],
+  [
+    "What is the mineralogical name for ordinary table salt, a halide mineral that crystallizes in perfect cubes with a salty taste?",
+    [
+      "Halite",
+      "Sylvite",
+      "Fluorite",
+      "Carnallite"
+    ],
+    "Quel est le nom minéralogique du sel de table, un halogénure qui cristallise en cubes parfaits au goût salé ?",
+    [
+      "La halite",
+      "La sylvine",
+      "La fluorite",
+      "La carnallite"
+    ]
+  ],
+  [
+    "Which red mercury sulfide mineral (HgS) was historically ground to produce the vivid artistic pigment vermilion?",
+    [
+      "Cinnabar",
+      "Realgar",
+      "Crocoite",
+      "Cuprite"
+    ],
+    "Quel sulfure de mercure rouge (HgS) était traditionnellement broyé pour fabriquer le pigment vermillon ?",
+    [
+      "Le cinabre",
+      "Le réalgar",
+      "La crocoïte",
+      "La cuprite"
+    ]
+  ],
+  [
+    "Which magnesium-aluminium oxide gemstone (MgAl2O4) was historically confused with ruby, as in the famous Black Prince's Ruby in the British Crown Jewels?",
+    [
+      "Spinel",
+      "Chrysoberyl",
+      "Tourmaline",
+      "Garnet"
+    ],
+    "Quelle gemme d'oxyde de magnésium et d'aluminium (MgAl2O4) a longtemps été confondue avec le rubis, comme le « Rubis du Prince Noir » des joyaux de la Couronne ?",
+    [
+      "Le spinelle",
+      "Le chrysobéryl",
+      "La tourmaline",
+      "Le grenat"
+    ]
+  ],
+  [
+    "What is a pegmatite in igneous geology?",
+    [
+      "An intrusive igneous rock with exceptionally large interlocking crystals formed during late-stage magma cooling",
+      "A volcanic pyroclastic rock formed by explosive gaseous eruptions at the surface",
+      "A fine-grained basaltic rock that cools rapidly upon contact with seawater on the ocean floor",
+      "A dense ultramafic mantle rock composed almost entirely of olivine and pyroxene"
+    ],
+    "Qu'est-ce qu'une pegmatite en géologie magmatique ?",
+    [
+      "Une roche magmatique intrusive à très grands cristaux imbriqués formée lors du refroidissement tardif d'un magma",
+      "Une roche pyroclastique volcanique formée par des éruptions gazeuses explosives en surface",
+      "Une roche basaltique à grain fin qui refroidit rapidement au contact de l'eau sur le plancher océanique",
+      "Une roche mantellique ultramafique dense composée presque exclusivement d'olivine et de pyroxène"
+    ]
+  ],
+  [
+    "Why do giant, gem-quality crystals of beryl, tourmaline, and spodumene concentrate within granitic pegmatites?",
+    [
+      "Water-rich residual melts lower viscosity and concentrate incompatible rare elements like lithium, beryllium, and boron",
+      "Extreme hydrostatic pressures compress standard rock-forming elements into dense gem lattices",
+      "High-temperature shock waves trigger rapid simultaneous crystallization across the entire magma chamber",
+      "Continuous tectonic shearing dissolves common feldspars while precipitating refractory silicate minerals"
+    ],
+    "Pourquoi de grands cristaux gemmes de béryl, tourmaline et spodumène se concentrent-ils dans les pegmatites granitiques ?",
+    [
+      "Des bains résiduels riches en eau réduisent la viscosité et concentrent des éléments incompatibles comme le lithium, le béryllium et le bore",
+      "Des pressions hydrostatiques extrêmes compriment les minéraux courants en réseaux cristallins très denses",
+      "Des ondes de choc à haute température déclenchent une cristallisation simultanée dans toute la chambre magmatique",
+      "Un cisaillement tectonique continu dissout les feldspaths communs tout en précipitant les silicates réfractaires"
+    ]
+  ],
+  [
+    "What is the pink-to-violet gem variety of the pyroxene mineral spodumene, first discovered in California in 1902?",
+    [
+      "Kunzite",
+      "Hiddenite",
+      "Morganite",
+      "Tanzanite"
+    ],
+    "Quelle est la variété gemme rose à violette du pyroxène spodumène, découverte en Californie en 1902 ?",
+    [
+      "La kunzite",
+      "L'hiddenite",
+      "La morganite",
+      "La tanzanite"
+    ]
+  ],
+  [
+    "Which green gem variety of spodumene is colored by chromium trace elements?",
+    [
+      "Hiddenite",
+      "Kunzite",
+      "Chrome diopside",
+      "Peridot"
+    ],
+    "Quelle variété gemme verte de spodumène doit sa couleur à des traces de chrome ?",
+    [
+      "L'hiddenite",
+      "La kunzite",
+      "Le diopside",
+      "Le péridot"
+    ]
+  ],
+  [
+    "What mineral group, prized in pegmatites, displays extreme chemical complexity and commonly exhibits dramatic concentric color zoning, as in 'watermelon' crystals?",
+    [
+      "Tourmaline",
+      "Beryl",
+      "Topaz",
+      "Spodumene"
+    ],
+    "Quel groupe minéral des pegmatites présente une extrême complexité chimique et offre souvent une zonation concentrique spectaculaire dite « melon d'eau » ?",
+    [
+      "La tourmaline",
+      "Le béryl",
+      "La topaze",
+      "Le spodumène"
+    ]
+  ],
+  [
+    "What neon-blue, copper-bearing variety of tourmaline, discovered in Brazil in 1989, commands some of the highest per-carat prices in gemology?",
+    [
+      "Paraíba tourmaline",
+      "Rubellite",
+      "Indicolite",
+      "Dravite"
+    ],
+    "Quelle variété de tourmaline bleu néon cuprifère, découverte au Brésil en 1989, atteint des prix record au carat en gemmologie ?",
+    [
+      "La tourmaline Paraíba",
+      "La rubellite",
+      "L'indicolite",
+      "La dravite"
+    ]
+  ],
+  [
+    "Which silicate gemstone species commonly forms rich yellow, orange, or imperial reddish crystals in pegmatites and has a Mohs hardness of 8?",
+    [
+      "Topaz",
+      "Spessartine",
+      "Heliodor",
+      "Chrysoberyl"
+    ],
+    "Quelle espèce de gemme silicatée forme couramment de riches cristaux jaunes, orangés ou impériaux dans les pegmatites et a une dureté de 8 ?",
+    [
+      "La topaze",
+      "La spessartine",
+      "L'héliodore",
+      "Le chrysobéryl"
+    ]
+  ],
+  [
+    "What geological term describes fluid-filled cavities or pockets inside pegmatites where well-terminated crystals grow unimpeded into open space?",
+    [
+      "Miarolitic cavities or pockets",
+      "Vesicles of scoria",
+      "Amygdules of basalt",
+      "Xenoliths of peridotite"
+    ],
+    "Quel terme géologique désigne les poches ou cavités remplies de fluide dans les pegmatites où les cristaux terminés croissent librement ?",
+    [
+      "Les cavités ou poches miarolitiques",
+      "Les vésicules de scorie",
+      "Les amygdales de basalte",
+      "Les xénolithes de péridotite"
+    ]
+  ],
+  [
+    "What beryllium aluminate mineral (BeAl2O4), distinct from beryl, forms exceptionally hard gemstones including cat's-eye and alexandrite?",
+    [
+      "Chrysoberyl",
+      "Phenakite",
+      "Euclase",
+      "Taaffeite"
+    ],
+    "Quel minéral d'aluminate de béryllium (BeAl2O4), distinct du béryl, forme des gemmes très dures dont l'œil-de-chat et l'alexandrite ?",
+    [
+      "Le chrysobéryl",
+      "La phénakite",
+      "L'euclase",
+      "La taafféite"
+    ]
+  ],
+  [
+    "Which variety of tourmaline is celebrated for its deep pink-to-ruby-red coloration caused by manganese?",
+    [
+      "Rubellite",
+      "Verdelite",
+      "Schorl",
+      "Achroite"
+    ],
+    "Quelle variété de tourmaline est réputée pour sa coloration rose foncé à rouge rubis due au manganèse ?",
+    [
+      "La rubellite",
+      "La verdélite",
+      "Le schorl",
+      "L'achroïte"
+    ]
+  ],
+  [
+    "At what minimum depth beneath continental cratonic roots are natural diamonds synthesized under high pressures and temperatures?",
+    [
+      "At depths of about one hundred and fifty kilometres or more",
+      "At depths of about twenty to thirty kilometres in the upper crust",
+      "At depths of about five kilometres within granitic magma chambers",
+      "At depths of about seventy kilometres beneath mid-ocean spreading ridges"
+    ],
+    "À quelle profondeur minimale sous les racines des cratons continentaux les diamants naturels se forment-ils à haute pression et haute température ?",
+    [
+      "À des profondeurs d'environ cent cinquante kilomètres ou plus",
+      "À des profondeurs d'environ vingt à trente kilomètres dans la croûte supérieure",
+      "À des profondeurs d'environ cinq kilomètres dans les chambres magmatiques granitiques",
+      "À des profondeurs d'environ soixante-dix kilomètres sous les dorsales médio-océaniques"
+    ]
+  ],
+  [
+    "What type of volcanic conduit rapidly transports diamonds from the upper mantle to the Earth's surface before they can invert into graphite?",
+    [
+      "Kimberlite pipes",
+      "Basaltic lava tubes",
+      "Andesitic stratovolcano vents",
+      "Rhyolitic caldera fractures"
+    ],
+    "Quel type de conduit volcanique transporte rapidement les diamants du manteau supérieur vers la surface avant qu'ils ne se transforment en graphite ?",
+    [
+      "Les cheminées de kimberlite",
+      "Les tunnels de lave basaltique",
+      "Les cheminées de stratovolcans andésitiques",
+      "Les fractures de caldeira rhyolitique"
+    ]
+  ],
+  [
+    "Why must kimberlite magma ascend at supersonic or near-supersonic speeds to deliver intact gem diamonds to the upper crust?",
+    [
+      "To prevent the metastable diamond carbon lattice from graphitizing under lower pressures at high temperatures",
+      "To prevent diamond crystals from dissolving completely into water vapor in the atmosphere",
+      "To prevent oxygen gas from burning diamonds into carbon dioxide inside the volcanic plume",
+      "To prevent mechanical crushing caused by tectonic collisions along the continental margin"
+    ],
+    "Pourquoi le magma de kimberlite doit-il remonter à une vitesse proche du mur du son pour préserver les cristaux de diamant ?",
+    [
+      "Pour empêcher le réseau de carbone métastable du diamant de se graphitiser à basse pression et haute température",
+      "Pour empêcher les cristaux de diamant de se dissoudre complètement dans la vapeur d'eau atmosphérique",
+      "Pour empêcher l'oxygène gazeux de consumer les diamants en dioxyde de carbone dans le panache",
+      "Pour empêcher le broyage mécanique provoqué par les collisions tectoniques le long de la marge"
+    ]
+  ],
+  [
+    "What are old, thick, and mechanically stable portions of continental lithosphere beneath which diamond-bearing mantle keels reside called?",
+    [
+      "Cratons",
+      "Orogens",
+      "Rift valleys",
+      "Accretionary prisms"
+    ],
+    "Comment appelle-t-on les fragments anciens, épais et stables de la lithosphère continentale sous lesquels s'étendent les racines diamantifères du manteau ?",
+    [
+      "Les cratons",
+      "Les orogènes",
+      "Les rifts continentaux",
+      "Les prismes d'accrétion"
+    ]
+  ],
+  [
+    "What is the geological term for fragments of foreign upper mantle rock, such as peridotite or eclogite, carried up inside kimberlite magma?",
+    [
+      "Xenoliths",
+      "Phenocrysts",
+      "Porphyroblasts",
+      "Amygdules"
+    ],
+    "Quel terme géologique désigne les fragments de roche étrangère du manteau supérieur, comme la péridotite ou l'éclogite, transportés par la kimberlite ?",
+    [
+      "Les xénolithes",
+      "Les phénocristaux",
+      "Les porphyroblastes",
+      "Les amygdales"
+    ]
+  ],
+  [
+    "Besides kimberlite, which other potassic volcanic rock pipe is renowned for hosting commercial diamond deposits, such as the Argyle mine in Australia?",
+    [
+      "Lamproite",
+      "Carbonatite",
+      "Komatiite",
+      "Basanite"
+    ],
+    "Outre la kimberlite, quelle roche volcanique potassique est réputée pour héberger des gisements de diamant, comme la mine d'Argyle en Australie ?",
+    [
+      "La lamproïte",
+      "La carbonatite",
+      "La komatiite",
+      "La basanite"
+    ]
+  ],
+  [
+    "Which trace element impurity substitutes into the diamond lattice to produce vivid yellow 'canary' diamonds?",
+    [
+      "Nitrogen",
+      "Boron",
+      "Hydrogen",
+      "Phosphorus"
+    ],
+    "Quel élément trace en impureté se substitue dans le réseau du diamant pour produire des diamants jaune vif dits « canari » ?",
+    [
+      "L'azote",
+      "Le bore",
+      "L'hydrogène",
+      "Le phosphore"
+    ]
+  ],
+  [
+    "Which trace element impurity imparts an electric blue color to diamonds and makes them type IIb semiconductors, as exemplified by the Hope Diamond?",
+    [
+      "Boron",
+      "Cobalt",
+      "Nickel",
+      "Vanadium"
+    ],
+    "Quel élément trace confère une couleur bleu électrique aux diamants et en fait des semi-conducteurs de type IIb, à l'exemple du diamant Hope ?",
+    [
+      "Le bore",
+      "Le cobalt",
+      "Le nickel",
+      "Le vanadium"
+    ]
+  ],
+  [
+    "Which high-pressure polymorph of silica, found in meteorite impact craters, proves extreme shock pressures alongside microdiamonds?",
+    [
+      "Stishovite",
+      "Tridymite",
+      "Cristobalite",
+      "Chalcedony"
+    ],
+    "Quel polymorphe de silice de très haute pression, trouvé dans les cratères météoritiques, atteste de pressions de choc extrêmes aux côtés de microdiamants ?",
+    [
+      "La stishovite",
+      "La tridymite",
+      "La cristobalite",
+      "La calcédoine"
+    ]
+  ],
+  [
+    "What is carbonado, also known as black diamond?",
+    [
+      "A porous, polycrystalline aggregate of diamond, graphite, and amorphous carbon found in alluvial deposits",
+      "A single large cubic diamond crystal heavily fractured and irradiated in industrial reactors",
+      "A synthetic diamond produced exclusively by chemical vapor deposition techniques",
+      "A pseudomorph of coal replaced by microcrystalline quartz inside sedimentary basins"
+    ],
+    "Qu'est-ce que le carbonado, également appelé diamant noir ?",
+    [
+      "Un agrégat polycristallin poreux de diamant, de graphite et de carbone amorphe trouvé en alluvions",
+      "Un grand cristal de diamant cubique lourdement fracturé et irradié dans des réacteurs industriels",
+      "Un diamant synthétique produit exclusivement par des techniques de dépôt chimique en phase vapeur",
+      "Un pseudomorphe de charbon remplacé par du quartz microcristallin dans des bassins sédimentaires"
+    ]
+  ],
+  [
+    "What unique geological situation allows world-famous emeralds to form in the hydrothermal veins of Muzo and Chivor in Colombia?",
+    [
+      "Hydrothermal brines leach beryllium from sedimentary shales and react with chromium-rich black organic shales",
+      "Granitic pegmatite magmas intrude directly into chromium-bearing ultramafic serpentinite rocks",
+      "Regional metamorphic heating of basaltic ocean crust drives emerald crystallization along shear zones",
+      "Deep mantle kimberlite diatremes explosively shatter beryl-bearing dolomitic limestones"
+    ],
+    "Quelle situation géologique unique permet aux émeraudes réputées de Muzo et Chivor en Colombie de se former dans des veines hydrothermales ?",
+    [
+      "Des saumures hydrothermales lessivent le béryllium de schistes et réagissent avec des schistes noirs organiques riches en chrome",
+      "Des magmas de pegmatite granitique pénètrent directement dans des serpentinites ultramafiques riches en chrome",
+      "Le réchauffement métamorphique régional de la croûte basaltique engendre l'émeraude dans des zones de cisaillement",
+      "Des cheminées de kimberlite mantelliques pulvérisent des calcaires dolomitiques riches en béryl"
+    ]
+  ],
+  [
+    "Under what metamorphic conditions do gem-quality rubies form in the famed Mogok Stone Tract of Myanmar?",
+    [
+      "Contact and regional metamorphism of clay-bearing dolomitic limestones into marbles poor in silica",
+      "Hydrothermal alteration of granitic batholiths during late-stage pegmatite crystallization",
+      "High-pressure subduction of oceanic pelagic sediments into blueschist and eclogite facies",
+      "Rapid surface precipitation from alkaline thermal geysers in active volcanic fields"
+    ],
+    "Dans quelles conditions métamorphiques les rubis réputés de Mogok au Myanmar se forment-ils ?",
+    [
+      "Le métamorphisme de contact et régional de calcaires dolomitiques argileux en marbres pauvres en silice",
+      "L'altération hydrothermale de batholites granitiques lors de la cristallisation tardive des pegmatites",
+      "La subduction à haute pression de sédiments océaniques pélagiques dans le faciès des schistes bleus et éclogites",
+      "La précipitation rapide en surface issue de geysers thermaux alcalins dans des zones volcaniques actives"
+    ]
+  ],
+  [
+    "Which trichroic blue-violet zoisite gemstone was discovered in 1967 in the Merelani Hills of Tanzania in metamorphic graphite-gneiss beds?",
+    [
+      "Tanzanite",
+      "Tsavorite",
+      "Benitoite",
+      "Lazulite"
+    ],
+    "Quelle gemme de zoïsite bleu-violette trichroïque a été découverte en 1967 dans les collines de Merelani en Tanzanie au sein de gneiss à graphite ?",
+    [
+      "La tanzanite",
+      "La tsavorite",
+      "La bénitoïte",
+      "La lazulite"
+    ]
+  ],
+  [
+    "Which vivid green grossular garnet variety was discovered in East Africa and is colored by chromium and vanadium?",
+    [
+      "Tsavorite",
+      "Demantoid",
+      "Uvarovite",
+      "Spessartine"
+    ],
+    "Quelle variété de grenat grossulaire d'un vert intense a été découverte en Afrique de l'Est et doit sa couleur au chrome et au vanadium ?",
+    [
+      "La tsavorite",
+      "Le démantoïde",
+      "L'uvarovite",
+      "La spessartine"
+    ]
+  ],
+  [
+    "What secondary geological deposit forms when weather-resistant, dense gem minerals erode from parent rocks and concentrate in riverbeds?",
+    [
+      "A placer or alluvial gravel deposit",
+      "An epigenetic hydrothermal vein network",
+      "A stratiform sedimentary evaporite deposit",
+      "A contact metamorphic skarn zone"
+    ],
+    "Quel gisement géologique secondaire se forme lorsque des minéraux gemmes denses et résistants s'érodent et se concentrent dans les lits de rivières ?",
+    [
+      "Un gisement alluvionnaire ou placer",
+      "Un réseau de veines hydrothermales",
+      "Un gisement d'évaporite stratiforme",
+      "Un skarn de métamorphisme de contact"
+    ]
+  ],
+  [
+    "Why do gems such as corundum, zircon, topaz, and chrysoberyl frequently accumulate together in alluvial placer gravels?",
+    [
+      "They possess both high chemical resistance to weathering and elevated specific gravity",
+      "They are naturally buoyant and float downstream until caught in slow-moving lake deltas",
+      "They dissolve in acidic river waters and recrystallize spontaneously on sand bars",
+      "They form exclusively through chemical precipitation from warm river sediment waters"
+    ],
+    "Pourquoi des gemmes telles que le corindon, le zircon, la topaze et le chrysobéryl s'accumulent-elles souvent dans les graviers alluvionnaires ?",
+    [
+      "Ils possèdent à la fois une grande résistance chimique à l'altération et une densité relative élevée",
+      "Ils sont naturellement légers et flottent vers l'aval jusqu'à se déposer dans les deltas lacustres",
+      "Ils se dissolvent dans les eaux acides des cours d'eau puis recristallisent spontanément sur les bancs",
+      "Ils se forment exclusivement par précipitation chimique à partir des eaux des sédiments fluviaux"
+    ]
+  ],
+  [
+    "How does precious opal form in sedimentary environments such as the Great Artesian Basin of Coober Pedy, Australia?",
+    [
+      "Silica-rich groundwater seeps into fissures and cavities, slowly depositing regular arrays of sub-microscopic spheres",
+      "Deep pegmatitic fluids boil rapidly in subterranean caverns, leaving behind crystalline quartz coatings",
+      "Volcanic ash beds are fused by metamorphic contact heat from basaltic dykes into amorphous glass",
+      "Microscopic marine radiolarians and diatoms are compressed under glacial ice sheets into dense silicate gel"
+    ],
+    "Comment l'opale noble se forme-t-elle dans des bassins sédimentaires comme celui de Coober Pedy en Australie ?",
+    [
+      "Des eaux souterraines riches en silice s'infiltrent dans des cavités et déposent des empilements réguliers de sphères sub-microscopiques",
+      "Des fluides de pegmatite profonds entrent en ébullition et laissent des revêtements de quartz cristallisé",
+      "Des lits de cendres volcaniques sont vitrifiés par la chaleur de dykes basaltiques en verre amorphe",
+      "Des radiolaires et diatomées marins microscopiques sont comprimés sous des glaciers en gel de silice"
+    ]
+  ],
+  [
+    "What is the physical cause of the vivid play-of-color in precious opal?",
+    [
+      "Diffraction of visible light passing through regularly packed sub-microscopic silica spheres",
+      "Light interference between thin layers of twinning planes within the potassium feldspar lattice",
+      "Scattering of light by randomly dispersed needle-like rutile inclusions throughout the gem",
+      "Surface reflection from microscopic air bubbles trapped during volcanic cooling"
+    ],
+    "Quelle est la cause physique du jeu de couleurs spectaculaire de l'opale noble ?",
+    [
+      "La diffraction de la lumière visible traversant des empilements réguliers de sphères de silice sub-microscopiques",
+      "L'interférence de la lumière entre les fines lamelles de macles du réseau de feldspath potassique",
+      "La diffusion de la lumière par des aiguilles de rutile orientées de façon aléatoire dans la gemme",
+      "La réflexion en surface causée par des bulles d'air microscopiques piégées lors du refroidissement"
+    ]
+  ],
+  [
+    "What calcium-silicate contact metamorphic rock, formed where magma intrudes carbonate rock, often hosts garnets, diopside, and idocrase?",
+    [
+      "A skarn",
+      "A pegmatite",
+      "A greisen",
+      "A kimberlite"
+    ],
+    "Quelle roche métamorphique de contact calco-silicatée, formée lors de l'intrusion de magma dans des carbonates, abrite souvent des grenats et du diopside ?",
+    [
+      "Un skarn",
+      "Une pegmatite",
+      "Un greisen",
+      "Une kimberlite"
+    ]
+  ],
+  [
+    "Which purple variety of macrocrystalline quartz owes its color to trace amounts of iron irradiated by natural surrounding radioactivity?",
+    [
+      "Amethyst",
+      "Citrine",
+      "Prasiolite",
+      "Ametrine"
+    ],
+    "Quelle variété violette de quartz macrocristallin doit sa couleur à des traces de fer irradiées par la radioactivité naturelle ambiante ?",
+    [
+      "L'améthyste",
+      "La citrine",
+      "La prasiolite",
+      "L'amétrine"
+    ]
+  ],
+  [
+    "What trace metal ion (chromophore) substitutes for aluminium in corundum to impart the intense red color of ruby?",
+    [
+      "Chromium (Cr3+)",
+      "Iron (Fe2+)",
+      "Titanium (Ti4+)",
+      "Manganese (Mn2+)"
+    ],
+    "Quel ion métallique trace (chromophore) se substitue à l'aluminium dans le corindon pour lui donner la couleur rouge intense du rubis ?",
+    [
+      "Le chrome (Cr3+)",
+      "Le fer (Fe2+)",
+      "Le titane (Ti4+)",
+      "Le manganèse (Mn2+)"
+    ]
+  ],
+  [
+    "What electronic mechanism produces the velvety blue color of sapphire in iron- and titanium-doped corundum?",
+    [
+      "Intervalence charge transfer between iron (Fe2+) and titanium (Ti4+) ions",
+      "Direct crystal field splitting within isolated manganese (Mn3+) cations",
+      "Fluorescence emission caused by natural radioactive decay of thorium",
+      "Bragg diffraction of light from nanoscale hollow tubes aligned in the lattice"
+    ],
+    "Quel mécanisme électronique produit la couleur bleu velouté du saphir dans le corindon dopé au fer et au titane ?",
+    [
+      "Le transfert de charge intervalence entre les ions fer (Fe2+) et titane (Ti4+)",
+      "La séparation du champ cristallin au sein de cations isolés de manganèse (Mn3+)",
+      "L'émission de fluorescence provoquée par la désintégration radioactive du thorium",
+      "La diffraction de Bragg de la lumière sur des tubes nanométriques creux alignés"
+    ]
+  ],
+  [
+    "What optical phenomenon causes a star-like pattern to appear on the curved surface of a cabochon ruby or sapphire?",
+    [
+      "Asterism",
+      "Chatoyancy",
+      "Adularescence",
+      "Aventurescence"
+    ],
+    "Quel phénomène optique fait apparaître un motif étoilé à la surface bombée d'un rubis ou d'un saphir taillé en cabochon ?",
+    [
+      "L'astérisme",
+      "La chatoyance",
+      "L'adularescence",
+      "L'aventurescence"
+    ]
+  ],
+  [
+    "Which mineral inclusion, aligned along three crystallographic axes at sixty degrees in corundum, produces six-rayed asterism?",
+    [
+      "Rutile silk (titanium dioxide)",
+      "Zircon halo micro-crystals",
+      "Apatite rounded prisms",
+      "Magnetite octagonal grains"
+    ],
+    "Quelle inclusion minérale, orientée selon trois axes cristallographiques à soixante degrés dans le corindon, produit l'astérisme à six branches ?",
+    [
+      "La soie de rutile (dioxyde de titane)",
+      "Les micro-cristaux de zircon à halo",
+      "Les prismes arrondis d'apatite",
+      "Les grains octogonaux de magnétite"
+    ]
+  ],
+  [
+    "What narrow band of light resembling a cat's eye is exhibited across the dome of certain cabochon gems, notably chrysoberyl?",
+    [
+      "Chatoyancy",
+      "Asterism",
+      "Labradorescence",
+      "Pleochroism"
+    ],
+    "Quel fin bandeau lumineux rappelant l'œil d'un chat traverse le dôme de certaines gemmes en cabochon, notamment le chrysobéryl ?",
+    [
+      "La chatoyance",
+      "L'astérisme",
+      "La labradorescence",
+      "Le pléochroïsme"
+    ]
+  ],
+  [
+    "What cause gives alexandrite its dramatic 'emerald by day, ruby by night' color change under differing light sources?",
+    [
+      "A delicate transmission balance in chromium absorption between red and green spectral wavelengths",
+      "A reversible photochemical reaction between titanium and iron triggered by infrared heat",
+      "Fluorescent emission of red light excited solely by incandescent filament light bulbs",
+      "Twinning plane shifts within the orthorhombic crystal lattice driven by temperature changes"
+    ],
+    "Quelle cause donne à l'alexandrite son spectaculaire changement de couleur « émeraude le jour, rubis la nuit » selon l'éclairage ?",
+    [
+      "Un équilibre subtil de transmission dans l'absorption du chrome entre les longueurs d'onde rouges et vertes",
+      "Une réaction photochimique réversible entre le titane et le fer déclenchée par la chaleur infrarouge",
+      "Une émission fluorescente de lumière rouge excitée uniquement par les lampes à incandescence",
+      "Des déplacements de plans de macles dans le réseau orthorhombique sous l'effet de la température"
+    ]
+  ],
+  [
+    "What optical property causes a crystal to exhibit different colors when viewed along different crystallographic directions under polarized light?",
+    [
+      "Pleochroism",
+      "Dispersion",
+      "Iridescence",
+      "Luminescence"
+    ],
+    "Quelle propriété optique amène un cristal à présenter différentes couleurs lorsqu'il est observé selon différentes directions cristallographiques ?",
+    [
+      "Le pléochroïsme",
+      "La dispersion",
+      "L'iridescence",
+      "La luminescence"
+    ]
+  ],
+  [
+    "What gemological instrument uses the critical angle of total internal reflection to measure a gemstone's refractive index (RI)?",
+    [
+      "A gemological refractometer",
+      "A hydrostatic balance",
+      "A polariscope",
+      "A dichroscope"
+    ],
+    "Quel instrument gemmologique utilise l'angle limite de réflexion totale pour mesurer l'indice de réfraction d'une gemme ?",
+    [
+      "Le réfractomètre gemmologique",
+      "La balance hydrostatique",
+      "Le polariscope",
+      "Le dichroscope"
+    ]
+  ],
+  [
+    "What instrument utilizes two crossed polarizing filters to determine whether a gemstone is isotropic (singly refractive) or anisotropic (doubly refractive)?",
+    [
+      "A polariscope",
+      "A refractometer",
+      "A spectroscope",
+      "A chelsea filter"
+    ],
+    "Quel instrument utilise deux filtres polarisants croisés pour déterminer si une gemme est isotrope ou anisotrope ?",
+    [
+      "Le polariscope",
+      "Le réfractomètre",
+      "Le spectroscope",
+      "Le filtre de Chelsea"
+    ]
+  ],
+  [
+    "Which optical phenomenon, seen in moonstone feldspar, creates a billowy, bluish-white light sheen beneath the surface?",
+    [
+      "Adularescence",
+      "Labradorescence",
+      "Aventurescence",
+      "Opalescence"
+    ],
+    "Quel phénomène optique, observé dans la pierre de lune feldspathique, crée un reflet soyeux blanc bleuté ondulant sous la surface ?",
+    [
+      "L'adularescence",
+      "La labradorescence",
+      "L'aventurescence",
+      "L'opalescence"
+    ]
+  ]
 ];
 
-if (Q.length !== 100) throw new Error(`Expected 100 questions, got ${Q.length}`);
+if (Q.length !== 100) throw new Error(`Authored ${Q.length} questions, expected 100`);
 
 const upper = /^\p{Lu}/u;
 const seenEn = new Set();
 const seenFr = new Set();
-
 for (const [i, [en, eo, fr, fo]] of Q.entries()) {
   if (eo.length !== 4 || fo.length !== 4) throw new Error(`Q${i + 1}: expected 4 options in each language`);
   for (const opts of [eo, fo]) {
@@ -568,7 +1658,7 @@ const quiz = {
   nameFr: 'Minéralogie et Formation des Gemmes',
   slug: SLUG,
   category: 'science',
-  tags: ['minerals', 'geology'],
+  tags: ['geology', 'mineralogy', 'gemology'],
   popular: true,
   created_at: new Date().toISOString(),
   questions: Q.map(([inquiry, options]) => ({ inquiry, options, score: 0, total: 0 })),

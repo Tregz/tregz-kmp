@@ -1,1106 +1,1113 @@
 {
   "name": "Gravitational Waves & Interferometry",
+  "nameFr": "Ondes Gravitationnelles et Interférométrie",
   "slug": "gravitational-waves-and-interferometry",
   "category": "science",
+  "tags": [
+    "physics",
+    "astronomy",
+    "gravitational-waves",
+    "relativity"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.636Z",
+  "created_at": "2026-11-05T21:59:00.734Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "In what year did Albert Einstein first publish the theoretical prediction of gravitational waves in general relativity?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "In the year 1916",
+        "In the year 1905",
+        "In the year 1925",
+        "In the year 1936"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Which mathematical approximation of general relativity is standardly used to describe gravitational waves propagating far from their source?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "The linearized weak-field approximation",
+        "The post-Newtonian static approximation",
+        "The hydrodynamical relativistic regime",
+        "The strong-field asymptotic expansion"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Why is there no dipole gravitational radiation in general relativity, in contrast to electromagnetism?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Because the conservation of linear momentum prevents a time-varying mass dipole moment",
+        "Because spacetime curvature forbids any conservation of electromagnetic charges in vacuum",
+        "Because gravitons carry an intrinsic electric dipole that cancels any dipolar radiation",
+        "Because the speed of light exceeds the orbital phase velocity in compact binary systems"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Which multipole order represents the lowest possible order of gravitational radiation emitted by an isolated astrophysical system?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "The quadrupole order",
+        "The dipole order",
+        "The octupole order",
+        "The monopole order"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "In general relativity, what is the propagation speed of gravitational waves through a vacuum?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Exactly equal to the speed of light in vacuum",
+        "Slightly slower than light due to background curvature",
+        "Strictly infinite according to Newtonian gravitation",
+        "Dependent on the frequency of the gravitational perturbation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "In quantum field theory, what are the hypothesized spin and rest mass of the graviton, the mediator particle of gravity?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Spin two and zero rest mass",
+        "Spin one and zero rest mass",
+        "Spin zero and massive rest state",
+        "Spin two and tiny rest mass"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which coordinate gauge condition is standardly chosen to isolate the physical propagating degrees of freedom in weak-field gravity?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The transverse-traceless gauge",
+        "The Lorenz temporal gauge",
+        "The Coulomb radiation gauge",
+        "The axial symmetric gauge"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "What physical quantity does the dimensionless strain parameter h measure in a gravitational wave interferometer?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "The fractional change in distance between freely falling test masses",
+        "The absolute gravitational potential energy absorbed by mirror substrates",
+        "The rate of change of the optical wavelength inside Fabry-Pérot cavities",
+        "The total energy density of the surrounding cosmic microwave background"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "What is the typical order of magnitude of the gravitational wave strain h reaching Earth from distant stellar-mass binary coalescences?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "About ten to the power of minus twenty-one",
+        "About ten to the power of minus nine",
+        "About ten to the power of minus fourteen",
+        "About ten to the power of minus thirty-five"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which foundational formula relates the gravitational wave power radiated by a slow-motion source to the third time derivative of its quadrupole moment?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "Einstein's quadrupole formula",
+        "The Larmor radiation formula",
+        "The Poynting energy theorem",
+        "The Bondi-Sachs mass loss balance"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "How many independent linear polarization modes do gravitational waves possess in standard four-dimensional general relativity?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Exactly two polarizations",
+        "Exactly three polarizations",
+        "Exactly six polarizations",
+        "Exactly four polarizations"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What are the names given to the two orthogonal linear polarization states of gravitational waves in general relativity?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Plus polarization and cross polarization",
+        "Radial polarization and longitudinal polarization",
+        "Scalar polarization and breathing polarization",
+        "Vector polarization and torsional polarization"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "By what spatial rotation angle in the transverse plane are the plus and cross polarization patterns related to each other?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "Forty-five degrees",
+        "Ninety degrees",
+        "Thirty degrees",
+        "Sixty degrees"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "How does a plus-polarized gravitational wave traveling along the z-axis deform a circular ring of freely falling test masses in the xy-plane?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "It stretches the ring along the x-axis while compressing it along the y-axis, then reverses",
+        "It compresses the ring isotropically inward and expands it outward in an omnidirectional breathing cycle",
+        "It rotates the entire ring clockwise and counterclockwise around the z-axis without changing distances",
+        "It displaces all particles uniformly along the z-axis in an oscillatory longitudinal wave motion"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Why are gravitational waves classified as strictly transverse waves in Einstein's theory of general relativity?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Because their tidal distortions act exclusively in the plane perpendicular to the propagation axis",
+        "Because spacetime compresses along the propagation axis while leaving the transverse dimensions unchanged",
+        "Because gravitational radiation cannot propagate through cosmological regions containing baryonic matter",
+        "Because test masses are rigidly constrained by electromagnetic forces against any longitudinal displacement"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "How many distinct polarization states are mathematically possible for gravitational waves in general metric theories of gravity beyond general relativity?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Up to six polarization states",
+        "Up to four polarization states",
+        "Up to eight polarization states",
+        "Up to twelve polarization states"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "What type of non-Einsteinian gravitational polarization mode causes an isotropic radial expansion and contraction of a ring of test masses?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "The scalar breathing mode",
+        "The vector longitudinal mode",
+        "The magnetic dipole mode",
+        "The torsional shear mode"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "What mathematical functions describe the directional and polarization sensitivity of an L-shaped laser interferometer to incoming gravitational waves?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "The antenna beam pattern functions",
+        "The Fresnel diffraction integrals",
+        "The chromatic dispersion matrices",
+        "The Doppler shift harmonics"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Along which spatial direction is a 90-degree L-shaped interferometer completely blind to incoming gravitational waves?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Along the bisector between its two orthogonal arms at specific wave polarizations",
+        "Directly perpendicular to the geographic plane defined by its two vacuum arms",
+        "Along the exact longitudinal axis of either arm regardless of wave polarization",
+        "In no direction at all because laser interferometers are perfectly isotropic detectors"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "What superposition of plus and cross polarizations with a 90-degree relative phase offset forms a circularly polarized gravitational wave?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Equal amplitudes of plus and cross modes with a quarter-cycle phase shift",
+        "Two in-phase plus modes aligned along perpendicular spatial directions",
+        "A scalar breathing mode superposed directly onto a transverse cross mode",
+        "Unequal amplitudes of plus and cross polarizations with zero phase offset"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "What are the three sequential physical regimes that characterize the gravitational waveform of a compact binary coalescence?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Inspiral, merger, and ringdown",
+        "Expansion, collapse, and explosion",
+        "Acceleration, deceleration, and stop",
+        "Ignition, propagation, and quenching"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Why does the gravitational wave signal emitted during binary inspiral increase in both frequency and amplitude over time, producing a chirp?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Because energy loss shrinks the orbit, causing the bodies to orbit faster and radiate more strongly",
+        "Because relativistic Doppler beaming amplifies the signal while the orbital separation remains constant",
+        "Because gravitational lensing by intervening matter progressively magnifies the incoming wavefront",
+        "Because Hawking radiation steadily reduces the mass of both black holes throughout the inspiral"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which combined mass parameter of a compact binary system is determined with the highest observational precision during the early inspiral phase?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The chirp mass",
+        "The mass of the secondary body",
+        "The total mass of the host galaxy",
+        "The mass difference between bodies"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "What is the mathematical definition of the chirp mass in terms of component masses m1 and m2?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "The product of component masses to the three-fifths power divided by their sum to the one-fifth power",
+        "The arithmetic average of the two individual component masses in the binary system",
+        "The geometric mean of both masses multiplied by the orbital velocity divided by the speed of light",
+        "The total mass of the binary system multiplied by the symmetric mass ratio squared"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "What orbital landmark marks the transition where stable quasi-circular orbits end and dynamical plunge begins around a black hole?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "The innermost stable circular orbit",
+        "The photon sphere radius",
+        "The outer event horizon boundary",
+        "The ergosphere boundary surface"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "At what radial distance from the singularity is the innermost stable circular orbit located for a non-spinning Schwarzschild black hole?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Six times the gravitational radius GM divided by c squared",
+        "Two times the gravitational radius GM divided by c squared",
+        "Three times the gravitational radius GM divided by c squared",
+        "Nine times the gravitational radius GM divided by c squared"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which analytical approximation scheme expands Einstein's field equations in powers of orbital velocity v divided by c to compute the inspiral waveform?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The post-Newtonian approximation",
+        "The Regge-Wheeler black hole perturbation theory",
+        "The extreme mass ratio asymptotic expansion",
+        "The conformal flat space hydrodynamic framework"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "What computational breakthrough in the year 2005 solved the full non-linear Einstein equations for binary black hole collisions?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "The numerical relativity breakthrough",
+        "The quantum Monte Carlo lattice method",
+        "The perturbative path integral summation",
+        "The smoothed-particle relativistic method"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What effect does the continuous emission of gravitational radiation have on the orbital eccentricity of a binary system over time?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "It rapidly circularizes the orbit",
+        "It systematically increases orbital eccentricity",
+        "It preserves the initial eccentricity indefinitely",
+        "It causes chaotic oscillations between orbits"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Which observable physical property of colliding neutron stars during late inspiral constrains the ultra-dense nuclear equation of state?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "The tidal deformability parameter",
+        "The dipolar surface magnetic field",
+        "The atmospheric thermal conductivity",
+        "The neutrino core cooling luminosity"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What characteristic damped oscillatory modes dominate the ringdown phase of a newly formed remnant black hole?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Quasi-normal modes",
+        "Standing Alfvén waves",
+        "Linear acoustic p-modes",
+        "Torsional mantle harmonics"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Why are the characteristic frequencies of black hole quasi-normal modes represented mathematically by complex numbers?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Because the real part represents oscillation frequency and the imaginary part represents damping rate",
+        "Because the metric signature requires imaginary temporal coordinates in the outer vacuum solution",
+        "Because the black hole rotates in imaginary spatial directions within the interior Cauchy horizon",
+        "Because quantum Hawking evaporation introduces an imaginary phase factor into classical field equations"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Which fundamental theorem of general relativity can be tested observationally through black hole ringdown spectroscopy?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "The no-hair theorem",
+        "The strong equivalence principle",
+        "Birkhoff's spherical theorem",
+        "The cosmic censorship conjecture"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "Which physical parameters completely describe an uncharged, stationary rotating astrophysical black hole in general relativity?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Its mass and angular momentum spin",
+        "Its mass, radius, and temperature",
+        "Its spin, charge, and density profile",
+        "Its mass, quadrupole moment, and entropy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "In the landmark gravitational wave event GW150914, approximately how much mass-energy was converted into gravitational waves in less than a second?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "About three solar masses",
+        "About thirty solar masses",
+        "About one-tenth of a solar mass",
+        "About seventy solar masses"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "How did the peak gravitational wave power radiated during the merger of GW150914 compare to the light of the visible universe?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "It exceeded the combined electromagnetic luminous output of all stars in the observable universe",
+        "It was comparable to the total electromagnetic radiant output of a single bright supernova",
+        "It matched the continuous electromagnetic luminosity emitted by the entire Milky Way galaxy",
+        "It was smaller than the steady thermonuclear radiant output emitted by our Sun"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What physical mechanism can impart a large recoil kick velocity to the remnant black hole produced in an asymmetric binary merger?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Anisotropic emission of gravitational radiation carrying away net linear momentum",
+        "Sudden hydrodynamic ejection of a relativistic plasma jet from the colliding horizons",
+        "Intense magnetic reconnection occurring across the outer ergospheres during contact",
+        "Rapid explosive ejection of nuclear matter from the outer boundary of the accretion disk"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "What causes the orbital plane of a binary black hole system to precess during the inspiral phase?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Misalignment between the black hole spin vectors and the orbital angular momentum vector",
+        "Gravitomagnetic frame dragging induced by dark matter halos surrounding the binary",
+        "Direct tidal friction occurring across the vacuum horizons of the two black holes",
+        "Periodic gravitational perturbations produced by passing field stars in the galactic bulge"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "According to Hawking's black hole area theorem, what must happen to the total event horizon area during a binary black hole merger?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "The total event horizon area of the remnant must be greater than or equal to the sum of the initial areas",
+        "The event horizon area of the final remnant must decrease to compensate for energy radiated in gravitational waves",
+        "The total area must equal the geometric product of the two initial horizon areas divided by the speed of light",
+        "The horizon area must oscillate periodically without any monotonic thermodynamic restriction"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "What is the approximate dimensionless Kerr spin parameter of the remnant black hole formed by the collision of two equal-mass non-spinning black holes?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Approximately zero point seven",
+        "Exactly zero point zero",
+        "Exactly one point zero",
+        "Approximately minus zero point five"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Which binary pulsar system provided the first indirect experimental confirmation of gravitational waves through orbital decay?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "PSR B1913+16",
+        "PSR J0737-3039",
+        "The Crab Pulsar",
+        "PSR B1257+12"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "In what year was the Hulse-Taylor binary pulsar PSR B1913+16 discovered using the Arecibo radio telescope in Puerto Rico?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "In the year 1974",
+        "In the year 1967",
+        "In the year 1983",
+        "In the year 1995"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What observational measurement over four decades demonstrated that PSR B1913+16 loses energy exactly as predicted by general relativity?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The cumulative shift in the time of periastron passage caused by orbital decay",
+        "The progressive increase in the radio pulse emission frequency from the stellar magnetic poles",
+        "The continuous widening of the pulsar's semi-major axis measured by optical astrometry",
+        "The periodic Doppler broadening of neutral hydrogen spectral lines in the surrounding nebula"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Who were awarded the 1993 Nobel Prize in Physics for the discovery of binary pulsar PSR B1913+16?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Russell Hulse and Joseph Taylor Jr.",
+        "Jocelyn Bell Burnell and Antony Hewish",
+        "Rainer Weiss and Kip Thorne",
+        "Arno Penzias and Robert Wilson"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "To what degree of agreement did decades of timing observations of PSR B1913+16 match Einstein's quadrupolar radiation prediction?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "To within a fraction of one percent",
+        "To within roughly twenty percent",
+        "To within roughly fifty percent",
+        "To within five parts per billion"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "What unique feature makes the double pulsar PSR J0737-3039 an unprecedented laboratory for testing strong-field relativistic gravity?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Both compact objects in the binary system are observable radio pulsars",
+        "It contains a supermassive black hole orbiting an ultra-magnetized white dwarf",
+        "Its orbital period is measured in milliseconds rather than several hours",
+        "It is located within the immediate solar neighborhood inside the Oort cloud"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What continuous gravitational wave signal is expected from a rapidly spinning neutron star with a permanent non-axisymmetric crustal deformity?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "A persistent quasi-monochromatic signal at twice the stellar rotation frequency",
+        "A broad white-noise burst peaking at the nuclear fission resonance frequency",
+        "A sequence of millisecond chirps repeated identically at each periastron passage",
+        "A purely dipolar electromagnetic wave coupled directly to the stellar magnetosphere"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "What physical property of the neutron star crust determines the maximum height of a stable crustal mountain before mechanical yielding occurs?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "The breaking strain of the crustal nuclear lattice",
+        "The surface magnetic field pressure of the core",
+        "The relativistic sound speed of core superfluid neutrons",
+        "The quantum Fermi degeneracy pressure of electrons"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "What type of gravitational wave emission is expected during the asymmetric core collapse of a massive star in a core-collapse supernova?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "A short-duration unmodeled burst signal",
+        "A long-duration monochromatic carrier wave",
+        "A sequence of hundreds of uniform chirp cycles",
+        "A purely scalar breathing longitudinal wave"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "What cosmological signal consists of the isotropic superposition of countless unresolved gravitational wave signals from across cosmic history?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "The stochastic gravitational wave background",
+        "The diffuse cosmic synchrotron radiation halo",
+        "The cosmic infrared background dipole anisotropy",
+        "The thermal Bremsstrahlung galactic continuum"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What classic optical interferometer configuration forms the primary baseline architecture of modern ground-based detectors like LIGO and Virgo?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The Michelson interferometer",
+        "The Mach-Zehnder interferometer",
+        "The Sagnac interferometer",
+        "The Twyman-Green interferometer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What optical cavities are placed inside the orthogonal arms of LIGO and Virgo to store laser light and multiply its effective path length?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Fabry-Pérot resonant cavities",
+        "Sagnac ring cavities",
+        "White multi-pass mirror cells",
+        "Confocal prism etalons"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "What is the physical length of each vacuum arm in the two Advanced LIGO detectors located in Washington and Louisiana?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Four kilometres",
+        "Two kilometres",
+        "Ten kilometres",
+        "One kilometre"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "What is the physical length of each arm in the European Advanced Virgo detector located near Cascina, Italy?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Three kilometres",
+        "Five kilometres",
+        "Six hundred metres",
+        "Two kilometres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What is the primary function of the power recycling mirror positioned between the laser source and the central beam splitter?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "To reflect constructive light exiting the bright port back into the interferometer to build up stored power",
+        "To convert incoming linear laser polarization into perfectly circularly polarized laser light",
+        "To absorb stray laser energy and protect downstream optics from thermal distortion",
+        "To split the primary laser frequency into radio-frequency sidebands for cavity locking"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "What is the purpose of the signal recycling mirror placed at the antisymmetric dark output port of advanced interferometers?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "To tailor the detector's frequency bandwidth and optimize its sensitivity to specific gravitational frequencies",
+        "To reflect destructive interference back to prevent damage to the output photodiode array",
+        "To shift incoming gravitational signals into the microwave regime for electronic amplification",
+        "To monitor laser intensity fluctuations without interfering with the phase of circulating light"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "At what interference operating point is the output photodetector port maintained during observation in gravitational wave detectors?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "The dark fringe condition",
+        "The bright fringe condition",
+        "The half-power midpoint",
+        "The quarter-wave resonance"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "What laser medium and operating wavelength are used as the master light source in Advanced LIGO and Advanced Virgo?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "An Nd:YAG solid-state laser emitting at one thousand and sixty-four nanometres",
+        "A helium-neon gas laser emitting at six hundred and thirty-three nanometres",
+        "A titanium-sapphire pulsed laser emitting at eight hundred nanometres",
+        "An argon-ion gas laser emitting at five hundred and fourteen nanometres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Why must the interferometer laser beams propagate through ultra-high vacuum tubes across their entire multi-kilometer length?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "To eliminate phase noise and beam jitter caused by Rayleigh scattering and refractive index fluctuations of residual air",
+        "To prevent convective atmospheric cooling from freezing the fused silica test mass substrates",
+        "To allow high-energy ionizing cosmic rays to pass through the arms without producing secondary showers",
+        "To ensure that acoustic shockwaves generated by ground traffic are completely absorbed by the tube walls"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "What ultra-high vacuum pressure is maintained inside the beam tubes of the Advanced LIGO detectors?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "About ten to the power of minus nine torr",
+        "About one atmosphere of pressure",
+        "About ten to the power of minus two torr",
+        "About ten to the power of minus fifteen torr"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "What material is used to construct the monolithic suspension fibers supporting the final stage mirrors in Advanced LIGO?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "High-purity fused silica",
+        "High-tensile tungsten wire",
+        "Single-crystal synthetic diamond",
+        "Braided carbon nanotubes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Why are Advanced LIGO mirror suspensions welded monolithically out of fused silica rather than hung from steel violin wires?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "To minimize mechanical dissipation and concentrate thermal Brownian motion into narrow resonant frequencies",
+        "To dissipate electrical charges rapidly from the dielectric mirror coatings to ground",
+        "To provide strong electrical conductivity required for active electromagnetic positioners",
+        "To cancel out any gravitational tidal coupling between the mirrors and the suspension frame"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What multi-stage passive suspension mechanism provides vibrational isolation to the test masses in Advanced LIGO?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "A quadruple pendulum cascade",
+        "A single magnetic levitation stage",
+        "A dual pneumatic piston column",
+        "A cantilever hydraulic spring system"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "How does passive seismic attenuation scale with frequency above the normal mode frequencies of an N-stage pendulum suspension?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "It decreases as one divided by frequency to the power two N",
+        "It falls off strictly linearly with inverse frequency",
+        "It decreases logarithmically with the natural log of frequency",
+        "It remains constant regardless of vibration frequency"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What fundamental noise barrier prevents ground-based gravitational wave detectors from observing signals below roughly ten hertz?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "The terrestrial seismic wall",
+        "The interstellar dust extinction barrier",
+        "The solar radiation pressure limit",
+        "The ionospheric plasma reflection cutoff"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "What is Newtonian noise (gravity gradient noise) in terrestrial gravitational wave interferometers?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Direct gravitational forces on test masses caused by seismic density waves in the ground and atmosphere",
+        "Quantum gravitational foam fluctuations occurring at the surface of mirror dielectric coatings",
+        "Thermal expansion variations of the bedrock beneath the vacuum beam tube anchoring piers",
+        "Electrostatic Coulomb repulsion between stray surface charges on adjacent vacuum walls"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which statistical physics theorem relates thermal Brownian fluctuations in mirror coatings to their mechanical energy dissipation?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The fluctuation-dissipation theorem",
+        "The equipartition theorem of energy",
+        "The virial mechanical theorem",
+        "The Noether continuous symmetry theorem"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "What physical noise source dominates and limits the sensitivity of Advanced LIGO in its most sensitive mid-frequency band near 100 Hz?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Brownian thermal noise in the optical mirror coatings",
+        "Thermo-elastic expansion in the beam splitter substrate",
+        "Convective gas turbulence inside the vacuum chambers",
+        "Johnson-Nyquist electrical noise in photodiode leads"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "What active system in Advanced LIGO counteracts thermal lensing caused by laser absorption in the fused silica test masses?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "The thermal compensation system using ring heaters and CO2 lasers",
+        "A liquid nitrogen cryogenic circulation system jacketed around the optics",
+        "High-velocity chilled helium gas blowers directed onto mirror surfaces",
+        "Piezoelectric thermoelectric cooling wafers bonded directly to mirror edges"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "What distinctive mechanical isolation structure is employed in the European Virgo detector to achieve exceptional low-frequency seismic filtering?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "The inverted pendulum superattenuator",
+        "A superconducting magnetic flux cushion",
+        "A permanent neodymium Halbach array",
+        "A high-pressure pneumatic air bearing"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What two complementary physical noise processes constitute the total quantum noise in a laser interferometer?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Photon shot noise and radiation pressure noise",
+        "Johnson-Nyquist noise and Barkhausen noise",
+        "Phase jitter noise and frequency flicker noise",
+        "Dark current noise and recombination noise"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "How does photon shot noise scale with circulating laser power inside the interferometer cavities?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "It decreases inversely with the square root of laser power",
+        "It increases proportionally to the square root of laser power",
+        "It remains completely independent of circulating laser power",
+        "It decreases inversely with the square of the laser power"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "How does quantum radiation pressure noise scale with circulating laser power inside the interferometer cavities?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "It increases proportionally to the square root of laser power",
+        "It decreases inversely with the square root of laser power",
+        "It is completely independent of the circulating laser power",
+        "It drops to zero when laser power exceeds one megawatt"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "What theoretical quantum threshold represents the optimal trade-off between photon shot noise and radiation pressure noise?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "The standard quantum limit",
+        "The Chandrasekhar mass limit",
+        "The Landauer thermodynamic bound",
+        "The Bekenstein informational bound"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What non-classical optical technique is injected into the dark port of gravitational wave detectors to surpass the standard quantum limit?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Squeezed vacuum states of light",
+        "Entangled pairs of conduction electrons",
+        "Coherent synchrotron x-ray pulses",
+        "Stimulated Raman scattering polaritons"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "How do squeezed vacuum states reduce quantum measurement uncertainty in an interferometric detector?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "By decreasing phase uncertainty at the cost of increased amplitude uncertainty in the conjugate quadrature",
+        "By completely eliminating quantum fluctuations in all observable optical variables simultaneously",
+        "By cooling the optical vacuum state down to absolute zero in thermodynamic equilibrium",
+        "By converting virtual vacuum photons into real observable particles within the laser cavity"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "What optical component was introduced in observing run O4 to produce frequency-dependent squeezing across both low and high frequencies?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "A long optical filter cavity",
+        "A non-linear Kerr medium cell",
+        "An electro-optic Pockels cell array",
+        "A dispersive prism ring resonator"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Which non-linear crystal is commonly used in optical parametric oscillators to generate squeezed light for gravitational observatories?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Periodically poled potassium titanyl phosphate",
+        "Barium titanate ceramic substrate",
+        "Pure lithium niobate optical crystal",
+        "Beta barium borate non-linear crystal"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What optical device is placed at the detector readout port to strip away higher-order spatial modes and stray light before photodetection?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "An output mode cleaner cavity",
+        "A Faraday optical isolator rotator",
+        "An acousto-optic frequency modulator",
+        "A spatial pinhole beam expander"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "What frequency modulation technique is universally employed to lock optical cavity lengths and stabilize laser frequencies in interferometers?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "The Pound-Drever-Hall technique",
+        "The Ramsey separated oscillatory fields method",
+        "The Hanbury Brown and Twiss intensity method",
+        "The Zernike phase-contrast imaging method"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "In which two United States locations are the twin Advanced LIGO observatories situated?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "In Hanford, Washington and Livingston, Louisiana",
+        "In Boulder, Colorado and Cambridge, Massachusetts",
+        "In Pasadena, California and Ithaca, New York",
+        "In Green Bank, West Virginia and Socorro, New Mexico"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "What is the approximate straight-line separation distance between the two Advanced LIGO detectors?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Approximately three thousand kilometres",
+        "Approximately five hundred kilometres",
+        "Approximately eight thousand kilometres",
+        "Approximately one thousand kilometres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What is the maximum light-travel time delay possible for a gravitational wave arriving between the Hanford and Livingston LIGO sites?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Approximately ten milliseconds",
+        "Approximately one hundred milliseconds",
+        "Approximately one millisecond",
+        "Approximately five hundred milliseconds"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Which underground gravitational wave detector in Japan uses cryogenic sapphire mirrors to minimize thermal noise?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "KAGRA",
+        "TAMA 300",
+        "Super-Kamiokande",
+        "KamLAND"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "To what operating cryogenic temperature are the sapphire test masses of KAGRA cooled inside their vacuum cryostats?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "About twenty kelvins",
+        "About seventy-seven kelvins",
+        "About four kelvins",
+        "About two hundred kelvins"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Which British-German detector near Hannover, Germany pioneered monolithic fused silica suspensions and squeezing for advanced detectors?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "GEO600",
+        "TAMA 300",
+        "MiniGRAIL",
+        "EXPLORER"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What is the primary scientific benefit of operating a worldwide network of three or more geographically separated interferometers?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "It enables accurate triangulation of source locations on the sky and breaks polarization degeneracies",
+        "It eliminates the technical necessity of stabilizing the laser frequency against thermal drift",
+        "It multiplies the physical length of the vacuum arms by the total number of connected detectors",
+        "It prevents cosmic expansion from redshifting gravitational waveforms during transit to Earth"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "On what exact date was the first direct observation of gravitational waves, designated GW150914, recorded by the twin LIGO detectors?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "On September fourteenth, two thousand and fifteen",
+        "On August seventeenth, two thousand and seventeen",
+        "On December twenty-fifth, two thousand and fifteen",
+        "On October third, two thousand and sixteen"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "What were the approximate initial masses of the two merging stellar black holes detected in the historic GW150914 signal?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "About thirty-six and twenty-nine solar masses",
+        "About ten and eight solar masses",
+        "About eighty and seventy solar masses",
+        "About one point four and one point three solar masses"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Who were awarded the 2017 Nobel Prize in Physics for decisive contributions to the LIGO detector and the observation of gravitational waves?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "Rainer Weiss, Kip Thorne, and Barry Barish",
+        "Russell Hulse, Joseph Taylor, and Jocelyn Bell",
+        "Stephen Hawking, Roger Penrose, and Roy Kerr",
+        "Alain Aspect, Anton Zeilinger, and John Clauser"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which landmark event on August 17, 2017 inaugurated the era of joint multi-messenger astronomy with gravitational waves and light?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "GW170817",
+        "GW150914",
+        "GW190521",
+        "GW190814"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "What electromagnetic transient was detected by gamma-ray space telescopes roughly 1.7 seconds after the gravitational wave signal GW170817?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "A short gamma-ray burst designated GRB 170817A",
+        "A soft gamma-ray repeater giant magnetar flare",
+        "A bright extragalactic fast radio burst signal",
+        "A core-collapse supernova ultraviolet breakout shock"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "What optical and infrared transient, powered by radioactive decay of newly synthesized r-process heavy nuclei, accompanied GW170817?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "The kilonova AT2017gfo",
+        "The supernova SN 1987A",
+        "The recurrent nova RS Ophiuchi",
+        "The luminous red nova V1309 Scorpii"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "What constraint on the speed of gravity was established by comparing the arrival times of gravitational waves and gamma rays from GW170817?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "It matches the speed of light to within approximately one part in ten to the power of fifteen",
+        "It is strictly three times faster than light in intergalactic space",
+        "It exhibits strong energy-dependent quantum dispersion at high frequencies",
+        "It deviates by roughly five percent from the speed of light"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Why are compact binary coalescences considered 'standard sirens' in cosmological measurements?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Their waveforms provide direct absolute luminosity distances without relying on an empirical cosmic distance ladder",
+        "Their periodic radio pulses function as ultra-precise atomic frequency standards across intergalactic voids",
+        "Their gravitational lensing signatures magnify background quasars at independently calibrated redshifts",
+        "Their neutrino emissions calibrate standard thermal energy fluxes across cosmological lookback times"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "What major space-based gravitational wave observatory is being developed by ESA and NASA for launch in the mid-2030s?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "LISA",
+        "Hubble",
+        "James Webb",
+        "Chandra"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "What is the orbital constellation geometry and arm baseline length of the planned space-based LISA mission?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "An equilateral triangle of three spacecraft with arm lengths of two point five million kilometres",
+        "An L-shaped constellation of two spacecraft with arms measuring one hundred thousand kilometres",
+        "A linear array of three satellites trailing Earth with fifty thousand kilometre separations",
+        "A square constellation orbiting the Moon with arms of ten million kilometres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "What gravitational wave frequency band will the space-based LISA observatory explore?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "The millihertz frequency regime from zero point one millihertz to zero point one hertz",
+        "The audio frequency regime from ten hertz to ten kilohertz",
+        "The gigahertz microwave regime from one to ten gigahertz",
+        "The nanohertz frequency regime from one to one hundred nanohertz"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What observational method used by NANOGrav and international partners detected compelling evidence for a nanohertz gravitational background in 2023?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Pulsar timing arrays tracking ensembles of ultra-stable millisecond pulsars",
+        "Lunar laser retroreflectors measuring sub-millimetre variations in Earth-Moon distance",
+        "Deep subterranean ring laser gyroscopes recording high-precision Earth rotation variations",
+        "Interplanetary spacecraft Doppler tracking links with Saturn and Jupiter orbiters"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What distinctive spatial angular correlation curve across the sky provides the definitive signature of an isotropic gravitational wave background in pulsar timing arrays?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "The Hellings-Downs correlation curve",
+        "The quadrupole Oort differential curve",
+        "The Hubble-Lemaître expansion diagram",
+        "The Eddington limb-darkening profile curve"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1116,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "En quelle année Albert Einstein a-t-il publié pour la première fois la prédiction théorique des ondes gravitationnelles ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "En l'an 1916",
+          "En l'an 1905",
+          "En l'an 1925",
+          "En l'an 1936"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quelle approximation mathématique de la relativité générale est couramment employée pour décrire les ondes gravitationnelles loin de leur source ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "L'approximation du champ faible linéarisé",
+          "L'approximation statique post-newtonienne",
+          "Le régime hydrodynamique relativiste",
+          "Le développement asymptotique en champ fort"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Pourquoi n'existe-t-il aucun rayonnement gravitationnel dipolaire en relativité générale, contrairement à l'électromagnétisme ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Parce que la conservation de la quantité de mouvement interdit un moment dipolaire variable",
+          "Parce que la courbure spatio-temporelle interdit la conservation des charges dans le vide",
+          "Parce que les gravitons portent un dipôle électrique intrinsèque annulant l'émission",
+          "Parce que la vitesse de la lumière dépasse la vitesse de phase orbitale des binaires"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quel ordre multipolaire constitue le plus bas ordre possible de rayonnement gravitationnel émis par un système isolé ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "L'ordre quadripolaire",
+          "L'ordre dipolaire",
+          "L'ordre octupolaire",
+          "L'ordre monopolaire"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "En relativité générale, quelle est la vitesse de propagation des ondes gravitationnelles dans le vide ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Exactement égale à la vitesse de la lumière dans le vide",
+          "Légèrement inférieure à la lumière en raison de la courbure",
+          "Strictement infinie d'après la gravitation newtonienne",
+          "Dépendante de la fréquence de la perturbation gravitationnelle"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "En théorie quantique des champs, quels sont le spin et la masse au repos hypothétiques du graviton ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Un spin deux et une masse au repos nulle",
+          "Un spin un et une masse au repos nulle",
+          "Un spin zéro et une masse non nulle",
+          "Un spin deux et une infime masse"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle condition de jauge de coordonnées est traditionnellement choisie pour isoler les degrés de liberté physiques dans le vide ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La jauge transverse et sans trace",
+          "La jauge temporelle de Lorenz",
+          "La jauge de rayonnement de Coulomb",
+          "La jauge symétrique axiale"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quelle grandeur physique le paramètre adimensionné de déformation h mesure-t-il dans un interféromètre ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "La variation relative de distance entre des masses tests en chute libre",
+          "L'énergie potentielle gravitationnelle absolue absorbée par les miroirs",
+          "Le taux de variation de la longueur d'onde optique dans les cavités",
+          "La densité volumique d'énergie du fond diffus cosmologique ambiant"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quel est l'ordre de grandeur typique de l'amplitude de déformation h atteignant la Terre lors d'une fusion de binaires stellaires ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Environ dix puissance moins vingt-et-un",
+          "Environ dix puissance moins neuf",
+          "Environ dix puissance moins quatorze",
+          "Environ dix puissance moins trente-cinq"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quelle formule fondamentale relie la puissance gravitationnelle rayonnée par une source lente à la dérivée troisième de son moment quadripolaire ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "La formule quadripolaire d'Einstein",
+          "La formule de rayonnement de Larmor",
+          "Le théorème d'énergie de Poynting",
+          "Le bilan de masse de Bondi-Sachs"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Combien de modes de polarisation linéaire indépendants les ondes gravitationnelles possèdent-elles en relativité générale standard à quatre dimensions ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Exactement deux polarisations",
+          "Exactement trois polarisations",
+          "Exactement six polarisations",
+          "Exactement quatre polarisations"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quels noms attribue-t-on aux deux états de polarisation linéaire orthogonaux des ondes gravitationnelles en relativité générale ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "La polarisation plus et la polarisation croix",
+          "La polarisation radiale et la polarisation longitudinale",
+          "La polarisation scalaire et la polarisation respiratoire",
+          "La polarisation vectorielle et la polarisation de torsion"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "De quel angle de rotation spatiale dans le plan transverse les motifs de polarisation plus et croix diffèrent-ils l'un de l'autre ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Quarante-cinq degrés",
+          "Quatre-vingt-dix degrés",
+          "Trente degrés",
+          "Soixante degrés"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Comment une onde polarisée plus se propageant selon l'axe z déforme-t-elle un anneau de particules tests dans le plan xy ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Elle étire l'anneau selon l'axe x en le comprimant selon l'axe y, puis inverse l'effet",
+          "Elle comprime l'anneau de façon isotrope puis l'étend dans un cycle respiratoire global",
+          "Elle fait tourner l'anneau dans le sens horaire puis antihoraire sans altérer les distances",
+          "Elle déplace toutes les particules le long de l'axe z dans une onde purement longitudinale"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Pourquoi les ondes gravitationnelles sont-elles strictement transverses dans la théorie de la relativité générale d'Einstein ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Parce que leurs déformations de marée s'exercent uniquement dans le plan orthogonal à la propagation",
+          "Parce que l'espace se contracte le long de l'axe de déplacement sans affecter les dimensions transverses",
+          "Parce que le rayonnement gravitationnel ne peut pas traverser de régions contenant de la matière baryonique",
+          "Parce que les masses sont rigidement contraintes par des forces électrostatiques contre tout déplacement"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Combien d'états de polarisation distincts sont mathématiquement autorisés dans les théories métriques alternatives de la gravitation ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Jusqu'à six états de polarisation",
+          "Jusqu'à quatre états de polarisation",
+          "Jusqu'à huit états de polarisation",
+          "Jusqu'à douze états de polarisation"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quel type de polarisation non einsteinienne provoque une expansion et une contraction radiales isotropes d'un anneau de particules ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Le mode scalaire respiratoire",
+          "Le mode vectoriel longitudinal",
+          "Le mode dipolaire magnétique",
+          "Le mode de cisaillement torsional"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quelles fonctions mathématiques décrivent la sensibilité directionnelle et polarimétrique d'un interféromètre en L ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Les fonctions de diagramme d'antenne",
+          "Les intégrales de diffraction de Fresnel",
+          "Les matrices de dispersion chromatique",
+          "Les harmoniques de décalage Doppler"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Selon quelle direction spatiale un interféromètre en L à 90 degrés présente-t-il des zones aveugles à certaines polarisations ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Selon la bissectrice entre ses deux bras orthogonaux pour des polarisations données",
+          "Directement selon la perpendiculaire au plan formé par ses deux bras sous vide",
+          "Le long de l'axe longitudinal de l'un de ses bras quelle que soit la polarisation",
+          "Dans aucune direction car les interféromètres optiques sont des récepteurs isotropes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quelle superposition des modes plus et croix avec un déphasage relatif de 90 degrés forme une onde gravitationnelle circulaire ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Des amplitudes égales des modes plus et croix avec un déphasage d'un quart de cycle",
+          "Deux modes plus en phase orientés le long de directions spatiales perpendiculaires",
+          "Un mode scalaire respiratoire superposé directement à un mode transverse en croix",
+          "Des amplitudes inégales des polarisations plus et croix avec un déphasage strictement nul"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quels sont les trois régimes physiques successifs qui caractérisent la forme d'onde d'une coalescence de binaire compacte ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "L'inspiral, la fusion et le ringdown",
+          "L'expansion, l'effondrement et l'explosion",
+          "L'accélération, la décélération et l'arrêt",
+          "L'allumage, la propagation et l'extinction"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Pourquoi le signal émis lors de l'inspiral augmente-t-il à la fois en fréquence et en amplitude, produisant un « chirp » ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Parce que la perte d'énergie réduit l'orbite, accélérant la révolution et renforçant le rayonnement",
+          "Parce que l'effet Doppler relativiste amplifie le signal à un rayon orbital rigoureusement constant",
+          "Parce que des lentilles gravitationnelles intermédiaires grossissent progressivement le front d'onde",
+          "Parce que le rayonnement de Hawking réduit la masse des deux corps tout au long de l'inspiral"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel paramètre de masse combinée d'un système binaire compact est mesuré avec la plus haute précision lors de l'inspiral précoce ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La masse de chirp",
+          "La masse du corps secondaire",
+          "La masse totale de la galaxie hôte",
+          "La différence de masse des corps"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quelle est la définition mathématique de la masse de chirp en fonction des masses m1 et m2 des deux composantes ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Le produit des masses à la puissance trois cinquièmes divisé par leur somme à la puissance un cinquième",
+          "La moyenne arithmétique simple des deux masses individuelles composant le système binaire",
+          "La moyenne géométrique des masses multipliée par la vitesse orbitale divisée par la vitesse de la lumière",
+          "La masse totale du système binaire multipliée par le carré du rapport symétrique de masse"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quelle frontière orbitale marque la fin des orbites quasi circulaires stables et le début du plongeon direct autour d'un trou noir ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "L'orbite circulaire stable la plus interne",
+          "Le rayon de la sphère de photons",
+          "La frontière externe de l'horizon des événements",
+          "La surface limite de l'ergosphère"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "À quelle distance radiale de la singularité se situe l'orbite circulaire stable la plus interne pour un trou noir de Schwarzschild ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Six fois le rayon gravitationnel GM divisé par c au carré",
+          "Deux fois le rayon gravitationnel GM divisé par c au carré",
+          "Trois fois le rayon gravitationnel GM divisé par c au carré",
+          "Neuf fois le rayon gravitationnel GM divisé par c au carré"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel schéma d'approximation analytique développe les équations d'Einstein en puissances de v divisé par c pour modéliser l'inspiral ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "L'approximation post-newtonienne",
+          "La théorie des perturbations de Regge-Wheeler",
+          "Le développement asymptotique de grand rapport de masse",
+          "Le formalisme hydrodynamique en espace conforme plat"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quelle percée de calcul a résolu en l'an 2005 les équations complètes non linéaires d'Einstein pour la collision de trous noirs ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "La percée de la relativité numérique",
+          "La méthode Monte Carlo quantique sur réseau",
+          "La sommation perturbative d'intégrales de chemin",
+          "La méthode hydrodynamique relativiste à particules lissées"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel effet l'émission continue d'ondes gravitationnelles a-t-elle sur l'excentricité orbitale d'un système binaire au fil du temps ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Elle circularise rapidement l'orbite",
+          "Elle augmente systématiquement l'excentricité",
+          "Elle conserve indéfiniment l'excentricité initiale",
+          "Elle provoque des oscillations chaotiques d'orbite"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quelle propriété physique mesurable des étoiles à neutrons lors de l'inspiral tardif contraint l'équation d'état nucléaire ultra-dense ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Le paramètre de déformabilité de marée",
+          "Le champ magnétique dipolaire de surface",
+          "La conductivité thermique de l'atmosphère",
+          "La luminosité de refroidissement par neutrinos"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quels modes oscillatoires amortis caractéristiques dominent la phase de ringdown d'un trou noir résiduel nouvellement formé ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Les modes quasi-normaux",
+          "Les ondes stationnaires d'Alfvén",
+          "Les modes acoustiques linéaires",
+          "Les harmoniques de torsion du manteau"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Pourquoi les fréquences des modes quasi-normaux des trous noirs sont-elles représentées par des nombres complexes ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Parce que la partie réelle donne la fréquence d'oscillation et la partie imaginaire le taux d'amortissement",
+          "Parce que la signature métrique exige un temps imaginaire dans la solution extérieure de Schwarzschild",
+          "Parce que le trou noir tourne dans des directions spatiales imaginaires sous l'horizon de Cauchy",
+          "Parce que l'évaporation quantique de Hawking introduit une phase imaginaire dans les équations classiques"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quel théorème fondamental de la relativité générale peut être testé par la spectroscopie du ringdown des trous noirs ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Le théorème de calvitie",
+          "Le principe d'équivalence fort",
+          "Le théorème sphérique de Birkhoff",
+          "La conjecture de censure cosmique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quels paramètres physiques suffisent à caractériser entièrement un trou noir astrophysique en rotation stationnaire non chargé ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Sa masse et son moment cinétique de spin",
+          "Sa masse, son rayon et sa température",
+          "Son spin, sa charge et son profil de densité",
+          "Sa masse, son moment quadripolaire et son entropie"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Lors de l'événement historique GW150914, quelle quantité d'énergie-masse a été convertie en ondes gravitationnelles en une fraction de seconde ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Environ trois masses solaires",
+          "Environ trente masses solaires",
+          "Environ un dixième de masse solaire",
+          "Environ soixante-dix masses solaires"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Comment la puissance gravitationnelle de crête lors de la fusion de GW150914 se comparait-elle à la lumière de l'univers ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Elle a dépassé la puissance lumineuse combinée de toutes les étoiles de l'univers observable",
+          "Elle équivalait à la puissance électromagnétique totale émise par une seule supernova brillante",
+          "Elle égalait la luminosité électromagnétique continue émise par l'ensemble de notre Voie lactée",
+          "Elle était plus faible que la puissance thermonucléaire rayonnée par notre propre Soleil"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quel mécanisme physique peut conférer une vitesse de recul importante au trou noir résiduel après une fusion asymétrique ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "L'émission anisotrope d'ondes gravitationnelles emportant une quantité de mouvement nette",
+          "L'éjection hydrodynamique brutale d'un jet de plasma relativiste lors de la collision des horizons",
+          "Une reconnexion magnétique intense survenant dans l'ergosphère externe lors du contact",
+          "L'éjection explosive rapide de matière nucléaire depuis le bord externe du disque d'accrétion"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Qu'est-ce qui provoque la précession du plan orbital d'un système binaire de trous noirs pendant l'inspiral ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Le désalignement entre les vecteurs de spin des trous noirs et le moment cinétique orbital",
+          "L'effet d'entraînement des référentiels induit par les halos de matière noire environnants",
+          "La friction de marée directe s'exerçant à travers les horizons de vide des trous noirs",
+          "Les perturbations gravitationnelles périodiques engendrées par des étoiles de passage"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Selon le théorème d'aire de Hawking, qu'advient-il de l'aire totale des horizons lors de la fusion de deux trous noirs ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "L'aire totale de l'horizon résiduel doit être supérieure ou égale à la somme des aires initiales",
+          "L'aire de l'horizon du résidu doit diminuer pour compenser l'énergie rayonnée par les ondes",
+          "L'aire finale doit être égale au produit géométrique des aires initiales divisé par la vitesse de la lumière",
+          "L'aire totale des horizons doit osciller périodiquement sans restriction thermodynamique globale"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quel est le paramètre de spin adimensionné de Kerr approximatif du trou noir né de la fusion de deux corps égaux sans spin ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Environ zéro virgule sept",
+          "Exactement zéro virgule zéro",
+          "Exactement un virgule zéro",
+          "Environ moins zéro virgule cinq"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quel système de pulsar binaire a fourni la première preuve expérimentale indirecte des ondes gravitationnelles par déclin orbital ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "PSR B1913+16",
+          "PSR J0737-3039",
+          "Le pulsar du Crabe",
+          "PSR B1257+12"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "En quelle année le pulsar binaire de Hulse et Taylor PSR B1913+16 a-t-il été découvert au radiotélescope d'Arecibo ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "En l'an 1974",
+          "En l'an 1967",
+          "En l'an 1983",
+          "En l'an 1995"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle mesure observationnelle sur quatre décennies a prouvé que PSR B1913+16 perd de l'énergie selon la relativité générale ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Le décalage cumulé de l'instant de passage au périastre causé par le déclin orbital",
+          "L'augmentation progressive de la fréquence d'émission radio aux pôles magnétiques de l'étoile",
+          "L'élargissement continu du demi-grand axe du pulsar mesuré par astrométrie optique",
+          "L'élargissement Doppler périodique des raies de l'hydrogène dans la nébuleuse environnante"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Qui a reçu le prix Nobel de physique en 1993 pour la découverte du pulsar binaire PSR B1913+16 ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Russell Hulse et Joseph Taylor Jr.",
+          "Jocelyn Bell Burnell et Antony Hewish",
+          "Rainer Weiss et Kip Thorne",
+          "Arno Penzias et Robert Wilson"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Avec quel degré de précision des décennies d'observations de PSR B1913+16 ont-elles confirmé la formule quadripolaire d'Einstein ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "À une fraction de un pour cent près",
+          "À environ vingt pour cent près",
+          "À environ cinquante pour cent près",
+          "À cinq parties par milliard près"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quelle caractéristique unique fait du double pulsar PSR J0737-3039 un laboratoire d'exception pour tester la relativité en champ fort ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Les deux objets compacts du système binaire sont des pulsars radio observables",
+          "Il héberge un trou noir supermassif orbitant autour d'une naine blanche ultra-magnétisée",
+          "Sa période orbitale se compte en millisecondes plutôt qu'en plusieurs heures de révolution",
+          "Il est situé dans le voisinage solaire immédiat à l'intérieur du nuage d'Oort"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel signal continu attend-on d'une étoile à neutrons en rotation rapide présentant une asymétrie permanente de sa croûte ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Un signal quasi-monochromatique persistant au double de la fréquence de rotation stellaire",
+          "Une bouffée de bruit blanc centrée sur la fréquence de résonance de fission nucléaire",
+          "Une séquence de micro-chirps répétés de manière identique à chaque passage au périastre",
+          "Une onde électromagnétique purement dipolaire couplée à la magnétosphère de l'étoile"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quelle propriété physique de la croûte d'une étoile à neutrons fixe la hauteur maximale d'une montagne avant rupture plastique ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "La limite de déformation et de rupture du réseau cristallin nucléaire",
+          "La pression magnétique exercée en surface par le cœur supraconducteur",
+          "La vitesse relativiste du son dans le fluide de neutrons superfluides",
+          "La pression de dégénérescence quantique de Fermi des électrons relativistes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quel type d'émission gravitationnelle attend-on lors de l'effondrement asymétrique du cœur de fer d'une supernova massive ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Un signal impulsionnel de courte durée non modélisé",
+          "Une onde porteuse monochromatique de très longue durée",
+          "Une suite régulière de centaines de cycles en chirp d'égale amplitude",
+          "Une onde longitudinale respiratoire purement scalaire sans cisaillement"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quel signal cosmologique est constitué par la superposition isotrope d'innombrables sources non résolues à travers l'histoire cosmique ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Le fond stochastique d'ondes gravitationnelles",
+          "Le halo diffus de rayonnement synchrotron cosmique",
+          "L'anisotropie dipolaire du fond cosmique infrarouge",
+          "Le continuum galactique de rayonnement de freinage thermique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle configuration classique d'interféromètre optique constitue l'architecture de base des détecteurs terrestres comme LIGO et Virgo ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "L'interféromètre de Michelson",
+          "L'interféromètre de Mach-Zehnder",
+          "L'interféromètre de Sagnac",
+          "L'interféromètre de Twyman-Green"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quelles cavités optiques sont installées dans les bras de LIGO et Virgo pour multiplier le chemin optique effectif des photons ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Des cavités résonnantes de Fabry-Pérot",
+          "Des cavités annulaires de Sagnac",
+          "Des cellules à passages multiples de White",
+          "Des étalons confocaux à prismes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quelle est la longueur physique de chaque bras sous vide des deux détecteurs Advanced LIGO aux États-Unis ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Quatre kilomètres",
+          "Deux kilomètres",
+          "Dix kilomètres",
+          "Un kilomètre"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quelle est la longueur physique de chaque bras de l'interféromètre européen Advanced Virgo situé près de Cascina en Italie ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Trois kilomètres",
+          "Cinq kilomètres",
+          "Six cents mètres",
+          "Deux kilomètres"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quelle est la fonction principale du miroir de recyclage de puissance placé entre le laser et la lame séparatrice ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Renvoyer la lumière du port brillant dans l'interféromètre pour accroître la puissance circulante",
+          "Convertir la polarisation linéaire du laser incident en une polarisation circulaire parfaite",
+          "Absorber l'énergie résiduelle pour protéger les optiques d'une distorsion thermique excessive",
+          "Diviser la fréquence du faisceau en bandes latérales radio pour asservir les cavités"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quel est le rôle du miroir de recyclage de signal placé au niveau du port sombre de sortie des détecteurs avancés ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Ajuster la bande passante du détecteur et optimiser sa sensibilité à des fréquences précises",
+          "Renvoyer l'interférence destructive pour éviter d'endommager les photodiodes de mesure",
+          "Transposer les signaux gravitationnels incidents dans le domaine micro-onde pour les amplifier",
+          "Surveiller les fluctuations d'intensité laser sans perturber la phase de la lumière circulante"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Sur quel point de fonctionnement d'interférence le port de sortie des photodétecteurs est-il calé pendant l'observation ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "La condition de frange sombre",
+          "La condition de frange brillante",
+          "Le point de demi-puissance",
+          "La résonance quart d'onde"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quel milieu laser et quelle longueur d'onde constituent la source lumineuse principale d'Advanced LIGO et d'Advanced Virgo ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Un laser solide Nd:YAG émettant à mille soixante-quatre nanomètres",
+          "Un laser à gaz hélium-néon émettant à six cent trente-trois nanomètres",
+          "Un laser pulsé titane-saphir émettant à huit cents nanomètres",
+          "Un laser à gaz argon-ion émettant à cinq cent quatorze nanomètres"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Pourquoi les faisceaux laser doivent-ils voyager sous un ultra-vide poussé sur l'ensemble de leurs bras kilométriques ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Pour éliminer le bruit de phase causé par la diffusion et les variations d'indice de l'air résiduel",
+          "Pour empêcher le refroidissement convectif de geler les substrats de silice des miroirs",
+          "Pour permettre aux rayons cosmiques ionisants de traverser les bras sans créer de cascades",
+          "Pour garantir que les ondes acoustiques du trafic terrestre soient totalement absorbées par les tubes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel niveau d'ultra-vide est maintenu à l'intérieur des tubes des bras des détecteurs Advanced LIGO ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Environ dix puissance moins neuf torr",
+          "Environ une atmosphère de pression",
+          "Environ dix puissance moins deux torr",
+          "Environ dix puissance moins quinze torr"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel matériau est utilisé pour fabriquer les fibres de suspension monolithiques des miroirs terminaux d'Advanced LIGO ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "La silice fondue de très haute pureté",
+          "Le fil de tungstène à haute résistance",
+          "Le diamant synthétique monocristallin",
+          "Les nanotubes de carbone tressés"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Pourquoi les suspensions de miroirs d'Advanced LIGO sont-elles soudées en silice fondue plutôt qu'en fils d'acier ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Pour minimiser la dissipation mécanique et concentrer le mouvement brownien sur des résonances étroites",
+          "Pour dissiper rapidement les charges électriques des revêtements diélectriques vers la terre",
+          "Pour assurer la forte conductivité électrique exigée par les positionneurs électromagnétiques",
+          "Pour annuler tout couplage de marée gravitationnelle entre les miroirs et la structure porteuse"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel mécanisme de suspension passive étagée assure l'isolation vibratoire des masses tests dans Advanced LIGO ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Une cascade à quadruple pendule",
+          "Un étage simple à lévitation magnétique",
+          "Une colonne double à pistons pneumatiques",
+          "Un système de ressorts hydrauliques en porte-à-faux"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Comment l'atténuation sismique passive varie-t-elle avec la fréquence au-delà des résonances d'un pendule à N étages ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Elle décroît comme un divisé par la fréquence à la puissance deux N",
+          "Elle diminue de manière strictement linéaire avec l'inverse de la fréquence",
+          "Elle s'atténue de façon logarithmique selon le logarithme de la fréquence",
+          "Elle demeure constante quelle que soit la fréquence de vibration"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel obstacle fondamental empêche les interféromètres terrestres d'observer des signaux sous environ dix hertz ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Le mur sismique terrestre",
+          "La barrière d'extinction des poussières interstellaires",
+          "La limite de pression de radiation solaire",
+          "La coupure de réflexion du plasma ionosphérique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Qu'est-ce que le bruit newtonien (bruit de gradient de gravité) dans les interféromètres terrestres ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Les forces gravitationnelles directes causées par les ondes sismiques du sol et les masses d'air",
+          "Les fluctuations de l'écume quantique de l'espace-temps à la surface des revêtements de miroir",
+          "Les variations de dilatation thermique du socle rocheux sous les piliers des tubes sous vide",
+          "La répulsion électrostatique de Coulomb entre des charges piégées sur les parois sous vide"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel théorème de physique statistique relie les fluctuations browniennes des miroirs à leur dissipation d'énergie mécanique ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le théorème de fluctuation-dissipation",
+          "Le théorème d'équipartition de l'énergie",
+          "Le théorème mécanique du viriel",
+          "Le théorème de symétrie continue de Noether"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quelle source de bruit domine et limite la sensibilité d'Advanced LIGO dans sa bande médiane autour de 100 Hz ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Le bruit thermique brownien dans les revêtements des miroirs",
+          "La dilatation thermo-élastique dans le substrat de la séparatrice",
+          "Les turbulences convectives du gaz dans l'enceinte sous vide",
+          "Le bruit électrique de Johnson-Nyquist des câbles de photodiodes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quel système actif compense l'effet de lentille thermique causé par l'absorption du laser dans les miroirs d'Advanced LIGO ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Le système de compensation thermique à anneaux chauffants et lasers CO2",
+          "Un circuit cryogénique à circulation d'azote liquide entourant les optiques",
+          "Des souffleurs d'hélium froid à haute vitesse projetés sur les faces des miroirs",
+          "Des pastilles de refroidissement thermoélectrique collées sur les bords des optiques"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quelle structure d'isolation mécanique équipe l'interféromètre européen Virgo pour filtrer le bruit sismique à basse fréquence ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Le superatténuateur à pendule inversé",
+          "Un coussin supraconducteur à piégeage de flux",
+          "Un réseau d'aimants permanents de Halbach",
+          "Un palier d'air pneumatique à haute pression"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quels sont les deux processus de bruit complémentaires qui composent le bruit quantique total dans un interféromètre ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le bruit de grenaille de photons et le bruit de pression de radiation",
+          "Le bruit de Johnson-Nyquist et le bruit de Barkhausen",
+          "Le bruit d'instabilité de phase et le bruit de scintillement",
+          "Le bruit de courant d'obscurité et le bruit de recombinaison"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Comment le bruit de grenaille de photons évolue-t-il avec la puissance laser circulant dans les cavités ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Il diminue inversement à la racine carrée de la puissance laser",
+          "Il augmente proportionnellement à la racine carrée de la puissance",
+          "Il demeure rigoureusement indépendant de la puissance circulante",
+          "Il diminue inversement au carré de la puissance du faisceau laser"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Comment le bruit quantique de pression de radiation évolue-t-il avec la puissance laser circulant dans les cavités ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Il augmente proportionnellement à la racine carrée de la puissance laser",
+          "Il diminue inversement à la racine carrée de la puissance du faisceau",
+          "Il est rigoureusement indépendant de la puissance laser circulant en cavité",
+          "Il s'annule complètement quand la puissance laser dépasse un mégawatt"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quel seuil quantique théorique représente le compromis optimal entre bruit de grenaille et bruit de pression de radiation ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "La limite quantique standard",
+          "La limite de masse de Chandrasekhar",
+          "La limite thermodynamique de Landauer",
+          "La borne informationnelle de Bekenstein"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel état optique non classique est injecté dans le port sombre des interféromètres pour dépasser la limite quantique standard ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Des états comprimés du vide de la lumière",
+          "Des paires d'électrons de conduction intriqués",
+          "Des impulsions cohérentes de rayons X synchrotron",
+          "Des polaritons créés par diffusion Raman stimulée"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Comment les états de vide comprimé réduisent-ils l'incertitude quantique de mesure dans un interféromètre ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "En réduisant l'incertitude de phase au prix d'une incertitude d'amplitude accrue sur la quadrature conjuguée",
+          "En supprimant totalement les fluctuations quantiques sur toutes les variables optiques observables",
+          "En refroidissant l'état de vide optique jusqu'au zéro absolu de la température thermodynamique",
+          "En transformant des photons virtuels du vide en particules réelles au cœur de la cavité optique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quel composant optique a été intégré lors de la campagne d'observation O4 pour produire une compression dépendante de la fréquence ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Une longue cavité optique de filtrage",
+          "Une cellule à milieu non linéaire de Kerr",
+          "Un réseau de cellules électro-optiques de Pockels",
+          "Un résonateur en anneau à prismes dispersifs"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quel cristal non linéaire est couramment utilisé dans les oscillateurs paramétriques optiques pour fabriquer la lumière comprimée ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Le titanate de potassium et de titanyle à polarisation périodique",
+          "Le substrat céramique en titanate de baryum",
+          "Le cristal optique en niobate de lithium pur",
+          "Le cristal non linéaire en borate de baryum bêta"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel composant optique est placé devant les photodiodes de sortie pour éliminer les modes spatiaux d'ordre supérieur parasites ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Une cavité de filtrage du mode de sortie",
+          "Un rotateur à isolateur optique de Faraday",
+          "Un modulateur acousto-optique de fréquence",
+          "Un élargisseur de faisceau à sténopé spatial"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quelle technique de modulation est universellement employée pour asservir la longueur des cavités et stabiliser la fréquence laser ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "La technique de Pound-Drever-Hall",
+          "La méthode des champs oscillants séparés de Ramsey",
+          "La méthode d'intensité de Hanbury Brown et Twiss",
+          "La méthode d'imagerie par contraste de phase de Zernike"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Dans quelles localités des États-Unis les deux observatoires jumeaux d'Advanced LIGO sont-ils implantés ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "À Hanford dans l'État de Washington et à Livingston en Louisiane",
+          "À Boulder au Colorado et à Cambridge dans le Massachusetts",
+          "À Pasadena en Californie et à Ithaca dans l'État de New York",
+          "À Green Bank en Virginie-Occidentale et à Socorro au Nouveau-Mexique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quelle est la distance approximative à vol d'oiseau séparant les deux détecteurs Advanced LIGO ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Environ trois mille kilomètres",
+          "Environ cinq cents kilomètres",
+          "Environ huit mille kilomètres",
+          "Environ mille kilomètres"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel est le retard temporel maximal de propagation de la lumière entre les sites LIGO de Hanford et de Livingston ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Environ dix millisecondes",
+          "Environ cent millisecondes",
+          "Environ une milliseconde",
+          "Environ cinq cents millisecondes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quel détecteur souterrain d'ondes gravitationnelles au Japon utilise des miroirs en saphir cryogénique pour réduire le bruit thermique ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "KAGRA",
+          "TAMA 300",
+          "Super-Kamiokande",
+          "KamLAND"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "À quelle température cryogénique les masses tests en saphir de KAGRA sont-elles refroidies dans leurs cryostats ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Environ vingt kelvins",
+          "Environ soixante-dix-sept kelvins",
+          "Environ quatre kelvins",
+          "Environ deux cents kelvins"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quel interféromètre germano-britannique près de Hanovre a été le banc d'essai pionnier des suspensions en silice et du squeezing ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "GEO600",
+          "TAMA 300",
+          "MiniGRAIL",
+          "EXPLORER"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel est le bénéfice scientifique majeur d'un réseau mondial de trois interféromètres ou plus fonctionnant de concert ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Il permet une triangulation précise de la position céleste et lève la dégénérescence de polarisation",
+          "Il supprime la nécessité technique de stabiliser la fréquence laser contre la dérive thermique",
+          "Il multiplie la longueur physique des bras sous vide par le nombre total de détecteurs associés",
+          "Il empêche l'expansion cosmique de décaler la forme d'onde vers le rouge pendant son trajet"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "À quelle date exacte la première détection directe d'ondes gravitationnelles, appelée GW150914, a-t-elle été enregistrée par LIGO ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Le quatorze septembre deux mille quinze",
+          "Le dix-sept août deux mille dix-sept",
+          "Le vingt-cinq décembre deux mille quinze",
+          "Le trois octobre deux mille seize"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quelles étaient les masses initiales approximatives des deux trous noirs stellaires impliqués dans l'événement historique GW150914 ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Environ trente-six et vingt-neuf masses solaires",
+          "Environ dix et huit masses solaires",
+          "Environ quatre-vingts et soixante-dix masses solaires",
+          "Environ un virgule quatre et un virgule trois masse solaire"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Qui a reçu le prix Nobel de physique en 2017 pour des contributions décisives au détecteur LIGO et à l'observation des ondes gravitationnelles ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Rainer Weiss, Kip Thorne et Barry Barish",
+          "Russell Hulse, Joseph Taylor et Jocelyn Bell",
+          "Stephen Hawking, Roger Penrose et Roy Kerr",
+          "Alain Aspect, Anton Zeilinger et John Clauser"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel événement mémorable du 17 août 2017 a inauguré l'astronomie multi-messagers associant ondes gravitationnelles et lumière ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "GW170817",
+          "GW150914",
+          "GW190521",
+          "GW190814"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quelle contrepartie électromagnétique a été détectée par des télescopes spatiaux 1,7 seconde après le signal gravitationnel GW170817 ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Un sursaut gamma court désigné GRB 170817A",
+          "Un sursaut géant de magnétar émetteur gamma doux",
+          "Un sursaut radio rapide extragalactique brillant",
+          "Un choc d'émergence ultraviolet de supernova à effondrement"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quel phénomène transitoire optique et infrarouge, alimenté par la désintégration d'éléments lourds du processus r, a accompagné GW170817 ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "La kilonova AT2017gfo",
+          "La supernova SN 1987A",
+          "La nova récurrente RS Ophiuchi",
+          "La nova rouge lumineuse V1309 Scorpii"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quelle contrainte sur la vitesse de la gravité la comparaison des temps d'arrivée des ondes et des photons de GW170817 a-t-elle établie ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Elle est égale à la vitesse de la lumière à environ dix puissance moins quinze près",
+          "Elle est strictement trois fois plus rapide que la lumière dans le vide",
+          "Elle présente une forte dispersion quantique dépendante de l'énergie",
+          "Elle dévie d'environ cinq pour cent par rapport à la vitesse de la lumière"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Pourquoi les coalescences de binaires compactes sont-elles qualifiées de « sirènes standards » en cosmologie observationnelle ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Leurs formes d'onde fournissent directement la distance de luminosité absolue sans échelle des distances cosmiques",
+          "Leurs impulsions radio régulières agissent comme des horloges atomiques de référence dans les vides cosmiques",
+          "Leurs lentilles gravitationnelles amplifient les quasars d'arrière-plan à des décalages vers le rouge connus",
+          "Leurs flux de neutrinos calibrent les luminosités thermiques standards sur des distances cosmologiques"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quel grand observatoire spatial d'ondes gravitationnelles est développé par l'ESA et la NASA pour un lancement vers le milieu des années 2030 ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "LISA",
+          "Hubble",
+          "James Webb",
+          "Chandra"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quelle est la configuration de la constellation et la longueur des bras de la future mission spatiale LISA ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Un triangle équilatéral de trois satellites avec des bras de deux virgule cinq millions de kilomètres",
+          "Une constellation en L de deux satellites avec des bras de cent mille kilomètres",
+          "Un alignement linéaire de trois sondes suivant la Terre avec cinquante mille kilomètres d'écart",
+          "Un carré en orbite lunaire formé de quatre sondes séparées de dix millions de kilomètres"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quelle bande de fréquences d'ondes gravitationnelles l'observatoire spatial LISA explorera-t-il principalement ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Le régime du millihertz entre zéro virgule un millihertz et zéro virgule un hertz",
+          "Le régime des fréquences audio entre dix hertz et dix kilohertz",
+          "Le domaine des micro-ondes entre un et dix gigahertz",
+          "Le régime du nanohertz entre un et cent nanohertz"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quelle méthode observationnelle utilisée par NANOGrav et ses partenaires a mis en évidence un fond à l'échelle du nanohertz en 2023 ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Des réseaux de chronométrage de pulsars surveillant un ensemble de pulsars millisecondes",
+          "Des réflecteurs laser lunaires mesurant des variations submillimétriques de la distance Terre-Lune",
+          "Des gyroscopes laser en anneau souterrains enregistrant la rotation terrestre avec haute précision",
+          "Des liaisons Doppler de poursuite de sondes spatiales en orbite autour de Saturne et Jupiter"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quelle courbe caractéristique de corrélation spatiale signe de façon irréfutable un fond stochastique dans un réseau de pulsars ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "La courbe de corrélation de Hellings-Downs",
+          "La courbe différentielle quadripolaire d'Oort",
+          "Le diagramme d'expansion de Hubble-Lemaître",
+          "Le profil d'assombrissement au centre d'Eddington"
         ]
       }
     ]

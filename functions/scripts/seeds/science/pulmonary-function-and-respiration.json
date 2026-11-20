@@ -1,1106 +1,1111 @@
 {
   "name": "Pulmonary Function & Respiration",
+  "nameFr": "Fonction Pulmonaire et Échanges Gazeux",
   "slug": "pulmonary-function-and-respiration",
   "category": "science",
+  "tags": [
+    "medicine",
+    "respiration"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.639Z",
+  "created_at": "2026-11-19T03:12:46.766Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Roughly how many alveoli do the two lungs of an adult contain?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "About 400 million",
+        "About 4 million",
+        "About 40 billion",
+        "About 40 thousand"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Spread out flat, the gas-exchange surface of an adult's alveoli would cover roughly what area?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "About 70 square metres",
+        "About 7 square metres",
+        "About 700 square metres",
+        "About 2 square metres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "How many lobes does the human right lung have?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Three",
+        "Two",
+        "Four",
+        "Five"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What is the hollow in the left lung that makes room for the heart called?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "The cardiac notch",
+        "The hilum",
+        "The oblique fissure",
+        "The costal groove"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "What shape are the cartilage rings that hold the trachea open?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "C-shaped, open at the back",
+        "Complete closed circles",
+        "Tight spiral coils",
+        "Flat overlapping plates"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "What is the name of the ridge where the trachea splits into the two main bronchi?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "The carina",
+        "The glottis",
+        "The uvula",
+        "The isthmus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "An inhaled peanut is most likely to lodge in which airway?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The right main bronchus",
+        "The left main bronchus",
+        "The nasopharynx",
+        "The oesophagus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "What are the narrow airways that have no cartilage in their walls and lead to the alveoli?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Bronchioles",
+        "Lobar bronchi",
+        "Main bronchi",
+        "Eustachian tubes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Which scroll-shaped bony shelves inside the nose warm and humidify incoming air?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "The nasal conchae",
+        "The adenoids",
+        "The vomer plates",
+        "The tonsils"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "What name is given to the system of beating cilia that sweeps mucus and trapped dust up toward the throat?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "The mucociliary escalator",
+        "The cough reflex",
+        "Bronchial peristalsis",
+        "The lymphatic drain"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What normally fills the narrow space between the two layers of the pleura?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "A thin film of fluid",
+        "Air at outside pressure",
+        "A layer of fat",
+        "Loose cartilage"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Which cartilage of the larynx is the only one to form a complete ring around the airway?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "The cricoid cartilage",
+        "The thyroid cartilage",
+        "The arytenoid cartilage",
+        "The epiglottic cartilage"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Which very thin cells cover most of the alveolar surface across which gases diffuse?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Type I pneumocytes",
+        "Type II pneumocytes",
+        "Goblet cells",
+        "Club cells"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Which immune cells, nicknamed 'dust cells', patrol the alveoli and engulf inhaled particles?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Alveolar macrophages",
+        "Mast cells",
+        "Bronchus-associated plasma cells",
+        "Kupffer cells"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Roughly how thick is the barrier separating air in an alveolus from the blood?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "About half a micrometre",
+        "About half a millimetre",
+        "About five millimetres",
+        "About ten micrometres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Which gas law explains why expanding the chest draws air into the lungs?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Boyle's law",
+        "Charles's law",
+        "Henry's law",
+        "Graham's law"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What mainly drives breathing out during quiet, resting breathing?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Passive elastic recoil of the lungs",
+        "Contraction of the diaphragm",
+        "Contraction of the abdominal muscles",
+        "Contraction of the external intercostals"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Which muscles between the ribs lift and widen the rib cage during inhalation?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "The external intercostals",
+        "The internal intercostals",
+        "The pectoralis minor",
+        "The serratus posterior inferior"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which neck muscles are recruited as accessory muscles during hard, forced inhalation?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "The sternocleidomastoids and scalenes",
+        "The internal intercostals",
+        "The rectus abdominis and obliques",
+        "The masseter and temporalis jaw muscles"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "A hiccup is a sudden spasm of the diaphragm that is abruptly cut short by the closing of what?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "The vocal cords",
+        "The soft palate",
+        "The oesophageal sphincter",
+        "The nostrils"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "In 1959, Mary Ellen Avery showed that premature babies with respiratory distress syndrome lack what in their lungs?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Surfactant",
+        "Elastic fibres",
+        "Mucus",
+        "Cilia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which law, linking pressure to surface tension and radius, explains why small alveoli would collapse without surfactant?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "The law of Laplace",
+        "Fick's law",
+        "Poiseuille's law",
+        "Dalton's law"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What is the normal resting breathing rate of a healthy adult?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "About 12 to 20 breaths per minute",
+        "About 2 to 4 breaths per minute",
+        "About 40 to 60 breaths per minute",
+        "About 80 to 100 breaths per minute"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "What is a pneumothorax?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Air in the pleural space",
+        "Fluid inside the alveoli",
+        "Inflammation of the bronchi",
+        "A clot in a lung artery"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Roughly how much air does an adult move in a normal resting breath, the tidal volume?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "About 500 millilitres",
+        "About 50 millilitres",
+        "About 2 litres",
+        "About 5 litres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "Which instrument measures how much air a person can breathe in and out?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "A spirometer",
+        "A sphygmomanometer",
+        "A manometer",
+        "An audiometer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What is the air that always stays in the lungs, even after the most forceful exhalation, called?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The residual volume",
+        "The tidal volume",
+        "The reserve capacity",
+        "The vital capacity"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "What is the largest volume of air a person can breathe out after taking the deepest possible breath?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "The vital capacity",
+        "The total lung capacity",
+        "The tidal volume",
+        "The minute ventilation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What is a typical vital capacity for a healthy young adult man?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "About 4 to 5 litres",
+        "About 1 litre",
+        "About 10 litres",
+        "About 20 litres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "In spirometry, what does FEV1 stand for?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Forced expiratory volume in one second",
+        "Full exhaled volume at first breath",
+        "Forced exchange velocity of oxygen",
+        "Final expiratory volume after one minute"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "A low ratio of FEV1 to forced vital capacity typically points to which kind of lung disease?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "An obstructive disease",
+        "A restrictive disease",
+        "A vascular disease",
+        "A pleural infection"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "About how much of each resting breath stays in the conducting airways and never reaches the alveoli?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "About 150 millilitres",
+        "About 15 millilitres",
+        "About 1.5 litres",
+        "About 3 litres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "What does a fingertip pulse oximeter estimate besides the pulse?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "The oxygen saturation of haemoglobin",
+        "The carbon dioxide in exhaled air",
+        "The carbon dioxide level in exhaled air",
+        "The blood glucose level"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "Which simple handheld device do asthma patients blow into to track how fast they can expel air?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "A peak flow meter",
+        "A spacer chamber",
+        "A nebuliser",
+        "A capnograph"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "By which process do oxygen and carbon dioxide cross the alveolar wall?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Passive diffusion",
+        "Active transport",
+        "Osmosis",
+        "Endocytosis"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Which law states that gas diffusion speeds up with a larger surface area and slows with a thicker membrane?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Fick's law",
+        "Hooke's law",
+        "Graham's law",
+        "Ohm's law"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What is the partial pressure of oxygen in dry air at sea level?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "About 160 mmHg",
+        "About 16 mmHg",
+        "About 760 mmHg",
+        "About 40 mmHg"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "How many oxygen molecules can a single haemoglobin molecule carry?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Four",
+        "One",
+        "Two",
+        "Eight"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Roughly what share of the oxygen in arterial blood is bound to haemoglobin rather than dissolved in plasma?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "About 98 percent",
+        "About 50 percent",
+        "About 10 percent",
+        "About 70 percent"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "How does haemoglobin's affinity for carbon monoxide compare with its affinity for oxygen?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "About 200 to 250 times greater",
+        "About twice as great",
+        "About 20 times greater",
+        "About 5,000 times greater"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Why can a fetus draw oxygen from its mother's blood across the placenta?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Fetal haemoglobin binds oxygen more tightly",
+        "Fetal blood flows faster than maternal blood",
+        "The placenta pumps oxygen actively",
+        "The fetus breathes amniotic fluid"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Which oxygen-storing protein is especially abundant in the muscles of seals and whales?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Myoglobin",
+        "Ferritin",
+        "Collagen",
+        "Albumin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Christian Bohr, who showed in 1904 that carbon dioxide helps haemoglobin release oxygen, was the father of which physicist?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Niels Bohr",
+        "Max Born",
+        "Werner Heisenberg",
+        "Wolfgang Pauli"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "What is the bluish tinge of the skin and lips caused by poorly oxygenated blood called?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Cyanosis",
+        "Jaundice",
+        "Pallor",
+        "Erythema"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Contrary to a popular belief, what colour is deoxygenated human blood?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Dark red",
+        "Blue",
+        "Green",
+        "Black"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Which copper-based pigment carries oxygen in octopuses and horseshoe crabs, making their blood blue?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Haemocyanin",
+        "Haemoglobin",
+        "Chlorocruorin",
+        "Haemerythrin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "In a healthy person, what is the main chemical trigger of the urge to breathe?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "A rise in blood carbon dioxide",
+        "A fall in blood oxygen",
+        "A rise in blood glucose",
+        "A fall in core body temperature"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Where are the main peripheral chemoreceptors that sense low blood oxygen located?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "In the carotid bodies",
+        "In the carotid sinus",
+        "In the pineal gland",
+        "In the adrenal glands"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Which reflex uses stretch receptors in the lungs to stop them from over-inflating?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "The Hering–Breuer reflex",
+        "The Bainbridge reflex",
+        "The Moro reflex",
+        "The Babinski reflex"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Why is hyperventilating before a breath-hold dive dangerous?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "It masks the urge to breathe as oxygen falls",
+        "It fills the lungs with nitrogen",
+        "It triggers decompression sickness on surfacing",
+        "It makes the diver sink faster"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "In 2009, French freediver Stéphane Mifsud set a static breath-hold record of roughly how long?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "About 11 minutes",
+        "About 2 minutes",
+        "About 5 minutes",
+        "About 30 minutes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Congenital central hypoventilation syndrome, in which automatic breathing fails during sleep, is nicknamed after which water nymph?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Ondine",
+        "Calypso",
+        "Echo",
+        "Arethusa"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "At the summit of Everest, the air pressure is roughly what fraction of that at sea level?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "About one third",
+        "About two thirds",
+        "About one tenth",
+        "About one hundredth"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "What percentage of the air at the top of Everest is oxygen?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "About 21 percent, as at sea level",
+        "About 7 percent",
+        "About 1 percent",
+        "About 14 percent"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Why do many endurance athletes follow the 'live high, train low' strategy?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "To gain red cells yet still train hard",
+        "To lose body weight faster",
+        "To strengthen legs on steep slopes",
+        "To escape summer heat"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "A variant of the EPAS1 gene that helps Tibetans live at high altitude was likely inherited from which archaic humans?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "The Denisovans",
+        "The Neanderthals",
+        "Homo erectus",
+        "Homo floresiensis"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "At cruising height, airliner cabins are typically pressurised to the equivalent of what altitude?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Up to about 2,400 metres",
+        "Sea level",
+        "About 5,000 metres",
+        "About 8,000 metres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which bird is famed for migrating over the Himalayas, flying at altitudes where the air holds a fraction of sea-level oxygen?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "The bar-headed goose",
+        "The greylag goose",
+        "The barnacle goose",
+        "The snow goose"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What is the body's first quick response to arriving at high altitude?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Breathing faster and deeper",
+        "Making more red blood cells",
+        "Growing new alveoli",
+        "Lowering body temperature"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "Which French physiologist's 1878 book La Pression barométrique laid the foundations of altitude and diving physiology?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Paul Bert",
+        "Claude Bernard",
+        "Étienne-Jules Marey",
+        "Charles Richet"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Which change is a hallmark of the mammalian dive reflex when the face is plunged into cold water?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "A slowing of the heart rate",
+        "A rise in heart rate",
+        "Rapid shallow breathing",
+        "Widening of limb blood vessels"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "What popular nickname, used by Jacques Cousteau, describes nitrogen narcosis?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "The rapture of the deep",
+        "The bends",
+        "High-pressure nervous syndrome",
+        "The silent killer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What causes decompression sickness in divers who surface too quickly?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Nitrogen bubbles forming in the body",
+        "Oxygen poisoning of the brain",
+        "Carbon dioxide building up in the blood",
+        "Seawater entering the lungs"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Which Scottish physiologist devised the first staged decompression tables for the Royal Navy in 1908?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "John Scott Haldane",
+        "Joseph Black",
+        "Paul Bert",
+        "John Hunter"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Which chief engineer of the Brooklyn Bridge was left disabled by caisson disease?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Washington Roebling",
+        "John A. Roebling",
+        "Gustave Eiffel",
+        "James Eads"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which gas law explains why more nitrogen dissolves in a diver's blood at depth?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "Henry's law",
+        "Charles's law",
+        "Avogadro's law",
+        "Hooke's law"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Roughly how deep must a diver descend in seawater for the pressure to rise by one atmosphere?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "About 10 metres",
+        "About 1 metre",
+        "About 50 metres",
+        "About 100 metres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Why do very deep technical divers breathe gas mixtures containing helium?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "To avoid nitrogen narcosis",
+        "To keep their voices clear",
+        "To stay warm in cold water",
+        "To float more easily"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "What is the standard treatment for a diver with decompression sickness?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Recompression in a hyperbaric chamber",
+        "A rapid return to depth without gas",
+        "Breathing helium at the surface",
+        "Bed rest and antibiotics"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "The Bajau 'sea nomads' of Southeast Asia have evolved an enlarged version of which organ that aids their long dives?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "The spleen",
+        "The liver",
+        "The heart",
+        "The thyroid"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Why must scuba divers never hold their breath while ascending?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The expanding air can rupture the lungs",
+        "It wastes the air supply",
+        "It raises the risk of narcosis",
+        "It makes the ascent dangerously slow and long"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "How does salbutamol, the common blue reliever inhaler, ease an asthma attack?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "By relaxing airway smooth muscle",
+        "By killing airway bacteria",
+        "By thinning the blood",
+        "By dissolving the mucus plugs in the airways"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "Which two conditions are traditionally grouped under COPD?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Emphysema and chronic bronchitis",
+        "Asthma and pneumonia",
+        "Tuberculosis and silicosis",
+        "Pleurisy and lung cancer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "In emphysema, what happens to the alveoli?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Their walls break down into larger spaces",
+        "They fill with pus",
+        "They harden with deposits of calcium salts",
+        "They multiply in number"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which inherited protein deficiency can cause emphysema even in people who have never smoked?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Alpha-1 antitrypsin deficiency",
+        "Lactase deficiency",
+        "G6PD deficiency",
+        "Factor VIII deficiency"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Which two British researchers published a landmark 1950 study linking cigarette smoking to lung cancer?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Richard Doll and Austin Bradford Hill",
+        "Howard Florey and Ernst Chain",
+        "Frederick Banting and Charles Herbert Best",
+        "James Watson and Francis Crick"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "Which German physician identified the bacterium that causes tuberculosis in 1882?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Robert Koch",
+        "Paul Ehrlich",
+        "Rudolf Virchow",
+        "Emil von Behring"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "The BCG vaccine against tuberculosis is named after which two French scientists?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Albert Calmette and Camille Guérin",
+        "Louis Pasteur and Émile Roux",
+        "Charles Nicolle and Jules Bordet",
+        "Alexandre Yersin and Émile Duclaux"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Under which old name was pulmonary tuberculosis widely known in the 19th century?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Consumption",
+        "Dropsy",
+        "Ague",
+        "Quinsy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Which bacterium is the most common cause of pneumonia caught in the community?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Streptococcus pneumoniae",
+        "Escherichia coli",
+        "Staphylococcus epidermidis",
+        "Clostridium difficile"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which simple test diagnoses cystic fibrosis by measuring the salt in a body fluid?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "The sweat test",
+        "The saliva test",
+        "The tear test",
+        "The urine dipstick"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "'Black lung' disease mainly affects workers in which industry?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Coal mining",
+        "Textile weaving",
+        "Steel smelting",
+        "Fishing"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Asbestos exposure is the main cause of mesothelioma, a cancer that most often arises in which tissue?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The pleura",
+        "The bone marrow",
+        "The pancreas",
+        "The skin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Which high-pitched whistling sound on breathing out is typical of an asthma attack?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Wheezing",
+        "Stridor",
+        "Crackles",
+        "Snoring"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Which Harvard engineer built the first practical iron lung in 1928 with Louis Agassiz Shaw?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Philip Drinker",
+        "John Haven Emerson",
+        "Forrest Bird",
+        "Willem Kolff"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "How does an iron lung make a paralysed patient breathe?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "By lowering the pressure around the body",
+        "By pumping air down the trachea",
+        "By electrically stimulating the diaphragm",
+        "By delivering pure oxygen"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which disease filled hospital wards with iron lungs in the mid-20th century?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Poliomyelitis",
+        "Tuberculosis",
+        "Diphtheria",
+        "Smallpox"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "In which city's 1952 polio epidemic did students hand-ventilate patients for weeks, giving birth to modern intensive care?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Copenhagen",
+        "Stockholm",
+        "Boston",
+        "Paris"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "In 1974, which American surgeon described the abdominal thrust technique for rescuing choking victims?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "Henry Heimlich",
+        "Michael DeBakey",
+        "Charles Drew",
+        "Peter Safar"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Which surgeon performed the first human lung transplant, in Mississippi in 1963?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "James Hardy",
+        "Christiaan Barnard",
+        "Joseph Murray",
+        "Norman Shumway"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What makes fish gills so efficient at extracting oxygen from water?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Water and blood flow in opposite directions",
+        "Gills pump oxygen actively into blood",
+        "Water is swallowed and absorbed by the gut",
+        "Gill blood carries no haemoglobin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "What is unusual about the airflow through a bird's lungs?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "It flows in one direction only",
+        "It stops completely in flight",
+        "It enters through the skin",
+        "It is pushed by the heart"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "How many complete breathing cycles does it take for one breath of air to pass right through a bird's respiratory system?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Two",
+        "One",
+        "Four",
+        "Six"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "Which large family of salamanders has no lungs at all and breathes through its skin and mouth lining?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "The plethodontids",
+        "The salamandrids",
+        "The ambystomatids",
+        "The cryptobranchids"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which African fish survives dry seasons sealed in a mucus cocoon in the mud, breathing air with lungs?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The lungfish",
+        "The coelacanth",
+        "The bichir",
+        "The tilapia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Which organ of bony fish shares its evolutionary origin with the lungs?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "The swim bladder",
+        "The lateral line",
+        "The gill rakers",
+        "The pyloric caeca"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "How do frogs push air into their lungs?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "By pumping it with the floor of the mouth",
+        "By contracting a diaphragm",
+        "By moving their ribs",
+        "By absorbing it all through their moist skin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which marine mammal holds the records for the deepest and longest dives documented as of 2020?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Cuvier's beaked whale",
+        "The sperm whale",
+        "The southern elephant seal",
+        "The emperor penguin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Unlike human freedivers, what do many seals do just before a deep dive?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Breathe out",
+        "Take a huge breath",
+        "Swallow seawater",
+        "Hyperventilate for minutes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "Which group of vertebrates is the only one with a true muscular diaphragm?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Mammals",
+        "Birds",
+        "Reptiles",
+        "Amphibians"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Combien d'alvéoles les deux poumons d'un adulte contiennent-ils environ ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Environ 400 millions",
+          "Environ 4 millions",
+          "Environ 40 milliards",
+          "Environ 40 000"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Mise à plat, la surface d'échange gazeux des alvéoles d'un adulte couvrirait environ quelle superficie ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Environ 70 mètres carrés",
+          "Environ 7 mètres carrés",
+          "Environ 700 mètres carrés",
+          "Environ 2 mètres carrés"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Combien de lobes compte le poumon droit humain ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Trois",
+          "Deux",
+          "Quatre",
+          "Cinq"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Comment appelle-t-on le creux du poumon gauche qui fait place au cœur ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "L'incisure cardiaque",
+          "Le hile",
+          "La scissure oblique",
+          "La gouttière costale"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quelle forme ont les anneaux cartilagineux qui maintiennent la trachée ouverte ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "En forme de C, ouverts à l'arrière",
+          "Des cercles complets et fermés",
+          "Des spirales serrées",
+          "Des plaques plates qui se chevauchent"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Comment s'appelle l'éperon où la trachée se divise en deux bronches principales ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "La carène",
+          "La glotte",
+          "La luette",
+          "L'isthme"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Une cacahuète inhalée a le plus de chances de se loger dans quel conduit ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La bronche principale droite",
+          "La bronche principale gauche",
+          "Le nasopharynx",
+          "L'œsophage"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Comment appelle-t-on les voies aériennes étroites, sans cartilage dans leur paroi, qui mènent aux alvéoles ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Les bronchioles",
+          "Les bronches lobaires",
+          "Les bronches principales",
+          "Les trompes d'Eustache"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quelles lames osseuses enroulées à l'intérieur du nez réchauffent et humidifient l'air inspiré ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Les cornets nasaux",
+          "Les végétations adénoïdes",
+          "Les lames du vomer",
+          "Les amygdales"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quel nom donne-t-on au système de cils battants qui fait remonter le mucus et les poussières piégées vers la gorge ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "L'escalator mucociliaire",
+          "Le réflexe de toux",
+          "Le péristaltisme bronchique",
+          "Le drainage lymphatique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Qu'est-ce qui remplit normalement l'espace étroit entre les deux feuillets de la plèvre ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Une mince pellicule de liquide",
+          "De l'air à la pression extérieure",
+          "Une couche de graisse",
+          "Du cartilage lâche"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quel cartilage du larynx est le seul à former un anneau complet autour des voies aériennes ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Le cartilage cricoïde",
+          "Le cartilage thyroïde",
+          "Le cartilage aryténoïde",
+          "Le cartilage épiglottique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quelles cellules très minces recouvrent l'essentiel de la surface alvéolaire à travers laquelle diffusent les gaz ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Les pneumocytes de type I",
+          "Les pneumocytes de type II",
+          "Les cellules caliciformes",
+          "Les cellules de Club"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quelles cellules immunitaires, surnommées « cellules à poussière », patrouillent dans les alvéoles et avalent les particules inhalées ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Les macrophages alvéolaires",
+          "Les mastocytes",
+          "Les plasmocytes associés aux bronches",
+          "Les cellules de Kupffer"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quelle est l'épaisseur approximative de la barrière qui sépare l'air d'une alvéole du sang ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Environ un demi-micromètre",
+          "Environ un demi-millimètre",
+          "Environ cinq millimètres",
+          "Environ dix micromètres"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quelle loi des gaz explique pourquoi l'expansion de la cage thoracique fait entrer l'air dans les poumons ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "La loi de Boyle-Mariotte",
+          "La loi de Charles",
+          "La loi de Henry",
+          "La loi de Graham"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Qu'est-ce qui produit principalement l'expiration lors d'une respiration calme, au repos ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Le retour élastique passif des poumons",
+          "La contraction du diaphragme",
+          "La contraction des muscles abdominaux",
+          "La contraction des intercostaux externes"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quels muscles situés entre les côtes soulèvent et élargissent la cage thoracique lors de l'inspiration ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Les intercostaux externes",
+          "Les intercostaux internes",
+          "Le petit pectoral",
+          "Le dentelé postérieur inférieur"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quels muscles du cou sont recrutés comme muscles accessoires lors d'une inspiration forcée ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Les sterno-cléido-mastoïdiens et les scalènes",
+          "Les intercostaux internes",
+          "Le grand droit et les obliques",
+          "Les masséters et les muscles temporaux de la mâchoire"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Le hoquet est un spasme soudain du diaphragme brusquement interrompu par la fermeture de quoi ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Les cordes vocales",
+          "Le voile du palais",
+          "Le sphincter de l'œsophage",
+          "Les narines"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "En 1959, Mary Ellen Avery montra que les prématurés atteints de détresse respiratoire manquent de quoi dans leurs poumons ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "De surfactant",
+          "De fibres élastiques",
+          "De mucus",
+          "De cils"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelle loi, reliant la pression à la tension superficielle et au rayon, explique pourquoi les petites alvéoles s'affaisseraient sans surfactant ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "La loi de Laplace",
+          "La loi de Fick",
+          "La loi de Poiseuille",
+          "La loi de Dalton"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle est la fréquence respiratoire normale d'un adulte en bonne santé au repos ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Environ 12 à 20 cycles par minute",
+          "Environ 2 à 4 cycles par minute",
+          "Environ 40 à 60 cycles par minute",
+          "Environ 80 à 100 cycles par minute"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Qu'est-ce qu'un pneumothorax ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "De l'air dans l'espace pleural",
+          "Du liquide dans les alvéoles",
+          "Une inflammation des bronches",
+          "Un caillot dans une artère pulmonaire"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel volume d'air un adulte déplace-t-il environ lors d'une respiration normale au repos, le volume courant ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Environ 500 millilitres",
+          "Environ 50 millilitres",
+          "Environ 2 litres",
+          "Environ 5 litres"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quel instrument mesure la quantité d'air qu'une personne peut inspirer et expirer ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Un spiromètre",
+          "Un sphygmomanomètre",
+          "Un manomètre",
+          "Un audiomètre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Comment appelle-t-on l'air qui reste toujours dans les poumons, même après l'expiration la plus forcée ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le volume résiduel",
+          "Le volume courant",
+          "La capacité de réserve",
+          "La capacité vitale"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Comment appelle-t-on le plus grand volume d'air qu'une personne peut expirer après avoir pris l'inspiration la plus profonde possible ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "La capacité vitale",
+          "La capacité pulmonaire totale",
+          "Le volume courant",
+          "La ventilation minute"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quelle est la capacité vitale typique d'un jeune homme adulte en bonne santé ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Environ 4 à 5 litres",
+          "Environ 1 litre",
+          "Environ 10 litres",
+          "Environ 20 litres"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "En spirométrie, que désigne le VEMS ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Le volume expiratoire maximal en une seconde",
+          "Le volume expiré au premier souffle",
+          "La vitesse d'échange maximale de l'oxygène",
+          "Le volume expiratoire final après une minute"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Un rapport bas entre le VEMS et la capacité vitale forcée oriente généralement vers quel type de maladie pulmonaire ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Une maladie obstructive",
+          "Une maladie restrictive",
+          "Une maladie vasculaire",
+          "Une infection pleurale"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quelle part de chaque inspiration au repos reste dans les voies de conduction sans jamais atteindre les alvéoles ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Environ 150 millilitres",
+          "Environ 15 millilitres",
+          "Environ 1,5 litre",
+          "Environ 3 litres"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Qu'estime un oxymètre de pouls posé au bout du doigt, en plus du pouls ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "La saturation en oxygène de l'hémoglobine",
+          "Le taux de dioxyde de carbone dans l'air expiré",
+          "La capacité vitale des poumons",
+          "Le taux de glucose sanguin"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Dans quel petit appareil portatif les asthmatiques soufflent-ils pour suivre la vitesse à laquelle ils expulsent l'air ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Un débitmètre de pointe",
+          "Une chambre d'inhalation",
+          "Un nébuliseur",
+          "Un capnographe"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Par quel processus l'oxygène et le dioxyde de carbone traversent-ils la paroi alvéolaire ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La diffusion passive",
+          "Le transport actif",
+          "L'osmose",
+          "L'endocytose"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quelle loi énonce que la diffusion d'un gaz s'accélère avec une surface plus grande et ralentit avec une membrane plus épaisse ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "La loi de Fick",
+          "La loi de Hooke",
+          "La loi de Graham",
+          "La loi d'Ohm"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quelle est la pression partielle de l'oxygène dans l'air sec au niveau de la mer ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Environ 160 mmHg",
+          "Environ 16 mmHg",
+          "Environ 760 mmHg",
+          "Environ 40 mmHg"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Combien de molécules d'oxygène une seule molécule d'hémoglobine peut-elle transporter ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Quatre",
+          "Une",
+          "Deux",
+          "Huit"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quelle part environ de l'oxygène du sang artériel est liée à l'hémoglobine plutôt que dissoute dans le plasma ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Environ 98 %",
+          "Environ 50 %",
+          "Environ 10 %",
+          "Environ 70 %"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Comment l'affinité de l'hémoglobine pour le monoxyde de carbone se compare-t-elle à son affinité pour l'oxygène ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Environ 200 à 250 fois plus grande",
+          "Environ deux fois plus grande",
+          "Environ 20 fois plus grande",
+          "Environ 5 000 fois plus grande"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Pourquoi le fœtus peut-il capter l'oxygène du sang maternel à travers le placenta ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "L'hémoglobine fœtale fixe l'oxygène plus fortement",
+          "Le sang fœtal circule bien plus vite que le sang maternel",
+          "Le placenta pompe activement l'oxygène",
+          "Le fœtus respire le liquide amniotique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quelle protéine de stockage de l'oxygène est particulièrement abondante dans les muscles des phoques et des baleines ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "La myoglobine",
+          "La ferritine",
+          "Le collagène",
+          "L'albumine"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Christian Bohr, qui montra en 1904 que le dioxyde de carbone aide l'hémoglobine à libérer l'oxygène, était le père de quel physicien ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Niels Bohr",
+          "Max Born",
+          "Werner Heisenberg",
+          "Wolfgang Pauli"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Comment appelle-t-on la teinte bleutée de la peau et des lèvres due à un sang mal oxygéné ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "La cyanose",
+          "La jaunisse",
+          "La pâleur",
+          "L'érythème"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Contrairement à une idée répandue, de quelle couleur est le sang humain désoxygéné ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Rouge foncé",
+          "Bleu",
+          "Vert",
+          "Noir"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quel pigment à base de cuivre transporte l'oxygène chez les pieuvres et les limules, rendant leur sang bleu ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "L'hémocyanine",
+          "L'hémoglobine",
+          "La chlorocruorine",
+          "L'hémérythrine"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Chez une personne en bonne santé, quel est le principal déclencheur chimique du besoin de respirer ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Une hausse du dioxyde de carbone sanguin",
+          "Une baisse de l'oxygène sanguin",
+          "Une hausse du glucose sanguin",
+          "Une baisse de la température corporelle centrale"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Où se trouvent les principaux chémorécepteurs périphériques qui détectent un manque d'oxygène dans le sang ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Dans les glomus carotidiens",
+          "Dans le sinus carotidien",
+          "Dans la glande pinéale",
+          "Dans les glandes surrénales"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quel réflexe utilise des récepteurs d'étirement pulmonaires pour empêcher une distension excessive des poumons ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Le réflexe de Hering-Breuer",
+          "Le réflexe de Bainbridge",
+          "Le réflexe de Moro",
+          "Le réflexe de Babinski"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Pourquoi est-il dangereux d'hyperventiler avant une plongée en apnée ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Cela masque l'envie de respirer pendant que l'oxygène chute",
+          "Cela remplit les poumons d'azote",
+          "Cela déclenche un accident de décompression lors de la remontée",
+          "Cela fait couler le plongeur plus vite"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "En 2009, l'apnéiste français Stéphane Mifsud établit un record d'apnée statique d'environ quelle durée ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Environ 11 minutes",
+          "Environ 2 minutes",
+          "Environ 5 minutes",
+          "Environ 30 minutes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Le syndrome d'hypoventilation centrale congénitale, où la respiration automatique cesse pendant le sommeil, porte le surnom de quelle nymphe des eaux ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Ondine",
+          "Calypso",
+          "Écho",
+          "Aréthuse"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Au sommet de l'Everest, la pression de l'air représente environ quelle fraction de celle du niveau de la mer ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Environ un tiers",
+          "Environ deux tiers",
+          "Environ un dixième",
+          "Environ un centième"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quel pourcentage de l'air au sommet de l'Everest est constitué d'oxygène ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Environ 21 %, comme au niveau de la mer",
+          "Environ 7 %",
+          "Environ 1 %",
+          "Environ 14 %"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Pourquoi de nombreux athlètes d'endurance appliquent-ils la stratégie « vivre en haut, s'entraîner en bas » ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Pour gagner des globules rouges sans réduire l'effort",
+          "Pour perdre du poids plus vite",
+          "Pour muscler les jambes en pente",
+          "Pour fuir la chaleur estivale"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Une variante du gène EPAS1 qui aide les Tibétains à vivre en altitude a probablement été héritée de quels humains archaïques ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Les Dénisoviens",
+          "Les Néandertaliens",
+          "Homo erectus",
+          "Homo floresiensis"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "À l'altitude de croisière, la cabine d'un avion de ligne est généralement pressurisée à l'équivalent de quelle altitude ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Jusqu'à environ 2 400 mètres",
+          "Le niveau de la mer",
+          "Environ 5 000 mètres",
+          "Environ 8 000 mètres"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quel oiseau est célèbre pour migrer par-dessus l'Himalaya, à des altitudes où l'air ne contient qu'une fraction de l'oxygène du niveau de la mer ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "L'oie à tête barrée",
+          "L'oie cendrée",
+          "La bernache nonnette",
+          "L'oie des neiges"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quelle est la première réponse rapide de l'organisme à l'arrivée en haute altitude ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Respirer plus vite et plus profondément",
+          "Fabriquer plus de globules rouges",
+          "Développer de nouvelles alvéoles",
+          "Abaisser la température corporelle"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quel physiologiste français posa en 1878, avec son livre La Pression barométrique, les bases de la physiologie de l'altitude et de la plongée ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Paul Bert",
+          "Claude Bernard",
+          "Étienne-Jules Marey",
+          "Charles Richet"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quel changement caractérise le réflexe de plongée des mammifères quand le visage est plongé dans l'eau froide ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Un ralentissement du rythme cardiaque",
+          "Une accélération du rythme cardiaque",
+          "Une respiration rapide et superficielle",
+          "Une dilatation des vaisseaux des membres"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quel surnom populaire, employé par Jacques Cousteau, désigne la narcose à l'azote ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "L'ivresse des profondeurs",
+          "La maladie des caissons",
+          "Le syndrome nerveux des hautes pressions",
+          "Le tueur silencieux"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle est la cause de l'accident de décompression chez les plongeurs qui remontent trop vite ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Des bulles d'azote qui se forment dans le corps",
+          "Une intoxication du cerveau à l'oxygène",
+          "Une accumulation de dioxyde de carbone dans le sang",
+          "De l'eau de mer qui entre dans les poumons"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quel physiologiste écossais conçut en 1908 les premières tables de décompression par paliers pour la Royal Navy ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "John Scott Haldane",
+          "Joseph Black",
+          "Paul Bert",
+          "John Hunter"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quel ingénieur en chef du pont de Brooklyn resta handicapé par la maladie des caissons ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Washington Roebling",
+          "John A. Roebling",
+          "Gustave Eiffel",
+          "James Eads"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quelle loi des gaz explique pourquoi davantage d'azote se dissout dans le sang d'un plongeur en profondeur ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "La loi de Henry",
+          "La loi de Charles",
+          "La loi d'Avogadro",
+          "La loi de Hooke"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "À quelle profondeur environ un plongeur doit-il descendre en mer pour que la pression augmente d'une atmosphère ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Environ 10 mètres",
+          "Environ 1 mètre",
+          "Environ 50 mètres",
+          "Environ 100 mètres"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Pourquoi les plongeurs techniques très profonds respirent-ils des mélanges contenant de l'hélium ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Pour éviter la narcose à l'azote",
+          "Pour garder une voix claire",
+          "Pour rester au chaud en eau froide",
+          "Pour flotter plus facilement"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quel est le traitement de référence d'un plongeur victime d'un accident de décompression ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "La recompression en caisson hyperbare",
+          "Un retour rapide en profondeur sans gaz",
+          "Respirer de l'hélium en surface",
+          "Le repos au lit et des antibiotiques"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Les Bajau, « nomades de la mer » d'Asie du Sud-Est, ont développé une version agrandie de quel organe qui favorise leurs longues plongées ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "La rate",
+          "Le foie",
+          "Le cœur",
+          "La thyroïde"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Pourquoi un plongeur en scaphandre ne doit-il jamais retenir sa respiration en remontant ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "L'air en expansion peut déchirer les poumons",
+          "Cela gaspille sa réserve d'air",
+          "Cela augmente le risque de narcose",
+          "Cela rend la remontée beaucoup trop lente et longue"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Comment le salbutamol, l'inhalateur bleu de secours courant, soulage-t-il une crise d'asthme ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "En relâchant le muscle lisse des bronches",
+          "En tuant les bactéries des bronches",
+          "En fluidifiant le sang",
+          "En dissolvant les bouchons de mucus des voies aériennes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quelles deux affections sont traditionnellement regroupées sous le nom de BPCO ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "L'emphysème et la bronchite chronique",
+          "L'asthme et la pneumonie",
+          "La tuberculose et la silicose",
+          "La pleurésie et le cancer du poumon"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Dans l'emphysème, qu'arrive-t-il aux alvéoles ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Leurs parois se détruisent en espaces plus grands",
+          "Elles se remplissent de pus",
+          "Elles durcissent sous des dépôts de sels de calcium",
+          "Elles se multiplient"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel déficit protéique héréditaire peut provoquer un emphysème même chez des personnes n'ayant jamais fumé ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le déficit en alpha-1 antitrypsine",
+          "Le déficit en lactase",
+          "Le déficit en G6PD",
+          "Le déficit en facteur VIII"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quels deux chercheurs britanniques publièrent en 1950 une étude marquante reliant le tabagisme au cancer du poumon ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Richard Doll et Austin Bradford Hill",
+          "Howard Florey et Ernst Chain",
+          "Frederick Banting et Charles Herbert Best",
+          "James Watson et Francis Crick"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quel médecin allemand identifia en 1882 la bactérie responsable de la tuberculose ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Robert Koch",
+          "Paul Ehrlich",
+          "Rudolf Virchow",
+          "Emil von Behring"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Le vaccin BCG contre la tuberculose porte le nom de quels deux scientifiques français ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Albert Calmette et Camille Guérin",
+          "Louis Pasteur et Émile Roux",
+          "Charles Nicolle et Jules Bordet",
+          "Alexandre Yersin et Émile Duclaux"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Sous quel ancien nom la tuberculose pulmonaire était-elle couramment désignée au XIXe siècle ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "La phtisie",
+          "L'hydropisie",
+          "La fièvre tierce",
+          "L'esquinancie"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quelle bactérie est la cause la plus fréquente des pneumonies contractées en ville ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Streptococcus pneumoniae",
+          "Escherichia coli",
+          "Staphylococcus epidermidis",
+          "Clostridium difficile"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quel test simple diagnostique la mucoviscidose en mesurant le sel d'un liquide corporel ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Le test de la sueur",
+          "Le test salivaire",
+          "Le test des larmes",
+          "La bandelette urinaire"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "La maladie du « poumon noir » touche surtout les travailleurs de quel secteur ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Les mines de charbon",
+          "Le tissage textile",
+          "La sidérurgie",
+          "La pêche"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "L'exposition à l'amiante est la principale cause du mésothéliome, un cancer qui naît le plus souvent dans quel tissu ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La plèvre",
+          "La moelle osseuse",
+          "Le pancréas",
+          "La peau"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quel bruit aigu et sifflant à l'expiration est typique d'une crise d'asthme ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Les sibilants",
+          "Le stridor",
+          "Les crépitants",
+          "Le ronflement"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel ingénieur de Harvard construisit en 1928, avec Louis Agassiz Shaw, le premier poumon d'acier opérationnel ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Philip Drinker",
+          "John Haven Emerson",
+          "Forrest Bird",
+          "Willem Kolff"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Comment un poumon d'acier fait-il respirer un patient paralysé ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "En abaissant la pression autour du corps",
+          "En insufflant de l'air dans la trachée",
+          "En stimulant électriquement le diaphragme",
+          "En délivrant de l'oxygène pur"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle maladie remplit les salles d'hôpital de poumons d'acier au milieu du XXe siècle ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La poliomyélite",
+          "La tuberculose",
+          "La diphtérie",
+          "La variole"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Lors de l'épidémie de polio de 1952 dans quelle ville des étudiants ventilèrent-ils des patients à la main pendant des semaines, donnant naissance à la réanimation moderne ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Copenhague",
+          "Stockholm",
+          "Boston",
+          "Paris"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "En 1974, quel chirurgien américain décrivit la technique de compression abdominale pour secourir les personnes qui s'étouffent ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Henry Heimlich",
+          "Michael DeBakey",
+          "Charles Drew",
+          "Peter Safar"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quel chirurgien réalisa la première greffe de poumon humain, au Mississippi en 1963 ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "James Hardy",
+          "Christiaan Barnard",
+          "Joseph Murray",
+          "Norman Shumway"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Qu'est-ce qui rend les branchies des poissons si efficaces pour extraire l'oxygène de l'eau ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "L'eau et le sang circulent en sens inverse",
+          "Les branchies pompent activement l'oxygène",
+          "L'eau est avalée puis absorbée par l'intestin",
+          "Le sang branchial ne contient pas d'hémoglobine"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Qu'a de particulier la circulation de l'air dans les poumons d'un oiseau ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Elle se fait dans un seul sens",
+          "Elle s'arrête complètement en vol",
+          "Elle entre par la peau",
+          "Elle est poussée par le cœur"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Combien de cycles respiratoires complets faut-il pour qu'une bouffée d'air traverse tout le système respiratoire d'un oiseau ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Deux",
+          "Un",
+          "Quatre",
+          "Six"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quelle grande famille de salamandres est totalement dépourvue de poumons et respire par la peau et la muqueuse buccale ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Les pléthodontidés",
+          "Les salamandridés",
+          "Les ambystomatidés",
+          "Les cryptobranchidés"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel poisson africain survit aux saisons sèches enfermé dans un cocon de mucus dans la boue, en respirant de l'air avec des poumons ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le protoptère",
+          "Le cœlacanthe",
+          "Le polyptère",
+          "Le tilapia"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel organe des poissons osseux partage son origine évolutive avec les poumons ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "La vessie natatoire",
+          "La ligne latérale",
+          "Les branchiospines",
+          "Les caecums pyloriques"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Comment les grenouilles font-elles entrer l'air dans leurs poumons ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "En le pompant avec le plancher buccal",
+          "En contractant un diaphragme",
+          "En bougeant leurs côtes",
+          "En l'absorbant entièrement par leur peau humide"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quel mammifère marin détient les records des plongées les plus profondes et les plus longues documentées en 2020 ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "La baleine à bec de Cuvier",
+          "Le cachalot",
+          "L'éléphant de mer austral",
+          "Le manchot empereur"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Contrairement aux apnéistes humains, que font de nombreux phoques juste avant une plongée profonde ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Ils expirent",
+          "Ils prennent une grande inspiration",
+          "Ils avalent de l'eau de mer",
+          "Ils hyperventilent pendant des minutes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quel groupe de vertébrés est le seul à posséder un véritable diaphragme musculaire ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Les mammifères",
+          "Les oiseaux",
+          "Les reptiles",
+          "Les amphibiens"
         ]
       }
     ]

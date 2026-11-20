@@ -1,15 +1,15 @@
-# Authentic Quiz Pipeline Checkpoint (271 / 1,610)
+# Authentic Quiz Pipeline Checkpoint (295 / 1,610)
 
 ## Date & Session
-- **Date**: 2026-11-04 (previous updates 2026-11-03, 2026-11-02, 2026-11-01, 2026-10-29)
+- **Date**: 2026-11-19 (previous updates 2026-11-18, 2026-11-05, 2026-11-04, 2026-11-03, 2026-11-02, 2026-11-01, 2026-10-29)
 - **Prior Conversation**: `9764b8a2-7f42-4278-8737-94a74edbddd7` ([conversation link](conversation://9764b8a2-7f42-4278-8737-94a74edbddd7))
-- **Current Conversation**: `c295b4fb-6898-4bdd-856e-56b2294087b3` ([conversation link](conversation://c295b4fb-6898-4bdd-856e-56b2294087b3))
+- **Current Conversation**: `9764b8a2-7f42-4278-8737-94a74edbddd7` ([conversation link](conversation://9764b8a2-7f42-4278-8737-94a74edbddd7))
 - **Artifact**: `authentic-quiz-pipeline.md`
 
 ## 1. Checkpoint Status
-- **Total Authentic Quizzes Checkpointed**: **271 / 1,610**
+- **Total Authentic Quizzes Checkpointed**: **295 / 1,610**
 - **Geography Checkpoint**: **230 / 230** (geography complete).
-- **Science Checkpoint**: **38 / 230** (topics 1–38 complete).
+- **Science Checkpoint**: **62 / 230** (topics 1–62 complete).
 - **History**: 1 / 230, **Cinema**: 2 / 230, **Music**: 0 / 230, **Literature**: 0 / 230, **Pop-Culture**: 0 / 230.
 - **Manifest Location**: `functions/scripts/seeds/.authentic-manifest.json`
 - **Catalog Source**: `functions/scripts/catalog-detailed.json`
@@ -62,11 +62,34 @@
   - #37 `mendelian-genetics-and-inheritance` (EN 25%, FR 29%)
   - #38 `climatology-and-paleoclimate-science` (EN 24%, FR 32%)
 
-- **Immediate Next Batch in Science (#39–42 from catalog-detailed.json)**:
-  - #39 `molecular-biology-and-rna-translation`
-  - #40 `pharmacology-and-drug-mechanisms`
-  - #41 `fungi-and-mycology-networks`
-  - #42 `acoustics-and-sound-wave-mechanics`
+- **Science #39–42 (Completed 2026-11-05 via parallel subagents)**:
+  - #39 `molecular-biology-and-rna-translation` (EN 28%, FR 27%)
+  - #40 `pharmacology-and-drug-mechanisms` (EN 27%, FR 26%)
+  - #41 `fungi-and-mycology-networks` (EN 23%, FR 23%)
+  - #42 `acoustics-and-sound-wave-mechanics` (EN 22%, FR 29%)
+
+- **Science #43–46 (Completed 2026-11-05 via parallel subagents)**:
+  - #43 `gravitational-waves-and-interferometry` (EN 23%, FR 19%)
+  - #44 `superconductivity-and-low-temperature-physics` (EN 21%, FR 21%)
+  - #45 `cellular-respiration-and-krebs-cycle` (EN 21%, FR 20%)
+  - #46 `skeletal-and-muscular-biomechanics` (EN 20%, FR 20%)
+
+- **Science #47–54 (Completed 2026-11-18 via 8 parallel subagents, uncommitted)**:
+  - #47 `cardiovascular-and-heart-dynamics` (EN 16%, FR 17%)
+  - #48 `endocrine-system-and-hormonal-balance` (EN 33%, FR 33%)
+  - #49 `digestive-tract-and-nutrient-absorption` (EN 27%, FR 31%)
+  - #50 `pulmonary-function-and-respiration` (EN 30%, FR 22%)
+  - #51 `central-nervous-system-and-synapses` (EN 23%, FR 19%; scoped to spinal cord, reflexes, cranial nerves, synapse structure to avoid neuroscience-and-brain-function)
+  - #52 `renal-filtration-and-electrolyte-balance` (EN 29%, FR 28%)
+  - #53 `cosmology-and-cosmic-microwave-background` (EN 27%, FR 25%; scoped to CMB physics and early universe to avoid astrophysics-and-black-holes)
+  - #54 `comets-asteroids-and-kuiper-belt` (EN 24%, FR 20%)
+  - Sibling physiology quizzes written concurrently swapped out each other's EPO, ADH, diabetes insipidus and acetazolamide questions; check those topics are still asked once if coverage matters.
+
+- **Science #55–62 (Completed 2026-11-19, uncommitted)**: stellar-evolution (EN 20%, FR 23%), dark-matter-energy (24/29), radioactive-decay (19/26), states-of-matter (15/18), acids-bases (27/25), nanotech-carbon (25/25), coordination-complexes (24/21; written as the comprehensive coordination quiz, so the later coordination-chemistry catalog entry is a duplicate), fossil-transitions (26/25). Review fix: Roman telescope question no longer lists SNAP/JDEM-Omega (WFIRST precursor concepts) as wrong answers. Two agents hit the 5-hour usage limit and were resumed with SendMessage.
+
+- **Immediate Next Batch in Science (#63–70 from catalog-detailed.json)**: deep-coral-reefs-and-marine-symbiosis, ornithology-and-avian-aerodynamics, herpetology-reptiles-and-amphibians, ichthyology-freshwater-and-pelagic-fish, mammalian-biology-and-lactation, scientific-methodology-and-controlled-experiments, pioneering-scientific-telescopes-and-instruments, nobel-laureates-in-physics-history. Check overlaps with zoology, oceanography, ecology, optics and every physics seed (Nobel questions are everywhere).
+
+- **Brief**: the per-topic authoring brief lives in the session scratchpad (`brief.md`); template script for science is `authoring/periodic-table.js`.
 
 Authoring rule: the correct option (index 0) must be strictly the longest in roughly 15–30% of questions (near 0% is the reverse giveaway); scripts print this ratio and fail above 35%.
 

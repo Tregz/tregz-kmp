@@ -1,1106 +1,1111 @@
 {
   "name": "Cosmology & Cosmic Microwave Background",
+  "nameFr": "Cosmologie et Fond Diffus Cosmologique",
   "slug": "cosmology-and-cosmic-microwave-background",
   "category": "science",
+  "tags": [
+    "cosmology",
+    "astrophysics"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.640Z",
+  "created_at": "2026-11-19T03:12:47.011Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "What kind of spectrum does the cosmic microwave background display?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "A near-perfect blackbody spectrum",
+        "A spectrum of narrow emission lines",
+        "A synchrotron power-law spectrum",
+        "A spectrum of absorption bands"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Why do we observe the oldest light of the universe as microwaves rather than visible light?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Cosmic expansion has stretched its wavelengths",
+        "Interstellar dust has absorbed its visible part",
+        "It was emitted by cold molecular clouds",
+        "Earth's atmosphere converts it into microwaves"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "At roughly what wavelength does the intensity of the cosmic microwave background peak?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "About 1 millimetre",
+        "About 1 metre",
+        "About 1 micrometre",
+        "About 1 kilometre"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "What happened during the cosmic event called 'recombination'?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Electrons joined nuclei to form neutral atoms",
+        "Quarks were first bound into protons",
+        "The first stars ignited their cores",
+        "Matter and antimatter annihilated each other"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What name is given to the shell from which cosmic microwave background photons last interacted with matter?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "The surface of last scattering",
+        "The cosmic event horizon",
+        "The Hubble sphere",
+        "The particle horizon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Roughly what was the temperature of the universe when it became transparent to light?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "About 3,000 kelvin",
+        "About 300 kelvin",
+        "About 30 kelvin",
+        "About 3 million kelvin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Roughly what redshift corresponds to the release of the cosmic microwave background?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "About 1,100",
+        "About 11",
+        "About 110,000",
+        "About 1.1"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "How does the temperature of the cosmic microwave background depend on redshift z?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "It is proportional to 1 + z",
+        "It is proportional to the square of z",
+        "It does not depend on z",
+        "It is inversely proportional to 1 + z"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Once the dipole is removed, how large are the temperature fluctuations of the cosmic microwave background?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "About 1 part in 100,000",
+        "About 1 part in 10",
+        "About 1 part in 1,000",
+        "About 1 part in a billion"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "What causes the large dipole pattern, one side warmer and one side cooler, in the cosmic microwave background?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Our own motion relative to the background",
+        "A giant void behind the Milky Way",
+        "Heating by the Sun's corona",
+        "Earth's magnetic field"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What oscillated in the early universe to create the acoustic peaks in the cosmic microwave background?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Sound waves in the photon-baryon plasma",
+        "Gravitational waves from black holes",
+        "Magnetic fields of the first stars",
+        "Neutrinos trapped in dark matter halos"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "What property of the universe is mainly revealed by the angular position of the first acoustic peak?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Its spatial curvature",
+        "Its age",
+        "Its magnetic field",
+        "The number of neutrino types"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "On roughly what angular scale on the sky does the first acoustic peak appear?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "About 1 degree",
+        "About 1 arcsecond",
+        "About 30 degrees",
+        "About 90 degrees"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Baryon acoustic oscillations imprint a preferred separation between galaxies of roughly what size?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "About 150 megaparsecs",
+        "About 150 kiloparsecs",
+        "About 15 parsecs",
+        "About 15,000 megaparsecs"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "In which constellation lies the unusually large 'Cold Spot' of the cosmic microwave background?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Eridanus",
+        "Orion",
+        "Cygnus",
+        "Ursa Major"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "What nickname was given to the unexpected alignment of the largest-scale anisotropies in the cosmic microwave background?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "The 'axis of evil'",
+        "The 'great wall'",
+        "The 'cosmic string'",
+        "The 'dark flow'"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "What would primordial B-mode polarisation in the cosmic microwave background be a signature of?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Gravitational waves from cosmic inflation",
+        "The first supernovae",
+        "Dark energy clustering",
+        "Hot gas in galaxy clusters"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Which South Pole experiment first detected the polarisation of the cosmic microwave background, in 2002?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "DASI",
+        "BOOMERanG",
+        "COBE",
+        "WMAP"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "In 2014, the BICEP2 team announced a B-mode signal that was later attributed mainly to what?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Dust in our own galaxy",
+        "Radio interference from satellites",
+        "A faulty cooling system",
+        "Light from distant quasars"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "What is the Sunyaev-Zeldovich effect?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Hot gas in galaxy clusters scatters CMB photons",
+        "Dark matter bends CMB light into rings",
+        "Neutrinos heat the cosmic microwave background",
+        "Stars absorb photons from the CMB"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "In which year was NASA's COBE satellite launched?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "In 1989",
+        "In 1978",
+        "In 1996",
+        "In 2001"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Which COBE instrument showed that the cosmic microwave background has a blackbody spectrum?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "FIRAS",
+        "DMR",
+        "DIRBE",
+        "HFI"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which two scientists shared the 2006 Nobel Prize in Physics for COBE's results?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "John Mather and George Smoot",
+        "Arno Penzias and Robert Wilson",
+        "Saul Perlmutter and Adam Riess",
+        "David Spergel and Lyman Page"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "To what did George Smoot famously compare seeing COBE's map of cosmic ripples in 1992?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Seeing the face of God",
+        "Hearing the first cry of a baby",
+        "Reading the first page of a book",
+        "Finding a fossil of the universe"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Which balloon experiment, flown around Antarctica, showed around 2000 that the universe is spatially flat?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "BOOMERanG",
+        "BICEP",
+        "Planck",
+        "LiteBIRD"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "After whom was NASA's WMAP probe named in 2003?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "David Wilkinson",
+        "Nancy Grace Roman",
+        "Robert Dicke",
+        "George Gamow"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "To roughly what temperature were the bolometers of Planck's High Frequency Instrument cooled?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "About 0.1 kelvin",
+        "About 10 kelvin",
+        "About 77 kelvin",
+        "About 273 kelvin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Which physicist was added to the 1948 Alpher-Gamow paper on element formation to make a pun on the Greek alphabet?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Hans Bethe",
+        "Edward Teller",
+        "Enrico Fermi",
+        "Max Born"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "On which fitting date was the famous 'alpha-beta-gamma' paper published in 1948?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "On April Fools' Day",
+        "On Christmas Day",
+        "On New Year's Day",
+        "On Independence Day"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "What name did Gamow and Alpher borrow for the primordial substance from which elements formed?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Ylem",
+        "Aether",
+        "Plenum",
+        "Quintessence"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which two physicists predicted in 1948 a relic radiation of about 5 kelvin?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Ralph Alpher and Robert Herman",
+        "Arno Penzias and Robert Wilson",
+        "Fred Hoyle and Thomas Gold",
+        "Robert Dicke and Jim Peebles"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Which interstellar molecule's excitation, measured in 1941, unknowingly hinted at a background temperature near 2-3 kelvin?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Cyanogen (CN)",
+        "Carbon monoxide (CO)",
+        "Molecular hydrogen",
+        "Water vapour"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Which two Soviet scientists pointed out in 1964 that relic radiation should be detectable with a horn antenna?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Andrei Doroshkevich and Igor Novikov",
+        "Yakov Zeldovich and Rashid Sunyaev",
+        "Lev Landau and Evgeny Lifshitz",
+        "Andrei Sakharov and Igor Tamm"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "In which New Jersey town stood the Bell Labs horn antenna that picked up the cosmic microwave background?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Holmdel",
+        "Princeton",
+        "Newark",
+        "Trenton"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which Princeton physicist, on learning of the Bell Labs signal, reportedly told his team 'Boys, we've been scooped'?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Robert Dicke",
+        "John Wheeler",
+        "Eugene Wigner",
+        "Lyman Spitzer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Which cosmologist from Dicke's group received half of the 2019 Nobel Prize in Physics for theoretical discoveries in physical cosmology?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "James Peebles",
+        "Rainer Weiss",
+        "Kip Thorne",
+        "David Wilkinson"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "In which year did Arno Penzias and Robert Wilson receive the Nobel Prize in Physics?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "In 1978",
+        "In 1965",
+        "In 1993",
+        "In 2006"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which Russian mathematician found expanding-universe solutions of Einstein's equations in 1922?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Alexander Friedmann",
+        "Andrei Kolmogorov",
+        "Nikolai Lobachevsky",
+        "Pafnuty Chebyshev"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What do the Friedmann equations relate the expansion rate of the universe to?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Its density, pressure and curvature",
+        "The speed of light alone",
+        "The number of galaxies only",
+        "The temperature of the Sun"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "In which year did Georges Lemaître publish his paper deriving an expanding universe and a velocity-distance relation?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "In 1927",
+        "In 1905",
+        "In 1945",
+        "In 1965"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "According to Lemaître, how did Einstein describe his physics during their 1927 meeting in Brussels?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Abominable",
+        "Brilliant",
+        "Premature",
+        "Too simple"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Which physicist reported that Einstein called the cosmological constant his 'biggest blunder'?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "George Gamow",
+        "Niels Bohr",
+        "Wolfgang Pauli",
+        "Arthur Eddington"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which Dutch astronomer found in 1917 a model of an empty universe governed by the cosmological constant?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Willem de Sitter",
+        "Jan Oort",
+        "Hendrik Lorentz",
+        "Jacobus Kapteyn"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Which American astronomer at Lowell Observatory first measured large redshifts of spiral nebulae, from 1912 onwards?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Vesto Slipher",
+        "Harlow Shapley",
+        "Percival Lowell",
+        "Clyde Tombaugh"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Roughly what value did Hubble first obtain for the expansion rate in 1929?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "About 500 km/s per megaparsec",
+        "About 70 km/s per megaparsec",
+        "About 5 km/s per megaparsec",
+        "About 5,000 km/s per megaparsec"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Whose period-luminosity relation for Cepheid variables, published in 1912, made the first rung of the cosmic distance ladder?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Henrietta Swan Leavitt",
+        "Annie Jump Cannon",
+        "Williamina Fleming",
+        "Maria Mitchell"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which alternative to cosmic expansion, proposed by Fritz Zwicky in 1929, explained redshifts by light losing energy over distance?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Tired light",
+        "Plasma cosmology",
+        "Steady state",
+        "Variable speed of light"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Which two colleagues of Fred Hoyle also proposed the steady state theory in 1948?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Hermann Bondi and Thomas Gold",
+        "Martin Ryle and Antony Hewish",
+        "Arthur Eddington and James Jeans",
+        "Paul Dirac and Max Born"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "How did the steady state theory keep the density of an expanding universe constant?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Matter was continuously created",
+        "Galaxies slowly shrank in size",
+        "Light was absorbed by dust",
+        "Gravity weakened over time"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "What did the 'perfect cosmological principle' of the steady state theory add to the ordinary cosmological principle?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "The universe also looks the same at all times",
+        "The universe has a centre",
+        "The universe is finite in size",
+        "Light speed changes over time"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which Cambridge radio astronomer's counts of faint radio sources in the 1950s-60s argued against the steady state theory?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Martin Ryle",
+        "Bernard Lovell",
+        "Grote Reber",
+        "Karl Jansky"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Which paradox asks why the night sky is dark if the universe is infinite and evenly filled with stars?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Olbers' paradox",
+        "Fermi's paradox",
+        "The twin paradox",
+        "Zeno's paradox"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "Which writer suggested in his 1848 prose poem 'Eureka' that the dark night sky means starlight has not had time to reach us?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Edgar Allan Poe",
+        "Jules Verne",
+        "Victor Hugo",
+        "H. G. Wells"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Roughly how long after the Big Bang did the Planck epoch end?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "About 10^-43 seconds",
+        "About 10^-3 seconds",
+        "About 1 second",
+        "About 3 minutes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which puzzle asks why regions of the sky that were never in causal contact share the same CMB temperature?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The horizon problem",
+        "The flatness problem",
+        "The cosmic coincidence problem",
+        "The missing baryon problem"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Which puzzle asks why the density of the early universe was so extraordinarily close to the critical value?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "The flatness problem",
+        "The horizon problem",
+        "The lithium problem",
+        "The cusp-core problem"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "Which hypothetical particles, predicted by grand unified theories but never observed, helped motivate Alan Guth's inflation?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Magnetic monopoles",
+        "Tachyons",
+        "Gravitons",
+        "Sterile neutrinos"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Which Soviet-born physicist developed the 'new' and 'chaotic' versions of inflation in the early 1980s?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Andrei Linde",
+        "Alexei Starobinsky",
+        "Viatcheslav Mukhanov",
+        "Yakov Zeldovich"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What is the hypothetical scalar field thought to have driven cosmic inflation called?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "The inflaton",
+        "The Higgs boson",
+        "The graviton",
+        "The dilaton"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "According to inflation theory, what seeded the galaxies and clusters we see today?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Quantum fluctuations stretched to cosmic size",
+        "Collisions between primordial black holes",
+        "Shock waves from the first supernovae",
+        "Vortices left by cosmic strings"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which idea holds that inflation never stops everywhere, continually spawning new 'pocket universes'?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Eternal inflation",
+        "Cyclic ekpyrotic cosmology",
+        "The steady state",
+        "The Big Bounce"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which phrase did Alan Guth popularise to describe a universe that may have arisen from almost nothing?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "The ultimate free lunch",
+        "The cosmic jackpot",
+        "The divine spark",
+        "The great accident"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which 1977 Steven Weinberg book popularised the physics of the earliest moments of the universe?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The First Three Minutes",
+        "A Brief History of Time",
+        "The Elegant Universe",
+        "Cosmos"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Roughly what share of the mass of ordinary matter emerged from the Big Bang as helium-4?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "About 25%",
+        "About 2%",
+        "About 50%",
+        "About 75%"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "At the start of Big Bang nucleosynthesis, roughly how many protons were there for each neutron?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "About seven",
+        "About one",
+        "About seventy",
+        "About seven hundred"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Why did Big Bang nucleosynthesis produce almost nothing heavier than lithium?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "No stable nuclei exist with mass 5 or 8",
+        "The universe was too cold to fuse helium",
+        "Dark matter absorbed the heavier nuclei",
+        "Neutrinos broke up carbon nuclei"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What is the 'cosmological lithium problem'?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Old stars hold about three times less lithium-7 than predicted",
+        "Lithium is found only in planets, not stars",
+        "The Big Bang made no lithium at all",
+        "Lithium decays far faster than expected"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Roughly what is the predicted temperature of today's cosmic neutrino background?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "About 1.9 kelvin",
+        "About 19 kelvin",
+        "About 0.01 kelvin",
+        "About 190 kelvin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "What are the cosmic 'dark ages'?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "The era between the CMB's release and the first stars",
+        "The billion years before the Big Bang",
+        "The future era after all stars die",
+        "The time when dark matter formed"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which hydrogen spectral line do radio astronomers hope to use to map the cosmic dark ages?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "The 21-centimetre line",
+        "The Lyman-alpha line",
+        "The H-alpha line",
+        "The ionised helium line"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What distinguishes the hypothetical Population III stars?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "They formed with almost no elements heavier than helium",
+        "They are the youngest stars in the Milky Way",
+        "They orbit only black holes",
+        "They are made mostly of iron"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Which absorption feature in the spectra of distant quasars signals neutral hydrogen before reionisation was complete?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "The Gunn-Peterson trough",
+        "The Balmer jump",
+        "The 2175 Å bump",
+        "The Fraunhofer K line"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "In the ΛCDM model, roughly what share of the universe's energy content is dark energy?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "About 68%",
+        "About 27%",
+        "About 5%",
+        "About 95%"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "In the ΛCDM model, roughly what share of the universe's energy content is dark matter?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "About 27%",
+        "About 68%",
+        "About 5%",
+        "About 50%"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What does 'CDM' stand for in the name of the ΛCDM model?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Cold dark matter",
+        "Cosmic density model",
+        "Curved dynamic metric",
+        "Critical dark mass"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Roughly what is the critical density of the universe today?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "About five hydrogen atoms per cubic metre",
+        "About five hydrogen atoms per cubic centimetre",
+        "About one gram per cubic metre",
+        "About one hydrogen atom per cubic kilometre"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "What geometry does the universe have if its total density parameter Ω equals exactly 1?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Flat",
+        "Closed like a sphere",
+        "Open like a saddle",
+        "Toroidal"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "What ratio of pressure to energy density, w, corresponds to a pure cosmological constant?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Minus one",
+        "Zero",
+        "One third",
+        "Plus one"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which cosmologist coined the term 'dark energy' in 1998?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Michael Turner",
+        "Stephen Hawking",
+        "Fritz Zwicky",
+        "Jim Peebles"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "By roughly how many orders of magnitude does a naive quantum estimate of vacuum energy exceed the observed dark energy?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "About 120",
+        "About 3",
+        "About 12",
+        "About 1,200"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Roughly what Hubble constant do the Planck satellite's CMB data imply in the ΛCDM model?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "About 67 km/s per megaparsec",
+        "About 73 km/s per megaparsec",
+        "About 50 km/s per megaparsec",
+        "About 100 km/s per megaparsec"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Roughly what Hubble constant does the SH0ES team obtain from Cepheid-calibrated supernovae?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "About 73 km/s per megaparsec",
+        "About 67 km/s per megaparsec",
+        "About 55 km/s per megaparsec",
+        "About 90 km/s per megaparsec"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What is the 'Hubble tension'?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Early- and late-universe values of the expansion rate disagree",
+        "The Hubble telescope's mirror is under mechanical stress",
+        "Galaxies resist cosmic expansion",
+        "Dark energy is slowly weakening"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "What name is given to the vast network of filaments, walls and voids traced by galaxies?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "The cosmic web",
+        "The galactic halo",
+        "The zodiacal cloud",
+        "The Oort cloud"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Which two astronomers revealed the 'Great Wall' of galaxies in 1989?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Margaret Geller and John Huchra",
+        "Vera Rubin and Kent Ford",
+        "Allan Sandage and Gérard de Vaucouleurs",
+        "Brent Tully and Hélène Courtois"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which enormous void, found in 1981, is nicknamed the 'Great Nothing'?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "The Boötes Void",
+        "The Local Void",
+        "The Eridanus Supervoid",
+        "The Sculptor Void"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "At which New Mexico observatory is the 2.5-metre telescope of the Sloan Digital Sky Survey?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Apache Point Observatory",
+        "Kitt Peak National Observatory",
+        "Mount Wilson Observatory",
+        "Lowell Observatory"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "What does 'Laniakea', the name of our home supercluster defined in 2014, mean in Hawaiian?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Immeasurable heaven",
+        "Home of the stars",
+        "Endless ocean",
+        "Great canoe"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "What name is given to the gravitational focus toward which galaxies in our region of Laniakea flow?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "The Great Attractor",
+        "The Great Repeller",
+        "The Local Bubble",
+        "The Zone of Avoidance"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Roughly what is the radius of the observable universe today, in comoving distance?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "About 46 billion light-years",
+        "About 13.8 billion light-years",
+        "About 4.6 billion light-years",
+        "About 100,000 light-years"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Can very distant galaxies recede from us faster than light without breaking relativity?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Yes, because space itself is expanding",
+        "No, nothing can ever exceed light speed",
+        "Only galaxies containing black holes can",
+        "Only before the CMB was released"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "According to standard cosmology, where did the Big Bang take place?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Everywhere at once",
+        "At the centre of the Milky Way",
+        "Near the Great Attractor",
+        "At a point now outside the observable universe"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "In the 'Big Rip' scenario, what would ultimately tear apart galaxies, stars and even atoms?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Phantom dark energy growing ever stronger",
+        "A collapse of all matter into black holes",
+        "The decay of every proton",
+        "A collision with a parallel universe"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "What is the 'Big Crunch'?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "A recollapse of the universe under its own gravity",
+        "The merger of the Milky Way and Andromeda",
+        "The cooling of the universe to absolute zero",
+        "The sudden appearance of a new universe"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which Nobel laureate proposed 'conformal cyclic cosmology', in which our universe follows an endless series of aeons?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Roger Penrose",
+        "Stephen Hawking",
+        "Steven Weinberg",
+        "Kip Thorne"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Which cosmologist classified hypothetical multiverses into four 'levels'?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Max Tegmark",
+        "Brian Greene",
+        "Sean Carroll",
+        "Lee Smolin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which physicist coined the term 'anthropic principle' in 1973?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Brandon Carter",
+        "Freeman Dyson",
+        "John Barrow",
+        "John Archibald Wheeler"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Which galaxy did the Hubble Space Telescope establish in 2016 as the most distant then known, at a redshift near 11?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "GN-z11",
+        "JADES-GS-z14-0",
+        "Abell 1689-zD1",
+        "MACS0647-JD"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which galaxy did the James Webb Space Telescope confirm in 2024 at a then-record redshift of about 14.3?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "JADES-GS-z14-0",
+        "GN-z11",
+        "HD1",
+        "EGSY8p7"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "What nickname was given in 2023 to surprisingly massive early galaxy candidates seen by the James Webb Space Telescope?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Universe breakers",
+        "Cosmic monsters",
+        "Dark giants",
+        "Dawn titans"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quel type de spectre le fond diffus cosmologique présente-t-il ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Un spectre de corps noir quasi parfait",
+          "Un spectre de raies d'émission étroites",
+          "Un spectre synchrotron en loi de puissance",
+          "Un spectre de bandes d'absorption"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Pourquoi observons-nous la plus ancienne lumière de l'univers sous forme de micro-ondes plutôt que de lumière visible ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "L'expansion cosmique a étiré ses longueurs d'onde",
+          "La poussière interstellaire en a absorbé la partie visible",
+          "Elle a été émise par des nuages moléculaires froids",
+          "L'atmosphère terrestre la convertit en micro-ondes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Vers quelle longueur d'onde environ l'intensité du fond diffus cosmologique culmine-t-elle ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Environ 1 millimètre",
+          "Environ 1 mètre",
+          "Environ 1 micromètre",
+          "Environ 1 kilomètre"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Que s'est-il passé lors de l'événement cosmique appelé « recombinaison » ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Les électrons se sont liés aux noyaux en atomes neutres",
+          "Les quarks se sont liés pour la première fois en protons",
+          "Les premières étoiles ont allumé leur cœur",
+          "La matière et l'antimatière se sont annihilées"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel nom donne-t-on à la coquille d'où les photons du fond diffus cosmologique ont interagi avec la matière pour la dernière fois ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "La surface de dernière diffusion",
+          "L'horizon des événements cosmologique",
+          "La sphère de Hubble",
+          "L'horizon des particules"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quelle était environ la température de l'univers lorsqu'il est devenu transparent à la lumière ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Environ 3 000 kelvins",
+          "Environ 300 kelvins",
+          "Environ 30 kelvins",
+          "Environ 3 millions de kelvins"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel décalage vers le rouge correspond environ à l'émission du fond diffus cosmologique ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Environ 1 100",
+          "Environ 11",
+          "Environ 110 000",
+          "Environ 1,1"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Comment la température du fond diffus cosmologique dépend-elle du décalage vers le rouge z ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Elle est proportionnelle à 1 + z",
+          "Elle est proportionnelle au carré de z",
+          "Elle ne dépend pas de z",
+          "Elle est inversement proportionnelle à 1 + z"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Une fois le dipôle retiré, quelle est l'amplitude des fluctuations de température du fond diffus cosmologique ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Environ 1 partie sur 100 000",
+          "Environ 1 partie sur 10",
+          "Environ 1 partie sur 1 000",
+          "Environ 1 partie sur un milliard"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quelle est la cause du grand motif dipolaire, un côté plus chaud et l'autre plus froid, du fond diffus cosmologique ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Notre propre mouvement par rapport au fond",
+          "Un vide géant derrière la Voie lactée",
+          "Le chauffage par la couronne solaire",
+          "Le champ magnétique terrestre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Qu'est-ce qui oscillait dans l'univers primordial pour créer les pics acoustiques du fond diffus cosmologique ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Des ondes sonores dans le plasma de photons et de baryons",
+          "Des ondes gravitationnelles de trous noirs",
+          "Les champs magnétiques des premières étoiles",
+          "Des neutrinos piégés dans des halos de matière noire"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quelle propriété de l'univers la position angulaire du premier pic acoustique révèle-t-elle principalement ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Sa courbure spatiale",
+          "Son âge",
+          "Son champ magnétique",
+          "Le nombre de types de neutrinos"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "À quelle échelle angulaire environ le premier pic acoustique apparaît-il sur le ciel ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Environ 1 degré",
+          "Environ 1 seconde d'arc",
+          "Environ 30 degrés",
+          "Environ 90 degrés"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Les oscillations acoustiques baryoniques impriment entre les galaxies une séparation privilégiée d'environ quelle taille ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Environ 150 mégaparsecs",
+          "Environ 150 kiloparsecs",
+          "Environ 15 parsecs",
+          "Environ 15 000 mégaparsecs"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Dans quelle constellation se trouve la « tache froide » anormalement grande du fond diffus cosmologique ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "L'Éridan",
+          "Orion",
+          "Le Cygne",
+          "La Grande Ourse"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quel surnom a-t-on donné à l'alignement inattendu des anisotropies à plus grande échelle du fond diffus cosmologique ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "L'« axe du mal »",
+          "La « grande muraille »",
+          "La « corde cosmique »",
+          "Le « flot sombre »"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "De quoi une polarisation primordiale en modes B du fond diffus cosmologique serait-elle la signature ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "D'ondes gravitationnelles issues de l'inflation",
+          "Des premières supernovae",
+          "D'un regroupement de l'énergie noire",
+          "Du gaz chaud des amas de galaxies"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quelle expérience installée au pôle Sud a détecté la première la polarisation du fond diffus cosmologique, en 2002 ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "DASI",
+          "BOOMERanG",
+          "COBE",
+          "WMAP"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "En 2014, l'équipe BICEP2 annonça un signal en modes B attribué plus tard principalement à quoi ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "La poussière de notre propre galaxie",
+          "Des interférences radio de satellites",
+          "Un système de refroidissement défaillant",
+          "La lumière de quasars lointains"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Qu'est-ce que l'effet Sunyaev-Zeldovich ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Le gaz chaud des amas diffuse les photons du fond diffus",
+          "La matière noire courbe le fond diffus en anneaux",
+          "Les neutrinos chauffent le fond diffus cosmologique",
+          "Les étoiles absorbent les photons du fond diffus"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "En quelle année le satellite COBE de la NASA fut-il lancé ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "En 1989",
+          "En 1978",
+          "En 1996",
+          "En 2001"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quel instrument de COBE montra que le fond diffus cosmologique possède un spectre de corps noir ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "FIRAS",
+          "DMR",
+          "DIRBE",
+          "HFI"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quels deux scientifiques partagèrent le prix Nobel de physique 2006 pour les résultats de COBE ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "John Mather et George Smoot",
+          "Arno Penzias et Robert Wilson",
+          "Saul Perlmutter et Adam Riess",
+          "David Spergel et Lyman Page"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "À quoi George Smoot compara-t-il célèbrement la vision de la carte des rides cosmiques de COBE en 1992 ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Voir le visage de Dieu",
+          "Entendre le premier cri d'un bébé",
+          "Lire la première page d'un livre",
+          "Trouver un fossile de l'univers"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quelle expérience en ballon, lancée autour de l'Antarctique, montra vers 2000 que l'univers est spatialement plat ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "BOOMERanG",
+          "BICEP",
+          "Planck",
+          "LiteBIRD"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "En l'honneur de qui la sonde WMAP de la NASA fut-elle nommée en 2003 ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "David Wilkinson",
+          "Nancy Grace Roman",
+          "Robert Dicke",
+          "George Gamow"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "À quelle température environ les bolomètres de l'instrument haute fréquence de Planck étaient-ils refroidis ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Environ 0,1 kelvin",
+          "Environ 10 kelvins",
+          "Environ 77 kelvins",
+          "Environ 273 kelvins"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quel physicien fut ajouté à l'article Alpher-Gamow de 1948 sur la formation des éléments pour faire un jeu de mots sur l'alphabet grec ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Hans Bethe",
+          "Edward Teller",
+          "Enrico Fermi",
+          "Max Born"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "À quelle date bien choisie le célèbre article « alpha-bêta-gamma » fut-il publié en 1948 ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Le 1er avril",
+          "Le jour de Noël",
+          "Le jour de l'An",
+          "Le 4 juillet"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quel nom Gamow et Alpher empruntèrent-ils pour désigner la substance primordiale d'où naquirent les éléments ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "L'ylem",
+          "L'éther",
+          "Le plenum",
+          "La quintessence"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quels deux physiciens prédirent en 1948 un rayonnement fossile d'environ 5 kelvins ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Ralph Alpher et Robert Herman",
+          "Arno Penzias et Robert Wilson",
+          "Fred Hoyle et Thomas Gold",
+          "Robert Dicke et Jim Peebles"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "L'excitation de quelle molécule interstellaire, mesurée en 1941, trahissait sans qu'on le sache une température de fond proche de 2 à 3 kelvins ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Le cyanogène (CN)",
+          "Le monoxyde de carbone (CO)",
+          "L'hydrogène moléculaire",
+          "La vapeur d'eau"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quels deux scientifiques soviétiques signalèrent en 1964 que le rayonnement fossile devait être détectable avec une antenne cornet ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Andreï Dorochkevitch et Igor Novikov",
+          "Iakov Zeldovitch et Rachid Sounaïev",
+          "Lev Landau et Evgueni Lifchits",
+          "Andreï Sakharov et Igor Tamm"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Dans quelle ville du New Jersey se trouvait l'antenne cornet des Bell Labs qui capta le fond diffus cosmologique ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Holmdel",
+          "Princeton",
+          "Newark",
+          "Trenton"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel physicien de Princeton aurait dit à son équipe, en apprenant l'existence du signal des Bell Labs : « Les gars, on s'est fait doubler » ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Robert Dicke",
+          "John Wheeler",
+          "Eugene Wigner",
+          "Lyman Spitzer"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quel cosmologiste du groupe de Dicke reçut la moitié du prix Nobel de physique 2019 pour ses découvertes théoriques en cosmologie physique ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "James Peebles",
+          "Rainer Weiss",
+          "Kip Thorne",
+          "David Wilkinson"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "En quelle année Arno Penzias et Robert Wilson reçurent-ils le prix Nobel de physique ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "En 1978",
+          "En 1965",
+          "En 1993",
+          "En 2006"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quel mathématicien russe trouva en 1922 des solutions d'univers en expansion aux équations d'Einstein ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Alexandre Friedmann",
+          "Andreï Kolmogorov",
+          "Nikolaï Lobatchevski",
+          "Pafnouti Tchebychev"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "À quoi les équations de Friedmann relient-elles le taux d'expansion de l'univers ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "À sa densité, sa pression et sa courbure",
+          "À la seule vitesse de la lumière",
+          "Au seul nombre de galaxies",
+          "À la température du Soleil"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "En quelle année Georges Lemaître publia-t-il son article établissant un univers en expansion et une relation vitesse-distance ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "En 1927",
+          "En 1905",
+          "En 1945",
+          "En 1965"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Selon Lemaître, comment Einstein qualifia-t-il sa physique lors de leur rencontre de 1927 à Bruxelles ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "D'abominable",
+          "De brillante",
+          "De prématurée",
+          "De trop simple"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quel physicien rapporta qu'Einstein qualifiait la constante cosmologique de « plus grosse bévue » de sa vie ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "George Gamow",
+          "Niels Bohr",
+          "Wolfgang Pauli",
+          "Arthur Eddington"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel astronome néerlandais trouva en 1917 un modèle d'univers vide gouverné par la constante cosmologique ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Willem de Sitter",
+          "Jan Oort",
+          "Hendrik Lorentz",
+          "Jacobus Kapteyn"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quel astronome américain de l'observatoire Lowell mesura le premier de forts décalages vers le rouge de nébuleuses spirales, à partir de 1912 ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Vesto Slipher",
+          "Harlow Shapley",
+          "Percival Lowell",
+          "Clyde Tombaugh"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quelle valeur Hubble obtint-il environ en 1929 pour le taux d'expansion ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Environ 500 km/s par mégaparsec",
+          "Environ 70 km/s par mégaparsec",
+          "Environ 5 km/s par mégaparsec",
+          "Environ 5 000 km/s par mégaparsec"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "La relation période-luminosité des céphéides publiée en 1912 par qui constitua le premier barreau de l'échelle des distances cosmiques ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Henrietta Swan Leavitt",
+          "Annie Jump Cannon",
+          "Williamina Fleming",
+          "Maria Mitchell"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle alternative à l'expansion cosmique, proposée par Fritz Zwicky en 1929, expliquait les décalages vers le rouge par une perte d'énergie de la lumière en chemin ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La lumière fatiguée",
+          "La cosmologie des plasmas",
+          "L'état stationnaire",
+          "La vitesse variable de la lumière"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quels deux collègues de Fred Hoyle proposèrent eux aussi la théorie de l'état stationnaire en 1948 ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Hermann Bondi et Thomas Gold",
+          "Martin Ryle et Antony Hewish",
+          "Arthur Eddington et James Jeans",
+          "Paul Dirac et Max Born"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Comment la théorie de l'état stationnaire maintenait-elle constante la densité d'un univers en expansion ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "De la matière était créée en continu",
+          "Les galaxies rétrécissaient lentement",
+          "La lumière était absorbée par la poussière",
+          "La gravité s'affaiblissait avec le temps"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Qu'ajoutait le « principe cosmologique parfait » de l'état stationnaire au principe cosmologique ordinaire ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "L'univers a aussi le même aspect à toutes les époques",
+          "L'univers possède un centre",
+          "L'univers a une taille finie",
+          "La vitesse de la lumière change avec le temps"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel radioastronome de Cambridge, par ses comptages de radiosources faibles dans les années 1950-1960, contredit la théorie de l'état stationnaire ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Martin Ryle",
+          "Bernard Lovell",
+          "Grote Reber",
+          "Karl Jansky"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel paradoxe demande pourquoi le ciel nocturne est noir si l'univers est infini et uniformément rempli d'étoiles ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Le paradoxe d'Olbers",
+          "Le paradoxe de Fermi",
+          "Le paradoxe des jumeaux",
+          "Le paradoxe de Zénon"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quel écrivain suggéra dans son poème en prose « Eureka » de 1848 que le ciel nocturne est noir faute de temps pour que la lumière des étoiles nous parvienne ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Edgar Allan Poe",
+          "Jules Verne",
+          "Victor Hugo",
+          "H. G. Wells"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Combien de temps environ après le Big Bang l'ère de Planck s'est-elle achevée ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Environ 10^-43 seconde",
+          "Environ 10^-3 seconde",
+          "Environ 1 seconde",
+          "Environ 3 minutes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quelle énigme demande pourquoi des régions du ciel jamais en contact causal partagent la même température du fond diffus ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le problème de l'horizon",
+          "Le problème de la platitude",
+          "Le problème de la coïncidence cosmique",
+          "Le problème des baryons manquants"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quelle énigme demande pourquoi la densité de l'univers primordial était si extraordinairement proche de la valeur critique ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Le problème de la platitude",
+          "Le problème de l'horizon",
+          "Le problème du lithium",
+          "Le problème cuspide-cœur"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quelles particules hypothétiques, prédites par les théories de grande unification mais jamais observées, motivèrent en partie l'inflation d'Alan Guth ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Les monopôles magnétiques",
+          "Les tachyons",
+          "Les gravitons",
+          "Les neutrinos stériles"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quel physicien d'origine soviétique développa les versions « nouvelle » et « chaotique » de l'inflation au début des années 1980 ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Andreï Linde",
+          "Alexeï Starobinski",
+          "Viatcheslav Moukhanov",
+          "Iakov Zeldovitch"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Comment appelle-t-on le champ scalaire hypothétique qui aurait entraîné l'inflation cosmique ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "L'inflaton",
+          "Le boson de Higgs",
+          "Le graviton",
+          "Le dilaton"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Selon la théorie de l'inflation, qu'est-ce qui a ensemencé les galaxies et amas que nous voyons aujourd'hui ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Des fluctuations quantiques étirées à l'échelle cosmique",
+          "Des collisions de trous noirs primordiaux",
+          "Les ondes de choc des premières supernovae",
+          "Des tourbillons laissés par des cordes cosmiques"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quelle idée soutient que l'inflation ne s'arrête jamais partout, engendrant sans cesse de nouveaux « univers-bulles » ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "L'inflation éternelle",
+          "La cosmologie cyclique ekpyrotique",
+          "L'état stationnaire",
+          "Le grand rebond"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelle expression Alan Guth popularisa-t-il pour décrire un univers qui pourrait être né de presque rien ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Le repas gratuit ultime",
+          "Le gros lot cosmique",
+          "L'étincelle divine",
+          "Le grand accident"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel livre de Steven Weinberg paru en 1977 popularisa la physique des tout premiers instants de l'univers ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Les Trois Premières Minutes de l'univers",
+          "Une brève histoire du temps",
+          "L'Univers élégant",
+          "Cosmos"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quelle part environ de la masse de matière ordinaire est sortie du Big Bang sous forme d'hélium 4 ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Environ 25 %",
+          "Environ 2 %",
+          "Environ 50 %",
+          "Environ 75 %"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Au début de la nucléosynthèse primordiale, combien de protons y avait-il environ pour chaque neutron ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Environ sept",
+          "Environ un",
+          "Environ soixante-dix",
+          "Environ sept cents"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Pourquoi la nucléosynthèse primordiale n'a-t-elle produit presque rien de plus lourd que le lithium ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Aucun noyau stable n'a une masse de 5 ou 8",
+          "L'univers était trop froid pour fusionner l'hélium",
+          "La matière noire absorbait les noyaux lourds",
+          "Les neutrinos brisaient les noyaux de carbone"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "En quoi consiste le « problème du lithium cosmologique » ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Les vieilles étoiles ont environ trois fois moins de lithium 7 que prévu",
+          "Le lithium ne se trouve que dans les planètes",
+          "Le Big Bang n'a produit aucun lithium",
+          "Le lithium se désintègre bien plus vite que prévu"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quelle est environ la température prévue du fond cosmologique de neutrinos actuel ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Environ 1,9 kelvin",
+          "Environ 19 kelvins",
+          "Environ 0,01 kelvin",
+          "Environ 190 kelvins"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Que sont les « âges sombres » cosmiques ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "L'ère entre l'émission du fond diffus et les premières étoiles",
+          "Le milliard d'années précédant le Big Bang",
+          "L'ère future après la mort des étoiles",
+          "L'époque où se forma la matière noire"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quelle raie spectrale de l'hydrogène les radioastronomes espèrent-ils utiliser pour cartographier les âges sombres cosmiques ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "La raie à 21 centimètres",
+          "La raie Lyman-alpha",
+          "La raie H-alpha",
+          "La raie de l'hélium ionisé"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Qu'est-ce qui distingue les étoiles hypothétiques de population III ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Elles se formèrent presque sans éléments plus lourds que l'hélium",
+          "Ce sont les plus jeunes étoiles de la Voie lactée",
+          "Elles orbitent uniquement autour de trous noirs",
+          "Elles sont faites surtout de fer"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quelle signature d'absorption dans le spectre de quasars lointains trahit l'hydrogène neutre d'avant la fin de la réionisation ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Le creux de Gunn-Peterson",
+          "La discontinuité de Balmer",
+          "La bosse à 2175 Å",
+          "La raie K de Fraunhofer"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Dans le modèle ΛCDM, quelle part environ du contenu énergétique de l'univers est l'énergie noire ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Environ 68 %",
+          "Environ 27 %",
+          "Environ 5 %",
+          "Environ 95 %"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Dans le modèle ΛCDM, quelle part environ du contenu énergétique de l'univers est la matière noire ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Environ 27 %",
+          "Environ 68 %",
+          "Environ 5 %",
+          "Environ 50 %"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Que signifie « CDM » dans le nom du modèle ΛCDM ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La matière noire froide",
+          "Le modèle de densité cosmique",
+          "La métrique dynamique courbe",
+          "La masse noire critique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quelle est environ la densité critique de l'univers aujourd'hui ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Environ cinq atomes d'hydrogène par mètre cube",
+          "Environ cinq atomes d'hydrogène par centimètre cube",
+          "Environ un gramme par mètre cube",
+          "Environ un atome d'hydrogène par kilomètre cube"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quelle géométrie l'univers possède-t-il si son paramètre de densité total Ω vaut exactement 1 ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Plate",
+          "Fermée comme une sphère",
+          "Ouverte comme une selle",
+          "Torique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quel rapport w entre pression et densité d'énergie correspond à une constante cosmologique pure ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Moins un",
+          "Zéro",
+          "Un tiers",
+          "Plus un"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel cosmologiste inventa l'expression « énergie noire » en 1998 ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Michael Turner",
+          "Stephen Hawking",
+          "Fritz Zwicky",
+          "Jim Peebles"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "De combien d'ordres de grandeur environ une estimation quantique naïve de l'énergie du vide dépasse-t-elle l'énergie noire observée ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Environ 120",
+          "Environ 3",
+          "Environ 12",
+          "Environ 1 200"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quelle constante de Hubble environ les données du fond diffus du satellite Planck impliquent-elles dans le modèle ΛCDM ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Environ 67 km/s par mégaparsec",
+          "Environ 73 km/s par mégaparsec",
+          "Environ 50 km/s par mégaparsec",
+          "Environ 100 km/s par mégaparsec"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quelle constante de Hubble environ l'équipe SH0ES obtient-elle à partir de supernovae calibrées par des céphéides ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Environ 73 km/s par mégaparsec",
+          "Environ 67 km/s par mégaparsec",
+          "Environ 55 km/s par mégaparsec",
+          "Environ 90 km/s par mégaparsec"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Qu'est-ce que la « tension de Hubble » ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Les taux d'expansion déduits de l'univers jeune et local divergent",
+          "Le miroir du télescope Hubble subit une contrainte mécanique",
+          "Les galaxies résistent à l'expansion cosmique",
+          "L'énergie noire s'affaiblit lentement"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quel nom donne-t-on au vaste réseau de filaments, de murs et de vides dessiné par les galaxies ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "La toile cosmique",
+          "Le halo galactique",
+          "Le nuage zodiacal",
+          "Le nuage d'Oort"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quels deux astronomes révélèrent la « Grande Muraille » de galaxies en 1989 ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Margaret Geller et John Huchra",
+          "Vera Rubin et Kent Ford",
+          "Allan Sandage et Gérard de Vaucouleurs",
+          "Brent Tully et Hélène Courtois"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quel immense vide, découvert en 1981, est surnommé le « Grand Rien » ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Le vide du Bouvier",
+          "Le vide local",
+          "Le supervide de l'Éridan",
+          "Le vide du Sculpteur"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Dans quel observatoire du Nouveau-Mexique se trouve le télescope de 2,5 mètres du Sloan Digital Sky Survey ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "L'observatoire d'Apache Point",
+          "L'observatoire national de Kitt Peak",
+          "L'observatoire du mont Wilson",
+          "L'observatoire Lowell"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Que signifie en hawaïen « Laniakea », le nom de notre superamas défini en 2014 ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Ciel incommensurable",
+          "Maison des étoiles",
+          "Océan sans fin",
+          "Grande pirogue"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quel nom donne-t-on au foyer gravitationnel vers lequel s'écoulent les galaxies de notre région de Laniakea ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Le Grand Attracteur",
+          "Le Grand Répulseur",
+          "La Bulle locale",
+          "La zone d'évitement"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quel est environ le rayon actuel de l'univers observable, en distance comobile ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Environ 46 milliards d'années-lumière",
+          "Environ 13,8 milliards d'années-lumière",
+          "Environ 4,6 milliards d'années-lumière",
+          "Environ 100 000 années-lumière"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Des galaxies très lointaines peuvent-elles s'éloigner de nous plus vite que la lumière sans violer la relativité ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Oui, car c'est l'espace lui-même qui s'étend",
+          "Non, rien ne peut dépasser la lumière",
+          "Seulement celles qui abritent des trous noirs",
+          "Seulement avant l'émission du fond diffus"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Selon la cosmologie standard, où le Big Bang s'est-il produit ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Partout à la fois",
+          "Au centre de la Voie lactée",
+          "Près du Grand Attracteur",
+          "En un point désormais hors de l'univers observable"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Dans le scénario du « Big Rip », qu'est-ce qui finirait par déchirer galaxies, étoiles et même atomes ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Une énergie noire fantôme toujours plus forte",
+          "L'effondrement de toute la matière en trous noirs",
+          "La désintégration de tous les protons",
+          "Une collision avec un univers parallèle"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Qu'est-ce que le « Big Crunch » ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Un effondrement de l'univers sous sa propre gravité",
+          "La fusion de la Voie lactée et d'Andromède",
+          "Le refroidissement de l'univers au zéro absolu",
+          "L'apparition soudaine d'un nouvel univers"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel lauréat du prix Nobel proposa la « cosmologie cyclique conforme », où notre univers s'inscrit dans une suite sans fin d'éons ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Roger Penrose",
+          "Stephen Hawking",
+          "Steven Weinberg",
+          "Kip Thorne"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quel cosmologiste classa les multivers hypothétiques en quatre « niveaux » ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Max Tegmark",
+          "Brian Greene",
+          "Sean Carroll",
+          "Lee Smolin"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quel physicien forgea l'expression « principe anthropique » en 1973 ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Brandon Carter",
+          "Freeman Dyson",
+          "John Barrow",
+          "John Archibald Wheeler"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quelle galaxie le télescope spatial Hubble établit-il en 2016 comme la plus lointaine alors connue, à un décalage vers le rouge proche de 11 ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "GN-z11",
+          "JADES-GS-z14-0",
+          "Abell 1689-zD1",
+          "MACS0647-JD"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quelle galaxie le télescope spatial James Webb confirma-t-il en 2024 à un décalage vers le rouge alors record d'environ 14,3 ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "JADES-GS-z14-0",
+          "GN-z11",
+          "HD1",
+          "EGSY8p7"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quel surnom a-t-on donné en 2023 à des candidates galaxies primitives étonnamment massives vues par le télescope James Webb ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Les « briseuses d'univers »",
+          "Les « monstres cosmiques »",
+          "Les « géantes sombres »",
+          "Les « titans de l'aube »"
         ]
       }
     ]

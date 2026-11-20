@@ -1,1106 +1,1111 @@
 {
   "name": "Cardiovascular & Heart Dynamics",
+  "nameFr": "Système Cardiovasculaire et Dynamique Cardiaque",
   "slug": "cardiovascular-and-heart-dynamics",
   "category": "science",
+  "tags": [
+    "medicine",
+    "cardiology"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.638Z",
+  "created_at": "2026-11-19T03:12:46.518Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "An adult human heart is traditionally compared in size to what?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "A clenched fist",
+        "A tennis ball",
+        "A grapefruit",
+        "A walnut"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Roughly how much does a healthy adult human heart weigh?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "About 300 grams",
+        "About 30 grams",
+        "About 1.5 kilograms",
+        "About 3 kilograms"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which chamber of the heart has the thickest muscular wall?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The left ventricle",
+        "The right ventricle",
+        "The left atrium",
+        "The right atrium"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Which valve guards the exit from the left ventricle?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "The aortic valve",
+        "The pulmonary valve",
+        "The tricuspid valve",
+        "The mitral valve"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "What collective name is given to the aortic and pulmonary valves, after the half-moon shape of their cusps?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "The semilunar valves",
+        "The atrioventricular valves",
+        "The venous valves",
+        "The coronary valves"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "The mitral valve is named for its resemblance to what?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "A bishop's mitre",
+        "A Roman legionary's helmet",
+        "A seashell",
+        "A butterfly"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What name is given to the fibrous cords, nicknamed the 'heart strings', that tether the atrioventricular valve cusps to the papillary muscles?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The chordae tendineae",
+        "The trabeculae carneae",
+        "The pectinate muscles",
+        "The Purkinje fibres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Which wall separates the left and right ventricles?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "The interventricular septum",
+        "The pericardium",
+        "The endocardium",
+        "The atrioventricular septum"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Which arteries supply the heart muscle itself with blood?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "The coronary arteries",
+        "The carotid arteries",
+        "The pulmonary arteries",
+        "The subclavian arteries"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "The coronary arteries branch off which vessel?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "The aorta",
+        "The pulmonary trunk",
+        "The superior vena cava",
+        "The carotid artery"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which coronary artery is nicknamed the 'widowmaker' because a blockage near its origin is so often fatal?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The left anterior descending artery",
+        "The right coronary artery",
+        "The circumflex artery",
+        "The posterior descending artery"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Which vessels carry oxygen-rich blood from the lungs into the left atrium?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "The pulmonary veins",
+        "The pulmonary arteries",
+        "The venae cavae",
+        "The coronary veins"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "After the atrioventricular node, the cardiac impulse travels down which bundle of specialised fibres?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "The bundle of His",
+        "Bachmann's bundle",
+        "The bundle of Kent",
+        "The medial lemniscus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "Which Swiss-born physician gave his name to the bundle he described in 1893?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Wilhelm His Jr.",
+        "Albert von Kölliker",
+        "Theodor Kocher",
+        "Rudolf Virchow"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "The fibres that spread the impulse through the ventricular walls are named after which Czech anatomist?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Jan Evangelista Purkyně",
+        "Carl Freiherr von Rokitansky",
+        "Gregor Mendel",
+        "Josef Škoda"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "If the sinoatrial node fails, which structure usually takes over as a backup pacemaker at around 40 to 60 beats per minute?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "The atrioventricular junction",
+        "The left atrial appendage",
+        "The papillary muscles",
+        "The aortic valve ring"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What is the phase of the cardiac cycle in which the ventricles contract called?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Systole",
+        "Diastole",
+        "Asystole",
+        "Syncope"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "The first heart sound, the 'lub', is mainly produced by what?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Closure of the mitral and tricuspid valves",
+        "Closure of the aortic and pulmonary valves",
+        "Contraction of the atria",
+        "Blood striking the aortic arch"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "The second heart sound, the 'dub', is mainly produced by what?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Closure of the aortic and pulmonary valves",
+        "Closure of the mitral and tricuspid valves",
+        "Opening of the atrioventricular valves",
+        "Contraction of the papillary muscles"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "What is the typical cardiac output of a resting adult?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "About 5 litres per minute",
+        "About 0.5 litres per minute",
+        "About 50 litres per minute",
+        "About 20 litres per hour"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Roughly how much blood does each ventricle eject per beat in a resting adult?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "About 70 millilitres",
+        "About 7 millilitres",
+        "About 700 millilitres",
+        "About 2 litres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Cardiac output equals heart rate multiplied by what?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Stroke volume",
+        "Blood pressure",
+        "Ejection fraction",
+        "Peripheral resistance"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What is a typical left ventricular ejection fraction in a healthy heart?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Roughly 55 to 70 percent",
+        "Roughly 10 to 20 percent",
+        "Roughly 25 to 35 percent",
+        "Roughly 95 to 100 percent"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "What range is traditionally considered a normal resting heart rate for adults?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Between 60 and 100 beats per minute",
+        "Between 20 and 40 beats per minute",
+        "Between 120 and 160 beats per minute",
+        "Between 180 and 220 beats per minute"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "The Frank-Starling law honours Otto Frank and Ernest Starling. What were their respective nationalities?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "German and British",
+        "French and American",
+        "Austrian and Dutch",
+        "Swiss and Swedish"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Roughly how many times does a human heart beat over an 80-year lifetime?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "About 3 billion times",
+        "About 30 million times",
+        "About 300 billion times",
+        "About 3 trillion times"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Who recorded the first human electrocardiogram in 1887, using a capillary electrometer?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Augustus Waller",
+        "Willem Einthoven",
+        "Thomas Lewis",
+        "Étienne-Jules Marey"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "In which year did Willem Einthoven receive the Nobel Prize for the electrocardiogram?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "In 1924",
+        "In 1901",
+        "In 1912",
+        "In 1956"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Which wave of the ECG corresponds to the depolarisation of the atria?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "The P wave",
+        "The T wave",
+        "The QRS complex",
+        "The U wave"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "What does the QRS complex on an ECG represent?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Depolarisation of the ventricles",
+        "Repolarisation of the ventricles",
+        "Depolarisation of the atria",
+        "Closure of the heart valves"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Einthoven's triangle is formed by electrodes placed on which three points?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Right arm, left arm and left leg",
+        "Forehead, chest and navel",
+        "Both ankles and the lower sternum",
+        "Neck, left wrist and right knee"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "How many electrodes are placed on the body to record a standard 12-lead ECG?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Ten",
+        "Twelve",
+        "Six",
+        "Four"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "In STEMI, a serious type of heart attack, what does 'ST' refer to?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "A segment of the ECG trace",
+        "A type of coronary stent",
+        "A stage of heart failure",
+        "A cardiac enzyme"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "What is a Holter monitor?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "A portable ECG recorder worn for a day or more",
+        "A cuff that measures blood pressure once",
+        "A scanner that images the coronary arteries",
+        "An implanted device that shocks the heart"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Contrary to many TV dramas, defibrillation is not used to treat which 'flatline' rhythm?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Asystole",
+        "Ventricular fibrillation",
+        "Pulseless ventricular tachycardia",
+        "Ventricular flutter"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "In which unit is blood pressure traditionally measured?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Millimetres of mercury",
+        "Pascals per second",
+        "Newtons per litre",
+        "Kilograms per square metre"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "In a reading of '120/80', what does the 120 represent?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "The systolic pressure",
+        "The diastolic pressure",
+        "The pulse rate",
+        "The mean arterial pressure"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which English clergyman first measured blood pressure in the 18th century, by inserting a glass tube into a horse's artery?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Stephen Hales",
+        "Joseph Priestley",
+        "Gilbert White",
+        "Thomas Bayes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which Italian physician introduced the inflatable-cuff mercury sphygmomanometer in 1896?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Scipione Riva-Rocci",
+        "Camillo Golgi",
+        "Luigi Galvani",
+        "Giovanni Battista Morgagni"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "The tapping sounds heard through a stethoscope as a blood pressure cuff is deflated are named after which Russian surgeon?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Nikolai Korotkov",
+        "Ivan Pavlov",
+        "Nikolai Sklifosovsky",
+        "Sergei Botkin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Which French physician invented the stethoscope in 1816?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "René Laennec",
+        "Jean-Nicolas Corvisart",
+        "Xavier Bichat",
+        "Jean-Martin Charcot"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Under the 2017 American ACC/AHA guidelines, from which reading does stage 1 hypertension begin?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "From 130/80 mmHg",
+        "From 110/70 mmHg",
+        "From 150/100 mmHg",
+        "From 170/110 mmHg"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Why is high blood pressure often nicknamed 'the silent killer'?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "It usually causes no symptoms for years",
+        "It mostly strikes during sleep",
+        "It cannot be measured without an invasive procedure",
+        "It only affects the brain"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "What is 'white coat hypertension'?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Raised blood pressure only in the doctor's office",
+        "Hypertension caused by cold weather",
+        "High blood pressure in surgeons",
+        "Hypertension that turns the skin pale"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Which is the largest vein in the human body?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "The inferior vena cava",
+        "The internal jugular vein",
+        "The great saphenous vein",
+        "The portal vein"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "The hepatic portal vein carries blood from where to where?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "From the digestive tract to the liver",
+        "From the liver to the inferior vena cava",
+        "From the kidneys to the liver",
+        "From the lungs to the liver"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Varicose veins mainly result from what?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Faulty valves letting blood pool in the veins",
+        "Hardened plaques inside the arteries",
+        "A shortage of red blood cells",
+        "Inflamed lymph nodes in the groin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "The pulse usually taken at the wrist is felt over which artery?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "The radial artery",
+        "The ulnar artery",
+        "The brachial artery",
+        "The carotid artery"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "How do red blood cells pass through the narrowest capillaries?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "In single file, often deforming to fit",
+        "In clusters of hundreds at once",
+        "Only after shedding their membrane",
+        "By being dissolved and rebuilt"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "The total length of all the blood vessels in an adult body is often estimated at about how much?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "About 100,000 kilometres",
+        "About 1,000 kilometres",
+        "About 100 kilometres",
+        "About 10 million kilometres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "According to Galen, in which organ was blood continually produced from digested food?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The liver",
+        "The heart",
+        "The spleen",
+        "The lungs"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Galen believed blood seeped from the right to the left ventricle through invisible pores in which structure?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "The interventricular septum",
+        "The aortic valve",
+        "The pericardium",
+        "The fibrous skeleton of the heart"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Which 13th-century Arab physician was the first to describe the pulmonary circulation?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "Ibn al-Nafis",
+        "Avicenna",
+        "Rhazes",
+        "Abu al-Qasim al-Zahrawi"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Which Spanish theologian described the pulmonary circulation in a 1553 book and was burned at the stake in Geneva that year?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Michael Servetus",
+        "Andreas Vesalius",
+        "Realdo Colombo",
+        "Giordano Bruno"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "In which year did William Harvey publish 'De Motu Cordis', describing the circulation of the blood?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "In 1628",
+        "In 1543",
+        "In 1687",
+        "In 1735"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What was the key quantitative argument in Harvey's case for circulation?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "The heart pumps more blood in an hour than food could ever replace",
+        "The blood weighs exactly as much as the liver",
+        "The heart beats once for every breath taken",
+        "The veins hold twice as much blood as the arteries"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "William Harvey served as personal physician to which English king, later executed in 1649?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Charles I",
+        "Henry VIII",
+        "Charles II",
+        "James II"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "At which Italian university did William Harvey study under Fabricius, who described the valves of the veins?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Padua",
+        "Bologna",
+        "Salerno",
+        "Pisa"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which Italian anatomist discovered the capillaries in 1661, completing Harvey's theory?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Marcello Malpighi",
+        "Giovanni Morgagni",
+        "Bartolomeo Eustachi",
+        "Gabriele Falloppio"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What is atherosclerosis?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Build-up of fatty plaques in artery walls",
+        "Inflammation of the heart's outer sac",
+        "Weakening of the heart valves by infection",
+        "Thinning of the blood by medication"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which English physician gave the classic 1768 description of angina pectoris?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "William Heberden",
+        "Thomas Sydenham",
+        "Edward Jenner",
+        "William Cheselden"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which protein, released into the blood by damaged heart muscle, is the main laboratory marker of a heart attack?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Troponin",
+        "Ferritin",
+        "Albumin",
+        "Creatinine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What is the most common sustained heart rhythm disorder in adults?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Atrial fibrillation",
+        "Ventricular fibrillation",
+        "Complete heart block",
+        "Torsades de pointes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "What is the main danger of untreated atrial fibrillation?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Stroke from clots forming in the atria",
+        "Rupture of the aorta",
+        "Collapse of the lungs",
+        "Kidney stones"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Despite its name, what does 'heart failure' actually mean?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "The heart pumps less effectively than the body needs",
+        "The heart has stopped beating",
+        "A valve has torn away",
+        "The heart muscle has died completely"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "What distinguishes a cardiac arrest from a typical heart attack?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "It is an electrical failure that stops effective pumping",
+        "It is caused by a blocked coronary artery",
+        "It only affects the right side of the heart",
+        "It is always preceded by chest pain"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Tetralogy of Fallot, a congenital heart condition, combines how many defects?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Four",
+        "Two",
+        "Three",
+        "Six"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Which surgical technician, portrayed in the film 'Something the Lord Made', was key to the 1944 'blue baby' operation?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Vivien Thomas",
+        "Charles Drew",
+        "Daniel Hale Williams",
+        "Ben Carson"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Takotsubo cardiomyopathy, often triggered by intense emotional stress, is popularly known as what?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Broken heart syndrome",
+        "Athlete's heart",
+        "Holiday heart syndrome",
+        "Stone heart"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "What is commotio cordis?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "Cardiac arrest caused by a blunt blow to the chest",
+        "Inflammation of the heart muscle by a virus",
+        "An extra heart sound heard in children",
+        "A tear in the inner lining of the aorta"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "According to the World Health Organization, what has long been the single leading cause of death worldwide?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Ischaemic heart disease",
+        "Chronic obstructive pulmonary disease",
+        "Road traffic injuries",
+        "Malaria"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Which surgeon performed the first human-to-human heart transplant, in Cape Town in 1967?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Christiaan Barnard",
+        "Michael DeBakey",
+        "C. Walton Lillehei",
+        "Denton Cooley"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "How long did Louis Washkansky, the first heart transplant recipient, survive after the operation?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Eighteen days",
+        "Eighteen hours",
+        "Eighteen months",
+        "Eighteen years"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "What did the young German doctor Werner Forssmann do in 1929?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Pushed a catheter into his own heart",
+        "Transplanted a dog's heart",
+        "Built the first pacemaker",
+        "Recorded the first heart sounds"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Who performed the first coronary balloon angioplasty, in Zurich in 1977?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Andreas Grüntzig",
+        "Charles Dotter",
+        "Christiaan Barnard",
+        "René Favaloro"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Which Argentine surgeon pioneered coronary bypass grafting with leg veins at the Cleveland Clinic in 1967?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "René Favaloro",
+        "Michael DeBakey",
+        "Denton Cooley",
+        "Alfred Blalock"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "What is a coronary stent?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "A small mesh tube that props an artery open",
+        "A balloon that stays inflated in the heart",
+        "A graft taken from a leg vein",
+        "A wire that paces the ventricles"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "In which French city did Jacques Puel implant the first coronary stent in a human in 1986?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Toulouse",
+        "Lyon",
+        "Bordeaux",
+        "Strasbourg"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "In which country was the first fully implantable pacemaker placed in a patient, in 1958?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Sweden",
+        "United States",
+        "Germany",
+        "Japan"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Which American surgeon performed the first successful defibrillation of a human heart, in 1947?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Claude Beck",
+        "Paul Zoll",
+        "Bernard Lown",
+        "John Gibbon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Which artificial heart was implanted in dentist Barney Clark in 1982?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "The Jarvik-7",
+        "The AbioCor",
+        "The HeartMate II",
+        "The Carmat"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "At what rate are chest compressions recommended in adult CPR?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Between 100 and 120 per minute",
+        "Between 40 and 60 per minute",
+        "Between 60 and 80 per minute",
+        "Between 150 and 180 per minute"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which Bee Gees song is widely used to teach the rhythm of CPR chest compressions?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Stayin' Alive",
+        "Night Fever",
+        "How Deep Is Your Love",
+        "Jive Talkin'"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "In 1785, William Withering published an account of which plant used to treat dropsy?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Foxglove",
+        "Willow",
+        "Belladonna",
+        "Cinchona"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Alfred Nobel, who made his fortune with dynamite, was later prescribed nitroglycerin for what?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Angina",
+        "Asthma",
+        "Gout",
+        "Migraine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Low-dose aspirin is given after a heart attack mainly because it does what?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Makes platelets less sticky",
+        "Dissolves cholesterol plaques",
+        "Slows the heart rate",
+        "Widens the coronary veins"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Statins are prescribed mainly to lower the blood level of what?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "LDL cholesterol",
+        "Blood sugar",
+        "Glycated haemoglobin",
+        "Potassium"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Which Scottish pharmacologist developed propranolol, the first successful beta-blocker, and won a Nobel Prize in 1988?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "James Black",
+        "Alexander Fleming",
+        "John Vane",
+        "Henry Dale"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "The anticoagulant warfarin takes its name from which organisation?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "The Wisconsin Alumni Research Foundation",
+        "The World Anticoagulant Research Forum",
+        "The Western Australian Research Fund",
+        "The Warsaw Academy of Pharmacy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "How many chambers does a typical fish heart have?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Two",
+        "Three",
+        "Four",
+        "One"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which group of reptiles has a fully four-chambered heart?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Crocodilians",
+        "Monitor lizards",
+        "Snakes",
+        "Sea turtles"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "How does a giraffe's blood pressure compare with a human's?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "It is roughly twice as high",
+        "It is roughly half as high",
+        "It is about the same",
+        "It is roughly fifteen times as high"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "A blue whale heart preserved by the Royal Ontario Museum weighed roughly how much?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "About 180 kilograms",
+        "About 18 kilograms",
+        "About 1,800 kilograms",
+        "About 18 tonnes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "What peak heart rate can a hummingbird reach in flight?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "About 1,200 beats per minute",
+        "About 150 beats per minute",
+        "About 6,000 beats per minute",
+        "About 30,000 beats per minute"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "How many hearts does an octopus have?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Three",
+        "One",
+        "Two",
+        "Eight"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "In the fetal heart, the foramen ovale lets blood pass between which two chambers?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "The right and left atria",
+        "The right and left ventricles",
+        "The left atrium and left ventricle",
+        "The right ventricle and aorta"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "Before birth, the ductus arteriosus connects the pulmonary artery to which vessel?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "The aorta",
+        "The inferior vena cava",
+        "The umbilical vein",
+        "The hepatic vein"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "In roughly what share of adults does the foramen ovale stay partly open?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "About one in four",
+        "About one in a hundred",
+        "About one in ten thousand",
+        "About nine in ten"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "In the fetus, which vessel carries oxygen-rich blood from the placenta?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "The umbilical vein",
+        "The umbilical arteries",
+        "The ductus arteriosus",
+        "The pulmonary vein"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Roughly how soon after conception does the embryonic heart begin to beat?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "About three weeks",
+        "About three days",
+        "About three months",
+        "About three trimesters"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "À quoi compare-t-on traditionnellement la taille du cœur humain adulte ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Un poing fermé",
+          "Une balle de tennis",
+          "Un pamplemousse",
+          "Une noix"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Combien pèse environ le cœur d'un adulte en bonne santé ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Environ 300 grammes",
+          "Environ 30 grammes",
+          "Environ 1,5 kilogramme",
+          "Environ 3 kilogrammes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle cavité du cœur possède la paroi musculaire la plus épaisse ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Le ventricule gauche",
+          "Le ventricule droit",
+          "L'oreillette gauche",
+          "L'oreillette droite"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quelle valve garde la sortie du ventricule gauche ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "La valve aortique",
+          "La valve pulmonaire",
+          "La valve tricuspide",
+          "La valve mitrale"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel nom collectif donne-t-on aux valves aortique et pulmonaire, d'après la forme de leurs valvules ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Les valves sigmoïdes",
+          "Les valves auriculo-ventriculaires",
+          "Les valves veineuses",
+          "Les valves coronaires"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "La valve mitrale doit son nom à sa ressemblance avec quoi ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "La mitre d'un évêque",
+          "Un casque de légionnaire romain",
+          "Un coquillage",
+          "Un papillon"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Comment appelle-t-on les cordons fibreux qui relient les valvules auriculo-ventriculaires aux muscles papillaires ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Les cordages tendineux",
+          "Les trabécules charnues",
+          "Les muscles pectinés",
+          "Les fibres de Purkinje"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quelle paroi sépare les ventricules gauche et droit ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Le septum interventriculaire",
+          "Le péricarde",
+          "L'endocarde",
+          "Le septum auriculo-ventriculaire"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quelles artères irriguent le muscle cardiaque lui-même ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Les artères coronaires",
+          "Les artères carotides",
+          "Les artères pulmonaires",
+          "Les artères subclavières"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "De quel vaisseau partent les artères coronaires ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "L'aorte",
+          "Le tronc pulmonaire",
+          "La veine cave supérieure",
+          "L'artère carotide"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle artère coronaire est surnommée « la faiseuse de veuves » car son obstruction près de l'origine est souvent fatale ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "L'artère interventriculaire antérieure",
+          "L'artère coronaire droite",
+          "L'artère circonflexe",
+          "L'artère interventriculaire postérieure"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quels vaisseaux amènent le sang riche en oxygène des poumons à l'oreillette gauche ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Les veines pulmonaires",
+          "Les artères pulmonaires",
+          "Les veines caves",
+          "Les veines coronaires"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Après le nœud auriculo-ventriculaire, l'influx cardiaque emprunte quel faisceau de fibres spécialisées ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Le faisceau de His",
+          "Le faisceau de Bachmann",
+          "Le faisceau de Kent",
+          "Le lemnisque médian"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quel médecin d'origine suisse a donné son nom au faisceau qu'il décrivit en 1893 ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Wilhelm His fils",
+          "Albert von Kölliker",
+          "Theodor Kocher",
+          "Rudolf Virchow"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Les fibres qui propagent l'influx dans les parois ventriculaires portent le nom de quel anatomiste tchèque ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Jan Evangelista Purkyně",
+          "Carl Freiherr von Rokitansky",
+          "Gregor Mendel",
+          "Josef Škoda"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Si le nœud sinusal défaille, quelle structure prend généralement le relais comme stimulateur de secours, vers 40 à 60 battements par minute ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "La jonction auriculo-ventriculaire",
+          "L'auricule gauche",
+          "Les muscles papillaires",
+          "L'anneau aortique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Comment s'appelle la phase du cycle cardiaque pendant laquelle les ventricules se contractent ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "La systole",
+          "La diastole",
+          "L'asystolie",
+          "La syncope"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Le premier bruit du cœur, le « toum », est principalement produit par quoi ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "La fermeture des valves mitrale et tricuspide",
+          "La fermeture des valves aortique et pulmonaire",
+          "La contraction des oreillettes",
+          "Le choc du sang contre la crosse aortique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Le second bruit du cœur, le « ta », est principalement produit par quoi ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "La fermeture des valves aortique et pulmonaire",
+          "La fermeture des valves mitrale et tricuspide",
+          "L'ouverture des valves auriculo-ventriculaires",
+          "La contraction des muscles papillaires"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quel est le débit cardiaque typique d'un adulte au repos ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Environ 5 litres par minute",
+          "Environ 0,5 litre par minute",
+          "Environ 50 litres par minute",
+          "Environ 20 litres par heure"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quelle quantité de sang chaque ventricule éjecte-t-il environ à chaque battement chez un adulte au repos ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Environ 70 millilitres",
+          "Environ 7 millilitres",
+          "Environ 700 millilitres",
+          "Environ 2 litres"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Le débit cardiaque est égal à la fréquence cardiaque multipliée par quoi ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Le volume d'éjection systolique",
+          "La pression artérielle",
+          "La fraction d'éjection",
+          "La résistance périphérique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle est la fraction d'éjection ventriculaire gauche typique d'un cœur sain ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Environ 55 à 70 pour cent",
+          "Environ 10 à 20 pour cent",
+          "Environ 25 à 35 pour cent",
+          "Environ 95 à 100 pour cent"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quelle plage est traditionnellement considérée comme une fréquence cardiaque normale au repos chez l'adulte ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Entre 60 et 100 battements par minute",
+          "Entre 20 et 40 battements par minute",
+          "Entre 120 et 160 battements par minute",
+          "Entre 180 et 220 battements par minute"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "La loi de Frank-Starling rend hommage à Otto Frank et Ernest Starling. Quelles étaient leurs nationalités respectives ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Allemande et britannique",
+          "Française et américaine",
+          "Autrichienne et néerlandaise",
+          "Suisse et suédoise"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Combien de fois environ un cœur humain bat-il au cours d'une vie de 80 ans ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Environ 3 milliards de fois",
+          "Environ 30 millions de fois",
+          "Environ 300 milliards de fois",
+          "Environ 3 000 milliards de fois"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Qui enregistra le premier électrocardiogramme humain en 1887, à l'aide d'un électromètre capillaire ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Augustus Waller",
+          "Willem Einthoven",
+          "Thomas Lewis",
+          "Étienne-Jules Marey"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "En quelle année Willem Einthoven reçut-il le prix Nobel pour l'électrocardiogramme ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "En 1924",
+          "En 1901",
+          "En 1912",
+          "En 1956"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quelle onde de l'ECG correspond à la dépolarisation des oreillettes ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "L'onde P",
+          "L'onde T",
+          "Le complexe QRS",
+          "L'onde U"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Que représente le complexe QRS sur un ECG ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "La dépolarisation des ventricules",
+          "La repolarisation des ventricules",
+          "La dépolarisation des oreillettes",
+          "La fermeture des valves cardiaques"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Le triangle d'Einthoven est formé par des électrodes placées sur quels trois points ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Bras droit, bras gauche et jambe gauche",
+          "Front, thorax et nombril",
+          "Les deux chevilles et la base du sternum",
+          "Cou, poignet gauche et genou droit"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Combien d'électrodes pose-t-on sur le corps pour enregistrer un ECG standard à 12 dérivations ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Dix",
+          "Douze",
+          "Six",
+          "Quatre"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Dans le sigle anglais STEMI, désignant un infarctus grave, à quoi renvoie « ST » ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Un segment du tracé de l'ECG",
+          "Un type de stent coronaire",
+          "Un stade d'insuffisance cardiaque",
+          "Une enzyme cardiaque"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Qu'est-ce qu'un Holter ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Un enregistreur d'ECG portable porté un jour ou plus",
+          "Un brassard mesurant une seule fois la tension",
+          "Un scanner qui image les artères coronaires",
+          "Un appareil implanté qui choque le cœur"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Contrairement à de nombreuses séries télévisées, la défibrillation ne sert pas à traiter quel rythme « plat » ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "L'asystolie",
+          "La fibrillation ventriculaire",
+          "La tachycardie ventriculaire sans pouls",
+          "Le flutter ventriculaire"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Dans quelle unité mesure-t-on traditionnellement la pression artérielle ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Les millimètres de mercure",
+          "Les pascals par seconde",
+          "Les newtons par litre",
+          "Les kilogrammes par mètre carré"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Dans une mesure de « 120/80 », que représente le 120 ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "La pression systolique",
+          "La pression diastolique",
+          "Le pouls",
+          "La pression artérielle moyenne"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quel ecclésiastique anglais mesura le premier la pression artérielle au XVIIIᵉ siècle, en insérant un tube de verre dans l'artère d'un cheval ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Stephen Hales",
+          "Joseph Priestley",
+          "Gilbert White",
+          "Thomas Bayes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel médecin italien introduisit en 1896 le sphygmomanomètre à mercure à brassard gonflable ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Scipione Riva-Rocci",
+          "Camillo Golgi",
+          "Luigi Galvani",
+          "Giovanni Battista Morgagni"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Les bruits entendus au stéthoscope pendant le dégonflage du brassard portent le nom de quel chirurgien russe ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Nikolaï Korotkov",
+          "Ivan Pavlov",
+          "Nikolaï Sklifossovski",
+          "Sergueï Botkine"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quel médecin français inventa le stéthoscope en 1816 ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "René Laennec",
+          "Jean-Nicolas Corvisart",
+          "Xavier Bichat",
+          "Jean-Martin Charcot"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Selon les recommandations américaines ACC/AHA de 2017, à partir de quelle valeur commence l'hypertension de stade 1 ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "À partir de 130/80 mmHg",
+          "À partir de 110/70 mmHg",
+          "À partir de 150/100 mmHg",
+          "À partir de 170/110 mmHg"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Pourquoi l'hypertension est-elle souvent surnommée « le tueur silencieux » ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Elle ne donne souvent aucun symptôme pendant des années",
+          "Elle frappe surtout pendant le sommeil",
+          "Elle ne peut être mesurée qu'au moyen d'une intervention invasive",
+          "Elle n'atteint que le cerveau"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Qu'est-ce que l'« effet blouse blanche » en matière de tension ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Une tension élevée seulement chez le médecin",
+          "Une hypertension due au froid",
+          "Une tension élevée chez les chirurgiens",
+          "Une hypertension qui pâlit la peau"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quelle est la plus grosse veine du corps humain ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "La veine cave inférieure",
+          "La veine jugulaire interne",
+          "La grande veine saphène",
+          "La veine porte"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "La veine porte hépatique transporte le sang d'où vers où ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Du tube digestif vers le foie",
+          "Du foie vers la veine cave inférieure",
+          "Des reins vers le foie",
+          "Des poumons vers le foie"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Les varices résultent principalement de quoi ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Des valvules défaillantes laissant le sang stagner",
+          "Des plaques durcies dans les artères",
+          "Un manque de globules rouges",
+          "Des ganglions enflammés à l'aine"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Le pouls que l'on prend habituellement au poignet se perçoit sur quelle artère ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "L'artère radiale",
+          "L'artère ulnaire",
+          "L'artère brachiale",
+          "L'artère carotide"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Comment les globules rouges traversent-ils les capillaires les plus étroits ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "En file indienne, en se déformant souvent",
+          "Par groupes de centaines à la fois",
+          "Après avoir perdu leur membrane",
+          "En étant dissous puis reconstitués"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "À combien estime-t-on souvent la longueur totale des vaisseaux sanguins d'un adulte ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Environ 100 000 kilomètres",
+          "Environ 1 000 kilomètres",
+          "Environ 100 kilomètres",
+          "Environ 10 millions de kilomètres"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Selon Galien, dans quel organe le sang était-il produit en continu à partir des aliments digérés ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le foie",
+          "Le cœur",
+          "La rate",
+          "Les poumons"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Galien pensait que le sang passait du ventricule droit au gauche par des pores invisibles de quelle structure ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Le septum interventriculaire",
+          "La valve aortique",
+          "Le péricarde",
+          "Le squelette fibreux du cœur"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quel médecin arabe du XIIIᵉ siècle fut le premier à décrire la circulation pulmonaire ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Ibn al-Nafis",
+          "Avicenne",
+          "Rhazès",
+          "Abu al-Qasim al-Zahrawi"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quel théologien espagnol décrivit la circulation pulmonaire dans un livre de 1553 et fut brûlé à Genève la même année ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Michel Servet",
+          "André Vésale",
+          "Realdo Colombo",
+          "Giordano Bruno"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "En quelle année William Harvey publia-t-il le « De Motu Cordis », décrivant la circulation du sang ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "En 1628",
+          "En 1543",
+          "En 1687",
+          "En 1735"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel était l'argument quantitatif clé de Harvey en faveur de la circulation ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Le cœur pompe en une heure plus de sang que la nourriture ne peut en fournir",
+          "Le sang pèse exactement autant que le foie",
+          "Le cœur bat une fois par respiration",
+          "Les veines contiennent deux fois plus de sang que les artères"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "William Harvey fut le médecin personnel de quel roi d'Angleterre, exécuté en 1649 ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Charles Iᵉʳ",
+          "Henri VIII",
+          "Charles II",
+          "Jacques II"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Dans quelle université italienne William Harvey étudia-t-il auprès de Fabricius, qui décrivit les valvules des veines ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Padoue",
+          "Bologne",
+          "Salerne",
+          "Pise"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel anatomiste italien découvrit les capillaires en 1661, complétant la théorie de Harvey ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Marcello Malpighi",
+          "Giovanni Morgagni",
+          "Bartolomeo Eustachi",
+          "Gabriele Falloppio"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Qu'est-ce que l'athérosclérose ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "L'accumulation de plaques graisseuses dans les artères",
+          "L'inflammation de la membrane externe qui entoure le cœur",
+          "L'affaiblissement des valves par une infection",
+          "La fluidification du sang par des médicaments"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quel médecin anglais donna en 1768 la description classique de l'angine de poitrine ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "William Heberden",
+          "Thomas Sydenham",
+          "Edward Jenner",
+          "William Cheselden"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelle protéine, libérée dans le sang par le muscle cardiaque lésé, est le principal marqueur biologique de l'infarctus ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "La troponine",
+          "La ferritine",
+          "L'albumine",
+          "La créatinine"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel est le trouble du rythme cardiaque soutenu le plus fréquent chez l'adulte ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La fibrillation auriculaire",
+          "La fibrillation ventriculaire",
+          "Le bloc auriculo-ventriculaire complet",
+          "Les torsades de pointes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quel est le principal danger d'une fibrillation auriculaire non traitée ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "L'AVC dû à des caillots formés dans les oreillettes",
+          "La rupture brutale de l'aorte thoracique ascendante",
+          "L'affaissement des poumons",
+          "Les calculs rénaux"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Malgré son nom, que signifie réellement l'« insuffisance cardiaque » ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Le cœur pompe moins bien que ne l'exige le corps",
+          "Le cœur a cessé de battre",
+          "Une valve s'est arrachée",
+          "Le muscle cardiaque est entièrement mort"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Qu'est-ce qui distingue l'arrêt cardiaque d'un infarctus typique ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "C'est une défaillance électrique qui stoppe le pompage efficace",
+          "Il est causé par une artère coronaire bouchée",
+          "Il ne touche que le cœur droit",
+          "Il est toujours précédé d'une douleur thoracique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "La tétralogie de Fallot, cardiopathie congénitale, associe combien d'anomalies ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Quatre",
+          "Deux",
+          "Trois",
+          "Six"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quel technicien chirurgical, incarné dans le film « Something the Lord Made », joua un rôle clé dans l'opération des « bébés bleus » de 1944 ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Vivien Thomas",
+          "Charles Drew",
+          "Daniel Hale Williams",
+          "Ben Carson"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "La cardiomyopathie de Tako-tsubo, souvent déclenchée par un stress émotionnel intense, est populairement appelée comment ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Le syndrome du cœur brisé",
+          "Le cœur d'athlète",
+          "Le syndrome du cœur des fêtes",
+          "Le cœur de pierre"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Qu'est-ce que la commotio cordis ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Un arrêt cardiaque causé par un choc au thorax",
+          "Une inflammation virale du muscle cardiaque",
+          "Un bruit cardiaque surnuméraire chez l'enfant",
+          "Une déchirure de la paroi interne de l'aorte"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Selon l'Organisation mondiale de la santé, quelle est depuis longtemps la première cause de mortalité dans le monde ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "La cardiopathie ischémique",
+          "La bronchopneumopathie chronique obstructive",
+          "Les accidents de la route",
+          "Le paludisme"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quel chirurgien réalisa la première greffe de cœur d'humain à humain, au Cap en 1967 ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Christiaan Barnard",
+          "Michael DeBakey",
+          "C. Walton Lillehei",
+          "Denton Cooley"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Combien de temps Louis Washkansky, premier greffé du cœur, survécut-il après l'opération ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Dix-huit jours",
+          "Dix-huit heures",
+          "Dix-huit mois",
+          "Dix-huit ans"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Qu'a fait le jeune médecin allemand Werner Forssmann en 1929 ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Il glissa un cathéter jusqu'à son propre cœur",
+          "Il greffa le cœur d'un chien sur un autre chien",
+          "Il construisit le premier stimulateur",
+          "Il enregistra les premiers bruits du cœur"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Qui réalisa la première angioplastie coronaire au ballonnet, à Zurich en 1977 ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Andreas Grüntzig",
+          "Charles Dotter",
+          "Christiaan Barnard",
+          "René Favaloro"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quel chirurgien argentin fut un pionnier du pontage coronarien avec des veines de jambe à la Cleveland Clinic en 1967 ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "René Favaloro",
+          "Michael DeBakey",
+          "Denton Cooley",
+          "Alfred Blalock"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Qu'est-ce qu'un stent coronaire ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Un petit tube en maille qui maintient l'artère ouverte",
+          "Un ballonnet qui reste gonflé dans le cœur",
+          "Un greffon prélevé sur une veine de jambe",
+          "Une sonde qui stimule les ventricules"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Dans quelle ville française Jacques Puel implanta-t-il le premier stent coronaire chez l'humain en 1986 ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Toulouse",
+          "Lyon",
+          "Bordeaux",
+          "Strasbourg"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Dans quel pays le premier stimulateur cardiaque entièrement implantable fut-il posé chez un patient en 1958 ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "La Suède",
+          "Les États-Unis",
+          "L'Allemagne",
+          "Le Japon"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quel chirurgien américain réalisa la première défibrillation réussie d'un cœur humain, en 1947 ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Claude Beck",
+          "Paul Zoll",
+          "Bernard Lown",
+          "John Gibbon"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quel cœur artificiel fut implanté chez le dentiste Barney Clark en 1982 ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Le Jarvik-7",
+          "L'AbioCor",
+          "Le HeartMate II",
+          "Le Carmat"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "À quel rythme recommande-t-on les compressions thoraciques lors de la RCP d'un adulte ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Entre 100 et 120 par minute",
+          "Entre 40 et 60 par minute",
+          "Entre 60 et 80 par minute",
+          "Entre 150 et 180 par minute"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle chanson des Bee Gees sert souvent à enseigner le rythme des compressions thoraciques ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Stayin' Alive",
+          "Night Fever",
+          "How Deep Is Your Love",
+          "Jive Talkin'"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "En 1785, William Withering publia un compte rendu sur quelle plante utilisée contre l'hydropisie ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "La digitale",
+          "Le saule",
+          "La belladone",
+          "Le quinquina"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Alfred Nobel, enrichi par la dynamite, se vit plus tard prescrire de la nitroglycérine contre quoi ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "L'angine de poitrine",
+          "L'asthme",
+          "La goutte",
+          "La migraine"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Pourquoi donne-t-on de l'aspirine à faible dose après un infarctus ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Elle rend les plaquettes moins collantes",
+          "Elle dissout les plaques de cholestérol des artères",
+          "Elle ralentit le cœur",
+          "Elle dilate les veines coronaires"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "On prescrit les statines principalement pour abaisser le taux sanguin de quoi ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le cholestérol LDL",
+          "Le sucre sanguin",
+          "L'hémoglobine glyquée",
+          "Le potassium"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quel pharmacologue écossais mit au point le propranolol, premier bêtabloquant à succès, et reçut le prix Nobel en 1988 ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "James Black",
+          "Alexander Fleming",
+          "John Vane",
+          "Henry Dale"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "L'anticoagulant warfarine tire son nom de quelle organisation ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "La Wisconsin Alumni Research Foundation",
+          "Le World Anticoagulant Research Forum",
+          "Le Western Australian Research Fund",
+          "L'Académie de pharmacie de Varsovie"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Combien de cavités compte le cœur d'un poisson typique ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Deux",
+          "Trois",
+          "Quatre",
+          "Une"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel groupe de reptiles possède un cœur entièrement à quatre cavités ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Les crocodiliens",
+          "Les varans",
+          "Les serpents",
+          "Les tortues marines"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Comment la pression artérielle d'une girafe se compare-t-elle à celle d'un humain ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Elle est environ deux fois plus élevée",
+          "Elle est environ deux fois plus basse",
+          "Elle est à peu près identique",
+          "Elle est environ quinze fois plus élevée"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Un cœur de baleine bleue conservé par le Musée royal de l'Ontario pesait environ combien ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Environ 180 kilogrammes",
+          "Environ 18 kilogrammes",
+          "Environ 1 800 kilogrammes",
+          "Environ 18 tonnes"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quelle fréquence cardiaque maximale un colibri peut-il atteindre en vol ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Environ 1 200 battements par minute",
+          "Environ 150 battements par minute",
+          "Environ 6 000 battements par minute",
+          "Environ 30 000 battements par minute"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Combien de cœurs possède une pieuvre ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Trois",
+          "Un",
+          "Deux",
+          "Huit"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Dans le cœur fœtal, le foramen ovale laisse passer le sang entre quelles deux cavités ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Les oreillettes droite et gauche",
+          "Les ventricules droit et gauche",
+          "L'oreillette et le ventricule gauches",
+          "Le ventricule droit et l'aorte"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Avant la naissance, le canal artériel relie l'artère pulmonaire à quel vaisseau ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "L'aorte",
+          "La veine cave inférieure",
+          "La veine ombilicale",
+          "La veine hépatique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Chez environ quelle proportion d'adultes le foramen ovale reste-t-il partiellement ouvert ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Environ un sur quatre",
+          "Environ un sur cent",
+          "Environ un sur dix mille",
+          "Environ neuf sur dix"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Chez le fœtus, quel vaisseau transporte le sang riche en oxygène depuis le placenta ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "La veine ombilicale",
+          "Les artères ombilicales",
+          "Le canal artériel",
+          "La veine pulmonaire"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Combien de temps environ après la conception le cœur embryonnaire commence-t-il à battre ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Environ trois semaines",
+          "Environ trois jours",
+          "Environ trois mois",
+          "Environ trois trimestres"
         ]
       }
     ]

@@ -1,1106 +1,1111 @@
 {
   "name": "Acids, Bases & Buffer Chemistry",
+  "nameFr": "Acides, Bases et Solutions Tampons",
   "slug": "acids-bases-and-buffer-chemistry",
   "category": "science",
+  "tags": [
+    "chemistry",
+    "ph"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.642Z",
+  "created_at": "2026-11-20T01:11:20.126Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "The English word 'acid' comes from the Latin 'acidus'. What does 'acidus' mean?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Sour",
+        "Burning",
+        "Sharp-smelling",
+        "Dissolving"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "The word 'alkali' comes from an Arabic term referring to what?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "The ashes of burnt plants",
+        "Desert salt flats",
+        "Crushed seashells",
+        "Distilled urine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which 17th-century scientist used syrup of violets to sort substances into acids and alkalis by colour change?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Robert Boyle",
+        "Isaac Newton",
+        "Robert Hooke",
+        "Antoine Lavoisier"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
-      "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Helium?",
-      "options": [
-        "He",
-        "C",
-        "N",
-        "O"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Nitrogen?",
-      "options": [
-        "7",
-        "8",
-        "26",
-        "79"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Lavoisier wrongly believed that every acid contained which element, whose name he built from Greek for 'acid former'?",
       "options": [
         "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
-      "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Helium?",
-      "options": [
-        "2",
-        "6",
-        "7",
-        "8"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
-      "options": [
+        "Hydrogen",
         "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Sulfur"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "Which chemist undermined Lavoisier's oxygen theory of acids around 1810 by showing that muriatic acid contains no oxygen?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Humphry Davy",
+        "John Dalton",
+        "Joseph Priestley",
+        "Michael Faraday"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Svante Arrhenius first set out his theory of ionic dissociation in an 1884 doctoral thesis at which university?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Uppsala University",
+        "Lund University",
+        "The University of Copenhagen",
+        "The University of Leipzig"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "How was Arrhenius's 1884 thesis on electrolytic dissociation first received by his examiners?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "It earned only a low passing grade",
+        "It won the highest honours",
+        "It was rejected outright",
+        "It was declared a state secret"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "In which year did Svante Arrhenius receive the Nobel Prize in Chemistry for his theory of electrolytic dissociation?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "In 1903",
+        "In 1895",
+        "In 1911",
+        "In 1921"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "Johannes Brønsted, who proposed the proton-transfer definition of acids in 1923, worked in which country?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Denmark",
+        "Sweden",
+        "Norway",
+        "The Netherlands"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "What is the conjugate base of the ammonium ion, NH4+?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Ammonia",
+        "The amide ion",
+        "Nitric acid",
+        "The nitrate ion"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "When a water molecule acts as a Brønsted base, which species is formed as its conjugate acid?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "The hydronium ion",
+        "The hydroxide ion",
+        "Hydrogen peroxide",
+        "The oxide ion"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "Boron trifluoride has an empty orbital and readily accepts a pair of electrons from ammonia. How is BF3 classed?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "As a Lewis acid",
+        "As a Lewis base",
+        "As an Arrhenius base",
+        "As a Brønsted acid"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What do we call a substance, such as water, that can behave either as an acid or as a base?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Amphoteric",
+        "Isotonic",
+        "Hygroscopic",
+        "Deliquescent"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "In which year did Søren Sørensen introduce the pH scale?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "In 1909",
+        "In 1869",
+        "In 1923",
+        "In 1934"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "At which institution, funded by a brewery, did Søren Sørensen devise the pH scale?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The Carlsberg Laboratory",
+        "The Pasteur Institute",
+        "The Guinness Research Laboratory",
+        "The Kaiser Wilhelm Institute"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What was Sørensen investigating when he needed a convenient way to express hydrogen ion concentration?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "How acidity affects enzymes and proteins",
+        "How yeast turns sugar into alcohol",
+        "Why copper brewing vats corrode",
+        "What gives dark beers their colour"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "The 'p' in pH is popularly said to stand for which idea, though Sørensen never clearly explained it?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Power, as in the power of ten",
+        "Proton, as in the hydrogen nucleus",
+        "Purity, as in pure water",
+        "Pressure, as in gas pressure"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "In pure water at 25 °C, what is the concentration of hydrogen (hydronium) ions?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "About 10⁻⁷ mole per litre",
+        "About 10⁻¹⁴ mole per litre",
+        "About 10⁻¹ mole per litre",
+        "About 10⁻³ mole per litre"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What is the value of the ion product of water, Kw, at 25 °C?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "About 10⁻¹⁴",
+        "About 10⁻⁷",
+        "About 10⁻¹",
+        "About 10⁻²⁸"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "At 25 °C, a solution has a pOH of 3. What is its pH?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "A pH of 11",
+        "A pH of 3",
+        "A pH of 7",
+        "A pH of 17"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Pure water heated to 100 °C has a pH of about 6.1. What does this tell us?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "It is still neutral; neutral pH falls as water heats",
+        "It has become acidic from dissolved steam",
+        "It has absorbed carbon dioxide from the air",
+        "The pH scale stops working above 50 °C"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Why does the ion product of water, Kw, increase as temperature rises?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "The self-ionisation of water is endothermic",
+        "Hot water dissolves more carbon dioxide",
+        "Hydroxide ions decompose when heated",
+        "Hydrogen bonds become stronger"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "However much you dilute hydrochloric acid with pure water, which pH does it approach?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Just under 7, never above it",
+        "Exactly 0",
+        "About 14",
+        "It keeps rising without limit"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Car battery acid is a solution of which acid?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Sulfuric acid",
+        "Hydrochloric acid",
+        "Nitric acid",
+        "Phosphoric acid"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Which acid gives lemon juice most of its sourness?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "Citric acid",
+        "Malic acid",
+        "Tartaric acid",
+        "Oxalic acid"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Ordinary table vinegar contains roughly what percentage of acetic acid?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "About 5%",
+        "About 25%",
+        "About 50%",
+        "About 0.1%"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which acid gives many cola soft drinks their tangy bite?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Phosphoric acid",
+        "Sulfuric acid",
+        "Formic acid",
+        "Hydrochloric acid"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Black coffee typically has a pH of about what?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "About 5",
+        "About 2",
+        "About 8",
+        "About 11"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Fresh cow's milk is best described as what on the pH scale?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Very slightly acidic, about 6.7",
+        "Strongly acidic, about 3",
+        "Slightly alkaline, about 8.5",
+        "Strongly alkaline, about 11"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Household chlorine bleach is an alkaline solution of which compound?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Sodium hypochlorite",
+        "Sodium chloride",
+        "Sodium bicarbonate",
+        "Calcium carbonate"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Heavy-duty oven cleaners usually rely on which strong base?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Sodium hydroxide",
+        "Magnesium hydroxide",
+        "Calcium carbonate",
+        "Ammonium chloride"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Dissolving washing soda (sodium carbonate) in water gives a solution that is what?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Distinctly alkaline",
+        "Strongly acidic",
+        "Exactly neutral",
+        "Slightly acidic"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Cream of tartar, used in baking, is a salt of which acid found in grapes and wine?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Tartaric acid",
+        "Citric acid",
+        "Ascorbic acid",
+        "Acetic acid"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Healthy human skin carries a so-called 'acid mantle'. What is its typical surface pH?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "About 5",
+        "About 7.4",
+        "About 9",
+        "About 2"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What pH range is usually recommended for swimming pool water?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Slightly alkaline, about 7.2 to 7.8",
+        "Clearly acidic, about 5 to 6",
+        "Strongly alkaline, about 9 to 10",
+        "Strongly acidic, about 3 to 4"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "For safe home canning, foods count as 'high-acid' when their pH is at or below which threshold, linked to botulism bacteria?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "About pH 4.6",
+        "About pH 7.0",
+        "About pH 6.2",
+        "About pH 2.0"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Why do strong bases such as lye feel slippery between the fingers?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "They turn skin oils into soap",
+        "They form a film of gel on the skin",
+        "They make the skin release water",
+        "They melt the outer layer of skin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Which of these acids is a strong acid that ionises fully in water?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Nitric acid",
+        "Acetic acid",
+        "Citric acid",
+        "Carbonic acid"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which hydrogen halide, unlike its heavier relatives, is only a weak acid in water?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Hydrogen fluoride",
+        "Hydrogen chloride",
+        "Hydrogen bromide",
+        "Hydrogen iodide"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Why do hydrochloric, hydrobromic and hydroiodic acids all seem equally strong in water?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Water converts each completely into hydronium ions",
+        "They all share the same molecular mass",
+        "Each releases exactly two protons",
+        "Their halide ions react with water"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "What gives sparkling mineral water its slight acidity?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Carbonic acid from dissolved carbon dioxide",
+        "Sulfuric acid from volcanic rock",
+        "Citric acid added for taste",
+        "Nitric acid from lightning"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "How many protons can each molecule of citric acid donate?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Three",
+        "One",
+        "Two",
+        "Four"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Acetic acid, the acid of vinegar, has a pKa of about what?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "About 4.8",
+        "About 1.2",
+        "About 9.2",
+        "About 12.5"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Adding sodium acetate to a solution of acetic acid suppresses the acid's ionisation. What is this called?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "The common-ion effect",
+        "The levelling effect",
+        "The salting-out effect",
+        "The Tyndall effect"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Which mechanism explains the unusually fast movement of hydrogen ions through water, by hopping between molecules?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "The Grotthuss mechanism",
+        "The Haber–Bosch process",
+        "The Bohr effect",
+        "The Joule–Thomson effect"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Neutralising any strong acid with any strong base releases about how much heat per mole of water formed?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "About 57 kilojoules",
+        "About 5 kilojoules",
+        "About 570 kilojoules",
+        "About 2 kilojoules"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "When diluting concentrated sulfuric acid, why must you add the acid to water and never water to the acid?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The mixing releases so much heat that added water can boil and spatter",
+        "Water turns the acid into a toxic gas",
+        "The acid would otherwise freeze solid",
+        "Water on top would make the acid explode"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
-      "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
-      "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Gold?",
-      "options": [
-        "79",
-        "92",
-        "11",
-        "17"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
-      "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
-      "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Nitrogen?",
-      "options": [
-        "7",
-        "8",
-        "26",
-        "79"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
-      "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
-      "options": [
-        "H",
-        "He",
-        "C",
-        "N"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Nitrogen?",
-      "options": [
-        "7",
-        "8",
-        "26",
-        "79"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
-      "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
-      "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Sodium?",
-      "options": [
-        "11",
-        "17",
-        "1",
-        "2"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Concentrated sulfuric acid poured onto table sugar produces a rising black column of what?",
       "options": [
         "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Sulfur",
+        "Iron oxide",
+        "Charred sulfate"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "By what old name was concentrated sulfuric acid known to alchemists and early chemists?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Oil of vitriol",
+        "Spirit of salt",
+        "Aqua fortis",
+        "Butter of antimony"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Hydrochloric acid sold for cleaning masonry is still often labelled with which old name?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Muriatic acid",
+        "Prussic acid",
+        "Oil of vitriol",
+        "Aqua fortis"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Hydrofluoric acid is chemically a weak acid. Why is it nonetheless one of the most dangerous acids to spill on skin?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "It penetrates deep into tissue and binds calcium",
+        "It ignites spontaneously on contact with air",
+        "It is strongly radioactive",
+        "It freezes skin instantly"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Which gel is the standard first-aid treatment for hydrofluoric acid burns?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Calcium gluconate gel",
+        "Aloe vera gel",
+        "Sodium bicarbonate paste",
+        "Silver sulfadiazine cream"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which acid is famous for etching glass, a use exploited for frosted designs and in the chip industry?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Hydrofluoric acid",
+        "Hydrochloric acid",
+        "Nitric acid",
+        "Sulfuric acid"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Aqua regia is a mixture of concentrated nitric acid and which other acid?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Hydrochloric acid",
+        "Sulfuric acid",
+        "Acetic acid",
+        "Phosphoric acid"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Aqua regia, or 'royal water', earned its name by dissolving which 'king of metals'?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
-      "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
-      "options": [
-        "H",
-        "He",
-        "C",
-        "N"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Iron?",
-      "options": [
-        "26",
-        "79",
-        "92",
-        "11"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
-      "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
-      "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Helium?",
-      "options": [
-        "2",
-        "6",
-        "7",
-        "8"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
-      "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
-      "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Chlorine?",
-      "options": [
-        "17",
-        "1",
-        "2",
-        "6"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
-      "options": [
-        "Iron",
         "Gold",
-        "Uranium",
-        "Sodium"
+        "Silver",
+        "Iridium",
+        "Titanium"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "In 1940, which Hungarian chemist dissolved two Nobel medals in aqua regia to hide them from the Nazis in Copenhagen?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "George de Hevesy",
+        "Leo Szilard",
+        "Eugene Wigner",
+        "Albert Szent-Györgyi"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "Whose Nobel medals were dissolved in aqua regia at Niels Bohr's institute in 1940?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Max von Laue and James Franck",
+        "Albert Einstein and Max Planck",
+        "Werner Heisenberg and Max Born",
+        "Otto Hahn and Walther Nernst"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What happened to the gold of the dissolved Nobel medals after the Second World War?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "It was recovered and the medals were recast",
+        "It was sold to fund refugee scientists",
+        "It was lost when the flask broke",
+        "It was buried under the institute"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "A superacid is conventionally defined as an acid stronger than what?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Pure sulfuric acid",
+        "Concentrated hydrochloric acid",
+        "Glacial acetic acid",
+        "Gastric juice"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "Fluoroantimonic acid, the strongest known superacid, is made by combining hydrogen fluoride with which compound?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Antimony pentafluoride",
+        "Boron trifluoride",
+        "Sulfur trioxide",
+        "Phosphorus pentachloride"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Because fluoroantimonic acid attacks glass, in what kind of container is it usually kept?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "PTFE (Teflon) containers",
+        "Thick borosilicate glass",
+        "Stainless steel drums",
+        "Lead-lined wooden barrels"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "The superacid known as 'magic acid' got its name after a sample dissolved what at a 1960s laboratory party?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "A piece of candle wax",
+        "A gold wedding ring",
+        "A glass beaker",
+        "A small diamond"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "George Olah won the 1994 Nobel Prize in Chemistry for using superacids to study which fleeting species?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Carbocations",
+        "Free radicals",
+        "Carbenes",
+        "Enzyme intermediates"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What makes carborane superacids remarkably gentle despite being among the strongest isolable acids?",
+      "options": [
+        "Their conjugate base is extremely stable and unreactive",
+        "They contain no hydrogen at all",
+        "They only exist below minus 200 °C",
+        "They are always diluted in water"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which American biochemist first wrote the equation for buffer pH in 1908, later recast by Hasselbalch?",
+      "options": [
+        "Lawrence Joseph Henderson",
+        "Linus Pauling",
+        "Gilbert N. Lewis",
+        "Irving Langmuir"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "According to the Henderson–Hasselbalch equation, what is the pH when there is ten times more conjugate base than weak acid?",
+      "options": [
+        "One unit above the pKa",
+        "One unit below the pKa",
+        "Ten units above the pKa",
+        "Exactly equal to the pKa"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Within roughly what range around its pKa does a buffer work effectively?",
+      "options": [
+        "About one pH unit either side",
+        "About five pH units either side",
+        "Only at exactly the pKa",
+        "Anywhere from pH 0 to 14"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "When a little strong acid is added to an acetic acid and acetate buffer, what mops up most of the extra hydrogen ions?",
+      "options": [
+        "The acetate ions",
+        "The water molecules",
+        "The sodium ions",
+        "The acetic acid molecules"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Phosphate-buffered saline, common in biology labs, relies on which pair of ions?",
+      "options": [
+        "Dihydrogen phosphate and hydrogen phosphate",
+        "Phosphate and pyrophosphate",
+        "Sulfate and hydrogen sulfate",
+        "Carbonate and bicarbonate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The popular lab buffer Tris is notorious for which drawback?",
+      "options": [
+        "Its pH shifts noticeably with temperature",
+        "It is violently explosive when dry",
+        "It turns bright red in light",
+        "It only works above pH 12"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "HEPES and MES belong to a family of biological buffers named after which biochemist?",
+      "options": [
+        "Norman Good",
+        "Frederick Sanger",
+        "Arthur Kornberg",
+        "Hans Krebs"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The classic indicator litmus is extracted from what?",
+      "options": [
+        "Lichens",
+        "Red cabbage",
+        "Beetroot",
+        "Sea snails"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What colour does blue litmus paper turn when dipped in an acid?",
+      "options": [
+        "Red",
+        "Green",
+        "Yellow",
+        "Purple"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Phenolphthalein, the classic titration indicator, was long sold over the counter as what kind of medicine?",
+      "options": [
+        "A laxative",
+        "A painkiller",
+        "A cough syrup",
+        "A sleeping pill"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What colour is methyl orange in a strongly acidic solution?",
+      "options": [
+        "Red",
+        "Blue",
+        "Green",
+        "Colourless"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which colour does universal indicator show in a neutral solution?",
+      "options": [
+        "Green",
+        "Red",
+        "Violet",
+        "Orange"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Red cabbage juice works as a homemade pH indicator thanks to which pigments?",
+      "options": [
+        "Anthocyanins",
+        "Chlorophylls",
+        "Carotenoids",
+        "Betalains"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In acidic soil, bigleaf hydrangeas tend to produce flowers of which colour?",
+      "options": [
+        "Blue",
+        "Pink",
+        "White",
+        "Yellow"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which metal, more available to roots in acidic soil, turns hydrangea flowers blue?",
+      "options": [
+        "Aluminium",
+        "Iron",
+        "Copper",
+        "Magnesium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which graduated glass tube with a tap is used to deliver the titrant drop by drop during a titration?",
+      "options": [
+        "A burette",
+        "A pipette",
+        "A volumetric flask",
+        "A graduated cylinder"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which German chemist developed the glass electrode with Zygmunt Klemensiewicz in 1909?",
+      "options": [
+        "Fritz Haber",
+        "Walther Nernst",
+        "Wilhelm Ostwald",
+        "Carl Bosch"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Arnold Beckman built his 1934 pH meter to help a chemist measure the acidity of what product?",
+      "options": [
+        "Lemon juice",
+        "Tomato juice",
+        "Milk",
+        "Beer"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Before taking measurements, how is a pH meter normally calibrated?",
+      "options": [
+        "With standard buffer solutions of known pH",
+        "With distilled water only",
+        "With litmus paper",
+        "With a strong acid and a strong base"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Neutralising nitric acid with potassium hydroxide gives which salt, long known as saltpetre?",
+      "options": [
+        "Potassium nitrate",
+        "Potassium chloride",
+        "Sodium nitrate",
+        "Potassium sulfate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Slaked lime, used in mortar and to sweeten acidic soils, is which compound?",
+      "options": [
+        "Calcium hydroxide",
+        "Calcium oxide",
+        "Calcium sulfate",
+        "Calcium carbonate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the active ingredient of classic chalky antacid tablets such as Tums?",
+      "options": [
+        "Calcium carbonate",
+        "Sodium chloride",
+        "Citric acid",
+        "Potassium nitrate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Milk of magnesia, a traditional antacid, is a suspension of which compound?",
+      "options": [
+        "Magnesium hydroxide",
+        "Magnesium sulfate",
+        "Calcium carbonate",
+        "Aluminium chloride"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which colour does universal indicator show in a strongly alkaline solution such as oven cleaner?",
+      "options": [
+        "Violet",
+        "Green",
+        "Red",
+        "Orange"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Formic acid takes its name from the Latin word for which animal?",
+      "options": [
+        "Ant",
+        "Bee",
+        "Wasp",
+        "Spider"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Folk remedies treat bee stings with baking soda and wasp stings with vinegar. What does science say about this?",
+      "options": [
+        "Both venoms are complex mixtures, so neither trick is reliable",
+        "It works because bee venom is purely acidic",
+        "It works because wasp venom is pure ammonia",
+        "The remedies should be swapped round"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Swedish chemist first isolated lactic acid, from sour milk, in 1780?",
+      "options": [
+        "Carl Wilhelm Scheele",
+        "Jöns Jacob Berzelius",
+        "Svante Arrhenius",
+        "Anders Celsius"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Is lactic acid build-up the cause of the muscle soreness felt a day or two after hard exercise?",
+      "options": [
+        "No, lactate is cleared within about an hour",
+        "Yes, it crystallises inside the muscles",
+        "Yes, it lowers blood pH for days",
+        "Only in untrained people"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Acid rain is mainly caused by emissions of which two gases?",
+      "options": [
+        "Sulfur dioxide and nitrogen oxides",
+        "Carbon monoxide and methane",
+        "Ozone and chlorofluorocarbons",
+        "Ammonia and hydrogen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Because natural rain is already slightly acidic, below which pH is rain usually classed as acid rain?",
+      "options": [
+        "Below about 5.6",
+        "Below about 7.0",
+        "Below about 3.0",
+        "Below about 1.0"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Scottish chemist coined the term 'acid rain' in his 1872 book Air and Rain?",
+      "options": [
+        "Robert Angus Smith",
+        "Joseph Black",
+        "William Ramsay",
+        "Alexander Crum Brown"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Acid rain attacking marble statues turns their calcium carbonate into a crust of which mineral?",
+      "options": [
+        "Gypsum",
+        "Quartz",
+        "Halite",
+        "Dolomite"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Power station 'scrubbers' that cut acid rain remove sulfur dioxide from flue gases mainly by reacting it with what?",
+      "options": [
+        "A slurry of limestone or lime",
+        "Pure hydrogen gas",
+        "Activated charcoal",
+        "Liquid nitrogen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The fall of about 0.1 in surface ocean pH since the industrial era means roughly how much more hydrogen ion?",
+      "options": [
+        "About 30% more",
+        "About 3% more",
+        "About 300% more",
+        "About 1,000% more"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Farmers spread ground limestone on their fields mainly to do what?",
+      "options": [
+        "Raise the pH of acidic soil",
+        "Lower the pH of chalky soil",
+        "Add nitrogen for growth",
+        "Kill soil insects"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fruit shrub is famous for needing strongly acidic soil, around pH 4.5 to 5.5?",
+      "options": [
+        "The blueberry",
+        "The fig",
+        "The grapevine",
+        "The olive tree"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Le mot « acide » vient du latin « acidus ». Que signifie « acidus » ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Aigre",
+          "Brûlant",
+          "Odorant",
+          "Dissolvant"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Le mot « alcali » vient d'un terme arabe désignant quoi ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Les cendres de plantes brûlées",
+          "Les salines du désert",
+          "Les coquillages broyés",
+          "L'urine distillée"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel savant du XVIIe siècle utilisa du sirop de violette pour classer les substances en acides et alcalis selon leur changement de couleur ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Robert Boyle",
+          "Isaac Newton",
+          "Robert Hooke",
+          "Antoine Lavoisier"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Lavoisier croyait à tort que tout acide contenait quel élément, dont il forma le nom à partir du grec « générateur d'acide » ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "L'oxygène",
+          "L'hydrogène",
+          "L'azote",
+          "Le soufre"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quel chimiste ébranla vers 1810 la théorie de l'oxygène de Lavoisier en montrant que l'acide muriatique ne contient pas d'oxygène ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Humphry Davy",
+          "John Dalton",
+          "Joseph Priestley",
+          "Michael Faraday"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Svante Arrhenius exposa d'abord sa théorie de la dissociation ionique dans une thèse de doctorat de 1884, dans quelle université ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "L'université d'Uppsala",
+          "L'université de Lund",
+          "L'université de Copenhague",
+          "L'université de Leipzig"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Comment la thèse d'Arrhenius de 1884 sur la dissociation électrolytique fut-elle d'abord accueillie par ses examinateurs ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Elle n'obtint qu'une mention passable",
+          "Elle reçut les plus hautes distinctions",
+          "Elle fut purement rejetée",
+          "Elle fut classée secret d'État"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "En quelle année Svante Arrhenius reçut-il le prix Nobel de chimie pour sa théorie de la dissociation électrolytique ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "En 1903",
+          "En 1895",
+          "En 1911",
+          "En 1921"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Johannes Brønsted, qui proposa en 1923 la définition des acides par transfert de proton, travaillait dans quel pays ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Le Danemark",
+          "La Suède",
+          "La Norvège",
+          "Les Pays-Bas"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quelle est la base conjuguée de l'ion ammonium, NH4+ ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "L'ammoniac",
+          "L'ion amidure",
+          "L'acide nitrique",
+          "L'ion nitrate"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Lorsqu'une molécule d'eau agit comme base de Brønsted, quelle espèce se forme comme son acide conjugué ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "L'ion oxonium",
+          "L'ion hydroxyde",
+          "Le peroxyde d'hydrogène",
+          "L'ion oxyde"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Le trifluorure de bore possède une orbitale vide et accepte volontiers un doublet d'électrons de l'ammoniac. Comment classe-t-on BF3 ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Comme un acide de Lewis",
+          "Comme une base de Lewis",
+          "Comme une base d'Arrhenius",
+          "Comme un acide de Brønsted"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Comment appelle-t-on une substance, comme l'eau, capable de se comporter soit en acide, soit en base ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Amphotère",
+          "Isotonique",
+          "Hygroscopique",
+          "Déliquescente"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "En quelle année Søren Sørensen introduisit-il l'échelle de pH ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "En 1909",
+          "En 1869",
+          "En 1923",
+          "En 1934"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Dans quelle institution, financée par une brasserie, Søren Sørensen conçut-il l'échelle de pH ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le laboratoire Carlsberg",
+          "L'Institut Pasteur",
+          "Le laboratoire de recherche Guinness",
+          "L'Institut Kaiser-Wilhelm"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Qu'étudiait Sørensen lorsqu'il eut besoin d'un moyen pratique d'exprimer la concentration en ions hydrogène ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "L'effet de l'acidité sur les enzymes et les protéines",
+          "La transformation du sucre en alcool par la levure",
+          "La corrosion des cuves de brassage en cuivre",
+          "L'origine de la couleur des bières brunes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Le « p » de pH est souvent présenté comme signifiant quelle notion, bien que Sørensen ne l'ait jamais clairement expliqué ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "La puissance, comme dans puissance de dix",
+          "Le proton, comme le noyau d'hydrogène",
+          "La pureté, comme l'eau pure",
+          "La pression, comme celle d'un gaz"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Dans l'eau pure à 25 °C, quelle est la concentration en ions hydrogène (oxonium) ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Environ 10⁻⁷ mole par litre",
+          "Environ 10⁻¹⁴ mole par litre",
+          "Environ 10⁻¹ mole par litre",
+          "Environ 10⁻³ mole par litre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quelle est la valeur du produit ionique de l'eau, Ke, à 25 °C ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Environ 10⁻¹⁴",
+          "Environ 10⁻⁷",
+          "Environ 10⁻¹",
+          "Environ 10⁻²⁸"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "À 25 °C, une solution a un pOH de 3. Quel est son pH ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Un pH de 11",
+          "Un pH de 3",
+          "Un pH de 7",
+          "Un pH de 17"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "De l'eau pure chauffée à 100 °C a un pH d'environ 6,1. Qu'est-ce que cela nous apprend ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Elle reste neutre ; le pH neutre baisse quand l'eau chauffe",
+          "Elle est devenue acide à cause de la vapeur",
+          "Elle a absorbé du dioxyde de carbone de l'air",
+          "L'échelle de pH cesse de fonctionner au-delà de 50 °C"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Pourquoi le produit ionique de l'eau, Ke, augmente-t-il lorsque la température s'élève ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "L'autoprotolyse de l'eau est endothermique",
+          "L'eau chaude dissout plus de dioxyde de carbone",
+          "Les ions hydroxyde se décomposent à la chaleur",
+          "Les liaisons hydrogène se renforcent"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle que soit la dilution d'acide chlorhydrique dans de l'eau pure, de quel pH se rapproche-t-il ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Un peu moins de 7, jamais au-dessus",
+          "Exactement 0",
+          "Environ 14",
+          "Il augmente sans limite"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "L'acide des batteries de voiture est une solution de quel acide ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "L'acide sulfurique",
+          "L'acide chlorhydrique",
+          "L'acide nitrique",
+          "L'acide phosphorique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel acide donne au jus de citron l'essentiel de son acidité ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "L'acide citrique",
+          "L'acide malique",
+          "L'acide tartrique",
+          "L'acide oxalique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Le vinaigre de table ordinaire contient environ quel pourcentage d'acide acétique ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Environ 5 %",
+          "Environ 25 %",
+          "Environ 50 %",
+          "Environ 0,1 %"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel acide donne à de nombreux sodas au cola leur piquant acidulé ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "L'acide phosphorique",
+          "L'acide sulfurique",
+          "L'acide formique",
+          "L'acide chlorhydrique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Le café noir a généralement un pH d'environ combien ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Environ 5",
+          "Environ 2",
+          "Environ 8",
+          "Environ 11"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Comment décrire au mieux le lait de vache frais sur l'échelle de pH ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Très légèrement acide, environ 6,7",
+          "Fortement acide, environ 3",
+          "Légèrement basique, environ 8,5",
+          "Fortement basique, environ 11"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "L'eau de Javel ménagère est une solution basique de quel composé ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "L'hypochlorite de sodium",
+          "Le chlorure de sodium",
+          "Le bicarbonate de sodium",
+          "Le carbonate de calcium"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Les nettoyants puissants pour four reposent généralement sur quelle base forte ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "L'hydroxyde de sodium",
+          "L'hydroxyde de magnésium",
+          "Le carbonate de calcium",
+          "Le chlorure d'ammonium"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Dissoudre des cristaux de soude (carbonate de sodium) dans l'eau donne une solution de quelle nature ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Nettement basique",
+          "Fortement acide",
+          "Exactement neutre",
+          "Légèrement acide"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "La crème de tartre, utilisée en pâtisserie, est un sel de quel acide présent dans le raisin et le vin ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "L'acide tartrique",
+          "L'acide citrique",
+          "L'acide ascorbique",
+          "L'acide acétique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "La peau humaine saine porte un « manteau acide ». Quel est son pH de surface typique ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Environ 5",
+          "Environ 7,4",
+          "Environ 9",
+          "Environ 2"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quelle plage de pH recommande-t-on habituellement pour l'eau des piscines ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Légèrement basique, environ 7,2 à 7,8",
+          "Nettement acide, environ 5 à 6",
+          "Fortement basique, environ 9 à 10",
+          "Fortement acide, environ 3 à 4"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Pour une conserve maison sûre, les aliments sont dits « très acides » quand leur pH est inférieur ou égal à quel seuil, lié à la bactérie du botulisme ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Environ pH 4,6",
+          "Environ pH 7,0",
+          "Environ pH 6,2",
+          "Environ pH 2,0"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Pourquoi les bases fortes comme la soude caustique paraissent-elles glissantes entre les doigts ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Elles transforment le sébum en savon",
+          "Elles forment une pellicule de gel sur la peau",
+          "Elles font libérer de l'eau à la peau",
+          "Elles font fondre la couche externe de la peau"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Lequel de ces acides est un acide fort, entièrement ionisé dans l'eau ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "L'acide nitrique",
+          "L'acide acétique",
+          "L'acide citrique",
+          "L'acide carbonique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel halogénure d'hydrogène, contrairement à ses voisins plus lourds, n'est qu'un acide faible dans l'eau ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Le fluorure d'hydrogène",
+          "Le chlorure d'hydrogène",
+          "Le bromure d'hydrogène",
+          "L'iodure d'hydrogène"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Pourquoi les acides chlorhydrique, bromhydrique et iodhydrique semblent-ils tous aussi forts dans l'eau ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "L'eau les convertit tous entièrement en ions oxonium",
+          "Ils ont tous la même masse molaire",
+          "Chacun libère exactement deux protons",
+          "Leurs ions halogénure réagissent avec l'eau"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Qu'est-ce qui donne à l'eau minérale gazeuse sa légère acidité ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "L'acide carbonique issu du CO2 dissous",
+          "L'acide sulfurique des roches volcaniques",
+          "L'acide citrique ajouté pour le goût",
+          "L'acide nitrique produit par la foudre"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Combien de protons chaque molécule d'acide citrique peut-elle céder ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Trois",
+          "Un",
+          "Deux",
+          "Quatre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "L'acide acétique, l'acide du vinaigre, a un pKa d'environ combien ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Environ 4,8",
+          "Environ 1,2",
+          "Environ 9,2",
+          "Environ 12,5"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Ajouter de l'acétate de sodium à une solution d'acide acétique réduit l'ionisation de l'acide. Comment appelle-t-on cela ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "L'effet d'ion commun",
+          "L'effet nivelant",
+          "Le relargage",
+          "L'effet Tyndall"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quel mécanisme explique le déplacement exceptionnellement rapide des ions hydrogène dans l'eau, par sauts de molécule en molécule ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Le mécanisme de Grotthuss",
+          "Le procédé Haber-Bosch",
+          "L'effet Bohr",
+          "L'effet Joule-Thomson"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Neutraliser n'importe quel acide fort par n'importe quelle base forte libère environ quelle quantité de chaleur par mole d'eau formée ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Environ 57 kilojoules",
+          "Environ 5 kilojoules",
+          "Environ 570 kilojoules",
+          "Environ 2 kilojoules"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Pourquoi, pour diluer de l'acide sulfurique concentré, faut-il verser l'acide dans l'eau et jamais l'eau dans l'acide ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le mélange dégage tant de chaleur que l'eau versée peut bouillir et gicler",
+          "L'eau transforme l'acide en gaz toxique",
+          "L'acide gèlerait sinon",
+          "L'eau en surface ferait exploser l'acide"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "De l'acide sulfurique concentré versé sur du sucre produit une colonne noire qui s'élève. De quoi est-elle faite ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "De carbone",
+          "De soufre",
+          "D'oxyde de fer",
+          "De sulfate calciné"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Sous quel ancien nom l'acide sulfurique concentré était-il connu des alchimistes et des premiers chimistes ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "L'huile de vitriol",
+          "L'esprit de sel",
+          "L'eau-forte",
+          "Le beurre d'antimoine"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "L'acide chlorhydrique vendu pour nettoyer la maçonnerie porte encore souvent quel ancien nom ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "L'acide muriatique",
+          "L'acide prussique",
+          "L'huile de vitriol",
+          "L'eau-forte"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "L'acide fluorhydrique est chimiquement un acide faible. Pourquoi est-il pourtant l'un des plus dangereux à renverser sur la peau ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Il pénètre profondément et capte le calcium",
+          "Il s'enflamme spontanément à l'air",
+          "Il est fortement radioactif",
+          "Il gèle la peau instantanément"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quel gel constitue le traitement de premiers secours de référence pour les brûlures à l'acide fluorhydrique ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Le gel de gluconate de calcium",
+          "Le gel d'aloe vera",
+          "La pâte de bicarbonate de sodium",
+          "La crème de sulfadiazine argentique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quel acide est célèbre pour graver le verre, un usage exploité pour les motifs dépolis et dans l'industrie des puces ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "L'acide fluorhydrique",
+          "L'acide chlorhydrique",
+          "L'acide nitrique",
+          "L'acide sulfurique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "L'eau régale est un mélange d'acide nitrique concentré et de quel autre acide ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "L'acide chlorhydrique",
+          "L'acide sulfurique",
+          "L'acide acétique",
+          "L'acide phosphorique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "L'eau régale doit son nom à sa capacité à dissoudre quel « roi des métaux » ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "L'or",
+          "L'argent",
+          "L'iridium",
+          "Le titane"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "En 1940, quel chimiste hongrois dissolvit deux médailles Nobel dans de l'eau régale pour les cacher aux nazis à Copenhague ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "George de Hevesy",
+          "Leó Szilárd",
+          "Eugene Wigner",
+          "Albert Szent-Györgyi"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Les médailles Nobel de qui furent dissoutes dans de l'eau régale à l'institut de Niels Bohr en 1940 ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Max von Laue et James Franck",
+          "Albert Einstein et Max Planck",
+          "Werner Heisenberg et Max Born",
+          "Otto Hahn et Walther Nernst"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Qu'advint-il de l'or des médailles Nobel dissoutes après la Seconde Guerre mondiale ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Il fut récupéré et les médailles refondues",
+          "Il fut vendu pour aider des savants réfugiés",
+          "Il fut perdu quand le flacon se brisa",
+          "Il fut enterré sous l'institut"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Un superacide est conventionnellement défini comme un acide plus fort que quoi ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "L'acide sulfurique pur",
+          "L'acide chlorhydrique concentré",
+          "L'acide acétique glacial",
+          "Le suc gastrique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "L'acide fluoroantimonique, le plus fort des superacides connus, est obtenu en combinant le fluorure d'hydrogène avec quel composé ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Le pentafluorure d'antimoine",
+          "Le trifluorure de bore",
+          "Le trioxyde de soufre",
+          "Le pentachlorure de phosphore"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Comme l'acide fluoroantimonique attaque le verre, dans quel type de récipient le conserve-t-on habituellement ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Des récipients en PTFE (téflon)",
+          "Du verre borosilicaté épais",
+          "Des fûts en acier inoxydable",
+          "Des tonneaux de bois doublés de plomb"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Le superacide appelé « acide magique » doit son nom au fait qu'un échantillon dissolvit quoi lors d'une fête de laboratoire dans les années 1960 ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Un morceau de bougie",
+          "Une alliance en or",
+          "Un bécher en verre",
+          "Un petit diamant"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "George Olah reçut le prix Nobel de chimie 1994 pour avoir étudié, grâce aux superacides, quelles espèces fugaces ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Les carbocations",
+          "Les radicaux libres",
+          "Les carbènes",
+          "Les intermédiaires enzymatiques"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Qu'est-ce qui rend les superacides carboranes remarquablement doux bien qu'ils soient parmi les acides isolables les plus forts ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Leur base conjuguée est extrêmement stable et peu réactive",
+          "Ils ne contiennent aucun hydrogène",
+          "Ils n'existent qu'en dessous de moins 200 °C",
+          "Ils sont toujours dilués dans l'eau"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel biochimiste américain écrivit le premier, en 1908, l'équation du pH des tampons, reformulée plus tard par Hasselbalch ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Lawrence Joseph Henderson",
+          "Linus Pauling",
+          "Gilbert N. Lewis",
+          "Irving Langmuir"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "D'après l'équation de Henderson-Hasselbalch, quel est le pH lorsqu'il y a dix fois plus de base conjuguée que d'acide faible ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Une unité au-dessus du pKa",
+          "Une unité en dessous du pKa",
+          "Dix unités au-dessus du pKa",
+          "Exactement égal au pKa"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Dans quelle plage approximative autour de son pKa un tampon est-il efficace ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Environ une unité de pH de part et d'autre",
+          "Environ cinq unités de pH de part et d'autre",
+          "Uniquement au pKa exact",
+          "N'importe où de pH 0 à 14"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Lorsqu'on ajoute un peu d'acide fort à un tampon acide acétique-acétate, qu'est-ce qui capte l'essentiel des ions hydrogène supplémentaires ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Les ions acétate",
+          "Les molécules d'eau",
+          "Les ions sodium",
+          "Les molécules d'acide acétique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Le tampon phosphate salin, courant dans les laboratoires de biologie, repose sur quel couple d'ions ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Le dihydrogénophosphate et l'hydrogénophosphate",
+          "Le phosphate et le pyrophosphate",
+          "Le sulfate et l'hydrogénosulfate",
+          "Le carbonate et le bicarbonate"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Le tampon de laboratoire Tris, très utilisé, est connu pour quel défaut ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Son pH varie nettement avec la température",
+          "Il explose violemment une fois sec",
+          "Il vire au rouge vif à la lumière",
+          "Il ne fonctionne qu'au-dessus de pH 12"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "HEPES et MES appartiennent à une famille de tampons biologiques portant le nom de quel biochimiste ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Norman Good",
+          "Frederick Sanger",
+          "Arthur Kornberg",
+          "Hans Krebs"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Le tournesol, indicateur classique, est extrait de quoi ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "De lichens",
+          "Du chou rouge",
+          "De la betterave",
+          "D'escargots de mer"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "De quelle couleur devient le papier de tournesol bleu trempé dans un acide ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Rouge",
+          "Vert",
+          "Jaune",
+          "Violet"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "La phénolphtaléine, indicateur classique de titrage, fut longtemps vendue sans ordonnance comme quel type de médicament ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Un laxatif",
+          "Un antidouleur",
+          "Un sirop contre la toux",
+          "Un somnifère"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "De quelle couleur est l'hélianthine (méthylorange) dans une solution fortement acide ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Rouge",
+          "Bleue",
+          "Verte",
+          "Incolore"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quelle couleur l'indicateur universel prend-il dans une solution neutre ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Vert",
+          "Rouge",
+          "Violet",
+          "Orange"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Le jus de chou rouge sert d'indicateur de pH maison grâce à quels pigments ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Les anthocyanes",
+          "Les chlorophylles",
+          "Les caroténoïdes",
+          "Les bétalaïnes"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Dans un sol acide, les hortensias à grandes feuilles ont tendance à produire des fleurs de quelle couleur ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Bleue",
+          "Rose",
+          "Blanche",
+          "Jaune"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel métal, plus accessible aux racines dans un sol acide, fait bleuir les fleurs d'hortensia ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "L'aluminium",
+          "Le fer",
+          "Le cuivre",
+          "Le magnésium"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quel tube de verre gradué muni d'un robinet sert à verser le réactif titrant goutte à goutte lors d'un titrage ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Une burette",
+          "Une pipette",
+          "Une fiole jaugée",
+          "Une éprouvette graduée"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel chimiste allemand mit au point l'électrode de verre avec Zygmunt Klemensiewicz en 1909 ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Fritz Haber",
+          "Walther Nernst",
+          "Wilhelm Ostwald",
+          "Carl Bosch"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Arnold Beckman construisit son pH-mètre de 1934 pour aider un chimiste à mesurer l'acidité de quel produit ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Le jus de citron",
+          "Le jus de tomate",
+          "Le lait",
+          "La bière"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Avant de mesurer, comment étalonne-t-on normalement un pH-mètre ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Avec des solutions tampons étalons de pH connu",
+          "Avec de l'eau distillée seulement",
+          "Avec du papier de tournesol",
+          "Avec un acide fort et une base forte"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Neutraliser l'acide nitrique par l'hydroxyde de potassium donne quel sel, connu de longue date sous le nom de salpêtre ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Le nitrate de potassium",
+          "Le chlorure de potassium",
+          "Le nitrate de sodium",
+          "Le sulfate de potassium"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "La chaux éteinte, utilisée dans le mortier et pour amender les sols acides, est quel composé ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "L'hydroxyde de calcium",
+          "L'oxyde de calcium",
+          "Le sulfate de calcium",
+          "Le carbonate de calcium"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quel est le principe actif des comprimés antiacides crayeux classiques comme Tums ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Le carbonate de calcium",
+          "Le chlorure de sodium",
+          "L'acide citrique",
+          "Le nitrate de potassium"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Le lait de magnésie, antiacide traditionnel, est une suspension de quel composé ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "L'hydroxyde de magnésium",
+          "Le sulfate de magnésium",
+          "Le carbonate de calcium",
+          "Le chlorure d'aluminium"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quelle couleur l'indicateur universel prend-il dans une solution fortement basique comme un nettoyant pour four ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Violet",
+          "Vert",
+          "Rouge",
+          "Orange"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "L'acide formique tire son nom du mot latin désignant quel animal ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "La fourmi",
+          "L'abeille",
+          "La guêpe",
+          "L'araignée"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Des remèdes populaires traitent les piqûres d'abeille au bicarbonate et celles de guêpe au vinaigre. Qu'en dit la science ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Les deux venins sont des mélanges complexes ; aucune astuce n'est fiable",
+          "Cela marche car le venin d'abeille est purement acide",
+          "Cela marche car le venin de guêpe est de l'ammoniac pur",
+          "Il faudrait inverser les remèdes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel chimiste suédois isola le premier l'acide lactique, à partir de lait aigre, en 1780 ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Carl Wilhelm Scheele",
+          "Jöns Jacob Berzelius",
+          "Svante Arrhenius",
+          "Anders Celsius"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "L'accumulation d'acide lactique est-elle la cause des courbatures ressenties un ou deux jours après un effort intense ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Non, le lactate est éliminé en une heure environ",
+          "Oui, il cristallise dans les muscles",
+          "Oui, il abaisse le pH sanguin pendant des jours",
+          "Seulement chez les personnes non entraînées"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Les pluies acides sont principalement causées par les émissions de quels deux gaz ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Le dioxyde de soufre et les oxydes d'azote",
+          "Le monoxyde de carbone et le méthane",
+          "L'ozone et les chlorofluorocarbures",
+          "L'ammoniac et l'hydrogène"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "La pluie naturelle étant déjà légèrement acide, en dessous de quel pH parle-t-on généralement de pluie acide ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "En dessous d'environ 5,6",
+          "En dessous d'environ 7,0",
+          "En dessous d'environ 3,0",
+          "En dessous d'environ 1,0"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel chimiste écossais forgea l'expression « pluie acide » dans son livre Air and Rain de 1872 ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Robert Angus Smith",
+          "Joseph Black",
+          "William Ramsay",
+          "Alexander Crum Brown"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Les pluies acides attaquant les statues de marbre transforment leur carbonate de calcium en une croûte de quel minéral ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Le gypse",
+          "Le quartz",
+          "La halite",
+          "La dolomite"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Les « laveurs » des centrales qui réduisent les pluies acides éliminent le dioxyde de soufre des fumées surtout en le faisant réagir avec quoi ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Une bouillie de calcaire ou de chaux",
+          "De l'hydrogène pur",
+          "Du charbon actif",
+          "De l'azote liquide"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "La baisse d'environ 0,1 du pH des eaux océaniques de surface depuis l'ère industrielle correspond à environ combien d'ions hydrogène en plus ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Environ 30 % de plus",
+          "Environ 3 % de plus",
+          "Environ 300 % de plus",
+          "Environ 1 000 % de plus"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Les agriculteurs épandent du calcaire broyé sur leurs champs principalement dans quel but ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Relever le pH d'un sol acide",
+          "Abaisser le pH d'un sol calcaire",
+          "Apporter de l'azote",
+          "Tuer les insectes du sol"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel arbuste fruitier est célèbre pour exiger un sol très acide, autour de pH 4,5 à 5,5 ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Le myrtillier",
+          "Le figuier",
+          "La vigne",
+          "L'olivier"
         ]
       }
     ]
