@@ -477,8 +477,8 @@ if (enPct > 35 || frPct > 35) throw new Error('Answer-length bias exceeds 35%; r
 if (enPct < 10 || frPct < 10) throw new Error('Correct option almost never longest; vary lengths');
 
 const quiz = {
-  name: 'Periodic Table & Chemical Elements',
-  nameFr: 'Tableau Périodique et Éléments Chimiques',
+  name: 'Inorganic Coordination Complexes',
+  nameFr: 'Complexes de Coordination Inorganiques',
   slug: SLUG,
   category: 'science',
   tags: ['chemistry', 'elements'],

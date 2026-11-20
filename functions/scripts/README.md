@@ -65,6 +65,7 @@ node functions/scripts/export-static-html.js
 ### Technical SEO & Crawlability Requirements
 - **Schema.org Structured Data**: Pre-rendered pages inject inline JSON-LD (`@type: "Quiz"`, `WebApplication`, `WebSite`) with safe unicode escaping (`\u003c`, `\u003e`, `\u0026`).
 - **Multilingual Alternates**: Bidirectional `hreflang` tags link English (`https://tregz.com/quiz/<slug>.html`) and French (`https://tregz.com/fr/quiz/<slug>.html`) counterparts, with `x-default` targeting English.
+- **Localized Names**: French pages (title, meta, JSON-LD, breadcrumb, heading, category hubs) use the seed's `nameFr`, falling back to `catalog-detailed.json`'s `nameFr`. "Play" links keep the English `name`, which the app uses to look the quiz up.
 - **AI Crawler Directives**: `robots.txt` explicitly authorizes modern AI ingestion agents (`PerplexityBot`, `GPTBot`, `ClaudeBot`, `Google-Extended`).
 - **Internal Link Graphs**: Category hubs and index pages provide pre-rendered anchor links (`<a href="...">`) to eliminate orphan leaf page crawl traps.
 

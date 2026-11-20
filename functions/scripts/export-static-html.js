@@ -17,6 +17,14 @@ const SEEDS_DIR = path.resolve(__dirname, 'seeds');
 const TARGET_WEB_DIR = path.resolve(__dirname, '../../quiz/shared/src/jsMain/resources');
 const CATEGORIES_CATALOG = require('./categories.json');
 const categoryMap = new Map(CATEGORIES_CATALOG.map(c => [c.id, c]));
+const TOPIC_CATALOG = require('./catalog-detailed.json');
+const catalogNameFr = new Map(Object.values(TOPIC_CATALOG).flat().map(t => [t.slug, t.nameFr]));
+
+// French display name: the seed's own nameFr (accented, hand-checked), else the catalog's, else the English name.
+function displayName(quiz, isFr) {
+    if (!isFr) return quiz.name;
+    return quiz.nameFr || catalogNameFr.get(quiz.slug) || quiz.name;
+}
 
 function escapeHtml(str) {
     if (!str) return '';
@@ -40,7 +48,7 @@ function jsonLd(value) {
 function renderQuizHtml(quiz, isFr) {
     const lang = isFr ? 'fr' : 'en';
     const slug = quiz.slug;
-    const name = quiz.name;
+    const name = displayName(quiz, isFr);
     const safeName = escapeHtml(name);
 
     const enUrl = `https://tregz.com/quiz/${slug}.html`;
@@ -194,7 +202,7 @@ ${jsonLd(breadcrumbSchema)}
   <div class="hero">
     <h1 style="margin: 0 0 0.5rem 0; font-size: 1.85rem;">${safeName}</h1>
     <p style="margin: 0; color: #9aa4b8;">${bannerTitle}</p>
-    <a href="https://tregz.com/?quiz=${encodeURIComponent(name)}" class="play-btn">${playBtnText}</a>
+    <a href="https://tregz.com/?quiz=${encodeURIComponent(quiz.name)}" class="play-btn">${playBtnText}</a>
   </div>
 
   <h2 style="font-size: 1.3rem; margin-bottom: 1rem;">${isFr ? "Questions du Quiz" : "Quiz Questions"} (${questions.length})</h2>
@@ -241,7 +249,7 @@ function renderCategoryHubHtml(catInfo, quizzesInCategory, isFr) {
         const link = isFr ? `/fr/quiz/${q.slug}.html` : `/quiz/${q.slug}.html`;
         quizListHtml += `
         <li style="background:#181b24;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:1rem 1.25rem;list-style:none;">
-          <h3 style="margin:0 0 0.35rem 0;font-size:1.15rem;"><a href="${link}" style="color:#ce9720;text-decoration:none;">${escapeHtml(q.name)}</a></h3>
+          <h3 style="margin:0 0 0.35rem 0;font-size:1.15rem;"><a href="${link}" style="color:#ce9720;text-decoration:none;">${escapeHtml(displayName(q, isFr))}</a></h3>
           <p style="margin:0;font-size:0.85rem;color:#9aa4b8;">100 ${isFr ? "questions vérifiées" : "verified questions"} &bull; <a href="https://tregz.com/?quiz=${encodeURIComponent(q.name)}" style="color:#4f8bf9;">${isFr ? "Jouer en direct &rarr;" : "Play live &rarr;"}</a></p>
         </li>`;
     });
