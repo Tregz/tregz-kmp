@@ -1,1106 +1,1111 @@
 {
   "name": "Ornithology & Avian Aerodynamics",
+  "nameFr": "Ornithologie et Aérodynamique Aviaire",
   "slug": "ornithology-and-avian-aerodynamics",
   "category": "science",
+  "tags": [
+    "zoology",
+    "birds"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.645Z",
+  "created_at": "2026-11-20T23:40:02.553Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Long, narrow wings with a very high aspect ratio, ideal for gliding over the ocean, belong to which bird?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "The wandering albatross",
+        "The common pheasant",
+        "The ruffed grouse",
+        "The Eurasian sparrowhawk"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Pheasants and grouse have short, broad, rounded wings. What are such wings best suited to?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Explosive take-off and short bursts",
+        "Dynamic soaring over the sea",
+        "Hovering in front of flowers",
+        "Long nonstop flights across whole oceans"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "In ornithology, what does 'wing loading' measure?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Body weight divided by wing area",
+        "Wingspan divided by body length",
+        "Wingbeats per second",
+        "Flight speed divided by body weight"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "The alula, a small tuft of feathers on a bird's 'thumb', works much like which device on an aircraft wing?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "A leading-edge slat",
+        "A vertical tail rudder",
+        "An aileron",
+        "A winglet"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "What do the spread, finger-like primary feathers at the wingtips of vultures and eagles mainly help to do?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Reduce drag from wingtip vortices",
+        "Steer like a rudder",
+        "Shed rainwater",
+        "Produce whistling sounds during courtship displays"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "In the flapping flight of most birds, which stroke produces most of the lift and thrust?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "The downstroke",
+        "The upstroke",
+        "Both strokes equally",
+        "Neither, only gliding does"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which muscle powers the downstroke of a bird's wing?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The pectoralis",
+        "The supracoracoideus",
+        "The biceps",
+        "The latissimus dorsi"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "The supracoracoideus lies below the pectoralis yet raises the wing. Its tendon runs through which pulley-like opening?",
       "options": [
+        "The triosseal canal",
+        "The carpal tunnel",
+        "The obturator foramen",
+        "The foramen magnum"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The secondary flight feathers of a bird's wing are anchored to which bone?",
+      "options": [
+        "The ulna",
+        "The humerus",
+        "The radius",
+        "The scapula"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "When a hummingbird hovers, what path do its wingtips trace?",
+      "options": [
+        "A horizontal figure eight",
+        "A vertical circle",
+        "A straight up-and-down line",
+        "A spiral"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "A 2005 study found that a hovering rufous hummingbird gets about what share of its lift from the downstroke?",
+      "options": [
+        "About three quarters",
+        "About half",
+        "Practically all of the lift",
+        "About a quarter"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What do white storks and vultures ride when they circle upwards over land without flapping?",
+      "options": [
+        "Thermals of rising warm air",
+        "Katabatic winds flowing down from mountains",
+        "The jet stream",
+        "Sea breezes"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why do soaring migrants such as white storks funnel across the Strait of Gibraltar and the Bosphorus?",
+      "options": [
+        "Thermals barely form over open sea",
+        "Food is plentiful only on straits",
+        "They navigate by following coastal lighthouses",
+        "Headwinds are always weaker there"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Albatrosses can travel huge distances almost without flapping by 'dynamic soaring'. What do they exploit?",
+      "options": [
+        "The wind gradient just above the waves",
+        "Warm thermals rising from tropical ocean water",
+        "Upwash from ships' wakes",
+        "Updrafts on mountain ridges"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "A 2014 study showed that birds flying in V formation time their wingbeats to exploit the upwash of the bird ahead. Which species was studied?",
+      "options": [
+        "The northern bald ibis",
+        "The Canada goose",
+        "The common crane",
+        "The white pelican"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What feature of an owl's flight feathers helps make its flight almost silent?",
+      "options": [
+        "Comb-like serrations on the leading edge",
+        "An unusually thick, waxy coating on every feather",
+        "Hollow barbs that absorb echoes",
+        "Very short, stiff primary feathers"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "A 2016 study of great frigatebirds, which fly for weeks over the ocean, revealed that they can do what in flight?",
+      "options": [
+        "Sleep, often with one brain hemisphere at a time",
+        "Drink seawater through their nostrils",
+        "Moult all flight feathers at once",
+        "Lay and incubate their eggs"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What are the main flight feathers of a bird's wing called?",
+      "options": [
+        "Remiges",
+        "Rectrices",
+        "Coverts",
+        "Filoplumes"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What are the large flight feathers of a bird's tail called?",
+      "options": [
+        "Rectrices",
+        "Remiges",
+        "Scapulars",
+        "Semiplumes"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the main function of filoplumes, the tiny hair-like feathers with a tuft at the tip?",
+      "options": [
+        "Sensing the position of other feathers",
+        "Insulating the chick",
+        "Waterproofing the plumage",
+        "Attracting mates"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which birds have patches of powder down, feathers that crumble into a fine dust used to groom the plumage?",
+      "options": [
+        "Herons",
+        "Penguins",
+        "Swifts",
+        "Hummingbirds"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Eiderdown is traditionally collected from the nest lining of which bird?",
+      "options": [
+        "The common eider",
+        "The mute swan",
+        "The greylag goose",
+        "The mallard"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What keeps the barbs of a feather vane zipped together?",
+      "options": [
+        "Tiny hooked barbules",
+        "A layer of preen oil",
+        "A sheath of skin",
+        "Fine strands of keratin glue"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the hollow base of a feather, set into the skin, called?",
+      "options": [
+        "The calamus",
+        "The rachis",
+        "The vane",
+        "The barbicel"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why do many ducks become flightless for several weeks after breeding?",
+      "options": [
+        "They shed all their flight feathers at once",
+        "Their flight muscles waste away",
+        "They grow too fat from summer feeding to take off",
+        "Their wing bones soften"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the drab, female-like plumage worn by male ducks during their summer moult called?",
+      "options": [
+        "Eclipse plumage",
+        "Juvenile plumage",
+        "Nuptial plumage",
+        "First-winter plumage"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Roughly how many feathers were counted on a tundra swan, one of the most heavily feathered birds?",
+      "options": [
+        "About 25,000",
+        "About 2,500",
+        "About 250,000",
+        "About 900"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In a bald eagle, the plumage weighs more than which part of the body?",
+      "options": [
+        "The skeleton",
+        "The heart",
+        "The brain",
+        "The flight muscles"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Where does the blue colour of a blue jay's feathers mainly come from?",
+      "options": [
+        "Light scattering by the feather's nanostructure",
+        "A blue pigment called biliverdin",
+        "Blue carotenoids from berries",
+        "A bluish copper pigment"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Turacos owe the red of their wings to turacin, a pigment containing which metal?",
+      "options": [
+        "Copper",
         "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Zinc",
+        "Cobalt"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What is the main function of the keel, or carina, on a flying bird's breastbone?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Anchoring the large flight muscles",
+        "Protecting the heart and lungs from impacts",
+        "Storing calcium for eggshells",
+        "Supporting the crop"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "The name 'ratite', for ostriches, emus and their kin, comes from the Latin for what, describing their keel-less breastbone?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "A raft",
+        "A rat",
+        "A rock",
+        "A shield"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What is the pygostyle?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Fused tail vertebrae bearing the tail feathers",
+        "The fused bones of the hand",
+        "The ring of small bony plates that supports the eye",
+        "The fused collarbones"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What is the synsacrum of a bird?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Lower vertebrae fused with the pelvis",
+        "The fused bones of the skull roof",
+        "The bone at the base of the tongue",
+        "The fused bones of the lower leg and ankle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "X-ray films of flying starlings in 1988 showed that the furcula, or wishbone, does what during each wingbeat?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Flexes outwards and springs back",
+        "Stays perfectly rigid",
+        "Rotates the head",
+        "Pumps blood to the wings"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "The joint that looks like a backward-bending knee in a bird's leg is actually which joint?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "The ankle",
+        "The knee",
+        "The hip",
+        "The first toe joint"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "About how much does an ostrich egg, the largest egg of any living bird, weigh?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "About 1.4 kg",
+        "About 400 grams",
+        "About 4 kg",
+        "About 9 kg"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "How many toes does an ostrich have on each foot, a record low among birds?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Two",
+        "Three",
+        "Four",
+        "One"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "In emus, which parent incubates the eggs, barely eating or drinking for about eight weeks?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "The male",
+        "The female",
+        "Both, taking turns daily",
+        "Neither, the eggs are buried"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "In 1932, Australian soldiers armed with machine guns were sent against which bird, in a much-mocked 'war'?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "The emu",
+        "The cassowary",
+        "The kookaburra",
+        "The black swan"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "A kiwi's egg can weigh about what share of the female's body mass?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "About a fifth",
+        "About a twentieth",
+        "About half",
+        "About a hundredth"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Which giant eagle, the largest known, preyed on New Zealand's moa until both died out?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Haast's eagle",
+        "The harpy eagle",
+        "Steller's sea eagle",
+        "The Philippine eagle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Unlike other ratites, the extinct moa of New Zealand lacked what entirely?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Any wing bones",
+        "A beak",
+        "Feathers",
+        "Toes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "The largest eggs known from any animal, dinosaurs included, were laid by which extinct bird?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "The elephant bird of Madagascar",
+        "The giant moa",
+        "The dodo",
+        "Dromornis of Australia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "How do penguins mainly propel themselves underwater, unlike foot-paddling cormorants?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "By beating their flippers, 'flying' underwater",
+        "By kicking with their webbed feet",
+        "By undulating their whole body from side to side like a seal",
+        "By jet propulsion from their throat"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Why do penguins have dense bones rather than the air-filled bones of most flying birds?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "To reduce buoyancy when diving",
+        "To survive frequent falls on slippery ice",
+        "To store calcium for winter",
+        "To keep warm in cold water"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Emperor penguins, the deepest-diving birds, have been recorded at depths of about how much?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "About 500 metres",
+        "About 50 metres",
+        "About 2,000 metres",
+        "About 150 metres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Where does a male emperor penguin hold the single egg during the Antarctic winter?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "On his feet, under a fold of belly skin",
+        "In a nest of pebbles",
+        "In a burrow dug in the snow",
+        "Under one wing"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "The kakapo is the only parrot with which mating system, in which males gather and 'boom' from scraped bowls?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "A lek",
+        "Lifelong monogamy",
+        "Polyandry",
+        "Cooperative breeding"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Kakapo breeding is triggered by the heavy fruiting of which New Zealand tree, every few years?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "The rimu",
+        "The kauri",
+        "The pohutukawa",
+        "The silver fern"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "The dodo was a giant, flightless member of which bird family?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Pigeons and doves",
+        "Parrots and cockatoos",
+        "Rails",
+        "Ducks and geese"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which colourful island bird is the closest living relative of the dodo?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "The Nicobar pigeon",
+        "The kea",
+        "The takahe",
+        "The Mauritius kestrel"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "About how far does an Arctic tern fly on its yearly round-trip migration, according to tracking studies?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "About 70,000 km",
+        "About 7,000 km",
+        "About 20,000 km",
+        "About 200,000 km"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Which wader holds the record for the longest nonstop bird flight, about 13,000 km from Alaska to Australasia?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "The bar-tailed godwit",
+        "The red knot",
+        "The ruddy turnstone",
+        "The Eurasian curlew"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "A 2016 tracking study found that common swifts can stay airborne without landing for about how long?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "About ten months",
+        "About ten days",
+        "About two months",
+        "About three years"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "In 1973, which bird collided with an airliner at about 11,300 metres over Côte d'Ivoire, the highest bird flight on record?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "A Rüppell's vulture",
+        "A bar-headed goose",
+        "An Andean condor",
+        "A Himalayan griffon vulture"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which living bird has the largest wingspan, reaching about 3.5 metres?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The wandering albatross",
+        "The Andean condor",
+        "The Dalmatian pelican",
+        "The African marabou stork"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "About how much does a bee hummingbird weigh?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "About 2 grams",
+        "About 20 grams",
+        "About 10 grams",
+        "About 50 grams"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Which African seed-eater, with a breeding population often estimated at over a billion, is frequently called the most numerous wild bird?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "The red-billed quelea",
+        "The village weaver",
+        "The Cape sparrow",
+        "The southern red bishop"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Wisdom, the oldest known wild bird, still laying eggs in her seventies, belongs to which species?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "The Laysan albatross",
+        "The wandering albatross",
+        "The Atlantic puffin",
+        "The Manx shearwater"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Roughly how many living bird species are recognised today?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "About 11,000",
+        "About 1,100",
+        "About 50,000",
+        "About 3,000"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "Which order, the perching birds, contains more than half of all bird species?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "The Passeriformes",
+        "The Galliformes",
+        "The Charadriiformes",
+        "The Piciformes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Which light-sensitive protein in birds' eyes is the leading candidate for sensing the Earth's magnetic field?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Cryptochrome",
+        "Rhodopsin",
+        "Melanopsin",
+        "Haemoglobin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "In 1972, the Wiltschkos showed that the magnetic compass of European robins detects what?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "The inclination of field lines, not their polarity",
+        "The polarity of the field lines, like a compass needle",
+        "Only the total strength of the field",
+        "Magnetic anomalies in rocks"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Using planetarium skies in the 1960s, Stephen Emlen showed that which songbird learns a star compass?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The indigo bunting",
+        "The European robin",
+        "The garden warbler",
+        "The house finch"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What is the German term for the restless hopping and wing-whirring of caged migratory birds in the migration season?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Zugunruhe",
+        "Wanderlust",
+        "Fernweh",
+        "Heimweh"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "In the 1950s, Gustav Kramer used mirrors to show that caged starlings orient using what?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "A time-compensated sun compass",
+        "The Earth's magnetic field",
+        "Polarised moonlight",
+        "Infrasound from the sea"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "What did the 1822 'Pfeilstorch' found in Germany prove about white storks?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "They winter in Africa",
+        "They hibernate in marshes",
+        "They can live over fifty years",
+        "They migrate only at night"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Before migration was understood, which bird was widely believed to spend winter hibernating in the mud of ponds?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The swallow",
+        "The cuckoo",
+        "The nightingale",
+        "The stork"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Which Danish teacher began the scientific ringing of birds in 1899, fitting aluminium rings to starlings?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Hans Christian Cornelius Mortensen",
+        "Niels Bohr",
+        "Japetus Steenstrup",
+        "Ole Worm"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Where is the syrinx, the vocal organ of birds, located?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Where the trachea divides into the bronchi",
+        "At the top of the trachea, like a human larynx",
+        "Inside the beak",
+        "In the crop"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Why can some songbirds, such as thrushes, sing two different notes at the same time?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Each side of the syrinx is controlled separately",
+        "They sing through both nostrils",
+        "Their beak vibrates as a second reed",
+        "They have two tongues"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Whose studies of white-crowned sparrows revealed local song dialects and a sensitive period for learning song?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Peter Marler",
+        "Konrad Lorenz",
+        "Niko Tinbergen",
+        "Karl von Frisch"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Besides songbirds, which two bird groups learn their vocalisations by imitation?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Parrots and hummingbirds",
+        "Owls and pigeons",
+        "Ducks and gulls",
+        "Woodpeckers and kingfishers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "Which African grey parrot, studied for 30 years by Irene Pepperberg, learned to name colours, shapes and quantities?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Alex",
+        "Kanzi",
+        "Koko",
+        "Betty"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "In which giant format were the 435 life-size plates of Audubon's The Birds of America printed?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "The double elephant folio",
+        "The quarto",
+        "The octavo",
+        "The royal duodecimo"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Around 1804, which future bird artist tied silver threads to the legs of young eastern phoebes, an early bird-marking experiment in America?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "John James Audubon",
+        "Alexander Wilson",
+        "Mark Catesby",
+        "John Gould"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Roger Tory Peterson's A Field Guide to the Birds, which popularised birdwatching, first appeared in which year?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "In 1934",
+        "In 1904",
+        "In 1955",
+        "In 1972"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Which artist, wife of John Gould, drew many of the plates for his early bird books?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Elizabeth Gould",
+        "Beatrix Potter",
+        "Maria Sibylla Merian",
+        "Marianne North"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Frank Chapman launched the Christmas Bird Count in 1900 as an alternative to what holiday tradition?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "The 'side hunt' shooting contest",
+        "Releasing white doves from church towers",
+        "Eating goose at Christmas",
+        "Decorating trees with feathers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "In which city's zoo did Martha, the last passenger pigeon, die in 1914?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Cincinnati",
+        "Chicago",
+        "Philadelphia",
+        "New York"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Before its collapse in the 19th century, the passenger pigeon population is estimated to have numbered about how many?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "About 3 to 5 billion",
+        "About 3 to 5 million",
+        "About 300,000",
+        "About 50 billion"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "The last known breeding pair of great auks was killed in 1844 on which island?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Eldey, off Iceland",
+        "St Kilda, off Scotland",
+        "Funk Island, off Newfoundland",
+        "Heligoland, off Germany"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "The English word 'penguin' was originally applied to which bird?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "The great auk",
+        "The puffin",
+        "The dodo",
+        "The northern gannet"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What was unusual about the Carolina parakeet, extinct since the early 20th century?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "It was the only native parrot of the eastern United States",
+        "It was the only flightless parrot of the Americas",
+        "It was the only nocturnal parrot in the world",
+        "It lived only on the islands of the Caribbean, never on the mainland"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "How did DDT mainly harm birds of prey such as peregrine falcons and bald eagles?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "It thinned their eggshells",
+        "It blinded the adults",
+        "It made their feathers fall out",
+        "It stopped them from migrating"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Which British scientist showed in 1967, using museum egg collections, that raptor eggshells had thinned since the late 1940s?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Derek Ratcliffe",
+        "David Attenborough",
+        "Peter Scott",
+        "Julian Huxley"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Which 1962 book by Rachel Carson, whose title evokes springs without birdsong, alerted the public to pesticides?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Silent Spring",
+        "The Sea Around Us",
+        "A Sand County Almanac",
+        "The Population Bomb"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "In 2002, Betty, a captive New Caledonian crow at Oxford, astonished researchers by doing what?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Bending a straight wire into a hook",
+        "Counting aloud to ten",
+        "Recognising herself on a live video screen",
+        "Opening a combination lock"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "In 2008, which bird became the first non-mammal reported to pass the mirror self-recognition test?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "The Eurasian magpie",
+        "The African grey parrot",
+        "The common raven",
+        "The rock dove"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Nicola Clayton's experiments showed that which caching birds remember what food they hid, where and when?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Western scrub-jays",
+        "Black-capped chickadees",
+        "Acorn woodpeckers",
+        "Eurasian nuthatches"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "Rooks in a 2009 experiment dropped stones into a tube to raise the water level, echoing which story?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Aesop's fable of the crow and the pitcher",
+        "The tale of the raven of Noah's Ark",
+        "The legend of the ravens of the Tower of London",
+        "Poe's poem The Raven"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which physician, later famous for smallpox vaccination, first described the young cuckoo pushing host eggs out of the nest?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Edward Jenner",
+        "John Hunter",
+        "William Harvey",
+        "Joseph Lister"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Female common cuckoos form host-specific lineages that lay eggs mimicking their hosts' eggs. What are these lineages called?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Gentes",
+        "Clades",
+        "Morphs",
+        "Ecotypes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Which North American brood parasite has been recorded laying eggs in the nests of more than 200 host species?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "The brown-headed cowbird",
+        "The yellow-billed cuckoo",
+        "The common grackle",
+        "The red-winged blackbird"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "Which pigment gives the eggs of birds such as the American robin their blue-green colour?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Biliverdin",
+        "Melanin",
+        "Carotene",
+        "Chlorophyll"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which pigment produces the brown and reddish speckles on many birds' eggs?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Protoporphyrin",
+        "Biliverdin",
+        "Turacin",
+        "Haemocyanin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "A 2017 study of eggs from about 1,400 species found that elongated, asymmetric eggs are most common in which birds?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Strong fliers",
+        "Flightless birds",
+        "Cavity nesters",
+        "Birds that lay a single egg"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "How do megapodes such as the malleefowl incubate their eggs?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "In mounds of rotting plants or warm sand",
+        "Under the wings of both parents",
+        "In the pouch of the male",
+        "Inside termite nests guarded by the female"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Why are the ear openings of the barn owl set at different heights on its head?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
-      "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
-      "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Carbon?",
-      "options": [
-        "6",
-        "7",
-        "8",
-        "26"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
-      "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
-      "options": [
-        "H",
-        "He",
-        "C",
-        "N"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Carbon?",
-      "options": [
-        "6",
-        "7",
-        "8",
-        "26"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
-      "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Gold?",
-      "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Helium?",
-      "options": [
-        "2",
-        "6",
-        "7",
-        "8"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
-      "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Gold?",
-      "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Sodium?",
-      "options": [
-        "11",
-        "17",
-        "1",
-        "2"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
-      "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
-      "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Gold?",
-      "options": [
-        "79",
-        "92",
-        "11",
-        "17"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
-      "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "To pinpoint prey vertically by sound",
+        "To hear both low and high frequencies",
+        "To keep rain out of the ears",
+        "To balance the weight of the skull"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Des ailes longues et étroites, à très fort allongement, idéales pour planer au-dessus de l'océan, appartiennent à quel oiseau ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "L'albatros hurleur",
+          "Le faisan de Colchide",
+          "La gélinotte huppée",
+          "L'épervier d'Europe"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Les faisans et les tétras ont des ailes courtes, larges et arrondies. À quoi ces ailes sont-elles surtout adaptées ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "À l'envol explosif et aux courtes accélérations",
+          "Au vol dynamique au-dessus de la mer",
+          "Au vol stationnaire devant les fleurs",
+          "Aux longs vols sans escale au-dessus de tous les océans"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "En ornithologie, que mesure la « charge alaire » ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Le poids du corps divisé par la surface alaire",
+          "L'envergure divisée par la longueur du corps",
+          "Le nombre de battements par seconde",
+          "La vitesse de vol divisée par le poids"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "L'alula, petite touffe de plumes portée par le « pouce » de l'oiseau, fonctionne un peu comme quel dispositif d'une aile d'avion ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Un bec de bord d'attaque",
+          "Une gouverne de direction",
+          "Un aileron",
+          "Une ailette marginale"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "À quoi servent surtout les rémiges primaires écartées comme des doigts au bout des ailes des vautours et des aigles ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "À réduire la traînée des tourbillons marginaux",
+          "À diriger comme une gouverne",
+          "À évacuer l'eau de pluie",
+          "À produire des sifflements lors des parades nuptiales"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Dans le vol battu de la plupart des oiseaux, quel mouvement produit l'essentiel de la portance et de la poussée ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "L'abaissement de l'aile",
+          "La remontée de l'aile",
+          "Les deux mouvements à parts égales",
+          "Aucun, seul le vol plané en produit"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel muscle actionne l'abaissement de l'aile d'un oiseau ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le muscle pectoral",
+          "Le muscle supracoracoïdien",
+          "Le biceps",
+          "Le grand dorsal"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Le supracoracoïdien se trouve sous le pectoral et pourtant relève l'aile. Par quelle ouverture en forme de poulie passe son tendon ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Le canal triosseux",
+          "Le canal carpien",
+          "Le foramen obturé",
+          "Le foramen magnum"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Les rémiges secondaires de l'aile d'un oiseau sont ancrées sur quel os ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Le cubitus",
+          "L'humérus",
+          "Le radius",
+          "L'omoplate"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quand un colibri fait du surplace, quelle trajectoire décrivent les pointes de ses ailes ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Un huit horizontal",
+          "Un cercle vertical",
+          "Une ligne droite verticale",
+          "Une spirale"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Selon une étude de 2005, quelle part de sa portance un colibri roux en vol stationnaire tire-t-il de l'abaissement de l'aile ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Environ les trois quarts",
+          "Environ la moitié",
+          "Pratiquement toute la portance",
+          "Environ un quart"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Sur quoi s'appuient les cigognes blanches et les vautours lorsqu'ils montent en spirale au-dessus des terres sans battre des ailes ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Des ascendances thermiques d'air chaud",
+          "Des vents catabatiques descendant des montagnes",
+          "Le courant-jet",
+          "Des brises de mer"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Pourquoi les migrateurs planeurs comme la cigogne blanche se concentrent-ils au détroit de Gibraltar et au Bosphore ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Les thermiques se forment mal au-dessus de la mer",
+          "La nourriture abonde seulement aux détroits",
+          "Ils suivent les phares côtiers",
+          "Les vents contraires y sont toujours plus faibles"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Les albatros parcourent d'immenses distances presque sans battre des ailes grâce au « vol dynamique ». Qu'exploitent-ils ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Le gradient de vent juste au-dessus des vagues",
+          "Des thermiques montant de l'eau chaude des océans tropicaux",
+          "Les remous du sillage des navires",
+          "Les ascendances sur les crêtes des montagnes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Une étude de 2014 a montré que les oiseaux volant en V synchronisent leurs battements pour profiter du courant ascendant de l'oiseau précédent. Quelle espèce fut étudiée ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "L'ibis chauve",
+          "La bernache du Canada",
+          "La grue cendrée",
+          "Le pélican blanc"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quelle particularité des rémiges d'une chouette rend son vol presque silencieux ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Des dentelures en peigne sur le bord d'attaque",
+          "Un revêtement cireux très épais sur chaque plume",
+          "Des barbes creuses qui absorbent l'écho",
+          "Des primaires très courtes et rigides"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Une étude de 2016 sur les frégates du Pacifique, qui volent des semaines au-dessus de l'océan, a révélé qu'elles peuvent faire quoi en vol ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Dormir, souvent un hémisphère cérébral à la fois",
+          "Boire de l'eau de mer par les narines",
+          "Muer toutes leurs rémiges d'un coup",
+          "Pondre et couver leurs œufs"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Comment appelle-t-on les grandes plumes de vol de l'aile d'un oiseau ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Les rémiges",
+          "Les rectrices",
+          "Les tectrices",
+          "Les filoplumes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Comment appelle-t-on les grandes plumes de la queue d'un oiseau ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Les rectrices",
+          "Les rémiges",
+          "Les scapulaires",
+          "Les semi-plumes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quelle est la fonction principale des filoplumes, minuscules plumes filiformes terminées par une houppe ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Percevoir la position des autres plumes",
+          "Isoler le poussin du froid",
+          "Imperméabiliser le plumage",
+          "Attirer un partenaire"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quels oiseaux possèdent des plaques de duvet poudreux, des plumes qui s'effritent en fine poussière servant à l'entretien du plumage ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Les hérons",
+          "Les manchots",
+          "Les martinets",
+          "Les colibris"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "L'édredon est traditionnellement récolté dans la garniture du nid de quel oiseau ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "L'eider à duvet",
+          "Le cygne tuberculé",
+          "L'oie cendrée",
+          "Le canard colvert"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Qu'est-ce qui maintient accrochées entre elles les barbes du vexille d'une plume ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "De minuscules barbules à crochets",
+          "Une couche d'huile de toilettage",
+          "Une gaine de peau",
+          "De fins filaments de colle de kératine"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Comment appelle-t-on la base creuse d'une plume, implantée dans la peau ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Le calamus",
+          "Le rachis",
+          "Le vexille",
+          "Le barbicelle"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Pourquoi de nombreux canards deviennent-ils incapables de voler pendant plusieurs semaines après la reproduction ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Ils perdent toutes leurs rémiges en même temps",
+          "Leurs muscles du vol s'atrophient",
+          "Ils deviennent trop gras après l'été pour décoller",
+          "Leurs os des ailes se ramollissent"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Comment appelle-t-on le plumage terne, semblable à celui des femelles, que portent les canards mâles pendant leur mue estivale ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Le plumage d'éclipse",
+          "Le plumage juvénile",
+          "Le plumage nuptial",
+          "Le plumage de premier hiver"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Environ combien de plumes a-t-on comptées sur un cygne siffleur, l'un des oiseaux les plus emplumés ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Environ 25 000",
+          "Environ 2 500",
+          "Environ 250 000",
+          "Environ 900"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Chez le pygargue à tête blanche, le plumage pèse plus lourd que quelle partie du corps ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Le squelette",
+          "Le cœur",
+          "Le cerveau",
+          "Les muscles du vol"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "D'où vient principalement la couleur bleue des plumes du geai bleu ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "De la diffusion de la lumière par la nanostructure de la plume",
+          "D'un pigment bleu, la biliverdine",
+          "De caroténoïdes bleus issus des baies",
+          "D'un pigment bleuté à base de cuivre"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Les touracos doivent le rouge de leurs ailes à la turacine, un pigment contenant quel métal ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Le cuivre",
+          "Le fer",
+          "Le zinc",
+          "Le cobalt"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle est la fonction principale du bréchet, ou carène, sur le sternum d'un oiseau volant ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Ancrer les puissants muscles du vol",
+          "Protéger le cœur et les poumons des chocs",
+          "Stocker le calcium des coquilles",
+          "Soutenir le jabot"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Le nom « ratite », donné aux autruches, émeus et apparentés, vient du latin désignant quoi, en référence à leur sternum sans bréchet ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Un radeau",
+          "Un rat",
+          "Un rocher",
+          "Un bouclier"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Qu'est-ce que le pygostyle ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Les vertèbres caudales soudées qui portent les rectrices",
+          "Les os soudés de la main",
+          "L'anneau de petites plaques osseuses qui soutient le globe oculaire",
+          "Les clavicules soudées"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Qu'est-ce que le synsacrum d'un oiseau ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Les vertèbres inférieures soudées au bassin",
+          "Les os soudés de la voûte crânienne",
+          "L'os à la base de la langue",
+          "Les os soudés du bas de la patte et de la cheville"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Des films aux rayons X d'étourneaux en vol ont montré en 1988 que la fourchette, ou furcula, fait quoi à chaque battement d'ailes ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Elle s'écarte puis revient comme un ressort",
+          "Elle reste parfaitement rigide",
+          "Elle fait pivoter la tête",
+          "Elle pompe le sang vers les ailes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "L'articulation qui ressemble à un genou plié vers l'arrière sur la patte d'un oiseau est en réalité laquelle ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "La cheville",
+          "Le genou",
+          "La hanche",
+          "La base des orteils"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Environ combien pèse un œuf d'autruche, le plus gros œuf de tous les oiseaux actuels ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Environ 1,4 kg",
+          "Environ 400 grammes",
+          "Environ 4 kg",
+          "Environ 9 kg"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Combien d'orteils une autruche possède-t-elle à chaque pied, un minimum chez les oiseaux ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Deux",
+          "Trois",
+          "Quatre",
+          "Un seul"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Chez l'émeu, quel parent couve les œufs, sans presque manger ni boire pendant environ huit semaines ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Le mâle",
+          "La femelle",
+          "Les deux, à tour de rôle",
+          "Aucun, les œufs sont enterrés"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "En 1932, des soldats australiens armés de mitrailleuses furent envoyés contre quel oiseau, lors d'une « guerre » très moquée ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "L'émeu",
+          "Le casoar",
+          "Le kookaburra",
+          "Le cygne noir"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "L'œuf d'un kiwi peut peser environ quelle part de la masse corporelle de la femelle ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Environ un cinquième",
+          "Environ un vingtième",
+          "Environ la moitié",
+          "Environ un centième"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quel aigle géant, le plus grand connu, chassait les moas de Nouvelle-Zélande jusqu'à leur disparition commune ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "L'aigle de Haast",
+          "La harpie féroce",
+          "Le pygargue empereur",
+          "Le pithécophage des Philippines"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Contrairement aux autres ratites, les moas disparus de Nouvelle-Zélande étaient totalement dépourvus de quoi ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "De tout os des ailes",
+          "De bec",
+          "De plumes",
+          "D'orteils"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Les plus gros œufs connus de tout le règne animal, dinosaures compris, furent pondus par quel oiseau disparu ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "L'oiseau-éléphant de Madagascar",
+          "Le moa géant",
+          "Le dodo",
+          "Le dromornis d'Australie"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Comment les manchots se propulsent-ils surtout sous l'eau, contrairement aux cormorans qui pagaient avec les pattes ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "En battant des ailerons, comme s'ils volaient sous l'eau",
+          "En battant de leurs pattes palmées",
+          "En ondulant tout le corps d'un côté à l'autre comme un phoque",
+          "Par propulsion d'eau depuis la gorge"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Pourquoi les manchots ont-ils des os denses plutôt que les os pneumatisés de la plupart des oiseaux volants ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Pour réduire leur flottabilité en plongée",
+          "Pour survivre aux chutes fréquentes sur la glace glissante",
+          "Pour stocker du calcium pour l'hiver",
+          "Pour garder la chaleur dans l'eau froide"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Les manchots empereurs, les oiseaux plongeant le plus profond, ont été enregistrés à des profondeurs d'environ combien ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Environ 500 mètres",
+          "Environ 50 mètres",
+          "Environ 2 000 mètres",
+          "Environ 150 mètres"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Où le manchot empereur mâle garde-t-il l'œuf unique pendant l'hiver antarctique ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Sur ses pattes, sous un repli de peau du ventre",
+          "Dans un nid de cailloux",
+          "Dans un terrier creusé dans la neige",
+          "Sous une aile"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Le kakapo est le seul perroquet doté de quel système de reproduction, où les mâles se rassemblent et émettent des « booms » depuis des cuvettes creusées ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Le lek",
+          "La monogamie à vie",
+          "La polyandrie",
+          "La reproduction coopérative"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "La reproduction du kakapo est déclenchée par la fructification massive de quel arbre néo-zélandais, tous les quelques ans ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Le rimu",
+          "Le kauri",
+          "Le pohutukawa",
+          "La fougère argentée"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Le dodo était un membre géant et inapte au vol de quelle famille d'oiseaux ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Les pigeons et tourterelles",
+          "Les perroquets et les cacatoès",
+          "Les râles",
+          "Les canards et oies"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quel oiseau insulaire coloré est le plus proche parent vivant du dodo ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Le pigeon de Nicobar",
+          "Le kéa",
+          "Le takahé",
+          "La crécerelle de Maurice"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Environ quelle distance une sterne arctique parcourt-elle lors de sa migration aller-retour annuelle, selon les suivis par balise ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Environ 70 000 km",
+          "Environ 7 000 km",
+          "Environ 20 000 km",
+          "Environ 200 000 km"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quel limicole détient le record du plus long vol sans escale, environ 13 000 km de l'Alaska à l'Australasie ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "La barge rousse",
+          "Le bécasseau maubèche",
+          "Le tournepierre à collier",
+          "Le courlis cendré"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Une étude par balise de 2016 a montré que le martinet noir peut rester en l'air sans se poser pendant environ combien de temps ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Environ dix mois",
+          "Environ dix jours",
+          "Environ deux mois",
+          "Environ trois ans"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "En 1973, quel oiseau percuta un avion de ligne à environ 11 300 mètres au-dessus de la Côte d'Ivoire, le plus haut vol d'oiseau jamais enregistré ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Un vautour de Rüppell",
+          "Une oie à tête barrée",
+          "Un condor des Andes",
+          "Un vautour de l'Himalaya"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quel oiseau actuel possède la plus grande envergure, atteignant environ 3,5 mètres ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "L'albatros hurleur",
+          "Le condor des Andes",
+          "Le pélican frisé",
+          "Le marabout d'Afrique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Environ combien pèse un colibri d'Elena ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Environ 2 grammes",
+          "Environ 20 grammes",
+          "Environ 10 grammes",
+          "Environ 50 grammes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel granivore africain, dont la population reproductrice est souvent estimée à plus d'un milliard, est fréquemment cité comme l'oiseau sauvage le plus nombreux ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Le travailleur à bec rouge",
+          "Le tisserin gendarme",
+          "Le moineau mélanure",
+          "L'euplecte ignicolore"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Wisdom, le plus vieil oiseau sauvage connu, pondant encore à plus de soixante-dix ans, appartient à quelle espèce ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "L'albatros de Laysan",
+          "L'albatros hurleur",
+          "Le macareux moine",
+          "Le puffin des Anglais"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Environ combien d'espèces d'oiseaux actuelles sont reconnues aujourd'hui ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Environ 11 000",
+          "Environ 1 100",
+          "Environ 50 000",
+          "Environ 3 000"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quel ordre, celui des passereaux, regroupe plus de la moitié des espèces d'oiseaux ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Les passériformes",
+          "Les galliformes",
+          "Les charadriiformes",
+          "Les piciformes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle protéine sensible à la lumière, présente dans l'œil des oiseaux, est la principale candidate pour percevoir le champ magnétique terrestre ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Le cryptochrome",
+          "La rhodopsine",
+          "La mélanopsine",
+          "L'hémoglobine"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "En 1972, les Wiltschko ont montré que la boussole magnétique du rougegorge familier détecte quoi ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "L'inclinaison des lignes de champ, non leur polarité",
+          "La polarité des lignes de champ, comme une aiguille de boussole",
+          "Seulement l'intensité totale du champ",
+          "Les anomalies magnétiques des roches"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Sous des ciels de planétarium dans les années 1960, Stephen Emlen montra que quel passereau apprend une boussole stellaire ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Le passerin indigo",
+          "Le rougegorge familier",
+          "La fauvette des jardins",
+          "Le roselin familier"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quel terme allemand désigne l'agitation et les battements d'ailes des oiseaux migrateurs en cage pendant la saison de migration ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Zugunruhe",
+          "Wanderlust",
+          "Fernweh",
+          "Heimweh"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Dans les années 1950, Gustav Kramer utilisa des miroirs pour montrer que les étourneaux en cage s'orientent grâce à quoi ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Une boussole solaire compensée par l'horloge interne",
+          "Le champ magnétique terrestre",
+          "La lumière polarisée de la Lune",
+          "Les infrasons de la mer"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Que prouva le « Pfeilstorch » trouvé en Allemagne en 1822 au sujet des cigognes blanches ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Qu'elles hivernent en Afrique",
+          "Qu'elles hibernent dans les marais",
+          "Qu'elles vivent plus de cinquante ans",
+          "Qu'elles migrent seulement la nuit"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Avant que l'on comprenne la migration, quel oiseau croyait-on passer l'hiver à hiberner dans la vase des étangs ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "L'hirondelle",
+          "Le coucou",
+          "Le rossignol",
+          "La cigogne"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quel enseignant danois lança le baguage scientifique des oiseaux en 1899, en posant des bagues d'aluminium à des étourneaux ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Hans Christian Cornelius Mortensen",
+          "Niels Bohr",
+          "Japetus Steenstrup",
+          "Ole Worm"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Où se trouve la syrinx, l'organe vocal des oiseaux ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "À la bifurcation de la trachée en bronches",
+          "En haut de la trachée, comme le larynx humain",
+          "À l'intérieur du bec",
+          "Dans le jabot"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Pourquoi certains passereaux, comme les grives, peuvent-ils chanter deux notes différentes en même temps ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Chaque côté de la syrinx est commandé séparément",
+          "Ils chantent par les deux narines",
+          "Leur bec vibre comme une seconde anche",
+          "Ils possèdent deux langues"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quelles études sur le bruant à couronne blanche révélèrent des dialectes locaux et une période sensible pour l'apprentissage du chant ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Celles de Peter Marler",
+          "Celles de Konrad Lorenz",
+          "Celles de Niko Tinbergen",
+          "Celles de Karl von Frisch"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Outre les passereaux chanteurs, quels deux groupes d'oiseaux apprennent leurs vocalisations par imitation ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Les perroquets et les colibris",
+          "Les chouettes et les pigeons",
+          "Les canards et les goélands",
+          "Les pics et les martins-pêcheurs"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel perroquet gris du Gabon, étudié pendant trente ans par Irene Pepperberg, apprit à nommer couleurs, formes et quantités ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Alex",
+          "Kanzi",
+          "Koko",
+          "Betty"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Dans quel format géant furent imprimées les 435 planches grandeur nature de The Birds of America d'Audubon ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Le double éléphant folio",
+          "L'in-quarto",
+          "L'in-octavo",
+          "L'in-douze royal"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Vers 1804, quel futur peintre d'oiseaux attacha des fils d'argent aux pattes de jeunes moucherolles phébis, l'un des premiers marquages d'oiseaux en Amérique ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "John James Audubon",
+          "Alexander Wilson",
+          "Mark Catesby",
+          "John Gould"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Le Guide des oiseaux de Roger Tory Peterson, qui popularisa l'observation des oiseaux, parut pour la première fois en quelle année ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "En 1934",
+          "En 1904",
+          "En 1955",
+          "En 1972"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quelle artiste, épouse de John Gould, dessina de nombreuses planches de ses premiers livres d'oiseaux ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Elizabeth Gould",
+          "Beatrix Potter",
+          "Maria Sibylla Merian",
+          "Marianne North"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Frank Chapman lança le recensement des oiseaux de Noël en 1900 pour remplacer quelle tradition des fêtes ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "La « side hunt », un concours de tir",
+          "Le lâcher de colombes blanches du haut des clochers",
+          "Le repas d'oie de Noël",
+          "La décoration des sapins avec des plumes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Dans le zoo de quelle ville mourut Martha, la dernière tourte voyageuse, en 1914 ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Cincinnati",
+          "Chicago",
+          "Philadelphie",
+          "New York"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Avant son effondrement au XIXe siècle, la population de la tourte voyageuse est estimée à environ combien d'individus ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Environ 3 à 5 milliards",
+          "Environ 3 à 5 millions",
+          "Environ 300 000",
+          "Environ 50 milliards"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Le dernier couple reproducteur connu de grands pingouins fut tué en 1844 sur quelle île ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Eldey, au large de l'Islande",
+          "Saint-Kilda, au large de l'Écosse",
+          "Funk Island, au large de Terre-Neuve",
+          "Heligoland, au large de l'Allemagne"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Le mot anglais « penguin » désignait à l'origine quel oiseau ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Le grand pingouin",
+          "Le macareux",
+          "Le dodo",
+          "Le guillemot de Troïl"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Qu'avait de particulier la conure de Caroline, éteinte depuis le début du XXe siècle ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "C'était le seul perroquet indigène de l'est des États-Unis",
+          "C'était le seul perroquet inapte au vol des Amériques",
+          "C'était le seul perroquet nocturne du monde",
+          "Elle vivait seulement dans les îles des Caraïbes, jamais sur le continent"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Comment le DDT nuisait-il principalement aux rapaces comme le faucon pèlerin et le pygargue à tête blanche ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Il amincissait leurs coquilles d'œufs",
+          "Il rendait les adultes aveugles",
+          "Il faisait tomber toutes leurs plumes de vol",
+          "Il les empêchait de migrer"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel scientifique britannique montra en 1967, grâce aux collections d'œufs des musées, que les coquilles des rapaces s'étaient amincies depuis la fin des années 1940 ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Derek Ratcliffe",
+          "David Attenborough",
+          "Peter Scott",
+          "Julian Huxley"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quel livre de Rachel Carson paru en 1962, dont le titre évoque des printemps sans chants d'oiseaux, alerta le public sur les pesticides ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Printemps silencieux",
+          "Cette mer qui nous entoure",
+          "Almanach d'un comté des sables",
+          "La Bombe P"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "En 2002, Betty, une corneille calédonienne captive à Oxford, stupéfia les chercheurs en faisant quoi ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "En recourbant un fil droit en crochet",
+          "En comptant à voix haute jusqu'à dix",
+          "En se reconnaissant sur un écran vidéo en direct",
+          "En ouvrant un cadenas à code"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "En 2008, quel oiseau devint le premier non-mammifère réputé réussir le test de reconnaissance dans le miroir ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "La pie bavarde",
+          "Le perroquet gris du Gabon",
+          "Le grand corbeau",
+          "Le pigeon biset"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Les expériences de Nicola Clayton ont montré que quels oiseaux stockeurs se souviennent de quelle nourriture ils ont cachée, où et quand ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Les geais buissonniers",
+          "Les mésanges à tête noire",
+          "Les pics glandivores",
+          "Les sittelles torchepot"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Dans une expérience de 2009, des corbeaux freux jetèrent des pierres dans un tube pour faire monter l'eau, comme dans quelle histoire ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "La fable d'Ésope du corbeau et de la cruche",
+          "Le récit du corbeau de l'arche de Noé",
+          "La légende des corbeaux de la tour de Londres",
+          "Le poème Le Corbeau de Poe"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quel médecin, plus tard célèbre pour la vaccination contre la variole, décrivit le premier le jeune coucou poussant les œufs de l'hôte hors du nid ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Edward Jenner",
+          "John Hunter",
+          "William Harvey",
+          "Joseph Lister"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Les femelles de coucou gris forment des lignées spécialisées dont les œufs imitent ceux de leurs hôtes. Comment appelle-t-on ces lignées ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Des gentes",
+          "Des clades",
+          "Des morphes",
+          "Des écotypes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel parasite de couvée nord-américain a été observé pondant dans les nids de plus de 200 espèces hôtes ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le vacher à tête brune",
+          "Le coulicou à bec jaune",
+          "Le quiscale bronzé",
+          "Le carouge à épaulettes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel pigment donne leur couleur bleu-vert aux œufs d'oiseaux comme le merle d'Amérique ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "La biliverdine",
+          "La mélanine",
+          "Le carotène",
+          "La chlorophylle"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quel pigment produit les taches brunes et rougeâtres de nombreux œufs d'oiseaux ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "La protoporphyrine",
+          "La biliverdine",
+          "La turacine",
+          "L'hémocyanine"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Une étude de 2017 portant sur les œufs d'environ 1 400 espèces a montré que les œufs allongés et asymétriques sont plus fréquents chez quels oiseaux ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Les bons voiliers",
+          "Les oiseaux inaptes au vol",
+          "Les oiseaux nichant en cavité",
+          "Les oiseaux pondant un seul œuf"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Comment les mégapodes, comme le léipoa ocellé, incubent-ils leurs œufs ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Dans des monticules de végétaux en décomposition ou du sable chaud",
+          "Sous les ailes des deux parents",
+          "Dans la poche ventrale du mâle",
+          "Dans des termitières, sous la garde attentive de la femelle et du mâle"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Pourquoi les ouvertures des oreilles de la chouette effraie sont-elles placées à des hauteurs différentes ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Pour localiser une proie verticalement au son",
+          "Pour entendre graves et aigus",
+          "Pour protéger l'intérieur des oreilles de la pluie",
+          "Pour équilibrer le poids du crâne"
         ]
       }
     ]

@@ -1,1106 +1,1111 @@
 {
   "name": "Ichthyology: Freshwater & Pelagic Fish",
+  "nameFr": "Ichtyologie : Poissons Doux et Pélagiques",
   "slug": "ichthyology-freshwater-and-pelagic-fish",
   "category": "science",
+  "tags": [
+    "zoology",
+    "fish"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.645Z",
+  "created_at": "2026-11-20T23:40:02.695Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Roughly how many valid fish species are recognised by ichthyologists today?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "More than 35,000",
+        "About 5,000",
+        "About 12,000",
+        "More than 200,000"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which group of ray-finned fishes accounts for about 96% of all living fish species?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "The teleosts",
+        "The sturgeons",
+        "The bichirs",
+        "The gars"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Sharks, rays and chimaeras together form which class of fishes?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Chondrichthyes",
+        "Actinopterygii",
+        "Sarcopterygii",
+        "Placodermi"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "What is the skeleton of a shark mainly made of?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Cartilage",
+        "Bone",
+        "Calcified chitin",
+        "Keratin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Which deep-water cartilaginous fishes are nicknamed 'ghost sharks' or ratfish?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Chimaeras",
+        "Guitarfish",
+        "Sawfish",
+        "Skates"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "What does a hagfish release in large quantities to clog the gills of an attacking predator?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Slime",
+        "Ink",
+        "An electric discharge",
+        "Venomous spines"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What do adult parasitic lampreys use to attach themselves to host fish?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "A round sucking disc lined with horny teeth",
+        "A pair of hooked pelvic claws used like grappling irons",
+        "A sticky dorsal fin",
+        "Barbed gill covers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "What is the scientific name of the ray-finned fishes?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Actinopterygii",
+        "Sarcopterygii",
+        "Chondrichthyes",
+        "Agnatha"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Near which Indonesian island was a second living coelacanth species identified in the late 1990s?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Sulawesi",
+        "Bali",
+        "Java",
+        "New Guinea"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "What does the lateral line system of fish mainly detect?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Water movements and pressure changes",
+        "Ultraviolet light",
+        "Water salinity",
+        "Changes in the Earth's magnetic field direction"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What do the ampullae of Lorenzini in sharks and rays detect?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Weak electric fields",
+        "Ultrasound",
+        "Polarised light",
+        "Dissolved carbon dioxide"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "What is the operculum of a bony fish?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "The bony flap covering the gills",
+        "The lens of the eye",
+        "The first ray of the dorsal fin",
+        "The duct connecting the swim bladder to the gut"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Which type of scales, also called dermal denticles, gives shark skin its sandpaper feel?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "Placoid scales",
+        "Ganoid scales",
+        "Cycloid scales",
+        "Ctenoid scales"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Which thick, shiny, enamel-covered scales protect gars and bichirs?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Ganoid scales",
+        "Placoid scales",
+        "Cycloid scales",
+        "Ctenoid scales"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which scales, found on perch, bear tiny comb-like teeth along their rear edge?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Ctenoid scales",
+        "Cycloid scales",
+        "Placoid scales",
+        "Ganoid scales"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Which small ear stones, laid down in daily and yearly rings, are often used to determine a fish's age?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Otoliths",
+        "Gill rakers",
+        "Weberian ossicles",
+        "Pharyngeal teeth"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "In carps and catfishes, which chain of small bones links the swim bladder to the inner ear to improve hearing?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "The Weberian apparatus",
+        "The hyoid arch",
+        "The spiral valve",
+        "The rete mirabile"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Hatchery-reared salmon are often marked by clipping which small fleshy fin?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "The adipose fin",
+        "The pectoral fin",
+        "The pelvic fin",
+        "The anal fin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "In most sharks, which part of the tail fin is longer, a shape called heterocercal?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "The upper lobe",
+        "The lower lobe",
+        "The central notch",
+        "Neither, both lobes are equal"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "What are fish called whose swim bladder stays connected to the gut by an open duct, as in carps and trout?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Physostomous",
+        "Physoclistous",
+        "Catadromous",
+        "Ovoviviparous"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Lacking a swim bladder, sharks rely on which organ to help them stay buoyant?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "A large, oil-rich liver",
+        "An inflatable stomach",
+        "Air-filled bones",
+        "A gas-filled stomach pouch that expands with depth"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "How do sharks cope with losing teeth throughout their lives?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Rows of new teeth keep moving forward to replace them",
+        "Lost teeth regrow from the same root",
+        "They grow a single permanent set of teeth once they reach adulthood",
+        "Their gums harden into a bony ridge"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "In which shark does the largest embryo eat its siblings inside the mother's uterus?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The sand tiger shark",
+        "The whale shark",
+        "The blue shark",
+        "The nurse shark"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What is the popular name for the leathery egg cases of skates and catsharks often found on beaches?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Mermaid's purses",
+        "Neptune's cups",
+        "Sea pearls",
+        "Devil's slippers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Which filter-feeding species is the second-largest living fish after the whale shark?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "The basking shark",
+        "The great white shark",
+        "The oceanic manta ray",
+        "The Greenland shark"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "What is the flattened, wing-shaped head of a hammerhead shark called?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "The cephalofoil",
+        "The rostrum",
+        "The spiracle",
+        "The cloaca"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "In 2007, DNA tests showed that a captive bonnethead shark had produced a pup in which unusual way?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "By parthenogenesis, without a male",
+        "By budding from its fin",
+        "By changing sex in captivity",
+        "By hybridising with a scalloped hammerhead shark"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Which ray can stun prey with electric shocks produced by organs in its disc?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "The torpedo ray",
+        "The manta ray",
+        "The eagle ray",
+        "The guitarfish"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Which animal's barb fatally wounded Australian wildlife presenter Steve Irwin in 2006?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "A stingray",
+        "A stonefish",
+        "A lionfish",
+        "A moray eel"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which shark family, including the great white and the makos, keeps its swimming muscles warmer than the water?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "The mackerel sharks",
+        "The catsharks",
+        "The dogfish sharks",
+        "The angel sharks"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which shark is generally regarded as the fastest?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The shortfin mako",
+        "The tiger shark",
+        "The bull shark",
+        "The oceanic whitetip shark"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Which small shark gouges round plugs of flesh from whales and has even bitten submarine sonar domes?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "The cookiecutter shark",
+        "The goblin shark",
+        "The frilled shark",
+        "The spiny dogfish"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Which filter-feeding shark was unknown to science until 1976, when one became tangled in a US Navy ship's sea anchor off Hawaii?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "The megamouth shark",
+        "The basking shark",
+        "The goblin shark",
+        "The smalltooth sand tiger"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Why are sawfishes, despite their shark-like bodies, classified as rays?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Their gill slits are on the underside of the body",
+        "They lack any teeth",
+        "They have bony skeletons",
+        "They lay eggs in mermaid's purses"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which network of blood vessels lets tuna keep their swimming muscles far warmer than the surrounding sea?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The rete mirabile",
+        "The Weberian apparatus",
+        "The spiral valve",
+        "The lateral line"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Which fish was shown in 2015 to circulate warmed blood throughout its whole body, a first among fishes?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "The opah",
+        "The swordfish",
+        "The yellowfin tuna",
+        "The ocean sunfish"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What does the swordfish's special heater organ, a modified eye muscle, keep warm?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Its eyes and brain",
+        "Its heart",
+        "Its liver",
+        "Its digestive tract"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Which billfish is often cited as the fastest fish in the sea, although its claimed top speeds are disputed?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "The sailfish",
+        "The bonito",
+        "The barracuda",
+        "The dorado"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "How do flying fish travel through the air?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "By gliding on enlarged pectoral fins",
+        "By flapping their fins like wings",
+        "By riding air bubbles",
+        "By leaping with jet-like gill blasts"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "Which group of fish includes the heaviest bony fish ever recorded, a specimen of over 2 tonnes found off the Azores in 2021?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "The ocean sunfish",
+        "The marlins",
+        "The groupers",
+        "The bluefin tunas"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "A single female of which fish is credited with carrying around 300 million eggs, a vertebrate record?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "The ocean sunfish",
+        "The Atlantic cod",
+        "The European eel",
+        "The Atlantic herring"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "What distinguishes a school of fish from a simple shoal?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Its fish swim in the same direction in coordinated fashion",
+        "It contains only juveniles",
+        "It mixes several species",
+        "It forms only at night, when its fish rest close together near the bottom"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which mass migration of fish takes place along South Africa's east coast each winter?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The sardine run",
+        "The mackerel rush",
+        "The herring tide",
+        "The anchovy bloom"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "In many deep-sea anglerfishes, what becomes of the tiny male after he finds a female?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "He fuses permanently to her body",
+        "He eats her eggs and leaves",
+        "He turns into a female",
+        "He guards her eggs inside a cave of rocks"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What is the glowing tip of a deep-sea anglerfish's lure called?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "The esca",
+        "The barbel",
+        "The spiracle",
+        "The cirrus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "What produces the light in the lure of most deep-sea anglerfishes?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Symbiotic bioluminescent bacteria",
+        "Phosphorus in the skin",
+        "Reflected moonlight",
+        "Chemical reactions in specialised electric organs"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which deep-sea fish has a transparent, fluid-filled head through which its tubular eyes can look upward?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The barreleye",
+        "The viperfish",
+        "The hatchetfish",
+        "The fangtooth"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Which fish family holds the record for the deepest fish ever filmed, at about 8,300 m in 2022?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "The snailfishes",
+        "The anglerfishes",
+        "The lanternfishes",
+        "The hatchetfishes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Which tiny deep-sea fishes are thought to be the most abundant vertebrates on Earth?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "The bristlemouths",
+        "The anchovies",
+        "The sand eels",
+        "The gobies"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "What unusual light can stoplight loosejaw dragonfish emit, invisible to most deep-sea animals?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Red light",
+        "Blue light",
+        "Green light",
+        "Ultraviolet light"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Why does the blobfish look like a sagging gelatinous blob in photographs?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Its pressure-adapted body collapses when brought to the surface",
+        "It inflates with water when threatened",
+        "It is covered in thick mucus",
+        "It is a juvenile stage that has not yet developed its adult scales and bones"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Which long ribbon-like fish, the longest bony fish alive, is thought to lie behind many sea serpent legends?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "The giant oarfish",
+        "The cutlassfish",
+        "The moray eel",
+        "The conger eel"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "In 2022, which fish caught in the Mekong in Cambodia became the largest freshwater fish on record, at about 300 kg?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "A giant freshwater stingray",
+        "A Mekong giant catfish",
+        "An arapaima",
+        "A Siamese giant carp"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Which US president helped spread the image of man-eating piranhas after his 1913–1914 Brazilian expedition?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Theodore Roosevelt",
+        "Woodrow Wilson",
+        "William Howard Taft",
+        "Herbert Hoover"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Despite its name, what kind of fish is the electric eel?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "A knifefish, closer to catfish than to true eels",
+        "A true eel related to morays",
+        "A lungfish",
+        "A lamprey that has evolved electric organs in its tail"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "In 2019, into how many species did scientists split the electric eel?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Three",
+        "Two",
+        "Five",
+        "Seven"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "How does the archerfish catch insects resting on overhanging leaves?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "By spitting a jet of water at them",
+        "By leaping and biting them",
+        "By shaking the plant",
+        "By luring them with light"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Mudskippers, which hop about on mudflats out of water, belong to which fish group?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "The gobies",
+        "The catfishes",
+        "The eels",
+        "The lungfishes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Why is the turquoise killifish, which lives in temporary African ponds, popular in ageing research?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "It has one of the shortest lifespans of any vertebrate",
+        "It never shows any signs of ageing, even after many decades",
+        "It can live for over a century",
+        "It regrows its whole brain"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "In which country were goldfish first domesticated?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "China",
+        "Japan",
+        "Persia",
+        "Egypt"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "What does research say about the popular claim that goldfish have a three-second memory?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "It is a myth: they can remember things for months",
+        "It is accurate for all goldfish",
+        "It applies only to young goldfish",
+        "It is true only for goldfish kept in small, round, unfiltered bowls"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Which organ lets bettas and gouramis gulp and breathe air at the surface?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "The labyrinth organ",
+        "The Weberian apparatus",
+        "The spiral valve",
+        "The pyloric caeca"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which small striped fish became a leading model organism, partly thanks to its transparent embryos?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The zebrafish",
+        "The guppy",
+        "The neon tetra",
+        "The medaka"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "The guppy is named after a naturalist who sent specimens to the British Museum from which island?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Trinidad",
+        "Jamaica",
+        "Barbados",
+        "Cuba"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Which killifish of mangrove swamps is one of the only vertebrates known to fertilise its own eggs?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "The mangrove rivulus",
+        "The mummichog",
+        "The turquoise killifish",
+        "The lyretail killifish"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Which tiny endangered fish lives naturally in a single water-filled cavern in the Nevada desert?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "The Devils Hole pupfish",
+        "The Mexican tetra",
+        "The Ozark cavefish",
+        "The desert goby"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which invasive carp is notorious for leaping out of US rivers when startled by boat motors?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The silver carp",
+        "The grass carp",
+        "The common carp",
+        "The crucian carp"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Which sense do salmon chiefly use to recognise their home stream at the end of their migration?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Smell",
+        "Sight",
+        "Hearing",
+        "Taste of salt"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "What happens to most Pacific salmon shortly after they spawn?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "They die",
+        "They return to the sea",
+        "They change sex",
+        "They hibernate in the gravel"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "What is a young salmon called when its body changes to prepare for life in the sea?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "A smolt",
+        "An alevin",
+        "A parr",
+        "A grilse"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which Danish biologist traced the spawning grounds of the European eel to the Sargasso Sea in the 1920s?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Johannes Schmidt",
+        "Niels Bohr",
+        "August Krogh",
+        "Hans Christian Ørsted"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What are the transparent, leaf-shaped larvae of eels called?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Leptocephali",
+        "Alevins",
+        "Ammocoetes",
+        "Nauplii"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "What are the young, transparent eels that arrive in European estuaries called?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Glass eels",
+        "Silver eels",
+        "Yellow eels",
+        "Sand eels"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "What is a fish called that lives in fresh water but migrates to the sea to spawn, like the European eel?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Catadromous",
+        "Anadromous",
+        "Potamodromous",
+        "Oceanodromous"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which ancient Greek thinker believed that eels arose spontaneously from mud?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Aristotle",
+        "Archimedes",
+        "Pythagoras",
+        "Hippocrates"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Which future founder of psychoanalysis dissected hundreds of eels in Trieste in 1876, searching in vain for their testes?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Sigmund Freud",
+        "Carl Jung",
+        "Alfred Adler",
+        "Josef Breuer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What is the final stage of the European eel, when it changes colour before its ocean migration, called?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "The silver eel",
+        "The glass eel",
+        "The yellow eel",
+        "The elver"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "In seahorses, which parent carries the fertilised eggs in a brood pouch until they hatch?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "The male",
+        "The female",
+        "Both, taking turns",
+        "Neither, the eggs float free"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What do mouthbrooding fish, such as many cichlids, do with their eggs or young?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Carry them in the mouth for protection",
+        "Bury them in the gravel",
+        "Glue them to floating plants",
+        "Leave them in a bubble nest"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "What is the term for fish that start life as females and later become males, as in many wrasses?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Protogyny",
+        "Protandry",
+        "Parthenogenesis",
+        "Gonochorism"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Which small Californian fish spawns on sandy beaches at night just after the highest spring tides?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "The grunion",
+        "The sculpin",
+        "The anchovy",
+        "The garibaldi"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Which fish did ethologist Niko Tinbergen study to show that males attack crude models with a red belly?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "The three-spined stickleback",
+        "The Siamese fighting fish",
+        "The European perch",
+        "The rainbow trout"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "How does a young flatfish such as a flounder change as it matures?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "One eye migrates to the other side of its head",
+        "Its dorsal and anal fins fuse into a single disc around its body",
+        "It loses all its scales",
+        "Its mouth moves onto its belly"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Which reef fish has been filmed using a rock as an anvil to smash open clams?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "The tuskfish",
+        "The parrotfish",
+        "The triggerfish",
+        "The butterflyfish"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Which predator do roving coral groupers recruit with head-shake signals to hunt together in the Red Sea?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "The giant moray eel",
+        "The reef manta ray",
+        "The blacktip reef shark",
+        "The giant trevally"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Researchers in 2003 suggested that herring may communicate using sounds produced in which way?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "By releasing air bubbles from the anus",
+        "By grinding their teeth",
+        "By drumming on their swim bladder",
+        "By snapping their gill covers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "In a pufferfish, where is tetrodotoxin usually most concentrated?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "In the liver and ovaries",
+        "In the fins",
+        "In the muscle fillets along the back",
+        "In the eyes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "How does a pufferfish inflate itself when threatened?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "By rapidly swallowing water",
+        "By filling its swim bladder with gas",
+        "By absorbing water through its skin",
+        "By holding its breath"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Which camouflaged reef fish is usually considered the most venomous fish in the world?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "The stonefish",
+        "The lionfish",
+        "The weever",
+        "The scorpionfish"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "What causes ciguatera poisoning in people?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Eating reef fish that accumulated toxins from microalgae",
+        "Touching the spines of stonefish",
+        "Eating undercooked freshwater carp infected with parasites",
+        "Being stung by jellyfish"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What is unusual about the blood of Antarctic icefishes?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "It lacks haemoglobin and looks almost clear",
+        "It is bright green",
+        "It freezes solid in winter",
+        "It contains copper-based haemocyanin instead of iron"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Experiments on which fish, injected in the lips with bee venom or acid, fuelled the debate on whether fish feel pain in 2003?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Rainbow trout",
+        "Goldfish",
+        "Atlantic cod",
+        "Zebrafish"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Which African freshwater fishes generate weak electric pulses to sense their surroundings and communicate in murky water?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "The elephantfishes",
+        "The tigerfishes",
+        "The tilapias",
+        "The lungfishes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Which Swedish naturalist, a friend of Linnaeus who drowned in Amsterdam in 1735, is called the father of ichthyology?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Peter Artedi",
+        "Anders Celsius",
+        "Carl Peter Thunberg",
+        "Olof Rudbeck"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which naturalist wrote the landmark multi-volume work Recherches sur les poissons fossiles between 1833 and 1843?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Louis Agassiz",
+        "Georges Cuvier",
+        "Jean-Baptiste Lamarck",
+        "Richard Owen"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Which early Christian symbol takes its name from the Greek word for fish?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Ichthys",
+        "Chi Rho",
+        "Alpha and Omega",
+        "Staurogram"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "In which year did Canada declare a moratorium on the collapsed northern cod fishery off Newfoundland?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "In 1992",
+        "In 1972",
+        "In 1982",
+        "In 2002"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "What does the fisheries term 'maximum sustainable yield' describe?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "The largest catch a stock can support indefinitely",
+        "The heaviest fish ever landed",
+        "The legal catch per boat per day",
+        "The legal size of the biggest fishing net allowed in a given area"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "According to the FAO, in 2022 aquaculture for the first time produced more aquatic animals than what?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Wild capture fisheries",
+        "Poultry farming",
+        "Pig farming",
+        "Dairy farming"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Which two countries clashed at sea in the 'Cod Wars' over North Atlantic fishing rights?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Iceland and the United Kingdom",
+        "Norway and Russia",
+        "Canada and France",
+        "The Netherlands and West Germany"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Environ combien d'espèces de poissons valides les ichtyologues reconnaissent-ils aujourd'hui ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Plus de 35 000",
+          "Environ 5 000",
+          "Environ 12 000",
+          "Plus de 200 000"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quel groupe de poissons à nageoires rayonnées représente environ 96 % de toutes les espèces de poissons actuelles ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Les téléostéens",
+          "Les esturgeons",
+          "Les polyptères",
+          "Les chondrostéens"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Les requins, les raies et les chimères forment ensemble quelle classe de poissons ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Les chondrichtyens",
+          "Les actinoptérygiens",
+          "Les sarcoptérygiens",
+          "Les placodermes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "De quoi le squelette d'un requin est-il principalement constitué ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "De cartilage",
+          "D'os",
+          "De chitine calcifiée",
+          "De kératine"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quels poissons cartilagineux des eaux profondes sont surnommés « requins fantômes » ou rats de mer ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Les chimères",
+          "Les poissons-guitares",
+          "Les poissons-scies",
+          "Les pocheteaux"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Que libère une myxine en grande quantité pour obstruer les branchies d'un prédateur qui l'attaque ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Du mucus",
+          "De l'encre",
+          "Une décharge électrique",
+          "Des épines venimeuses"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Qu'utilisent les lamproies parasites adultes pour se fixer sur leurs poissons hôtes ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Un disque buccal suceur garni de dents cornées",
+          "Une paire de griffes pelviennes crochues servant de grappins",
+          "Une nageoire dorsale collante",
+          "Des opercules barbelés"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quel est le nom scientifique des poissons à nageoires rayonnées ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Les actinoptérygiens",
+          "Les sarcoptérygiens",
+          "Les chondrichtyens",
+          "Les agnathes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Près de quelle île indonésienne une seconde espèce vivante de cœlacanthe fut-elle identifiée à la fin des années 1990 ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Sulawesi",
+          "Bali",
+          "Java",
+          "La Nouvelle-Guinée"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Que détecte principalement le système de la ligne latérale des poissons ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Les mouvements d'eau et les variations de pression",
+          "La lumière ultraviolette",
+          "La salinité de l'eau",
+          "Les changements de direction du champ magnétique terrestre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Que détectent les ampoules de Lorenzini des requins et des raies ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Des champs électriques faibles",
+          "Des ultrasons",
+          "La lumière polarisée",
+          "Le dioxyde de carbone dissous"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Qu'est-ce que l'opercule d'un poisson osseux ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Le volet osseux qui recouvre les branchies",
+          "Le cristallin de l'œil",
+          "Le premier rayon de la nageoire dorsale",
+          "Le canal reliant la vessie natatoire au tube digestif"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quel type d'écailles, aussi appelées denticules dermiques, donne à la peau des requins sa texture de papier de verre ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Les écailles placoïdes",
+          "Les écailles ganoïdes",
+          "Les écailles cycloïdes",
+          "Les écailles cténoïdes"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quelles écailles épaisses, brillantes et recouvertes d'émail protègent les lépisostés et les polyptères ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Les écailles ganoïdes",
+          "Les écailles placoïdes",
+          "Les écailles cycloïdes",
+          "Les écailles cténoïdes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quelles écailles, présentes chez la perche, portent de minuscules dents en peigne sur leur bord postérieur ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Les écailles cténoïdes",
+          "Les écailles cycloïdes",
+          "Les écailles placoïdes",
+          "Les écailles ganoïdes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quelles petites pierres de l'oreille, formées de stries journalières et annuelles, servent souvent à déterminer l'âge d'un poisson ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Les otolithes",
+          "Les branchiospines",
+          "Les osselets de Weber",
+          "Les dents pharyngiennes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Chez les carpes et les poissons-chats, quelle chaîne de petits os relie la vessie natatoire à l'oreille interne pour améliorer l'audition ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "L'appareil de Weber",
+          "L'arc hyoïde",
+          "La valvule spirale",
+          "Le rete mirabile"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Les saumons d'élevage en pisciculture sont souvent marqués par l'ablation de quelle petite nageoire charnue ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "La nageoire adipeuse",
+          "La nageoire pectorale",
+          "La nageoire pelvienne",
+          "La nageoire anale"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Chez la plupart des requins, quelle partie de la nageoire caudale est la plus longue, une forme dite hétérocerque ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Le lobe supérieur",
+          "Le lobe inférieur",
+          "L'échancrure centrale",
+          "Aucun, les deux lobes sont égaux"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Comment appelle-t-on les poissons dont la vessie natatoire reste reliée au tube digestif par un canal ouvert, comme chez les carpes et les truites ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Physostomes",
+          "Physoclistes",
+          "Catadromes",
+          "Ovovivipares"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Dépourvus de vessie natatoire, les requins comptent sur quel organe pour flotter plus facilement ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Un grand foie riche en huile",
+          "Un estomac gonflable",
+          "Des os remplis d'air",
+          "Une poche gastrique remplie de gaz qui se dilate en profondeur"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Comment les requins compensent-ils la perte de leurs dents tout au long de leur vie ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Des rangées de dents neuves avancent sans cesse pour les remplacer",
+          "Les dents perdues repoussent à partir de la même racine",
+          "Ils acquièrent une seule denture définitive une fois arrivés à l'âge adulte",
+          "Leurs gencives durcissent en une crête osseuse"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Chez quel requin le plus gros embryon dévore-t-il ses frères et sœurs dans l'utérus de sa mère ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Le requin-taureau",
+          "Le requin-baleine",
+          "Le requin bleu",
+          "Le requin-nourrice"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quel nom populaire anglais donne-t-on aux capsules d'œufs coriaces des raies et des roussettes souvent trouvées sur les plages ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Des bourses de sirène",
+          "Des coupes de Neptune",
+          "Des perles de mer",
+          "Des pantoufles du diable"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quelle espèce filtreuse est le deuxième plus grand poisson vivant après le requin-baleine ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Le requin pèlerin",
+          "Le grand requin blanc",
+          "La raie manta océanique",
+          "Le requin du Groenland"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Comment appelle-t-on la tête aplatie en forme d'aile du requin-marteau ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Le céphalofoil",
+          "Le rostre",
+          "Le spiracle",
+          "Le cloaque"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "En 2007, des analyses ADN montrèrent qu'un requin-marteau tiburo captif avait produit un petit de quelle façon inhabituelle ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Par parthénogenèse, sans mâle",
+          "Par bourgeonnement d'une nageoire",
+          "En changeant de sexe en captivité",
+          "En s'hybridant avec un requin-marteau halicorne"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quelle raie peut étourdir ses proies avec des décharges électriques produites par des organes situés dans son disque ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "La torpille",
+          "La raie manta",
+          "La raie léopard",
+          "Le poisson-guitare"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quel animal blessa mortellement avec son dard le présentateur animalier australien Steve Irwin en 2006 ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Une pastenague",
+          "Un poisson-pierre",
+          "Un poisson-lion",
+          "Une murène"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quelle famille de requins, qui comprend le grand blanc et les makos, maintient ses muscles de nage plus chauds que l'eau ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Les lamnidés",
+          "Les roussettes",
+          "Les aiguillats",
+          "Les anges de mer"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel requin est généralement considéré comme le plus rapide ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le requin-taupe bleu (mako)",
+          "Le requin-tigre",
+          "Le requin-bouledogue",
+          "Le requin océanique à pointes blanches"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel petit requin arrache des morceaux de chair ronds aux baleines et a même mordu des dômes de sonar de sous-marins ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Le squalelet féroce",
+          "Le requin-lutin",
+          "Le requin-lézard",
+          "L'aiguillat commun"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quel requin filtreur était inconnu de la science jusqu'en 1976, quand l'un d'eux s'emmêla dans l'ancre flottante d'un navire de l'US Navy au large d'Hawaï ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Le requin grande-gueule",
+          "Le requin pèlerin",
+          "Le requin-lutin",
+          "Le requin féroce à petites dents"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Pourquoi les poissons-scies, malgré leur corps de requin, sont-ils classés parmi les raies ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Leurs fentes branchiales sont sous le corps",
+          "Ils n'ont aucune dent",
+          "Ils ont un squelette osseux",
+          "Ils pondent des œufs dans des capsules cornées"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel réseau de vaisseaux sanguins permet aux thons de garder leurs muscles de nage bien plus chauds que la mer environnante ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le rete mirabile",
+          "L'appareil de Weber",
+          "La valvule spirale",
+          "La ligne latérale"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quel poisson s'est révélé en 2015 capable de faire circuler du sang réchauffé dans tout son corps, une première chez les poissons ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "L'opah (lampris)",
+          "L'espadon",
+          "Le thon albacore",
+          "Le poisson-lune"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Que maintient au chaud l'organe calorifique de l'espadon, un muscle oculaire modifié ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Ses yeux et son cerveau",
+          "Son cœur",
+          "Son foie",
+          "Son tube digestif tout entier"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quel poisson à rostre est souvent cité comme le plus rapide des mers, bien que ses vitesses maximales annoncées soient contestées ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Le voilier",
+          "La bonite",
+          "Le barracuda",
+          "La dorade coryphène"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Comment les poissons volants se déplacent-ils dans les airs ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "En planant sur leurs grandes nageoires pectorales",
+          "En battant des nageoires comme des ailes",
+          "En chevauchant des bulles d'air",
+          "En bondissant grâce à des jets d'eau branchiaux"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quel groupe de poissons comprend le poisson osseux le plus lourd jamais mesuré, un spécimen de plus de 2 tonnes trouvé au large des Açores en 2021 ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Les poissons-lunes",
+          "Les marlins",
+          "Les mérous",
+          "Les thons rouges"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Une seule femelle de quel poisson porterait environ 300 millions d'œufs, un record chez les vertébrés ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Le poisson-lune",
+          "La morue de l'Atlantique",
+          "L'anguille européenne",
+          "Le hareng de l'Atlantique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Qu'est-ce qui distingue un banc polarisé de poissons d'un simple groupe social ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Ses poissons nagent dans la même direction de façon coordonnée",
+          "Il ne compte que des juvéniles",
+          "Il mélange plusieurs espèces",
+          "Il ne se forme que la nuit, quand ses poissons se reposent serrés près du fond"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle migration massive de poissons a lieu chaque hiver le long de la côte est de l'Afrique du Sud ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La « sardine run »",
+          "La ruée des maquereaux",
+          "La marée des harengs",
+          "La floraison des anchois"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Chez de nombreuses baudroies des abysses, que devient le minuscule mâle après avoir trouvé une femelle ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Il fusionne définitivement avec son corps",
+          "Il mange ses œufs puis s'en va",
+          "Il devient lui-même femelle",
+          "Il garde ses œufs dans une grotte rocheuse"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Comment appelle-t-on l'extrémité lumineuse du leurre d'une baudroie des abysses ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "L'esca",
+          "Le barbillon",
+          "Le spiracle",
+          "Le cirre"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Qu'est-ce qui produit la lumière du leurre de la plupart des baudroies des abysses ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Des bactéries bioluminescentes symbiotiques",
+          "Du phosphore dans la peau",
+          "Le reflet du clair de lune",
+          "Des réactions chimiques dans des organes électriques spécialisés"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel poisson des grands fonds possède une tête transparente remplie de liquide à travers laquelle ses yeux tubulaires regardent vers le haut ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le macropinna (barreleye)",
+          "Le poisson-vipère",
+          "Le poisson-hachette",
+          "Le poisson-ogre"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quelle famille de poissons détient le record du poisson filmé le plus profond, à environ 8 300 m en 2022 ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Les poissons-limaces",
+          "Les baudroies",
+          "Les poissons-lanternes",
+          "Les poissons-hachettes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quels minuscules poissons des grands fonds seraient les vertébrés les plus abondants sur Terre ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Les cyclothones",
+          "Les anchois",
+          "Les lançons",
+          "Les gobies"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quelle lumière inhabituelle, invisible pour la plupart des animaux des abysses, le poisson-dragon Malacosteus peut-il émettre ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "De la lumière rouge",
+          "De la lumière bleue",
+          "De la lumière verte",
+          "De la lumière ultraviolette"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Pourquoi le blobfish ressemble-t-il à une masse gélatineuse affaissée sur les photos ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Son corps adapté à la haute pression s'affaisse une fois remonté",
+          "Il se gonfle d'eau quand il est menacé",
+          "Il est couvert d'un épais mucus",
+          "Il s'agit d'un stade juvénile qui n'a pas encore ses écailles et ses os adultes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quel long poisson en forme de ruban, le plus long poisson osseux vivant, serait à l'origine de nombreuses légendes de serpents de mer ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Le régalec",
+          "Le sabre",
+          "La murène",
+          "Le congre"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "En 2022, quel poisson pêché dans le Mékong au Cambodge devint le plus grand poisson d'eau douce jamais enregistré, avec environ 300 kg ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Une raie géante d'eau douce",
+          "Un poisson-chat géant du Mékong",
+          "Un arapaïma",
+          "Une carpe géante siamoise"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quel président américain contribua à répandre l'image de piranhas mangeurs d'hommes après son expédition brésilienne de 1913-1914 ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Theodore Roosevelt",
+          "Woodrow Wilson",
+          "William Taft",
+          "Herbert Hoover"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Malgré son nom, quel type de poisson est l'anguille électrique ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Un poisson-couteau, plus proche des silures que des vraies anguilles",
+          "Une vraie anguille apparentée aux murènes",
+          "Un dipneuste",
+          "Une lamproie dotée d'organes électriques dans la queue"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "En 2019, en combien d'espèces les scientifiques divisèrent-ils l'anguille électrique ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Trois",
+          "Deux",
+          "Cinq",
+          "Sept"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Comment le poisson-archer attrape-t-il les insectes posés sur les feuilles qui surplombent l'eau ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "En leur crachant un jet d'eau",
+          "En bondissant pour les mordre",
+          "En secouant la plante",
+          "En les attirant avec de la lumière"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Les périophtalmes, qui sautillent sur les vasières hors de l'eau, appartiennent à quel groupe de poissons ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Les gobies",
+          "Les poissons-chats",
+          "Les anguilles",
+          "Les dipneustes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Pourquoi le killi turquoise, qui vit dans des mares temporaires africaines, est-il prisé dans la recherche sur le vieillissement ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Il a l'une des vies les plus courtes de tous les vertébrés",
+          "Il ne montre aucun signe de vieillissement, même après des décennies",
+          "Il peut vivre plus d'un siècle",
+          "Il régénère tout son cerveau"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Dans quel pays le poisson rouge fut-il domestiqué pour la première fois ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "La Chine",
+          "Le Japon",
+          "La Perse",
+          "L'Égypte"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Que dit la recherche de l'idée répandue selon laquelle les poissons rouges ont une mémoire de trois secondes ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "C'est un mythe : ils peuvent se souvenir pendant des mois",
+          "C'est exact pour tous les poissons rouges",
+          "Cela ne vaut que pour les jeunes",
+          "C'est vrai seulement pour les poissons rouges gardés dans de petits bocaux ronds"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quel organe permet aux bettas et aux gouramis d'avaler de l'air et de le respirer en surface ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Le labyrinthe",
+          "L'appareil de Weber",
+          "La valvule spirale",
+          "Les cæcums pyloriques"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel petit poisson rayé est devenu un organisme modèle de premier plan, notamment grâce à ses embryons transparents ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Le poisson-zèbre",
+          "Le guppy",
+          "Le néon",
+          "Le médaka"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Le guppy doit son nom à un naturaliste qui envoya des spécimens au British Museum depuis quelle île ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Trinité",
+          "La Jamaïque",
+          "La Barbade",
+          "Cuba"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel killi des mangroves est l'un des seuls vertébrés connus à féconder ses propres œufs ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Le rivulus des mangroves",
+          "Le choquemort",
+          "Le killi turquoise",
+          "Le killi à queue en lyre"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quel minuscule poisson menacé vit naturellement dans une seule cavité remplie d'eau du désert du Nevada ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Le cyprinodon de Devils Hole",
+          "Le tétra mexicain",
+          "Le poisson cavernicole des Ozarks",
+          "Le gobie du désert"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle carpe invasive est célèbre pour bondir hors des rivières américaines lorsqu'elle est effrayée par les moteurs de bateaux ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La carpe argentée",
+          "La carpe de roseau",
+          "La carpe commune",
+          "Le carassin"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quel sens les saumons utilisent-ils principalement pour reconnaître leur rivière natale à la fin de leur migration ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "L'odorat",
+          "La vue",
+          "L'ouïe",
+          "Le goût du sel"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Qu'arrive-t-il à la plupart des saumons du Pacifique peu après la fraie ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Ils meurent",
+          "Ils retournent en mer",
+          "Ils changent de sexe",
+          "Ils hibernent dans le gravier"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Comment appelle-t-on le jeune saumon dont le corps se transforme pour se préparer à la vie en mer ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Un smolt (saumoneau)",
+          "Un alevin",
+          "Un tacon",
+          "Un castillon"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel biologiste danois localisa dans la mer des Sargasses les frayères de l'anguille européenne dans les années 1920 ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Johannes Schmidt",
+          "Niels Bohr",
+          "August Krogh",
+          "Hans Christian Ørsted"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Comment appelle-t-on les larves transparentes en forme de feuille des anguilles ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Les leptocéphales",
+          "Les alevins",
+          "Les ammocètes",
+          "Les nauplius"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Comment appelle-t-on les jeunes anguilles transparentes qui arrivent dans les estuaires européens ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Les civelles",
+          "Les anguilles argentées",
+          "Les anguilles jaunes",
+          "Les lançons"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Comment qualifie-t-on un poisson qui vit en eau douce mais migre vers la mer pour frayer, comme l'anguille européenne ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Catadrome",
+          "Anadrome",
+          "Potamodrome",
+          "Océanodrome"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel penseur grec de l'Antiquité croyait que les anguilles naissaient spontanément de la vase ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Aristote",
+          "Archimède",
+          "Pythagore",
+          "Hippocrate"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel futur fondateur de la psychanalyse disséqua des centaines d'anguilles à Trieste en 1876, cherchant en vain leurs testicules ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Sigmund Freud",
+          "Carl Jung",
+          "Alfred Adler",
+          "Josef Breuer"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Comment appelle-t-on le dernier stade de l'anguille européenne, quand elle change de couleur avant sa migration océanique ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "L'anguille argentée",
+          "La civelle",
+          "L'anguille jaune",
+          "L'anguillette"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Chez les hippocampes, quel parent porte les œufs fécondés dans une poche incubatrice jusqu'à l'éclosion ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Le mâle",
+          "La femelle",
+          "Les deux, à tour de rôle",
+          "Aucun, les œufs flottent librement"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Que font les poissons incubateurs buccaux, comme de nombreux cichlidés, de leurs œufs ou de leurs petits ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Ils les gardent dans leur bouche pour les protéger",
+          "Ils les enfouissent dans le gravier",
+          "Ils les collent aux plantes flottantes",
+          "Ils les laissent dans un nid de bulles"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Comment appelle-t-on le fait, chez des poissons comme de nombreux labres, de naître femelle puis de devenir mâle ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "La protogynie",
+          "La protandrie",
+          "La parthénogenèse",
+          "Le gonochorisme"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quel petit poisson de Californie fraie la nuit sur les plages de sable juste après les plus hautes marées de vives-eaux ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Le grunion",
+          "Le chabot",
+          "L'anchois",
+          "Le garibaldi"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quel poisson l'éthologue Niko Tinbergen étudia-t-il pour montrer que les mâles attaquent de grossiers leurres au ventre rouge ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "L'épinoche à trois épines",
+          "Le combattant du Siam",
+          "La perche européenne",
+          "La truite arc-en-ciel"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Comment un jeune poisson plat comme le flet se transforme-t-il en grandissant ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Un œil migre de l'autre côté de sa tête",
+          "Ses nageoires dorsale et anale fusionnent en un disque autour du corps",
+          "Il perd toutes ses écailles",
+          "Sa bouche se déplace sous son ventre"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quel poisson de récif a été filmé utilisant un rocher comme enclume pour briser des palourdes ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Le labre à dents bleues (Choerodon)",
+          "Le poisson-perroquet",
+          "Le baliste",
+          "Le poisson-papillon"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quel prédateur les mérous-loches recrutent-ils par des signaux de secousses de tête pour chasser ensemble en mer Rouge ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "La murène géante",
+          "La raie manta de récif",
+          "Le requin à pointes noires",
+          "La carangue géante"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "En 2003, des chercheurs suggérèrent que les harengs pourraient communiquer grâce à des sons produits de quelle façon ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "En expulsant des bulles d'air par l'anus",
+          "En grinçant des dents",
+          "En tambourinant sur leur vessie natatoire",
+          "En faisant claquer leurs opercules"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Chez un poisson-globe, où la tétrodotoxine est-elle généralement la plus concentrée ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Dans le foie et les ovaires",
+          "Dans les nageoires",
+          "Dans les filets musculaires du dos",
+          "Dans les yeux"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Comment un poisson-globe se gonfle-t-il lorsqu'il est menacé ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "En avalant rapidement de l'eau",
+          "En remplissant sa vessie natatoire de gaz",
+          "En absorbant de l'eau par la peau",
+          "En retenant sa respiration"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quel poisson de récif camouflé est généralement considéré comme le poisson le plus venimeux du monde ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Le poisson-pierre",
+          "Le poisson-lion",
+          "La grande vive",
+          "La rascasse"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quelle est la cause de l'intoxication à la ciguatera chez l'homme ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "La consommation de poissons de récif ayant accumulé des toxines de microalgues",
+          "Le contact avec les épines du poisson-pierre",
+          "La consommation de carpe d'eau douce mal cuite et infestée de parasites",
+          "Une piqûre de méduse"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Qu'a de particulier le sang des poissons des glaces de l'Antarctique ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Il est dépourvu d'hémoglobine et presque incolore",
+          "Il est vert vif",
+          "Il gèle entièrement en hiver",
+          "Il contient de l'hémocyanine à base de cuivre au lieu du fer"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Des expériences sur quel poisson, dont les lèvres reçurent des injections de venin d'abeille ou d'acide, alimentèrent en 2003 le débat sur la douleur chez les poissons ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "La truite arc-en-ciel",
+          "Le poisson rouge",
+          "La morue de l'Atlantique",
+          "Le poisson-zèbre"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quels poissons d'eau douce africains émettent de faibles impulsions électriques pour percevoir leur environnement et communiquer en eau trouble ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Les poissons-éléphants (mormyres)",
+          "Les poissons-tigres",
+          "Les tilapias",
+          "Les protoptères"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quel naturaliste suédois, ami de Linné noyé à Amsterdam en 1735, est appelé le père de l'ichtyologie ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Peter Artedi",
+          "Anders Celsius",
+          "Carl Peter Thunberg",
+          "Olof Rudbeck"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel naturaliste rédigea entre 1833 et 1843 l'ouvrage majeur en plusieurs volumes Recherches sur les poissons fossiles ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Louis Agassiz",
+          "Georges Cuvier",
+          "Jean-Baptiste Lamarck",
+          "Richard Owen"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel symbole des premiers chrétiens tire son nom du mot grec désignant le poisson ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "L'ichthus",
+          "Le chrisme",
+          "L'alpha et l'oméga",
+          "Le staurogramme"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "En quelle année le Canada décréta-t-il un moratoire sur la pêche effondrée de la morue du Nord au large de Terre-Neuve ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "En 1992",
+          "En 1972",
+          "En 1982",
+          "En 2002"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Que désigne en halieutique l'expression « rendement maximal durable » ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "La plus grande capture qu'un stock peut supporter indéfiniment",
+          "Le plus gros poisson jamais débarqué",
+          "La prise légale par bateau et par jour",
+          "La taille légale du plus grand filet de pêche autorisé dans une zone donnée"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Selon la FAO, en 2022, l'aquaculture produisit pour la première fois plus d'animaux aquatiques que quoi ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "La pêche de capture",
+          "L'élevage de volailles",
+          "L'élevage porcin",
+          "L'élevage laitier"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quels deux pays s'affrontèrent en mer lors des « guerres de la morue » pour des droits de pêche dans l'Atlantique Nord ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "L'Islande et le Royaume-Uni",
+          "La Norvège et la Russie",
+          "Le Canada et la France",
+          "Les Pays-Bas et l'Allemagne de l'Ouest"
         ]
       }
     ]

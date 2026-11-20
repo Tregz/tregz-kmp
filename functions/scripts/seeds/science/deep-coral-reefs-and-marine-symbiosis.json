@@ -1,1106 +1,1111 @@
 {
   "name": "Deep Coral Reefs & Marine Symbiosis",
+  "nameFr": "Récifs Coralliens Profonds et Symbiose Marine",
   "slug": "deep-coral-reefs-and-marine-symbiosis",
   "category": "science",
+  "tags": [
+    "marine",
+    "ecology"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.644Z",
+  "created_at": "2026-11-20T23:40:02.480Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Biologically speaking, what is a coral polyp?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "An animal",
+        "A plant",
+        "A mineral crystal",
+        "A colony of bacteria"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Corals, sea anemones and sea pens belong to which class of cnidarians?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Anthozoa",
+        "Hydrozoa",
+        "Scyphozoa",
+        "Cubozoa"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which life-cycle stage, familiar from jellyfish, is entirely absent in anthozoans such as corals?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The free-swimming medusa",
+        "The swimming planula larva stage",
+        "The attached polyp",
+        "The fertilised egg"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Stony corals belong to the Hexacorallia, so named because their tentacles and internal partitions come in multiples of which number?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Six",
+        "Four",
+        "Five",
+        "Eight"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "A coral polyp's single body opening serves as what?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Both mouth and anus",
+        "A breathing hole only",
+        "An eye-like light sensor",
+        "A pore for releasing skeleton"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "What is the cup-shaped skeleton secreted by a single stony coral polyp called?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "A corallite",
+        "A sclerite",
+        "An operculum",
+        "An ossicle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Soft corals stiffen their tissues with tiny calcium carbonate needles called what?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Sclerites",
+        "Otoliths",
+        "Statoliths",
+        "Gastroliths"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "When do most reef-building coral polyps extend their tentacles to catch zooplankton?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "At night",
+        "Only at noon",
+        "Only during storms",
+        "Only in winter"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "What do some corals grow 'sweeper tentacles' for?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "To sting neighbouring corals competing for space",
+        "To sweep sand off their surface",
+        "To signal the start of spawning",
+        "To anchor themselves firmly to rock during strong storms"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "Which digestive structures can a coral push out of its body to digest a competing neighbour?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Mesenterial filaments",
+        "Radial canals",
+        "Byssal threads",
+        "Pharyngeal grinding teeth"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Density bands seen on X-rays of coral cores are used much like what?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Tree rings",
+        "Ice-core bubbles",
+        "Fingerprints",
+        "Barcodes for DNA"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Massive boulder corals such as Porites typically grow upward at roughly what rate?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "About 1 centimetre per year",
+        "About 1 metre per year",
+        "About 1 millimetre per century",
+        "About 10 centimetres per month"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "In 2024, the largest coral colony ever recorded, a Pavona clavus over 30 m wide, was found off which country?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "The Solomon Islands",
+        "Australia",
+        "The Philippines",
+        "The Maldives"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Under blue light many corals glow green, red or orange. What is one proposed role of these fluorescent proteins?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Shielding the symbionts from excess sunlight",
+        "Luring partners from other colonies during spawning",
+        "Scaring away sharks",
+        "Digesting plankton faster"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "During some mild bleaching events, corals turn vivid neon pink, purple or yellow instead of white. What is this called?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Colourful bleaching",
+        "Coral rusting",
+        "Reverse spawning",
+        "Red tide staining"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "Precious red coral, Corallium rubrum, prized in jewellery since antiquity, comes mainly from which sea?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "The Mediterranean",
+        "The Red Sea",
+        "The Caribbean",
+        "The Baltic"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "In 2018, the coral symbiont genus Symbiodinium was split into several genera within which family?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Symbiodiniaceae",
+        "Chlorellaceae",
+        "Peridiniaceae",
+        "Prochlorococcaceae"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Zooxanthellae can supply up to roughly what share of a coral's energy needs?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "About 90%",
+        "About 10%",
+        "About 30%",
+        "About 1%"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What does the coral host provide to its zooxanthellae in return for sugars?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Shelter, carbon dioxide and nutrient wastes",
+        "Oxygen, vitamins and a protective sunlight-blocking mucus",
+        "Fresh water and salt",
+        "Calcium and silica shells"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Why does a bleached coral look white?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Its skeleton shows through its now transparent tissue",
+        "It secretes a white chalky mucus",
+        "Its skeleton slowly dissolves into a fine white powder on the reef",
+        "It is covered by white bacteria"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Is a bleached coral necessarily dead?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "No, it can recover if conditions improve quickly",
+        "Yes, bleaching is death by definition",
+        "Yes, its skeleton dissolves within hours",
+        "No, bleached corals never die"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Heat stress damages the symbionts' photosynthetic machinery, releasing which harmful molecules that trigger bleaching?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Reactive oxygen species",
+        "Heavy metals stored in the skeleton",
+        "Prions",
+        "Nitrous oxide"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "In which unit does NOAA Coral Reef Watch express accumulated heat stress on reefs?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Degree Heating Weeks",
+        "Bleaching Alert Days",
+        "Thermal Stress Hours",
+        "Coral Kelvin Months"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What is it called when a coral changes the dominant type of algae it hosts, for example towards heat-tolerant Durusdinium?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Symbiont shuffling",
+        "Seasonal tissue moulting",
+        "Reverse bleaching",
+        "Larval switching"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "In what form do many hermaphroditic reef corals release their gametes during mass spawning?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Buoyant egg-and-sperm bundles",
+        "Sticky egg ribbons glued to rock",
+        "Live juvenile polyps",
+        "Sealed egg cases with tendrils"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "On the Great Barrier Reef, after the full moon of which month does mass coral spawning mostly take place?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "November",
+        "March",
+        "July",
+        "January"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "In which decade was mass coral spawning on the Great Barrier Reef first described by scientists?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "In the 1980s",
+        "In the 1920s",
+        "In the 1950s",
+        "In the 2000s"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Which light-sensitive proteins, also part of circadian clocks, are thought to help corals sense moonlight before spawning?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Cryptochromes",
+        "Haemoglobins",
+        "Keratins",
+        "Collagens"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What are corals called that fertilise their eggs internally and release ready-to-settle larvae?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Brooders",
+        "Spawners",
+        "Budders",
+        "Grazers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "Chemical cues from which encrusting organisms strongly encourage many coral larvae to settle?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Crustose coralline algae",
+        "Giant kelp",
+        "Seagrass roots",
+        "Shells of green sea turtles"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "The word 'atoll' comes from the language of which country?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The Maldives",
+        "Fiji",
+        "Tahiti",
+        "Sri Lanka"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "In which year did Charles Darwin publish 'The Structure and Distribution of Coral Reefs'?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "In 1842",
+        "In 1859",
+        "In 1831",
+        "In 1871"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Which atoll was the only one Darwin examined in detail during the Beagle voyage, in 1836?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "The Cocos (Keeling) Islands",
+        "Bikini",
+        "Aldabra",
+        "Kiritimati"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "On which Marshall Islands atoll did US drilling in 1952 hit volcanic basalt under more than 1,200 m of reef limestone, vindicating Darwin?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Enewetak",
+        "Kwajalein",
+        "Majuro",
+        "Rongelap"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which American naturalist spent years on expeditions trying to disprove Darwin's subsidence theory of atolls?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Alexander Agassiz",
+        "James Dwight Dana",
+        "Asa Gray",
+        "Louis Leakey"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What do Australians call an isolated coral outcrop rising from a lagoon floor?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "A bommie",
+        "A billabong",
+        "A motu",
+        "A cenote"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "What are flat-topped coral colonies called whose upward growth is capped by the low-tide level, making them records of past sea level?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Microatolls",
+        "Mini-guyots",
+        "Tide crowns",
+        "Lagoon tables"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Roughly how many individual reefs make up the Great Barrier Reef?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "About 2,900",
+        "About 290",
+        "About 29,000",
+        "About 90"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "The living Great Barrier Reef grew on older foundations as sea level rose after the last ice age. Roughly how old is today's reef structure?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "About 8,000 years",
+        "About 800 years",
+        "About 80 million years",
+        "About 2 billion years"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "Mesophotic coral ecosystems are generally found at which depth range?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "About 30 to 150 m",
+        "About 0 to 5 m",
+        "About 1,000 to 2,000 m",
+        "About 5,000 to 6,000 m"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "What does the word 'mesophotic' literally mean?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Middle light",
+        "Deep dark",
+        "Warm water",
+        "Half alive"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "What does the 'deep reef refugia' hypothesis propose?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Deeper reefs escape some stresses and could reseed damaged shallow reefs",
+        "Fish flee to the deep sea during spawning",
+        "Corals originally evolved in the abyss and later colonised shallow coastal waters",
+        "Deep reefs absorb most ocean carbon dioxide"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What growth form do many corals adopt on mesophotic reefs to capture dim light?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Flat, plate-like shapes",
+        "Tall, thin branches",
+        "Round, closed balls",
+        "Long, hanging tubes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Under which name is the cold-water reef builder Lophelia pertusa now classified?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Desmophyllum pertusum",
+        "Madrepora oculata",
+        "Acropora palmata",
+        "Porites lobata"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Off which country lies the Røst Reef, the largest known cold-water coral reef?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Norway",
+        "Ireland",
+        "Canada",
+        "Chile"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Lacking zooxanthellae, how do cold-water corals obtain their food?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "By catching plankton and particles brought by currents",
+        "By photosynthesis in their own cells",
+        "By absorbing minerals from rock",
+        "By hunting small fish and squid with long venomous spines"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "In roughly what temperature range does Desmophyllum pertusum (Lophelia) typically live?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "About 4 to 12 °C",
+        "About 25 to 30 °C",
+        "About -10 to -5 °C",
+        "About 40 to 50 °C"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Radiocarbon dating of a Hawaiian deep-sea black coral (Leiopathes) gave it roughly what age?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "About 4,000 years",
+        "About 40 years",
+        "About 400 years",
+        "About 4 million years"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Which human activity is the most direct physical threat to cold-water coral reefs?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Bottom trawling",
+        "Sunscreen use",
+        "Recreational snorkelling",
+        "Coastal light pollution"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "How is a clownfish thought to avoid being stung by its host anemone?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Its mucus coat keeps the stinging cells from firing",
+        "It is immune to all venoms",
+        "It only ever touches the anemone's thick, sting-free base",
+        "It sleeps outside the anemone"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which 2003 animated film made the clownfish a household name and boosted demand for it in the aquarium trade?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Finding Nemo",
+        "The Little Mermaid",
+        "Shark Tale",
+        "Moana"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Roughly how many sea anemone species are known to host clownfish?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "About ten",
+        "About one hundred",
+        "Only one",
+        "About five hundred"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Most clownfish species belong to which genus?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Amphiprion",
+        "Pomacanthus",
+        "Chaetodon",
+        "Synchiropus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Which benefit does a clownfish provide to its anemone?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "It chases off anemone-eating butterflyfish",
+        "It builds a protective calcium carbonate skeleton around it",
+        "It produces light at night",
+        "It carries it to new reefs"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What is the scientific name of the bluestreak cleaner wrasse?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Labroides dimidiatus",
+        "Thalassoma bifasciatum",
+        "Cheilinus undulatus",
+        "Halichoeres garnoti"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Which fish mimics the cleaner wrasse's colours to approach client fish and bite off pieces of fin?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "The false cleanerfish, a sabre-toothed blenny",
+        "The moorish idol",
+        "The yellow tang",
+        "The lionfish"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "When a cleaner wrasse 'cheats', what does it bite off its client instead of parasites?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Protective mucus",
+        "Scales from the tail",
+        "Eye tissue",
+        "Pieces of gill"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "In the Caribbean, which small striped fish runs many reef cleaning stations?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "The neon goby",
+        "The French angelfish",
+        "The queen triggerfish",
+        "The sergeant major"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "In the partnership between a burrowing pistol shrimp and a goby, what is the goby's main role?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Lookout warning the near-blind shrimp of danger",
+        "Digging the burrow",
+        "Feeding the shrimp's larvae with chewed plankton",
+        "Cleaning the shrimp's claws"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "How does the goby alert its pistol shrimp partner to danger?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "By flicking its tail against the shrimp's antennae",
+        "By changing colour to red",
+        "By releasing an ink cloud",
+        "By grunting loudly"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "What does the snapping claw of a pistol shrimp actually produce to stun prey?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "A collapsing cavitation bubble",
+        "A powerful electric discharge from muscles",
+        "A jet of venom",
+        "A burst of ink"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "The constant crackling heard on a healthy reef comes mainly from which animals?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Snapping shrimp",
+        "Parrotfish",
+        "Sea urchins",
+        "Moray eels"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which marine animal, living in colonies inside sponges, was the first eusocial marine animal discovered?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "A snapping shrimp",
+        "A sea slug",
+        "A brittle star",
+        "A pearlfish"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "What do boxer crabs of the genus Lybia hold in their claws?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Small sea anemones",
+        "Pebbles",
+        "Pieces of sponge",
+        "Fish eggs"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "What can a boxer crab do if it has only one anemone?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Tear it in two so both halves regrow",
+        "Grow a new claw to hold a sponge",
+        "Steal a clownfish from a neighbour and carry it instead",
+        "Fight with one empty claw forever"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "When certain hermit crabs move to a larger shell, what do they do with the anemones on their old one?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Transfer them to the new shell",
+        "Eat them",
+        "Leave them behind",
+        "Bury them in sand"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "When a toxic seaweed touches some Acropora corals, what do their resident gobies do in response to the coral's chemical signal?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Trim the seaweed away",
+        "Abandon the coral",
+        "Lay eggs on the seaweed",
+        "Spray mucus on the coral"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Besides fish, which crustaceans also run reef cleaning stations, often waving long white antennae at clients?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Cleaner shrimps",
+        "Hermit crabs",
+        "Mantis shrimps",
+        "Spiny lobsters"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Why does the Hawaiian bobtail squid host glowing Vibrio fischeri bacteria in a light organ?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "To erase its moonlit shadow by counter-illumination",
+        "To lure mates to its burrow",
+        "To see in total darkness",
+        "To warn approaching predators that its flesh is highly toxic"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "What does the Hawaiian bobtail squid do with its Vibrio bacteria every morning at dawn?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Vents most of them into the sea",
+        "Digests them for food",
+        "Passes them to its eggs",
+        "Lets them glow brighter"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Light production by Vibrio fischeri, switched on only at high cell density, led to the discovery of which bacterial phenomenon?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Quorum sensing",
+        "Conjugation",
+        "Sporulation",
+        "Chemotaxis"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Unlike corals, where do giant clams keep their symbiotic algae?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "In a tubular system in the mantle, outside their cells",
+        "Inside their gill cells",
+        "In their shell's crystal layers",
+        "In a separate floating colony attached to the shell by a thread"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Through which body opening do pearlfish usually enter the sea cucumbers they live in?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "The anus",
+        "The mouth",
+        "A gill slit",
+        "A skin pore"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "What do some pearlfish species do inside their host that makes them parasites rather than mere lodgers?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Eat the sea cucumber's gonads",
+        "Lay eggs in its skin",
+        "Drink its blood",
+        "Steal its food from its mouth"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What defence have some sea cucumbers evolved against intruding pearlfish?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Anal teeth",
+        "Electric shocks",
+        "A venomous tail",
+        "Glowing warning spots"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Which jellyfish lies upside down on lagoon floors to expose its symbiotic algae to sunlight?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Cassiopea",
+        "Aurelia",
+        "Chironex",
+        "Physalia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Aeolid nudibranchs that eat cnidarians store the undischarged stinging cells for their own defence. What are these stolen cells called?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Kleptocnidae",
+        "Chromatophores",
+        "Spicules",
+        "Photophores"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "What is the 'beak' of a parrotfish made of?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Fused teeth",
+        "Hardened scales",
+        "Keratin like a bird's",
+        "Bone from its skull"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What do many parrotfish build around themselves to sleep at night?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "A mucus cocoon",
+        "A sand burrow sealed with shells",
+        "A nest of seaweed",
+        "An air bubble"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "In which year did the first recorded global-scale mass coral bleaching event occur?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "In 1998",
+        "In 1968",
+        "In 1983",
+        "In 2005"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "In April 2024, NOAA confirmed which global coral bleaching event?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "The fourth",
+        "The first",
+        "The second",
+        "The tenth"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "In 2016, which part of the Great Barrier Reef suffered the most severe bleaching?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "The northern section",
+        "The southern section",
+        "The central section",
+        "All parts equally"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Stony coral tissue loss disease was first detected in 2014 off which US state?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Florida",
+        "Hawaii",
+        "California",
+        "Texas"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Divers have treated stony coral tissue loss disease lesions with a paste containing which antibiotic?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Amoxicillin",
+        "Penicillin G",
+        "Tetracycline",
+        "Vancomycin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Hawaii banned the sale of sunscreens containing oxybenzone and which other UV filter?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Octinoxate",
+        "Zinc oxide",
+        "Titanium dioxide",
+        "Avobenzone"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "At which Florida institution did David Vaughan discover by accident that tiny coral fragments grow surprisingly fast?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Mote Marine Laboratory",
+        "Scripps Institution of Oceanography",
+        "Woods Hole Oceanographic Institution",
+        "Monterey Bay Aquarium"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Microfragments of slow-growing massive corals can grow roughly how much faster than intact colonies?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Up to about 25 times faster",
+        "About 10% faster",
+        "At exactly the same rate",
+        "About half as fast as the parent colony overall"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "In Florida's offshore nurseries, staghorn coral fragments are often hung from what?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Tree-like PVC frames",
+        "Floating rubber tyres",
+        "Old shipwreck masts",
+        "Fishing nets on the seabed"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "What nickname is given to collecting coral spawn, rearing the larvae and releasing them onto damaged reefs, an approach championed by Peter Harrison?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Coral IVF",
+        "Reef cloning",
+        "Coral grafting",
+        "Polyp printing"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Which two scientists proposed in 2015 using 'assisted evolution' to breed more heat-resistant 'super corals'?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Ruth Gates and Madeleine van Oppen",
+        "Sylvia Earle and Eugenie Clark",
+        "Jacques-Yves Cousteau and Hans Hass",
+        "Terry Hughes and Charlie Veron"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Biorock reef structures grow limestone coatings on steel frames using what?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "A low-voltage electric current",
+        "Pressurised hot water pumped from volcanic vents",
+        "Crushed seashell glue",
+        "Ultraviolet lamps"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Which Smithsonian scientist pioneered freezing coral sperm and larvae in biobanks?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Mary Hagedorn",
+        "Ruth Gates",
+        "Sylvia Earle",
+        "Nancy Knowlton"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "What did researchers find when they played recordings of healthy reef sounds over degraded reef patches?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "More young fish settled there",
+        "The corals stopped bleaching for the whole summer",
+        "Sharks were driven away",
+        "Algae grew faster"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Why are corals of the northern Red Sea thought to be unusually heat-tolerant?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Their ancestors recolonised it through the much hotter southern Red Sea",
+        "They live in water fed by glaciers",
+        "They host no symbiotic algae",
+        "They grow only in deep, dark caves sheltered from the strong summer sunshine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which sponge-like animals built the first animal reefs in the Early Cambrian?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Archaeocyathids",
+        "Trilobites",
+        "Ammonites",
+        "Crinoids"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Rugose and tabulate corals disappeared in which mass extinction?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "The end-Permian extinction",
+        "The end-Cretaceous extinction",
+        "The end-Ordovician extinction",
+        "The end-Triassic extinction"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Solitary rugose corals are often nicknamed after the shape of what?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "A horn",
+        "A mushroom",
+        "A star",
+        "A fan"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Favosites, nicknamed 'honeycomb coral', belongs to which extinct coral group?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "The tabulate corals",
+        "The rugose corals",
+        "The scleractinian corals",
+        "The octocorals"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Modern stony corals (Scleractinia) first appear in the fossil record during which period?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "The Triassic",
+        "The Cambrian",
+        "The Carboniferous",
+        "The Paleogene"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "By counting daily growth lines on Devonian corals, John Wells concluded that a year then had about how many days?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "About 400",
+        "About 300",
+        "About 365",
+        "About 500"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "D'un point de vue biologique, qu'est-ce qu'un polype de corail ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Un animal",
+          "Une plante",
+          "Un cristal minéral",
+          "Une colonie de bactéries"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Les coraux, les anémones de mer et les plumes de mer appartiennent à quelle classe de cnidaires ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Les anthozoaires",
+          "Les hydrozoaires",
+          "Les scyphozoaires",
+          "Les cubozoaires"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel stade du cycle de vie, bien connu chez les méduses, est totalement absent chez les anthozoaires comme les coraux ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La méduse nageuse",
+          "La larve planula nageuse ciliée",
+          "Le polype fixé",
+          "L'œuf fécondé"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Les coraux durs appartiennent aux hexacoralliaires, ainsi nommés parce que leurs tentacules et cloisons internes vont par multiples de quel nombre ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Six",
+          "Quatre",
+          "Cinq",
+          "Huit"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "L'unique ouverture du corps d'un polype de corail sert à quoi ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "De bouche et d'anus à la fois",
+          "De simple orifice respiratoire",
+          "De capteur de lumière comme un œil",
+          "De pore pour sécréter le squelette"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Comment appelle-t-on la coupe squelettique sécrétée par un seul polype de corail dur ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Un corallite",
+          "Un sclérite",
+          "Un opercule",
+          "Un osselet"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Les coraux mous rigidifient leurs tissus grâce à de minuscules aiguilles de carbonate de calcium appelées comment ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Des sclérites",
+          "Des otolithes",
+          "Des statolithes",
+          "Des gastrolithes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "À quel moment la plupart des polypes de coraux bâtisseurs déploient-ils leurs tentacules pour capturer le zooplancton ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "La nuit",
+          "Seulement à midi",
+          "Seulement pendant les tempêtes",
+          "Seulement en hiver"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Pourquoi certains coraux développent-ils des « tentacules balayeurs » ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Pour piquer les coraux voisins qui leur disputent l'espace",
+          "Pour balayer le sable de leur surface",
+          "Pour signaler le début de la ponte",
+          "Pour s'ancrer solidement à la roche pendant les fortes tempêtes"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quelles structures digestives un corail peut-il expulser hors de son corps pour digérer un voisin concurrent ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Les filaments mésentériques",
+          "Les canaux radiaires",
+          "Les fils de byssus",
+          "Les dents pharyngiennes broyeuses"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Les bandes de densité visibles sur les radiographies de carottes de corail sont utilisées un peu comme quoi ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Les cernes des arbres",
+          "Les bulles des carottes de glace",
+          "Les empreintes digitales",
+          "Les codes-barres de l'ADN"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Les coraux massifs en boule comme les Porites croissent typiquement vers le haut à quel rythme environ ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Environ 1 centimètre par an",
+          "Environ 1 mètre par an",
+          "Environ 1 millimètre par siècle",
+          "Environ 10 centimètres par mois"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "En 2024, la plus grande colonie de corail jamais recensée, un Pavona clavus de plus de 30 m de large, fut découverte au large de quel pays ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Les Îles Salomon",
+          "L'Australie",
+          "Les Philippines",
+          "Les Maldives"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Sous lumière bleue, de nombreux coraux brillent en vert, rouge ou orange. Quel est l'un des rôles proposés pour ces protéines fluorescentes ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Protéger les symbiotes d'un excès de soleil",
+          "Attirer les partenaires d'autres colonies lors de la ponte",
+          "Effrayer les requins",
+          "Digérer le plancton plus vite"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Lors de certains épisodes de blanchissement modéré, les coraux prennent des teintes fluo rose, violette ou jaune au lieu de blanchir. Comment appelle-t-on ce phénomène ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le blanchissement coloré",
+          "La rouille corallienne",
+          "La ponte inversée",
+          "La coloration par marée rouge"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Le corail rouge précieux, Corallium rubrum, prisé en joaillerie depuis l'Antiquité, provient surtout de quelle mer ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "La Méditerranée",
+          "La mer Rouge",
+          "La mer des Caraïbes",
+          "La Baltique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "En 2018, le genre de symbiotes coralliens Symbiodinium fut scindé en plusieurs genres au sein de quelle famille ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Les Symbiodiniaceae",
+          "Les Chlorellaceae",
+          "Les Peridiniaceae",
+          "Les Prochlorococcaceae"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Les zooxanthelles peuvent fournir jusqu'à environ quelle part des besoins énergétiques d'un corail ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Environ 90 %",
+          "Environ 10 %",
+          "Environ 30 %",
+          "Environ 1 %"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Que fournit le corail hôte à ses zooxanthelles en échange des sucres ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Un abri, du dioxyde de carbone et des déchets nutritifs",
+          "De l'oxygène, des vitamines et un mucus protecteur anti-soleil",
+          "De l'eau douce et du sel",
+          "Du calcium et des coques de silice"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Pourquoi un corail blanchi paraît-il blanc ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Son squelette se voit à travers ses tissus devenus transparents",
+          "Il sécrète un mucus blanc crayeux",
+          "Son squelette se dissout lentement en une fine poudre blanche sur le récif",
+          "Il est recouvert de bactéries blanches"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Un corail blanchi est-il forcément mort ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Non, il peut se rétablir si les conditions s'améliorent vite",
+          "Oui, le blanchissement est la mort par définition",
+          "Oui, son squelette se dissout en quelques heures",
+          "Non, un corail blanchi ne meurt jamais"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Le stress thermique endommage l'appareil photosynthétique des symbiotes et libère quelles molécules nocives qui déclenchent le blanchissement ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Des espèces réactives de l'oxygène",
+          "Des métaux lourds stockés dans le squelette",
+          "Des prions",
+          "Du protoxyde d'azote"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Dans quelle unité le programme Coral Reef Watch de la NOAA exprime-t-il le stress thermique accumulé sur les récifs ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Les degrés-semaines de chauffe",
+          "Les jours d'alerte au blanchissement",
+          "Les heures de stress thermique",
+          "Les kelvins-mois coralliens"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Comment appelle-t-on le fait qu'un corail change le type dominant d'algues qu'il héberge, par exemple vers Durusdinium, plus tolérant à la chaleur ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Le remaniement des symbiotes",
+          "La mue saisonnière des tissus coralliens",
+          "Le blanchissement inverse",
+          "La permutation larvaire"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Sous quelle forme de nombreux coraux hermaphrodites libèrent-ils leurs gamètes lors de la ponte massive ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Des paquets flottants d'ovules et de spermatozoïdes",
+          "Des rubans d'œufs collés à la roche",
+          "Des polypes juvéniles vivants",
+          "Des capsules d'œufs à filaments"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Sur la Grande Barrière de corail, après la pleine lune de quel mois la ponte massive des coraux a-t-elle surtout lieu ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Novembre",
+          "Mars",
+          "Juillet",
+          "Janvier"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Au cours de quelle décennie la ponte massive des coraux de la Grande Barrière fut-elle décrite pour la première fois par des scientifiques ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Dans les années 1980",
+          "Dans les années 1920",
+          "Dans les années 1950",
+          "Dans les années 2000"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quelles protéines sensibles à la lumière, qui participent aussi aux horloges circadiennes, aideraient les coraux à percevoir la lune avant la ponte ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Les cryptochromes",
+          "Les hémoglobines",
+          "Les kératines",
+          "Les collagènes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Comment appelle-t-on les coraux qui fécondent leurs œufs en interne et libèrent des larves prêtes à se fixer ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Les incubateurs",
+          "Les pondeurs",
+          "Les bourgeonneurs",
+          "Les brouteurs"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Les signaux chimiques de quels organismes encroûtants incitent fortement de nombreuses larves de corail à se fixer ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Les algues corallines encroûtantes",
+          "Les laminaires géantes",
+          "Les racines d'herbiers",
+          "Les carapaces de tortues vertes marines"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Le mot « atoll » vient de la langue de quel pays ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Les Maldives",
+          "Les Fidji",
+          "Tahiti",
+          "Le Sri Lanka"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "En quelle année Charles Darwin publia-t-il « La structure et la distribution des récifs coralliens » ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "En 1842",
+          "En 1859",
+          "En 1831",
+          "En 1871"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quel atoll fut le seul que Darwin étudia en détail lors du voyage du Beagle, en 1836 ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Les îles Cocos (Keeling)",
+          "Bikini",
+          "Aldabra",
+          "Kiritimati"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Sur quel atoll des Îles Marshall des forages américains atteignirent-ils en 1952 le basalte volcanique sous plus de 1 200 m de calcaire récifal, donnant raison à Darwin ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Enewetak",
+          "Kwajalein",
+          "Majuro",
+          "Rongelap"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel naturaliste américain passa des années en expéditions pour tenter de réfuter la théorie de la subsidence des atolls de Darwin ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Alexander Agassiz",
+          "James Dwight Dana",
+          "Asa Gray",
+          "Louis Leakey"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Comment les Australiens appellent-ils un pâté corallien isolé s'élevant du fond d'un lagon ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Un bommie",
+          "Un billabong",
+          "Un motu",
+          "Un cénote"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Comment appelle-t-on les colonies de corail à sommet plat, dont la croissance vers le haut est bloquée au niveau de la marée basse, qui enregistrent les anciens niveaux marins ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Des micro-atolls",
+          "Des mini-guyots",
+          "Des couronnes de marée",
+          "Des tables de lagon"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Environ combien de récifs distincts composent la Grande Barrière de corail ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Environ 2 900",
+          "Environ 290",
+          "Environ 29 000",
+          "Environ 90"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "La Grande Barrière vivante a poussé sur des fondations plus anciennes avec la remontée des mers après la dernière glaciation. Quel âge a environ la structure actuelle ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Environ 8 000 ans",
+          "Environ 800 ans",
+          "Environ 80 millions d'années",
+          "Environ 2 milliards d'années"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Les écosystèmes coralliens mésophotiques se trouvent généralement dans quelle tranche de profondeur ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Environ 30 à 150 m",
+          "Environ 0 à 5 m",
+          "Environ 1 000 à 2 000 m",
+          "Environ 5 000 à 6 000 m"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Que signifie littéralement le mot « mésophotique » ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Lumière moyenne",
+          "Obscurité profonde",
+          "Eau chaude",
+          "À moitié vivant"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Que propose l'hypothèse des « refuges récifaux profonds » ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Les récifs profonds échappent à certains stress et pourraient repeupler les récifs peu profonds abîmés",
+          "Les poissons fuient vers les abysses pendant la ponte",
+          "Les coraux sont apparus dans les abysses avant de coloniser les eaux côtières peu profondes",
+          "Les récifs profonds absorbent l'essentiel du CO₂ océanique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle forme de croissance de nombreux coraux adoptent-ils sur les récifs mésophotiques pour capter la faible lumière ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Des formes plates en plateaux",
+          "De hautes branches fines",
+          "Des boules rondes et fermées",
+          "De longs tubes pendants"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Sous quel nom le bâtisseur de récifs d'eau froide Lophelia pertusa est-il désormais classé ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Desmophyllum pertusum",
+          "Madrepora oculata",
+          "Acropora palmata",
+          "Porites lobata"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Au large de quel pays se trouve le récif de Røst, le plus grand récif de coraux d'eau froide connu ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "La Norvège",
+          "L'Irlande",
+          "Le Canada",
+          "Le Chili"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Dépourvus de zooxanthelles, comment les coraux d'eau froide se nourrissent-ils ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "En capturant plancton et particules apportés par les courants",
+          "Par photosynthèse dans leurs propres cellules",
+          "En absorbant les minéraux de la roche",
+          "En chassant de petits poissons et calmars avec de longues épines venimeuses"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Dans quelle plage de température vit typiquement Desmophyllum pertusum (Lophelia) ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Environ 4 à 12 °C",
+          "Environ 25 à 30 °C",
+          "Environ -10 à -5 °C",
+          "Environ 40 à 50 °C"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "La datation au radiocarbone d'un corail noir des grands fonds d'Hawaï (Leiopathes) lui a donné environ quel âge ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Environ 4 000 ans",
+          "Environ 40 ans",
+          "Environ 400 ans",
+          "Environ 4 millions d'années"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quelle activité humaine constitue la menace physique la plus directe pour les récifs de coraux d'eau froide ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Le chalutage de fond",
+          "L'usage de crème solaire",
+          "La randonnée palmée",
+          "La pollution lumineuse côtière"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Comment le poisson-clown éviterait-il d'être piqué par son anémone hôte ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Son mucus empêche les cellules urticantes de se déclencher",
+          "Il est immunisé contre tous les venins",
+          "Il ne touche jamais que la base épaisse et non urticante de l'anémone",
+          "Il dort en dehors de l'anémone"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel film d'animation de 2003 a rendu le poisson-clown célèbre et fait grimper la demande en aquariophilie ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le Monde de Nemo",
+          "La Petite Sirène",
+          "Gang de requins",
+          "Vaiana"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Environ combien d'espèces d'anémones de mer hébergent des poissons-clowns ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Une dizaine",
+          "Une centaine",
+          "Une seule",
+          "Environ cinq cents"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "La plupart des espèces de poissons-clowns appartiennent à quel genre ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Amphiprion",
+          "Pomacanthus",
+          "Chaetodon",
+          "Synchiropus"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quel bénéfice le poisson-clown apporte-t-il à son anémone ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Il chasse les poissons-papillons qui la mangent",
+          "Il lui construit un squelette protecteur en carbonate de calcium",
+          "Il produit de la lumière la nuit",
+          "Il la transporte vers d'autres récifs"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel est le nom scientifique du labre nettoyeur commun ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Labroides dimidiatus",
+          "Thalassoma bifasciatum",
+          "Cheilinus undulatus",
+          "Halichoeres garnoti"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel poisson imite les couleurs du labre nettoyeur pour approcher les clients et leur arracher des morceaux de nageoire ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Le faux nettoyeur, une blennie à dents de sabre",
+          "L'idole des Maures",
+          "Le chirurgien jaune",
+          "La rascasse volante"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quand un labre nettoyeur « triche », que prélève-t-il sur son client au lieu des parasites ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Du mucus protecteur",
+          "Des écailles de la queue",
+          "Du tissu oculaire",
+          "Des morceaux de branchies"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Dans les Caraïbes, quel petit poisson rayé tient de nombreuses stations de nettoyage ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Le gobie néon",
+          "Le poisson-ange français",
+          "Le baliste royal",
+          "Le sergent-major"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Dans le partenariat entre une crevette-pistolet fouisseuse et un gobie, quel est le rôle principal du gobie ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Sentinelle avertissant la crevette presque aveugle du danger",
+          "Creuser le terrier",
+          "Nourrir les larves de la crevette avec du plancton mâché en continu",
+          "Nettoyer les pinces de la crevette"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Comment le gobie prévient-il sa crevette-pistolet associée d'un danger ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "En agitant sa queue contre les antennes de la crevette",
+          "En devenant rouge",
+          "En libérant un nuage d'encre",
+          "En grognant bruyamment"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Que produit réellement la pince claquante d'une crevette-pistolet pour assommer ses proies ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Une bulle de cavitation qui implose",
+          "Une puissante décharge électrique musculaire",
+          "Un jet de venin",
+          "Un jet d'encre"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Le crépitement constant entendu sur un récif en bonne santé provient surtout de quels animaux ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Les crevettes-pistolets",
+          "Les poissons-perroquets",
+          "Les oursins",
+          "Les murènes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel animal marin, vivant en colonies dans des éponges, fut le premier animal marin eusocial découvert ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Une crevette-pistolet",
+          "Une limace de mer",
+          "Une ophiure",
+          "Un aurin"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Que tiennent dans leurs pinces les crabes boxeurs du genre Lybia ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "De petites anémones de mer",
+          "Des cailloux",
+          "Des morceaux d'éponge",
+          "Des œufs de poisson"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Que peut faire un crabe boxeur qui ne possède qu'une seule anémone ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "La déchirer en deux pour que les deux moitiés repoussent",
+          "Faire pousser une pince pour tenir une éponge",
+          "Voler un poisson-clown à un voisin et le porter à la place",
+          "Se battre à jamais avec une pince vide"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quand certains bernard-l'ermite changent pour une coquille plus grande, que font-ils des anémones de l'ancienne ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Ils les transfèrent sur la nouvelle",
+          "Ils les mangent",
+          "Ils les abandonnent",
+          "Ils les enterrent dans le sable"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quand une algue toxique touche certains coraux Acropora, que font les gobies résidents en réponse au signal chimique du corail ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Ils coupent l'algue",
+          "Ils abandonnent le corail",
+          "Ils pondent sur l'algue",
+          "Ils aspergent le corail de mucus"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Outre les poissons, quels crustacés tiennent aussi des stations de nettoyage, souvent en agitant de longues antennes blanches vers leurs clients ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Les crevettes nettoyeuses",
+          "Les bernard-l'ermite",
+          "Les squilles",
+          "Les langoustes"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Pourquoi le calmar hawaïen Euprymna scolopes héberge-t-il des bactéries lumineuses Vibrio fischeri dans un organe lumineux ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Pour effacer son ombre au clair de lune par contre-illumination",
+          "Pour attirer ses partenaires vers son terrier",
+          "Pour voir dans l'obscurité totale",
+          "Pour avertir les prédateurs qui approchent que sa chair est très toxique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Que fait le calmar hawaïen de ses bactéries Vibrio chaque matin à l'aube ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Il en rejette la plupart dans la mer",
+          "Il les digère pour se nourrir",
+          "Il les transmet à ses œufs",
+          "Il les fait briller plus fort"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "La production de lumière par Vibrio fischeri, activée seulement à forte densité cellulaire, a conduit à la découverte de quel phénomène bactérien ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le quorum sensing",
+          "La conjugaison",
+          "La sporulation",
+          "La chimiotaxie"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Contrairement aux coraux, où les bénitiers conservent-ils leurs algues symbiotiques ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Dans un réseau tubulaire du manteau, hors de leurs cellules",
+          "Dans les cellules de leurs branchies",
+          "Dans les couches cristallines de la coquille",
+          "Dans une colonie flottante séparée, reliée à la coquille par un fil"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Par quelle ouverture du corps les aurins pénètrent-ils généralement dans les holothuries où ils vivent ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "L'anus",
+          "La bouche",
+          "Une fente branchiale",
+          "Un pore cutané"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Que font certaines espèces d'aurins dans leur hôte qui en fait des parasites plutôt que de simples locataires ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Elles mangent les gonades de l'holothurie",
+          "Elles pondent dans sa peau",
+          "Elles boivent son sang",
+          "Elles volent la nourriture dans sa bouche"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quelle défense certaines holothuries ont-elles développée contre les aurins intrus ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Des dents anales",
+          "Des décharges électriques",
+          "Une queue venimeuse",
+          "Des taches lumineuses d'avertissement"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quelle méduse se pose à l'envers au fond des lagons pour exposer ses algues symbiotiques au soleil ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Cassiopea",
+          "Aurelia",
+          "Chironex",
+          "Physalia"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Les nudibranches éolidiens qui mangent des cnidaires stockent les cellules urticantes non déchargées pour se défendre. Comment appelle-t-on ces cellules volées ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Les kleptocnides",
+          "Les chromatophores",
+          "Les spicules",
+          "Les photophores"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "De quoi est fait le « bec » d'un poisson-perroquet ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "De dents soudées",
+          "D'écailles durcies",
+          "De kératine comme chez les oiseaux",
+          "D'os du crâne"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Que construisent de nombreux poissons-perroquets autour d'eux pour dormir la nuit ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Un cocon de mucus",
+          "Un terrier de sable fermé de coquillages",
+          "Un nid d'algues",
+          "Une bulle d'air"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "En quelle année survint le premier épisode mondial de blanchissement massif des coraux jamais enregistré ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "En 1998",
+          "En 1968",
+          "En 1983",
+          "En 2005"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "En avril 2024, la NOAA confirma quel épisode mondial de blanchissement des coraux ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Le quatrième",
+          "Le premier",
+          "Le deuxième",
+          "Le dixième"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "En 2016, quelle partie de la Grande Barrière de corail subit le blanchissement le plus grave ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "La partie nord",
+          "La partie sud",
+          "La partie centrale",
+          "Toutes les parties également"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "La maladie de perte de tissu des coraux durs fut détectée pour la première fois en 2014 au large de quel État américain ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La Floride",
+          "Hawaï",
+          "La Californie",
+          "Le Texas"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Les plongeurs traitent les lésions de la maladie de perte de tissu des coraux durs avec une pâte contenant quel antibiotique ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "L'amoxicilline",
+          "La pénicilline G",
+          "La tétracycline",
+          "La vancomycine"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Hawaï a interdit la vente des crèmes solaires contenant de l'oxybenzone et quel autre filtre UV ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "L'octinoxate",
+          "L'oxyde de zinc",
+          "Le dioxyde de titane",
+          "L'avobenzone"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Dans quelle institution de Floride David Vaughan découvrit-il par hasard que de minuscules fragments de corail poussent étonnamment vite ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Le Mote Marine Laboratory",
+          "La Scripps Institution of Oceanography",
+          "La Woods Hole Oceanographic Institution",
+          "L'aquarium de Monterey Bay"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Les microfragments de coraux massifs à croissance lente peuvent croître environ combien de fois plus vite que les colonies intactes ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Jusqu'à environ 25 fois plus vite",
+          "Environ 10 % plus vite",
+          "Exactement au même rythme",
+          "Environ deux fois plus lentement que la colonie mère"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Dans les pépinières en mer de Floride, les fragments de corail corne de cerf sont souvent suspendus à quoi ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Des structures en PVC en forme d'arbre",
+          "Des pneus flottants",
+          "Des mâts d'anciennes épaves",
+          "Des filets de pêche posés au fond"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quel surnom donne-t-on à la collecte du frai de corail, à l'élevage des larves puis à leur libération sur des récifs abîmés, une méthode défendue par Peter Harrison ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "La FIV des coraux",
+          "Le clonage récifal",
+          "La greffe corallienne",
+          "L'impression de polypes"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quels deux scientifiques proposèrent en 2015 l'« évolution assistée » pour créer des « super-coraux » plus résistants à la chaleur ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Ruth Gates et Madeleine van Oppen",
+          "Sylvia Earle et Eugenie Clark",
+          "Jacques-Yves Cousteau et Hans Hass",
+          "Terry Hughes et Charlie Veron"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Les structures récifales Biorock font croître un revêtement calcaire sur des armatures d'acier grâce à quoi ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Un courant électrique de faible tension",
+          "De l'eau chaude sous pression pompée dans des sources volcaniques",
+          "Une colle de coquillages broyés",
+          "Des lampes ultraviolettes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quelle scientifique de la Smithsonian a été pionnière de la congélation du sperme et des larves de corail dans des biobanques ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Mary Hagedorn",
+          "Ruth Gates",
+          "Sylvia Earle",
+          "Nancy Knowlton"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Qu'ont constaté des chercheurs en diffusant des enregistrements de sons de récifs sains sur des zones dégradées ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Davantage de jeunes poissons s'y sont installés",
+          "Les coraux ont cessé de blanchir pendant tout l'été",
+          "Les requins ont été chassés",
+          "Les algues ont poussé plus vite"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Pourquoi pense-t-on que les coraux du nord de la mer Rouge sont exceptionnellement tolérants à la chaleur ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Leurs ancêtres l'ont recolonisée en passant par le sud, bien plus chaud",
+          "Ils vivent dans une eau alimentée par des glaciers",
+          "Ils n'hébergent aucune algue symbiotique",
+          "Ils ne poussent que dans des grottes sombres et profondes, à l'abri du soleil d'été"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quels animaux proches des éponges bâtirent les premiers récifs animaux au Cambrien inférieur ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Les archéocyathes",
+          "Les trilobites",
+          "Les ammonites",
+          "Les crinoïdes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Les coraux rugueux et tabulés ont disparu lors de quelle extinction de masse ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "L'extinction de la fin du Permien",
+          "L'extinction de la fin du Crétacé",
+          "L'extinction de la fin de l'Ordovicien",
+          "L'extinction de la fin du Trias"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Les coraux rugueux solitaires sont souvent surnommés d'après la forme de quoi ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Une corne",
+          "Un champignon",
+          "Une étoile",
+          "Un éventail"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Favosites, surnommé « corail en nid d'abeilles », appartient à quel groupe de coraux disparu ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Les coraux tabulés",
+          "Les coraux rugueux",
+          "Les coraux scléractiniaires",
+          "Les octocoralliaires"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Les coraux durs modernes (scléractiniaires) apparaissent dans les archives fossiles au cours de quelle période ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Le Trias",
+          "Le Cambrien",
+          "Le Carbonifère",
+          "Le Paléogène"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "En comptant les stries de croissance quotidiennes de coraux du Dévonien, John Wells conclut qu'une année comptait alors environ combien de jours ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Environ 400",
+          "Environ 300",
+          "Environ 365",
+          "Environ 500"
         ]
       }
     ]

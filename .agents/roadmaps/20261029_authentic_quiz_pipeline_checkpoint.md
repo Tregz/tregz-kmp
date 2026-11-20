@@ -1,15 +1,15 @@
-# Authentic Quiz Pipeline Checkpoint (295 / 1,610)
+# Authentic Quiz Pipeline Checkpoint (303 / 1,610)
 
 ## Date & Session
-- **Date**: 2026-11-19 (previous updates 2026-11-18, 2026-11-05, 2026-11-04, 2026-11-03, 2026-11-02, 2026-11-01, 2026-10-29)
+- **Date**: 2026-11-20 (previous updates 2026-11-19, 2026-11-18, 2026-11-05, 2026-11-04, 2026-11-03, 2026-11-02, 2026-11-01, 2026-10-29)
 - **Prior Conversation**: `9764b8a2-7f42-4278-8737-94a74edbddd7` ([conversation link](conversation://9764b8a2-7f42-4278-8737-94a74edbddd7))
 - **Current Conversation**: `9764b8a2-7f42-4278-8737-94a74edbddd7` ([conversation link](conversation://9764b8a2-7f42-4278-8737-94a74edbddd7))
 - **Artifact**: `authentic-quiz-pipeline.md`
 
 ## 1. Checkpoint Status
-- **Total Authentic Quizzes Checkpointed**: **295 / 1,610**
+- **Total Authentic Quizzes Checkpointed**: **303 / 1,610**
 - **Geography Checkpoint**: **230 / 230** (geography complete).
-- **Science Checkpoint**: **62 / 230** (topics 1–62 complete).
+- **Science Checkpoint**: **70 / 230** (topics 1–70 complete).
 - **History**: 1 / 230, **Cinema**: 2 / 230, **Music**: 0 / 230, **Literature**: 0 / 230, **Pop-Culture**: 0 / 230.
 - **Manifest Location**: `functions/scripts/seeds/.authentic-manifest.json`
 - **Catalog Source**: `functions/scripts/catalog-detailed.json`
@@ -87,7 +87,10 @@
 
 - **Science #55–62 (Completed 2026-11-19, uncommitted)**: stellar-evolution (EN 20%, FR 23%), dark-matter-energy (24/29), radioactive-decay (19/26), states-of-matter (15/18), acids-bases (27/25), nanotech-carbon (25/25), coordination-complexes (24/21; written as the comprehensive coordination quiz, so the later coordination-chemistry catalog entry is a duplicate), fossil-transitions (26/25). Review fix: Roman telescope question no longer lists SNAP/JDEM-Omega (WFIRST precursor concepts) as wrong answers. Two agents hit the 5-hour usage limit and were resumed with SendMessage.
 
-- **Immediate Next Batch in Science (#63–70 from catalog-detailed.json)**: deep-coral-reefs-and-marine-symbiosis, ornithology-and-avian-aerodynamics, herpetology-reptiles-and-amphibians, ichthyology-freshwater-and-pelagic-fish, mammalian-biology-and-lactation, scientific-methodology-and-controlled-experiments, pioneering-scientific-telescopes-and-instruments, nobel-laureates-in-physics-history. Check overlaps with zoology, oceanography, ecology, optics and every physics seed (Nobel questions are everywhere).
+- **Science #63–70 (Completed 2026-11-20, uncommitted)**: coral-reefs (EN 22%, FR 23%), ornithology (16/18), herpetology (23/18), ichthyology (20/24), mammalian-biology (23/24), scientific-method (19/18), scientific-instruments (22/27), nobel-physics (28/25). Review fixes: polywater FR « L'eau polymérique (polywater) », cyclotron FR « Les « dees » », and a Nobel question that gave away another (first prize "what for" vs "who") replaced with the Oslo Peace Prize. Coral reefs and ichthyology both dropped clownfish sex change, cleaner-wrasse mirror test and remora disc, so none of the three is asked now.
+- **Exporter fix (2026-11-20, deployed)**: French pages use `nameFr` (seed, then catalog). Template-copy risk: `inorganic-coordination-complexes` shipped with the Periodic Table names; the brief now requires setting `name`/`nameFr` before the first run. Check `dup names` across seeds after each batch.
+
+- **Immediate Next Batch in Science (#71–78 from catalog-detailed.json)**: nobel-laureates-in-chemistry-discoveries, nobel-laureates-in-physiology-and-medicine, quantum-electrodynamics-and-feynman-diagrams, spectroscopy-and-atomic-emission-spectra, crispr-cas9-and-genome-editing, recombinant-dna-and-gene-cloning, epidemiology-and-pandemic-models, infectious-pathology-and-vaccine-design. QED, CRISPR and the Nobel topics heavily overlap existing seeds: extract all existing "Nobel"/topic inquiries first and give strict SCOPE/OUT lines.
 
 - **Brief**: the per-topic authoring brief lives in the session scratchpad (`brief.md`); template script for science is `authoring/periodic-table.js`.
 
