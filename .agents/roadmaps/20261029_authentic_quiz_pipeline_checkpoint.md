@@ -1,4 +1,4 @@
-# Authentic Quiz Pipeline Checkpoint (316 / 1,610)
+# Authentic Quiz Pipeline Checkpoint (316 / 1,607)
 
 ## Date & Session
 - **Date**: 2026-11-20 (previous updates 2026-11-19, 2026-11-18, 2026-11-05, 2026-11-04, 2026-11-03, 2026-11-02, 2026-11-01, 2026-10-29)
@@ -7,9 +7,9 @@
 - **Artifact**: `authentic-quiz-pipeline.md`
 
 ## 1. Checkpoint Status
-- **Total Authentic Quizzes Checkpointed**: **316 / 1,610**
+- **Total Authentic Quizzes Checkpointed**: **316 / 1,607** (3 science topics dropped from the target)
 - **Geography Checkpoint**: **230 / 230** (geography complete).
-- **Science Checkpoint**: **83 / 230** (topics 1–74, 77 and 79–86 complete; 75, 76, 78 blocked).
+- **Science Checkpoint**: **83 / 227** (topics 1–74, 77 and 79–86 complete; 75, 76, 78 dropped).
 - **History**: 1 / 230, **Cinema**: 2 / 230, **Music**: 0 / 230, **Literature**: 0 / 230, **Pop-Culture**: 0 / 230.
 - **Manifest Location**: `functions/scripts/seeds/.authentic-manifest.json`
 - **Catalog Source**: `functions/scripts/catalog-detailed.json`
@@ -91,7 +91,8 @@
 - **Exporter fix (2026-11-20, deployed)**: French pages use `nameFr` (seed, then catalog). Template-copy risk: `inorganic-coordination-complexes` shipped with the Periodic Table names; the brief now requires setting `name`/`nameFr` before the first run. Check `dup names` across seeds after each batch.
 
 - **Science #71–78 (2026-11-20, uncommitted)**: nobel-chemistry (EN 25%, FR 23%), nobel-medicine (18/18), qed-feynman (21/24), spectroscopy (24/22), epidemiology (24/26) are authentic.
-- **Blocked topics (need a decision)**: #75 `crispr-cas9-and-genome-editing`, #76 `recombinant-dna-and-gene-cloning` and #78 `infectious-pathology-and-vaccine-design` were each stopped by a safety classifier mid-authoring. No files were written; the placeholder seeds remain and are not in the authentic manifest. Do not re-dispatch to work around the block; decide with the user whether to drop, replace or reframe these catalog topics. Later catalog topics in the same area (two more CRISPR entries, synthetic biology/gene drives, microbial genomics, and similar) will likely hit the same block.
+- **Dropped topics (decided 2026-11-21)**: #75 `crispr-cas9-and-genome-editing`, #76 `recombinant-dna-and-gene-cloning` and #78 `infectious-pathology-and-vaccine-design` are removed from the authentic target after a safety classifier halted authoring. Their placeholder seeds stay in the catalog and on the site (not in the authentic manifest); removing them from the catalog, static pages, sitemap and Firestore would be a separate change. Target is now 1,607 overall, 227 in science.
+- **Watch list (likely to hit the same block; ask the user before authoring)**: #118 `crispr-gene-editing-technologies-cas9-guide-rnas-genomic-engineering`, #119 `synthetic-biology-bioengineering-engineered-plasmids-bio-bricks-gene-drives`. Lower risk but adjacent: #121 protein folding & prions, #122 microbial genomics, #193 history of vaccination, #211 virology, #226 prion diseases. Never reword a halted topic to get past the classifier.
 
 - **Science #79–86 (2026-11-20, uncommitted)**: forensic-chemistry (EN 21%, FR 20%), polymer-chemistry (19/19), electrochemistry-batteries (22/20), kinetic-gas-theory (28/30), astronomical-observatories (26/28), radio-astronomy-pulsars (25/25), hydrothermal-vents (16/16), glaciology-ice-cores (22/22). A cross-seed scan (word Jaccard ≥0.3 with the same answer, or ≥0.6) found ~27 repeats of facts in other authentic seeds (spectroscopy, astrophysics, nobel-chemistry/physics, gravitational-waves, dark-matter, atacama, canary, puerto-rico); agents replaced them plus ~30 more they found themselves (observatories 21, radio 26 questions changed). Lesson: give each agent the overlap seeds found by grepping key terms across ALL authentic seeds, not just same-topic slugs.
 
