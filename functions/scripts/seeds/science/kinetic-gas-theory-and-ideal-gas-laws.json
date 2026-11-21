@@ -1,1106 +1,1111 @@
 {
   "name": "Kinetic Gas Theory & Ideal Gas Laws",
+  "nameFr": "Théorie Cinétique et Lois des Gaz Parfaits",
   "slug": "kinetic-gas-theory-and-ideal-gas-laws",
   "category": "science",
+  "tags": [
+    "physics",
+    "gases"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.652Z",
+  "created_at": "2026-11-21T02:57:43.918Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "In which year did Robert Boyle publish the pressure–volume relationship now known as Boyle's law?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "In 1662",
+        "In 1738",
+        "In 1787",
+        "In 1811"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Which assistant helped Robert Boyle build his improved air pump?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Robert Hooke",
+        "Isaac Newton",
+        "Edmond Halley",
+        "Christopher Wren"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which French physicist independently stated the pressure–volume law in 1676, so that it is often called the Boyle–Mariotte law in France?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Edme Mariotte",
+        "Blaise Pascal",
+        "Denis Papin",
+        "Pierre Gassendi"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "At constant temperature, what happens to the volume of a fixed amount of gas when its pressure is doubled?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "It is halved",
+        "It doubles",
+        "It is quartered",
+        "It stays the same"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "At roughly what depth in seawater has the absolute pressure on a diver doubled compared with the surface?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "About 10 metres",
+        "About 1 metre",
+        "About 50 metres",
+        "About 100 metres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Charles's law relates which two quantities of a gas held at constant pressure?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Volume and absolute temperature",
+        "Pressure and volume",
+        "Pressure and temperature",
+        "Volume and amount of gas"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "For which feat was Jacques Charles famous in 1783?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Flying in a hydrogen balloon",
+        "Inventing the hot-air balloon",
+        "Designing the first parachute",
+        "Building the first airship"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Who first published, in 1802, the volume–temperature law, crediting Jacques Charles's unpublished work?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Joseph Louis Gay-Lussac",
+        "Pierre-Simon Laplace",
+        "Amedeo Avogadro",
+        "Antoine Lavoisier"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Which French physicist noticed around 1700 that the pressure of air at constant volume rises with temperature?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "Guillaume Amontons",
+        "René-Antoine de Réaumur",
+        "Jean-Antoine Nollet",
+        "Charles de Coulomb"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "In a sealed rigid container, what happens to the pressure of an ideal gas when its absolute temperature doubles?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "It doubles",
+        "It is halved",
+        "It quadruples",
+        "It stays the same"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "According to Gay-Lussac's 1808 law of combining volumes, reacting gases combine in volumes that stand in what kind of ratio?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Small whole numbers",
+        "The ratio of their molar masses",
+        "The ratio of their densities",
+        "The ratio of their boiling points"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "A gas at 27 °C is heated at constant pressure until its volume doubles. What is its new temperature?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "About 327 °C",
+        "About 54 °C",
+        "About 600 °C",
+        "About 273 °C"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "For a fixed amount of gas, which combination stays constant when pressure, volume and temperature all change?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "PV/T",
+        "PT/V",
+        "VT/P",
+        "PVT"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Why does a sealed weather balloon swell as it climbs?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "The outside air pressure falls",
+        "The gas inside heats up",
+        "The rubber absorbs water vapour",
+        "The gas inside breaks into atoms"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "In which year did Amedeo Avogadro put forward his hypothesis about equal volumes of gases?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "In 1811",
+        "In 1662",
+        "In 1834",
+        "In 1869"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "According to Avogadro's hypothesis, equal volumes of gases at the same temperature and pressure contain the same what?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Number of molecules",
+        "Mass",
+        "Number of electrons",
+        "Amount of heat"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "In which city was Amedeo Avogadro born, and where did he spend most of his career?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Turin",
+        "Milan",
+        "Pavia",
+        "Bologna"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which Italian chemist revived Avogadro's hypothesis at the Karlsruhe Congress of 1860?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Stanislao Cannizzaro",
+        "Alessandro Volta",
+        "Ascanio Sobrero",
+        "Giulio Natta"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What is the approximate value of the Avogadro constant, in particles per mole?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "About 6.02 × 10²³",
+        "About 6.02 × 10²⁰",
+        "About 6.02 × 10²⁶",
+        "About 6.02 × 10¹⁷"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "Which Austrian scientist made the first reasonable estimate of the size of air molecules in 1865?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Josef Loschmidt",
+        "Josef Stefan",
+        "Ernst Mach",
+        "Christian Doppler"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Roughly how many gas molecules does one cubic centimetre hold at 0 °C and one atmosphere?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "About 2.7 × 10¹⁹",
+        "About 2.7 × 10¹⁶",
+        "About 2.7 × 10²³",
+        "About 2.7 × 10¹²"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "What is the approximate average molar mass of dry air?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "About 29 g/mol",
+        "About 18 g/mol",
+        "About 32 g/mol",
+        "About 44 g/mol"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which of these gases is denser than air at the same temperature and pressure?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Carbon dioxide",
+        "Methane",
+        "Ammonia",
+        "Neon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "In the ideal gas law PV = nRT, what does n stand for?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "The amount of gas in moles",
+        "The number of atoms per molecule",
+        "The gas density",
+        "The refractive index"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What is the approximate value of the molar gas constant R?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "About 8.314 J/(mol·K)",
+        "About 4.184 J/(mol·K)",
+        "About 9.81 J/(mol·K)",
+        "About 6.67 J/(mol·K)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "The gas constant R equals the Avogadro constant multiplied by which other constant?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "The Boltzmann constant",
+        "The Planck constant",
+        "The Faraday constant",
+        "The Stefan–Boltzmann constant"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What is the approximate value of the Boltzmann constant?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "About 1.38 × 10⁻²³ J/K",
+        "About 6.63 × 10⁻³⁴ J/K",
+        "About 1.60 × 10⁻¹⁹ J/K",
+        "About 5.67 × 10⁻⁸ J/K"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "What volume does one mole of ideal gas occupy at 0 °C and one atmosphere?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "About 22.4 litres",
+        "About 24.5 litres",
+        "About 11.2 litres",
+        "About 44.8 litres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "In which unit must the temperature T be expressed when using PV = nRT?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "Kelvins",
+        "Degrees Celsius",
+        "Degrees Fahrenheit",
+        "Degrees Réaumur"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "At 0 °C and 100 kPa, about what volume does one mole of ideal gas occupy?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "About 22.7 litres",
+        "About 19.6 litres",
+        "About 25.9 litres",
+        "About 31.0 litres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "When are real gases best described by the ideal gas law?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "At high temperature and low pressure",
+        "At low temperature and high pressure",
+        "At low temperature and low pressure",
+        "At high temperature and high pressure"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Who invented the mercury barometer in 1643?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Evangelista Torricelli",
+        "Galileo Galilei",
+        "Blaise Pascal",
+        "Otto von Guericke"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "How tall is the column of mercury that a standard atmosphere supports?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "About 760 millimetres",
+        "About 76 millimetres",
+        "About 1,013 millimetres",
+        "About 300 millimetres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "In 1648, who carried a barometer up the Puy de Dôme at Blaise Pascal's request?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Florin Périer",
+        "Marin Mersenne",
+        "René Descartes",
+        "Pierre de Fermat"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which German scientist showed the force of air pressure with the Magdeburg hemispheres in 1654?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Otto von Guericke",
+        "Johannes Kepler",
+        "Gottfried Leibniz",
+        "Athanasius Kircher"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "How many pascals make up one standard atmosphere?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Exactly 101,325 Pa",
+        "Exactly 100,000 Pa",
+        "Exactly 98,066 Pa",
+        "Exactly 76,000 Pa"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "Which unit, common on weather maps, is exactly equal to one millibar?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "The hectopascal",
+        "The kilopascal",
+        "The torr",
+        "The decapascal"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "Roughly what is one standard atmosphere in pounds per square inch?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "About 14.7 psi",
+        "About 29.9 psi",
+        "About 32.0 psi",
+        "About 100 psi"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What does a manometer measure?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "The pressure of a fluid, often relative to the atmosphere",
+        "The humidity of the air",
+        "The density of a liquid",
+        "The speed of a gas flow"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "A tyre gauge at sea level reads 2 bar. Roughly what is the absolute pressure inside the tyre?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "About 3 bar",
+        "About 2 bar",
+        "About 1 bar",
+        "About 4 bar"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "According to Dalton's law, the total pressure of a gas mixture equals what?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "The sum of the partial pressures",
+        "The product of the partial pressures",
+        "The average of the partial pressures",
+        "The pressure of the most abundant gas"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Which Flemish chemist coined the word \"gas\" in the 17th century, deriving it from the Greek word chaos?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Jan Baptist van Helmont",
+        "Paracelsus",
+        "Robert Boyle",
+        "Joseph Black"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "At the summit of Mount Everest, roughly what percentage of the air is oxygen?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Still about 21 %",
+        "About 7 %",
+        "About 14 %",
+        "About 1 %"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Graham's law states that a gas's rate of effusion is inversely proportional to what?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "The square root of its molar mass",
+        "Its molar mass",
+        "The square of its molar mass",
+        "The cube of its molar mass"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Under the same conditions, how much faster does helium effuse than methane?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Twice as fast",
+        "Four times as fast",
+        "Sixteen times as fast",
+        "Equally fast"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Which uranium compound was used in gaseous diffusion plants to enrich uranium?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Uranium hexafluoride",
+        "Uranium dioxide",
+        "Uranium tetrachloride",
+        "Triuranium octoxide"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Why does a helium party balloon go flat sooner than an identical balloon filled with air?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The small, light helium atoms escape through the rubber faster",
+        "Helium reacts slowly with rubber",
+        "Helium is heavier than air",
+        "Helium condenses at room temperature"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Henry's law relates the amount of gas dissolved in a liquid to what?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "The partial pressure of that gas above the liquid",
+        "The colour of the liquid",
+        "The depth of the container",
+        "The molar mass of the liquid"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Why does a bottle of soda fizz when it is opened?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "The pressure drop lowers the solubility of carbon dioxide",
+        "Opening the bottle warms the drink",
+        "Air rushing in reacts with the sugar",
+        "The bottle releases dissolved nitrogen only"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
-      "options": [
-        "2",
-        "6",
-        "7",
-        "8"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
-      "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
-      "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Sodium?",
-      "options": [
-        "11",
-        "17",
-        "1",
-        "2"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
-      "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
-      "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Uranium?",
-      "options": [
-        "92",
-        "11",
-        "17",
-        "1"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
-      "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
-      "options": [
-        "H",
-        "He",
-        "C",
-        "N"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Oxygen?",
-      "options": [
-        "8",
-        "26",
-        "79",
-        "92"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
-      "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
-      "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Helium?",
-      "options": [
-        "2",
-        "6",
-        "7",
-        "8"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
-      "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Gold?",
-      "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Hydrogen?",
-      "options": [
-        "1",
-        "2",
-        "6",
-        "7"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Which gas forms the bubbles in body tissues that cause decompression sickness in divers breathing air?",
       "options": [
         "Nitrogen",
         "Oxygen",
-        "Iron",
-        "Gold"
+        "Carbon dioxide",
+        "Argon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "In which 1738 work did Daniel Bernoulli explain gas pressure by the impacts of moving particles?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Hydrodynamica",
+        "Principia",
+        "Opticks",
+        "Ars Conjectandi"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Whose 1845 paper on kinetic theory was rejected by the Royal Society and rediscovered by Lord Rayleigh in 1892?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "John James Waterston",
+        "John Herapath",
+        "Thomas Young",
+        "Michael Faraday"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "According to kinetic theory, what causes the pressure a gas exerts on its container?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Molecules striking and rebounding from the walls",
+        "Repulsion between neighbouring molecules",
+        "The weight of the gas pressing down",
+        "Heat radiated by the molecules"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "In the kinetic model of an ideal gas, how are collisions between molecules treated?",
       "options": [
-        "Carbon",
+        "As perfectly elastic",
+        "As perfectly inelastic",
+        "As sticky, forming pairs",
+        "As chemical reactions"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In the ideal-gas model, what is assumed about the forces between molecules apart from collisions?",
+      "options": [
+        "They are negligible",
+        "They are strongly attractive",
+        "They grow with distance",
+        "They depend on the container's shape"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In the ideal-gas model, how large is the molecules' own volume compared with that of the container?",
+      "options": [
+        "Negligible",
+        "About half",
+        "About a tenth",
+        "Equal to it"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Who introduced the concept of the mean free path in 1858, answering an objection that gas molecules ought to spread far faster?",
+      "options": [
+        "Rudolf Clausius",
+        "James Clerk Maxwell",
+        "Ludwig Boltzmann",
+        "Hermann von Helmholtz"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What does the mean free path of a gas molecule measure?",
+      "options": [
+        "The average distance it travels between collisions",
+        "The average spacing between neighbouring molecules",
+        "The diameter of the molecule",
+        "The distance it covers in one second"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Roughly what is the mean free path of air molecules at sea level?",
+      "options": [
+        "About 70 nanometres",
+        "About 70 micrometres",
+        "About 70 millimetres",
+        "About 70 picometres"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why does a perfume take a while to cross a still room, although its molecules move at hundreds of metres per second?",
+      "options": [
+        "They collide constantly and follow zigzag paths",
+        "Perfume molecules are far slower than air molecules",
+        "Air currents always push them back",
+        "They must first condense on the walls"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which German physiologist formulated the laws of diffusion in 1855?",
+      "options": [
+        "Adolf Fick",
+        "Emil du Bois-Reymond",
+        "Carl Ludwig",
+        "Rudolf Virchow"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which year did James Clerk Maxwell first publish his distribution of molecular speeds?",
+      "options": [
+        "In 1860",
+        "In 1738",
+        "In 1827",
+        "In 1905"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In the Maxwell–Boltzmann distribution, how do the three characteristic speeds rank?",
+      "options": [
+        "Most probable < mean < root-mean-square",
+        "Mean < most probable < root-mean-square",
+        "Root-mean-square < mean < most probable",
+        "All three are equal"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which expression gives the root-mean-square speed of gas molecules of mass m?",
+      "options": [
+        "The square root of 3kT/m",
+        "The square root of 2kT/m",
+        "The square root of 8kT/(πm)",
+        "The square root of kT/(2m)"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the average translational kinetic energy of a molecule in an ideal gas at absolute temperature T?",
+      "options": [
+        "Three halves of kT",
+        "Half of kT",
+        "Twice kT",
+        "Five halves of kT"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In an ideal gas, the average translational kinetic energy of the molecules depends only on what?",
+      "options": [
+        "The absolute temperature",
+        "The molar mass",
+        "The pressure",
+        "The volume"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "At the same temperature, how do the average speeds of hydrogen and oxygen molecules compare?",
+      "options": [
+        "Hydrogen is about four times faster",
+        "Oxygen is about four times faster",
+        "Hydrogen is about sixteen times faster",
+        "Both are equally fast"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Roughly what is the root-mean-square speed of nitrogen molecules at room temperature?",
+      "options": [
+        "About 500 m/s",
+        "About 50 m/s",
+        "About 5,000 m/s",
+        "About 50,000 m/s"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "If the absolute temperature of a gas is quadrupled, what happens to the rms speed of its molecules?",
+      "options": [
+        "It doubles",
+        "It quadruples",
+        "It rises sixteenfold",
+        "It is halved"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which theorem did Ludwig Boltzmann derive in 1872 to show that collisions drive a gas towards the Maxwell distribution?",
+      "options": [
+        "The H-theorem",
+        "Liouville's theorem",
+        "The virial theorem",
+        "Noether's theorem"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which theorem gives, on average, an equal share of energy to each quadratic degree of freedom in thermal equilibrium?",
+      "options": [
+        "The equipartition theorem",
+        "The fluctuation theorem",
+        "Bernoulli's theorem",
+        "Carnot's theorem"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why has Earth lost almost all the hydrogen and helium in its atmosphere to space?",
+      "options": [
+        "The fastest light molecules exceed escape velocity",
+        "Sunlight converts them into water",
+        "They sink and dissolve in the oceans",
+        "Lightning turns them into heavier gases"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the molar heat capacity at constant volume of a monatomic ideal gas?",
+      "options": [
+        "About 12.5 J/(mol·K)",
+        "About 20.8 J/(mol·K)",
+        "About 29.1 J/(mol·K)",
+        "About 4.2 J/(mol·K)"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why do diatomic gases near room temperature have a molar heat capacity of about 5/2 R at constant volume rather than 7/2 R?",
+      "options": [
+        "Their vibrations are frozen out by quantum effects",
+        "Their molecules cannot rotate at all",
+        "Half of their molecules split apart",
+        "Their atoms lose their kinetic energy"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What does the heat capacity ratio γ (gamma) of a gas compare?",
+      "options": [
+        "Heat capacity at constant pressure to that at constant volume",
+        "Heat capacity at constant volume to that at constant pressure",
+        "Pressure to density",
+        "Internal energy to enthalpy"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the heat capacity ratio γ of a monatomic ideal gas such as argon?",
+      "options": [
+        "About 1.67",
+        "About 1.40",
+        "About 1.33",
+        "About 1.10"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why is a gas's heat capacity at constant pressure larger than at constant volume?",
+      "options": [
+        "At constant pressure the gas also does work as it expands",
+        "Pressure gives molecules extra degrees of freedom",
+        "Pressure increases the molecules' mass",
+        "Heat leaks out more easily at constant volume"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "For one mole of ideal gas, what does the difference Cp − Cv equal?",
+      "options": [
+        "The gas constant R",
+        "The Boltzmann constant k",
+        "Zero",
+        "The ratio γ"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which relation holds for a reversible adiabatic process in an ideal gas?",
+      "options": [
+        "PV^γ stays constant",
+        "PV stays constant",
+        "P/V stays constant",
+        "V/T stays constant"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "On a pressure–volume diagram, how does an adiabat compare with an isotherm through the same point?",
+      "options": [
+        "It is steeper",
+        "It is less steep",
+        "It is identical",
+        "It is horizontal"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why does the barrel of a bicycle pump warm up during vigorous pumping?",
+      "options": [
+        "Rapid compression raises the temperature of the air",
+        "The air inside liquefies and releases heat",
+        "Air molecules split into atoms",
+        "The tyre sends heat back into the pump"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Roughly how much does a rising parcel of dry air cool for each kilometre it climbs?",
+      "options": [
+        "About 10 °C",
+        "About 1 °C",
+        "About 30 °C",
+        "About 100 °C"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Roughly what is the speed of sound in dry air at 20 °C?",
+      "options": [
+        "About 343 m/s",
+        "About 1,235 m/s",
+        "About 3,000 m/s",
+        "About 100 m/s"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Newton's formula for the speed of sound came out about 15 % too low. Who corrected it by treating the compressions as adiabatic?",
+      "options": [
+        "Pierre-Simon Laplace",
+        "Joseph Fourier",
+        "Siméon Denis Poisson",
+        "Augustin Fresnel"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In an ideal gas, how does the speed of sound depend on temperature?",
+      "options": [
+        "It is proportional to the square root of absolute temperature",
+        "It is proportional to absolute temperature",
+        "It does not depend on temperature",
+        "It falls as temperature rises"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why does breathing helium make a person's voice sound higher?",
+      "options": [
+        "Sound travels faster in helium, shifting the vocal tract's resonances",
+        "Helium makes the vocal cords vibrate faster",
+        "Helium narrows the throat",
+        "Helium absorbs all low sounds"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In 1827, Robert Brown observed the jittering of tiny particles released from what?",
+      "options": [
+        "Pollen grains",
+        "Blood cells",
+        "Coal smoke",
+        "Milk droplets"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which year did Albert Einstein publish his theory of Brownian motion?",
+      "options": [
+        "In 1905",
+        "In 1827",
+        "In 1916",
+        "In 1926"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Polish physicist independently worked out a theory of Brownian motion in 1906?",
+      "options": [
+        "Marian Smoluchowski",
+        "Max Planck",
+        "Niels Bohr",
+        "Arnold Sommerfeld"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In Einstein's theory, the mean squared displacement of a Brownian particle grows in proportion to what?",
+      "options": [
+        "The elapsed time",
+        "The square of the time",
+        "The cube of the time",
+        "The particle's mass"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Einstein's 1905 Brownian motion paper offered a way to determine which constant?",
+      "options": [
+        "The Avogadro constant",
+        "The speed of light",
+        "The gravitational constant",
+        "The fine-structure constant"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "For which work did Johannes Diderik van der Waals receive the 1910 Nobel Prize in Physics?",
+      "options": [
+        "His equation of state for gases and liquids",
+        "Liquefying helium",
+        "Discovering argon",
+        "Measuring molecular sizes with X-rays"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In the van der Waals equation, what does the constant a correct for?",
+      "options": [
+        "Attraction between molecules",
+        "The speed of sound in the gas",
+        "The mass of the container",
+        "The gas's electrical charge"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What nationality was van der Waals, who presented his equation of state in his 1873 doctoral thesis?",
+      "options": [
+        "Dutch",
+        "German",
+        "Belgian",
+        "Danish"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the value of the compressibility factor Z = PV/(nRT) for an ideal gas?",
+      "options": [
+        "Exactly one",
+        "Exactly zero",
+        "Exactly γ",
+        "Exactly R"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the Boyle temperature of a real gas?",
+      "options": [
+        "The temperature at which it behaves most like an ideal gas at low pressure",
+        "The temperature at which it liquefies",
+        "The temperature at which it decomposes",
+        "The temperature of its boiling point"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "When an ideal gas expands freely into a vacuum inside an insulated container, what happens to its temperature?",
+      "options": [
+        "It stays the same",
+        "It drops sharply",
+        "It rises",
+        "It falls to absolute zero"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In Joule and Thomson's experiments of the 1850s, through what was the gas forced in order to observe its temperature change?",
+      "options": [
+        "A porous plug",
+        "A spinning turbine",
+        "A heated coil",
+        "A magnetic field"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which of these gases warms rather than cools when throttled from room temperature, because it is above its inversion temperature?",
+      "options": [
+        "Hydrogen",
         "Nitrogen",
         "Oxygen",
-        "Iron"
+        "Carbon dioxide"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which German engineer used Joule–Thomson cooling to liquefy air on an industrial scale in 1895?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Gold?",
-      "options": [
-        "79",
-        "92",
-        "11",
-        "17"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
-      "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Helium?",
-      "options": [
-        "He",
-        "C",
-        "N",
-        "O"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Carbon?",
-      "options": [
-        "6",
-        "7",
-        "8",
-        "26"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
-      "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
-      "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Nitrogen?",
-      "options": [
-        "7",
-        "8",
-        "26",
-        "79"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
-      "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
-      "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Helium?",
-      "options": [
-        "2",
-        "6",
-        "7",
-        "8"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
-      "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Iron?",
-      "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Uranium?",
-      "options": [
-        "92",
-        "11",
-        "17",
-        "1"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
-      "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
-      "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Iron?",
-      "options": [
-        "26",
-        "79",
-        "92",
-        "11"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
-      "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Carl von Linde",
+        "Werner von Siemens",
+        "Gottlieb Daimler",
+        "Fritz Haber"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "En quelle année Robert Boyle publia-t-il la relation pression–volume aujourd'hui appelée loi de Boyle ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "En 1662",
+          "En 1738",
+          "En 1787",
+          "En 1811"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quel assistant aida Robert Boyle à construire sa pompe à air perfectionnée ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Robert Hooke",
+          "Isaac Newton",
+          "Edmond Halley",
+          "Christopher Wren"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel physicien français énonça indépendamment la loi pression–volume en 1676, ce qui lui vaut son nom en France ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Edme Mariotte",
+          "Blaise Pascal",
+          "Denis Papin",
+          "Pierre Gassendi"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "À température constante, que devient le volume d'une quantité fixe de gaz lorsque sa pression double ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Il est divisé par deux",
+          "Il double",
+          "Il est divisé par quatre",
+          "Il reste le même"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "À quelle profondeur environ dans l'eau de mer la pression absolue subie par un plongeur a-t-elle doublé par rapport à la surface ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Environ 10 mètres",
+          "Environ 1 mètre",
+          "Environ 50 mètres",
+          "Environ 100 mètres"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "La loi de Charles relie quelles grandeurs d'un gaz maintenu à pression constante ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Le volume et la température absolue",
+          "La pression et le volume",
+          "La pression et la température",
+          "Le volume et la quantité de gaz"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Pour quel exploit Jacques Charles devint-il célèbre en 1783 ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Voler en ballon à hydrogène",
+          "Inventer la montgolfière",
+          "Concevoir le premier parachute",
+          "Construire le premier dirigeable"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Qui publia le premier, en 1802, la loi volume–température en attribuant le mérite aux travaux inédits de Jacques Charles ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Joseph Louis Gay-Lussac",
+          "Pierre-Simon Laplace",
+          "Amedeo Avogadro",
+          "Antoine Lavoisier"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quel physicien français remarqua vers 1700 que la pression de l'air à volume constant augmente avec la température ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Guillaume Amontons",
+          "René-Antoine de Réaumur",
+          "Jean-Antoine Nollet",
+          "Charles de Coulomb"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Dans un récipient rigide et fermé, que devient la pression d'un gaz parfait quand sa température absolue double ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Elle double",
+          "Elle est divisée par deux",
+          "Elle quadruple",
+          "Elle reste la même"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Selon la loi des volumes de Gay-Lussac (1808), les gaz qui réagissent se combinent dans des volumes formant quel type de rapport ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Des nombres entiers simples",
+          "Le rapport de leurs masses molaires",
+          "Le rapport de leurs masses volumiques",
+          "Le rapport de leurs points d'ébullition"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Un gaz à 27 °C est chauffé à pression constante jusqu'à ce que son volume double. Quelle est sa nouvelle température ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Environ 327 °C",
+          "Environ 54 °C",
+          "Environ 600 °C",
+          "Environ 273 °C"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Pour une quantité fixe de gaz, quelle combinaison reste constante quand pression, volume et température changent tous ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "PV/T",
+          "PT/V",
+          "VT/P",
+          "PVT"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Pourquoi un ballon-sonde fermé gonfle-t-il à mesure qu'il monte ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "La pression de l'air extérieur diminue",
+          "Le gaz intérieur se réchauffe",
+          "Le caoutchouc absorbe la vapeur d'eau",
+          "Le gaz intérieur se dissocie en atomes"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "En quelle année Amedeo Avogadro formula-t-il son hypothèse sur les volumes égaux de gaz ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "En 1811",
+          "En 1662",
+          "En 1834",
+          "En 1869"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Selon l'hypothèse d'Avogadro, des volumes égaux de gaz à même température et même pression contiennent le même quoi ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Nombre de molécules",
+          "Masse",
+          "Nombre d'électrons",
+          "Quantité de chaleur"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Dans quelle ville Amedeo Avogadro naquit-il et passa-t-il l'essentiel de sa carrière ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Turin",
+          "Milan",
+          "Pavie",
+          "Bologne"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quel chimiste italien remit à l'honneur l'hypothèse d'Avogadro au congrès de Karlsruhe en 1860 ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Stanislao Cannizzaro",
+          "Alessandro Volta",
+          "Ascanio Sobrero",
+          "Giulio Natta"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quelle est la valeur approximative de la constante d'Avogadro, en particules par mole ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Environ 6,02 × 10²³",
+          "Environ 6,02 × 10²⁰",
+          "Environ 6,02 × 10²⁶",
+          "Environ 6,02 × 10¹⁷"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quel scientifique autrichien donna en 1865 la première estimation raisonnable de la taille des molécules de l'air ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Josef Loschmidt",
+          "Josef Stefan",
+          "Ernst Mach",
+          "Christian Doppler"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Combien de molécules de gaz environ un centimètre cube contient-il à 0 °C et sous une atmosphère ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Environ 2,7 × 10¹⁹",
+          "Environ 2,7 × 10¹⁶",
+          "Environ 2,7 × 10²³",
+          "Environ 2,7 × 10¹²"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quelle est la masse molaire moyenne approximative de l'air sec ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Environ 29 g/mol",
+          "Environ 18 g/mol",
+          "Environ 32 g/mol",
+          "Environ 44 g/mol"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Lequel de ces gaz est plus dense que l'air à même température et même pression ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Le dioxyde de carbone",
+          "Le méthane",
+          "L'ammoniac",
+          "Le néon"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Dans la loi des gaz parfaits PV = nRT, que représente n ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "La quantité de gaz en moles",
+          "Le nombre d'atomes par molécule",
+          "La masse volumique du gaz",
+          "L'indice de réfraction"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quelle est la valeur approximative de la constante des gaz parfaits R ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Environ 8,314 J/(mol·K)",
+          "Environ 4,184 J/(mol·K)",
+          "Environ 9,81 J/(mol·K)",
+          "Environ 6,67 J/(mol·K)"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "La constante des gaz R est égale à la constante d'Avogadro multipliée par quelle autre constante ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "La constante de Boltzmann",
+          "La constante de Planck",
+          "La constante de Faraday",
+          "La constante de Stefan-Boltzmann"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle est la valeur approximative de la constante de Boltzmann ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Environ 1,38 × 10⁻²³ J/K",
+          "Environ 6,63 × 10⁻³⁴ J/K",
+          "Environ 1,60 × 10⁻¹⁹ J/K",
+          "Environ 5,67 × 10⁻⁸ J/K"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quel volume occupe une mole de gaz parfait à 0 °C et sous une atmosphère ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Environ 22,4 litres",
+          "Environ 24,5 litres",
+          "Environ 11,2 litres",
+          "Environ 44,8 litres"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Dans quelle unité faut-il exprimer la température T pour appliquer PV = nRT ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "En kelvins",
+          "En degrés Celsius",
+          "En degrés Fahrenheit",
+          "En degrés Réaumur"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "À 0 °C et 100 kPa, quel volume occupe environ une mole de gaz parfait ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Environ 22,7 litres",
+          "Environ 19,6 litres",
+          "Environ 25,9 litres",
+          "Environ 31,0 litres"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Dans quelles conditions les gaz réels suivent-ils le mieux la loi des gaz parfaits ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "À haute température et basse pression",
+          "À basse température et haute pression",
+          "À basse température et basse pression",
+          "À haute température et haute pression"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Qui inventa le baromètre à mercure en 1643 ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Evangelista Torricelli",
+          "Galilée",
+          "Blaise Pascal",
+          "Otto von Guericke"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quelle est la hauteur de la colonne de mercure soutenue par une atmosphère normale ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Environ 760 millimètres",
+          "Environ 76 millimètres",
+          "Environ 1 013 millimètres",
+          "Environ 300 millimètres"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "En 1648, qui porta un baromètre au sommet du puy de Dôme à la demande de Blaise Pascal ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Florin Périer",
+          "Marin Mersenne",
+          "René Descartes",
+          "Pierre de Fermat"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel savant allemand démontra la force de la pression atmosphérique avec les hémisphères de Magdebourg en 1654 ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Otto von Guericke",
+          "Johannes Kepler",
+          "Gottfried Leibniz",
+          "Athanasius Kircher"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Combien de pascals vaut une atmosphère normale ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Exactement 101 325 Pa",
+          "Exactement 100 000 Pa",
+          "Exactement 98 066 Pa",
+          "Exactement 76 000 Pa"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quelle unité, courante sur les cartes météo, vaut exactement un millibar ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "L'hectopascal",
+          "Le kilopascal",
+          "Le torr",
+          "Le décapascal"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "À combien de livres par pouce carré (psi) correspond environ une atmosphère normale ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Environ 14,7 psi",
+          "Environ 29,9 psi",
+          "Environ 32,0 psi",
+          "Environ 100 psi"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Que mesure un manomètre ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "La pression d'un fluide, souvent par rapport à l'atmosphère",
+          "L'humidité de l'air",
+          "La masse volumique d'un liquide",
+          "La vitesse d'un écoulement gazeux"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Au niveau de la mer, un manomètre de pneu indique 2 bars. Quelle est environ la pression absolue dans le pneu ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Environ 3 bars",
+          "Environ 2 bars",
+          "Environ 1 bar",
+          "Environ 4 bars"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Selon la loi de Dalton, la pression totale d'un mélange gazeux est égale à quoi ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "La somme des pressions partielles",
+          "Le produit des pressions partielles",
+          "La moyenne des pressions partielles",
+          "La pression du gaz le plus abondant"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quel chimiste flamand forgea le mot « gaz » au XVIIe siècle, à partir du grec chaos ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Jean-Baptiste van Helmont",
+          "Paracelse",
+          "Robert Boyle",
+          "Joseph Black"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Au sommet de l'Everest, quel pourcentage de l'air est environ de l'oxygène ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Toujours environ 21 %",
+          "Environ 7 %",
+          "Environ 14 %",
+          "Environ 1 %"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Selon la loi de Graham, la vitesse d'effusion d'un gaz est inversement proportionnelle à quoi ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "La racine carrée de sa masse molaire",
+          "Sa masse molaire",
+          "Le carré de sa masse molaire",
+          "Le cube de sa masse molaire"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Dans les mêmes conditions, combien de fois plus vite l'hélium s'effuse-t-il que le méthane ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Deux fois plus vite",
+          "Quatre fois plus vite",
+          "Seize fois plus vite",
+          "Aussi vite"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quel composé de l'uranium était utilisé dans les usines de diffusion gazeuse pour enrichir l'uranium ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "L'hexafluorure d'uranium",
+          "Le dioxyde d'uranium",
+          "Le tétrachlorure d'uranium",
+          "L'octaoxyde de triuranium"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Pourquoi un ballon de fête gonflé à l'hélium se dégonfle-t-il plus vite qu'un ballon identique gonflé à l'air ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Les petits atomes légers d'hélium traversent le caoutchouc plus vite",
+          "L'hélium réagit lentement avec le caoutchouc",
+          "L'hélium est plus lourd que l'air",
+          "L'hélium se condense à température ambiante"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "La loi de Henry relie la quantité de gaz dissous dans un liquide à quoi ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "La pression partielle de ce gaz au-dessus du liquide",
+          "La couleur du liquide",
+          "La profondeur du récipient",
+          "La masse molaire du liquide"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Pourquoi une bouteille de soda pétille-t-elle à l'ouverture ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "La baisse de pression réduit la solubilité du dioxyde de carbone",
+          "L'ouverture réchauffe la boisson",
+          "L'air qui entre réagit avec le sucre",
+          "La bouteille ne libère que de l'azote dissous"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quel gaz forme dans les tissus les bulles responsables de l'accident de décompression chez les plongeurs à l'air ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "L'azote",
+          "L'oxygène",
+          "Le dioxyde de carbone",
+          "L'argon"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Dans quel ouvrage de 1738 Daniel Bernoulli expliqua-t-il la pression des gaz par les chocs de particules en mouvement ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Hydrodynamica",
+          "Principia",
+          "Opticks",
+          "Ars Conjectandi"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quel savant vit en 1845 son mémoire sur la théorie cinétique refusé par la Royal Society, avant que Lord Rayleigh ne l'exhume en 1892 ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "John James Waterston",
+          "John Herapath",
+          "Thomas Young",
+          "Michael Faraday"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Selon la théorie cinétique, qu'est-ce qui produit la pression qu'un gaz exerce sur son récipient ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Les chocs des molécules qui rebondissent sur les parois",
+          "La répulsion entre molécules voisines",
+          "Le poids du gaz qui appuie",
+          "La chaleur rayonnée par les molécules"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Dans le modèle cinétique du gaz parfait, comment les chocs entre molécules sont-ils traités ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Comme parfaitement élastiques",
+          "Comme parfaitement inélastiques",
+          "Comme collants, formant des paires",
+          "Comme des réactions chimiques"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Dans le modèle du gaz parfait, que suppose-t-on des forces entre molécules en dehors des chocs ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Elles sont négligeables",
+          "Elles sont fortement attractives",
+          "Elles croissent avec la distance",
+          "Elles dépendent de la forme du récipient"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Dans le modèle du gaz parfait, quelle est la taille du volume propre des molécules par rapport à celui du récipient ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Négligeable",
+          "Environ la moitié",
+          "Environ un dixième",
+          "Égale"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Qui introduisit en 1858 la notion de libre parcours moyen, en réponse à l'objection selon laquelle les molécules d'un gaz devraient se répandre bien plus vite ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Rudolf Clausius",
+          "James Clerk Maxwell",
+          "Ludwig Boltzmann",
+          "Hermann von Helmholtz"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Que mesure le libre parcours moyen d'une molécule de gaz ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "La distance moyenne parcourue entre deux chocs",
+          "L'écart moyen entre molécules voisines",
+          "Le diamètre de la molécule",
+          "La distance parcourue en une seconde"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel est environ le libre parcours moyen des molécules de l'air au niveau de la mer ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Environ 70 nanomètres",
+          "Environ 70 micromètres",
+          "Environ 70 millimètres",
+          "Environ 70 picomètres"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Pourquoi un parfum met-il du temps à traverser une pièce sans courant d'air, alors que ses molécules filent à des centaines de mètres par seconde ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Elles subissent sans cesse des chocs et suivent des trajets en zigzag",
+          "Les molécules de parfum sont bien plus lentes que celles de l'air",
+          "Les courants d'air les repoussent toujours",
+          "Elles doivent d'abord se condenser sur les murs"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel physiologiste allemand formula les lois de la diffusion en 1855 ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Adolf Fick",
+          "Emil du Bois-Reymond",
+          "Carl Ludwig",
+          "Rudolf Virchow"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "En quelle année James Clerk Maxwell publia-t-il pour la première fois sa distribution des vitesses moléculaires ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "En 1860",
+          "En 1738",
+          "En 1827",
+          "En 1905"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Dans la distribution de Maxwell-Boltzmann, comment se classent les trois vitesses caractéristiques ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La plus probable < la moyenne < la quadratique moyenne",
+          "La moyenne < la plus probable < la quadratique moyenne",
+          "La quadratique moyenne < la moyenne < la plus probable",
+          "Les trois sont égales"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quelle expression donne la vitesse quadratique moyenne de molécules de gaz de masse m ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "La racine carrée de 3kT/m",
+          "La racine carrée de 2kT/m",
+          "La racine carrée de 8kT/(πm)",
+          "La racine carrée de kT/(2m)"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quelle est l'énergie cinétique moyenne de translation d'une molécule de gaz parfait à la température absolue T ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Les trois demis de kT",
+          "La moitié de kT",
+          "Le double de kT",
+          "Les cinq demis de kT"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Dans un gaz parfait, l'énergie cinétique moyenne de translation des molécules ne dépend que de quoi ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "La température absolue",
+          "La masse molaire",
+          "La pression",
+          "Le volume"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "À même température, comment se comparent les vitesses moyennes des molécules d'hydrogène et d'oxygène ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "L'hydrogène est environ quatre fois plus rapide",
+          "L'oxygène est environ quatre fois plus rapide",
+          "L'hydrogène est environ seize fois plus rapide",
+          "Elles sont identiques"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quelle est environ la vitesse quadratique moyenne des molécules d'azote à température ambiante ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Environ 500 m/s",
+          "Environ 50 m/s",
+          "Environ 5 000 m/s",
+          "Environ 50 000 m/s"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Si la température absolue d'un gaz est multipliée par quatre, que devient la vitesse quadratique moyenne de ses molécules ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Elle double",
+          "Elle quadruple",
+          "Elle est multipliée par seize",
+          "Elle est divisée par deux"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quel théorème Ludwig Boltzmann établit-il en 1872 pour montrer que les chocs conduisent un gaz vers la distribution de Maxwell ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Le théorème H",
+          "Le théorème de Liouville",
+          "Le théorème du viriel",
+          "Le théorème de Noether"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel théorème attribue en moyenne une part égale d'énergie à chaque degré de liberté quadratique à l'équilibre thermique ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le théorème d'équipartition",
+          "Le théorème de fluctuation",
+          "Le théorème de Bernoulli",
+          "Le théorème de Carnot"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Pourquoi la Terre a-t-elle perdu dans l'espace presque tout l'hydrogène et l'hélium de son atmosphère ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Les molécules légères les plus rapides dépassent la vitesse de libération",
+          "La lumière solaire les transforme en eau",
+          "Ils coulent et se dissolvent dans les océans",
+          "La foudre les change en gaz plus lourds"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quelle est la capacité thermique molaire à volume constant d'un gaz parfait monoatomique ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Environ 12,5 J/(mol·K)",
+          "Environ 20,8 J/(mol·K)",
+          "Environ 29,1 J/(mol·K)",
+          "Environ 4,2 J/(mol·K)"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Pourquoi les gaz diatomiques proches de la température ambiante ont-ils une capacité thermique molaire à volume constant d'environ 5/2 R plutôt que 7/2 R ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Leurs vibrations sont gelées par des effets quantiques",
+          "Leurs molécules ne peuvent pas tourner",
+          "La moitié de leurs molécules se dissocient",
+          "Leurs atomes perdent leur énergie cinétique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Que compare l'indice adiabatique γ (gamma) d'un gaz ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La capacité thermique à pression constante à celle à volume constant",
+          "La capacité thermique à volume constant à celle à pression constante",
+          "La pression à la masse volumique",
+          "L'énergie interne à l'enthalpie"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quel est l'indice adiabatique γ d'un gaz parfait monoatomique comme l'argon ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Environ 1,67",
+          "Environ 1,40",
+          "Environ 1,33",
+          "Environ 1,10"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Pourquoi la capacité thermique d'un gaz est-elle plus grande à pression constante qu'à volume constant ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "À pression constante, le gaz fournit aussi un travail en se dilatant",
+          "La pression donne aux molécules des degrés de liberté supplémentaires",
+          "La pression augmente la masse des molécules",
+          "La chaleur fuit plus facilement à volume constant"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Pour une mole de gaz parfait, à quoi est égale la différence Cp − Cv ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "La constante des gaz R",
+          "La constante de Boltzmann k",
+          "Zéro",
+          "Le rapport γ"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quelle relation est vérifiée lors d'une transformation adiabatique réversible d'un gaz parfait ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "PV^γ reste constant",
+          "PV reste constant",
+          "P/V reste constant",
+          "V/T reste constant"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Sur un diagramme pression–volume, comment une adiabatique se compare-t-elle à une isotherme passant par le même point ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Elle est plus pentue",
+          "Elle est moins pentue",
+          "Elle est identique",
+          "Elle est horizontale"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Pourquoi le corps d'une pompe à vélo chauffe-t-il quand on pompe vigoureusement ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "La compression rapide élève la température de l'air",
+          "L'air intérieur se liquéfie et libère de la chaleur",
+          "Les molécules d'air se dissocient en atomes",
+          "Le pneu renvoie de la chaleur dans la pompe"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "De combien environ une masse d'air sec qui s'élève se refroidit-elle par kilomètre ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Environ 10 °C",
+          "Environ 1 °C",
+          "Environ 30 °C",
+          "Environ 100 °C"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle est environ la vitesse du son dans l'air sec à 20 °C ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Environ 343 m/s",
+          "Environ 1 235 m/s",
+          "Environ 3 000 m/s",
+          "Environ 100 m/s"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "La formule de Newton pour la vitesse du son donnait une valeur trop faible d'environ 15 %. Qui la corrigea en considérant les compressions comme adiabatiques ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Pierre-Simon Laplace",
+          "Joseph Fourier",
+          "Siméon Denis Poisson",
+          "Augustin Fresnel"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Dans un gaz parfait, comment la vitesse du son dépend-elle de la température ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Elle est proportionnelle à la racine carrée de la température absolue",
+          "Elle est proportionnelle à la température absolue",
+          "Elle ne dépend pas de la température",
+          "Elle diminue quand la température augmente"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Pourquoi inhaler de l'hélium rend-il la voix plus aiguë ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Le son va plus vite dans l'hélium, ce qui décale les résonances du conduit vocal",
+          "L'hélium fait vibrer les cordes vocales plus vite",
+          "L'hélium rétrécit la gorge",
+          "L'hélium absorbe tous les sons graves"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "En 1827, Robert Brown observa l'agitation de minuscules particules libérées par quoi ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Des grains de pollen",
+          "Des cellules sanguines",
+          "De la fumée de charbon",
+          "Des gouttelettes de lait"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "En quelle année Albert Einstein publia-t-il sa théorie du mouvement brownien ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "En 1905",
+          "En 1827",
+          "En 1916",
+          "En 1926"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quel physicien polonais élabora indépendamment une théorie du mouvement brownien en 1906 ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Marian Smoluchowski",
+          "Max Planck",
+          "Niels Bohr",
+          "Arnold Sommerfeld"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Dans la théorie d'Einstein, le déplacement quadratique moyen d'une particule brownienne croît proportionnellement à quoi ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Au temps écoulé",
+          "Au carré du temps",
+          "Au cube du temps",
+          "À la masse de la particule"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "L'article d'Einstein de 1905 sur le mouvement brownien proposait un moyen de déterminer quelle constante ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "La constante d'Avogadro",
+          "La vitesse de la lumière",
+          "La constante gravitationnelle",
+          "La constante de structure fine"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Pour quels travaux Johannes Diderik van der Waals reçut-il le prix Nobel de physique 1910 ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Son équation d'état des gaz et des liquides",
+          "La liquéfaction de l'hélium",
+          "La découverte de l'argon",
+          "La mesure des molécules aux rayons X"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Dans l'équation de van der Waals, que corrige la constante a ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "L'attraction entre les molécules",
+          "La vitesse du son dans le gaz",
+          "La masse du récipient",
+          "La charge électrique du gaz"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quelle était la nationalité de van der Waals, qui présenta son équation d'état dans sa thèse de 1873 ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Néerlandaise",
+          "Allemande",
+          "Belge",
+          "Danoise"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quelle est la valeur du facteur de compressibilité Z = PV/(nRT) pour un gaz parfait ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Exactement un",
+          "Exactement zéro",
+          "Exactement γ",
+          "Exactement R"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Qu'est-ce que la température de Boyle d'un gaz réel ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "La température où il se comporte presque en gaz parfait à basse pression",
+          "La température où il se liquéfie",
+          "La température où il se décompose",
+          "La température de son point d'ébullition"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quand un gaz parfait se détend librement dans le vide à l'intérieur d'une enceinte isolée, que devient sa température ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Elle reste la même",
+          "Elle chute fortement",
+          "Elle augmente",
+          "Elle tombe au zéro absolu"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Dans les expériences de Joule et Thomson des années 1850, à travers quoi le gaz était-il forcé pour observer sa variation de température ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Un bouchon poreux",
+          "Une turbine en rotation",
+          "Un serpentin chauffé",
+          "Un champ magnétique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Lequel de ces gaz se réchauffe au lieu de se refroidir lors d'une détente à partir de la température ambiante, car il est au-dessus de sa température d'inversion ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "L'hydrogène",
+          "L'azote",
+          "L'oxygène",
+          "Le dioxyde de carbone"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quel ingénieur allemand utilisa l'effet Joule-Thomson pour liquéfier l'air à l'échelle industrielle en 1895 ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Carl von Linde",
+          "Werner von Siemens",
+          "Gottlieb Daimler",
+          "Fritz Haber"
         ]
       }
     ]

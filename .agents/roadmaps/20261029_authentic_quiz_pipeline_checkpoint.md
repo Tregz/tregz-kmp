@@ -1,4 +1,4 @@
-# Authentic Quiz Pipeline Checkpoint (303 / 1,610)
+# Authentic Quiz Pipeline Checkpoint (316 / 1,610)
 
 ## Date & Session
 - **Date**: 2026-11-20 (previous updates 2026-11-19, 2026-11-18, 2026-11-05, 2026-11-04, 2026-11-03, 2026-11-02, 2026-11-01, 2026-10-29)
@@ -7,9 +7,9 @@
 - **Artifact**: `authentic-quiz-pipeline.md`
 
 ## 1. Checkpoint Status
-- **Total Authentic Quizzes Checkpointed**: **303 / 1,610**
+- **Total Authentic Quizzes Checkpointed**: **316 / 1,610**
 - **Geography Checkpoint**: **230 / 230** (geography complete).
-- **Science Checkpoint**: **70 / 230** (topics 1–70 complete).
+- **Science Checkpoint**: **83 / 230** (topics 1–74, 77 and 79–86 complete; 75, 76, 78 blocked).
 - **History**: 1 / 230, **Cinema**: 2 / 230, **Music**: 0 / 230, **Literature**: 0 / 230, **Pop-Culture**: 0 / 230.
 - **Manifest Location**: `functions/scripts/seeds/.authentic-manifest.json`
 - **Catalog Source**: `functions/scripts/catalog-detailed.json`
@@ -90,7 +90,12 @@
 - **Science #63–70 (Completed 2026-11-20, uncommitted)**: coral-reefs (EN 22%, FR 23%), ornithology (16/18), herpetology (23/18), ichthyology (20/24), mammalian-biology (23/24), scientific-method (19/18), scientific-instruments (22/27), nobel-physics (28/25). Review fixes: polywater FR « L'eau polymérique (polywater) », cyclotron FR « Les « dees » », and a Nobel question that gave away another (first prize "what for" vs "who") replaced with the Oslo Peace Prize. Coral reefs and ichthyology both dropped clownfish sex change, cleaner-wrasse mirror test and remora disc, so none of the three is asked now.
 - **Exporter fix (2026-11-20, deployed)**: French pages use `nameFr` (seed, then catalog). Template-copy risk: `inorganic-coordination-complexes` shipped with the Periodic Table names; the brief now requires setting `name`/`nameFr` before the first run. Check `dup names` across seeds after each batch.
 
-- **Immediate Next Batch in Science (#71–78 from catalog-detailed.json)**: nobel-laureates-in-chemistry-discoveries, nobel-laureates-in-physiology-and-medicine, quantum-electrodynamics-and-feynman-diagrams, spectroscopy-and-atomic-emission-spectra, crispr-cas9-and-genome-editing, recombinant-dna-and-gene-cloning, epidemiology-and-pandemic-models, infectious-pathology-and-vaccine-design. QED, CRISPR and the Nobel topics heavily overlap existing seeds: extract all existing "Nobel"/topic inquiries first and give strict SCOPE/OUT lines.
+- **Science #71–78 (2026-11-20, uncommitted)**: nobel-chemistry (EN 25%, FR 23%), nobel-medicine (18/18), qed-feynman (21/24), spectroscopy (24/22), epidemiology (24/26) are authentic.
+- **Blocked topics (need a decision)**: #75 `crispr-cas9-and-genome-editing`, #76 `recombinant-dna-and-gene-cloning` and #78 `infectious-pathology-and-vaccine-design` were each stopped by a safety classifier mid-authoring. No files were written; the placeholder seeds remain and are not in the authentic manifest. Do not re-dispatch to work around the block; decide with the user whether to drop, replace or reframe these catalog topics. Later catalog topics in the same area (two more CRISPR entries, synthetic biology/gene drives, microbial genomics, and similar) will likely hit the same block.
+
+- **Science #79–86 (2026-11-20, uncommitted)**: forensic-chemistry (EN 21%, FR 20%), polymer-chemistry (19/19), electrochemistry-batteries (22/20), kinetic-gas-theory (28/30), astronomical-observatories (26/28), radio-astronomy-pulsars (25/25), hydrothermal-vents (16/16), glaciology-ice-cores (22/22). A cross-seed scan (word Jaccard ≥0.3 with the same answer, or ≥0.6) found ~27 repeats of facts in other authentic seeds (spectroscopy, astrophysics, nobel-chemistry/physics, gravitational-waves, dark-matter, atacama, canary, puerto-rico); agents replaced them plus ~30 more they found themselves (observatories 21, radio 26 questions changed). Lesson: give each agent the overlap seeds found by grepping key terms across ALL authentic seeds, not just same-topic slugs.
+
+- **Immediate Next Batch in Science (#87–94)**: soil-science-and-nutrient-cycles, symbiotic-mutualism-and-commensalism, evolutionary-mimicry-and-crypsis, circadian-clock-and-biological-rhythms, sensory-physiology-photoreception-and-cochlea, epigenetic-methylation-and-histones, particle-accelerators-and-synchrotrons, nonlinear-dynamics-and-chaos-theory.
 
 - **Brief**: the per-topic authoring brief lives in the session scratchpad (`brief.md`); template script for science is `authoring/periodic-table.js`.
 

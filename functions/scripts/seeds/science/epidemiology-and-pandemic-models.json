@@ -1,1106 +1,1111 @@
 {
   "name": "Epidemiology & Pandemic Models",
+  "nameFr": "Épidémiologie et Modèles Pandémiques",
   "slug": "epidemiology-and-pandemic-models",
   "category": "science",
+  "tags": [
+    "medicine",
+    "epidemiology"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.649Z",
+  "created_at": "2026-11-21T00:06:08.099Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "The Greek roots of the word 'epidemic' literally mean what?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Upon the people",
+        "Under the skin",
+        "Against the body",
+        "Across the sea"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "In epidemiology, what does incidence measure?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "New cases arising in a population over a period",
+        "All existing cases at a single moment",
+        "Deaths among people already diagnosed with the disease",
+        "The share of people ever vaccinated"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which measure gives the proportion of a population living with a disease at a given time?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Prevalence",
+        "Incidence",
+        "Attack rate",
+        "Case fatality rate"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "In a food-poisoning outbreak, what is the share of people who ate a dish and then fell ill called?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "The attack rate",
+        "The mortality rate",
+        "The point prevalence",
+        "The serial interval"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Why is the infection fatality rate usually lower than the case fatality rate?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "It also counts mild and undiagnosed infections",
+        "It only counts deaths that occur in hospital wards",
+        "It excludes elderly patients",
+        "It is measured after vaccination"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Which term describes a disease constantly present at a stable baseline level in a region?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Endemic",
+        "Epidemic",
+        "Pandemic",
+        "Sporadic"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What chiefly distinguishes a pandemic from an epidemic?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Its spread across several countries or continents",
+        "A higher case fatality rate",
+        "Being caused by a brand-new, never-seen-before virus",
+        "Lasting for more than one year"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Which term, coined by anthropologist Merrill Singer, describes epidemics that interact and worsen each other in a population?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "A syndemic",
+        "An infodemic",
+        "An endemic",
+        "A panzootic"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "What did the WHO call the overabundance of information, including misinformation, that accompanied COVID-19?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "An infodemic",
+        "A syndemic",
+        "A data storm",
+        "A rumour cascade"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Comparing all deaths in a period with the number expected from previous years measures what?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Excess mortality",
+        "Case fatality",
+        "Life expectancy",
+        "Crude birth rate"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "The 'Patient Zero' label given to Gaëtan Dugas in early AIDS research arose from a misreading of what?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The letter O, for 'Outside California'",
+        "A hospital room number",
+        "A blood sample code",
+        "His seat position on an airline passenger list"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "What does the basic reproduction number R0 represent?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Average secondary cases from one case in a fully susceptible population",
+        "The number of days a patient remains contagious after symptoms appear",
+        "The share of a population already infected",
+        "The number of deaths per hundred cases"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "When the effective reproduction number Rt stays below 1, what happens to an epidemic?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "It shrinks over time",
+        "It grows exponentially",
+        "It stays exactly stable",
+        "It becomes endemic at once"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Seasonal influenza typically has a basic reproduction number of roughly what?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "About 1.3",
+        "About 4",
+        "About 8",
+        "About 15"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Early estimates put the R0 of the original SARS-CoV-2 strain at roughly what?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "About 2 to 3",
+        "About 0.5",
+        "About 10 to 12",
+        "About 20"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Which expression gives the classic herd immunity threshold from R0?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "One minus one divided by R0",
+        "R0 minus one",
+        "One divided by R0",
+        "R0 divided by two"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "By the classic formula, what share of a population must be immune if R0 equals 4?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "About 75 percent",
+        "About 25 percent",
+        "About 40 percent",
+        "About 95 percent"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "What is the time between symptom onset in one case and symptom onset in the person they infect called?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "The serial interval",
+        "The generation time",
+        "The incubation period",
+        "The latent period"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What is the time between the infection of one person and the infection of someone they pass it to called?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "The generation time",
+        "The serial interval",
+        "The doubling time",
+        "The window period"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "In epidemiology, what is the period from infection until a person becomes infectious called?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "The latent period",
+        "The incubation period",
+        "The prodromal phase",
+        "The convalescent phase"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "When the latent period is shorter than the incubation period, what becomes possible?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Presymptomatic transmission",
+        "Lifelong immunity",
+        "Antigenic shift",
+        "Vertical transmission"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "In outbreak models, what does a low dispersion parameter k indicate?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "A few cases cause most of the transmission",
+        "Every case infects roughly the same number of other people",
+        "The pathogen is spread only by insects",
+        "The epidemic has already peaked"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What is the aim of backward contact tracing?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Finding who infected a case and whom else that source infected",
+        "Tracing a patient's contacts for the next two weeks",
+        "Checking whether a vaccine still works",
+        "Reconstructing a virus's evolutionary tree"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "How does contact tracing mainly lower the effective reproduction number?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "By isolating infected contacts before they pass it on",
+        "By making the circulating virus progressively less virulent",
+        "By shortening the incubation period",
+        "By raising natural immunity"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Mary Mallon, the healthy carrier nicknamed 'Typhoid Mary', worked in New York as what?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "A cook",
+        "A nurse",
+        "A milkmaid",
+        "A schoolteacher"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "In 1760, which mathematician calculated the gains from smallpox inoculation, founding mathematical epidemiology?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "Daniel Bernoulli",
+        "Leonhard Euler",
+        "Pierre-Simon Laplace",
+        "Jean le Rond d'Alembert"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Bernoulli estimated that eliminating smallpox deaths would raise life expectancy at birth by about how much?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "About three years",
+        "About three months",
+        "About fifteen years",
+        "About thirty years"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Which Nobel laureate built early mathematical models showing malaria could be controlled without killing every mosquito?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Ronald Ross",
+        "Patrick Manson",
+        "Alphonse Laveran",
+        "Walter Reed"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Which pair of Scottish researchers published the SIR compartmental epidemic model in 1927?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "William Kermack and Anderson McKendrick",
+        "Ronald Ross and Hilda Hudson",
+        "Lowell Reed and Wade Hampton Frost",
+        "Alfred Lotka and Vito Volterra"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "In the SIR model, what does the R compartment stand for?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Removed or recovered",
+        "Reinfected",
+        "Reported",
+        "Resistant mutants"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which compartment does the SEIR model add to SIR?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Exposed, infected but not yet infectious",
+        "Eradicated, permanently cleared",
+        "Elderly, at higher risk",
+        "Escaped, lost to follow-up"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "In a simple SIR epidemic, why does the outbreak die out before everyone has been infected?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Susceptible people become too few to sustain transmission",
+        "The pathogen always mutates into a harmless form after a few weeks",
+        "Infected people stop moving around",
+        "Seasonal weather always kills the pathogen"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Which chain-binomial epidemic model was developed at Johns Hopkins University in the late 1920s?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "The Reed–Frost model",
+        "The Lotka–Volterra model",
+        "The Hardy–Weinberg model",
+        "The Gompertz model"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Which pair wrote the 1991 classic 'Infectious Diseases of Humans: Dynamics and Control'?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Roy Anderson and Robert May",
+        "Neil Ferguson and Christl Donnelly",
+        "Richard Doll and Richard Peto",
+        "Paul Ehrlich and John Holdren"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What was the main goal of 'flattening the curve' in 2020?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Keeping hospital demand below capacity",
+        "Eliminating the virus from the country within a few weeks",
+        "Reaching herd immunity faster",
+        "Reducing the number of tests"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "By the rule of 70, cases growing by 7 percent a day double in about how long?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "About ten days",
+        "About seven days",
+        "About a month",
+        "About seventy days"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "If cases double every three days, by roughly how much do they multiply in 30 days?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "About a thousandfold",
+        "About tenfold",
+        "About a hundredfold",
+        "About a millionfold"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "Which epidemiologist led Imperial College's 'Report 9' of March 2020, which influenced UK lockdown policy?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Neil Ferguson",
+        "Chris Whitty",
+        "Patrick Vallance",
+        "Sunetra Gupta"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Report 9 projected roughly how many deaths in Great Britain in a scenario with no control measures at all?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "About half a million",
+        "About 20,000",
+        "About 50,000",
+        "About five million"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "What is an epidemic curve a histogram of?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Cases by date of symptom onset",
+        "Deaths by age group",
+        "Vaccine doses administered by region",
+        "Tests by laboratory"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "A single sharp rise and fall within about one incubation period on an epidemic curve suggests what?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "A point-source outbreak",
+        "A propagated outbreak",
+        "An endemic disease",
+        "A seasonal cycle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "An epidemic curve with successive waves spaced about one serial interval apart suggests what?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Person-to-person propagated spread",
+        "A single contaminated meal",
+        "A continuous polluted water source",
+        "A laboratory reporting error"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which study design follows exposed and unexposed groups forward in time to compare how often disease develops?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "A cohort study",
+        "A case-control study",
+        "A cross-sectional survey",
+        "A case report"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "In which year did the Framingham Heart Study begin in Massachusetts?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "In 1948",
+        "In 1928",
+        "In 1965",
+        "In 1978"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Which now-common medical term was popularised by Framingham researchers in a 1961 paper?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Risk factor",
+        "Herd immunity",
+        "Evidence-based medicine",
+        "Placebo effect"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Which famous cohort study, begun in 1951, followed the smoking habits and deaths of British physicians?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "The British Doctors Study",
+        "The Whitehall Study",
+        "The Nurses' Health Study",
+        "The Framingham Heart Study"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What did the Whitehall studies of British civil servants famously reveal?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Health worsens step by step with lower job grade",
+        "Desk work protects against heart disease",
+        "Senior officials die younger than clerks",
+        "Salary has no link with health"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Which study design compares people who have a disease with people who do not, looking back at past exposures?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "A case-control study",
+        "A cohort study",
+        "A randomised trial",
+        "An ecological study"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "For which situation are case-control studies particularly efficient?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Studying rare diseases",
+        "Measuring incidence directly",
+        "Testing new drugs",
+        "Following exposures for decades"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Which measure of association is typically reported by a case-control study?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "The odds ratio",
+        "The incidence rate",
+        "The number needed to treat",
+        "The attack rate"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which bias arises when cases remember past exposures differently from controls?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Recall bias",
+        "Survivorship bias",
+        "Lead-time bias",
+        "Publication bias"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "What is the error of drawing conclusions about individuals from group-level data called?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "The ecological fallacy",
+        "The gambler's fallacy",
+        "The sunk-cost fallacy",
+        "The Texas sharpshooter fallacy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "In a cohort study, what is the ratio of the risk in the exposed group to the risk in the unexposed group called?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "The relative risk",
+        "The odds ratio",
+        "The attributable fraction",
+        "The absolute risk"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "If a drug cuts a risk from 2 percent to 1 percent, what is the relative risk reduction?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Fifty percent",
+        "One percent",
+        "Two percent",
+        "Ninety-nine percent"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "If a treatment lowers a risk from 2 percent to 1 percent, how many people must be treated to prevent one case?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "One hundred",
+        "Fifty",
+        "Ten",
+        "Two"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "The number needed to treat is the reciprocal of which quantity?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "The absolute risk reduction",
+        "The relative risk",
+        "The odds ratio",
+        "The prevalence"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Which bias makes employed populations look healthier than the general population in occupational studies?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "The healthy worker effect",
+        "The Hawthorne effect",
+        "The placebo effect",
+        "The halo effect"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Why can screening seem to lengthen survival even when it does not delay death?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Diagnosis simply happens earlier, a lead-time bias",
+        "Screened people always take more preventive medicines afterwards",
+        "Screening tests cure early tumours",
+        "Deaths are recorded later after screening"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "A test's sensitivity is the share of which group that it correctly identifies?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "People who truly have the disease",
+        "People who are truly healthy",
+        "All people who test positive",
+        "All people who test negative"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "Which property measures how well a test correctly clears people who do not have the disease?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Specificity",
+        "Sensitivity",
+        "Accuracy",
+        "Reliability"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "As a disease becomes rarer, what happens to a test's positive predictive value?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "It falls",
+        "It rises",
+        "It stays unchanged",
+        "It equals the sensitivity"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Ignoring how rare a disease is when interpreting a positive test result is known as what?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "The base-rate fallacy",
+        "The ecological fallacy",
+        "The conjunction fallacy",
+        "The hot-hand fallacy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What does a serosurvey estimate?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The share of people carrying antibodies from past infection or vaccination",
+        "The number of hospital beds available",
+        "The speed at which a circulating virus accumulates new mutations over time",
+        "The share of tests that come back positive today"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Which ancient treatise linking disease to climate, water and location is attributed to Hippocrates?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Airs, Waters, Places",
+        "De Materia Medica",
+        "The Canon of Medicine",
+        "Natural History"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Which London haberdasher analysed the Bills of Mortality in 1662, laying the foundations of demography?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "John Graunt",
+        "William Petty",
+        "Edmond Halley",
+        "Thomas Malthus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "In 1854, John Snow traced a cholera outbreak to a water pump in which London street?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Broad Street",
+        "Baker Street",
+        "Fleet Street",
+        "Oxford Street"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What did John Snow famously persuade the authorities to remove from the Broad Street pump?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Its handle",
+        "Its filter",
+        "Its lid",
+        "Its pipe"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Snow's 'Grand Experiment' compared homes supplied by the Lambeth company with those supplied by which water company?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Southwark and Vauxhall",
+        "Chelsea Waterworks",
+        "New River Company",
+        "East London Waterworks"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Which theory, holding that diseases spread through 'bad air', did John Snow challenge?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Miasma theory",
+        "Humoral theory",
+        "Germ theory",
+        "Spontaneous generation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Besides epidemiology, John Snow is remembered for giving chloroform to whom during childbirth?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Queen Victoria",
+        "Empress Eugénie",
+        "Queen Alexandra",
+        "Princess Charlotte"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which 2006 book by Steven Johnson tells the story of the Broad Street cholera outbreak?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The Ghost Map",
+        "The Hot Zone",
+        "The Great Influenza",
+        "Spillover"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Which statistician at England's General Register Office pioneered the routine analysis of causes of death in the 19th century?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "William Farr",
+        "Francis Galton",
+        "Karl Pearson",
+        "Edwin Chadwick"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Which type of chart did Florence Nightingale use in 1858 to show causes of death in the Crimean War?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "A polar area diagram",
+        "A box plot",
+        "A scatter plot",
+        "A Sankey diagram"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "What did Nightingale's diagrams show killed most British soldiers in the Crimean War?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Preventable infectious diseases",
+        "Wounds received in battle",
+        "Frostbite",
+        "Artillery fire"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "In 1858, Florence Nightingale became the first woman elected to which body?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The Royal Statistical Society",
+        "The Royal Society",
+        "The Royal College of Physicians",
+        "The British Medical Association"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "In the 1910s, Joseph Goldberger showed that pellagra was caused by what?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "A poor diet rather than an infection",
+        "A mosquito-borne parasite",
+        "Contaminated drinking water",
+        "An inherited gene"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "The word 'quarantine' comes from the Venetian term for a period of how many days?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Forty",
+        "Thirty",
+        "Fourteen",
+        "Ten"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which Adriatic city-state issued one of the first quarantine laws, in 1377?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Ragusa, now Dubrovnik",
+        "Venice",
+        "Genoa",
+        "Ancona"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What distinguishes quarantine from isolation?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Quarantine separates exposed people who are not yet sick",
+        "Quarantine applies only to animals",
+        "Isolation is always voluntary",
+        "Isolation must by law last exactly forty days in every country"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "Which Derbyshire village famously sealed itself off during the plague of 1665–1666?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Eyam",
+        "Bakewell",
+        "Castleton",
+        "Hathersage"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Measures such as school closures, masks and physical distancing are grouped under which term?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Non-pharmaceutical interventions",
+        "Prophylactic treatments",
+        "Passive immunisation",
+        "Antiviral therapy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "In 1918, which US city held a huge Liberty Loan parade and soon suffered a far deadlier flu surge than St Louis?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Philadelphia",
+        "Boston",
+        "Chicago",
+        "San Francisco"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "On which date is World Health Day held each year, marking the WHO's founding in 1948?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "On 7 April",
+        "On 1 December",
+        "On 24 March",
+        "On 25 April"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "What does the WHO acronym PHEIC stand for?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Public Health Emergency of International Concern",
+        "Pandemic Health Event in Countries",
+        "Primary Health Evaluation of Infectious Cases",
+        "Programme for Health Emergencies and Infection Control"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Under which legal instrument does the WHO declare a public health emergency of international concern?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "The International Health Regulations",
+        "The Geneva Conventions",
+        "The Ottawa Charter",
+        "The Alma-Ata Declaration"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Which outbreak prompted the first-ever PHEIC declaration, in 2009?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "The H1N1 swine flu pandemic",
+        "The West African Ebola epidemic",
+        "The Zika epidemic",
+        "The MERS outbreak"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "On which date did the WHO declare COVID-19 a public health emergency of international concern?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "On 30 January 2020",
+        "On 11 March 2020",
+        "On 31 December 2019",
+        "On 23 January 2020"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "What did WHO Director-General Tedros Adhanom Ghebreyesus announce about COVID-19 on 11 March 2020?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "That it could be characterised as a pandemic",
+        "That the emergency was over",
+        "That a first vaccine had been approved for emergency use",
+        "That it had become endemic"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Mpox was declared a public health emergency of international concern in 2022 and again in which year?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "In 2024",
+        "In 2019",
+        "In 2020",
+        "In 2023"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Which placeholder name did the WHO add to its list of priority diseases in 2018 for an unknown future pathogen?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Disease X",
+        "Pathogen Zero",
+        "Virus Omega",
+        "Agent Unknown"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which approach treats human, animal and environmental health as one interconnected system?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "One Health",
+        "Planetary Boundaries",
+        "Primary Health Care",
+        "Health in All Policies"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Roughly what share of known human infectious diseases are zoonotic?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "About 60 percent",
+        "About 10 percent",
+        "About 30 percent",
+        "About 95 percent"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Roughly what share of emerging infectious diseases in humans originate in animals?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "About 75 percent",
+        "About 5 percent",
+        "About 25 percent",
+        "About 45 percent"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "In which year did the Plague of Justinian first erupt, at Pelusium in Egypt?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "In 541",
+        "In 476",
+        "In 632",
+        "In 800"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "The Black Death of 1347–1351 is estimated to have killed roughly what share of Europe's population?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "About a third to a half",
+        "About a twentieth",
+        "About a tenth",
+        "About nine tenths"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "How many cholera pandemics are traditionally counted since 1817?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Seven",
+        "Three",
+        "Four",
+        "Twelve"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "The seventh cholera pandemic, caused by the El Tor biotype, began in 1961 in which country?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Indonesia",
+        "India",
+        "Papua New Guinea",
+        "Haiti"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "The 1918 influenza pandemic is commonly estimated to have killed roughly how many people worldwide?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "About 50 million",
+        "About 500,000",
+        "About 5 million",
+        "About 500 million"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What was unusual about the age pattern of deaths in the 1918 influenza pandemic?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Many victims were healthy young adults",
+        "Almost all victims were infants under one year old",
+        "Only people over 80 died",
+        "Children were the only survivors"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Which influenza subtype caused the 1957 'Asian flu' pandemic?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "H2N2",
+        "H3N2",
+        "H1N1",
+        "H5N1"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Que signifient littéralement les racines grecques du mot « épidémie » ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Sur le peuple",
+          "Sous la peau",
+          "Contre le corps",
+          "Au-delà de la mer"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "En épidémiologie, que mesure l'incidence ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Les nouveaux cas apparus dans une population sur une période",
+          "Tous les cas existants à un instant donné",
+          "Les décès parmi les personnes déjà diagnostiquées avec la maladie",
+          "La part des personnes déjà vaccinées"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle mesure donne la proportion d'une population atteinte d'une maladie à un moment donné ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La prévalence",
+          "L'incidence",
+          "Le taux d'attaque",
+          "La létalité"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Lors d'une toxi-infection alimentaire, comment appelle-t-on la part des personnes ayant mangé un plat puis étant tombées malades ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Le taux d'attaque",
+          "Le taux de mortalité",
+          "La prévalence ponctuelle",
+          "L'intervalle sériel"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Pourquoi le taux de létalité des infections est-il généralement inférieur au taux de létalité des cas confirmés ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Il compte aussi les infections bénignes et non diagnostiquées",
+          "Il ne compte que les décès survenus dans les services hospitaliers",
+          "Il exclut les patients âgés",
+          "Il est mesuré après la vaccination"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quel terme désigne une maladie présente en permanence à un niveau stable dans une région ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Endémique",
+          "Épidémique",
+          "Pandémique",
+          "Sporadique"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Qu'est-ce qui distingue principalement une pandémie d'une épidémie ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Sa diffusion à plusieurs pays ou continents",
+          "Une létalité plus élevée",
+          "Le fait d'être causée par un virus totalement nouveau et inconnu",
+          "Le fait de durer plus d'un an"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quel terme, forgé par l'anthropologue Merrill Singer, désigne des épidémies qui interagissent et s'aggravent mutuellement dans une population ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Une syndémie",
+          "Une infodémie",
+          "Une endémie",
+          "Une panzootie"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Comment l'OMS a-t-elle appelé la surabondance d'informations, y compris fausses, qui a accompagné la COVID-19 ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Une infodémie",
+          "Une syndémie",
+          "Une tempête de données",
+          "Une cascade de rumeurs"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Comparer l'ensemble des décès d'une période au nombre attendu d'après les années précédentes permet de mesurer quoi ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "La surmortalité",
+          "La létalité",
+          "L'espérance de vie",
+          "Le taux brut de natalité"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "L'étiquette de « patient zéro » attribuée à Gaëtan Dugas dans les premières recherches sur le sida vient d'une erreur de lecture de quoi ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "La lettre O, pour « hors de Californie »",
+          "Un numéro de chambre d'hôpital",
+          "Un code d'échantillon sanguin",
+          "Sa place sur une liste de passagers d'une compagnie aérienne"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Que représente le nombre de reproduction de base R0 ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Le nombre moyen de cas secondaires dus à un cas dans une population entièrement réceptive",
+          "Le nombre de jours pendant lesquels un patient reste contagieux après les symptômes",
+          "La part de la population déjà infectée",
+          "Le nombre de décès pour cent cas"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Lorsque le nombre de reproduction effectif Rt reste inférieur à 1, que devient une épidémie ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Elle régresse au fil du temps",
+          "Elle croît de façon exponentielle",
+          "Elle reste parfaitement stable",
+          "Elle devient aussitôt endémique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "La grippe saisonnière a généralement un nombre de reproduction de base d'environ combien ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Environ 1,3",
+          "Environ 4",
+          "Environ 8",
+          "Environ 15"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Les premières estimations situaient le R0 de la souche originelle du SARS-CoV-2 à environ combien ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Environ 2 à 3",
+          "Environ 0,5",
+          "Environ 10 à 12",
+          "Environ 20"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quelle expression donne le seuil classique d'immunité collective à partir de R0 ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Un moins un divisé par R0",
+          "R0 moins un",
+          "Un divisé par R0",
+          "R0 divisé par deux"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "D'après la formule classique, quelle part de la population doit être immunisée si R0 vaut 4 ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Environ 75 %",
+          "Environ 25 %",
+          "Environ 40 %",
+          "Environ 95 %"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Comment appelle-t-on le délai entre l'apparition des symptômes chez un cas et chez la personne qu'il a contaminée ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "L'intervalle sériel",
+          "Le temps de génération",
+          "La période d'incubation",
+          "La période de latence"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Comment appelle-t-on le délai entre l'infection d'une personne et celle de quelqu'un qu'elle contamine ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Le temps de génération",
+          "L'intervalle sériel",
+          "Le temps de doublement",
+          "La fenêtre sérologique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "En épidémiologie, comment appelle-t-on la période qui va de l'infection au début de la contagiosité ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "La période de latence",
+          "La période d'incubation",
+          "La phase prodromique",
+          "La phase de convalescence"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Lorsque la période de latence est plus courte que la période d'incubation, que devient-il possible ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "La transmission présymptomatique",
+          "L'immunité à vie",
+          "La cassure antigénique",
+          "La transmission verticale"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Dans les modèles épidémiques, qu'indique un faible paramètre de dispersion k ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Quelques cas provoquent l'essentiel des transmissions",
+          "Chaque cas contamine à peu près le même nombre d'autres personnes",
+          "L'agent n'est transmis que par des insectes",
+          "L'épidémie a déjà atteint son pic"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel est le but du traçage des contacts « à rebours » ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Trouver qui a contaminé un cas et qui d'autre cette source a contaminé",
+          "Suivre les contacts d'un patient pendant deux semaines",
+          "Vérifier qu'un vaccin reste efficace",
+          "Reconstruire l'arbre évolutif d'un virus"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Comment le traçage des contacts réduit-il principalement le nombre de reproduction effectif ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "En isolant les contacts infectés avant qu'ils ne transmettent",
+          "En rendant le virus en circulation progressivement moins virulent",
+          "En raccourcissant la période d'incubation",
+          "En renforçant l'immunité naturelle"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Mary Mallon, porteuse saine surnommée « Mary Typhoïde », exerçait quel métier à New York ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Cuisinière",
+          "Infirmière",
+          "Laitière",
+          "Institutrice"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "En 1760, quel mathématicien calcula les bénéfices de l'inoculation de la variole, fondant l'épidémiologie mathématique ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Daniel Bernoulli",
+          "Leonhard Euler",
+          "Pierre-Simon Laplace",
+          "Jean le Rond d'Alembert"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "De combien Bernoulli estima-t-il que supprimer les décès dus à la variole allongerait l'espérance de vie à la naissance ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "D'environ trois ans",
+          "D'environ trois mois",
+          "D'environ quinze ans",
+          "D'environ trente ans"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quel lauréat du prix Nobel construisit les premiers modèles mathématiques montrant qu'on pouvait maîtriser le paludisme sans tuer tous les moustiques ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Ronald Ross",
+          "Patrick Manson",
+          "Alphonse Laveran",
+          "Walter Reed"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quel duo de chercheurs écossais publia en 1927 le modèle épidémique à compartiments SIR ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "William Kermack et Anderson McKendrick",
+          "Ronald Ross et Hilda Hudson",
+          "Lowell Reed et Wade Hampton Frost",
+          "Alfred Lotka et Vito Volterra"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Dans le modèle SIR, que désigne le compartiment R ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Les retirés ou guéris",
+          "Les réinfectés",
+          "Les cas signalés",
+          "Les mutants résistants"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel compartiment le modèle SEIR ajoute-t-il au modèle SIR ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Les exposés, infectés mais pas encore contagieux",
+          "Les éradiqués, définitivement guéris",
+          "Les personnes âgées, plus à risque",
+          "Les perdus de vue"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Dans une épidémie SIR simple, pourquoi l'épidémie s'éteint-elle avant que tout le monde soit infecté ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Les personnes réceptives deviennent trop rares pour entretenir la transmission",
+          "L'agent mute toujours en une forme inoffensive au bout de quelques semaines",
+          "Les personnes infectées cessent de se déplacer",
+          "La météo saisonnière tue toujours l'agent"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quel modèle épidémique en chaîne binomiale fut développé à l'université Johns Hopkins à la fin des années 1920 ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Le modèle de Reed-Frost",
+          "Le modèle de Lotka-Volterra",
+          "Le modèle de Hardy-Weinberg",
+          "Le modèle de Gompertz"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quel duo a écrit en 1991 le classique « Infectious Diseases of Humans: Dynamics and Control » ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Roy Anderson et Robert May",
+          "Neil Ferguson et Christl Donnelly",
+          "Richard Doll et Richard Peto",
+          "Paul Ehrlich et John Holdren"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel était l'objectif principal d'« aplatir la courbe » en 2020 ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Maintenir la demande hospitalière sous la capacité",
+          "Éliminer le virus du pays en l'espace de quelques semaines",
+          "Atteindre plus vite l'immunité collective",
+          "Réduire le nombre de tests"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "D'après la règle de 70, des cas qui augmentent de 7 % par jour doublent en combien de temps environ ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Environ dix jours",
+          "Environ sept jours",
+          "Environ un mois",
+          "Environ soixante-dix jours"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Si les cas doublent tous les trois jours, par combien environ sont-ils multipliés en 30 jours ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Environ par mille",
+          "Environ par dix",
+          "Environ par cent",
+          "Environ par un million"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quel épidémiologiste dirigea le « rapport 9 » de l'Imperial College de mars 2020, qui influença la décision de confinement au Royaume-Uni ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Neil Ferguson",
+          "Chris Whitty",
+          "Patrick Vallance",
+          "Sunetra Gupta"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Combien de décès environ le rapport 9 projetait-il en Grande-Bretagne dans un scénario sans aucune mesure de contrôle ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Environ un demi-million",
+          "Environ 20 000",
+          "Environ 50 000",
+          "Environ cinq millions"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Une courbe épidémique est un histogramme de quoi ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Des cas selon la date d'apparition des symptômes",
+          "Des décès par tranche d'âge",
+          "Des doses de vaccin administrées par région",
+          "Des tests par laboratoire"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Une seule hausse brutale suivie d'une baisse en l'espace d'environ une période d'incubation sur une courbe épidémique évoque quoi ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Une épidémie à source ponctuelle",
+          "Une épidémie propagée",
+          "Une maladie endémique",
+          "Un cycle saisonnier"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Une courbe épidémique montrant des vagues successives espacées d'environ un intervalle sériel évoque quoi ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Une propagation de personne à personne",
+          "Un seul repas contaminé",
+          "Une source d'eau polluée en continu",
+          "Une erreur de déclaration du laboratoire"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel type d'étude suit dans le temps des groupes exposés et non exposés pour comparer la survenue d'une maladie ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Une étude de cohorte",
+          "Une étude cas-témoins",
+          "Une enquête transversale",
+          "Un rapport de cas"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "En quelle année l'étude cardiaque de Framingham a-t-elle commencé dans le Massachusetts ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "En 1948",
+          "En 1928",
+          "En 1965",
+          "En 1978"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quelle expression médicale aujourd'hui courante fut popularisée par les chercheurs de Framingham dans un article de 1961 ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Facteur de risque",
+          "Immunité collective",
+          "Médecine fondée sur les preuves",
+          "Effet placebo"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quelle célèbre étude de cohorte, lancée en 1951, suivit le tabagisme et la mortalité de médecins britanniques ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "La British Doctors Study",
+          "L'étude de Whitehall",
+          "La Nurses' Health Study",
+          "L'étude de Framingham"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Qu'ont révélé les études de Whitehall sur les fonctionnaires britanniques ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La santé se dégrade pas à pas avec le rang hiérarchique",
+          "Le travail de bureau protège du cœur",
+          "Les hauts fonctionnaires meurent plus jeunes que les employés",
+          "Le salaire n'a aucun lien avec la santé"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quel type d'étude compare des personnes malades à des personnes non malades en remontant vers leurs expositions passées ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Une étude cas-témoins",
+          "Une étude de cohorte",
+          "Un essai randomisé",
+          "Une étude écologique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Dans quelle situation les études cas-témoins sont-elles particulièrement efficaces ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "L'étude des maladies rares",
+          "La mesure directe de l'incidence",
+          "L'essai de nouveaux médicaments",
+          "Le suivi d'expositions sur des décennies"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quelle mesure d'association une étude cas-témoins rapporte-t-elle habituellement ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Le rapport de cotes",
+          "Le taux d'incidence",
+          "Le nombre de sujets à traiter",
+          "Le taux d'attaque"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel biais apparaît lorsque les cas se souviennent de leurs expositions passées différemment des témoins ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le biais de mémorisation",
+          "Le biais du survivant",
+          "Le biais d'avance au diagnostic",
+          "Le biais de publication"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Comment appelle-t-on l'erreur consistant à tirer des conclusions individuelles de données agrégées par groupe ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Le sophisme écologique",
+          "L'erreur du joueur",
+          "Le biais des coûts irrécupérables",
+          "Le sophisme du tireur d'élite texan"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Dans une étude de cohorte, comment appelle-t-on le rapport entre le risque des exposés et celui des non-exposés ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Le risque relatif",
+          "Le rapport de cotes",
+          "La fraction attribuable",
+          "Le risque absolu"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Si un médicament fait passer un risque de 2 % à 1 %, quelle est la réduction du risque relatif ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Cinquante pour cent",
+          "Un pour cent",
+          "Deux pour cent",
+          "Quatre-vingt-dix-neuf pour cent"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Si un traitement fait passer un risque de 2 % à 1 %, combien de personnes faut-il traiter pour éviter un cas ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Cent",
+          "Cinquante",
+          "Dix",
+          "Deux"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Le nombre de sujets à traiter est l'inverse de quelle quantité ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "La réduction absolue du risque",
+          "Le risque relatif",
+          "Le rapport de cotes",
+          "La prévalence"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quel biais fait paraître les travailleurs en meilleure santé que la population générale dans les études professionnelles ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "L'effet du travailleur en bonne santé",
+          "L'effet Hawthorne",
+          "L'effet placebo",
+          "L'effet de halo"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Pourquoi le dépistage peut-il sembler allonger la survie même s'il ne retarde pas le décès ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Le diagnostic est simplement plus précoce : c'est le biais d'avance au diagnostic",
+          "Les personnes dépistées prennent toujours davantage de médicaments préventifs ensuite",
+          "Les tests de dépistage guérissent les tumeurs précoces",
+          "Les décès sont enregistrés plus tard après dépistage"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "La sensibilité d'un test est la part de quel groupe qu'il identifie correctement ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Les personnes réellement malades",
+          "Les personnes réellement saines",
+          "Toutes les personnes testées positives",
+          "Toutes les personnes testées négatives"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quelle propriété mesure la capacité d'un test à écarter correctement les personnes non malades ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "La spécificité",
+          "La sensibilité",
+          "L'exactitude",
+          "La fiabilité"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quand une maladie devient plus rare, qu'arrive-t-il à la valeur prédictive positive d'un test ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Elle diminue",
+          "Elle augmente",
+          "Elle reste inchangée",
+          "Elle devient égale à la sensibilité"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Comment appelle-t-on le fait d'ignorer la rareté d'une maladie en interprétant un test positif ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "L'oubli de la fréquence de base",
+          "Le sophisme écologique",
+          "L'erreur de conjonction",
+          "L'illusion de la main chaude"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Qu'estime une enquête de séroprévalence ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La part des personnes porteuses d'anticorps après infection ou vaccination",
+          "Le nombre de lits d'hôpital disponibles",
+          "La vitesse à laquelle un virus en circulation accumule de nouvelles mutations",
+          "La part des tests positifs du jour"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quel traité antique reliant les maladies au climat, à l'eau et au lieu est attribué à Hippocrate ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Des airs, des eaux et des lieux",
+          "De materia medica",
+          "Le Canon de la médecine",
+          "Histoire naturelle"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel mercier londonien analysa les registres de mortalité (Bills of Mortality) en 1662, posant les bases de la démographie ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "John Graunt",
+          "William Petty",
+          "Edmond Halley",
+          "Thomas Malthus"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "En 1854, John Snow relia une épidémie de choléra à une pompe à eau située dans quelle rue de Londres ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Broad Street",
+          "Baker Street",
+          "Fleet Street",
+          "Oxford Street"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Qu'est-ce que John Snow persuada les autorités de retirer de la pompe de Broad Street ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Sa poignée",
+          "Son filtre",
+          "Son couvercle",
+          "Son tuyau"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "La « grande expérience » de Snow compara les foyers desservis par la compagnie Lambeth à ceux desservis par quelle compagnie des eaux ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Southwark and Vauxhall",
+          "Chelsea Waterworks",
+          "New River Company",
+          "East London Waterworks"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quelle théorie, selon laquelle les maladies se propagent par le « mauvais air », John Snow contesta-t-il ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "La théorie des miasmes",
+          "La théorie des humeurs",
+          "La théorie des germes",
+          "La génération spontanée"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Outre l'épidémiologie, John Snow est connu pour avoir administré du chloroforme lors d'un accouchement à qui ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "La reine Victoria",
+          "L'impératrice Eugénie",
+          "La reine Alexandra",
+          "La princesse Charlotte"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel livre de Steven Johnson paru en 2006 raconte l'épidémie de choléra de Broad Street ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "The Ghost Map",
+          "The Hot Zone",
+          "The Great Influenza",
+          "Spillover"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quel statisticien du General Register Office anglais fut pionnier de l'analyse systématique des causes de décès au XIXe siècle ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "William Farr",
+          "Francis Galton",
+          "Karl Pearson",
+          "Edwin Chadwick"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quel type de graphique Florence Nightingale utilisa-t-elle en 1858 pour montrer les causes de décès pendant la guerre de Crimée ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Un diagramme en aires polaires",
+          "Une boîte à moustaches",
+          "Un nuage de points",
+          "Un diagramme de Sankey"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Selon les diagrammes de Nightingale, qu'est-ce qui tua la plupart des soldats britanniques pendant la guerre de Crimée ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Des maladies infectieuses évitables",
+          "Les blessures reçues au combat",
+          "Les gelures",
+          "Les tirs d'artillerie"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "En 1858, Florence Nightingale devint la première femme élue au sein de quelle institution ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La Royal Statistical Society",
+          "La Royal Society",
+          "Le Royal College of Physicians",
+          "La British Medical Association"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Dans les années 1910, Joseph Goldberger montra que la pellagre était causée par quoi ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Une alimentation carencée et non une infection",
+          "Un parasite transmis par les moustiques",
+          "Une eau de boisson contaminée",
+          "Un gène héréditaire"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Le mot « quarantaine » vient du terme vénitien désignant une période de combien de jours ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Quarante",
+          "Trente",
+          "Quatorze",
+          "Dix"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelle cité-État de l'Adriatique promulgua l'une des premières lois de quarantaine, en 1377 ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Raguse, l'actuelle Dubrovnik",
+          "Venise",
+          "Gênes",
+          "Ancône"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Qu'est-ce qui distingue la quarantaine de l'isolement ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "La quarantaine sépare des personnes exposées qui ne sont pas encore malades",
+          "La quarantaine ne concerne que les animaux",
+          "L'isolement est toujours volontaire",
+          "L'isolement doit légalement durer exactement quarante jours partout"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quel village du Derbyshire s'isola volontairement lors de la peste de 1665-1666 ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Eyam",
+          "Bakewell",
+          "Castleton",
+          "Hathersage"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Les mesures comme la fermeture des écoles, le port du masque et la distanciation sont regroupées sous quel terme ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Les interventions non pharmaceutiques",
+          "Les traitements prophylactiques",
+          "L'immunisation passive",
+          "La thérapie antivirale"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "En 1918, quelle ville américaine organisa un immense défilé pour l'emprunt de la Liberté et subit bientôt une vague de grippe bien plus meurtrière que Saint-Louis ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Philadelphie",
+          "Boston",
+          "Chicago",
+          "San Francisco"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "À quelle date se tient chaque année la Journée mondiale de la santé, qui marque la fondation de l'OMS en 1948 ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Le 7 avril",
+          "Le 1er décembre",
+          "Le 24 mars",
+          "Le 25 avril"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Que désigne le sigle anglais PHEIC utilisé par l'OMS ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Une urgence de santé publique de portée internationale",
+          "Un événement sanitaire pandémique dans plusieurs pays",
+          "Une évaluation sanitaire primaire des cas infectieux",
+          "Un programme d'urgence et de contrôle des infections"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "En vertu de quel instrument juridique l'OMS déclare-t-elle une urgence de santé publique de portée internationale ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Le Règlement sanitaire international",
+          "Les conventions de Genève",
+          "La charte d'Ottawa",
+          "La déclaration d'Alma-Ata"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quelle épidémie donna lieu à la toute première déclaration d'urgence de santé publique de portée internationale, en 2009 ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "La pandémie de grippe porcine H1N1",
+          "L'épidémie d'Ebola en Afrique de l'Ouest",
+          "L'épidémie de Zika",
+          "La flambée de MERS"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "À quelle date l'OMS déclara-t-elle la COVID-19 urgence de santé publique de portée internationale ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le 30 janvier 2020",
+          "Le 11 mars 2020",
+          "Le 31 décembre 2019",
+          "Le 23 janvier 2020"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Qu'annonça le directeur général de l'OMS, Tedros Adhanom Ghebreyesus, au sujet de la COVID-19 le 11 mars 2020 ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Qu'elle pouvait être qualifiée de pandémie",
+          "Que l'urgence était terminée",
+          "Qu'un premier vaccin avait été autorisé en urgence",
+          "Qu'elle était devenue endémique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "La variole simienne (mpox) fut déclarée urgence de santé publique de portée internationale en 2022 puis de nouveau en quelle année ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "En 2024",
+          "En 2019",
+          "En 2020",
+          "En 2023"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quel nom générique l'OMS ajouta-t-elle en 2018 à sa liste de maladies prioritaires pour un futur agent pathogène inconnu ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "La maladie X",
+          "Le pathogène zéro",
+          "Le virus oméga",
+          "L'agent inconnu"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle approche considère la santé humaine, animale et environnementale comme un seul système interconnecté ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Une seule santé (One Health)",
+          "Les limites planétaires",
+          "Les soins de santé primaires",
+          "La santé dans toutes les politiques"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quelle part environ des maladies infectieuses humaines connues sont des zoonoses ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Environ 60 %",
+          "Environ 10 %",
+          "Environ 30 %",
+          "Environ 95 %"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quelle part environ des maladies infectieuses émergentes chez l'humain proviennent des animaux ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Environ 75 %",
+          "Environ 5 %",
+          "Environ 25 %",
+          "Environ 45 %"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "En quelle année la peste de Justinien éclata-t-elle d'abord à Péluse, en Égypte ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "En 541",
+          "En 476",
+          "En 632",
+          "En 800"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "On estime que la peste noire de 1347-1351 tua environ quelle part de la population européenne ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Environ un tiers à la moitié",
+          "Environ un vingtième",
+          "Environ un dixième",
+          "Environ neuf dixièmes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Combien de pandémies de choléra compte-t-on traditionnellement depuis 1817 ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Sept",
+          "Trois",
+          "Quatre",
+          "Douze"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "La septième pandémie de choléra, due au biotype El Tor, commença en 1961 dans quel pays ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "L'Indonésie",
+          "L'Inde",
+          "La Papouasie-Nouvelle-Guinée",
+          "Haïti"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "On estime couramment que la pandémie de grippe de 1918 tua environ combien de personnes dans le monde ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Environ 50 millions",
+          "Environ 500 000",
+          "Environ 5 millions",
+          "Environ 500 millions"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Qu'avait d'inhabituel la répartition par âge des décès lors de la pandémie de grippe de 1918 ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "De nombreuses victimes étaient de jeunes adultes en bonne santé",
+          "Presque toutes les victimes étaient des nourrissons de moins d'un an",
+          "Seules les personnes de plus de 80 ans moururent",
+          "Seuls les enfants survécurent"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quel sous-type de grippe provoqua la pandémie de « grippe asiatique » de 1957 ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "H2N2",
+          "H3N2",
+          "H1N1",
+          "H5N1"
         ]
       }
     ]

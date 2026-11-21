@@ -1,1106 +1,1111 @@
 {
   "name": "Spectroscopy & Atomic Emission Spectra",
+  "nameFr": "Spectroscopie et Spectres d'Émission Atomique",
   "slug": "spectroscopy-and-atomic-emission-spectra",
   "category": "science",
+  "tags": [
+    "chemistry",
+    "spectroscopy"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.648Z",
+  "created_at": "2026-11-21T00:06:08.029Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "What kind of spectrum does a glowing, hot, dense object such as a lamp filament produce?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "A continuous spectrum",
+        "A bright-line emission spectrum",
+        "A dark-line absorption spectrum",
+        "A single-colour spectrum"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "What does a hot, thin gas seen against a dark background produce?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Bright emission lines",
+        "A continuous rainbow",
+        "Dark absorption lines",
+        "No visible light at all"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What appears when light from a hot source passes through a cooler gas?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Dark absorption lines",
+        "Bright emission lines",
+        "A uniform dimming of all colours",
+        "A shift of the whole spectrum to red"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Which physicist formulated the three empirical laws describing continuous, emission and absorption spectra?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Gustav Kirchhoff",
+        "Joseph von Fraunhofer",
+        "Anders Ångström",
+        "Johann Balmer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Why are line spectra often described as the 'fingerprints' of the elements?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Each element emits its own unique set of wavelengths",
+        "All elements share the same pattern of lines",
+        "Lines only appear for metallic elements",
+        "Their brightness reveals the exact age and temperature of the sample"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Compared with the wavelengths a hot gas emits, at which wavelengths does the same gas absorb when it is cooler?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "At the same wavelengths",
+        "At exactly double the wavelengths",
+        "Only at infrared wavelengths",
+        "At random, unrelated wavelengths"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Isaac Newton borrowed the word 'spectrum' from Latin. What did the Latin word originally mean?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "An apparition or image",
+        "A bow or arch",
+        "A drop of rain",
+        "A broken light"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "In 1835, which French philosopher declared that we could never learn the chemical composition of the stars?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
+        "Auguste Comte",
+        "Voltaire",
+        "Henri Bergson",
+        "Jean-Paul Sartre"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which English scientist was the first to notice dark lines in the solar spectrum, in 1802?",
+      "options": [
+        "William Hyde Wollaston",
+        "William Herschel",
+        "Thomas Young",
+        "William Henry Fox Talbot"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How did Wollaston interpret the dark lines he saw in sunlight?",
+      "options": [
+        "As natural boundaries between the colours",
+        "As shadows of planets crossing the Sun",
+        "As traces of chemical elements",
+        "As flaws in his glass prism"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Joseph von Fraunhofer was trained in which trade before his spectral studies?",
+      "options": [
+        "Glassmaking and optics",
+        "Clock and instrument making",
+        "Printing",
+        "Pharmacy"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Besides prisms, which dispersing device did Fraunhofer pioneer to measure wavelengths precisely?",
+      "options": [
+        "The diffraction grating",
+        "The interferometer",
+        "The polarising filter",
+        "The photographic plate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "At which German university did Bunsen and Kirchhoff develop spectral analysis around 1859?",
+      "options": [
+        "Heidelberg",
+        "Göttingen",
+        "Freiburg im Breisgau",
+        "Leipzig"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why was the Bunsen burner so useful for studying the colours given off by elements?",
+      "options": [
+        "Its hot flame is almost colourless",
+        "It burns pure hydrogen",
+        "It produces ultraviolet light only",
+        "Its flame is perfectly white"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element did William Crookes discover spectroscopically in 1861, naming it after its bright green line?",
+      "options": [
+        "Thallium",
+        "Indium",
+        "Chromium",
+        "Praseodymium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Indium, discovered in 1863 by Reich and Richter, takes its name from what?",
+      "options": [
+        "An indigo line in its spectrum",
+        "The country where it was mined",
+        "The Latin word for 'hidden'",
+        "A blue mineral called indite"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "From which country did Anders Jonas Ångström, a founder of spectroscopy, come?",
+      "options": [
+        "Sweden",
+        "Norway",
+        "Denmark",
+        "Finland"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What length is one ångström?",
+      "options": [
+        "A ten-billionth of a metre",
+        "A millionth of a metre",
+        "A thousandth of a millimetre",
+        "A trillionth of a metre"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "During the solar eclipse of August 1868, in which country was Pierre Janssen observing when he saw a puzzling yellow line?",
+      "options": [
+        "India",
+        "Egypt",
+        "Peru",
+        "Japan"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which British astronomer, who also founded the journal Nature, proposed the name 'helium'?",
+      "options": [
+        "Norman Lockyer",
+        "William Huggins",
+        "Arthur Eddington",
+        "John Herschel"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The new solar line that revealed helium was labelled D3. Why?",
+      "options": [
+        "It lay close to the D1 and D2 lines of sodium",
+        "It was the third line found that day",
+        "It appeared only during a third eclipse",
+        "It was three times brighter than sodium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In 1895, William Ramsay first found helium on Earth by heating which uranium mineral?",
+      "options": [
+        "Cleveite",
+        "Pitchblende",
+        "Carnotite",
+        "Autunite"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Bright green lines in gaseous nebulae were once blamed on which hypothetical element?",
+      "options": [
+        "Nebulium",
+        "Coronium",
+        "Newtonium",
+        "Geocoronium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In 1927, Ira Bowen showed that the 'nebulium' lines actually come from what?",
+      "options": [
+        "Doubly ionised oxygen",
+        "Neutral helium",
+        "Ionised iron",
+        "Molecular hydrogen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why can 'forbidden lines' shine in nebulae but are almost never seen in laboratory gases?",
+      "options": [
+        "Nebular gas is so thin that collisions rarely de-excite the atoms",
+        "Nebulae are far hotter than any laboratory",
+        "Laboratory glass absorbs those colours",
+        "They need the gravity of a star"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The green 'coronium' line of the solar corona was eventually traced to which source?",
+      "options": [
+        "Highly ionised iron",
+        "Neutral sodium",
+        "Excited nitrogen",
+        "A new noble gas"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The common green glow of the aurora is mainly emitted by which atoms?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Neon",
         "Sodium"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "In which year did Johann Balmer publish his formula for the visible lines of hydrogen?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "In 1885",
+        "In 1859",
+        "In 1913",
+        "In 1802"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "On which energy level do the transitions of the Balmer series end?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "The second level",
+        "The first level",
+        "The third level",
+        "The fourth level"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "In which part of the spectrum does hydrogen's Lyman series lie?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The ultraviolet",
+        "The visible",
+        "The infrared",
+        "The X-ray region"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Hydrogen's Paschen series, ending on the third level, lies in which part of the spectrum?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "The infrared",
+        "The ultraviolet",
+        "The visible",
+        "The microwave region"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Which hydrogen series ends on the fifth energy level?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "The Pfund series",
+        "The Brackett series",
+        "The Humphreys series",
+        "The Balmer series"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "What is the approximate wavelength of the red hydrogen-alpha line?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "About 656 nanometres",
+        "About 486 nanometres",
+        "About 434 nanometres",
+        "About 589 nanometres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which electron jump in hydrogen produces the H-alpha line?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "From level 3 to level 2",
+        "From level 2 to level 1",
+        "From level 4 to level 2",
+        "From level 3 to level 1"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "What colour is H-beta, the second line of the Balmer series?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Blue-green",
+        "Deep red",
+        "Yellow",
+        "Violet"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "Why do many photographs of emission nebulae show a pinkish-red glow?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Hydrogen gas emits strongly in the H-alpha line",
+        "Dust reddens the light of distant stars",
+        "Camera sensors are blind to blue light",
+        "The nebulae are rich in iron oxide"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "What is the approximate wavelength of the Lyman-alpha line of hydrogen?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "About 122 nanometres",
+        "About 656 nanometres",
+        "About 1,875 nanometres",
+        "About 21 centimetres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "How many lines of the Balmer series are traditionally counted as clearly visible to the eye?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Four",
+        "Two",
+        "Seven",
+        "Twelve"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What happens to the lines of a hydrogen series as they approach shorter wavelengths?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "They crowd ever closer towards a limit",
+        "They spread further and further apart",
+        "They become evenly spaced",
+        "They switch from emission to absorption"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Johannes Rydberg, who generalised Balmer's formula in the late 1880s, was from which country?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Sweden",
+        "Switzerland",
+        "Germany",
+        "The Netherlands"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "In the Rydberg formula for hydrogen, the inverse wavelength is proportional to what?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "The difference of the inverse squares of two integers",
+        "The product of two prime numbers",
+        "The square root of the atomic mass",
+        "The sum of two consecutive integers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What is the approximate value of the Rydberg constant?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "About 1.097 × 10^7 per metre",
+        "About 6.626 × 10^-34 per metre",
+        "About 2.998 × 10^8 per metre",
+        "About 9.109 × 10^-31 per metre"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "For what is the Rydberg constant notable among the constants of physics?",
       "options": [
-        "Uranium",
+        "It is one of the most precisely measured",
+        "It changes slowly with the age of the universe",
+        "It was the first constant ever defined",
+        "It has never been measured directly"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How much energy is needed to ionise a hydrogen atom from its ground state?",
+      "options": [
+        "About 13.6 electronvolts",
+        "About 1,360 electronvolts",
+        "About 100 electronvolts",
+        "About 0.5 electronvolts"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The 'Pickering series', first thought to be hydrogen lines in a hot star, was later shown to come from what?",
+      "options": [
+        "Ionised helium",
+        "Neutral oxygen",
+        "Molecular hydrogen",
+        "Ionised calcium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What sets the energy of the photon emitted in an atomic transition?",
+      "options": [
+        "The energy difference between the two levels",
+        "The total energy of the upper level",
+        "The temperature of the gas",
+        "The speed of the atom"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Where did Bohr's 1913 model of the atom fail badly?",
+      "options": [
+        "Atoms with more than one electron",
+        "The visible lines of hydrogen",
+        "The ionisation energy of hydrogen",
+        "The Lyman series"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The Franck–Hertz experiment of 1914 confirmed discrete atomic energy levels using the vapour of which element?",
+      "options": [
+        "Mercury",
         "Sodium",
-        "Chlorine",
+        "Neon",
         "Hydrogen"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "What mainly causes the 'fine structure' splitting of atomic spectral lines?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Spin-orbit coupling and relativistic effects",
+        "Collisions between neighbouring atoms",
+        "The Doppler motion of the gas",
+        "Impurities in the spectrograph"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "The yellow sodium D line is in fact a close pair of lines. What is their approximate separation?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "About 0.6 nanometres",
+        "About 60 nanometres",
+        "About 6 nanometres",
+        "About 0.006 nanometres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which change inside a hydrogen atom produces the famous 21-centimetre radio line?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The electron's spin flips relative to the proton's",
+        "The electron drops from level 2 to level 1",
+        "The proton decays into a neutron",
+        "The atom captures a free electron"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "What is the approximate frequency of the 21-centimetre hydrogen line?",
       "options": [
-        "Uranium",
+        "About 1,420 megahertz",
+        "About 100 megahertz",
+        "About 9,192 megahertz",
+        "About 2,450 megahertz"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Dutch astronomer predicted the 21-centimetre hydrogen line in 1944?",
+      "options": [
+        "Hendrik van de Hulst",
+        "Jan Oort",
+        "Pieter Zeeman",
+        "Hendrik Antoon Lorentz"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which pair first detected the 21-centimetre line from space, at Harvard in 1951?",
+      "options": [
+        "Harold Ewen and Edward Purcell",
+        "Arno Penzias and Robert Wilson",
+        "Karl Jansky and Grote Reber",
+        "Antony Hewish and Jocelyn Bell"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why is the 21-centimetre line so useful for mapping the Milky Way's spiral arms?",
+      "options": [
+        "Its radio waves pass through interstellar dust",
+        "It is emitted only by young stars",
+        "It is visible to the naked eye",
+        "It reveals the positions of black holes"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Roughly how long would an isolated hydrogen atom wait, on average, before emitting a 21-centimetre photon?",
+      "options": [
+        "About ten million years",
+        "About one second",
+        "About one hundred years",
+        "About a billionth of a second"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What does the hydrogen diagram on the Pioneer plaques serve to define for an alien reader?",
+      "options": [
+        "Units of length and time",
+        "The location of the Moon",
+        "The chemical make-up of the probe",
+        "The date of launch"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which year did Pieter Zeeman observe spectral lines broadening and splitting in a magnetic field?",
+      "options": [
+        "In 1896",
+        "In 1859",
+        "In 1913",
+        "In 1927"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In 1908, George Ellery Hale used the Zeeman effect to discover what?",
+      "options": [
+        "Strong magnetic fields in sunspots",
+        "Helium atoms streaming in the solar wind",
+        "The rotation of the Milky Way",
+        "The expansion of the universe"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The so-called 'anomalous' Zeeman effect was finally explained by which property of the electron?",
+      "options": [
+        "Its spin",
+        "Its electric charge",
+        "Its rest mass",
+        "Its wave speed"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What splits spectral lines in the Stark effect, discovered in 1913?",
+      "options": [
+        "An electric field",
+        "A magnetic field",
+        "A gravitational field",
+        "A sound wave"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What causes the Doppler broadening of a spectral line?",
+      "options": [
+        "The random thermal motion of the emitting atoms",
+        "The expansion of the universe",
+        "Imperfections in the prism",
+        "The magnetic field of the Earth"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why does even a perfectly still, isolated atom produce a line of non-zero width?",
+      "options": [
+        "Its excited state has a finite lifetime",
+        "Its nucleus is always vibrating",
+        "Light always spreads out of a prism",
+        "Photons lose energy as they travel"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which kind of line broadening grows with the density of a gas, as atoms jostle each other more often?",
+      "options": [
+        "Pressure broadening",
+        "Natural broadening",
+        "Doppler broadening",
+        "Instrumental broadening"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What colour does sodium give to a flame?",
+      "options": [
+        "Yellow-orange",
+        "Pale lilac-purple",
+        "Crimson red",
+        "Apple green"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element gives a pale lilac flame?",
+      "options": [
+        "Potassium",
+        "Lithium",
+        "Barium",
+        "Strontium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which alkali metal gives a deep crimson flame?",
+      "options": [
+        "Lithium",
         "Sodium",
-        "Chlorine",
+        "Potassium",
+        "Caesium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element's salts are the classic source of bright red in fireworks?",
+      "options": [
+        "Strontium",
+        "Sodium",
+        "Barium",
+        "Potassium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Barium compounds give fireworks which colour?",
+      "options": [
+        "Green",
+        "Red",
+        "Blue",
+        "Yellow"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which metal gives a blue-green flame test?",
+      "options": [
+        "Copper",
+        "Calcium",
+        "Lithium",
+        "Potassium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What colour does calcium typically give in a flame test?",
+      "options": [
+        "Orange-red",
+        "Lilac",
+        "Bright green",
+        "Deep blue"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why do chemists view a potassium flame through blue cobalt glass?",
+      "options": [
+        "To block the yellow glare of sodium impurities",
+        "To make the flame burn hotter",
+        "To protect their eyes from ultraviolet",
+        "To turn the lilac colour into green"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which colour is notoriously the hardest to produce in fireworks?",
+      "options": [
+        "Blue",
+        "Red",
+        "Green",
+        "Orange"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Unlike coloured stars that rely on atomic emission, bright white firework sparks mainly come from what?",
+      "options": [
+        "Incandescent particles of burning metals such as magnesium",
+        "Neon gas trapped in the shell",
+        "Fluorescent dyes painted on the casing",
+        "Sodium vapour at low pressure"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why do colours look washed out or grey under low-pressure sodium street lamps?",
+      "options": [
+        "Their light is almost a single yellow wavelength",
+        "They emit mostly ultraviolet",
+        "Their light flickers too quickly for the eye to follow",
+        "They are far dimmer than the Moon"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why did astronomers favour low-pressure sodium lamps near observatories?",
+      "options": [
+        "Their narrow emission lines are easy to filter out",
+        "They produce no light above the horizon",
+        "They switch off automatically at night",
+        "They emit only infrared light"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In so-called 'neon' signs, which gas mixed with a little mercury vapour gives a blue glow?",
+      "options": [
+        "Argon",
+        "Neon",
+        "Nitrogen",
         "Hydrogen"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "In a fluorescent tube, what turns the ultraviolet emission of mercury vapour into visible light?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "A phosphor coating on the inside of the glass",
+        "A tungsten filament",
+        "A blue filter in the glass",
+        "A thin layer of neon gas"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "According to the Beer–Lambert law, absorbance is proportional to the concentration of a solution and what else?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "The path length of light through it",
+        "The temperature of the room",
+        "The colour of the container",
+        "The atomic number of the solvent"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "A sample with an absorbance of 1 lets roughly what share of the light through?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "About 10%",
+        "About 50%",
+        "About 1%",
+        "About 90%"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Atomic absorption spectroscopy was developed in the 1950s by Alan Walsh in which country?",
       "options": [
-        "Nitrogen",
+        "Australia",
+        "Canada",
+        "New Zealand",
+        "South Africa"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In atomic absorption spectroscopy, what light source is usually used for each element measured?",
+      "options": [
+        "A hollow cathode lamp made of that element",
+        "A broadband xenon arc lamp shared by all elements",
+        "A white LED",
+        "Direct sunlight"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which gas usually sustains the hot plasma in ICP spectrometers?",
+      "options": [
+        "Argon",
         "Oxygen",
-        "Iron",
-        "Gold"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Gold?",
-      "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Uranium?",
-      "options": [
-        "92",
-        "11",
-        "17",
-        "1"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
-      "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
-      "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Uranium?",
-      "options": [
-        "92",
-        "11",
-        "17",
-        "1"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
-      "options": [
-        "Chlorine",
-        "Hydrogen",
         "Helium",
-        "Carbon"
+        "Carbon dioxide"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "What does infrared absorption spectroscopy mainly probe in molecules?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "The vibrations of chemical bonds",
+        "The decay of atomic nuclei",
+        "The ionisation of inner electrons",
+        "The rotation of whole crystals"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "In which unit are infrared spectra usually plotted?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Reciprocal centimetres",
+        "Electronvolts",
+        "Hertz",
+        "Ångströms"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Roughly where does the 'fingerprint region' of an infrared spectrum lie?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Below about 1,500 reciprocal centimetres",
+        "Above about 3,000 reciprocal centimetres",
+        "Around 2,200 reciprocal centimetres",
+        "Below about 50 reciprocal centimetres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "A strong, sharp infrared absorption near 1,700 reciprocal centimetres usually signals which group?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "A carbonyl group",
+        "An amine group",
+        "A carbon–carbon single bond",
+        "A carbon–hydrogen bond"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Why do nitrogen and oxygen molecules not absorb infrared light as carbon dioxide does?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Their vibrations do not change their dipole moment",
+        "They are too heavy to vibrate",
+        "They absorb only radio waves",
+        "They break apart in infrared light"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "What distinguishes Raman scattering from ordinary Rayleigh scattering?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "The scattered photons gain or lose energy",
+        "The light is absorbed and never re-emitted",
+        "The scattered light is always polarised",
+        "The light speeds up inside the sample"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What are the Raman lines shifted to lower energy, or longer wavelength, called?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Stokes lines",
+        "Anti-Stokes lines",
+        "Fraunhofer lines",
+        "Balmer lines"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "How does phosphorescence differ from fluorescence?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "It keeps glowing after the light source is removed",
+        "It occurs only in metals",
+        "It emits shorter wavelengths than it absorbs",
+        "It requires an electric current"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Finding titanium white pigment in a painting supposedly made in 1700 suggests what?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "It was painted later: the pigment was only sold from the 1920s",
+        "The artist mixed his own experimental pigments from local minerals",
+        "The painting was cleaned with acid",
+        "The canvas came from Asia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which non-destructive technique is widely used to identify the elements in metal alloys and pigments by their characteristic X-rays?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "X-ray fluorescence",
+        "Carbon dating",
+        "Gas chromatography",
+        "Ultrasound imaging"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Many evidential breath-alcohol analysers measure ethanol using which technique?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Infrared absorption",
+        "Flame tests",
+        "X-ray diffraction",
+        "Nuclear magnetic resonance"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "A pulse oximeter estimates blood oxygen by shining which kinds of light through a finger?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Red and infrared",
+        "Ultraviolet and blue",
+        "Green and yellow",
+        "X-rays and gamma rays"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Which two physicists shared half of the 2005 Nobel Prize in Physics for laser-based precision spectroscopy, including the frequency comb?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "John L. Hall and Theodor Hänsch",
+        "Arthur Schawlow and Nicolaas Bloembergen",
+        "Charles Townes and Nikolay Basov",
+        "Steven Chu and William Phillips"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "The SI second is defined by a hyperfine transition of which atom?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Caesium-133",
+        "Rubidium-87",
+        "Hydrogen-1",
+        "Strontium-88"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "How many periods of the caesium-133 hyperfine radiation make up one second?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Exactly 9,192,631,770",
+        "Exactly 1,420,405,752",
+        "Exactly 6,834,682,611",
+        "Exactly 299,792,458"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "In which year was the second first defined using caesium atoms?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "In 1967",
+        "In 1889",
+        "In 1955",
+        "In 1983"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Which atoms are among the leading choices for the optical lattice clocks expected to redefine the second?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Iron?",
-      "options": [
-        "26",
-        "79",
-        "92",
-        "11"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
-      "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Helium?",
-      "options": [
-        "He",
-        "C",
-        "N",
-        "O"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Carbon?",
-      "options": [
-        "6",
-        "7",
-        "8",
-        "26"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
-      "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Helium?",
-      "options": [
-        "He",
-        "C",
-        "N",
-        "O"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Helium?",
-      "options": [
-        "2",
-        "6",
-        "7",
-        "8"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
-      "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
-      "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Helium?",
-      "options": [
-        "2",
-        "6",
-        "7",
-        "8"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
-      "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Iron?",
-      "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Chlorine?",
-      "options": [
-        "17",
-        "1",
-        "2",
-        "6"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
-      "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Iron?",
-      "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Uranium?",
-      "options": [
-        "92",
-        "11",
-        "17",
-        "1"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
-      "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
-      "options": [
-        "H",
-        "He",
-        "C",
-        "N"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Oxygen?",
-      "options": [
-        "8",
-        "26",
-        "79",
-        "92"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
-      "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
-      "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Helium?",
-      "options": [
-        "He",
-        "C",
-        "N",
-        "O"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Helium?",
-      "options": [
-        "2",
-        "6",
-        "7",
-        "8"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
-      "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Gold?",
-      "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Helium?",
-      "options": [
-        "2",
-        "6",
-        "7",
-        "8"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
-      "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
-      "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Sodium?",
-      "options": [
-        "11",
-        "17",
-        "1",
-        "2"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
-      "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
-      "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Uranium?",
-      "options": [
-        "92",
-        "11",
-        "17",
-        "1"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
-      "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Strontium and ytterbium",
+        "Magnesium and potassium",
+        "Helium and neon",
+        "Carbon and nitrogen"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel type de spectre produit un objet chaud et dense, comme le filament d'une lampe ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Un spectre continu",
+          "Un spectre de raies d'émission",
+          "Un spectre de raies d'absorption",
+          "Un spectre d'une seule couleur"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Que produit un gaz chaud et peu dense observé sur un fond sombre ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Des raies d'émission brillantes",
+          "Un arc-en-ciel continu",
+          "Des raies d'absorption sombres",
+          "Aucune lumière visible"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Qu'apparaît-il lorsque la lumière d'une source chaude traverse un gaz plus froid ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Des raies d'absorption sombres",
+          "Des raies d'émission brillantes",
+          "Un affaiblissement uniforme de toutes les couleurs",
+          "Un décalage de tout le spectre vers le rouge"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quel physicien formula les trois lois empiriques décrivant les spectres continus, d'émission et d'absorption ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Gustav Kirchhoff",
+          "Joseph von Fraunhofer",
+          "Anders Ångström",
+          "Johann Balmer"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Pourquoi les spectres de raies sont-ils souvent décrits comme les « empreintes digitales » des éléments ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Chaque élément émet son propre ensemble unique de longueurs d'onde",
+          "Tous les éléments partagent le même motif de raies",
+          "Les raies n'apparaissent que pour les métaux",
+          "Leur éclat révèle à lui seul l'âge exact et la température de l'échantillon"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Par rapport aux longueurs d'onde qu'un gaz chaud émet, à quelles longueurs d'onde le même gaz absorbe-t-il lorsqu'il est plus froid ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Aux mêmes longueurs d'onde",
+          "À des longueurs d'onde exactement doubles",
+          "Uniquement dans l'infrarouge",
+          "À des longueurs d'onde aléatoires et sans rapport"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Isaac Newton emprunta le mot « spectre » au latin. Que signifiait à l'origine le mot latin ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Une apparition ou image",
+          "Un arc ou une voûte",
+          "Une goutte de pluie",
+          "Une lumière brisée"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "En 1835, quel philosophe français déclara que nous ne pourrions jamais connaître la composition chimique des étoiles ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Auguste Comte",
+          "Voltaire",
+          "Henri Bergson",
+          "Jean-Paul Sartre"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel savant anglais fut le premier à remarquer des raies sombres dans le spectre solaire, en 1802 ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "William Hyde Wollaston",
+          "William Herschel",
+          "Thomas Young",
+          "William Henry Fox Talbot"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Comment Wollaston interpréta-t-il les raies sombres qu'il vit dans la lumière solaire ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Comme des frontières naturelles entre les couleurs",
+          "Comme des ombres de planètes passant devant le Soleil",
+          "Comme des traces d'éléments chimiques",
+          "Comme des défauts de son prisme"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Dans quel métier Joseph von Fraunhofer fut-il formé avant ses études des spectres ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "La verrerie et l'optique",
+          "L'horlogerie et la mécanique",
+          "L'imprimerie",
+          "La pharmacie"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Outre les prismes, quel dispositif dispersif Fraunhofer mit-il au point pour mesurer précisément les longueurs d'onde ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Le réseau de diffraction",
+          "L'interféromètre",
+          "Le filtre polarisant",
+          "La plaque photographique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Dans quelle université allemande Bunsen et Kirchhoff mirent-ils au point l'analyse spectrale vers 1859 ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Heidelberg",
+          "Göttingen",
+          "Freiburg im Breisgau",
+          "Leipzig"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Pourquoi le bec Bunsen était-il si utile pour étudier les couleurs émises par les éléments ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Sa flamme chaude est presque incolore",
+          "Il brûle de l'hydrogène pur",
+          "Il ne produit que de l'ultraviolet",
+          "Sa flamme est parfaitement blanche"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel élément William Crookes découvrit-il par spectroscopie en 1861, en le nommant d'après sa raie vert vif ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le thallium",
+          "L'indium",
+          "Le chrome",
+          "Le praséodyme"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "L'indium, découvert en 1863 par Reich et Richter, tire son nom de quoi ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "D'une raie indigo de son spectre",
+          "Du pays où il fut extrait",
+          "Du mot latin signifiant « caché »",
+          "D'un minéral bleu appelé indite"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "De quel pays venait Anders Jonas Ångström, l'un des fondateurs de la spectroscopie ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "La Suède",
+          "La Norvège",
+          "Le Danemark",
+          "La Finlande"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quelle longueur représente un ångström ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Un dix-milliardième de mètre",
+          "Un millionième de mètre",
+          "Un millième de millimètre",
+          "Un billionième de mètre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Lors de l'éclipse solaire d'août 1868, dans quel pays Pierre Janssen observait-il lorsqu'il vit une raie jaune intrigante ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "L'Inde",
+          "L'Égypte",
+          "Le Pérou",
+          "Le Japon"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quel astronome britannique, fondateur de la revue Nature, proposa le nom « hélium » ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Norman Lockyer",
+          "William Huggins",
+          "Arthur Eddington",
+          "John Herschel"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "La nouvelle raie solaire qui révéla l'hélium fut notée D3. Pourquoi ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Elle était proche des raies D1 et D2 du sodium",
+          "C'était la troisième raie trouvée ce jour-là",
+          "Elle n'apparut que lors d'une troisième éclipse",
+          "Elle était trois fois plus brillante que le sodium"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "En 1895, William Ramsay trouva pour la première fois de l'hélium sur Terre en chauffant quel minéral d'uranium ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "La clévéite",
+          "La pechblende",
+          "La carnotite",
+          "L'autunite"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "De brillantes raies vertes dans les nébuleuses gazeuses furent jadis attribuées à quel élément hypothétique ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Le nébulium",
+          "Le coronium",
+          "Le newtonium",
+          "Le géocoronium"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "En 1927, Ira Bowen montra que les raies du « nébulium » proviennent en réalité de quoi ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "De l'oxygène deux fois ionisé",
+          "De l'hélium neutre",
+          "Du fer ionisé",
+          "De l'hydrogène moléculaire"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Pourquoi les « raies interdites » brillent-elles dans les nébuleuses mais presque jamais dans les gaz de laboratoire ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Le gaz nébulaire est si ténu que les collisions désexcitent rarement les atomes",
+          "Les nébuleuses sont bien plus chaudes qu'un laboratoire",
+          "Le verre de laboratoire absorbe ces couleurs",
+          "Elles exigent la gravité d'une étoile"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "La raie verte du « coronium » de la couronne solaire fut finalement attribuée à quelle source ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Du fer fortement ionisé",
+          "Du sodium neutre",
+          "De l'azote excité",
+          "Un nouveau gaz noble"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "La lueur verte courante des aurores polaires est principalement émise par quels atomes ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "L'oxygène",
+          "L'azote",
+          "Le néon",
+          "Le sodium"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "En quelle année Johann Balmer publia-t-il sa formule pour les raies visibles de l'hydrogène ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "En 1885",
+          "En 1859",
+          "En 1913",
+          "En 1802"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Sur quel niveau d'énergie se terminent les transitions de la série de Balmer ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Le deuxième niveau",
+          "Le premier niveau",
+          "Le troisième niveau",
+          "Le quatrième niveau"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Dans quelle partie du spectre se situe la série de Lyman de l'hydrogène ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "L'ultraviolet",
+          "Le visible",
+          "L'infrarouge",
+          "Le domaine des rayons X"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "La série de Paschen de l'hydrogène, qui aboutit au troisième niveau, se situe dans quelle partie du spectre ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "L'infrarouge",
+          "L'ultraviolet",
+          "Le visible",
+          "Le domaine des micro-ondes"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quelle série de l'hydrogène aboutit au cinquième niveau d'énergie ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "La série de Pfund",
+          "La série de Brackett",
+          "La série de Humphreys",
+          "La série de Balmer"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quelle est la longueur d'onde approximative de la raie rouge hydrogène-alpha ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Environ 656 nanomètres",
+          "Environ 486 nanomètres",
+          "Environ 434 nanomètres",
+          "Environ 589 nanomètres"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quel saut d'électron dans l'hydrogène produit la raie H-alpha ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Du niveau 3 au niveau 2",
+          "Du niveau 2 au niveau 1",
+          "Du niveau 4 au niveau 2",
+          "Du niveau 3 au niveau 1"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "De quelle couleur est H-bêta, la deuxième raie de la série de Balmer ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Bleu-vert",
+          "Rouge profond",
+          "Jaune",
+          "Violet"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Pourquoi de nombreuses photos de nébuleuses en émission montrent-elles une lueur rouge rosé ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "L'hydrogène émet fortement dans la raie H-alpha",
+          "La poussière rougit la lumière des étoiles lointaines",
+          "Les capteurs photo sont aveugles au bleu",
+          "Les nébuleuses sont riches en oxyde de fer"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quelle est la longueur d'onde approximative de la raie Lyman-alpha de l'hydrogène ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Environ 122 nanomètres",
+          "Environ 656 nanomètres",
+          "Environ 1 875 nanomètres",
+          "Environ 21 centimètres"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Combien de raies de la série de Balmer compte-t-on traditionnellement comme nettement visibles à l'œil ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Quatre",
+          "Deux",
+          "Sept",
+          "Douze"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Qu'arrive-t-il aux raies d'une série de l'hydrogène lorsqu'elles approchent des courtes longueurs d'onde ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Elles se resserrent vers une limite",
+          "Elles s'écartent de plus en plus",
+          "Elles deviennent régulièrement espacées",
+          "Elles passent de l'émission à l'absorption"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Johannes Rydberg, qui généralisa la formule de Balmer à la fin des années 1880, venait de quel pays ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "La Suède",
+          "La Suisse",
+          "L'Allemagne",
+          "Les Pays-Bas"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Dans la formule de Rydberg pour l'hydrogène, l'inverse de la longueur d'onde est proportionnel à quoi ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "La différence des inverses des carrés de deux entiers",
+          "Le produit de deux nombres premiers",
+          "La racine carrée de la masse atomique",
+          "La somme de deux entiers consécutifs"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quelle est la valeur approximative de la constante de Rydberg ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Environ 1,097 × 10^7 par mètre",
+          "Environ 6,626 × 10^-34 par mètre",
+          "Environ 2,998 × 10^8 par mètre",
+          "Environ 9,109 × 10^-31 par mètre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Pour quelle raison la constante de Rydberg se distingue-t-elle parmi les constantes de la physique ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "C'est l'une des plus précisément mesurées",
+          "Elle change lentement avec l'âge de l'Univers",
+          "Ce fut la première constante jamais définie",
+          "Elle n'a jamais été mesurée directement"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quelle énergie faut-il pour ioniser un atome d'hydrogène dans son état fondamental ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Environ 13,6 électronvolts",
+          "Environ 1 360 électronvolts",
+          "Environ 100 électronvolts",
+          "Environ 0,5 électronvolt"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "La « série de Pickering », d'abord prise pour des raies de l'hydrogène dans une étoile chaude, provenait en fait de quoi ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "De l'hélium ionisé",
+          "De l'oxygène neutre",
+          "De l'hydrogène moléculaire",
+          "Du calcium ionisé"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Qu'est-ce qui fixe l'énergie du photon émis lors d'une transition atomique ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "La différence d'énergie entre les deux niveaux",
+          "L'énergie totale du niveau supérieur",
+          "La température du gaz",
+          "La vitesse de l'atome"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Où le modèle de l'atome de Bohr de 1913 échouait-il nettement ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Les atomes à plusieurs électrons",
+          "Les raies visibles de l'hydrogène",
+          "L'énergie d'ionisation de l'hydrogène",
+          "La série de Lyman"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "L'expérience de Franck et Hertz de 1914 confirma l'existence de niveaux d'énergie discrets avec la vapeur de quel élément ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Le mercure",
+          "Le sodium",
+          "Le néon",
+          "L'hydrogène"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Qu'est-ce qui cause principalement la « structure fine » des raies spectrales atomiques ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Le couplage spin-orbite et des effets relativistes",
+          "Les collisions entre atomes voisins",
+          "Le mouvement Doppler du gaz",
+          "Les impuretés du spectrographe"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "La raie jaune D du sodium est en réalité une paire de raies rapprochées. Quel est leur écart approximatif ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Environ 0,6 nanomètre",
+          "Environ 60 nanomètres",
+          "Environ 6 nanomètres",
+          "Environ 0,006 nanomètre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel changement dans un atome d'hydrogène produit la célèbre raie radio de 21 centimètres ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le spin de l'électron se retourne par rapport à celui du proton",
+          "L'électron descend du niveau 2 au niveau 1",
+          "Le proton se désintègre en neutron",
+          "L'atome capture un électron libre"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quelle est la fréquence approximative de la raie de l'hydrogène à 21 centimètres ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Environ 1 420 mégahertz",
+          "Environ 100 mégahertz",
+          "Environ 9 192 mégahertz",
+          "Environ 2 450 mégahertz"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quel astronome néerlandais prédit la raie de l'hydrogène à 21 centimètres en 1944 ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Hendrik van de Hulst",
+          "Jan Oort",
+          "Pieter Zeeman",
+          "Hendrik Antoon Lorentz"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quel duo détecta le premier la raie de 21 centimètres venue de l'espace, à Harvard en 1951 ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Harold Ewen et Edward Purcell",
+          "Arno Penzias et Robert Wilson",
+          "Karl Jansky et Grote Reber",
+          "Antony Hewish et Jocelyn Bell"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Pourquoi la raie de 21 centimètres est-elle si utile pour cartographier les bras spiraux de la Voie lactée ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Ses ondes radio traversent la poussière interstellaire",
+          "Elle n'est émise que par les jeunes étoiles",
+          "Elle est visible à l'œil nu",
+          "Elle révèle la position des trous noirs"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Combien de temps un atome d'hydrogène isolé attendrait-il en moyenne avant d'émettre un photon de 21 centimètres ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Environ dix millions d'années",
+          "Environ une seconde",
+          "Environ cent ans",
+          "Environ un milliardième de seconde"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "À quoi sert le schéma de l'hydrogène gravé sur les plaques des sondes Pioneer pour un lecteur extraterrestre ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "À définir des unités de longueur et de temps",
+          "À situer la Lune",
+          "À décrire la composition de la sonde",
+          "À indiquer la date de lancement"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "En quelle année Pieter Zeeman observa-t-il l'élargissement et le dédoublement de raies spectrales dans un champ magnétique ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "En 1896",
+          "En 1859",
+          "En 1913",
+          "En 1927"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "En 1908, George Ellery Hale utilisa l'effet Zeeman pour découvrir quoi ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "De forts champs magnétiques dans les taches solaires",
+          "Des atomes d'hélium qui s'échappent dans le vent solaire",
+          "La rotation de la Voie lactée",
+          "L'expansion de l'Univers"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "L'effet Zeeman dit « anormal » fut finalement expliqué par quelle propriété de l'électron ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Son spin",
+          "Sa charge électrique",
+          "Sa masse au repos",
+          "Sa vitesse d'onde"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Qu'est-ce qui dédouble les raies spectrales dans l'effet Stark, découvert en 1913 ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Un champ électrique",
+          "Un champ magnétique",
+          "Un champ gravitationnel",
+          "Une onde sonore"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Qu'est-ce qui provoque l'élargissement Doppler d'une raie spectrale ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Le mouvement thermique aléatoire des atomes émetteurs",
+          "L'expansion de l'Univers",
+          "Les défauts du prisme",
+          "Le champ magnétique terrestre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Pourquoi même un atome isolé et parfaitement immobile produit-il une raie de largeur non nulle ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Son état excité a une durée de vie finie",
+          "Son noyau vibre en permanence",
+          "La lumière s'étale toujours en sortant d'un prisme",
+          "Les photons perdent de l'énergie en voyageant"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quel type d'élargissement des raies augmente avec la densité d'un gaz, à mesure que les atomes se heurtent plus souvent ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "L'élargissement par pression",
+          "L'élargissement naturel",
+          "L'élargissement Doppler",
+          "L'élargissement instrumental"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quelle couleur le sodium donne-t-il à une flamme ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Jaune orangé",
+          "Lilas violacé pâle",
+          "Rouge cramoisi",
+          "Vert pomme"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quel élément donne une flamme lilas pâle ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Le potassium",
+          "Le lithium",
+          "Le baryum",
+          "Le strontium"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel métal alcalin donne une flamme rouge cramoisi ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le lithium",
+          "Le sodium",
+          "Le potassium",
+          "Le césium"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Les sels de quel élément sont la source classique du rouge vif dans les feux d'artifice ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Le strontium",
+          "Le sodium",
+          "Le baryum",
+          "Le potassium"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quelle couleur les composés du baryum donnent-ils aux feux d'artifice ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Le vert",
+          "Le rouge",
+          "Le bleu",
+          "Le jaune"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quel métal donne un test à la flamme bleu-vert ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Le cuivre",
+          "Le calcium",
+          "Le lithium",
+          "Le potassium"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle couleur le calcium donne-t-il habituellement lors d'un test à la flamme ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Rouge orangé",
+          "Lilas",
+          "Vert vif",
+          "Bleu profond"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Pourquoi les chimistes observent-ils une flamme de potassium à travers un verre bleu au cobalt ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Pour bloquer l'éclat jaune des impuretés de sodium",
+          "Pour rendre la flamme plus chaude",
+          "Pour protéger leurs yeux des ultraviolets",
+          "Pour transformer le lilas en vert"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quelle couleur est réputée la plus difficile à produire dans les feux d'artifice ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Le bleu",
+          "Le rouge",
+          "Le vert",
+          "L'orange"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Contrairement aux étoiles colorées qui reposent sur l'émission atomique, les étincelles blanches des feux d'artifice proviennent surtout de quoi ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "De particules incandescentes de métaux brûlant comme le magnésium",
+          "Du néon piégé dans la bombe",
+          "De colorants fluorescents peints sur l'enveloppe",
+          "De vapeur de sodium à basse pression"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Pourquoi les couleurs paraissent-elles délavées ou grises sous les lampadaires au sodium basse pression ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Leur lumière est presque une seule longueur d'onde jaune",
+          "Ils émettent surtout de l'ultraviolet",
+          "Leur lumière scintille trop vite pour que l'œil puisse suivre",
+          "Ils sont bien moins lumineux que la Lune"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Pourquoi les astronomes préféraient-ils les lampes au sodium basse pression près des observatoires ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Leurs raies d'émission étroites se filtrent facilement",
+          "Elles n'émettent aucune lumière au-dessus de l'horizon",
+          "Elles s'éteignent automatiquement la nuit",
+          "Elles n'émettent que de l'infrarouge"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Dans les enseignes dites « au néon », quel gaz mêlé à un peu de vapeur de mercure donne une lueur bleue ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "L'argon",
+          "Le néon",
+          "L'azote",
+          "L'hydrogène"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Dans un tube fluorescent, qu'est-ce qui transforme l'émission ultraviolette de la vapeur de mercure en lumière visible ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Un revêtement luminophore à l'intérieur du verre",
+          "Un filament de tungstène",
+          "Un filtre bleu dans le verre",
+          "Une fine couche de néon"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Selon la loi de Beer-Lambert, l'absorbance est proportionnelle à la concentration d'une solution et à quoi d'autre ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "La longueur du trajet de la lumière",
+          "La température de la pièce",
+          "La couleur du récipient",
+          "Le numéro atomique du solvant"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Un échantillon d'absorbance 1 laisse passer environ quelle part de la lumière ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Environ 10 %",
+          "Environ 50 %",
+          "Environ 1 %",
+          "Environ 90 %"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "La spectroscopie d'absorption atomique fut mise au point dans les années 1950 par Alan Walsh dans quel pays ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "L'Australie",
+          "Le Canada",
+          "La Nouvelle-Zélande",
+          "L'Afrique du Sud"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "En spectroscopie d'absorption atomique, quelle source de lumière utilise-t-on habituellement pour chaque élément mesuré ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Une lampe à cathode creuse faite de cet élément",
+          "Une lampe à arc au xénon à large bande commune à tous les éléments",
+          "Une LED blanche",
+          "La lumière directe du Soleil"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel gaz entretient généralement le plasma chaud des spectromètres ICP ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "L'argon",
+          "L'oxygène",
+          "L'hélium",
+          "Le dioxyde de carbone"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Que sonde principalement la spectroscopie d'absorption infrarouge dans les molécules ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Les vibrations des liaisons chimiques",
+          "La désintégration des noyaux atomiques",
+          "L'ionisation des électrons internes",
+          "La rotation de cristaux entiers"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Dans quelle unité trace-t-on habituellement les spectres infrarouges ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Les centimètres inverses",
+          "Les électronvolts",
+          "Les hertz",
+          "Les ångströms"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Où se situe à peu près la « région des empreintes digitales » d'un spectre infrarouge ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Sous environ 1 500 centimètres inverses",
+          "Au-dessus d'environ 3 000 centimètres inverses",
+          "Vers 2 200 centimètres inverses",
+          "Sous environ 50 centimètres inverses"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Une absorption infrarouge forte et fine vers 1 700 centimètres inverses signale généralement quel groupe ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Un groupe carbonyle",
+          "Un groupe amine",
+          "Une liaison simple carbone-carbone",
+          "Une liaison carbone-hydrogène"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Pourquoi les molécules d'azote et d'oxygène n'absorbent-elles pas l'infrarouge comme le dioxyde de carbone ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Leurs vibrations ne modifient pas leur moment dipolaire",
+          "Elles sont trop lourdes pour vibrer",
+          "Elles n'absorbent que les ondes radio",
+          "Elles se brisent sous l'infrarouge"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Qu'est-ce qui distingue la diffusion Raman de la diffusion Rayleigh ordinaire ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Les photons diffusés gagnent ou perdent de l'énergie",
+          "La lumière est absorbée et jamais réémise",
+          "La lumière diffusée est toujours polarisée",
+          "La lumière accélère dans l'échantillon"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Comment appelle-t-on les raies Raman décalées vers les basses énergies, c'est-à-dire les grandes longueurs d'onde ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Les raies Stokes",
+          "Les raies anti-Stokes",
+          "Les raies de Fraunhofer",
+          "Les raies de Balmer"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "En quoi la phosphorescence diffère-t-elle de la fluorescence ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Elle continue de briller après l'arrêt de la source lumineuse",
+          "Elle ne se produit que dans les métaux",
+          "Elle émet des longueurs d'onde plus courtes qu'elle n'absorbe",
+          "Elle exige un courant électrique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Trouver du blanc de titane dans un tableau censé dater de 1700 suggère quoi ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Il fut peint plus tard : ce pigment n'est vendu que depuis les années 1920",
+          "L'artiste fabriquait lui-même des pigments expérimentaux à partir de minéraux locaux",
+          "Le tableau fut nettoyé à l'acide",
+          "La toile venait d'Asie"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quelle technique non destructive sert couramment à identifier les éléments d'alliages et de pigments grâce à leurs rayons X caractéristiques ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "La fluorescence X",
+          "La datation au carbone",
+          "La chromatographie en phase gazeuse",
+          "L'imagerie par ultrasons"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "De nombreux éthylomètres homologués mesurent l'éthanol par quelle technique ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "L'absorption infrarouge",
+          "Les tests à la flamme",
+          "La diffraction des rayons X",
+          "La résonance magnétique nucléaire"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Un oxymètre de pouls estime l'oxygène sanguin en faisant traverser le doigt par quels types de lumière ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le rouge et l'infrarouge",
+          "L'ultraviolet et le bleu",
+          "Le vert et le jaune",
+          "Les rayons X et gamma"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quels deux physiciens partagèrent la moitié du prix Nobel de physique 2005 pour la spectroscopie laser de précision, dont le peigne de fréquences ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "John L. Hall et Theodor Hänsch",
+          "Arthur Schawlow et Nicolaas Bloembergen",
+          "Charles Townes et Nikolaï Bassov",
+          "Steven Chu et William Phillips"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "La seconde du SI est définie par une transition hyperfine de quel atome ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Le césium 133",
+          "Le rubidium 87",
+          "L'hydrogène 1",
+          "Le strontium 88"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Combien de périodes du rayonnement hyperfin du césium 133 font une seconde ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Exactement 9 192 631 770",
+          "Exactement 1 420 405 752",
+          "Exactement 6 834 682 611",
+          "Exactement 299 792 458"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "En quelle année la seconde fut-elle définie pour la première fois à partir d'atomes de césium ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "En 1967",
+          "En 1889",
+          "En 1955",
+          "En 1983"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quels atomes figurent parmi les principaux candidats pour les horloges optiques à réseau qui devraient redéfinir la seconde ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Le strontium et l'ytterbium",
+          "Le magnésium et le potassium",
+          "L'hélium et le néon",
+          "Le carbone et l'azote"
         ]
       }
     ]

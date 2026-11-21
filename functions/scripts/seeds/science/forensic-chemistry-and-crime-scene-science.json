@@ -1,1106 +1,1111 @@
 {
   "name": "Forensic Chemistry & Crime Scene Science",
+  "nameFr": "Chimie Médico-Légale et Sciences Criminelles",
   "slug": "forensic-chemistry-and-crime-scene-science",
   "category": "science",
+  "tags": [
+    "forensics",
+    "chemistry"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.650Z",
+  "created_at": "2026-11-21T02:49:09.936Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Edmond Locard's maxim that \"every contact leaves a trace\" is known as which principle?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "The exchange principle",
+        "The uncertainty principle",
+        "The precautionary principle",
+        "The equivalence principle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "In which French city did Edmond Locard open one of the first police crime laboratories in 1910?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Lyon",
+        "Paris",
+        "Marseille",
+        "Bordeaux"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which French professor of legal medicine, Locard's mentor, linked a bullet to a gun barrel by its grooves in 1889?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Alexandre Lacassagne",
+        "Paul Brouardel",
+        "Ambroise Tardieu",
+        "Claude Bernard"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Which Paris police official devised an identification system based on precise body measurements in the 1880s?",
       "options": [
+        "Alphonse Bertillon",
+        "Eugène François Vidocq",
+        "Louis Lépine",
+        "Gustave Macé"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Austrian jurist, author of a famous 1893 handbook for investigating magistrates, is credited with founding criminalistics?",
+      "options": [
+        "Hans Gross",
+        "Cesare Lombroso",
+        "Richard von Krafft-Ebing",
+        "Rudolf Virchow"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which 13th-century Chinese official wrote one of the earliest known manuals of forensic medicine, often translated as \"Washing Away of Wrongs\"?",
+      "options": [
+        "Song Ci",
+        "Bao Zheng",
+        "Shen Kuo",
+        "Zhu Xi"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Scottish physician working in Tokyo suggested in an 1880 letter to Nature that fingerprints could identify criminals?",
+      "options": [
+        "Henry Faulds",
+        "Joseph Bell",
+        "Arthur Conan Doyle",
+        "John Snow"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Victorian polymath published the book Finger Prints in 1892, arguing that prints are unique and permanent?",
+      "options": [
+        "Francis Galton",
+        "Charles Darwin",
+        "Karl Pearson",
+        "Thomas Henry Huxley"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fingerprint classification, devised in British India, was adopted by Scotland Yard in 1901?",
+      "options": [
+        "The Henry system",
+        "The Bertillon system",
+        "The Vucetich system",
+        "The Purkinje system"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which country did Juan Vucetich's fingerprint files help solve the 1892 Francisca Rojas murder case?",
+      "options": [
+        "Argentina",
+        "Chile",
+        "Uruguay",
+        "Spain"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which is the most common of the three basic fingerprint pattern types?",
+      "options": [
+        "The loop",
+        "The whorl",
+        "The arch",
+        "The tented arch"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which basic fingerprint pattern is the rarest, found on only about 5% of fingers?",
+      "options": [
+        "The arch",
+        "The loop",
+        "The whorl",
+        "The double loop"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What do examiners call the point where a single friction ridge splits into two?",
+      "options": [
+        "A bifurcation",
+        "A ridge ending",
+        "A core",
+        "An island"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Ninhydrin develops latent fingerprints on paper by reacting with which constituents of sweat residue?",
+      "options": [
+        "Amino acids",
+        "Fatty acids",
+        "Sodium salts",
+        "Carbohydrates"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which coloured compound forms when ninhydrin reacts with fingerprint residue?",
+      "options": [
+        "Ruhemann's purple",
+        "Prussian blue",
+        "Perkin's mauve",
+        "Scheele's green"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Fuming with the vapour of which adhesive develops latent prints on non-porous surfaces such as plastic and glass?",
+      "options": [
+        "Cyanoacrylate (superglue)",
+        "Epoxy resin",
+        "Polyvinyl acetate",
+        "Polyurethane"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which ninhydrin analogue makes latent prints on paper fluoresce under green light?",
+      "options": [
+        "DFO",
+        "Amido black",
+        "Gentian violet",
+        "Sudan black"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Silver nitrate develops fingerprints by reacting with which ion left in sweat?",
+      "options": [
+        "Chloride",
+        "Sulfate",
+        "Nitrate",
+        "Phosphate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element's vapour gives latent fingerprints a temporary yellow-brown colour that soon fades?",
+      "options": [
+        "Iodine",
+        "Bromine",
         "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Sulfur"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Luminol reveals hidden blood because iron in haemoglobin catalyses which kind of light emission?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Chemiluminescence",
+        "Fluorescence",
+        "Phosphorescence",
+        "Incandescence"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "What colour is the glow produced when luminol reacts with blood?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Blue",
+        "Red",
+        "Green",
+        "Orange"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which household product is a well-known cause of false positives with luminol?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Bleach",
+        "Vinegar",
+        "Table salt",
+        "Baking soda"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "In the Kastle–Meyer presumptive blood test, which colour signals a positive result?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Pink",
+        "Blue",
+        "Green",
+        "Black"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What does a positive presumptive test at a crime scene actually establish?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "That a substance may be present",
+        "That a substance is certainly present",
+        "Whose body produced the sample",
+        "How old the stain is"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Which German scientist developed the precipitin test in 1901 to distinguish human blood from animal blood?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "Paul Uhlenhuth",
+        "Karl Landsteiner",
+        "Robert Koch",
+        "Paul Ehrlich"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which enzyme, abundant in seminal fluid, is the target of a common presumptive test for semen?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Acid phosphatase",
+        "Alkaline phosphatase",
+        "Lipase",
+        "Trypsin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Under which kind of light do body fluids such as semen and saliva often fluoresce during a scene search?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Ultraviolet or blue light",
+        "Red light",
+        "Infrared light",
+        "Yellow sodium light"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "In bloodstain pattern analysis, the impact angle of a drop is the inverse of which function applied to the stain's width-to-length ratio?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Sine",
+        "Tangent",
+        "Cosine",
+        "Logarithm"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "A perfectly round bloodstain on a flat surface suggests the drop struck at roughly what angle?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "About ninety degrees",
+        "About thirty degrees",
+        "About forty-five degrees",
+        "About ten degrees"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which bloodstain type is produced by blood expelled from the mouth or airways, often containing air bubbles?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Expirated",
+        "Cast-off",
+        "Transfer",
+        "Passive drip"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "What do analysts call a blank area in a spatter pattern where an object or person blocked the blood?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "A void",
+        "A satellite",
+        "A skeleton",
+        "A wipe"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Very fine, mist-like blood spatter with droplets under about 1 mm is most typically associated with what?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "A gunshot",
+        "A punch",
+        "A dripping wound",
+        "Footsteps in blood"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "What does the abbreviation STR stand for in forensic DNA profiling?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Short tandem repeat",
+        "Single tandem restriction",
+        "Sequence-tagged region",
+        "Short transcribed RNA"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Since 2017, how many core STR loci does the FBI's CODIS database use?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Twenty",
+        "Thirteen",
+        "Ten",
+        "Sixteen"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Which country launched the world's first national criminal DNA database in 1995?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "The United Kingdom",
+        "The United States",
+        "The Netherlands",
+        "Germany"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Which marker, included in standard STR kits, indicates the sex of a DNA donor?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Amelogenin",
+        "Myoglobin",
+        "Dystrophin",
+        "Collagen"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Which technique separates fluorescently labelled STR fragments by size in modern DNA labs?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Capillary electrophoresis",
+        "Gas chromatography",
+        "Thin-layer chromatography",
+        "Atomic absorption"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which type of DNA marker follows only the paternal line and is useful for male DNA in mixed samples?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Y-STRs",
+        "X-STRs",
+        "Mitochondrial markers",
+        "Autosomal SNPs"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Which public genealogy database helped investigators identify the Golden State Killer in 2018?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "GEDmatch",
+        "LivingDNA",
+        "AncestryDNA",
+        "MyHeritage"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Which organisation, founded in New York in 1992, uses DNA testing to free wrongfully convicted people?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "The Innocence Project",
+        "Amnesty International",
+        "Human Rights Watch",
+        "The Marshall Project"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "In which year was O. J. Simpson acquitted of murder after a trial in which the handling of DNA evidence was fiercely contested?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "In 1995",
+        "In 1991",
+        "In 1998",
+        "In 2001"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which British chemist devised a highly sensitive test for arsenic in 1836?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "James Marsh",
+        "Humphry Davy",
+        "Michael Faraday",
+        "John Dalton"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "In the Marsh test, arsenic in a sample is converted into which gas?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Arsine",
+        "Phosphine",
+        "Stibine",
+        "Hydrogen sulfide"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What visible result signals arsenic when the Marsh test gas is heated?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "A silvery-black mirror",
+        "A yellow flame",
+        "A blue precipitate",
+        "A white smoke ring"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which Menorca-born chemist, author of an 1813 treatise on poisons, is often called the father of toxicology?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "Mathieu Orfila",
+        "Jean-Servais Stas",
+        "Robert Christison",
+        "Antoine Lavoisier"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Who was convicted in France in 1840 of poisoning her husband with arsenic, in a landmark toxicology trial?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Marie Lafarge",
+        "Madeleine Smith",
+        "Florence Maybrick",
+        "Mary Ann Cotton"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "In the 1851 Bocarmé case, Belgian chemist Jean-Servais Stas was the first to extract which poison from a victim's body?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Nicotine",
+        "Strychnine",
+        "Morphine",
+        "Atropine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "The Stas–Otto method is designed to isolate which class of poisons from tissues?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Alkaloids",
+        "Heavy metals",
+        "Volatile solvents",
+        "Corrosive acids"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Which poison is traditionally said to smell of bitter almonds, although many people cannot detect the odour?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Hydrogen cyanide",
+        "Arsine",
+        "Hydrogen sulfide",
+        "Phosgene"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "A cherry-red discolouration of the skin after death classically suggests poisoning by which gas?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Carbon monoxide",
+        "Carbon dioxide",
+        "Methane",
+        "Nitrous oxide"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "What are the white transverse bands across the fingernails seen after arsenic poisoning called?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Mees' lines",
+        "Beau's lines",
+        "Muehrcke's lines",
+        "Terry's nails"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "Roughly how fast does scalp hair grow, allowing toxicologists to date drug exposure along a strand?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "About 1 cm per month",
+        "About 1 mm per month",
+        "About 5 cm per month",
+        "About 1 cm per year"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "Bulgarian dissident Georgi Markov was killed in London in 1978 by a tiny pellet containing which toxin?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "Ricin",
+        "Sarin",
+        "Botulinum toxin",
+        "Tetrodotoxin"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which radioactive isotope was identified as the poison that killed Alexander Litvinenko in London in 2006?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Polonium-210",
+        "Caesium-137",
+        "Strontium-90",
+        "Plutonium-239"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "In the original Breathalyzer, alcohol reduced which orange compound to a green product?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Potassium dichromate",
+        "Potassium permanganate",
+        "Copper sulfate",
+        "Iron(III) chloride"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Which Swedish scientist gave his name to a classic formula for estimating blood alcohol concentration?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Erik Widmark",
+        "Svante Arrhenius",
+        "Jöns Jacob Berzelius",
+        "Anders Celsius"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Benzoylecgonine found in urine is the main metabolite of which drug?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Cocaine",
+        "Heroin",
+        "Cannabis",
+        "Amphetamine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which hyphenated technique is widely regarded as the gold standard for confirming drugs and many poisons?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "GC-MS",
+        "ELISA immunoassay",
+        "Thin-layer chromatography",
+        "Colour spot testing"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Which botanist invented chromatography in the early 1900s by separating plant pigments in a column?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Mikhail Tsvet",
+        "Archer Martin",
+        "Richard Synge",
+        "Dmitri Ivanovsky"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
-      "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Carbon?",
-      "options": [
-        "6",
-        "7",
-        "8",
-        "26"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
-      "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
-      "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
-      "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Hydrogen?",
-      "options": [
-        "1",
-        "2",
-        "6",
-        "7"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
-      "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
-      "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Gold?",
-      "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Sodium?",
-      "options": [
-        "11",
-        "17",
-        "1",
-        "2"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
-      "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Which inert gas is most commonly used as the carrier gas in gas chromatography?",
       "options": [
         "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Argon",
+        "Neon",
+        "Xenon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "In gas chromatography, what is the time a compound takes to travel through the column called?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Retention time",
+        "Dwell time",
+        "Half-life",
+        "Lag time"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "By which quantity does a mass spectrometer sort ions?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Mass-to-charge ratio",
+        "Boiling point",
+        "Refractive index",
+        "Density"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "The Marquis reagent, a field colour test for drugs, combines formaldehyde with which concentrated acid?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Sulfuric acid",
+        "Nitric acid",
+        "Hydrochloric acid",
+        "Acetic acid"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "What colour does the cobalt thiocyanate (Scott) test classically give with cocaine?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Blue",
+        "Red",
+        "Yellow",
+        "Violet"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "The Duquenois–Levine colour test is a presumptive test for which drug?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "Cannabis",
+        "Heroin",
+        "LSD",
+        "Methamphetamine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which technique, often applied to paint chips and fibres, records a molecule's vibrational absorption spectrum using an interferometer?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "FTIR spectroscopy",
+        "X-ray fluorescence",
+        "NMR spectroscopy",
+        "ICP-MS"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Raman spectroscopy, which can analyse some substances through a glass vial, relies on which phenomenon?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Inelastic scattering of laser light",
+        "Absorption of X-rays",
+        "Nuclear magnetic resonance",
+        "Radioactive decay"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "What does X-ray fluorescence (XRF) analysis mainly reveal about a sample?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Its elemental composition",
+        "Its molecular structure",
+        "Its age",
+        "Its DNA"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Which trio of elements fused in a single particle is characteristic of classic gunshot residue?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Lead, barium and antimony",
+        "Iron, copper and zinc",
+        "Sodium, potassium and calcium",
+        "Mercury, cadmium and arsenic"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which instrumental method is the standard for identifying gunshot residue particles?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "SEM-EDX",
+        "Atomic absorption spectroscopy",
+        "Polarised light microscopy",
+        "UV-visible spectroscopy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What shape are characteristic gunshot residue particles typically?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Spherical",
+        "Cubic",
+        "Needle-like",
+        "Flat and plate-like"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Which older gunshot residue test, using melted wax casts of the hands and diphenylamine, was abandoned as unreliable?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "The paraffin test",
+        "The Griess test",
+        "The Reinsch test",
+        "The Takayama test"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Which instrument lets a firearms examiner view two bullets side by side in a single field of view?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "The comparison microscope",
+        "The stereo microscope",
+        "The phase-contrast microscope",
+        "The confocal microscope"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which American firearms expert famously examined the guns linked to the 1929 St Valentine's Day Massacre?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "Calvin Goddard",
+        "Eliot Ness",
+        "J. Edgar Hoover",
+        "August Vollmer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Fire debris suspected of containing accelerant residue is usually packaged in what?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Airtight metal cans",
+        "Paper envelopes",
+        "Ordinary plastic bags",
+        "Cardboard boxes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Which simple chromatographic technique is classically used to compare the dyes in inks on questioned documents?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Thin-layer chromatography",
+        "Gas chromatography",
+        "Ion-exchange chromatography",
+        "Size-exclusion chromatography"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "Which device reveals indented writing left on a sheet of paper that lay beneath the page written on?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "The ESDA",
+        "The polygraph",
+        "The comparison microscope",
+        "The refractometer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "Which forgery, published by Stern magazine in 1983, was exposed partly because its paper contained post-war optical brighteners?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "The Hitler Diaries",
+        "The Vinland Map",
+        "The Piltdown Man",
+        "The Protocols of the Elders of Zion"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "When a glass fragment is immersed in an oil of matching refractive index, which bright halo disappears?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The Becke line",
+        "Newton's rings",
+        "The Airy disk",
+        "The Fraunhofer line"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Which cracks radiate outward like spokes from a bullet hole in a pane of glass?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "Radial fractures",
+        "Concentric fractures",
+        "Conchoidal fractures",
+        "Spiral fractures"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which optical property, seen under a polarising microscope, helps examiners distinguish synthetic fibres?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Birefringence",
+        "Radioactivity",
+        "Magnetism",
+        "Conductivity"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "The 1982 conviction of Wayne Williams in the Atlanta child murders relied heavily on what kind of trace evidence?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Carpet fibres",
+        "Bite marks",
+        "Shoe prints",
+        "Tool marks"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which colour-notation system do forensic geologists commonly use to describe soil samples?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Munsell",
+        "Pantone",
+        "RAL",
+        "CMYK"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "What is the study of pollen and spores as trace evidence called?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Forensic palynology",
+        "Forensic odontology",
+        "Dendrochronology",
+        "Forensic mycology"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which insects are usually the first to colonise a corpse, helping estimate the time since death?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Blowflies",
+        "Carrion beetles",
+        "Ants",
+        "Wasps"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Rigor mortis results mainly from the depletion of which molecule in muscle cells?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "ATP",
+        "Haemoglobin",
+        "Insulin",
+        "Collagen"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Roughly how long after death is rigor mortis commonly said to be fully established?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "About 12 hours",
+        "About 1 hour",
+        "About 3 days",
+        "About a week"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Which term describes the gradual cooling of the body after death?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Algor mortis",
+        "Pallor mortis",
+        "Autolysis",
+        "Putrefaction"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "What is the settling of blood in the lowest parts of a body after death called?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Livor mortis",
+        "Rigor mortis",
+        "Marbling",
+        "Tache noire"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Rising potassium concentration in which body fluid is used to help estimate time since death?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Vitreous humour",
+        "Blood plasma",
+        "Urine",
+        "Saliva"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "What is the waxy substance formed from body fat in damp, airless conditions called?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Adipocere",
+        "Ambergris",
+        "Lanolin",
+        "Spermaceti"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Which part of the adult skeleton is generally the most reliable for estimating sex?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "The pelvis",
+        "The femur",
+        "The skull",
+        "The humerus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "At which university did anthropologist William Bass found the first \"Body Farm\" for studying human decomposition in 1981?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "The University of Tennessee",
+        "Texas State University",
+        "Harvard University",
+        "The University of Chicago"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "In the 1910 Dr Crippen case, which drug was found in the human remains buried in his cellar?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Hyoscine",
+        "Arsenic",
+        "Strychnine",
+        "Cyanide"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Dr Crippen was arrested in 1910 after the captain of which liner recognised him and sent a wireless message?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "SS Montrose",
+        "RMS Titanic",
+        "RMS Lusitania",
+        "RMS Mauretania"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What is the documented record of everyone who handled a piece of evidence, and when, called?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "The chain of custody",
+        "The discovery record",
+        "The voir dire",
+        "The habeas corpus"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "The 1923 Frye v. United States ruling concerned the admissibility of which early technique?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "A systolic blood-pressure lie detector",
+        "Fingerprint comparison",
+        "ABO blood typing",
+        "Bullet comparison"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "What test did the Frye standard set for admitting scientific evidence?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "General acceptance in the relevant field",
+        "A minimum number of publications",
+        "Approval by a government agency",
+        "A known error rate of zero"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Under the Daubert standard set by the US Supreme Court in 1993, who acts as the \"gatekeeper\" for expert scientific evidence?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "The trial judge",
+        "The jury",
+        "The prosecutor",
+        "A panel of experts"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What does the so-called \"CSI effect\" describe?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
-      "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Gold?",
-      "options": [
-        "79",
-        "92",
-        "11",
-        "17"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
-      "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Jurors expecting forensic evidence in every case",
+        "Criminals copying TV crime methods",
+        "A surge in forensic science enrolments only",
+        "Police adopting TV gadgets"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "La maxime d'Edmond Locard selon laquelle « tout contact laisse une trace » est connue sous quel nom ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Le principe d'échange",
+          "Le principe d'incertitude",
+          "Le principe de précaution",
+          "Le principe d'équivalence"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Dans quelle ville française Edmond Locard ouvrit-il en 1910 l'un des premiers laboratoires de police scientifique ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Lyon",
+          "Paris",
+          "Marseille",
+          "Bordeaux"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel professeur français de médecine légale, mentor de Locard, relia en 1889 une balle à un canon grâce à ses rayures ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Alexandre Lacassagne",
+          "Paul Brouardel",
+          "Ambroise Tardieu",
+          "Claude Bernard"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quel fonctionnaire de la préfecture de police de Paris conçut dans les années 1880 un système d'identification fondé sur des mensurations corporelles ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Alphonse Bertillon",
+          "Eugène-François Vidocq",
+          "Louis Lépine",
+          "Gustave Macé"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quel juriste autrichien, auteur en 1893 d'un célèbre manuel pour juges d'instruction, est considéré comme le fondateur de la criminalistique ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Hans Gross",
+          "Cesare Lombroso",
+          "Richard von Krafft-Ebing",
+          "Rudolf Virchow"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quel fonctionnaire chinois du XIIIe siècle rédigea l'un des plus anciens manuels connus de médecine légale, le Xi Yuan Ji Lu ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Song Ci",
+          "Bao Zheng",
+          "Shen Kuo",
+          "Zhu Xi"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel médecin écossais exerçant à Tokyo suggéra dans une lettre à Nature en 1880 que les empreintes digitales pourraient identifier les criminels ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Henry Faulds",
+          "Joseph Bell",
+          "Arthur Conan Doyle",
+          "John Snow"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quel érudit victorien publia en 1892 le livre Finger Prints, soutenant que les empreintes sont uniques et permanentes ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Francis Galton",
+          "Charles Darwin",
+          "Karl Pearson",
+          "Thomas Henry Huxley"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quelle classification des empreintes digitales, mise au point en Inde britannique, fut adoptée par Scotland Yard en 1901 ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Le système Henry",
+          "Le système Bertillon",
+          "Le système Vucetich",
+          "Le système Purkinje"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Dans quel pays les fichiers d'empreintes de Juan Vucetich permirent-ils de résoudre l'affaire du meurtre commis par Francisca Rojas en 1892 ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "L'Argentine",
+          "Le Chili",
+          "L'Uruguay",
+          "L'Espagne"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel est le plus fréquent des trois types fondamentaux de dessins digitaux ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "La boucle",
+          "Le verticille",
+          "L'arc",
+          "L'arc en tente"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quel dessin digital fondamental est le plus rare, présent sur environ 5 % des doigts seulement ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "L'arc",
+          "La boucle",
+          "Le verticille",
+          "La double boucle"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Comment les experts appellent-ils le point où une crête papillaire se divise en deux ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Une bifurcation",
+          "Une terminaison",
+          "Un noyau",
+          "Un îlot"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "La ninhydrine révèle les empreintes latentes sur papier en réagissant avec quels constituants des résidus de sueur ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Les acides aminés",
+          "Les acides gras",
+          "Les sels de sodium",
+          "Les glucides"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel composé coloré se forme lorsque la ninhydrine réagit avec les résidus d'une empreinte ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le pourpre de Ruhemann",
+          "Le bleu de Prusse",
+          "La mauvéine de Perkin",
+          "Le vert de Scheele"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "La fumigation avec la vapeur de quel adhésif révèle les empreintes latentes sur les surfaces non poreuses comme le plastique et le verre ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Le cyanoacrylate (superglue)",
+          "La résine époxy",
+          "L'acétate de polyvinyle",
+          "Le polyuréthane"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quel analogue de la ninhydrine fait fluorescer les empreintes latentes sur papier sous lumière verte ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Le DFO",
+          "Le noir amido",
+          "Le violet de gentiane",
+          "Le noir Soudan"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Le nitrate d'argent révèle les empreintes en réagissant avec quel ion présent dans la sueur ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Le chlorure",
+          "Le sulfate",
+          "Le nitrate",
+          "Le phosphate"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "La vapeur de quel élément donne aux empreintes latentes une teinte jaune-brun temporaire qui s'estompe vite ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "L'iode",
+          "Le brome",
+          "Le chlore",
+          "Le soufre"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Le luminol révèle le sang caché parce que le fer de l'hémoglobine catalyse quel type d'émission lumineuse ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "La chimiluminescence",
+          "La fluorescence",
+          "La phosphorescence",
+          "L'incandescence"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "De quelle couleur est la lueur produite quand le luminol réagit avec du sang ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Bleue",
+          "Rouge",
+          "Verte",
+          "Orange"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quel produit ménager est une cause bien connue de faux positifs avec le luminol ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "L'eau de Javel",
+          "Le vinaigre",
+          "Le sel de table",
+          "Le bicarbonate de soude"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Dans le test présomptif de Kastle-Meyer pour le sang, quelle couleur signale un résultat positif ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Le rose",
+          "Le bleu",
+          "Le vert",
+          "Le noir"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Qu'établit réellement un test présomptif positif sur une scène de crime ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Qu'une substance est peut-être présente",
+          "Qu'une substance est présente à coup sûr",
+          "De quelle personne provient l'échantillon",
+          "L'âge de la tache"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel scientifique allemand mit au point en 1901 le test des précipitines pour distinguer le sang humain du sang animal ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Paul Uhlenhuth",
+          "Karl Landsteiner",
+          "Robert Koch",
+          "Paul Ehrlich"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quelle enzyme, abondante dans le liquide séminal, est la cible d'un test présomptif courant du sperme ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "La phosphatase acide",
+          "La phosphatase alcaline",
+          "La lipase",
+          "La trypsine"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Sous quel type de lumière les fluides corporels comme le sperme et la salive fluorescent-ils souvent lors d'une recherche sur scène ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La lumière ultraviolette ou bleue",
+          "La lumière rouge",
+          "La lumière infrarouge",
+          "La lumière jaune au sodium"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "En morphoanalyse des traces de sang, l'angle d'impact d'une goutte est l'inverse de quelle fonction appliquée au rapport largeur sur longueur de la tache ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Le sinus",
+          "La tangente",
+          "Le cosinus",
+          "Le logarithme"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Une tache de sang parfaitement ronde sur une surface plane suggère que la goutte a frappé selon quel angle environ ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Environ quatre-vingt-dix degrés",
+          "Environ trente degrés",
+          "Environ quarante-cinq degrés",
+          "Environ dix degrés"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quel type de trace de sang est produit par du sang expulsé par la bouche ou les voies respiratoires, contenant souvent des bulles d'air ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Les projections expirées",
+          "Les projections par élan",
+          "Les traces de transfert",
+          "Les gouttes passives"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Comment les analystes appellent-ils une zone vierge dans des projections, là où un objet ou une personne a fait écran au sang ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Une zone vide",
+          "Une goutte satellite",
+          "Un squelette",
+          "Un essuyage"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Des projections de sang très fines, en brouillard, aux gouttelettes de moins de 1 mm environ, sont le plus souvent associées à quoi ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Un coup de feu",
+          "Un coup de poing",
+          "Une plaie qui goutte",
+          "Des pas dans du sang"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Que signifie l'abréviation STR en profilage génétique médico-légal ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Répétition courte en tandem",
+          "Restriction simple en tandem",
+          "Région marquée par séquence",
+          "ARN court transcrit"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Depuis 2017, combien de loci STR principaux la base de données CODIS du FBI utilise-t-elle ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Vingt",
+          "Treize",
+          "Dix",
+          "Seize"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel pays a lancé en 1995 la première base de données génétiques criminelles nationale au monde ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le Royaume-Uni",
+          "Les États-Unis",
+          "Les Pays-Bas",
+          "L'Allemagne"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quel marqueur, inclus dans les kits STR standards, indique le sexe du donneur d'ADN ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "L'amélogénine",
+          "La myoglobine",
+          "La dystrophine",
+          "Le collagène"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quelle technique sépare par taille les fragments STR marqués par fluorescence dans les laboratoires d'ADN modernes ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "L'électrophorèse capillaire",
+          "La chromatographie en phase gazeuse",
+          "La chromatographie sur couche mince",
+          "L'absorption atomique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quel type de marqueur génétique suit uniquement la lignée paternelle et sert à isoler l'ADN masculin dans des mélanges ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Les Y-STR",
+          "Les X-STR",
+          "Les marqueurs mitochondriaux",
+          "Les SNP autosomiques"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quelle base de données généalogique publique a aidé les enquêteurs à identifier le Golden State Killer en 2018 ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "GEDmatch",
+          "LivingDNA",
+          "AncestryDNA",
+          "MyHeritage"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quelle organisation fondée à New York en 1992 utilise les tests ADN pour libérer des personnes condamnées à tort ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "L'Innocence Project",
+          "Amnesty International",
+          "Human Rights Watch",
+          "Le Marshall Project"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "En quelle année O. J. Simpson fut-il acquitté de meurtre à l'issue d'un procès où la manipulation des preuves ADN fut vivement contestée ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "En 1995",
+          "En 1991",
+          "En 1998",
+          "En 2001"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quel chimiste britannique mit au point en 1836 un test très sensible de l'arsenic ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "James Marsh",
+          "Humphry Davy",
+          "Michael Faraday",
+          "John Dalton"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Dans le test de Marsh, l'arsenic d'un échantillon est converti en quel gaz ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "L'arsine",
+          "La phosphine",
+          "La stibine",
+          "Le sulfure d'hydrogène"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quel résultat visible signale l'arsenic lorsque le gaz du test de Marsh est chauffé ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Un miroir noir argenté",
+          "Une flamme jaune",
+          "Un précipité bleu",
+          "Un anneau de fumée blanche"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel chimiste né à Minorque, auteur d'un traité des poisons en 1813, est souvent appelé le père de la toxicologie ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Mathieu Orfila",
+          "Jean-Servais Stas",
+          "Robert Christison",
+          "Antoine Lavoisier"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Qui fut condamnée en France en 1840 pour avoir empoisonné son mari à l'arsenic, lors d'un procès marquant pour la toxicologie ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Marie Lafarge",
+          "Madeleine Smith",
+          "Florence Maybrick",
+          "Mary Ann Cotton"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Lors de l'affaire Bocarmé en 1851, le chimiste belge Jean-Servais Stas fut le premier à extraire quel poison du corps d'une victime ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La nicotine",
+          "La strychnine",
+          "La morphine",
+          "L'atropine"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "La méthode de Stas-Otto est conçue pour isoler quelle classe de poisons à partir des tissus ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Les alcaloïdes",
+          "Les métaux lourds",
+          "Les solvants volatils",
+          "Les acides corrosifs"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quel poison aurait traditionnellement une odeur d'amande amère, bien que beaucoup de gens ne puissent pas la percevoir ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Le cyanure d'hydrogène",
+          "L'arsine",
+          "Le sulfure d'hydrogène",
+          "Le phosgène"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Une coloration rouge cerise de la peau après la mort évoque classiquement une intoxication par quel gaz ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Le monoxyde de carbone",
+          "Le dioxyde de carbone",
+          "Le méthane",
+          "Le protoxyde d'azote"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Comment appelle-t-on les bandes blanches transversales sur les ongles observées après une intoxication à l'arsenic ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Les stries de Mees",
+          "Les lignes de Beau",
+          "Les lignes de Muehrcke",
+          "Les ongles de Terry"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "À quelle vitesse les cheveux poussent-ils environ, ce qui permet aux toxicologues de dater une exposition le long d'une mèche ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Environ 1 cm par mois",
+          "Environ 1 mm par mois",
+          "Environ 5 cm par mois",
+          "Environ 1 cm par an"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Le dissident bulgare Georgi Markov fut tué à Londres en 1978 par une minuscule bille contenant quelle toxine ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "La ricine",
+          "Le sarin",
+          "La toxine botulique",
+          "La tétrodotoxine"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quel isotope radioactif a été identifié comme le poison ayant tué Alexandre Litvinenko à Londres en 2006 ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Le polonium 210",
+          "Le césium 137",
+          "Le strontium 90",
+          "Le plutonium 239"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Dans le Breathalyzer d'origine, l'alcool réduisait quel composé orange en un produit vert ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le dichromate de potassium",
+          "Le permanganate de potassium",
+          "Le sulfate de cuivre",
+          "Le chlorure de fer(III)"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel scientifique suédois a donné son nom à une formule classique d'estimation de l'alcoolémie ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Erik Widmark",
+          "Svante Arrhenius",
+          "Jöns Jacob Berzelius",
+          "Anders Celsius"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "La benzoylecgonine retrouvée dans l'urine est le principal métabolite de quelle drogue ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "La cocaïne",
+          "L'héroïne",
+          "Le cannabis",
+          "L'amphétamine"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quelle technique couplée est largement considérée comme la référence pour confirmer les drogues et de nombreux poisons ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "La CPG-SM (GC-MS)",
+          "Le dosage immunologique ELISA",
+          "La chromatographie sur couche mince",
+          "Les tests colorimétriques"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel botaniste inventa la chromatographie au début des années 1900 en séparant des pigments végétaux dans une colonne ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Mikhaïl Tswett",
+          "Archer Martin",
+          "Richard Synge",
+          "Dmitri Ivanovski"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quel gaz inerte est le plus couramment utilisé comme gaz vecteur en chromatographie en phase gazeuse ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "L'hélium",
+          "L'argon",
+          "Le néon",
+          "Le xénon"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "En chromatographie en phase gazeuse, comment appelle-t-on le temps que met un composé à traverser la colonne ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Le temps de rétention",
+          "Le temps de séjour",
+          "La demi-vie",
+          "Le temps de latence"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Selon quelle grandeur un spectromètre de masse trie-t-il les ions ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Le rapport masse sur charge",
+          "Le point d'ébullition",
+          "L'indice de réfraction",
+          "La densité"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Le réactif de Marquis, test colorimétrique de terrain pour les drogues, associe le formaldéhyde à quel acide concentré ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "L'acide sulfurique",
+          "L'acide nitrique",
+          "L'acide chlorhydrique",
+          "L'acide acétique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quelle couleur le test au thiocyanate de cobalt (test de Scott) donne-t-il classiquement avec la cocaïne ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Le bleu",
+          "Le rouge",
+          "Le jaune",
+          "Le violet"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Le test colorimétrique de Duquenois-Levine est un test présomptif de quelle drogue ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Le cannabis",
+          "L'héroïne",
+          "Le LSD",
+          "La méthamphétamine"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quelle technique, souvent appliquée aux éclats de peinture et aux fibres, enregistre le spectre d'absorption vibrationnelle d'une molécule à l'aide d'un interféromètre ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "La spectroscopie IRTF",
+          "La fluorescence X",
+          "La spectroscopie RMN",
+          "L'ICP-MS"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "La spectroscopie Raman, qui peut analyser certaines substances à travers un flacon en verre, repose sur quel phénomène ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La diffusion inélastique de la lumière laser",
+          "L'absorption des rayons X",
+          "La résonance magnétique nucléaire",
+          "La désintégration radioactive"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Que révèle principalement l'analyse par fluorescence X (XRF) d'un échantillon ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Sa composition élémentaire",
+          "Sa structure moléculaire",
+          "Son âge",
+          "Son ADN"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quel trio d'éléments fusionnés dans une même particule est caractéristique des résidus de tir classiques ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Plomb, baryum et antimoine",
+          "Fer, cuivre et zinc",
+          "Sodium, potassium et calcium",
+          "Mercure, cadmium et arsenic"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quelle méthode instrumentale est la référence pour identifier les particules de résidus de tir ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Le MEB-EDX",
+          "La spectrométrie d'absorption atomique",
+          "La microscopie en lumière polarisée",
+          "La spectroscopie UV-visible"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle forme ont généralement les particules caractéristiques de résidus de tir ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Sphérique",
+          "Cubique",
+          "En aiguille",
+          "Plate et lamellaire"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quel ancien test de résidus de tir, utilisant des moulages de cire fondue sur les mains et la diphénylamine, fut abandonné faute de fiabilité ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Le test à la paraffine",
+          "Le test de Griess",
+          "Le test de Reinsch",
+          "Le test de Takayama"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quel instrument permet à un expert en balistique de voir deux balles côte à côte dans un même champ de vision ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Le microscope de comparaison",
+          "La loupe binoculaire",
+          "Le microscope à contraste de phase",
+          "Le microscope confocal"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Quel expert américain en armes à feu examina les armes liées au massacre de la Saint-Valentin de 1929 ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "Calvin Goddard",
+          "Eliot Ness",
+          "J. Edgar Hoover",
+          "August Vollmer"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Les débris d'incendie soupçonnés de contenir des résidus d'accélérant sont généralement conditionnés dans quoi ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Des boîtes métalliques hermétiques",
+          "Des enveloppes en papier",
+          "Des sacs plastique ordinaires",
+          "Des cartons"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quelle technique chromatographique simple est classiquement utilisée pour comparer les colorants des encres sur des documents contestés ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "La chromatographie sur couche mince",
+          "La chromatographie en phase gazeuse",
+          "La chromatographie échangeuse d'ions",
+          "La chromatographie d'exclusion stérique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quel appareil révèle les foulages d'écriture laissés sur une feuille placée sous la page écrite ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "L'ESDA",
+          "Le polygraphe",
+          "Le microscope de comparaison",
+          "Le réfractomètre"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quel faux, publié par le magazine Stern en 1983, fut démasqué notamment parce que son papier contenait des azurants optiques d'après-guerre ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Les carnets d'Hitler",
+          "La carte du Vinland",
+          "L'homme de Piltdown",
+          "Les Protocoles des Sages de Sion"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Lorsqu'un fragment de verre est plongé dans une huile de même indice de réfraction, quel halo lumineux disparaît ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "La ligne de Becke",
+          "Les anneaux de Newton",
+          "La tache d'Airy",
+          "La raie de Fraunhofer"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Quelles fissures rayonnent comme des rayons de roue autour d'un impact de balle dans une vitre ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Les fractures radiales",
+          "Les fractures concentriques",
+          "Les fractures conchoïdales",
+          "Les fractures spiralées"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quelle propriété optique, observée au microscope polarisant, aide les experts à distinguer les fibres synthétiques ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "La biréfringence",
+          "La radioactivité",
+          "Le magnétisme",
+          "La conductivité"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "La condamnation de Wayne Williams en 1982 dans l'affaire des meurtres d'enfants d'Atlanta reposait largement sur quel type de trace ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Des fibres de moquette",
+          "Des morsures",
+          "Des empreintes de chaussures",
+          "Des traces d'outils"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel système de notation des couleurs les géologues judiciaires utilisent-ils couramment pour décrire les sols ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Munsell",
+          "Pantone",
+          "RAL",
+          "CMJN"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Comment appelle-t-on l'étude des pollens et des spores en tant que traces ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "La palynologie médico-légale",
+          "L'odontologie médico-légale",
+          "La dendrochronologie",
+          "La mycologie médico-légale"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quels insectes sont généralement les premiers à coloniser un cadavre, aidant à estimer le délai depuis la mort ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Les mouches à viande",
+          "Les nécrophores",
+          "Les fourmis",
+          "Les guêpes"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "La rigidité cadavérique résulte principalement de l'épuisement de quelle molécule dans les cellules musculaires ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "L'ATP",
+          "L'hémoglobine",
+          "L'insuline",
+          "Le collagène"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Environ combien de temps après la mort la rigidité cadavérique est-elle couramment dite complète ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Environ 12 heures",
+          "Environ 1 heure",
+          "Environ 3 jours",
+          "Environ une semaine"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Quel terme désigne le refroidissement progressif du corps après la mort ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "L'algor mortis",
+          "Le pallor mortis",
+          "L'autolyse",
+          "La putréfaction"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Comment appelle-t-on l'accumulation du sang dans les parties déclives du corps après la mort ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Les lividités cadavériques",
+          "La rigidité cadavérique",
+          "Le réseau veineux de putréfaction",
+          "La tache noire sclérale"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "L'augmentation de la concentration en potassium dans quel liquide corporel sert à estimer le délai depuis la mort ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "L'humeur vitrée",
+          "Le plasma sanguin",
+          "L'urine",
+          "La salive"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Comment appelle-t-on la substance cireuse formée à partir des graisses du corps en milieu humide et privé d'air ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "L'adipocire",
+          "L'ambre gris",
+          "La lanoline",
+          "Le spermaceti"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quelle partie du squelette adulte est généralement la plus fiable pour estimer le sexe ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Le bassin",
+          "Le fémur",
+          "Le crâne",
+          "L'humérus"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Dans quelle université l'anthropologue William Bass fonda-t-il en 1981 la première « ferme des corps » consacrée à l'étude de la décomposition humaine ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "L'université du Tennessee",
+          "L'université d'État du Texas",
+          "L'université Harvard",
+          "L'université de Chicago"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Dans l'affaire du docteur Crippen en 1910, quelle substance fut retrouvée dans les restes humains enterrés dans sa cave ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "La hyoscine",
+          "L'arsenic",
+          "La strychnine",
+          "Le cyanure"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Le docteur Crippen fut arrêté en 1910 après que le capitaine de quel paquebot l'eut reconnu et eut envoyé un message par télégraphie sans fil ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le SS Montrose",
+          "Le RMS Titanic",
+          "Le RMS Lusitania",
+          "Le RMS Mauretania"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Comment appelle-t-on le registre documentant chaque personne ayant manipulé un élément de preuve, et à quel moment ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "La chaîne de traçabilité",
+          "Le registre de communication",
+          "Le voir-dire",
+          "L'habeas corpus"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "L'arrêt Frye c. États-Unis de 1923 portait sur l'admissibilité de quelle technique naissante ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Un détecteur de mensonge à pression systolique",
+          "La comparaison d'empreintes digitales",
+          "Le groupage sanguin ABO",
+          "La comparaison de balles"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quel critère la norme Frye fixait-elle pour admettre une preuve scientifique ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "L'acceptation générale dans le domaine concerné",
+          "Un nombre minimal de publications",
+          "L'approbation d'une agence gouvernementale",
+          "Un taux d'erreur nul démontré"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Selon la norme Daubert fixée par la Cour suprême des États-Unis en 1993, qui joue le rôle de « gardien » de la preuve scientifique d'expert ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Le juge du procès",
+          "Le jury",
+          "Le procureur",
+          "Un comité d'experts"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Que décrit l'« effet CSI » ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Des jurés qui attendent des preuves scientifiques dans chaque affaire",
+          "Des criminels qui imitent les séries télévisées",
+          "Une simple hausse des inscriptions en criminalistique",
+          "Une police qui adopte des gadgets de séries"
         ]
       }
     ]

@@ -1,1106 +1,1111 @@
 {
   "name": "Modern Astronomical Observatories",
+  "nameFr": "Grands Observatoires Astronomiques Modernes",
   "slug": "modern-astronomical-observatories",
   "category": "science",
+  "tags": [
+    "astronomy",
+    "telescopes"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.652Z",
+  "created_at": "2026-11-21T03:00:33.148Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Why are most large optical observatories built on high mountain summits?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "They sit above much of the turbulent, humid air",
+        "Being closer to the stars sharpens the image",
+        "Weaker gravity there reduces mirror sagging",
+        "Cold rock stops the mirrors expanding"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "In astronomy, what does the term \"seeing\" describe?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "The blurring of star images by atmospheric turbulence",
+        "The faintest magnitude visible to the naked eye",
+        "The share of clear, cloudless nights in a typical year",
+        "The brightness of the night-sky background"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Why is very dry air especially prized by infrared observatories?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Water vapour absorbs much of the infrared light",
+        "Dry air bends starlight much less",
+        "Humidity fogs the cooled detectors",
+        "Moist air scatters mostly blue light"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Which nine-level scale rates the darkness of the night sky, from pristine to inner-city?",
       "options": [
+        "The Bortle scale",
+        "The Beaufort scale",
+        "The Torino scale",
+        "The Mohs scale"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Quebec site became the world's first International Dark Sky Reserve in 2007?",
+      "options": [
+        "Mont-Mégantic",
+        "Mont-Tremblant",
+        "Mont Sainte-Anne",
+        "Mont Orford"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "A Spanish \"Sky Law\" of 1988 protects the observing conditions of which islands?",
+      "options": [
+        "The Canary Islands",
+        "The Balearic Islands",
+        "The Azores",
+        "Madeira"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Pyrenean observatory lies at the heart of a dark-sky reserve created in 2013?",
+      "options": [
+        "Pic du Midi",
+        "Haute-Provence",
+        "Calern",
+        "Meudon"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which metal is usually vacuum-deposited as the reflective coating of large ground-based telescope mirrors?",
+      "options": [
+        "Aluminium",
         "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Silver",
+        "Molybdenum"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Why do satellite megaconstellations such as Starlink worry observatories?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "They leave bright streaks across long exposures",
+        "Their radar heats up telescope mirrors",
+        "Their radar transmissions heat up and warp telescope mirrors",
+        "They pollute high-altitude air with exhaust"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which high Antarctic site, home of the French-Italian Concordia station, is prized for its exceptional seeing?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "Dome C",
+        "Vostok",
+        "McMurdo",
+        "Halley"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "On which Hawaiian island does Maunakea stand?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Hawaii (the Big Island)",
+        "Maui",
+        "Oahu",
+        "Kauai"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Roughly how high is the summit of Maunakea?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "About 4,200 metres",
+        "About 3,000 metres",
+        "About 5,100 metres",
+        "About 2,400 metres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Which two institutions jointly founded and run the W. M. Keck Observatory?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Caltech and the University of California",
+        "Harvard and MIT",
+        "Princeton and Yale",
+        "Stanford and the University of Arizona"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Which country operates the 8.2-metre Subaru Telescope on Maunakea?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Japan",
+        "China",
+        "South Korea",
+        "Taiwan"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "The name of the Subaru Telescope refers to which star cluster?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "The Pleiades",
+        "The Hyades",
+        "The Beehive",
+        "Omega Centauri"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What is the name of the huge wide-field camera mounted at the prime focus of the Subaru Telescope?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Hyper Suprime-Cam",
+        "Dark Energy Camera",
+        "MegaCam",
+        "Wide Field Camera 3"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "About how wide is the main mirror of the Canada-France-Hawaii Telescope?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "About 3.6 metres",
+        "About 8.1 metres",
+        "About 1.5 metres",
+        "About 10 metres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Where do the twin telescopes of the Gemini Observatory stand?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "On Maunakea and on Cerro Pachón",
+        "On Maunakea and on La Palma",
+        "At Paranal and at La Silla",
+        "At Kitt Peak and at Las Campanas"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Why has the Thirty Meter Telescope project met strong protests on Maunakea?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Many Native Hawaiians regard the summit as sacred",
+        "Its laser would endanger passing aircraft",
+        "Its dome would block the island's only highway",
+        "Its cooling plant would drain the island's aquifer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Which Spanish observatory was chosen as the fallback site for the Thirty Meter Telescope?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Roque de los Muchachos",
+        "Teide Observatory",
+        "Calar Alto",
+        "Sierra Nevada Observatory"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Which high-resolution echelle spectrograph on Keck I has long served exoplanet radial-velocity surveys?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "HIRES",
+        "MUSE",
+        "SPHERE",
+        "GRAVITY"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "Which 4-metre instrument on Haleakalā, Maui, is the world's largest solar telescope?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "The Daniel K. Inouye Solar Telescope",
+        "The McMath-Pierce Solar Telescope",
+        "The GREGOR telescope",
+        "The Goode Solar Telescope"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "In which year was the European Southern Observatory founded?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "In 1962",
+        "In 1948",
+        "In 1975",
+        "In 1988"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Where are the headquarters of the European Southern Observatory?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Garching, near Munich",
+        "Geneva",
+        "Paris",
+        "Leiden"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "In which desert of northern Chile does ESO's Paranal Observatory stand?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "The Atacama Desert",
+        "The Sechura Desert",
+        "The Monte Desert",
+        "The Patagonian Desert"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Which mountain became ESO's first observing site in Chile, in the 1960s?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "La Silla",
+        "Paranal",
+        "Cerro Tololo",
+        "Cerro Pachón"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which ESO telescope, inaugurated in 1989, was the first to use computer-controlled active optics on its main mirror?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "The New Technology Telescope",
+        "The ESO 3.6-metre telescope",
+        "The VLT Survey Telescope",
+        "The Danish 1.54-metre telescope"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "The fully deployed James Webb sunshield is roughly the size of what?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "A tennis court",
+        "A dinner table",
+        "A football stadium",
+        "A city block"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What does a radial-velocity spectrograph actually measure to reveal an exoplanet?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Tiny periodic Doppler shifts in the star's spectral lines",
+        "The dip in brightness as the planet passes in front of its host star",
+        "The wobble of the star's position on the sky",
+        "The heat glow of the planet next to the star"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "How many Unit Telescopes make up ESO's Very Large Telescope at Paranal?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Four",
+        "Two",
+        "Six",
+        "Eight"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "In which unit is astronomical seeing usually expressed?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Arcseconds",
+        "Magnitudes",
+        "Millibars",
+        "Kelvins"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Why are telescope domes opened and ventilated well before nightfall?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "To bring the mirror and air to the night temperature",
+        "To dry dew off the mirror with sunlight",
+        "To let the drive motors and electronics warm up before tracking",
+        "To clear dust with the evening wind"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Which glass-ceramic, made by Schott, was used for the VLT's main mirrors?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Zerodur",
+        "Pyrex",
+        "Fused quartz",
+        "Borofloat"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "What keeps the VLT's thin 8.2-metre mirrors in their correct shape?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "A bed of computer-controlled support actuators",
+        "A rigid steel honeycomb behind the glass",
+        "A thin layer of liquid mercury beneath them",
+        "A slow, constant rotation of the mirror cell"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "How does adaptive optics differ from active optics?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "It corrects atmospheric turbulence hundreds of times per second",
+        "It corrects only the sagging of the mirror under gravity",
+        "It works only at radio and millimetre wavelengths",
+        "It replaces the main mirror with a liquid one"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Which device commonly measures the distorted wavefront in an adaptive optics system?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "A Shack-Hartmann sensor",
+        "A Fabry-Pérot etalon",
+        "A bolometer array",
+        "A diffraction grating"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "In what kind of orbit did NASA's Spitzer Space Telescope operate?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "An Earth-trailing orbit around the Sun",
+        "A low orbit about 500 km above Earth",
+        "A halo orbit around the Sun-Earth L1 point",
+        "A highly elliptical orbit around the Moon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Besides the large Unit Telescopes, which movable instruments can feed light to the VLT Interferometer?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "The 1.8-metre Auxiliary Telescopes",
+        "The 12-metre ALMA antennas",
+        "The VISTA survey telescope",
+        "The Danish 1.54-metre telescope"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which ultra-stable VLT spectrograph, in service since 2018, aims for radial-velocity precision of about 10 centimetres per second?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "ESPRESSO",
+        "X-shooter",
+        "KMOS",
+        "HAWK-I"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Which VLT instrument is an integral-field spectrograph that records a spectrum for every pixel of its field?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "MUSE",
+        "SPHERE",
+        "FORS2",
+        "NACO"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which VLT instrument combines extreme adaptive optics and coronagraphy to image exoplanets directly?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "SPHERE",
+        "MUSE",
+        "UVES",
+        "VIMOS"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "Which French astronomer invented the coronagraph in 1930 to study the solar corona without an eclipse?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Bernard Lyot",
+        "Pierre Janssen",
+        "Henri Deslandres",
+        "André Danjon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which Arizona city was named the world's first International Dark Sky City in 2001?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Flagstaff",
+        "Tucson",
+        "Sedona",
+        "Prescott"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Which New Zealand area, home to Mount John Observatory, became an International Dark Sky Reserve in 2012?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Aoraki Mackenzie",
+        "Fiordland",
+        "Tongariro National Park",
+        "Abel Tasman"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "Which ELT mirror is an adaptive shell about 2 millimetres thin, flexed by thousands of actuators?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "The fourth mirror (M4)",
+        "The primary mirror (M1)",
+        "The secondary mirror (M2)",
+        "The tertiary mirror (M3)"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Roughly how many hexagonal segments make up the ELT's main mirror?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "Close to 800",
+        "Close to 100",
+        "Close to 300",
+        "Close to 2,000"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "How many mirrors does the ELT's optical design use to bring light to its instruments?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Five",
+        "Two",
+        "Three",
+        "Eight"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "Which earlier ESO concept, for a telescope about 100 metres across, was scaled down into today's ELT?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "The Overwhelmingly Large Telescope",
+        "The Euro50",
+        "The California Extremely Large Telescope",
+        "The Thirty Meter Telescope"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Which country became ESO's first strategic partner outside Europe, under a ten-year agreement signed in 2017?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Australia",
+        "Brazil",
+        "Canada",
+        "South Korea"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "How many 8.4-metre mirrors form the main mirror of the Giant Magellan Telescope?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Seven",
+        "Four",
+        "Six",
+        "Nine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Where were the giant honeycomb mirrors of the Giant Magellan and Large Binocular telescopes cast?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Under a football stadium in Tucson",
+        "In a salt mine in Germany",
+        "In a glassworks in Corning, New York",
+        "In an aircraft hangar near Seattle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Why is the furnace spun while casting a large telescope mirror blank?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "The molten glass settles into a near-parabolic curve",
+        "Spinning drives air bubbles out of the glass",
+        "Rotation cools the glass evenly to prevent cracks",
+        "Centrifugal force makes the glass denser and stiffer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "In which year did the Vera C. Rubin Observatory release its first images?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "In 2025",
+        "In 2019",
+        "In 2022",
+        "In 2028"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "Roughly how often will the Rubin Observatory image the whole sky visible from its site?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Every few nights",
+        "Once a month",
+        "Once every calendar year",
+        "Every hour"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Before receiving a single 6.5-metre mirror around 2000, what did the MMT on Mount Hopkins originally use?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Six 1.8-metre mirrors on one mount",
+        "A single 4-metre glass mirror",
+        "A rotating pool of liquid mercury",
+        "Two 3-metre mirrors mounted side by side on one fork"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "How long is the Rubin Observatory's main sky survey planned to last?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Ten years",
+        "Three years",
+        "Twenty-five years",
+        "One year"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "What is unusual about the main mirror of the Rubin Observatory's telescope?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Its primary and tertiary surfaces share one glass blank",
+        "It is a pool of spinning liquid mercury",
+        "It is made of gold-coated aluminium segments",
+        "It is folded during transport and unfolded on site"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Which research institute manages the major observatories of the Canary Islands?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "The Instituto de Astrofísica de Canarias",
+        "The Instituto de Astrofísica de Andalucía",
+        "The Max Planck Institute for Astronomy",
+        "The European Southern Observatory"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which 3.8-metre telescope on Maunakea was long Britain's dedicated infrared telescope?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "UKIRT",
+        "IRTF",
+        "CFHT",
+        "JCMT"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Near which small Karoo town does the Southern African Large Telescope stand?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Sutherland",
+        "Stellenbosch",
+        "Upington",
+        "Kimberley"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "The design of the Southern African Large Telescope was based on which Texas telescope?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "The Hobby-Eberly Telescope",
+        "The Harlan J. Smith Telescope",
+        "The Otto Struve Telescope",
+        "The McMath-Hulbert Telescope"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "How does the Southern African Large Telescope keep its costs down?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "Its mirror stays at a fixed tilt while a tracker follows the stars",
+        "Its mirror floats on water instead of a steel mount",
+        "It observes only a single star field all year",
+        "It shares one dome with a second mirror"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What makes China's LAMOST telescope so efficient at surveying stars?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Thousands of optical fibres take spectra at the same time",
+        "It orbits above the atmosphere on a space station",
+        "It photographs the sky in a single all-sky frame",
+        "It observes in daylight using polarising filters"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "On which Arizona mountain does the Large Binocular Telescope stand?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Mount Graham",
+        "Kitt Peak",
+        "Mount Hopkins",
+        "Mount Lemmon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "What is distinctive about the Large Binocular Telescope?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Two 8.4-metre mirrors share a single mount",
+        "Its mirror is made of liquid mercury",
+        "It floats on a raft in a mountain lake",
+        "It has no dome and rests on rails"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Which endangered animal was at the centre of the controversy over building observatories on Mount Graham?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "A red squirrel",
+        "A spotted owl",
+        "A desert tortoise",
+        "A black bear"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "What is the aperture of each of the twin Magellan telescopes in Chile?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "About 6.5 metres",
+        "About 8.4 metres",
+        "About 4.2 metres",
+        "About 10 metres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Which Space Shuttle carried the Hubble Space Telescope into orbit in April 1990?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Discovery",
+        "Challenger",
+        "Columbia",
+        "Endeavour"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "About how wide is the main mirror of the Hubble Space Telescope?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "About 2.4 metres",
+        "About 1.2 metres",
+        "About 4 metres",
+        "About 6.5 metres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "In which year did astronauts last visit Hubble, on its final servicing mission?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "In 2009",
+        "In 1999",
+        "In 2002",
+        "In 2014"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which 1995 Hubble image, a long exposure of a tiny patch of sky in Ursa Major, revealed thousands of galaxies?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "The Hubble Deep Field",
+        "The Pillars of Creation",
+        "The Hubble Ultra Deep Field",
+        "The eXtreme Deep Field"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Which rocket launched the James Webb Space Telescope?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Ariane 5",
+        "Falcon Heavy",
+        "Atlas V",
+        "Delta IV Heavy"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "On what date was the James Webb Space Telescope launched?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "On 25 December 2021",
+        "On 18 December 2019",
+        "On 13 July 2018",
+        "On 1 July 2023"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "How many layers make up the James Webb Space Telescope's sunshield?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "Five",
+        "Three",
+        "Seven",
+        "Nine"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What material forms the thin layers of the James Webb Space Telescope's sunshield?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Coated Kapton film",
+        "Woven Kevlar cloth",
+        "Gold-plated titanium foil",
+        "Carbon-fibre fabric"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "inquiry": "Which James Webb Space Telescope instrument needs a cryocooler to reach about 7 kelvins?",
       "options": [
-        "Carbon",
-        "Nitrogen",
-        "Oxygen",
-        "Iron"
+        "MIRI",
+        "NIRCam",
+        "NIRSpec",
+        "NIRISS"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "Which space agency supplied the James Webb Space Telescope's Fine Guidance Sensor and NIRISS instrument?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "The Canadian Space Agency",
+        "The Japan Aerospace Exploration Agency",
+        "The Indian Space Research Organisation",
+        "The Italian Space Agency"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Which target appeared in the first full-colour James Webb image, unveiled at the White House on 11 July 2022?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "The galaxy cluster SMACS 0723",
+        "The Carina Nebula",
+        "Stephan's Quintet",
+        "The Southern Ring Nebula"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which ESA observatory, launched with Planck in 2009, carried a 3.5-metre mirror, the largest single mirror in space until Webb?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Herschel",
+        "ISO",
+        "Hipparcos",
+        "CHEOPS"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Which ESA astrometry satellite, launched in 1989, was the forerunner of Gaia?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Hipparcos",
+        "ROSAT",
+        "EXOSAT",
+        "COBE"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "Which European X-ray observatory, launched in 1999, carries three telescopes each made of 58 nested mirror shells?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "XMM-Newton",
+        "INTEGRAL",
+        "ROSAT",
+        "EXOSAT"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "Which NASA gamma-ray observatory, one of the four Great Observatories, was deliberately brought down from orbit in 2000?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "The Compton Gamma Ray Observatory",
+        "The Fermi Gamma-ray Space Telescope",
+        "The Swift Observatory",
+        "The Rossi X-ray Timing Explorer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which airborne observatory, a telescope flown aboard a modified Boeing 747SP, was retired in 2022?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "SOFIA",
+        "The Kuiper Airborne Observatory",
+        "Stratoscope II",
+        "BLAST"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "At roughly what altitude does the Hubble Space Telescope orbit Earth?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "About 540 kilometres",
+        "About 36,000 kilometres",
+        "About 150 kilometres",
+        "About 1.5 million kilometres"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "After which 13th-century Chinese astronomer is the LAMOST telescope also named?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Guo Shoujing",
+        "Zhang Heng",
+        "Shen Kuo",
+        "Su Song"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Iron?",
+      "inquiry": "Who was James Webb, after whom NASA's largest space telescope is named?",
       "options": [
-        "26",
-        "79",
-        "92",
-        "11"
+        "NASA's administrator during the 1960s",
+        "An astronomer who discovered distant galaxies",
+        "An astronaut who repaired the Hubble telescope",
+        "The engineer who designed the Saturn V"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which 4.1-metre ESO telescope at Paranal was built to survey the sky in near-infrared light?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "VISTA",
+        "VST",
+        "SOAR",
+        "WIYN"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "How were IceCube's thousands of light sensors placed deep inside the ice?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Lowered on cables into holes melted with hot water",
+        "Dropped from aircraft onto the ice and left to melt their way down",
+        "Pushed down by a tunnel-boring machine",
+        "Frozen into blocks that were stacked up"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "On which Native American nation's land does Kitt Peak National Observatory stand?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "The Tohono O'odham",
+        "The Navajo",
+        "The Hopi",
+        "The Chiricahua Apache"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "In 2017, IceCube traced a high-energy neutrino to which flaring blazar?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "TXS 0506+056",
+        "PKS 2155-304",
+        "Markarian 421",
+        "Centaurus A"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which neutrino telescope is being installed on the floor of the Mediterranean, off Toulon and Sicily?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "KM3NeT",
+        "ANTARES",
+        "Baikal-GVD",
+        "NEMO"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Which much larger Japanese water detector is being built as the successor to Super-Kamiokande?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Hyper-Kamiokande",
+        "KamLAND",
+        "JUNO",
+        "DUNE"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "In which country is the Pierre Auger Observatory for cosmic rays?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "Argentina",
+        "Chile",
+        "Mexico",
+        "Namibia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "How does the Pierre Auger Observatory detect ultra-high-energy cosmic rays?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "With water tanks and fluorescence telescopes watching air showers",
+        "With a balloon-borne stack of photographic emulsions flown in the stratosphere",
+        "With a radio dish aimed at the galactic centre",
+        "With a satellite that catches the particles directly"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which Utah detector recorded the record-breaking \"Oh-My-God particle\" in 1991?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Fly's Eye",
+        "AGASA",
+        "Telescope Array",
+        "Haverah Park"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What do imaging atmospheric Cherenkov telescopes actually record?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Faint blue flashes from air showers set off by gamma rays",
+        "Radio echoes bounced off meteor trails",
+        "X-rays that pass straight through the atmosphere",
+        "Neutrinos that strike the telescope mirrors"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "In which country does the H.E.S.S. gamma-ray telescope array operate?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Namibia",
+        "South Africa",
+        "Botswana",
+        "Bolivia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Where are the two sites of the Cherenkov Telescope Array Observatory?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "La Palma and near Paranal",
+        "Maunakea and Kitt Peak",
+        "Tenerife and Las Campanas",
+        "The South Pole and Namibia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which high-altitude Chinese observatory in Sichuan reported gamma-ray photons above 1 PeV in 2021?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "LHAASO",
+        "HXMT",
+        "DAMPE",
+        "Tibet ASγ"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Which Canadian neutrino observatory, deep in a Sudbury nickel mine, used about 1,000 tonnes of heavy water?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
-      "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "What is the atomic number of Uranium?",
-      "options": [
-        "92",
-        "11",
-        "17",
-        "1"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
-      "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
-      ],
-      "score": 0,
-      "total": 0
-    },
-    {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
-      "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "SNO",
+        "Borexino",
+        "KamLAND",
+        "MINOS"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Pourquoi la plupart des grands observatoires optiques sont-ils construits au sommet de hautes montagnes ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Ils dominent une grande partie de l'air turbulent et humide",
+          "Être plus près des étoiles rend l'image plus nette",
+          "La gravité plus faible y limite l'affaissement des miroirs",
+          "La roche froide empêche les miroirs de se dilater"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "En astronomie, que désigne le terme anglais « seeing » ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Le flou des images stellaires dû à la turbulence atmosphérique",
+          "La magnitude la plus faible visible à l'œil nu",
+          "La proportion de nuits claires et sans nuages dans une année type",
+          "La luminosité du fond de ciel nocturne"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Pourquoi un air très sec est-il particulièrement recherché par les observatoires infrarouges ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "La vapeur d'eau absorbe une grande partie de l'infrarouge",
+          "L'air sec dévie beaucoup moins la lumière des étoiles",
+          "L'humidité embue les détecteurs refroidis",
+          "L'air humide diffuse surtout la lumière bleue"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quelle échelle à neuf niveaux classe l'obscurité du ciel nocturne, du ciel vierge au centre-ville ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "L'échelle de Bortle",
+          "L'échelle de Beaufort",
+          "L'échelle de Turin",
+          "L'échelle de Mohs"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quel site québécois est devenu en 2007 la première réserve internationale de ciel étoilé au monde ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Le mont Mégantic",
+          "Le mont Tremblant",
+          "Le mont Sainte-Anne",
+          "Le mont Orford"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Une « loi du ciel » espagnole de 1988 protège les conditions d'observation de quel archipel ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Les îles Canaries",
+          "Les îles Baléares",
+          "Les Açores",
+          "Madère"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel observatoire pyrénéen se trouve au cœur d'une réserve de ciel étoilé créée en 2013 ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le pic du Midi",
+          "L'observatoire de Haute-Provence",
+          "Le plateau de Calern",
+          "Meudon"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quel métal dépose-t-on habituellement sous vide comme revêtement réfléchissant des grands miroirs de télescopes au sol ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "L'aluminium",
+          "L'or",
+          "L'argent",
+          "Le molybdène"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Pourquoi les mégaconstellations de satellites comme Starlink inquiètent-elles les observatoires ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Elles laissent des traînées brillantes sur les poses longues",
+          "Leurs radars échauffent les miroirs des télescopes",
+          "Leurs émissions radar échauffent et déforment les miroirs des télescopes",
+          "Elles polluent l'air d'altitude par leurs gaz"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quel site antarctique d'altitude, qui abrite la station franco-italienne Concordia, est réputé pour son seeing exceptionnel ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Le Dôme C",
+          "Vostok",
+          "McMurdo",
+          "Halley"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Sur quelle île de l'archipel d'Hawaï se dresse le Maunakea ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Hawaï (la Grande Île)",
+          "Maui",
+          "Oahu",
+          "Kauai"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quelle est l'altitude approximative du sommet du Maunakea ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Environ 4 200 mètres",
+          "Environ 3 000 mètres",
+          "Environ 5 100 mètres",
+          "Environ 2 400 mètres"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quelles deux institutions ont fondé et exploitent conjointement l'observatoire W. M. Keck ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Caltech et l'université de Californie",
+          "Harvard et le MIT",
+          "Princeton et Yale",
+          "Stanford et l'université de l'Arizona"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quel pays exploite le télescope Subaru de 8,2 mètres sur le Maunakea ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Le Japon",
+          "La Chine",
+          "La Corée du Sud",
+          "Taïwan"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Le nom du télescope Subaru fait référence à quel amas d'étoiles ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Les Pléiades",
+          "Les Hyades",
+          "La Ruche",
+          "Oméga du Centaure"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Comment s'appelle l'immense caméra grand champ installée au foyer primaire du télescope Subaru ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Hyper Suprime-Cam",
+          "La Dark Energy Camera",
+          "MegaCam",
+          "La Wide Field Camera 3"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quel est le diamètre approximatif du miroir principal du télescope Canada-France-Hawaï ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Environ 3,6 mètres",
+          "Environ 8,1 mètres",
+          "Environ 1,5 mètre",
+          "Environ 10 mètres"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Où se dressent les deux télescopes jumeaux de l'observatoire Gemini ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "Sur le Maunakea et sur le Cerro Pachón",
+          "Sur le Maunakea et à La Palma",
+          "À Paranal et à La Silla",
+          "À Kitt Peak et à Las Campanas"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Pourquoi le projet de Télescope de Trente Mètres a-t-il suscité de fortes protestations sur le Maunakea ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "De nombreux Hawaïens autochtones tiennent ce sommet pour sacré",
+          "Son laser menacerait les avions de passage",
+          "Sa coupole barrerait la seule route de l'île",
+          "Son système de refroidissement épuiserait la nappe phréatique"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quel observatoire espagnol a été retenu comme site de repli pour le Télescope de Trente Mètres ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "L'observatoire du Roque de los Muchachos",
+          "L'observatoire du Teide",
+          "L'observatoire de Calar Alto",
+          "L'observatoire de la Sierra Nevada"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quel spectrographe échelle à haute résolution du Keck I sert depuis longtemps aux relevés d'exoplanètes par vitesses radiales ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "HIRES",
+          "MUSE",
+          "SPHERE",
+          "GRAVITY"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quel instrument de 4 mètres installé sur le Haleakalā, à Maui, est le plus grand télescope solaire du monde ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Le télescope solaire Daniel K. Inouye",
+          "Le télescope solaire McMath-Pierce",
+          "Le télescope GREGOR",
+          "Le télescope solaire Goode"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "En quelle année fut fondé l'Observatoire européen austral (ESO) ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "En 1962",
+          "En 1948",
+          "En 1975",
+          "En 1988"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Où se trouve le siège de l'Observatoire européen austral ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "À Garching, près de Munich",
+          "À Genève",
+          "À Paris",
+          "À Leyde"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Dans quel désert du nord du Chili se dresse l'observatoire de Paranal de l'ESO ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Le désert d'Atacama",
+          "Le désert de Sechura",
+          "Le désert du Monte",
+          "Le désert de Patagonie"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quelle montagne devint le premier site d'observation de l'ESO au Chili, dans les années 1960 ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "La Silla",
+          "Paranal",
+          "Le Cerro Tololo",
+          "Le Cerro Pachón"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel télescope de l'ESO, inauguré en 1989, fut le premier à corriger son miroir principal par optique active pilotée par ordinateur ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le New Technology Telescope",
+          "Le télescope de 3,6 mètres de l'ESO",
+          "Le VLT Survey Telescope",
+          "Le télescope danois de 1,54 mètre"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Une fois déployé, le bouclier thermique du télescope James Webb a environ la taille de quoi ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Un court de tennis",
+          "Une table de salle à manger",
+          "Un stade de football",
+          "Un pâté de maisons"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Que mesure concrètement un spectrographe à vitesses radiales pour révéler une exoplanète ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "De minuscules décalages Doppler périodiques des raies de l'étoile",
+          "La baisse d'éclat lorsque la planète passe devant le disque de son étoile",
+          "L'oscillation de la position de l'étoile sur le ciel",
+          "La lueur thermique de la planète à côté de l'étoile"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Combien de télescopes principaux (Unit Telescopes) composent le Very Large Telescope de l'ESO à Paranal ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Quatre",
+          "Deux",
+          "Six",
+          "Huit"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Dans quelle unité exprime-t-on habituellement le seeing astronomique ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "En secondes d'arc",
+          "En magnitudes",
+          "En millibars",
+          "En kelvins"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Pourquoi ouvre-t-on et ventile-t-on les coupoles des télescopes bien avant la nuit ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Pour mettre le miroir et l'air à la température nocturne",
+          "Pour sécher la rosée du miroir au soleil",
+          "Pour laisser chauffer les moteurs et l'électronique avant le suivi",
+          "Pour chasser la poussière avec le vent du soir"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quelle vitrocéramique fabriquée par Schott a servi aux miroirs principaux du VLT ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Le Zerodur",
+          "Le Pyrex",
+          "La silice fondue",
+          "Le Borofloat"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Qu'est-ce qui maintient les minces miroirs de 8,2 mètres du VLT dans leur forme exacte ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Un lit de vérins de soutien pilotés par ordinateur",
+          "Un nid d'abeilles rigide en acier derrière le verre",
+          "Une fine couche de mercure liquide sous le miroir",
+          "Une rotation lente et constante du barillet"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "En quoi l'optique adaptative se distingue-t-elle de l'optique active ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Elle corrige la turbulence atmosphérique des centaines de fois par seconde",
+          "Elle ne corrige que l'affaissement du miroir sous son poids",
+          "Elle ne fonctionne qu'aux longueurs d'onde radio et millimétriques",
+          "Elle remplace le miroir principal par un miroir liquide"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel dispositif mesure couramment le front d'onde déformé dans un système d'optique adaptative ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Un analyseur de Shack-Hartmann",
+          "Un étalon de Fabry-Pérot",
+          "Une matrice de bolomètres",
+          "Un réseau de diffraction"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Sur quel type d'orbite le télescope spatial Spitzer de la NASA évoluait-il ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Une orbite solaire à la traîne de la Terre",
+          "Une orbite basse à 500 km de la Terre",
+          "Une orbite de halo autour du point L1",
+          "Une orbite très elliptique autour de la Lune"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Outre les grands télescopes principaux, quels instruments mobiles peuvent alimenter l'interféromètre du VLT ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Les télescopes auxiliaires de 1,8 mètre",
+          "Les antennes de 12 mètres d'ALMA",
+          "Le télescope de relevé VISTA",
+          "Le télescope danois de 1,54 mètre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel spectrographe ultra-stable du VLT, en service depuis 2018, vise une précision d'environ 10 centimètres par seconde en vitesse radiale ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "ESPRESSO",
+          "X-shooter",
+          "KMOS",
+          "HAWK-I"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quel instrument du VLT est un spectrographe à intégrale de champ qui enregistre un spectre pour chaque pixel de son champ ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "MUSE",
+          "SPHERE",
+          "FORS2",
+          "NACO"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "Quel instrument du VLT associe optique adaptative extrême et coronographie pour imager directement des exoplanètes ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "SPHERE",
+          "MUSE",
+          "UVES",
+          "VIMOS"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quel astronome français inventa en 1930 le coronographe, pour étudier la couronne solaire sans éclipse ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "Bernard Lyot",
+          "Pierre Janssen",
+          "Henri Deslandres",
+          "André Danjon"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quelle ville d'Arizona fut désignée en 2001 première « ville internationale du ciel étoilé » au monde ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Flagstaff",
+          "Tucson",
+          "Sedona",
+          "Prescott"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Quelle région néo-zélandaise, qui abrite l'observatoire du mont John, est devenue une réserve internationale de ciel étoilé en 2012 ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Aoraki Mackenzie",
+          "Le Fiordland",
+          "Le parc national de Tongariro",
+          "Abel Tasman"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Quel miroir de l'ELT est une coque adaptative d'environ 2 millimètres d'épaisseur, déformée par des milliers d'actionneurs ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Le quatrième miroir (M4)",
+          "Le miroir primaire (M1)",
+          "Le miroir secondaire (M2)",
+          "Le miroir tertiaire (M3)"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Combien de segments hexagonaux composent environ le miroir principal de l'ELT ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Près de 800",
+          "Près de 100",
+          "Près de 300",
+          "Près de 2 000"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Combien de miroirs la conception optique de l'ELT utilise-t-elle pour conduire la lumière jusqu'aux instruments ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Cinq",
+          "Deux",
+          "Trois",
+          "Huit"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Quel projet antérieur de l'ESO, un télescope d'environ 100 mètres, a été réduit pour aboutir à l'ELT actuel ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "L'Overwhelmingly Large Telescope (OWL)",
+          "L'Euro50",
+          "Le California Extremely Large Telescope",
+          "Le Télescope de Trente Mètres"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quel pays est devenu en 2017 le premier partenaire stratégique non européen de l'ESO, par un accord de dix ans ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "L'Australie",
+          "Le Brésil",
+          "Le Canada",
+          "La Corée du Sud"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Combien de miroirs de 8,4 mètres forment le miroir principal du Giant Magellan Telescope ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Sept",
+          "Quatre",
+          "Six",
+          "Neuf"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Où furent coulés les miroirs géants en nid d'abeilles du Giant Magellan Telescope et du Large Binocular Telescope ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Sous un stade de football américain à Tucson",
+          "Dans une mine de sel en Allemagne",
+          "Dans une verrerie de Corning, dans l'État de New York",
+          "Dans un hangar d'avions près de Seattle"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Pourquoi fait-on tourner le four pendant la coulée d'un grand miroir de télescope ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Le verre fondu prend de lui-même une courbure presque parabolique",
+          "La rotation chasse les bulles d'air du verre",
+          "La rotation refroidit le verre uniformément et évite les fissures",
+          "La force centrifuge rend le verre plus dense et plus rigide"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "En quelle année l'observatoire Vera C. Rubin a-t-il dévoilé ses premières images ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "En 2025",
+          "En 2019",
+          "En 2022",
+          "En 2028"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "À quelle fréquence environ l'observatoire Rubin photographiera-t-il tout le ciel visible depuis son site ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Toutes les quelques nuits",
+          "Une fois par mois",
+          "Une seule fois par année civile",
+          "Toutes les heures"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Avant de recevoir un miroir unique de 6,5 mètres vers 2000, de quoi le MMT du mont Hopkins était-il équipé à l'origine ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Six miroirs de 1,8 mètre sur une même monture",
+          "Un miroir de verre unique de 4 mètres",
+          "Un bain rotatif de mercure liquide",
+          "Deux miroirs de 3 mètres montés côte à côte sur une même fourche"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quelle durée est prévue pour le grand relevé du ciel de l'observatoire Rubin ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Dix ans",
+          "Trois ans",
+          "Vingt-cinq ans",
+          "Un an"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Qu'a de particulier le miroir principal du télescope de l'observatoire Rubin ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Ses surfaces primaire et tertiaire partagent un seul bloc de verre",
+          "C'est un bain de mercure liquide en rotation",
+          "Il est fait de segments d'aluminium dorés",
+          "Il est plié pour le transport et déplié sur place"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "Quel institut de recherche gère les grands observatoires des îles Canaries ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "L'Instituto de Astrofísica de Canarias",
+          "L'Instituto de Astrofísica de Andalucía",
+          "L'Institut Max-Planck d'astronomie",
+          "L'Observatoire européen austral"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel télescope de 3,8 mètres sur le Maunakea fut longtemps le télescope infrarouge dédié du Royaume-Uni ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "UKIRT",
+          "IRTF",
+          "CFHT",
+          "JCMT"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Près de quelle petite ville du Karoo se dresse le Southern African Large Telescope ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Sutherland",
+          "Stellenbosch",
+          "Upington",
+          "Kimberley"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "La conception du Southern African Large Telescope s'inspire de quel télescope texan ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Le télescope Hobby-Eberly",
+          "Le télescope Harlan J. Smith",
+          "Le télescope Otto Struve",
+          "Le télescope McMath-Hulbert"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Comment le Southern African Large Telescope limite-t-il ses coûts ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Son miroir garde une inclinaison fixe et un chariot suit les étoiles",
+          "Son miroir flotte sur l'eau au lieu d'une monture en acier",
+          "Il n'observe qu'un seul champ d'étoiles toute l'année",
+          "Il partage une seule coupole avec un second miroir"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Qu'est-ce qui rend le télescope chinois LAMOST si efficace pour recenser les étoiles ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Des milliers de fibres optiques prennent des spectres en même temps",
+          "Il est en orbite au-dessus de l'atmosphère sur une station spatiale",
+          "Il photographie tout le ciel en une seule image",
+          "Il observe en plein jour grâce à des filtres polarisants"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Sur quelle montagne d'Arizona se dresse le Large Binocular Telescope ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Le mont Graham",
+          "Kitt Peak",
+          "Le mont Hopkins",
+          "Le mont Lemmon"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Qu'a de distinctif le Large Binocular Telescope ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Deux miroirs de 8,4 mètres partagent une même monture",
+          "Son miroir est fait de mercure liquide",
+          "Il flotte sur un radeau dans un lac de montagne",
+          "Il n'a pas de coupole et roule sur des rails"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quel animal menacé était au cœur de la controverse sur la construction d'observatoires sur le mont Graham ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Un écureuil roux",
+          "Une chouette tachetée",
+          "Une tortue du désert",
+          "Un ours noir"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quelle est l'ouverture de chacun des télescopes jumeaux Magellan au Chili ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Environ 6,5 mètres",
+          "Environ 8,4 mètres",
+          "Environ 4,2 mètres",
+          "Environ 10 mètres"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quelle navette spatiale a mis en orbite le télescope spatial Hubble en avril 1990 ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Discovery",
+          "Challenger",
+          "Columbia",
+          "Endeavour"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Quel est le diamètre approximatif du miroir principal du télescope spatial Hubble ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Environ 2,4 mètres",
+          "Environ 1,2 mètre",
+          "Environ 4 mètres",
+          "Environ 6,5 mètres"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "En quelle année des astronautes se sont-ils rendus pour la dernière fois auprès de Hubble, lors de sa dernière mission d'entretien ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "En 2009",
+          "En 1999",
+          "En 2002",
+          "En 2014"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle image de Hubble de 1995, longue pose d'une minuscule portion du ciel dans la Grande Ourse, a révélé des milliers de galaxies ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Le Hubble Deep Field",
+          "Les Piliers de la création",
+          "Le Hubble Ultra Deep Field",
+          "Le eXtreme Deep Field"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "inquiry": "Quelle fusée a lancé le télescope spatial James Webb ?",
         "options": [
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer"
+          "Ariane 5",
+          "Falcon Heavy",
+          "Atlas V",
+          "Delta IV Heavy"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "À quelle date le télescope spatial James Webb a-t-il été lancé ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Le 25 décembre 2021",
+          "Le 18 décembre 2019",
+          "Le 13 juillet 2018",
+          "Le 1er juillet 2023"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Combien de couches composent le bouclier thermique du télescope spatial James Webb ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Cinq",
+          "Trois",
+          "Sept",
+          "Neuf"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel matériau forme les fines couches du bouclier thermique du télescope spatial James Webb ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Un film de Kapton revêtu",
+          "Une toile de Kevlar tissée",
+          "Une feuille de titane dorée",
+          "Un tissu de fibre de carbone"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel instrument du télescope spatial James Webb a besoin d'un cryoréfrigérateur pour atteindre environ 7 kelvins ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "MIRI",
+          "NIRCam",
+          "NIRSpec",
+          "NIRISS"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quelle agence spatiale a fourni le détecteur de guidage fin et l'instrument NIRISS du télescope spatial James Webb ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "L'Agence spatiale canadienne",
+          "L'Agence japonaise d'exploration aérospatiale",
+          "L'Organisation indienne de recherche spatiale",
+          "L'Agence spatiale italienne"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quelle cible figurait sur la première image en couleurs du télescope James Webb, dévoilée à la Maison-Blanche le 11 juillet 2022 ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "L'amas de galaxies SMACS 0723",
+          "La nébuleuse de la Carène",
+          "Le Quintette de Stephan",
+          "La nébuleuse de l'Anneau austral"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel observatoire de l'ESA, lancé avec Planck en 2009, portait un miroir de 3,5 mètres, le plus grand miroir monolithique envoyé dans l'espace avant Webb ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Herschel",
+          "ISO",
+          "Hipparcos",
+          "CHEOPS"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel satellite d'astrométrie de l'ESA, lancé en 1989, fut le précurseur de Gaia ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Hipparcos",
+          "ROSAT",
+          "EXOSAT",
+          "COBE"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quel observatoire européen à rayons X, lancé en 1999, porte trois télescopes formés chacun de 58 coquilles de miroirs emboîtées ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "XMM-Newton",
+          "INTEGRAL",
+          "ROSAT",
+          "EXOSAT"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "inquiry": "Quel observatoire gamma de la NASA, l'un des quatre Grands Observatoires, a été volontairement désorbité en 2000 ?",
         "options": [
-          "26",
-          "79",
-          "92",
-          "11"
+          "L'observatoire Compton",
+          "Le télescope spatial Fermi",
+          "L'observatoire Swift",
+          "Le satellite Rossi X-ray Timing Explorer"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel observatoire aéroporté, un télescope embarqué dans un Boeing 747SP modifié, a été retiré du service en 2022 ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "SOFIA",
+          "L'observatoire aéroporté Kuiper",
+          "Stratoscope II",
+          "BLAST"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "À quelle altitude environ le télescope spatial Hubble orbite-t-il autour de la Terre ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Environ 540 kilomètres",
+          "Environ 36 000 kilomètres",
+          "Environ 150 kilomètres",
+          "Environ 1,5 million de kilomètres"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "De quel astronome chinois du XIIIᵉ siècle le télescope LAMOST porte-t-il aussi le nom ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Guo Shoujing",
+          "Zhang Heng",
+          "Shen Kuo",
+          "Su Song"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Qui était James Webb, dont le plus grand télescope spatial de la NASA porte le nom ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "L'administrateur de la NASA dans les années 1960",
+          "Un astronome découvreur de galaxies lointaines",
+          "Un astronaute ayant réparé le télescope Hubble",
+          "L'ingénieur qui conçut la fusée Saturn V"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel télescope de 4,1 mètres de l'ESO à Paranal a été conçu pour cartographier le ciel dans le proche infrarouge ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "VISTA",
+          "VST",
+          "SOAR",
+          "WIYN"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Comment les milliers de capteurs de lumière d'IceCube ont-ils été placés au cœur de la glace ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Descendus sur des câbles dans des puits fondus à l'eau chaude",
+          "Largués d'avions sur la glace et laissés s'enfoncer en la faisant fondre",
+          "Poussés par un tunnelier",
+          "Pris dans des blocs de glace empilés"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Sur les terres de quelle nation amérindienne se trouve l'observatoire national de Kitt Peak ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Les Tohono O'odham",
+          "Les Navajos",
+          "Les Hopis",
+          "Les Apaches chiricahuas"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "En 2017, IceCube a relié un neutrino de haute énergie à quel blazar en éruption ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "TXS 0506+056",
+          "PKS 2155-304",
+          "Markarian 421",
+          "Centaurus A"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quel télescope à neutrinos est en cours d'installation au fond de la Méditerranée, au large de Toulon et de la Sicile ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "KM3NeT",
+          "ANTARES",
+          "Baikal-GVD",
+          "NEMO"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel détecteur japonais à eau, bien plus grand, est en construction pour succéder à Super-Kamiokande ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Hyper-Kamiokande",
+          "KamLAND",
+          "JUNO",
+          "DUNE"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Dans quel pays se trouve l'observatoire Pierre-Auger consacré aux rayons cosmiques ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "L'Argentine",
+          "Le Chili",
+          "Le Mexique",
+          "La Namibie"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Comment l'observatoire Pierre-Auger détecte-t-il les rayons cosmiques d'ultra-haute énergie ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Avec des cuves d'eau et des télescopes à fluorescence observant les gerbes",
+          "Avec des piles d'émulsions photographiques embarquées sur un ballon stratosphérique",
+          "Avec une antenne radio pointée vers le centre galactique",
+          "Avec un satellite qui capte directement les particules"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quel détecteur de l'Utah a enregistré en 1991 la particule record surnommée « Oh-My-God » ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Fly's Eye",
+          "AGASA",
+          "Telescope Array",
+          "Haverah Park"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Qu'enregistrent concrètement les télescopes Tcherenkov atmosphériques imageurs ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "De faibles éclairs bleus de gerbes déclenchées par des rayons gamma",
+          "Des échos radio renvoyés par les traînées de météores",
+          "Des rayons X traversant directement l'atmosphère",
+          "Des neutrinos frappant les miroirs du télescope"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Dans quel pays fonctionne le réseau de télescopes gamma H.E.S.S. ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "La Namibie",
+          "L'Afrique du Sud",
+          "Le Botswana",
+          "La Bolivie"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Où se trouvent les deux sites de l'observatoire Cherenkov Telescope Array ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "À La Palma et près de Paranal",
+          "Sur le Maunakea et à Kitt Peak",
+          "À Tenerife et à Las Campanas",
+          "Au pôle Sud et en Namibie"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel observatoire chinois d'altitude, au Sichuan, a signalé en 2021 des photons gamma de plus de 1 PeV ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "LHAASO",
+          "HXMT",
+          "DAMPE",
+          "Tibet ASγ"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quel observatoire canadien de neutrinos, au fond d'une mine de nickel de Sudbury, utilisait environ 1 000 tonnes d'eau lourde ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "SNO",
+          "Borexino",
+          "KamLAND",
+          "MINOS"
         ]
       }
     ]

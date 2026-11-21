@@ -134,4 +134,56 @@ assert(sampleRobotsTxt.includes('User-agent: ClaudeBot'), 'robots.txt must decla
 assert(sampleRobotsTxt.includes('Sitemap: https://tregz.com/sitemap-quizzes.xml'), 'robots.txt must point to quizzes sitemap');
 console.log('✔ AI crawler directives in robots.txt verified.');
 
+// 6. Test Seed-vs-Catalog Name Parity and Localized French Static HTML Output
+const escapeHtml = str => String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+
+const catalogDetailedPath = path.resolve(__dirname, 'catalog-detailed.json');
+const seedsRoot = path.resolve(__dirname, 'seeds');
+const frQuizDir = path.resolve(__dirname, '../../quiz/shared/src/jsMain/resources/fr/quiz');
+
+assert(fs.existsSync(catalogDetailedPath), 'catalog-detailed.json must exist');
+const topicCatalog = JSON.parse(fs.readFileSync(catalogDetailedPath, 'utf8'));
+const catalogBySlug = new Map(Object.values(topicCatalog).flat().map(t => [t.slug, t]));
+
+let verifiedSeeds = 0;
+let verifiedFrPages = 0;
+for (const catDir of fs.readdirSync(seedsRoot)) {
+    const dirPath = path.join(seedsRoot, catDir);
+    if (!fs.statSync(dirPath).isDirectory()) continue;
+    for (const file of fs.readdirSync(dirPath)) {
+        if (!file.endsWith('.json')) continue;
+        const seed = JSON.parse(fs.readFileSync(path.join(dirPath, file), 'utf8'));
+        const entry = catalogBySlug.get(seed.slug);
+        assert(entry, `Seed ${seed.slug} must exist in catalog-detailed.json`);
+        assert.strictEqual(
+            seed.name,
+            entry.name,
+            `Seed ${seed.slug} English name mismatch: got "${seed.name}", expected "${entry.name}"`
+        );
+        verifiedSeeds++;
+
+        const frHtmlPath = path.join(frQuizDir, `${seed.slug}.html`);
+        if (fs.existsSync(frHtmlPath)) {
+            const frHtml = fs.readFileSync(frHtmlPath, 'utf8');
+            const expectedFrName = seed.nameFr || entry.nameFr || seed.name;
+            assert(
+                frHtml.includes(`>${escapeHtml(expectedFrName)}</h1>`),
+                `French HTML ${seed.slug}.html must render localized H1 "${expectedFrName}"`
+            );
+            assert(
+                frHtml.includes(`?quiz=${encodeURIComponent(seed.name)}"`),
+                `French HTML ${seed.slug}.html must keep English ?quiz= lookup "${seed.name}"`
+            );
+            verifiedFrPages++;
+        }
+    }
+}
+assert(verifiedSeeds > 0, 'Must verify at least one seed file');
+console.log(`✔ Seed-catalog parity (${verifiedSeeds} seeds) and localized French HTML (${verifiedFrPages} pages) verified.`);
+
 console.log('--- All SEO & Metadata Invariant Tests Passed! ---');

@@ -1,1106 +1,1111 @@
 {
   "name": "Glaciology & Ice Core Paleorecords",
+  "nameFr": "Glaciologie et Archives des Carottes de Glace",
   "slug": "glaciology-and-ice-core-paleorecords",
   "category": "science",
+  "tags": [
+    "glaciology",
+    "climate"
+  ],
   "popular": true,
-  "created_at": "2026-10-26T19:16:39.653Z",
+  "created_at": "2026-11-21T02:57:54.577Z",
   "questions": [
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "At roughly what density does firn turn into glacial ice, as its open pores seal off into bubbles?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "About 830 kg per cubic meter",
+        "About 550 kg per cubic meter",
+        "About 350 kg per cubic meter",
+        "About 1,000 kg per cubic meter"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "What is the approximate density of pure, bubble-free glacier ice?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "About 917 kg per cubic meter",
+        "About 997 kg per cubic meter",
+        "About 760 kg per cubic meter",
+        "About 1,100 kg per cubic meter"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "On the polar ice sheets, at roughly what depth does firn typically close off and trap air?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Roughly 50 to 120 meters",
+        "Roughly 1 to 5 meters",
+        "Roughly 500 to 800 meters",
+        "Roughly 2 to 3 kilometers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Why is the air trapped in an ice-core bubble younger than the ice around it?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Air keeps mixing through the open firn until close-off",
+        "Bubbles form only during summer melt",
+        "Recrystallizing ice slowly expels the oldest trapped air",
+        "Drilling fluid replaces the original air"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What name do ice-core scientists give to the age offset between trapped gas and its surrounding ice?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Delta age",
+        "Firn lag",
+        "Bubble drift",
+        "Isotope shift"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "Below several hundred meters, air bubbles in polar ice disappear as the gas turns into which crystalline form?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Air clathrate hydrates",
+        "Solid carbon dioxide (dry ice) crystals",
+        "Liquid air inclusions",
+        "Frost flowers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Under ordinary conditions on Earth, which crystal form does glacier ice take?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Hexagonal ice (ice Ih)",
+        "Cubic ice (ice Ic), the stable form",
+        "Ice VII",
+        "Amorphous ice"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "Why does thick, dense glacier ice look blue?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "Ice absorbs red light more strongly than blue",
+        "It mirrors the color of the sky",
+        "It contains traces of dissolved copper minerals",
+        "Microscopic algae tint it"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "In Glen's flow law for ice, what value is usually given to the stress exponent n?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "About 3",
+        "About 1",
+        "About 10",
+        "About 0.5"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "What name is given to the slow creep of ice crystals under the glacier's own weight, one of the main components of glacier flow?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Internal deformation",
+        "Regelation",
+        "Sublimation",
+        "Pressure melting at the bed"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "In a typical valley glacier, where is the ice flow usually fastest?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "At the surface along the centerline",
+        "At the bed near the margins",
+        "At the bed along the centerline",
+        "At the surface near the valley walls"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "What term describes a glacier frozen to its bed, with basal ice below the pressure melting point?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Cold-based glacier",
+        "Temperate glacier",
+        "Tidewater glacier",
+        "Debris-covered glacier"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "What are the alternating light and dark arcs that form on a glacier surface below an icefall?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "Ogives",
+        "Seracs",
+        "Moulins",
+        "Sastrugi"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "What name is given to the towers or blocks of ice formed where crevasses intersect, typically in icefalls?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Seracs",
+        "Ogives",
+        "Nunataks",
+        "Drumlins"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "What is a moulin on a glacier?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "A vertical shaft carrying meltwater into the ice",
+        "A ridge of debris along the margin",
+        "A hollow left behind by a buried, slowly melting ice block",
+        "A wind-sculpted snow ridge"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "What is the large crevasse separating moving glacier ice from the stagnant ice or rock at the head of a glacier?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Bergschrund",
+        "Nunatak",
+        "Sastrugi",
+        "Marginal crevasse"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "What is a nunatak?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "A rock peak protruding through an ice sheet",
+        "A meltwater lake sitting on top of an ice shelf",
+        "A floating block of sea ice",
+        "A tunnel beneath a glacier"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Uranium?",
+      "inquiry": "Which phase of a surge-type glacier's cycle lasts years to decades, while ice slowly thickens upstream?",
       "options": [
-        "92",
-        "11",
-        "17",
-        "1"
+        "The quiescent phase",
+        "The active phase",
+        "The calving phase",
+        "The retreat phase"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "What are the small water-filled pits that form when dark windblown dust melts its way into a glacier surface?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Cryoconite holes",
+        "Moulins",
+        "Kettle holes",
+        "Bédières"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What is the slow uplift of land after an ice sheet has melted away called?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "Post-glacial rebound",
+        "Subduction",
+        "Thermokarst",
+        "Isostatic overcompensation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "For a glacier in balance, the accumulation area often covers about what share of its total area?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "About two-thirds",
+        "About one-tenth",
+        "About one-third",
+        "Nearly all of it"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Carbon?",
+      "inquiry": "In which unit is glacier mass balance commonly expressed?",
       "options": [
-        "6",
-        "7",
-        "8",
-        "26"
+        "Meters of water equivalent",
+        "Cubic kilometers of fresh snow per year",
+        "Kilograms per hour",
+        "Degrees per meter"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "In which city is the World Glacier Monitoring Service based?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Zurich, Switzerland",
+        "Boulder, United States",
+        "Geneva, Switzerland",
+        "Cambridge, United Kingdom"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "Which Swedish glacier holds the world's longest continuous mass-balance record, begun in 1946?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "Storglaciären",
+        "Hintereisferner",
+        "Engabreen",
+        "Jostedalsbreen"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Helium?",
+      "inquiry": "In July 2012, satellites showed surface melting over roughly what share of the Greenland Ice Sheet?",
       "options": [
-        "He",
-        "C",
-        "N",
-        "O"
+        "About 97%",
+        "About 40%",
+        "About 10%",
+        "About 70%"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "What was discovered in Greenland in 2011, storing liquid water year-round inside the firn?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "A perennial firn aquifer",
+        "A subglacial volcano",
+        "A subglacial river delta",
+        "A frozen river canyon"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which West Antarctic ice stream, formerly known as Ice Stream C, largely stagnated roughly 150 years ago?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Kamb Ice Stream",
+        "Whillans Ice Stream",
+        "Byrd Glacier",
+        "Pine Island Glacier"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "Thwaites Glacier and Pine Island Glacier both flow into which sea?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "The Amundsen Sea",
+        "The Weddell Sea",
+        "The Ross Sea",
+        "The Bellingshausen Sea"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "What bed geometry makes a marine ice sheet prone to runaway retreat?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "A bed that deepens inland (retrograde slope)",
+        "A bed that rises inland",
+        "A flat bed above sea level",
+        "A bed covered by permafrost"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "What is the grounding line of an ice sheet?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Where ice resting on bedrock starts to float",
+        "Where yearly snowfall exactly equals yearly melting",
+        "Where crevasses first appear",
+        "Where firn turns to ice"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "What usually happens to the glaciers feeding an ice shelf when that shelf disintegrates?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "They speed up as buttressing is lost",
+        "They stop flowing altogether",
+        "They thicken and advance toward the open sea",
+        "Their flow is unaffected"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Why does the melting of an already floating ice shelf barely raise sea level directly?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "It already displaces its own weight of water",
+        "Its meltwater freezes again at once",
+        "Its meltwater evaporates immediately",
+        "Ice shelves contain no fresh water"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Which large Antarctic ice shelf lies at the southern end of the Weddell Sea?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Ronne-Filchner Ice Shelf",
+        "Ross Ice Shelf",
+        "Amery Ice Shelf",
+        "Shackleton Ice Shelf"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "The huge Lambert Glacier drains into which ice shelf?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Amery Ice Shelf",
+        "Ross Ice Shelf",
+        "Ronne Ice Shelf",
+        "Brunt Ice Shelf"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which ice shelf released the giant iceberg A68 in July 2017?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Larsen C Ice Shelf",
+        "Ross Ice Shelf",
+        "Brunt Ice Shelf",
+        "Filchner Ice Shelf"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Which process, in which surface meltwater ponds force crevasses open, helped shatter some Antarctic Peninsula ice shelves?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Hydrofracture",
+        "Regelation",
+        "Basal lubrication",
+        "Sublimation"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "Which relatively warm water mass drives much of the melting beneath West Antarctic ice shelves?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "Circumpolar Deep Water",
+        "Antarctic Bottom Water",
+        "North Atlantic Deep Water",
+        "Antarctic Intermediate Water"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Oxygen?",
+      "inquiry": "If fully melted, about how much would the Greenland Ice Sheet raise global sea level?",
       "options": [
-        "8",
-        "26",
-        "79",
-        "92"
+        "About 7 meters",
+        "About 1 meter",
+        "About 20 meters",
+        "About 45 meters"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Roughly how much global sea-level rise is stored in the whole Antarctic Ice Sheet?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "About 58 meters",
+        "About 12 meters",
+        "About 25 meters",
+        "About 120 meters"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "About how much would global sea level rise if the West Antarctic Ice Sheet collapsed entirely?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "About 3 to 5 meters",
+        "About 30 meters",
+        "About 50 centimeters",
+        "About 15 meters"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Since the early 1990s, which ice sheet has lost the most mass according to IMBIE assessments?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "The Greenland Ice Sheet",
+        "The East Antarctic Ice Sheet",
+        "The West Antarctic Ice Sheet",
+        "The Patagonian icefields"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Which former US radar station in southern Greenland gave its name to a deep ice core completed in 1981?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Dye 3",
+        "Station Nord",
+        "Kangerlussuaq",
+        "Pituffik"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Which German botanist coined the word Eiszeit (ice age) in 1837?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Karl Friedrich Schimper",
+        "Alexander von Humboldt",
+        "Albrecht Penck",
+        "Alfred Wegener"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Which was the most recent of the four classic Alpine glaciations named by Penck and Brückner?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "Würm",
+        "Riss",
+        "Mindel",
+        "Günz"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "inquiry": "Lake Vostok lies beneath roughly how much ice?",
       "options": [
-        "Cl",
-        "H",
-        "He",
-        "C"
+        "About 4 kilometers",
+        "About 400 meters",
+        "About 40 meters",
+        "About 12 kilometers"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "In which year did Russian drillers first reach the waters of Lake Vostok?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "In 2012",
+        "In 1998",
+        "In 1985",
+        "In 2020"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Which West Antarctic subglacial lake was drilled in 2013, yielding some of the first direct samples of microbial life from such a lake?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Subglacial Lake Whillans",
+        "Subglacial Lake Ellsworth",
+        "Lake Mercer",
+        "Lake Concordia"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "In which year did Vostok Station record the lowest officially measured air temperature on Earth, about −89 °C?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "In 1983",
+        "In 1957",
+        "In 1999",
+        "In 2010"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "At which US Army base in northwest Greenland was the first ice core to reach bedrock drilled, in 1966?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "Camp Century",
+        "Thule Air Base",
+        "Summit Camp",
+        "Station Nord"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Helium?",
+      "inquiry": "Which secret US Army project planned to hide nuclear missiles in tunnels under the Greenland ice?",
       "options": [
-        "2",
-        "6",
-        "7",
-        "8"
+        "Project Iceworm",
+        "Operation Highjump",
+        "Project Mohole",
+        "Operation Deep Freeze"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Which Antarctic station yielded the first ice core to reach bedrock in Antarctica, in 1968?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Byrd Station",
+        "McMurdo Station",
+        "Halley Station",
+        "Mawson Station"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "Which Danish geophysicist pioneered the use of oxygen isotopes in polar ice as a climate record?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "Willi Dansgaard",
+        "Hans Oeschger",
+        "Claude Lorius",
+        "Chester Langway"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "inquiry": "According to a widely told anecdote, what inspired Claude Lorius to study air trapped in ice?",
       "options": [
-        "U",
-        "Na",
-        "Cl",
-        "H"
+        "Ice cubes fizzing in a glass of whisky",
+        "A fall into a crevasse during a traverse",
+        "Frost forming on the walls of his tent",
+        "A meteorite found lying on the snow"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "In polar ice, what does a more negative δ18O value generally indicate?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Colder conditions when the snow fell",
+        "Warmer conditions when the snow fell",
+        "Stronger volcanic activity",
+        "Greater input of desert dust"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Against which reference standard are water isotope ratios in ice cores reported?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "VSMOW",
+        "VPDB",
+        "Atmospheric nitrogen",
+        "Canyon Diablo troilite"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "Which quantity, defined as δD minus 8 times δ18O, tracks conditions at the moisture source?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Deuterium excess",
+        "Isotopic fractionation",
+        "Oxygen-17 anomaly",
+        "Heavy-water index"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "inquiry": "Which seasonal signals allow annual layers to be counted in Greenland ice?",
       "options": [
-        "N",
-        "O",
-        "Fe",
-        "Au"
+        "Summer-winter swings in isotopes, dust and chemistry",
+        "Monthly bands of meteorite dust",
+        "Daily tidal laminations",
+        "Yearly reversals of the magnetic field"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "What is the name of the layer-counted Greenland ice-core timescale published in the mid-2000s?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "GICC05",
+        "AICC2012",
+        "LR04",
+        "IntCal20"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Why do annual layers become harder to resolve deep in an ice sheet?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Ice flow stretches and thins them as they sink",
+        "Geothermal heat from below dissolves the seasonal dust",
+        "Drilling fluid erases their chemistry",
+        "Snowfall was lighter in every past era"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "Why do cores from Vostok and Dome C span so many millennia within a few kilometers of ice?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Very low snowfall leaves thin yearly layers",
+        "The ice there never flows",
+        "Summer melt removes most layers",
+        "Their ice is denser than elsewhere"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "What independent method reads past surface temperature directly from the temperature profile down a drill hole?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Borehole thermometry",
+        "Radiocarbon dating",
+        "Dendrochronology",
+        "Seismic reflection"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Which gas isotopes, fractionated by temperature gradients in the firn, help quantify abrupt warmings in Greenland?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Nitrogen and argon isotopes",
+        "Helium and neon isotopes",
+        "Carbon and oxygen isotopes",
+        "Sulfur and chlorine isotopes"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "Roughly how far back did the Vostok ice-core record published in 1999 extend?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "About 420,000 years",
+        "About 120,000 years",
+        "About 2 million years",
+        "About 50,000 years"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "inquiry": "What does the acronym EPICA stand for?",
       "options": [
-        "Chlorine",
-        "Hydrogen",
-        "Helium",
-        "Carbon"
+        "European Project for Ice Coring in Antarctica",
+        "European Polar Isotope Climate Archive",
+        "Expedition for Polar Ice and Climate Analysis",
+        "European Program of Ice Chemistry and Atmosphere"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Which French-Italian research station stands at Dome C in Antarctica?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "Concordia Station",
+        "Dumont d'Urville Station",
+        "Mario Zucchelli Station",
+        "Kohnen Station"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "The Beyond EPICA project drilled at which site to seek ice about 1.5 million years old?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "Little Dome C",
+        "Dome Fuji",
+        "Dome Argus",
+        "Law Dome"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Why do blue-ice areas in Antarctica expose very old ice at the surface?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Wind strips the snow while ice flow lifts old ice up",
+        "Volcanic heat from below melts away all the younger layers",
+        "Ocean tides push deep ice upward",
+        "Meteorite impacts excavate it"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "inquiry": "The famous Martian meteorite ALH84001 was found in 1984 in which Antarctic blue-ice area?",
       "options": [
-        "Uranium",
-        "Sodium",
-        "Chlorine",
-        "Hydrogen"
+        "Allan Hills",
+        "Yamato Mountains",
+        "Elephant Moraine",
+        "Miller Range"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "In 2017, researchers reported blue-ice samples of about what age, then the oldest ice ever dated?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "About 2.7 million years",
+        "About 400,000 years",
+        "About 10 million years",
+        "About 30,000 years"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "Which two deep ice cores were drilled in the early 1990s near Summit, Greenland, about 30 km apart?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "GRIP and GISP2",
+        "NGRIP and NEEM",
+        "Hans Tausen and Flade Isblink",
+        "EGRIP and Renland"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "Why did the deepest sections of the two early-1990s Summit cores disagree with each other?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Ice flow had folded and disturbed the bottom layers",
+        "One core melted during transport",
+        "Their labs used different isotope standards",
+        "A volcanic ash layer blocked one drill"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What does the word Eemian in the name of Greenland's NEEM drilling project refer to?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "The last interglacial period",
+        "The Last Glacial Maximum",
+        "The Medieval Warm Period",
+        "The mid-Holocene optimum"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Iron?",
+      "inquiry": "The EastGRIP ice core was drilled into which fast-flowing feature?",
       "options": [
-        "Fe",
-        "Au",
-        "U",
-        "Na"
+        "The Northeast Greenland Ice Stream",
+        "Petermann Glacier",
+        "Helheim Glacier",
+        "Humboldt Glacier"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Chlorine?",
+      "inquiry": "The official start of the Holocene epoch is defined by a boundary marker in which ice core?",
       "options": [
-        "17",
-        "1",
-        "2",
-        "6"
+        "NorthGRIP, in Greenland",
+        "Vostok, in Antarctica",
+        "Byrd, in Antarctica",
+        "Renland, in Greenland"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Which quick, continuous core-scanning technique detects acidic volcanic layers?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "Electrical conductivity measurement",
+        "Neutron activation analysis",
+        "Magnetic susceptibility logging",
+        "Radiocarbon dating"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "inquiry": "The 1815 eruption of which volcano left a prominent sulfate spike in both Greenland and Antarctic ice?",
       "options": [
-        "Helium",
-        "Carbon",
-        "Nitrogen",
-        "Oxygen"
+        "Tambora",
+        "Krakatoa",
+        "Pinatubo",
+        "Vesuvius"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "inquiry": "Which 1783–84 Icelandic fissure eruption is a standard time marker in Greenland ice?",
       "options": [
-        "O",
-        "Fe",
-        "Au",
-        "U"
+        "Laki",
+        "Hekla",
+        "Katla",
+        "Eyjafjallajökull"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Why are volcanic sulfate spikes found in both Greenland and Antarctic ice especially valuable?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "They let scientists synchronize the two hemispheres' timescales",
+        "They record the ocean's salinity",
+        "They show where icebergs calved",
+        "They reveal past solar flares"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Lead pollution in Greenland ice from about 2,000 years ago mainly reflects which activity?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Silver and lead smelting in the Roman world",
+        "Leaded fuel combustion",
+        "Volcanic eruptions in Iceland",
+        "Large-scale coal burning in Han China"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "inquiry": "Lead levels in Greenland snow dropped sharply from the 1970s onward mainly because of what?",
       "options": [
-        "Sodium",
-        "Chlorine",
-        "Hydrogen",
-        "Helium"
+        "The phase-out of leaded gasoline",
+        "The end of Roman-style mining",
+        "A decline in Icelandic volcanism",
+        "Lower snowfall over Greenland"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "Which geochemist, famous for dating the Earth, co-authored a 1969 study showing a steep rise of lead in Greenland snow?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "Clair Patterson",
+        "Harold Urey",
+        "Willard Libby",
+        "Roger Revelle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "The peak of fallout from atmospheric nuclear testing, a common dating horizon in polar snow, corresponds to which year?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "The year 1963",
+        "The year 1945",
+        "The year 1986",
+        "The year 1999"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "inquiry": "The Laschamp geomagnetic excursion, about 41,000 years ago, shows up in ice cores as a peak in which isotope?",
       "options": [
-        "Heisenberg Uncertainty Principle",
-        "Pauli Exclusion Principle",
-        "Schrodinger Equation",
-        "Photoelectric Effect"
+        "Beryllium-10",
+        "Carbon-12",
+        "Oxygen-16",
+        "Uranium-238"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "inquiry": "What was the approximate atmospheric CO2 level during the coldest glacial maxima recorded in Antarctic ice?",
       "options": [
-        "Gold",
-        "Uranium",
-        "Sodium",
-        "Chlorine"
+        "About 180 ppm",
+        "About 100 ppm",
+        "About 350 ppm",
+        "About 500 ppm"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "inquiry": "Between roughly what levels does methane swing across glacial cycles in the ice-core record?",
       "options": [
-        "H",
-        "He",
-        "C",
-        "N"
+        "About 350 and 700 ppb",
+        "About 50 and 100 ppb",
+        "About 1,800 and 2,500 ppb",
+        "About 5,000 and 9,000 ppb"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Nitrogen?",
+      "inquiry": "Before industrialization, natural CO2 peaks in the 800,000-year ice-core record stayed below roughly which level?",
       "options": [
-        "7",
-        "8",
-        "26",
-        "79"
+        "About 300 ppm",
+        "About 420 ppm",
+        "About 220 ppm",
+        "About 600 ppm"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "inquiry": "Why are Antarctic cores preferred over Greenland cores for reconstructing past CO2?",
       "options": [
-        "First Law of Thermodynamics",
-        "Carnot Cycle",
-        "Zeroth Law",
-        "Third Law"
+        "Impurities in Greenland ice can produce extra CO2 in situ",
+        "Greenland ice contains almost no trapped air bubbles at all",
+        "Greenland cores are always too short",
+        "Antarctic air is richer in CO2"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "inquiry": "Which high-snowfall coastal site in East Antarctica gives detailed CO2 records of the past two millennia?",
       "options": [
-        "Oxygen",
-        "Iron",
-        "Gold",
-        "Uranium"
+        "Law Dome",
+        "Dome Fuji",
+        "Dome Argus",
+        "Berkner Island"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "inquiry": "Compared with interglacials, how much dust do glacial-period layers of Antarctic ice typically hold?",
       "options": [
-        "Na",
-        "Cl",
-        "H",
-        "He"
+        "Far more, often over ten times as much",
+        "Far less, often a tenth as much",
+        "About the same amount",
+        "No measurable dust at all"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Hydrogen?",
+      "inquiry": "The Younger Dryas cold interval is named after which tundra plant?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "7"
+        "Mountain avens",
+        "Arctic willow",
+        "Purple saxifrage",
+        "Cottongrass"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "inquiry": "In Greenland cores, how quickly did the abrupt warming at the end of the Younger Dryas unfold?",
       "options": [
-        "Newton's First Law",
-        "Hooke's Law",
-        "Coulomb's Law",
-        "Ohm's Law"
+        "Within a few decades or less",
+        "Over about 2,000 years",
+        "Over about 500 years",
+        "Over about 10,000 years"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "inquiry": "About how many abrupt warming events (interstadials) are recognized in Greenland cores during the last glacial period?",
       "options": [
-        "Iron",
-        "Gold",
-        "Uranium",
-        "Sodium"
+        "About 25",
+        "About 3",
+        "About 100",
+        "About 300"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Gold?",
+      "inquiry": "Which concept describes Antarctica slowly warming while Greenland stays cold during the last glacial?",
       "options": [
-        "Au",
-        "U",
-        "Na",
-        "Cl"
+        "The bipolar seesaw",
+        "The polar vortex",
+        "The ozone hole",
+        "The Southern Annular Mode"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Sodium?",
+      "inquiry": "Which orbital cycle, with periods near 19,000 to 23,000 years, is detected in ice-core records?",
       "options": [
-        "11",
-        "17",
-        "1",
-        "2"
+        "Precession",
+        "Obliquity",
+        "Eccentricity",
+        "The sunspot cycle"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "inquiry": "Why is drilling fluid used in deep ice-core boreholes?",
       "options": [
-        "DNA Double Helix Structure",
-        "Central Dogma",
-        "Operon Model",
-        "Sanger Sequencing"
+        "To stop the hole from closing under ice pressure",
+        "To melt and soften the ice just ahead of the drill head",
+        "To date the ice chemically",
+        "To keep the core warm"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "inquiry": "What name is given to the depth range where cores tend to shatter as compressed air bubbles expand?",
       "options": [
-        "Nitrogen",
-        "Oxygen",
-        "Iron",
-        "Gold"
+        "The brittle ice zone",
+        "The firn layer",
+        "The basal zone",
+        "The thermal boundary layer"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "inquiry": "What is the typical diameter of a deep ice core?",
       "options": [
-        "C",
-        "N",
-        "O",
-        "Fe"
+        "About 10 centimeters",
+        "About 1 centimeter",
+        "About 50 centimeters",
+        "About 1 meter"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "What is the atomic number of Gold?",
+      "inquiry": "Where is the US National Science Foundation Ice Core Facility located?",
       "options": [
-        "79",
-        "92",
-        "11",
-        "17"
+        "Near Denver, Colorado",
+        "Fairbanks, Alaska",
+        "Hanover, New Hampshire",
+        "Columbus, Ohio"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "inquiry": "Which project aims to store cores from melting mountain glaciers in an Antarctic snow cave for future scientists?",
       "options": [
-        "Hubble-Lemaitre Law",
-        "Kepler's Third Law",
-        "Doppler Effect",
-        "Lorentz Transformation"
+        "Ice Memory",
+        "IceCube",
+        "Polar Star",
+        "Glacier Vault"
       ],
       "score": 0,
       "total": 0
     },
     {
-      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "inquiry": "Beneath which Greenland glacier was a roughly 31-kilometer impact crater reported in 2018?",
       "options": [
-        "Hydrogen",
-        "Helium",
-        "Carbon",
-        "Nitrogen"
+        "Hiawatha Glacier",
+        "Petermann Glacier",
+        "Ryder Glacier",
+        "Humboldt Glacier"
       ],
       "score": 0,
       "total": 0
@@ -1109,903 +1114,903 @@
   "strings": {
     "fr": [
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "À quelle densité approximative le névé devient-il de la glace de glacier, lorsque ses pores ouverts se referment en bulles ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Environ 830 kg par mètre cube",
+          "Environ 550 kg par mètre cube",
+          "Environ 350 kg par mètre cube",
+          "Environ 1 000 kg par mètre cube"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Quelle est la densité approximative d'une glace de glacier pure, sans bulles ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Environ 917 kg par mètre cube",
+          "Environ 997 kg par mètre cube",
+          "Environ 760 kg par mètre cube",
+          "Environ 1 100 kg par mètre cube"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Sur les calottes polaires, à quelle profondeur environ le névé se referme-t-il généralement en piégeant l'air ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Entre 50 et 120 mètres environ",
+          "Entre 1 et 5 mètres environ",
+          "Entre 500 et 800 mètres environ",
+          "Entre 2 et 3 kilomètres environ"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Pourquoi l'air piégé dans une bulle de carotte de glace est-il plus jeune que la glace qui l'entoure ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "L'air circule dans le névé ouvert jusqu'à sa fermeture",
+          "Les bulles ne se forment que lors de la fonte estivale",
+          "La recristallisation expulse l'air le plus ancien",
+          "Le fluide de forage remplace l'air d'origine"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quel nom les glaciologues donnent-ils à l'écart d'âge entre le gaz piégé et la glace qui l'entoure ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Le delta d'âge (Δâge)",
+          "Le retard du névé",
+          "La dérive des bulles",
+          "Le décalage isotopique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Au-delà de plusieurs centaines de mètres, les bulles d'air de la glace polaire disparaissent : sous quelle forme cristalline le gaz se retrouve-t-il ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "Des hydrates d'air (clathrates)",
+          "Des cristaux de glace carbonique",
+          "Des inclusions d'air liquide",
+          "Des fleurs de givre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Dans les conditions ordinaires sur Terre, quelle forme cristalline prend la glace de glacier ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "La glace hexagonale (glace Ih)",
+          "La glace cubique (glace Ic), forme stable",
+          "La glace VII",
+          "La glace amorphe"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Pourquoi une glace de glacier épaisse et dense paraît-elle bleue ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "La glace absorbe davantage le rouge que le bleu",
+          "Elle reflète la couleur du ciel",
+          "Elle contient des traces de minéraux de cuivre dissous",
+          "Des algues microscopiques la colorent"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Dans la loi d'écoulement de Glen pour la glace, quelle valeur attribue-t-on généralement à l'exposant n de la contrainte ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Environ 3",
+          "Environ 1",
+          "Environ 10",
+          "Environ 0,5"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quel nom donne-t-on au lent fluage des cristaux de glace sous le poids du glacier, l'une des principales composantes de son écoulement ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "La déformation interne",
+          "Le regel",
+          "La sublimation",
+          "La fusion sous pression au lit"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Dans un glacier de vallée typique, où l'écoulement de la glace est-il généralement le plus rapide ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "En surface, dans l'axe du glacier",
+          "Au lit, près des bords",
+          "Au lit, dans l'axe du glacier",
+          "En surface, près des parois de la vallée"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quel terme désigne un glacier collé à son lit, dont la glace basale reste sous le point de fusion sous pression ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Un glacier à base froide",
+          "Un glacier tempéré",
+          "Un glacier de marée",
+          "Un glacier couvert de débris"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Comment appelle-t-on les arcs alternativement clairs et sombres qui se forment à la surface d'un glacier sous une chute de séracs ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Des ogives",
+          "Des bédières",
+          "Des moulins",
+          "Des sastrugi"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quel nom donne-t-on aux tours ou blocs de glace formés au croisement des crevasses, typiquement dans les zones de rupture de pente ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Les séracs",
+          "Les ogives",
+          "Les nunataks",
+          "Les drumlins"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Qu'est-ce qu'un moulin sur un glacier ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Un puits vertical qui conduit l'eau de fonte dans la glace",
+          "Une crête de débris le long de la marge",
+          "Un creux laissé par un bloc de glace enfoui qui fond lentement",
+          "Une crête de neige sculptée par le vent"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Comment appelle-t-on la grande crevasse qui sépare la glace en mouvement de la glace immobile ou de la roche, en tête de glacier ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "La rimaye",
+          "Le nunatak",
+          "Le sastrugi",
+          "L'ogive"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Qu'est-ce qu'un nunatak ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Un sommet rocheux qui perce une calotte glaciaire",
+          "Un lac de fonte posé à la surface d'une plateforme glaciaire",
+          "Un bloc de banquise flottant",
+          "Un tunnel sous un glacier"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "inquiry": "Quelle phase du cycle d'un glacier à crues rapides dure des années, voire des décennies, pendant que la glace s'épaissit lentement en amont ?",
         "options": [
-          "92",
-          "11",
-          "17",
-          "1"
+          "La phase de quiescence",
+          "La phase active",
+          "La phase de vêlage",
+          "La phase de recul"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Comment appelle-t-on les petites cavités remplies d'eau qui se forment lorsque des poussières sombres apportées par le vent s'enfoncent en faisant fondre la surface d'un glacier ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Des trous à cryoconite",
+          "Des moulins",
+          "Des kettles",
+          "Des bédières"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Comment appelle-t-on le lent soulèvement des terres après la fonte d'une calotte glaciaire ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Le rebond post-glaciaire",
+          "La subduction",
+          "Le thermokarst",
+          "L'effondrement isostatique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Pour un glacier à l'équilibre, la zone d'accumulation couvre souvent quelle part de sa surface totale ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Environ les deux tiers",
+          "Environ un dixième",
+          "Environ un tiers",
+          "Presque la totalité"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "inquiry": "Dans quelle unité exprime-t-on couramment le bilan de masse d'un glacier ?",
         "options": [
-          "6",
-          "7",
-          "8",
-          "26"
+          "En mètres d'équivalent en eau",
+          "En kilomètres cubes de neige fraîche par an",
+          "En kilogrammes par heure",
+          "En degrés par mètre"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Dans quelle ville le Service mondial de surveillance des glaciers (WGMS) est-il basé ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Zurich, en Suisse",
+          "Boulder, aux États-Unis",
+          "Genève, en Suisse",
+          "Cambridge, au Royaume-Uni"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quel glacier suédois détient la plus longue série continue de bilans de masse au monde, commencée en 1946 ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Le Storglaciären",
+          "Le Hintereisferner",
+          "L'Engabreen",
+          "Le Jostedalsbreen"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "inquiry": "En juillet 2012, les satellites ont montré une fonte de surface sur quelle part environ de l'inlandsis du Groenland ?",
         "options": [
-          "He",
-          "C",
-          "N",
-          "O"
+          "Environ 97 %",
+          "Environ 40 %",
+          "Environ 10 %",
+          "Environ 70 %"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Qu'a-t-on découvert au Groenland en 2011, stockant de l'eau liquide toute l'année dans le névé ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "Un aquifère pérenne dans le névé",
+          "Un volcan sous-glaciaire",
+          "Un delta fluvial sous-glaciaire",
+          "Un canyon fluvial gelé"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel courant glaciaire de l'Antarctique de l'Ouest, autrefois appelé « Ice Stream C », s'est en grande partie arrêté il y a environ 150 ans ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le courant glaciaire Kamb",
+          "Le courant glaciaire Whillans",
+          "Le glacier Byrd",
+          "Le glacier de l'île du Pin"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Le glacier Thwaites et le glacier de l'île du Pin se jettent tous deux dans quelle mer ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "La mer d'Amundsen",
+          "La mer de Weddell",
+          "La mer de Ross",
+          "La mer de Bellingshausen"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Quelle géométrie du socle rend une calotte marine sujette à un recul incontrôlé ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Un socle qui s'approfondit vers l'intérieur (pente rétrograde)",
+          "Un socle qui remonte vers l'intérieur",
+          "Un socle plat au-dessus du niveau de la mer",
+          "Un socle couvert de pergélisol"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Qu'est-ce que la ligne d'échouage d'une calotte glaciaire ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "La limite où la glace posée sur le socle commence à flotter",
+          "La limite où la neige annuelle égale exactement la fonte annuelle",
+          "La limite où apparaissent les premières crevasses",
+          "La limite où le névé devient glace"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Qu'arrive-t-il généralement aux glaciers qui alimentent une plateforme glaciaire lorsque celle-ci se désintègre ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "Ils accélèrent, privés de l'effet d'arc-boutant",
+          "Ils cessent complètement de s'écouler",
+          "Ils s'épaississent et avancent vers la mer libre",
+          "Leur écoulement ne change pas"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Pourquoi la fonte d'une plateforme glaciaire déjà flottante ne fait-elle presque pas monter directement le niveau de la mer ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Elle déplace déjà son propre poids d'eau",
+          "Son eau de fonte regèle aussitôt",
+          "Son eau de fonte s'évapore immédiatement",
+          "Les plateformes ne contiennent pas d'eau douce"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quelle grande plateforme glaciaire antarctique se trouve au fond (sud) de la mer de Weddell ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "La plateforme de Ronne-Filchner",
+          "La plateforme de Ross",
+          "La plateforme d'Amery",
+          "La plateforme de Shackleton"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Dans quelle plateforme glaciaire se déverse l'immense glacier Lambert ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "La plateforme d'Amery",
+          "La plateforme de Ross",
+          "La plateforme de Ronne",
+          "La plateforme de Brunt"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quelle plateforme glaciaire a libéré l'iceberg géant A68 en juillet 2017 ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La plateforme Larsen C",
+          "La plateforme de Ross",
+          "La plateforme de Brunt",
+          "La plateforme de Filchner"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel processus, par lequel les mares de fonte en surface forcent l'ouverture des crevasses, a contribué à faire éclater des plateformes de la péninsule Antarctique ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "La fracturation hydraulique",
+          "Le regel",
+          "La lubrification basale",
+          "La sublimation"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "Quelle masse d'eau relativement chaude provoque une grande partie de la fonte sous les plateformes de l'Antarctique de l'Ouest ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "L'eau circumpolaire profonde",
+          "L'eau antarctique de fond",
+          "L'eau profonde nord-atlantique",
+          "L'eau antarctique intermédiaire"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "inquiry": "S'il fondait entièrement, de combien environ l'inlandsis du Groenland ferait-il monter le niveau mondial des mers ?",
         "options": [
-          "8",
-          "26",
-          "79",
-          "92"
+          "Environ 7 mètres",
+          "Environ 1 mètre",
+          "Environ 20 mètres",
+          "Environ 45 mètres"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quelle hausse du niveau mondial des mers l'ensemble de la calotte antarctique renferme-t-il environ ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Environ 58 mètres",
+          "Environ 12 mètres",
+          "Environ 25 mètres",
+          "Environ 120 mètres"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "De combien environ le niveau mondial des mers monterait-il si la calotte de l'Antarctique de l'Ouest s'effondrait entièrement ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "De 3 à 5 mètres environ",
+          "D'environ 30 mètres",
+          "D'environ 50 centimètres",
+          "D'environ 15 mètres"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Depuis le début des années 1990, quelle calotte a perdu le plus de masse selon les évaluations IMBIE ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "L'inlandsis du Groenland",
+          "La calotte de l'Antarctique de l'Est",
+          "La calotte de l'Antarctique de l'Ouest",
+          "Les champs de glace de Patagonie"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quelle ancienne station radar américaine du sud du Groenland a donné son nom à une carotte de glace profonde achevée en 1981 ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Dye 3",
+          "Station Nord",
+          "Kangerlussuaq",
+          "Pituffik"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Quel botaniste allemand forgea le mot Eiszeit (« période glaciaire ») en 1837 ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Karl Friedrich Schimper",
+          "Alexander von Humboldt",
+          "Albrecht Penck",
+          "Alfred Wegener"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Quelle fut la plus récente des quatre glaciations alpines classiques nommées par Penck et Brückner ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "Le Würm",
+          "Le Riss",
+          "Le Mindel",
+          "Le Günz"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "inquiry": "Le lac Vostok se trouve sous quelle épaisseur de glace environ ?",
         "options": [
-          "Cl",
-          "H",
-          "He",
-          "C"
+          "Environ 4 kilomètres",
+          "Environ 400 mètres",
+          "Environ 40 mètres",
+          "Environ 12 kilomètres"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "En quelle année les foreurs russes atteignirent-ils pour la première fois les eaux du lac Vostok ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "En 2012",
+          "En 1998",
+          "En 1985",
+          "En 2020"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Quel lac sous-glaciaire de l'Antarctique de l'Ouest fut foré en 2013, livrant parmi les premiers échantillons directs de vie microbienne d'un tel lac ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le lac sous-glaciaire Whillans",
+          "Le lac sous-glaciaire Ellsworth",
+          "Le lac Mercer",
+          "Le lac Concordia"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "En quelle année la station Vostok enregistra-t-elle la plus basse température de l'air officiellement mesurée sur Terre, environ −89 °C ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "En 1983",
+          "En 1957",
+          "En 1999",
+          "En 2010"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Sur quelle base de l'armée américaine, au nord-ouest du Groenland, fut forée en 1966 la première carotte atteignant le socle rocheux ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "Camp Century",
+          "La base aérienne de Thulé",
+          "Summit Camp",
+          "Station Nord"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "inquiry": "Quel projet secret de l'armée américaine prévoyait de cacher des missiles nucléaires dans des tunnels sous la glace du Groenland ?",
         "options": [
-          "2",
-          "6",
-          "7",
-          "8"
+          "Le projet Iceworm",
+          "L'opération Highjump",
+          "Le projet Mohole",
+          "L'opération Deep Freeze"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Quelle station antarctique fournit en 1968 la première carotte de l'Antarctique atteignant le socle rocheux ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "La station Byrd",
+          "La station McMurdo",
+          "La station Halley",
+          "La station Mawson"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel géophysicien danois fut le pionnier de l'utilisation des isotopes de l'oxygène de la glace polaire comme archive climatique ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "Willi Dansgaard",
+          "Hans Oeschger",
+          "Claude Lorius",
+          "Chester Langway"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "inquiry": "Selon une anecdote souvent racontée, qu'est-ce qui donna à Claude Lorius l'idée d'étudier l'air piégé dans la glace ?",
         "options": [
-          "U",
-          "Na",
-          "Cl",
-          "H"
+          "Des glaçons pétillant dans un verre de whisky",
+          "Une chute dans une crevasse lors d'un raid",
+          "Du givre sur les parois de sa tente",
+          "Une météorite trouvée sur la neige"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Dans la glace polaire, qu'indique généralement une valeur de δ18O plus négative ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "Des conditions plus froides lors de la chute de neige",
+          "Des conditions plus chaudes lors de la chute de neige",
+          "Une activité volcanique plus forte",
+          "Un apport accru de poussières désertiques"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Par rapport à quel étalon de référence exprime-t-on les rapports isotopiques de l'eau des carottes de glace ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Le VSMOW",
+          "Le VPDB",
+          "L'azote atmosphérique",
+          "La troïlite de Canyon Diablo"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "Quelle grandeur, définie comme δD moins 8 fois δ18O, renseigne sur les conditions à la source de l'humidité ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "L'excès en deutérium",
+          "Le fractionnement isotopique",
+          "L'anomalie en oxygène 17",
+          "L'indice d'eau lourde"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "inquiry": "Quels signaux saisonniers permettent de compter les couches annuelles dans la glace du Groenland ?",
         "options": [
-          "N",
-          "O",
-          "Fe",
-          "Au"
+          "Les variations été-hiver des isotopes, poussières et composés chimiques",
+          "Des bandes mensuelles de poussière météoritique",
+          "Des laminations quotidiennes dues aux marées",
+          "Des inversions annuelles du champ magnétique"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Quel est le nom de l'échelle de temps des carottes du Groenland, établie par comptage de couches et publiée au milieu des années 2000 ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "GICC05",
+          "AICC2012",
+          "LR04",
+          "IntCal20"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Pourquoi les couches annuelles deviennent-elles plus difficiles à distinguer en profondeur dans une calotte ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "L'écoulement de la glace les étire et les amincit",
+          "La chaleur géothermique venue du socle dissout les poussières saisonnières",
+          "Le fluide de forage efface leur chimie",
+          "Il neigeait moins à toutes les époques passées"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Pourquoi les carottes de Vostok et du Dôme C couvrent-elles autant de millénaires en quelques kilomètres de glace ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "De très faibles chutes de neige laissent de fines couches annuelles",
+          "La glace n'y coule jamais",
+          "La fonte estivale efface la plupart des couches",
+          "Leur glace est plus dense qu'ailleurs"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quelle méthode indépendante restitue les températures de surface passées directement à partir du profil de température d'un trou de forage ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "La thermométrie en forage",
+          "La datation au radiocarbone",
+          "La dendrochronologie",
+          "La sismique réflexion"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Quels isotopes gazeux, fractionnés par les gradients de température dans le névé, aident à quantifier les réchauffements abrupts au Groenland ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Les isotopes de l'azote et de l'argon",
+          "Les isotopes de l'hélium et du néon",
+          "Les isotopes du carbone et de l'oxygène",
+          "Les isotopes du soufre et du chlore"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "Jusqu'où remontait environ l'enregistrement de la carotte de Vostok publié en 1999 ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Environ 420 000 ans",
+          "Environ 120 000 ans",
+          "Environ 2 millions d'années",
+          "Environ 50 000 ans"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "inquiry": "Que signifie l'acronyme EPICA ?",
         "options": [
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone"
+          "Projet européen de carottage glaciaire en Antarctique",
+          "Archive climatique isotopique polaire européenne",
+          "Expédition pour l'analyse des glaces polaires et du climat",
+          "Programme européen de chimie de la glace et de l'atmosphère"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Quelle station de recherche franco-italienne se dresse au Dôme C, en Antarctique ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "La station Concordia",
+          "La station Dumont-d'Urville",
+          "La station Mario-Zucchelli",
+          "La station Kohnen"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Sur quel site le projet Beyond EPICA a-t-il foré pour chercher une glace d'environ 1,5 million d'années ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Little Dome C",
+          "Le Dôme Fuji",
+          "Le Dôme Argus",
+          "Law Dome"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Pourquoi les zones de glace bleue de l'Antarctique exposent-elles en surface une glace très ancienne ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Le vent balaie la neige tandis que l'écoulement fait remonter la vieille glace",
+          "La chaleur volcanique venue du socle fait fondre toutes les couches récentes",
+          "Les marées poussent la glace profonde vers le haut",
+          "Des impacts de météorites la mettent au jour"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "inquiry": "Dans quelle zone de glace bleue de l'Antarctique a-t-on trouvé en 1984 la célèbre météorite martienne ALH84001 ?",
         "options": [
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène"
+          "Les Allan Hills",
+          "Les monts Yamato",
+          "L'Elephant Moraine",
+          "La chaîne Miller"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "En 2017, des chercheurs ont signalé des échantillons de glace bleue de quel âge environ, alors la plus vieille glace jamais datée ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Environ 2,7 millions d'années",
+          "Environ 400 000 ans",
+          "Environ 10 millions d'années",
+          "Environ 30 000 ans"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Quelles deux carottes profondes furent forées au début des années 1990 près de Summit, au Groenland, à environ 30 km l'une de l'autre ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "GRIP et GISP2",
+          "NGRIP et NEEM",
+          "Hans Tausen et Flade Isblink",
+          "EGRIP et Renland"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Pourquoi les sections les plus profondes des deux carottes de Summit du début des années 1990 divergeaient-elles ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "L'écoulement avait plissé et perturbé les couches du fond",
+          "Une carotte avait fondu pendant le transport",
+          "Les laboratoires utilisaient des étalons isotopiques différents",
+          "Une couche de cendres avait bloqué un forage"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "À quoi renvoie le mot « Eemian » dans le nom du projet de forage NEEM au Groenland ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "À la dernière période interglaciaire",
+          "Au dernier maximum glaciaire",
+          "À l'optimum climatique médiéval",
+          "À l'optimum de l'Holocène moyen"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "inquiry": "La carotte EastGRIP a été forée dans quelle structure à écoulement rapide ?",
         "options": [
-          "Fe",
-          "Au",
-          "U",
-          "Na"
+          "Le courant glaciaire du Nord-Est du Groenland",
+          "Le glacier Petermann",
+          "Le glacier Helheim",
+          "Le glacier Humboldt"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "inquiry": "Le début officiel de l'Holocène est défini par un repère de limite situé dans quelle carotte de glace ?",
         "options": [
-          "17",
-          "1",
-          "2",
-          "6"
+          "NorthGRIP, au Groenland",
+          "Vostok, en Antarctique",
+          "Byrd, en Antarctique",
+          "Renland, au Groenland"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Quelle technique de mesure continue et rapide des carottes permet de détecter les couches volcaniques acides ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "La mesure de conductivité électrique",
+          "L'analyse par activation neutronique",
+          "La mesure de susceptibilité magnétique",
+          "La datation au radiocarbone"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "inquiry": "L'éruption de quel volcan en 1815 a laissé un pic de sulfates marqué dans les glaces du Groenland comme de l'Antarctique ?",
         "options": [
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote",
-          "L'Oxygène"
+          "Le Tambora",
+          "Le Krakatoa",
+          "Le Pinatubo",
+          "Le Vésuve"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "inquiry": "Quelle éruption fissurale islandaise de 1783-1784 constitue un repère chronologique classique dans la glace du Groenland ?",
         "options": [
-          "O",
-          "Fe",
-          "Au",
-          "U"
+          "Le Laki",
+          "L'Hekla",
+          "Le Katla",
+          "L'Eyjafjallajökull"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Pourquoi les pics de sulfates volcaniques présents à la fois au Groenland et en Antarctique sont-ils particulièrement précieux ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Ils permettent de synchroniser les chronologies des deux hémisphères",
+          "Ils enregistrent la salinité de l'océan",
+          "Ils indiquent où les icebergs se sont détachés",
+          "Ils révèlent les éruptions solaires passées"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "La pollution au plomb de la glace du Groenland d'il y a environ 2 000 ans reflète surtout quelle activité ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "La fonte de l'argent et du plomb dans le monde romain",
+          "La combustion de carburant au plomb",
+          "Les éruptions volcaniques en Islande",
+          "La combustion massive du charbon dans la Chine des Han"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "inquiry": "Les teneurs en plomb de la neige du Groenland ont fortement chuté à partir des années 1970 principalement pour quelle raison ?",
         "options": [
-          "Le Sodium",
-          "Le Chlore",
-          "L'Hydrogène",
-          "L'Hélium"
+          "L'abandon progressif de l'essence au plomb",
+          "La fin des mines de type romain",
+          "Le déclin du volcanisme islandais",
+          "La baisse des chutes de neige au Groenland"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quel géochimiste, célèbre pour avoir daté la Terre, cosigna en 1969 une étude montrant une forte hausse du plomb dans la neige du Groenland ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Clair Patterson",
+          "Harold Urey",
+          "Willard Libby",
+          "Roger Revelle"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Le pic des retombées des essais nucléaires atmosphériques, repère de datation courant dans la neige polaire, correspond à quelle année ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "L'année 1963",
+          "L'année 1945",
+          "L'année 1986",
+          "L'année 1999"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "inquiry": "L'excursion géomagnétique de Laschamp, il y a environ 41 000 ans, apparaît dans les carottes de glace sous la forme d'un pic de quel isotope ?",
         "options": [
-          "Le Principe d'Incertitude d'Heisenberg",
-          "Pauli Exclusion Principle",
-          "Schrodinger Equation",
-          "Photoelectric Effect"
+          "Le béryllium 10",
+          "Le carbone 12",
+          "L'oxygène 16",
+          "L'uranium 238"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "inquiry": "Quelle était la teneur approximative en CO2 de l'atmosphère lors des maxima glaciaires les plus froids enregistrés dans la glace antarctique ?",
         "options": [
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium",
-          "Le Chlore"
+          "Environ 180 ppm",
+          "Environ 100 ppm",
+          "Environ 350 ppm",
+          "Environ 500 ppm"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "inquiry": "Entre quelles valeurs approximatives le méthane oscille-t-il au fil des cycles glaciaires dans les carottes de glace ?",
         "options": [
-          "H",
-          "He",
-          "C",
-          "N"
+          "Entre 350 et 700 ppb environ",
+          "Entre 50 et 100 ppb environ",
+          "Entre 1 800 et 2 500 ppb environ",
+          "Entre 5 000 et 9 000 ppb environ"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "inquiry": "Avant l'industrialisation, les pics naturels de CO2 de l'enregistrement glaciaire de 800 000 ans restaient sous quel niveau environ ?",
         "options": [
-          "7",
-          "8",
-          "26",
-          "79"
+          "Environ 300 ppm",
+          "Environ 420 ppm",
+          "Environ 220 ppm",
+          "Environ 600 ppm"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "inquiry": "Pourquoi préfère-t-on les carottes antarctiques à celles du Groenland pour reconstituer le CO2 passé ?",
         "options": [
-          "Le Premier Principe de la Thermodynamique",
-          "Carnot Cycle",
-          "Zeroth Law",
-          "Third Law"
+          "Les impuretés de la glace du Groenland peuvent produire du CO2 sur place",
+          "La glace du Groenland ne contient presque aucune bulle d'air piégée",
+          "Les carottes du Groenland sont toujours trop courtes",
+          "L'air antarctique est plus riche en CO2"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "inquiry": "Quel site côtier de l'Antarctique de l'Est, très enneigé, fournit des enregistrements détaillés du CO2 des deux derniers millénaires ?",
         "options": [
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or",
-          "L'Uranium"
+          "Law Dome",
+          "Le Dôme Fuji",
+          "Le Dôme Argus",
+          "L'île Berkner"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "inquiry": "Par rapport aux interglaciaires, quelle quantité de poussières les couches glaciaires de la glace antarctique contiennent-elles généralement ?",
         "options": [
-          "Na",
-          "Cl",
-          "H",
-          "He"
+          "Bien plus, souvent plus de dix fois plus",
+          "Bien moins, souvent dix fois moins",
+          "À peu près la même quantité",
+          "Aucune poussière mesurable"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "inquiry": "Le Dryas récent doit son nom à quelle plante de la toundra ?",
         "options": [
-          "1",
-          "2",
-          "6",
-          "7"
+          "La dryade à huit pétales",
+          "Le saule arctique",
+          "La saxifrage à feuilles opposées",
+          "La linaigrette"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "inquiry": "Dans les carottes du Groenland, à quelle vitesse s'est produit le réchauffement abrupt de la fin du Dryas récent ?",
         "options": [
-          "La Première Loi de Newton",
-          "Hooke's Law",
-          "Coulomb's Law",
-          "Ohm's Law"
+          "En quelques décennies, voire moins",
+          "En 2 000 ans environ",
+          "En 500 ans environ",
+          "En 10 000 ans environ"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "inquiry": "Combien de réchauffements abrupts (interstades) reconnaît-on environ dans les carottes du Groenland au cours de la dernière période glaciaire ?",
         "options": [
-          "Le Fer",
-          "L'Or",
-          "L'Uranium",
-          "Le Sodium"
+          "Environ 25",
+          "Environ 3",
+          "Environ 100",
+          "Environ 300"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "inquiry": "Quel concept décrit le lent réchauffement de l'Antarctique pendant que le Groenland reste froid, lors de la dernière glaciation ?",
         "options": [
-          "Au",
-          "U",
-          "Na",
-          "Cl"
+          "La bascule bipolaire",
+          "Le vortex polaire",
+          "Le trou dans la couche d'ozone",
+          "Le mode annulaire austral"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "inquiry": "Quel cycle orbital, de périodes proches de 19 000 à 23 000 ans, est détecté dans les enregistrements des carottes de glace ?",
         "options": [
-          "11",
-          "17",
-          "1",
-          "2"
+          "La précession",
+          "L'obliquité",
+          "L'excentricité",
+          "Le cycle des taches solaires"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "inquiry": "Pourquoi utilise-t-on un fluide de forage dans les puits profonds de carottage glaciaire ?",
         "options": [
-          "La Structure en Double Hélice de l'ADN",
-          "Central Dogma",
-          "Operon Model",
-          "Sanger Sequencing"
+          "Pour éviter que le trou ne se referme sous la pression de la glace",
+          "Pour faire fondre et ramollir la glace juste devant la tête du carottier",
+          "Pour dater chimiquement la glace",
+          "Pour garder la carotte au chaud"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "inquiry": "Quel nom donne-t-on à la tranche de profondeur où les carottes ont tendance à se briser lorsque les bulles d'air comprimées se dilatent ?",
         "options": [
-          "L'Azote",
-          "L'Oxygène",
-          "Le Fer",
-          "L'Or"
+          "La zone de glace cassante",
+          "La couche de névé",
+          "La zone basale",
+          "La couche limite thermique"
         ]
       },
       {
-        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "inquiry": "Quel est le diamètre typique d'une carotte de glace profonde ?",
         "options": [
-          "C",
-          "N",
-          "O",
-          "Fe"
+          "Environ 10 centimètres",
+          "Environ 1 centimètre",
+          "Environ 50 centimètres",
+          "Environ 1 mètre"
         ]
       },
       {
-        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "inquiry": "Où se trouve l'installation de stockage de carottes de glace de la National Science Foundation américaine ?",
         "options": [
-          "79",
-          "92",
-          "11",
-          "17"
+          "Près de Denver, au Colorado",
+          "À Fairbanks, en Alaska",
+          "À Hanover, dans le New Hampshire",
+          "À Columbus, dans l'Ohio"
         ]
       },
       {
-        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "inquiry": "Quel projet vise à conserver dans une cave de neige en Antarctique des carottes de glaciers de montagne en train de fondre, pour les scientifiques de demain ?",
         "options": [
-          "La Loi de Hubble-Lemaître",
-          "Kepler's Third Law",
-          "Doppler Effect",
-          "Lorentz Transformation"
+          "Ice Memory",
+          "IceCube",
+          "Polar Star",
+          "Glacier Vault"
         ]
       },
       {
-        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "inquiry": "Sous quel glacier du Groenland a-t-on signalé en 2018 un cratère d'impact d'environ 31 kilomètres ?",
         "options": [
-          "L'Hydrogène",
-          "L'Hélium",
-          "Le Carbone",
-          "L'Azote"
+          "Le glacier Hiawatha",
+          "Le glacier Petermann",
+          "Le glacier Ryder",
+          "Le glacier Humboldt"
         ]
       }
     ]
