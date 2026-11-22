@@ -18,6 +18,7 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.minimumInteractiveComponentSize
 import androidx.compose.runtime.Composable
@@ -31,6 +32,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.ui.icon.IconKey
@@ -38,6 +40,7 @@ import com.tregz.tremenz.ui.icon.iconPainter
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
 import com.tregz.tremenz.ui.media.MediaImage
+import com.tregz.tremenz.ui.theme.TregzTheme
 
 @Composable
 fun CardMedia(
@@ -232,6 +235,26 @@ fun CardMedia(
                     }
                 }
             }
+        }
+    }
+}
+
+@Preview
+@Composable
+private fun CardMediaPreview() {
+    TregzTheme {
+        Surface {
+            CardMedia(
+                media = ModelData.Song(
+                    id = "dQw4w9WgXcQ",
+                    artist = "Tremenz",
+                    name = "Apero Sunset Mix",
+                    genre = "House",
+                    year = 2026
+                ),
+                isPlaying = true,
+                onPlayClick = {}
+            )
         }
     }
 }

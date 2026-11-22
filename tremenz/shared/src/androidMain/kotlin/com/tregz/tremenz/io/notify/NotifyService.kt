@@ -11,7 +11,6 @@ import android.os.IBinder
 import android.util.Log
 import android.widget.RemoteViews
 import androidx.core.app.NotificationCompat
-import androidx.mediarouter.R as MediaRouterR
 import com.google.android.gms.cast.framework.CastContext
 import com.tregz.tremenz.R
 import com.tregz.tremenz.io.receiver.ReceiverMain
@@ -103,8 +102,8 @@ class NotifyService : Service(), NotifyPlayback {
 
     override fun onPlayChanged(isPlaying: Boolean) {
         if (!::tiny.isInitialized || !::manager.isInitialized || !::notification.isInitialized) return
-        val drw = if (isPlaying) MediaRouterR.drawable.ic_media_play_light
-        else MediaRouterR.drawable.ic_media_pause_light
+        val drw = if (isPlaying) R.drawable.ic_media_play
+        else R.drawable.ic_media_pause
         tiny.setImageViewResource(R.id.play, drw)
         // A notification re-posted after Exit would linger with no service behind it.
         if (isForeground) manager.notify(SERVICE_ID, notification.build())

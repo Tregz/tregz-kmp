@@ -143,21 +143,18 @@ When generating comprehensive, authoritative, non-synthetic quizzes across scien
 - External free-tier API endpoints (e.g. Gemini free-tier REST endpoints) suffer from restrictive requests-per-minute (RPM) and tokens-per-day (TPD) quotas, throwing `429 Resource Exhausted`.
 - **Option A (In-Session Agent & CLI Generation)**: Bypasses external free-tier endpoints by generating structured knowledge directly within high-capacity agent sessions or via local CLI tools (`functions/scripts/run-claude-pipeline.js`).
 
-### 2. Two-Phase Question Chunking (`50 + 50`)
-- Attempting to output 100 deep bilingual questions with explanations in a single LLM generation payload frequently hits model output token limits, leading to truncated or malformed JSON.
-- Always decompose quiz authoring into two deterministic phases:
-  - **Phase 1**: Author questions 1–50 (`scratch/q<ID>_p1.json`).
-  - **Phase 2**: Author questions 51–100 (`scratch/q<ID>_p2.json`).
-- Run `assemble-quiz.js` to validate schema conformance, verify array lengths, merge arrays, and output complete 100-question seed files.
+### 2. Chunked Authoring & Script Generation
+- Attempting to output 100 deep bilingual questions in a single generation payload can hit model output limits or produce malformed JSON.
+- Decompose authoring into two halves (questions 1–50, then 51–100) inside the per-topic script `functions/scripts/authoring/<topic>.js`, or via isolated scratch chunks under `scratch/<slug>/` before assembling into `authoring/<topic>.js`.
 
 ### 3. Schema Invariants for Authentic Datasets
 - Exactly 100 questions per quiz.
 - Exactly 4 options per question (`options[0]` = correct answer).
-- Bilingual parity: English (`questions[i]`) and French (`strings.fr.questions[i]`) must have identical question IDs, matching option indices, and non-empty explanations.
+- Bilingual parity: English (`questions[i]`) and French (`strings.fr[i]`) must have identical question counts and matching option indices.
 - Zero synthetic fillers: every distractor must be a plausible, scientifically valid entity belonging to the same semantic class.
 
 ### 4. Authoring Script Pattern (current practice)
-- `assemble-quiz.js` does not exist; each authentic quiz is a self-contained script in `functions/scripts/authoring/<topic>.js` (reference: `authoring/lesser-sunda-islands.js`).
+- Each authentic quiz is a self-contained script in `functions/scripts/authoring/<topic>.js` (reference: `authoring/lesser-sunda-islands.js`).
 - Each script holds `Q = [[enInquiry, enOptions, frInquiry, frOptions], ...]`, enforces the invariants (100 entries, capitalized options, no prefixes, « » only in French, straight quotes only in English), calls `validateQuiz`, writes `seeds/<category>/<slug>.json`, and sets the slug in `seeds/.authentic-manifest.json`.
 - **Answer-length bias**: the correct option must be strictly the longest in roughly 15–30% of questions (near 0% is the reverse giveaway); scripts print the ratio and fail above 35%.
 - **Overlapping catalog topics**: cap shared sub-topics (e.g. Tsingy in Madagascar, Milford Sound in Southern Alps) so the dedicated quiz keeps its scope, and skim related authentic seeds to avoid repeated inquiries.
@@ -184,7 +181,7 @@ When authoring multiple authentic topics concurrently via autonomous subagents:
    - Subagents must check and reconcile `.authentic-manifest.json` after authoring or execute manifest updates sequentially.
 
 3. **Inquiry Similarity & Overlap Auditing**:
-   - Run cross-seed inquiry similarity checks: flag any question with word Jaccard index $\ge 0.5$ (or $\ge 0.3$ with matching correct answer) against already committed authentic seeds in the category.
+   - Run cross-catalog inquiry similarity checks across **all** authentic seeds (other categories included): flag any question with word Jaccard index $\ge 0.3$ and matching correct answer, or $\ge 0.6$ overall, against already committed authentic seeds.
    - Always perform a semantic entity inspection for geographically or conceptually adjacent topics (e.g., *Oceanography* vs. *Marine Biology*, or *Electromagnetism* vs. *Optics*).
 
 4. **Multiplatform Verification Pipeline**:

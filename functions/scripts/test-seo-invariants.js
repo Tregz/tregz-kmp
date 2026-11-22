@@ -186,4 +186,38 @@ for (const catDir of fs.readdirSync(seedsRoot)) {
 assert(verifiedSeeds > 0, 'Must verify at least one seed file');
 console.log(`✔ Seed-catalog parity (${verifiedSeeds} seeds) and localized French HTML (${verifiedFrPages} pages) verified.`);
 
+// 7. Test Authentic Manifest Integrity & Dropped-Topic Isolation
+const manifestPath = path.resolve(seedsRoot, '.authentic-manifest.json');
+assert(fs.existsSync(manifestPath), '.authentic-manifest.json must exist');
+const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+const manifestEntries = Object.entries(manifest);
+assert(manifestEntries.length > 0, 'Authentic manifest must not be empty');
+
+for (const [slug, meta] of manifestEntries) {
+    assert.strictEqual(meta.authentic, true, `Manifest entry ${slug} must have authentic: true`);
+    assert(expectedCategories.includes(meta.category), `Manifest entry ${slug} has invalid category: ${meta.category}`);
+    const catalogEntry = catalogBySlug.get(slug);
+    assert(catalogEntry, `Manifest entry ${slug} must exist in catalog-detailed.json`);
+    const seedPath = path.join(seedsRoot, meta.category, `${slug}.json`);
+    assert(fs.existsSync(seedPath), `Manifest seed file missing: ${seedPath}`);
+    const seed = JSON.parse(fs.readFileSync(seedPath, 'utf8'));
+    assert(Array.isArray(seed.questions) && seed.questions.length === 100, `Authentic seed ${slug} must have 100 EN questions`);
+    assert(Array.isArray(seed.strings?.fr) && seed.strings.fr.length === 100, `Authentic seed ${slug} must have 100 FR questions`);
+    for (let i = 0; i < 100; i++) {
+        assert.strictEqual(seed.questions[i].options?.length, 4, `Authentic seed ${slug} EN Q${i + 1} must have 4 options`);
+        assert.strictEqual(seed.strings.fr[i].options?.length, 4, `Authentic seed ${slug} FR Q${i + 1} must have 4 options`);
+    }
+}
+
+const droppedSafetySlugs = [
+    'crispr-cas9-and-genome-editing',
+    'recombinant-dna-and-gene-cloning',
+    'infectious-pathology-and-vaccine-design'
+];
+for (const slug of droppedSafetySlugs) {
+    assert(catalogBySlug.has(slug), `Dropped placeholder ${slug} should remain in catalog-detailed.json`);
+    assert(!manifest[slug], `Dropped safety-blocked topic ${slug} must remain unmanifested`);
+}
+console.log(`✔ Authentic manifest integrity (${manifestEntries.length} seeds) and dropped-topic isolation (${droppedSafetySlugs.length} placeholders) verified.`);
+
 console.log('--- All SEO & Metadata Invariant Tests Passed! ---');

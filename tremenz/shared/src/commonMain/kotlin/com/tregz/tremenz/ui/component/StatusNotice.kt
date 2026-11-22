@@ -9,15 +9,18 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.tregz.tremenz.io.model.ModelStatus
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
+import com.tregz.tremenz.ui.theme.TregzTheme
 
 /**
  * What a catalogue tab shows in place of its list while there is nothing to list: a spinner while
@@ -67,6 +70,20 @@ fun StatusNotice(
                 TextButton(onClick = onRetry) {
                     Text(labelText(LabelKey.ACTION_RETRY))
                 }
+            }
+        }
+    }
+}
+
+@Preview
+@Composable
+private fun StatusNoticePreview() {
+    TregzTheme {
+        Surface {
+            Column {
+                StatusNotice(status = ModelStatus.LOADING, onRetry = {})
+                StatusNotice(status = ModelStatus.FAILED, onRetry = {})
+                StatusNotice(status = ModelStatus.LOADED, onRetry = {})
             }
         }
     }

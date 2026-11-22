@@ -37,6 +37,16 @@ sealed class ModelData {
     ) : ModelData() {
         abstract val posterUrl: String?
         abstract val mediaUrl: String?
+
+        /**
+         * Whether every word of [query] appears in the mix name or in one of its tracks, so
+         * "olivia dean" finds the mix that plays her. Accents and small typos are forgiven, see
+         * [fuzzyContains]. A blank query matches everything.
+         */
+        fun matches(query: String): Boolean {
+            val words = searchWords(query)
+            return fuzzyContains(name, words) || list.any { fuzzyContains("${it.author} ${it.name}", words) }
+        }
     }
 
     data class Section(override val genre: String, val icon: IconKey) : ModelData() {

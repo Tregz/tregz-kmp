@@ -22,6 +22,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.ui.semantics.Role
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Text
@@ -39,6 +40,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.tregz.tremenz.io.model.ModelChannel
 import com.tregz.tremenz.io.model.ModelData
@@ -50,6 +52,7 @@ import com.tregz.tremenz.ui.icon.IconKey
 import com.tregz.tremenz.ui.icon.iconPainter
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
+import com.tregz.tremenz.ui.theme.TregzTheme
 import kotlin.time.Duration.Companion.milliseconds
 import kotlin.time.Duration.Companion.seconds
 import kotlin.time.TimeMark
@@ -270,4 +273,19 @@ private fun channelIcon(channel: String): IconKey = when (channel) {
     ModelChannel.BISTRO -> IconKey.BEER
     ModelChannel.CLUB -> IconKey.COCKTAIL
     else -> IconKey.WINE
+}
+
+@Preview
+@Composable
+private fun ScreenChannelsPreview() {
+    TregzTheme {
+        Surface {
+            ScreenChannels(
+                currentMedia = null,
+                isSongPlaying = false,
+                isPreparingSong = false,
+                onPlayMedia = {}
+            )
+        }
+    }
 }

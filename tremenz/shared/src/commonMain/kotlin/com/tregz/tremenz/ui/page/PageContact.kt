@@ -16,6 +16,7 @@ import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -23,10 +24,12 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.tregz.tremenz.ui.component.Title
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
+import com.tregz.tremenz.ui.theme.TregzTheme
 
 /** Where a booking request lands. The static site's `booking.php` mailed the same address. */
 const val CONTACT_ADDRESS = "jerome@tremenz.com"
@@ -159,6 +162,16 @@ private fun percentEncode(value: String): String = buildString {
             append(char)
         } else {
             append('%').append(HEX[code shr 4]).append(HEX[code and 0x0F])
+        }
+    }
+}
+
+@Preview
+@Composable
+private fun PageContactPreview() {
+    TregzTheme {
+        Surface {
+            PageContact(onOpenLink = {})
         }
     }
 }

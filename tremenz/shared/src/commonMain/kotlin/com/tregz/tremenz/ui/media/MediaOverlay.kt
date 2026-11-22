@@ -6,7 +6,9 @@ import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -22,11 +24,13 @@ import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import com.tregz.design.motion.isReducedMotion
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
+import com.tregz.tremenz.ui.theme.TregzTheme
 import kotlin.math.PI
 import kotlin.math.pow
 import kotlin.math.sin
@@ -106,5 +110,20 @@ fun MediaOverlay(modifier: Modifier = Modifier) {
                 )
             )
         )
+    }
+}
+
+@Preview
+@Composable
+private fun MediaOverlayPreview() {
+    TregzTheme {
+        Box(
+            modifier = Modifier
+                .background(Color.Black)
+                .padding(24.dp),
+            contentAlignment = Alignment.Center
+        ) {
+            MediaOverlay()
+        }
     }
 }

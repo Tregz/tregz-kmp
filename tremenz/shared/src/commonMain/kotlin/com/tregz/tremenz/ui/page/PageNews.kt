@@ -13,14 +13,17 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.tregz.tremenz.ui.component.Title
 import com.tregz.tremenz.ui.component.EmptyState
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
+import com.tregz.tremenz.ui.theme.TregzTheme
 
 /**
  * A dated announcement. Phase 5 backs [PageNews] with the Firestore collection that already feeds
@@ -134,6 +137,16 @@ fun PageNews(
                     }
                 }
             }
+        }
+    }
+}
+
+@Preview
+@Composable
+private fun PageNewsPreview() {
+    TregzTheme {
+        Surface {
+            PageNews()
         }
     }
 }

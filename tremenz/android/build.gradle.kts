@@ -8,14 +8,18 @@ kotlin {
     jvmToolchain(17)
     android {
         namespace = "com.tregz.tremenz.android"
-        compileSdk = libs.versions.android.compileSdk.get().toInt()
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 1
+            }
+        }
 
         defaultConfig {
             applicationId = "com.tregz.tremenz.android"
-            minSdk = libs.versions.android.minSdk.get().toInt()
-            targetSdk = libs.versions.android.compileSdk.get().toInt()
-            versionCode = 1
-            versionName = "1.1.1"
+            minSdk = 26
+            targetSdk = 37
+            versionCode = 20261122
+            versionName = "1.1.0"
 
             testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         }
@@ -44,6 +48,7 @@ kotlin {
         implementation(libs.androidx.appcompat)
         implementation(libs.androidx.compose.material3)
         implementation(libs.androidx.compose.ui)
+        implementation(libs.androidx.compose.ui.tooling.preview)
         implementation(libs.androidx.compose.ui.graphics)
         implementation(libs.androidx.core.ktx)
         implementation(libs.androidx.lifecycle.runtime.ktx)

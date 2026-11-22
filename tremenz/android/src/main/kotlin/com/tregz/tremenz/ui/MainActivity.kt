@@ -53,6 +53,7 @@ import com.tregz.tremenz.io.notify.NotifyService
 import com.tregz.tremenz.io.player.PlayerMedia
 import com.tregz.tremenz.io.receiver.ReceiverMain
 import com.tregz.tremenz.ui.theme.TregzTheme
+import androidx.core.net.toUri
 
 class MainActivity : AppCompatActivity() {
 
@@ -205,10 +206,11 @@ class MainActivity : AppCompatActivity() {
         get() = getSharedPreferences("com.tregz.tremenz_prefs", MODE_PRIVATE)
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        // The app is always dark, so keep light system bar icons whatever the device theme is.
+        // The toolbar is vivid red in day mode and crimson maroon at night, so status bar icons
+        // stay light while the navigation bar follows the system day or night theme.
         enableEdgeToEdge(
             statusBarStyle = SystemBarStyle.dark(Color.TRANSPARENT),
-            navigationBarStyle = SystemBarStyle.dark(Color.TRANSPARENT)
+            navigationBarStyle = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT)
         )
         super.onCreate(savedInstanceState)
         // A fresh player per Activity; onDestroy released the previous one.
@@ -269,7 +271,7 @@ class MainActivity : AppCompatActivity() {
                     isContinuousMix = isContinuousMixState.value,
                     onContinuousMixToggle = { enabled ->
                         isContinuousMixState.value = enabled
-                        prefs.edit().putBoolean("continuous_mix", enabled).apply()
+                        prefs.edit { putBoolean("continuous_mix", enabled) }
                     },
                     fsNotification = fsNotification,
                     hasAcceptedTerms = hasAcceptedTerms,
@@ -375,7 +377,7 @@ class MainActivity : AppCompatActivity() {
                             putString(MediaMetadata.KEY_TITLE, data.toString())
                             putString(MediaMetadata.KEY_SUBTITLE, data.year.toString())
                             data.posterUrl?.let {
-                                addImage(WebImage(Uri.parse(it)))
+                                addImage(WebImage(it.toUri()))
                             }
                         })
                         setStreamDuration(duration)

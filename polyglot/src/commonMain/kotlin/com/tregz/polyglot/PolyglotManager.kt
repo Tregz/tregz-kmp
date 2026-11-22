@@ -70,6 +70,11 @@ class PolyglotManager(
         loadMutex.withLock {
             if (loadedLanguage == langCode) return
             if (requestedLanguage != langCode) return // superseded by a newer request
+            if (langCode == "en" || langCode.isBlank()) {
+                _strings.value = defaultStrings
+                loadedLanguage = langCode
+                return
+            }
             val failedAt = failures[langCode]
             if (failedAt != null && failedAt.elapsedNow() < FAILURE_BACKOFF) {
                 println("[Polyglot] Skipping '$langCode': recent failure, backing off")

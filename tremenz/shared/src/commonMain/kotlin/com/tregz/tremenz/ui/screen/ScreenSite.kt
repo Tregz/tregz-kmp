@@ -6,6 +6,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.ui.Alignment
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.material3.PrimaryScrollableTabRow
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Tab
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -15,11 +16,13 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.tregz.tremenz.ui.area.nextTabExpanded
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
 import com.tregz.tremenz.ui.theme.OxaniumFamily
+import com.tregz.tremenz.ui.theme.TregzTheme
 import com.tregz.tremenz.ui.page.PageAbout
 import com.tregz.tremenz.ui.page.PageContact
 import com.tregz.tremenz.ui.page.PageNews
@@ -85,6 +88,16 @@ fun ScreenSite(
             1 -> PagePhotos(onOpenLink = onOpenLink, modifier = pageModifier)
             2 -> PageContact(onOpenLink = onOpenLink, modifier = pageModifier)
             3 -> PageAbout(onOpenLink = onOpenLink, modifier = pageModifier)
+        }
+    }
+}
+
+@Preview
+@Composable
+private fun ScreenSitePreview() {
+    TregzTheme {
+        Surface {
+            ScreenSite(onOpenLink = {})
         }
     }
 }

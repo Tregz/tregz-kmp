@@ -1,5 +1,6 @@
 package com.tregz.tremenz.ui.theme
 
+import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
@@ -88,9 +89,9 @@ expect fun dynamicColorScheme(darkTheme: Boolean): ColorScheme?
 
 @Composable
 fun TregzTheme(
-    // Night is the Tremenz brand identity and the Android app keeps it; the web host passes the
-    // system day or night setting instead.
-    darkTheme: Boolean = true,
+    // Follows the system day or night setting by default; the web host overrides this when its
+    // debug toggle is used.
+    darkTheme: Boolean = isSystemInDarkTheme(),
     // Null hides the toolbar's day and night toggle, which only a local web build offers for debugging.
     onDarkThemeChange: ((Boolean) -> Unit)? = null,
     // Wallpaper-derived color pulls Android away from that shared identity, so it stays opt-in.

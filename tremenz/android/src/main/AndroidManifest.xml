@@ -37,6 +37,10 @@
             android:name="com.tregz.tremenz.io.receiver.ReceiverMain"
             android:exported="false" />
 
+        <receiver
+            android:name="androidx.mediarouter.media.MediaTransferReceiver"
+            android:exported="true" />
+
         <service
             android:name="com.tregz.tremenz.io.notify.NotifyService"
             android:foregroundServiceType="mediaPlayback"

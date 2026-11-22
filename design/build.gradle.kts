@@ -10,8 +10,12 @@ kotlin {
 
     android {
         namespace = "com.tregz.design"
-        compileSdk = libs.versions.android.compileSdk.get().toInt()
-        minSdk = libs.versions.android.minSdk.get().toInt()
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 1
+            }
+        }
+        minSdk = 26
 
         withHostTest {}
     }

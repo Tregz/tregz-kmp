@@ -34,8 +34,8 @@ All seed files (`seeds/<category>/<slug>.json`) must strictly comply with the fo
 
 1. **Bilingual Parity**:
    - Exactly 100 multiple-choice questions in `questions` (English).
-   - Exactly 100 corresponding translations in `strings.fr.questions` (French).
-   - Matching question IDs (`1` to `100`), identical option counts (4 per question), and valid explanations.
+   - Exactly 100 corresponding translations in `strings.fr` (French array).
+   - Identical option counts (`4` per question, `score: 0`, `total: 0`).
 
 2. **Clean Inquiries (No Prefixes/Disambiguators)**:
    - Question strings must never contain bracketed topic identifiers (e.g. `[Cinema Q1]`) or synthetic disambiguators (`(#2)`).
@@ -48,8 +48,10 @@ All seed files (`seeds/<category>/<slug>.json`) must strictly comply with the fo
    - Index `0` is always the correct answer in the seed. Runtime clients shuffle choices upon display.
    - The correct answer (`options[0]`) must not be systematically longer than distractors. The script checks answer-length bias: if `options[0]` is the longest option in >35% of questions, authoring fails. The target ratio is 15–30%.
 
-5. **Entity Exclusivity**:
+5. **Entity Exclusivity & Cross-Catalog Repeat Guard**:
    - Run `node functions/scripts/check-collisions.js` before adding new topics to ensure zero overlap with existing quizzes.
+   - Authentic authoring (`authoring/<topic>.js`) tracks verified seeds in `seeds/.authentic-manifest.json` (`{ authentic: true, updatedAt, category }`) and validates cross-catalog repeats (word Jaccard $\ge 0.3$ with matching correct answer, or $\ge 0.6$) across all manifested authentic seeds, not only same-category neighbors.
+   - Topics halted by safety classifiers (see `.agents/roadmaps/20261029_authentic_quiz_pipeline_checkpoint.md`) remain as non-authentic placeholder seeds in `catalog-detailed.json` / `seeds/` and are excluded from `.authentic-manifest.json`.
 
 ---
 

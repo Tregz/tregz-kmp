@@ -8,7 +8,11 @@ kotlin {
     jvmToolchain(17)
     android {
         namespace = "com.tregz.learning"
-        compileSdk = 37
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 1
+            }
+        }
 
         defaultConfig {
             applicationId = "com.tregz.learning.android"

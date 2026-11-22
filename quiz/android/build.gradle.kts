@@ -11,11 +11,15 @@ kotlin {
 
     android {
         namespace = "com.tregz.quiz.android"
-        compileSdk = libs.versions.android.compileSdk.get().toInt()
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 1
+            }
+        }
 
         defaultConfig {
             applicationId = "com.tregz.app"
-            minSdk = libs.versions.android.minSdk.get().toInt()
+            minSdk = 26
             versionCode = 1
             versionName = "1.0"
             testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"

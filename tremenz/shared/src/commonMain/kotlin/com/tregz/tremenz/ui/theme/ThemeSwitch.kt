@@ -16,10 +16,6 @@ class ThemeSwitch(
 
     /** Icons and wordmark drawn on [toolbarColor]. */
     val onToolbarColor: Color
-        get() = if (isNight) Color.White else TremenzDayOnRedContainer
-
-    /** The wordmark keeps the coral accent at night and turns white on the red day toolbar. */
-    val wordmarkColor: Color
         get() = if (isNight) TremenzCoralBright else TremenzDayOnRedContainer
 }
 

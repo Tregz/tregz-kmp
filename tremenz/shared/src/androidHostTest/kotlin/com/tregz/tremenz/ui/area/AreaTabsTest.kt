@@ -142,6 +142,24 @@ class AreaTabsTest {
     }
 
     @Test
+    fun searchingCoversThePlayerEvenWhenTheTabIsNotConstrained() {
+        // A tall phone never constrains the tab, yet the keyboard leaves room for one result.
+        assertTrue(isTabOverPlayer(hasPlayer = true, isExpanded = false, isConstrained = false, isSearching = true))
+        assertFalse(isTabOverPlayer(hasPlayer = true, isExpanded = false, isConstrained = false, isSearching = false))
+    }
+
+    @Test
+    fun tabClickCoversThePlayerOnlyWhenConstrained() {
+        assertTrue(isTabOverPlayer(hasPlayer = true, isExpanded = true, isConstrained = true, isSearching = false))
+        assertFalse(isTabOverPlayer(hasPlayer = true, isExpanded = true, isConstrained = false, isSearching = false))
+    }
+
+    @Test
+    fun nothingCoversAPlayerThatIsNotMounted() {
+        assertFalse(isTabOverPlayer(hasPlayer = false, isExpanded = true, isConstrained = true, isSearching = true))
+    }
+
+    @Test
     fun expandingNeverChangesThePlayersOwnHeight() {
         // The invariant the whole feature rests on: the overlay moves, the player does not. Its
         // height is a function of the viewport width alone, with no expansion term in it.

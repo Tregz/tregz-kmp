@@ -5,6 +5,15 @@
         <item name="colorPrimary">@color/md_theme_light_primary</item>
         <item name="colorOnPrimary">@color/md_theme_light_onPrimary</item>
         <item name="colorPrimaryInverse">@color/md_theme_light_primaryInverse</item>
+        <item name="mediaRouteTheme">@style/ThemeOverlay.Tregz.MediaRouter</item>
+    </style>
+
+    <style name="ThemeOverlay.Tregz.MediaRouter" parent="">
+        <item name="mediaRouteButtonStyle">@style/Widget.Tregz.MediaRouteButton</item>
+    </style>
+
+    <style name="Widget.Tregz.MediaRouteButton" parent="Widget.MediaRouter.MediaRouteButton">
+        <item name="mediaRouteButtonTint">@color/md_theme_light_onPrimary</item>
     </style>
 
     <style name="LightProgress">
