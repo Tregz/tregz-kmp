@@ -615,6 +615,7 @@ fun App(
                         if (isSettingsOpen) {
                             ScreenPreferences(
                                 onShareWebsite = { showShareDialog = true },
+                                onOpenLink = onOpenLink,
                                 modifier = Modifier.fillMaxSize()
                             )
                         } else if (isInfoOpen) {

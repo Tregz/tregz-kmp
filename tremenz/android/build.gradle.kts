@@ -18,7 +18,7 @@ kotlin {
             applicationId = "com.tregz.tremenz.android"
             minSdk = 26
             targetSdk = 37
-            versionCode = 20261122
+            versionCode = 20261123
             versionName = "1.1.0"
 
             testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -27,7 +27,7 @@ kotlin {
         buildTypes {
             release {
                 optimization {
-                    enable = false
+                    enable = true
                 }
             }
         }
