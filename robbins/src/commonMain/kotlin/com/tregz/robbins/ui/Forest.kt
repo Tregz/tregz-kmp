@@ -40,7 +40,10 @@ private data class Node(
     val curve: Float? = null
 )
 
-private const val MAX_PIXELS = 6_000_000f
+// The bitmap is re-uploaded to the GPU on every frame while the forest grows; Safari drops the
+// WebGL context (blank canvas, dead clicks) under large per-frame uploads, so keep it small.
+// The pale strokes upscale without visible loss.
+private const val MAX_PIXELS = 2_000_000f
 private const val MAX_TREES = 60
 private const val MAX_DEPTH = 7
 private const val MAX_NODES_PER_TREE = 4_000

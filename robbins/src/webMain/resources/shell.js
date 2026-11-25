@@ -4,13 +4,33 @@
   var spinner = document.querySelector('.spinner');
   if (!spinner) return;
   var done = false;
-  var french = (document.documentElement.getAttribute('lang') || '').indexOf('fr') === 0;
+  var shown = false;
+
+  // Safari can drop the canvas's WebGL context (blank or tinted canvas, clicks stop working) and
+  // Compose does not recover from that, so offer a reload instead of leaving a dead page.
+  // The canvas sits in a closed shadow root, so hook its context creation rather than the DOM.
+  var getContext = HTMLCanvasElement.prototype.getContext;
+  HTMLCanvasElement.prototype.getContext = function (type) {
+    var context = getContext.apply(this, arguments);
+    if (context && /webgl/.test(type) && !this.__robbinsLossGuard) {
+      this.__robbinsLossGuard = true;
+      this.addEventListener('webglcontextlost', showError);
+    }
+    return context;
+  };
 
   function fail() {
     if (done) return;
     done = true;
     clearInterval(poll);
+    showError();
+  }
+
+  function showError() {
+    if (shown) return;
+    shown = true;
     spinner.style.display = 'none';
+    var french = (document.documentElement.getAttribute('lang') || '').indexOf('fr') === 0;
     var box = document.createElement('p');
     box.className = 'load-error';
     box.setAttribute('role', 'alert');
@@ -25,6 +45,13 @@
       location.reload();
     });
     box.appendChild(link);
+    // Above the Compose canvas, which fills the viewport once the app is running.
+    box.style.position = 'fixed';
+    box.style.left = '0';
+    box.style.right = '0';
+    box.style.top = '0';
+    box.style.zIndex = '2147483647';
+    box.style.background = '#fff';
     document.body.appendChild(box);
   }
 
