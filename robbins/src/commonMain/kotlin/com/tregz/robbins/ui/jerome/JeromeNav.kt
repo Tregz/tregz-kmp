@@ -29,6 +29,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
@@ -87,13 +88,14 @@ internal fun JeromeNav(
                     }
                     if (isWide) {
                         Column {
-                            Text("Jérôme Robbins", fontFamily = geist, color = Ink, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, letterSpacing = (-0.2).sp, lineHeight = 17.sp)
+                            Text("Jerome Robbins", fontFamily = geist, color = Ink, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, letterSpacing = (-0.2).sp, lineHeight = 17.sp)
                             Text("DÉVELOPPEUR MOBILE", fontFamily = mono, color = Ink3, fontSize = 12.sp, letterSpacing = 1.2.sp, lineHeight = 13.sp)
                         }
                     }
                 }
 
-                // Nav links + CTA — visible on wide screens only
+                // Nav links + CTA
+                val uriHandler = LocalUriHandler.current
                 if (isWide) {
                     Row(horizontalArrangement = Arrangement.spacedBy(4.dp), verticalAlignment = Alignment.CenterVertically) {
                         val links = listOf(
@@ -114,8 +116,18 @@ internal fun JeromeNav(
                                     .padding(horizontal = 14.dp, vertical = 8.dp)
                             )
                         }
+                        Text(
+                            "CV ↗",
+                            fontFamily = geist, color = Ink, fontSize = 14.sp, fontWeight = FontWeight.Medium,
+                            letterSpacing = (-0.1).sp,
+                            modifier = Modifier
+                                .clip(RoundedCornerShape(999.dp))
+                                .border(0.75.dp, Rule2, RoundedCornerShape(999.dp))
+                                .clickable { uriHandler.openUri("/jerome/cv") }
+                                .minimumInteractiveComponentSize()
+                                .padding(horizontal = 14.dp, vertical = 8.dp)
+                        )
                         Spacer(Modifier.width(6.dp))
-                        // "Working together" CTA — navigates back
                         Button(
                             onClick = { onNavigate(Section.Contact) },
                             shape = CircleShape,
@@ -125,6 +137,17 @@ internal fun JeromeNav(
                             Text("Travaillons ensemble →", fontFamily = geist, fontSize = 13.sp, fontWeight = FontWeight.Medium)
                         }
                     }
+                } else {
+                    Text(
+                        "CV ↗",
+                        fontFamily = geist, color = Ink, fontSize = 13.sp, fontWeight = FontWeight.Medium,
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(999.dp))
+                            .border(0.75.dp, Rule2, RoundedCornerShape(999.dp))
+                            .clickable { uriHandler.openUri("/jerome/cv") }
+                            .minimumInteractiveComponentSize()
+                            .padding(horizontal = 14.dp, vertical = 8.dp)
+                    )
                 }
             }
             Box(modifier = Modifier.fillMaxWidth().height(0.5.dp).background(Rule))

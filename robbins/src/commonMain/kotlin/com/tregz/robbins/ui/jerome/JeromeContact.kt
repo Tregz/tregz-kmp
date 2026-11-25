@@ -64,7 +64,7 @@ internal fun JeromeFooter(mono: FontFamily) {
     Column(modifier = Modifier.fillMaxWidth().background(Ink)) {
         Box(modifier = Modifier.fillMaxWidth().height(0.5.dp).background(Cream.copy(alpha = 0.12f)))
         Row(modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 24.dp), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
-            Text("© 2026 · Jérôme Robbins, dev", fontFamily = mono, color = Cream.copy(alpha = 0.55f), fontSize = 11.5.sp, letterSpacing = 0.4.sp)
+            Text("© 2026 · Jerome Robbins, dev", fontFamily = mono, color = Cream.copy(alpha = 0.55f), fontSize = 11.5.sp, letterSpacing = 0.4.sp)
             Text("v 3.0 · robbins.ca/jerome", fontFamily = mono, color = Cream.copy(alpha = 0.55f), fontSize = 11.5.sp, letterSpacing = 0.4.sp)
         }
     }

@@ -14,6 +14,8 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -44,6 +46,7 @@ import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.SpanStyle
@@ -174,11 +177,17 @@ private fun HeroLede(geist: FontFamily) {
     )
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun HeroActions(geist: FontFamily, onNavigate: (Section) -> Unit) {
-    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+    val uriHandler = LocalUriHandler.current
+    FlowRow(
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+        verticalArrangement = Arrangement.spacedBy(10.dp)
+    ) {
         CtaButton("En savoir plus →", geist) { onNavigate(Section.About) }
         GhostButton("Voir le portfolio", geist, onClick = { onNavigate(Section.Portfolio) })
+        GhostButton("Curriculum vitæ ↗", geist, onClick = { uriHandler.openUri("/jerome/cv") })
     }
 }
 

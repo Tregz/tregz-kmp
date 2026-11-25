@@ -99,7 +99,7 @@ private fun pathFor(screen: Screen): String = when (screen) {
 }
 
 private fun titleFor(screen: Screen): String = when (screen) {
-    Screen.Jerome -> "Jérôme Robbins – Développeur mobile"
+    Screen.Jerome -> "Jerome Robbins – Développeur mobile"
     Screen.Terrence -> "Terrence Robbins – Leather carver | Canadian Leathercarving Art Studio"
     Screen.Main -> "Robbins – Jerome Robbins, mobile developer, and Terrence Robbins, leather carver"
 }
