@@ -4,10 +4,10 @@
 When working on code changes, debug fixes, tests, or features for package `com.tregz.tremenz` (applicationId `com.tregz.tremenz.android`):
 
 * **Target Directory**: Always apply changes inside the **migrated module within the main Tregz project**:
-  `/Users/Jerome/Code/Kotlin/Tregz/tremenz/`
-* **Do NOT modify**: The legacy standalone project located at `/Users/Jerome/Code/Kotlin/tremenz/`.
+  `tremenz/` (in this repository)
+* **Do NOT modify**: The legacy standalone project (a separate checkout outside this monorepo).
 
 ## Affected Subpaths:
-- Source code: `/Users/Jerome/Code/Kotlin/Tregz/tremenz/src/main/java/com/tregz/tremenz/`
-- Build script: `/Users/Jerome/Code/Kotlin/Tregz/tremenz/build.gradle.kts`
-- Android Tests: `/Users/Jerome/Code/Kotlin/Tregz/tremenz/src/androidTest/java/com/tregz/tremenz/`
+- Source code: `tremenz/shared/src/` (commonMain, androidMain, jsMain)
+- Build script: `tremenz/shared/build.gradle.kts`, `tremenz/android/build.gradle.kts`
+- Android Tests: `tremenz/shared/src/androidHostTest/`

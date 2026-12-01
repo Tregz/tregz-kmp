@@ -16,12 +16,12 @@ case "$lower" in deep\ *) hit="$hit deep";; esac
 
 echo "Workflow keyword(s) detected:$hit. Follow the definitions below exactly (source: $rule)."
 if [ ! -r "$rule" ]; then
-  echo "WARNING: $rule is missing or unreadable. Run 'git submodule update --init intelligence' and look in the Intelligence repo before acting."
+  echo "WARNING: $rule is missing or unreadable. Restore it from git before acting."
   exit 0
 fi
 for k in $hit; do
   if ! grep -qi "\`$k\`" "$rule"; then
-    echo "WARNING: '$k' is not defined in the checked-out intelligence submodule (stale pin). Update the submodule (git -C intelligence fetch && checkout origin/main) or read /Users/Jerome/Code/Intelligence/Global/.agents/rules/agent-workflow-commands.md."
+    echo "WARNING: '$k' is not defined in $rule; the rule file is out of date."
   fi
 done
 cat "$rule"

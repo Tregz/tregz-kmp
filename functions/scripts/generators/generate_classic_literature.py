@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import json
+import os
 
 QUESTIONS = [
     # Antiquity & Renaissance (1-20)
@@ -444,7 +445,7 @@ def main():
         }
     }
 
-    out_path = "/Users/Jerome/Code/Kotlin/Tregz/functions/scripts/seeds/classic-literature.json"
+    out_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "seeds", "classic-literature.json")
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
     print(f"Wrote {len(questions)} questions to {out_path}")

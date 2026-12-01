@@ -15,6 +15,8 @@ const path = require('path');
 
 const SEEDS_DIR = path.resolve(__dirname, 'seeds');
 const TARGET_WEB_DIR = path.resolve(__dirname, '../../quiz/shared/src/jsMain/resources');
+// Hand-written pages in shared/ are bundled into the same web root; never generate a page that would collide with one.
+const HAND_WRITTEN_DIR = path.resolve(__dirname, '../../shared/src/webMain/resources');
 const CATEGORIES_CATALOG = require('./categories.json');
 const categoryMap = new Map(CATEGORIES_CATALOG.map(c => [c.id, c]));
 const TOPIC_CATALOG = require('./catalog-detailed.json');
@@ -339,12 +341,19 @@ function main() {
     // 2. Render individual quizzes (EN & FR)
     console.log('Writing physical HTML pages for 1,400 quizzes (EN & FR)...');
     for (const quiz of allQuizzes) {
-        const enHtml = renderQuizHtml(quiz, false);
-        const frHtml = renderQuizHtml(quiz, true);
-
-        fs.writeFileSync(path.join(enQuizDir, `${quiz.slug}.html`), enHtml, 'utf8');
-        fs.writeFileSync(path.join(frQuizDir, `${quiz.slug}.html`), frHtml, 'utf8');
-        renderedQuizzes += 2;
+        const pages = [
+            [path.join(enQuizDir, `${quiz.slug}.html`), `quiz/${quiz.slug}.html`, false],
+            [path.join(frQuizDir, `${quiz.slug}.html`), `fr/quiz/${quiz.slug}.html`, true]
+        ];
+        for (const [target, webPath, isFrench] of pages) {
+            if (fs.existsSync(path.join(HAND_WRITTEN_DIR, webPath))) {
+                if (fs.existsSync(target)) fs.unlinkSync(target);
+                console.log(`Skipped ${webPath}: a hand-written page in shared/ takes its place.`);
+                continue;
+            }
+            fs.writeFileSync(target, renderQuizHtml(quiz, isFrench), 'utf8');
+            renderedQuizzes += 1;
+        }
     }
     console.log(`Rendered ${renderedQuizzes} individual quiz HTML files.`);
 

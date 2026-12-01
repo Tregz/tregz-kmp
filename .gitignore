@@ -51,3 +51,12 @@ Config.xcconfig
 
 # Stray local assets / binary drops
 /private
+
+# AI IDE scratch output
+.artifacts/
+
+# Local Firestore upload checkpoint (written by functions/scripts/upload-bulk.js)
+functions/scripts/seeds/.upload-manifest.json
+
+# Private agent-rules checkout (kept locally, not published)
+/intelligence/

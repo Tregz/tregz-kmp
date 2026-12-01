@@ -22,7 +22,7 @@ const { ALL_TOPICS_BY_CATEGORY, CATEGORIES } = require('./generators/bulk/catalo
 const { validateQuiz, SEEDS_DIR } = require('./generators/bulk/builder');
 
 const MANIFEST_PATH = path.join(SEEDS_DIR, '.authentic-manifest.json');
-const CLAUDE_BIN = '/Users/Jerome/.local/bin/claude';
+const CLAUDE_BIN = process.env.CLAUDE_BIN || 'claude';
 const ROOT_DIR = path.resolve(__dirname, '../..');
 
 // CLI Arguments
