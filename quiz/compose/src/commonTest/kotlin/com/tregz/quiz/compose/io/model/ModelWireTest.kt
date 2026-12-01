@@ -118,7 +118,7 @@ class ModelWireTest {
     }
 
     private companion object {
-        const val PINNED_VERSION = 12
-        const val PINNED_KEYS = -1512872103
+        const val PINNED_VERSION = 13
+        const val PINNED_KEYS = 760575658
     }
 }

@@ -19,7 +19,7 @@
     }
 
     var bundle = document.createElement('script');
-    bundle.src = 'shared.js';
+    bundle.src = 'shared.js?v=20261125-2'; // keep in step with the preload in index.html
     bundle.async = false;
     bundle.onerror = fail;
     document.body.appendChild(bundle);

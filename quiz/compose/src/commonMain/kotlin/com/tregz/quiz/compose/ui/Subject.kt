@@ -103,9 +103,10 @@ fun Subject(
         PopupFailure(message, strings) { failure = null }
     }
 
+    // A category without a quiz yet (all placeholders hidden) gets no chip.
     val categories = buildList {
-        Category.all.forEach { add(it.id) }
-        activeCatalog.keys.forEach { if (!contains(it) && it != "other") add(it) }
+        Category.all.forEach { if (activeCatalog.isEmpty() || !activeCatalog[it.id].isNullOrEmpty()) add(it.id) }
+        activeCatalog.keys.forEach { if (!contains(it) && it != "other" && !activeCatalog[it].isNullOrEmpty()) add(it) }
     }
 
     val categorySubjects = if (selectedCategory == "all") {

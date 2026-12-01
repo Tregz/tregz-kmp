@@ -106,7 +106,9 @@ class Presenter(
                 subjects = seeds.values.flatten().distinct()
             }
             try {
+                val hidden = Category.placeholders()
                 val remote = backend.exam?.catalog().orEmpty()
+                    .mapValues { (_, names) -> names.filterNot { it in hidden } }
                 if (remote.isNotEmpty()) {
                     val merged = (seeds.keys + remote.keys).associateWith { cat ->
                         ((seeds[cat] ?: emptyList()) + (remote[cat] ?: emptyList())).distinct()
@@ -451,7 +453,7 @@ class Presenter(
             _subject.value = target
             if (!quiz()) {
                 _subject.value = previous
-                return Response(exception = IllegalStateException(strings().txAuthPermissionsFailure))
+                return Response(exception = IllegalStateException(strings().txQuizLoadFailure))
             } else {
                 val cat = "other"
                 val curr = _catalog.value

@@ -14,6 +14,7 @@
 const fs = require('fs');
 const path = require('path');
 const { toQuizFields } = require('./convert-to-firestore');
+const authenticCatalog = require('./build-authentic-catalog');
 
 const CONFIG_PATH = path.join(process.env.HOME || '', '.config/configstore/firebase-tools.json');
 const PROJECT_ID = process.env.GCP_PROJECT || 'tregz-web';
@@ -273,6 +274,12 @@ async function main() {
     console.log(` - Skipped / Existing: ${skippedCount}`);
     console.log(` - Errors: ${errorCount}`);
     console.log('===============================================================\n');
+
+    // The app only lists authentic quizzes: reveal the ones whose seeds just reached Firestore.
+    if (!dryRun) {
+        const { total } = authenticCatalog.write({ quiet: true });
+        console.log(`App allow-list refreshed: ${total} authentic quizzes (rebuild the app to ship it).`);
+    }
 }
 
 main().catch(err => {

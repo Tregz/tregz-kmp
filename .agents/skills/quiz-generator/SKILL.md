@@ -133,6 +133,8 @@ node functions/scripts/upload-bulk.js --dry-run --update
 node functions/scripts/upload-bulk.js --update
 ```
 
+A live upload also refreshes the app allow-list (see "App allow-list" below); commit `authentic.json` and rebuild the app so the new quizzes appear.
+
 ---
 
 ## 4. Authentic High-Depth Quiz Generation Pipeline (Option A & Multi-Model Execution)
@@ -164,6 +166,7 @@ When generating comprehensive, authoritative, non-synthetic quizzes across scien
 - **Cross-catalog repeat scan**: overlap lists must come from grepping each topic's key terms across ALL authentic seeds (other categories included), not only same-topic slugs. After each batch, flag any new question with word Jaccard ≥0.3 and the same correct answer, or ≥0.6, against every authentic seed, and replace true repeats.
 - **Safety-classifier halts**: if an agent is stopped mid-run by a safety classifier on dual-use/pathogen-adjacent biology topics (e.g. CRISPR, recombinant DNA, vaccine design), leave the placeholder seed unmanifested and record it for a catalog decision rather than rewording around the block. Decided topics are listed in the checkpoint's "Dropped topics" and "Watch list" entries; check them before planning a batch.
 - **Parallel agents**: give each agent its own scratch subfolder; re-run a script if a concurrent manifest write dropped its slug.
+- **App allow-list (reveal on completion)**: the app lists only authentic quizzes; every other catalog topic is a template placeholder and stays hidden. The list is `quiz/compose/src/commonMain/composeResources/files/authentic.json`, generated from `seeds/.authentic-manifest.json` by `functions/scripts/build-authentic-catalog.js`. `upload-bulk.js` rebuilds it after each live upload, so a quiz is revealed once its authentic seed is in Firestore; never edit the file by hand, and never reveal a topic before its seed is uploaded (the app would load the placeholder). `node functions/scripts/build-authentic-catalog.js --check` fails when the list is stale.
 
 ---
 
@@ -188,6 +191,9 @@ When authoring multiple authentic topics concurrently via autonomous subagents:
    ```bash
    # 1. Verify SEO and schema graph invariants
    node functions/scripts/test-seo-invariants.js
+
+   # 1b. Verify the app allow-list matches the authentic manifest
+   node functions/scripts/build-authentic-catalog.js --check
 
    # 2. Re-export static HTML pre-rendered pages & sitemaps
    node functions/scripts/export-static-html.js

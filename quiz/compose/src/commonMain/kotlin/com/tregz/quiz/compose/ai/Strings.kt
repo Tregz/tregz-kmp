@@ -66,6 +66,8 @@ class Strings(val version: Int = VERSION_INT) {
 
     val txAuthPermissionsFailure = "Cloud service failure. Please try again later."
 
+    val txQuizLoadFailure = "This quiz could not be loaded. Please try again later."
+
     val txErrorTitle = "Error"
 
     val txEmbedded = "This view appear to be embedded. Open in your browser, to enable authentication."
@@ -73,7 +75,7 @@ class Strings(val version: Int = VERSION_INT) {
     companion object {
         val file = Strings::class.simpleName
         val json = Json { encodeDefaults = true }
-        const val VERSION_INT = 12
+        const val VERSION_INT = 13
 
         // Fix: Use lazy initialization for 'instance' and 'en' to avoid circular dependencies
         // or issues during class loading in environments like Android Studio Preview.

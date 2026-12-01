@@ -8,6 +8,6 @@ data class Initializer(
 ) {
 
     companion object {
-        const val DEFAULT = "The Beatles"
+        const val DEFAULT = "World Capitals"
     }
 }

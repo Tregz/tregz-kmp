@@ -95,7 +95,12 @@ fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intellig
                 onSelect = { selection ->
                     scope.launch {
                         toQuizAction()
-                        presenter.submit(selection, true)
+                        // A failed load keeps the previous quiz, so say why instead of switching back silently.
+                        val response = presenter.submit(selection, true)
+                        if (response.isFailure) {
+                            failure = response.error ?: strings.txQuizLoadFailure
+                            showDialog = true
+                        }
                     }
                 },
                 onEvaluate = { candidate ->
