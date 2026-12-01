@@ -101,15 +101,13 @@ html, body {
     text-rendering: optimizeLegibility;
 }
 
-/* Optional single-language screen filter (print always outputs both pages: FR then EN) */
-@media screen {
-    html[data-view="fr"] .sheet-wrap-en {
-        display: none !important;
-    }
+/* Single-language view filter (applies on screen and when printing a selected 1-page language view) */
+html[data-view="fr"] .sheet-wrap-en {
+    display: none !important;
+}
 
-    html[data-view="en"] .sheet-wrap-fr {
-        display: none !important;
-    }
+html[data-view="en"] .sheet-wrap-fr {
+    display: none !important;
 }
 
 /* Top action bar (screen only) */
@@ -586,6 +584,11 @@ html, body {
     .sheet-wrap-en {
         break-before: page;
         page-break-before: always;
+    }
+
+    html[data-view="en"] .sheet-wrap-en {
+        break-before: auto !important;
+        page-break-before: auto !important;
     }
 
     .sheet {
