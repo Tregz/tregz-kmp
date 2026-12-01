@@ -8,9 +8,11 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.platform.LocalClipboard
 import androidx.compose.ui.tooling.preview.Preview
 import com.tregz.quiz.compose.ai.Strings
+import com.tregz.quiz.compose.di.console
 import com.tregz.quiz.compose.di.runtime
 import com.tregz.quiz.compose.di.share
 import com.tregz.quiz.compose.di.toClipEntry
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 
 @Composable
@@ -25,8 +27,21 @@ fun PopupClipboard(url: String, strings: () -> Strings, onDismiss: () -> Unit) {
         text = { Text(url) },
         confirmButton = {
             TextButton(onClick = {
-                share(url, context)
-                scope.launch { clipboard.setClipEntry(url.toClipEntry()) }
+                try {
+                    share(url, context)
+                } catch (ex: Exception) {
+                    console.log("PopupClipboard", "share", ex.message)
+                }
+                scope.launch {
+                    try {
+                        // Clipboard support varies (e.g. no ClipboardItem in some browsers).
+                        clipboard.setClipEntry(url.toClipEntry())
+                    } catch (ex: CancellationException) {
+                        throw ex
+                    } catch (ex: Throwable) {
+                        console.log("PopupClipboard", "copy", ex.message)
+                    }
+                }
                 onDismiss()
             }) {
                 Text(strings().btCopy)

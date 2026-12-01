@@ -58,6 +58,17 @@ fun nextTabExpanded(
 }
 
 /**
+ * True when the tab content should cover the player: a tab click on a viewport too short to
+ * browse under it, or a search in progress, whose keyboard leaves room for barely one result.
+ */
+fun isTabOverPlayer(
+    hasPlayer: Boolean,
+    isExpanded: Boolean,
+    isConstrained: Boolean,
+    isSearching: Boolean
+): Boolean = hasPlayer && (isSearching || (isExpanded && isConstrained))
+
+/**
  * Top inset of the tab content overlay: flush with the top of the viewport when expanded, docked
  * below the player when unconstrained, or retracted to [collapsedPadding] (viewport height) when
  * constrained so the player / photo carousel is fully revealed.

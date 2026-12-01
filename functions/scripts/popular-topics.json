@@ -1,0 +1,86 @@
+[
+  {
+    "name": "World Capitals",
+    "category": "geography",
+    "promptEn": "World capitals and geography trivia",
+    "tags": ["geography", "capitals", "countries"]
+  },
+  {
+    "name": "Countries & Flags",
+    "category": "geography",
+    "promptEn": "World countries, flags, symbols and borders",
+    "tags": ["geography", "flags", "nations"]
+  },
+  {
+    "name": "Solar System",
+    "category": "science",
+    "promptEn": "The Solar System, planets, moons, astronomy, and space exploration",
+    "tags": ["science", "astronomy", "space"]
+  },
+  {
+    "name": "Human Anatomy",
+    "category": "science",
+    "promptEn": "Human anatomy, organs, biology, and the human body systems",
+    "tags": ["science", "biology", "medicine"]
+  },
+  {
+    "name": "Ancient Egypt",
+    "category": "history",
+    "promptEn": "Ancient Egypt, pharaohs, pyramids, mythology, and history",
+    "tags": ["history", "egypt", "archaeology"]
+  },
+  {
+    "name": "World War II",
+    "category": "history",
+    "promptEn": "World War II major events, battles, timeline, and history",
+    "tags": ["history", "ww2", "20th-century"]
+  },
+  {
+    "name": "The Beatles",
+    "category": "music",
+    "promptEn": "The Beatles band, albums, songs, members, and history",
+    "tags": ["music", "rock", "beatles"]
+  },
+  {
+    "name": "Classic Rock",
+    "category": "music",
+    "promptEn": "Classic rock bands, anthems, albums, and guitar legends",
+    "tags": ["music", "rock", "classics"]
+  },
+  {
+    "name": "Academy Award Winners",
+    "category": "cinema",
+    "promptEn": "Oscars and Academy Award winning movies, directors, and actors",
+    "tags": ["cinema", "oscars", "movies"]
+  },
+  {
+    "name": "French Cinema",
+    "category": "cinema",
+    "promptEn": "French cinema, iconic movies, Nouvelle Vague, and famous French actors",
+    "tags": ["cinema", "france", "films"]
+  },
+  {
+    "name": "World Mythology",
+    "category": "literature",
+    "promptEn": "Greek, Roman, Norse, and Egyptian mythology, gods, and legends",
+    "tags": ["literature", "mythology", "legends"]
+  },
+  {
+    "name": "Classic Literature",
+    "category": "literature",
+    "promptEn": "Masterpieces of world literature, famous authors, novels, and quotes",
+    "tags": ["literature", "books", "authors"]
+  },
+  {
+    "name": "Video Game History",
+    "category": "pop-culture",
+    "promptEn": "Video games history, retro consoles, iconic game characters, and franchises",
+    "tags": ["gaming", "pop-culture", "retro"]
+  },
+  {
+    "name": "Superhero Universes",
+    "category": "pop-culture",
+    "promptEn": "Marvel and DC comic book superheroes, villains, and lore",
+    "tags": ["comics", "superheroes", "pop-culture"]
+  }
+]

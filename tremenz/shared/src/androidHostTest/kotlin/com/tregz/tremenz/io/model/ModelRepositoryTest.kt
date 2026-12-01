@@ -3,6 +3,7 @@ package com.tregz.tremenz.io.model
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
+import org.junit.Assert.assertThrows
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.io.File
@@ -201,5 +202,141 @@ class ModelRepositoryTest {
         val retrievedVideo = ModelRepository.ITEMS.filterIsInstance<ModelData.Video>().first { it.id == "v1" }
         assertEquals("https://storage.googleapis.com/ps_updated.jpg", retrievedVideo.posterUrl)
         assertEquals("https://dropbox.com/v1_updated?&raw=1", retrievedVideo.mediaUrl)
+    }
+
+    @Test
+    fun testUtcYearAcrossBoundaries() {
+        assertEquals(1970L, utcYear(0L))
+        assertEquals(1969L, utcYear(-1L))
+        assertEquals(1999L, utcYear(946_684_799_999L))
+        assertEquals(2000L, utcYear(946_684_800_000L))
+        assertEquals(2024L, utcYear(1_709_164_800_000L)) // 2024-02-29
+        assertEquals(2024L, utcYear(1_735_689_599_999L)) // 2024-12-31T23:59:59.999Z
+        assertEquals(2025L, utcYear(1_735_689_600_000L))
+    }
+
+    @Test
+    fun testParseMixesToleratesBadEntriesAndFloatYear() {
+        val pairs = parseMixesJson("""{"club":[1,{"id":""},{"id":"ok","year":2024.0,"list":[{"id":"t"}]}]}""")
+        assertEquals(1, pairs.size)
+        val video = pairs[0].second
+        assertEquals("club", video.path)
+        assertEquals(2024L, video.year)
+        assertEquals("Undefined artist", video.list[0].artist)
+        assertEquals("Undefined title", video.list[0].title.also { assertNull(pairs[0].first) })
+    }
+
+    @Test
+    fun testParseMusicVideosDropsUnplayableClips() {
+        val json = """{"ch":{"a":[{"youtube_url":"https://youtube.com/watch?v=abc&t=1","artist":"A","title":"T","genre":" ","release_date":"2019-05-01","artwork":"http://x/y.jpg"},{"youtube_url":"nope"},"junk"]}}"""
+        val songs = parseMusicVideosJson(json).getValue("ch").getValue("a")
+        assertEquals(1, songs.size)
+        assertEquals("abc", songs[0].id)
+        assertEquals("YouTube", songs[0].genre)
+        assertEquals(2019L, songs[0].year)
+        assertEquals("http://x/y.jpg", songs[0].posterUrl)
+    }
+
+    @Test
+    fun testParseMixDocumentFromFirestoreShape() {
+        val (audio, video) = parseMixDocument(
+            id = "doc1",
+            path = "club",
+            mixJson = """{"name":"night","type":"mp4","year":"2023","sono":"https://soundcloud.com/x","host":null,"createdAt":{"seconds":1}}""",
+            trackJsons = listOf("""{"id":"t1","title":"One"}""", "not json")
+        )!!
+        assertEquals("doc1", video.id)
+        assertEquals("club", video.path)
+        assertEquals(2023L, video.year)
+        assertEquals("night", video.name)
+        assertEquals(1, video.list.size)
+        assertEquals("Undefined artist", video.list[0].artist)
+        assertEquals(video.list, audio!!.list)
+    }
+
+    @Test
+    fun testParseMixDocumentReturnsNullForMalformedDocument() {
+        assertNull(parseMixDocument("doc", "club", "not json", emptyList()))
+    }
+
+    @Test
+    fun testParsersRejectNonObjectRootsAndReportDroppedEntries() {
+        assertThrows(IllegalArgumentException::class.java) { parseMixesJson("[1,2]") }
+        assertThrows(IllegalArgumentException::class.java) { parseMusicVideosJson("[]") }
+        assertThrows(IllegalArgumentException::class.java) { parseSongsJson("\"text\"") }
+
+        var skipped = -1
+        var total = -1
+        parseMixesJson("""{"club":[1,{"id":""},{"id":"ok"}]}""") { s, t -> skipped = s; total = t }
+        assertEquals(2, skipped)
+        assertEquals(3, total)
+    }
+
+    @Test
+    fun testYoutubeVideoIdReadsOnlyTheVideoParameter() {
+        assertEquals("abc", youtubeVideoId("https://www.youtube.com/watch?v=abc&t=1"))
+        assertEquals("abc", youtubeVideoId("https://www.youtube.com/watch?list=x&v=abc"))
+        assertEquals("abc", youtubeVideoId("https://youtu.be/abc?t=4"))
+        assertEquals("abc", youtubeVideoId("https://www.youtube.com/embed/abc"))
+        assertNull(youtubeVideoId("https://example.com/page?other_v=abc"))
+        assertNull(youtubeVideoId("nope"))
+    }
+
+    @Test
+    fun testBucketsAtWrapsOutOfRangeHours() {
+        assertEquals(ModelChannel.bucketsAt(5), ModelChannel.bucketsAt(29))
+        assertEquals(ModelChannel.bucketsAt(23), ModelChannel.bucketsAt(-1))
+    }
+
+    @Test
+    fun testSameIdInTwoCollectionsKeepsBothMixes() {
+        ModelRepository.clear()
+        val apero = ModelData.Video("same", "https://h/a", "a", "apero", "mp4", 2024)
+        val club = ModelData.Video("same", "https://h/c", "c", "club", "mp4", 2024)
+        ModelRepository.setMixes(listOf(Pair(null, apero), Pair(null, club)))
+        assertEquals(2, ModelRepository.ITEMS.filterIsInstance<ModelData.Video>().size)
+    }
+
+    @Test
+    fun testSetMixesPrunesEntriesTheNewBundleDropped() {
+        ModelRepository.clear()
+        val one = ModelData.Video("one", null, "one", "apero", "mp4", 2024)
+        val two = ModelData.Video("two", null, "two", "apero", "mp4", 2024)
+        ModelRepository.setMixes(listOf(Pair(null, one), Pair(null, two)))
+        ModelRepository.setMixes(listOf(Pair(null, two)))
+        assertEquals(listOf("two"), ModelRepository.ITEMS.filterIsInstance<ModelData.Video>().map { it.id })
+    }
+
+    @Test
+    fun testPosterUpdateIsPublishedToObservers() {
+        ModelRepository.clear()
+        val video = ModelData.Video("p1", null, "poster", "club", "mp4", 2024)
+        ModelRepository.setMixes(listOf(Pair(null, video)))
+        val before = ModelRepository.LIVE.value
+        ModelRepository.add(null, video, "https://img/poster.jpg")
+        assertTrue(before != ModelRepository.LIVE.value)
+    }
+
+    @Test
+    fun testActiveSongsSwapIsWholeAndClearRepublishes() {
+        ModelRepository.clear()
+        val song = ModelData.Song(id = "s1", artist = "A", name = "N")
+        ModelRepository.setActiveSongs(listOf(song), "club")
+        assertEquals(listOf(song), ModelRepository.ACTIVE_SONGS)
+        assertEquals("club", ModelRepository.ACTIVE_CHANNEL.value)
+        ModelRepository.clear()
+        assertTrue(ModelRepository.ACTIVE_SONGS.isEmpty())
+        assertNull(ModelRepository.ACTIVE_CHANNEL.value)
+    }
+
+    @Test
+    fun testFailureNeverUndoesALoadedSource() {
+        ModelRepository.clear()
+        ModelRepository.setSongs(emptyList())
+        ModelRepository.reportSongs(ModelStatus.FAILED)
+        assertEquals(ModelStatus.LOADED, ModelRepository.SONGS_STATUS.value)
+        ModelRepository.clear()
+        ModelRepository.reportChannels(ModelStatus.FAILED)
+        assertEquals(ModelStatus.FAILED, ModelRepository.CHANNELS_STATUS.value)
     }
 }

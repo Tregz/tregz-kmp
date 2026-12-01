@@ -4,7 +4,6 @@ import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.content.Context
-import android.graphics.Color
 import android.os.Build
 import androidx.annotation.RequiresApi
 import androidx.core.content.getSystemService
@@ -14,16 +13,17 @@ class NotifyChannel(context: Context) {
 
     init {
         context.getSystemService<NotificationManager>()?.let {
+            // Low importance: a silent, persistent transport notification that never buzzes or
+            // heads-up on every play/pause update.
             it.createNotificationChannel(NotificationChannel(
                 NotifyService.CHANNEL_ID,
                 "Background service",
-                NotificationManager.IMPORTANCE_DEFAULT
+                NotificationManager.IMPORTANCE_LOW
             ).also { notification ->
-                notification.lightColor = Color.RED
-                notification.vibrationPattern = longArrayOf(0, 500)
                 notification.lockscreenVisibility = Notification.VISIBILITY_PUBLIC
-                notification.enableLights(true)
-                notification.enableVibration(true)
+                notification.enableLights(false)
+                notification.enableVibration(false)
+                notification.setShowBadge(false)
             })
         }
     }

@@ -1,0 +1,507 @@
+const fs = require('fs');
+const path = require('path');
+const { validateQuiz } = require('../generators/bulk/builder');
+
+const SLUG = 'quantum-mechanics-and-paradoxes';
+const ROOT = path.resolve(__dirname, '..');
+const SEED_PATH = path.join(ROOT, 'seeds', 'science', `${SLUG}.json`);
+const MANIFEST_PATH = path.join(ROOT, 'seeds', '.authentic-manifest.json');
+
+// Each entry: [EN inquiry, EN options, FR inquiry, FR options]; options[0] is always correct.
+const Q = [
+  // --- Origins: Planck and black-body radiation ---
+  ["In which year did Max Planck introduce energy quanta to explain black-body radiation?",
+    ["In 1900", "In 1887", "In 1913", "In 1925"],
+    "En quelle année Max Planck a-t-il introduit les quanta d'énergie pour expliquer le rayonnement du corps noir ?",
+    ["En 1900", "En 1887", "En 1913", "En 1925"]],
+  ["The 'ultraviolet catastrophe' exposed the failure of which classical radiation law at high frequencies?",
+    ["The Rayleigh–Jeans law", "The Stefan–Boltzmann law", "Wien's displacement law", "Kirchhoff's law of thermal radiation"],
+    "La « catastrophe ultraviolette » a révélé l'échec de quelle loi classique du rayonnement aux hautes fréquences ?",
+    ["La loi de Rayleigh-Jeans", "La loi de Stefan-Boltzmann", "La loi du déplacement de Wien", "La loi de Kirchhoff du rayonnement thermique"]],
+  ["How did Planck himself describe his quantum hypothesis?",
+    ["As an act of desperation", "As a proof of God's design", "As an obvious triumph", "As a mere unit conversion"],
+    "Comment Planck lui-même a-t-il qualifié son hypothèse des quanta ?",
+    ["D'acte de désespoir", "De preuve d'un dessein divin", "De triomphe évident", "De simple conversion d'unités"]],
+  ["According to Planck's relation, the energy of a quantum of light equals Planck's constant multiplied by what?",
+    ["Its frequency", "Its wavelength", "The speed of light squared", "Its mass"],
+    "Selon la relation de Planck, l'énergie d'un quantum de lumière est égale à la constante de Planck multipliée par quoi ?",
+    ["Sa fréquence", "Sa longueur d'onde", "Le carré de la vitesse de la lumière", "Sa masse"]],
+  ["Since the 2019 redefinition of the SI, the exact value of Planck's constant has been used to define which base unit?",
+    ["The kilogram", "The metre", "The second", "The kelvin"],
+    "Depuis la redéfinition du SI en 2019, la valeur exacte de la constante de Planck sert à définir quelle unité de base ?",
+    ["Le kilogramme", "Le mètre", "La seconde", "Le kelvin"]],
+  ["The reduced Planck constant, written h-bar, equals Planck's constant divided by what?",
+    ["Two pi", "Pi", "Four pi", "The speed of light"],
+    "La constante de Planck réduite, notée h barre, est égale à la constante de Planck divisée par quoi ?",
+    ["Deux pi", "Pi", "Quatre pi", "La vitesse de la lumière"]],
+
+  // --- Einstein and the photoelectric effect ---
+  ["For which work was Albert Einstein awarded the Nobel Prize in Physics?",
+    ["His explanation of the photoelectric effect", "Special relativity", "General relativity", "His theory of Brownian motion"],
+    "Pour quel travail Albert Einstein a-t-il reçu le prix Nobel de physique ?",
+    ["Son explication de l'effet photoélectrique", "La relativité restreinte", "La relativité générale", "Sa théorie du mouvement brownien"]],
+  ["In the photoelectric effect, what happens if light below the metal's threshold frequency is made much brighter?",
+    ["Still no electrons are emitted", "Electrons are emitted with more energy", "Electrons escape after a short delay", "The metal begins to emit X-rays"],
+    "Dans l'effet photoélectrique, que se passe-t-il si une lumière de fréquence inférieure au seuil du métal est rendue bien plus intense ?",
+    ["Aucun électron n'est toujours émis", "Les électrons sont émis avec plus d'énergie", "Les électrons s'échappent après un court délai", "Le métal se met à émettre des rayons X"]],
+  ["What name is given to the minimum energy needed to remove an electron from the surface of a metal?",
+    ["The work function", "The binding quantum", "The ionic threshold", "The Fermi gap"],
+    "Quel nom donne-t-on à l'énergie minimale nécessaire pour arracher un électron à la surface d'un métal ?",
+    ["Le travail de sortie", "Le quantum de liaison", "Le seuil ionique", "Le gap de Fermi"]],
+  ["Which American physicist, initially sceptical, confirmed Einstein's photoelectric equation experimentally in the mid-1910s?",
+    ["Robert Millikan", "Arthur Compton", "Albert Michelson", "Clinton Davisson"],
+    "Quel physicien américain, d'abord sceptique, a confirmé expérimentalement l'équation photoélectrique d'Einstein au milieu des années 1910 ?",
+    ["Robert Millikan", "Arthur Compton", "Albert Michelson", "Clinton Davisson"]],
+  ["In 1917, Einstein described which process that later became the operating principle of the laser?",
+    ["Stimulated emission", "Spontaneous fission", "Thermionic emission", "Cherenkov radiation"],
+    "En 1917, Einstein a décrit quel processus devenu plus tard le principe de fonctionnement du laser ?",
+    ["L'émission stimulée", "La fission spontanée", "L'émission thermoïonique", "Le rayonnement Tcherenkov"]],
+
+  // --- Bohr's atom and early spectroscopy ---
+  ["In which year did Niels Bohr publish his quantized model of the hydrogen atom?",
+    ["In 1913", "In 1900", "In 1905", "In 1927"],
+    "En quelle année Niels Bohr a-t-il publié son modèle quantifié de l'atome d'hydrogène ?",
+    ["En 1913", "En 1900", "En 1905", "En 1927"]],
+  ["In the Bohr model, which quantity of the orbiting electron comes only in whole multiples of h-bar?",
+    ["Its angular momentum", "Its electric charge", "Its rest mass", "Its linear speed"],
+    "Dans le modèle de Bohr, quelle grandeur de l'électron en orbite n'existe qu'en multiples entiers de h barre ?",
+    ["Son moment cinétique", "Sa charge électrique", "Sa masse au repos", "Sa vitesse linéaire"]],
+  ["The visible spectral lines of hydrogen form a series named after which Swiss schoolteacher?",
+    ["Johann Balmer", "Theodore Lyman", "Friedrich Paschen", "Johannes Rydberg"],
+    "Les raies spectrales visibles de l'hydrogène forment une série portant le nom de quel professeur suisse ?",
+    ["Johann Balmer", "Theodore Lyman", "Friedrich Paschen", "Johannes Rydberg"]],
+  ["Which Bohr principle states that quantum predictions must match classical physics for very large quantum numbers?",
+    ["The correspondence principle", "The complementarity principle", "The equivalence principle", "The exclusion principle"],
+    "Quel principe de Bohr affirme que les prédictions quantiques doivent rejoindre la physique classique pour de très grands nombres quantiques ?",
+    ["Le principe de correspondance", "Le principe de complémentarité", "Le principe d'équivalence", "Le principe d'exclusion"]],
+  ["Which Bohr principle holds that wave and particle descriptions are mutually exclusive yet both needed for a full account?",
+    ["Complementarity", "Correspondence", "Superposition", "Relativity"],
+    "Quel principe de Bohr affirme que les descriptions ondulatoire et corpusculaire s'excluent mutuellement tout en étant toutes deux nécessaires ?",
+    ["La complémentarité", "La correspondance", "La superposition", "La relativité"]],
+
+  // --- Matter waves and the Compton effect ---
+  ["According to Louis de Broglie, a particle's wavelength equals Planck's constant divided by what?",
+    ["Its momentum", "Its kinetic energy", "Its charge", "Its spin"],
+    "Selon Louis de Broglie, la longueur d'onde d'une particule est égale à la constante de Planck divisée par quoi ?",
+    ["Sa quantité de mouvement", "Son énergie cinétique", "Sa charge", "Son spin"]],
+  ["In what form did Louis de Broglie first put forward matter waves in 1924?",
+    ["In his doctoral thesis", "In a Solvay Conference lecture", "In a letter to Einstein", "In a popular science book"],
+    "Sous quelle forme Louis de Broglie a-t-il d'abord avancé les ondes de matière en 1924 ?",
+    ["Dans sa thèse de doctorat", "Dans une conférence au congrès Solvay", "Dans une lettre à Einstein", "Dans un livre de vulgarisation"]],
+  ["Which 1927 experiment confirmed matter waves by diffracting electrons off a nickel crystal?",
+    ["The Davisson–Germer experiment", "The Franck–Hertz experiment", "The Stern–Gerlach experiment", "The Michelson–Morley experiment"],
+    "Quelle expérience de 1927 a confirmé les ondes de matière en diffractant des électrons sur un cristal de nickel ?",
+    ["L'expérience de Davisson et Germer", "L'expérience de Franck et Hertz", "L'expérience de Stern et Gerlach", "L'expérience de Michelson et Morley"]],
+  ["Why can electron microscopes resolve far finer detail than light microscopes?",
+    ["Fast electrons have a much shorter wavelength", "Electrons travel faster than light in a vacuum", "Electrons have no mass to disturb the sample", "Magnetic lenses are free of all aberrations"],
+    "Pourquoi les microscopes électroniques distinguent-ils des détails bien plus fins que les microscopes optiques ?",
+    ["Les électrons rapides ont une longueur d'onde bien plus courte", "Les électrons vont plus vite que la lumière dans le vide", "Les électrons n'ont pas de masse pour perturber l'échantillon", "Les lentilles magnétiques sont exemptes de toute aberration"]],
+  ["In the Compton effect, what happens to an X-ray photon's wavelength after it scatters off an electron?",
+    ["It becomes longer", "It becomes shorter", "It stays exactly the same", "It drops to zero"],
+    "Dans l'effet Compton, qu'arrive-t-il à la longueur d'onde d'un photon X après sa diffusion sur un électron ?",
+    ["Elle s'allonge", "Elle raccourcit", "Elle reste exactement la même", "Elle tombe à zéro"]],
+
+  // --- Formalism: Heisenberg, Schrödinger, Born ---
+  ["On which North Sea island, where he went to recover from hay fever, did Werner Heisenberg develop matrix mechanics in 1925?",
+    ["Heligoland", "Wangerooge", "Texel", "Föhr"],
+    "Sur quelle île de la mer du Nord, où il soignait son rhume des foins, Werner Heisenberg a-t-il élaboré la mécanique matricielle en 1925 ?",
+    ["Heligoland", "Wangerooge", "Texel", "Föhr"]],
+  ["Which physicist recognised that the arrays in Heisenberg's 1925 paper were matrices and then developed the theory with Pascual Jordan?",
+    ["Max Born", "Wolfgang Pauli", "Arnold Sommerfeld", "David Hilbert"],
+    "Quel physicien a reconnu que les tableaux de l'article de Heisenberg de 1925 étaient des matrices, avant de développer la théorie avec Pascual Jordan ?",
+    ["Max Born", "Wolfgang Pauli", "Arnold Sommerfeld", "David Hilbert"]],
+  ["In which year did Erwin Schrödinger publish his wave equation?",
+    ["In 1926", "In 1913", "In 1921", "In 1935"],
+    "En quelle année Erwin Schrödinger a-t-il publié son équation d'onde ?",
+    ["En 1926", "En 1913", "En 1921", "En 1935"]],
+  ["At which Swiss Alpine resort did Schrödinger work out his wave equation over the Christmas holidays of 1925?",
+    ["Arosa", "Zermatt", "Davos", "Gstaad"],
+    "Dans quelle station alpine suisse Schrödinger a-t-il mis au point son équation d'onde pendant les vacances de Noël 1925 ?",
+    ["Arosa", "Zermatt", "Davos", "Gstaad"]],
+  ["What did Schrödinger show in 1926 about wave mechanics and Heisenberg's matrix mechanics?",
+    ["They are mathematically equivalent", "Matrix mechanics contains an error", "They predict different hydrogen spectra", "Only wave mechanics handles spin"],
+    "Qu'a montré Schrödinger en 1926 au sujet de la mécanique ondulatoire et de la mécanique matricielle de Heisenberg ?",
+    ["Elles sont mathématiquement équivalentes", "La mécanique matricielle contient une erreur", "Elles prédisent des spectres de l'hydrogène différents", "Seule la mécanique ondulatoire traite le spin"]],
+  ["Which Greek letter is conventionally used to denote the wave function?",
+    ["Psi", "Lambda", "Omega", "Sigma"],
+    "Quelle lettre grecque désigne conventionnellement la fonction d'onde ?",
+    ["Psi", "Lambda", "Oméga", "Sigma"]],
+  ["According to the Born rule, the probability of finding a particle at a point is given by what?",
+    ["The squared magnitude of the wave function there", "The phase of the wave function there", "The wave function's value itself", "The slope of the wave function there"],
+    "Selon la règle de Born, la probabilité de trouver une particule en un point est donnée par quoi ?",
+    ["Le carré du module de la fonction d'onde en ce point", "La phase de la fonction d'onde en ce point", "La valeur même de la fonction d'onde", "La pente de la fonction d'onde en ce point"]],
+  ["In quantum mechanics, the Hamiltonian operator corresponds to which observable?",
+    ["The total energy", "The position", "The angular momentum", "The electric charge"],
+    "En mécanique quantique, l'opérateur hamiltonien correspond à quelle observable ?",
+    ["L'énergie totale", "La position", "Le moment cinétique", "La charge électrique"]],
+  ["In which kind of abstract mathematical space are quantum states described?",
+    ["Hilbert space", "Minkowski space", "Riemann space", "Euclidean space"],
+    "Dans quel type d'espace mathématique abstrait les états quantiques sont-ils décrits ?",
+    ["L'espace de Hilbert", "L'espace de Minkowski", "L'espace de Riemann", "L'espace euclidien"]],
+  ["For a particle trapped in a one-dimensional infinite square well, the allowed energies grow in proportion to what?",
+    ["The square of the quantum number", "The quantum number itself", "The square root of the quantum number", "The cube of the quantum number"],
+    "Pour une particule piégée dans un puits de potentiel infini à une dimension, les énergies permises croissent proportionnellement à quoi ?",
+    ["Au carré du nombre quantique", "Au nombre quantique lui-même", "À la racine carrée du nombre quantique", "Au cube du nombre quantique"]],
+  ["What is the lowest possible energy of a quantum harmonic oscillator of angular frequency omega?",
+    ["Half of h-bar times omega", "Exactly zero", "Twice h-bar times omega", "Ten times h-bar times omega"],
+    "Quelle est l'énergie la plus basse possible d'un oscillateur harmonique quantique de pulsation oméga ?",
+    ["La moitié de h barre fois oméga", "Exactement zéro", "Deux fois h barre fois oméga", "Dix fois h barre fois oméga"]],
+
+  // --- Spin, Pauli and Dirac ---
+  ["In the 1922 Stern–Gerlach experiment, beams of which atoms were sent through a non-uniform magnetic field?",
+    ["Silver", "Gold", "Hydrogen", "Helium"],
+    "Dans l'expérience de Stern et Gerlach de 1922, des faisceaux de quels atomes ont traversé un champ magnétique non uniforme ?",
+    ["D'argent", "D'or", "D'hydrogène", "D'hélium"]],
+  ["What did Stern and Gerlach see on their detector plate, against classical expectations?",
+    ["Two separate spots", "One continuous smear", "Three evenly spaced spots", "No deflection at all"],
+    "Qu'ont observé Stern et Gerlach sur leur plaque, contrairement aux attentes classiques ?",
+    ["Deux taches séparées", "Une traînée continue", "Trois taches régulièrement espacées", "Aucune déviation"]],
+  ["Which two young physicists in Leiden proposed in 1925 that the electron has an intrinsic spin?",
+    ["George Uhlenbeck and Samuel Goudsmit", "Max Born and Pascual Jordan", "James Franck and Gustav Hertz", "Otto Stern and Walther Gerlach"],
+    "Quels deux jeunes physiciens de Leyde ont proposé en 1925 que l'électron possède un spin intrinsèque ?",
+    ["George Uhlenbeck et Samuel Goudsmit", "Max Born et Pascual Jordan", "James Franck et Gustav Hertz", "Otto Stern et Walther Gerlach"]],
+  ["What is the spin quantum number of an electron?",
+    ["One half", "Zero", "One", "Three halves"],
+    "Quel est le nombre quantique de spin d'un électron ?",
+    ["Un demi", "Zéro", "Un", "Trois demis"]],
+  ["The Pauli exclusion principle forbids two identical particles of which class from occupying the same quantum state?",
+    ["Fermions", "Bosons", "Photons", "All massless particles"],
+    "Le principe d'exclusion de Pauli interdit à deux particules identiques de quelle classe d'occuper le même état quantique ?",
+    ["Les fermions", "Les bosons", "Les photons", "Toutes les particules sans masse"]],
+  ["Which pressure, a consequence of the Pauli exclusion principle, holds a white dwarf star up against gravity?",
+    ["Electron degeneracy pressure", "Radiation pressure", "Thermal gas pressure", "Magnetic pressure"],
+    "Quelle pression, conséquence du principe d'exclusion de Pauli, soutient une naine blanche contre la gravité ?",
+    ["La pression de dégénérescence des électrons", "La pression de radiation", "La pression thermique du gaz", "La pression magnétique"]],
+  ["Which physicist introduced the bra–ket notation widely used in quantum mechanics?",
+    ["Paul Dirac", "John von Neumann", "Wolfgang Pauli", "Hermann Weyl"],
+    "Quel physicien a introduit la notation bra-ket largement utilisée en mécanique quantique ?",
+    ["Paul Dirac", "John von Neumann", "Wolfgang Pauli", "Hermann Weyl"]],
+  ["Which mathematician's 1932 book 'Mathematical Foundations of Quantum Mechanics' gave the theory a rigorous Hilbert-space footing?",
+    ["John von Neumann", "David Hilbert", "Hermann Weyl", "Emmy Noether"],
+    "Quel mathématicien a donné à la théorie un cadre rigoureux d'espace de Hilbert dans son livre de 1932, « Les Fondements mathématiques de la mécanique quantique » ?",
+    ["John von Neumann", "David Hilbert", "Hermann Weyl", "Emmy Noether"]],
+
+  // --- The uncertainty principle ---
+  ["In which year did Heisenberg formulate the uncertainty principle?",
+    ["In 1927", "In 1913", "In 1932", "In 1945"],
+    "En quelle année Heisenberg a-t-il formulé le principe d'incertitude ?",
+    ["En 1927", "En 1913", "En 1932", "En 1945"]],
+  ["The uncertainty principle sets a lower limit on the product of the uncertainties in a particle's position and what?",
+    ["Its momentum", "Its charge", "Its mass", "Its spin direction"],
+    "Le principe d'incertitude impose une limite inférieure au produit des incertitudes sur la position d'une particule et sur quoi ?",
+    ["Sa quantité de mouvement", "Sa charge", "Sa masse", "L'orientation de son spin"]],
+  ["According to modern quantum theory, what is the main origin of the uncertainty principle?",
+    ["The wave nature of quantum states", "The clumsiness of measuring instruments", "Random thermal noise in detectors", "Gravitational disturbance by observers"],
+    "Selon la théorie quantique moderne, quelle est l'origine principale du principe d'incertitude ?",
+    ["La nature ondulatoire des états quantiques", "La maladresse des instruments de mesure", "Le bruit thermique aléatoire des détecteurs", "La perturbation gravitationnelle des observateurs"]],
+
+  // --- The double-slit experiment ---
+  ["Who first performed a double-slit experiment with light, around 1801–1803, supporting its wave nature?",
+    ["Thomas Young", "Isaac Newton", "Christiaan Huygens", "Augustin Fresnel"],
+    "Qui a le premier réalisé une expérience des fentes de Young avec la lumière, vers 1801–1803, en faveur de sa nature ondulatoire ?",
+    ["Thomas Young", "Isaac Newton", "Christiaan Huygens", "Augustin Fresnel"]],
+  ["When electrons are sent through a double slit one at a time, what gradually appears on the screen after many arrivals?",
+    ["An interference pattern built dot by dot", "Just two bright bands behind the slits", "A single blurred spot at the centre", "A uniform glow with no structure"],
+    "Lorsque des électrons traversent une double fente un par un, qu'apparaît-il peu à peu sur l'écran après de nombreuses arrivées ?",
+    ["Une figure d'interférence construite point par point", "Juste deux bandes brillantes derrière les fentes", "Une seule tache floue au centre", "Une lueur uniforme sans structure"]],
+  ["What happens to the interference pattern when a detector reveals which slit each particle passed through?",
+    ["It disappears", "It becomes sharper", "It shifts sideways", "It doubles in number"],
+    "Qu'advient-il de la figure d'interférence lorsqu'un détecteur révèle par quelle fente chaque particule est passée ?",
+    ["Elle disparaît", "Elle devient plus nette", "Elle se décale latéralement", "Elle se dédouble"]],
+  ["Akira Tonomura's celebrated 1989 film of single electrons building up an interference pattern was made at which Japanese company?",
+    ["Hitachi", "Sony", "Toshiba", "Canon"],
+    "Le célèbre film d'Akira Tonomura de 1989, montrant des électrons uniques formant une figure d'interférence, a été réalisé dans quelle entreprise japonaise ?",
+    ["Hitachi", "Sony", "Toshiba", "Canon"]],
+  ["Which physicist said that the double-slit experiment contains 'the only mystery' of quantum mechanics?",
+    ["Richard Feynman", "Niels Bohr", "Paul Dirac", "Werner Heisenberg"],
+    "Quel physicien a affirmé que l'expérience des fentes de Young contient « le seul mystère » de la mécanique quantique ?",
+    ["Richard Feynman", "Niels Bohr", "Paul Dirac", "Werner Heisenberg"]],
+
+  // --- Interpretations ---
+  ["What name is given to the unresolved puzzle of how and why a measurement yields one definite outcome?",
+    ["The measurement problem", "The hierarchy problem", "The horizon problem", "The three-body problem"],
+    "Quel nom donne-t-on à l'énigme non résolue de savoir comment et pourquoi une mesure donne un résultat unique ?",
+    ["Le problème de la mesure", "Le problème de la hiérarchie", "Le problème de l'horizon", "Le problème à trois corps"]],
+  ["In the Copenhagen interpretation, what happens to the wave function when a measurement is made?",
+    ["It collapses to one outcome", "It splits into separate worlds", "It is guided by a pilot wave", "It continues entirely unchanged"],
+    "Dans l'interprétation de Copenhague, qu'arrive-t-il à la fonction d'onde lors d'une mesure ?",
+    ["Elle s'effondre sur un seul résultat", "Elle se scinde en mondes séparés", "Elle est guidée par une onde pilote", "Elle continue sans aucun changement"]],
+  ["Who proposed the 'relative state' formulation, later known as the many-worlds interpretation, in his 1957 thesis?",
+    ["Hugh Everett III", "David Bohm", "Bryce DeWitt", "John Archibald Wheeler"],
+    "Qui a proposé la formulation des « états relatifs », connue plus tard sous le nom d'interprétation des mondes multiples, dans sa thèse de 1957 ?",
+    ["Hugh Everett III", "David Bohm", "Bryce DeWitt", "John Archibald Wheeler"]],
+  ["Which physicist revived Louis de Broglie's pilot-wave idea in 1952 as a deterministic hidden-variable theory?",
+    ["David Bohm", "Hugh Everett III", "John von Neumann", "Max Born"],
+    "Quel physicien a relancé en 1952 l'idée d'onde pilote de Louis de Broglie sous la forme d'une théorie déterministe à variables cachées ?",
+    ["David Bohm", "Hugh Everett III", "John von Neumann", "Max Born"]],
+  ["In pilot-wave theory, what does a particle have at every moment, even when not observed?",
+    ["A definite position", "No position at all", "A position in every world", "A position chosen by the observer"],
+    "Dans la théorie de l'onde pilote, que possède une particule à chaque instant, même sans être observée ?",
+    ["Une position définie", "Aucune position", "Une position dans chaque monde", "Une position choisie par l'observateur"]],
+  ["Which process, involving unavoidable interaction with the environment, explains why superpositions of everyday objects are never seen?",
+    ["Decoherence", "Renormalization", "Spontaneous emission", "Thermal equilibrium"],
+    "Quel processus, lié à l'interaction inévitable avec l'environnement, explique pourquoi on n'observe jamais de superpositions d'objets du quotidien ?",
+    ["La décohérence", "La renormalisation", "L'émission spontanée", "L'équilibre thermique"]],
+  ["The quip 'Shut up and calculate!', often misattributed to Feynman, was coined by which physicist?",
+    ["N. David Mermin", "Steven Weinberg", "Paul Dirac", "Freeman Dyson"],
+    "La boutade « Tais-toi et calcule ! », souvent attribuée à tort à Feynman, est due à quel physicien ?",
+    ["N. David Mermin", "Steven Weinberg", "Paul Dirac", "Freeman Dyson"]],
+
+  // --- Paradoxes and thought experiments ---
+  ["In Schrödinger's 1935 thought experiment, what event triggers the release of poison that may kill the cat?",
+    ["The decay of a radioactive atom", "A photon passing a half-silvered mirror", "A coin tossed by the observer", "A sudden fall in temperature"],
+    "Dans l'expérience de pensée de Schrödinger de 1935, quel événement déclenche la libération du poison qui peut tuer le chat ?",
+    ["La désintégration d'un atome radioactif", "Un photon traversant un miroir semi-réfléchissant", "Une pièce lancée par l'observateur", "Une chute soudaine de température"]],
+  ["Which poison did Schrödinger place in the flask of his famous thought experiment?",
+    ["Hydrocyanic acid", "Arsenic trioxide", "Strychnine", "Hemlock"],
+    "Quel poison Schrödinger a-t-il placé dans la fiole de sa célèbre expérience de pensée ?",
+    ["L'acide cyanhydrique", "Le trioxyde d'arsenic", "La strychnine", "La ciguë"]],
+  ["What did Schrödinger mainly intend his cat thought experiment to show?",
+    ["The absurdity of applying superposition to everyday objects", "That cats can sense quantum events before humans", "That radioactive decay is fully predictable", "That a live animal can be cloned by quantum effects"],
+    "Que Schrödinger voulait-il surtout montrer avec son expérience de pensée du chat ?",
+    ["L'absurdité d'appliquer la superposition aux objets du quotidien", "Que les chats perçoivent les événements quantiques avant les humains", "Que la désintégration radioactive est entièrement prévisible", "Qu'un animal vivant peut être cloné par des effets quantiques"]],
+  ["Which word did Schrödinger coin in 1935 for the linked states of particles that have interacted?",
+    ["Entanglement", "Coherence", "Superposition", "Tunnelling"],
+    "Quel terme Schrödinger a-t-il forgé en 1935 pour désigner les états liés de particules ayant interagi ?",
+    ["L'intrication", "La cohérence", "La superposition", "L'effet tunnel"]],
+  ["What did the 1935 EPR paper by Einstein, Podolsky and Rosen argue about quantum mechanics?",
+    ["That its description of reality is incomplete", "That it violates conservation of energy", "That it is incompatible with special relativity's time dilation", "That it is mathematically inconsistent"],
+    "Que soutenait l'article EPR d'Einstein, Podolsky et Rosen de 1935 au sujet de la mécanique quantique ?",
+    ["Que sa description de la réalité est incomplète", "Qu'elle viole la conservation de l'énergie", "Qu'elle est incompatible avec la dilatation du temps de la relativité restreinte", "Qu'elle est mathématiquement incohérente"]],
+  ["Which phrase did Einstein use in a 1947 letter to Max Born to mock the nonlocal effects of quantum theory?",
+    ["Spooky action at a distance", "Ghostly dice of nature", "Telepathic particles", "Instant magic at a distance"],
+    "Quelle expression Einstein a-t-il employée dans une lettre de 1947 à Max Born pour railler les effets non locaux de la théorie quantique ?",
+    ["Action fantôme à distance", "Dés fantomatiques de la nature", "Particules télépathiques", "Magie instantanée à distance"]],
+  ["In Wigner's friend thought experiment, who is placed inside the sealed laboratory making a measurement?",
+    ["A friend of the outside observer", "A cat", "A robot", "Eugene Wigner himself"],
+    "Dans l'expérience de pensée de l'ami de Wigner, qui se trouve dans le laboratoire fermé et effectue une mesure ?",
+    ["Un ami de l'observateur extérieur", "Un chat", "Un robot", "Eugene Wigner lui-même"]],
+  ["What does the quantum Zeno effect predict?",
+    ["Frequent measurement can freeze a system's evolution", "Particles can be in two places only briefly", "Measuring speed always halves it", "Decay rates grow without limit when unobserved"],
+    "Que prédit l'effet Zénon quantique ?",
+    ["Des mesures fréquentes peuvent figer l'évolution d'un système", "Les particules ne peuvent être en deux endroits que brièvement", "Mesurer une vitesse la réduit toujours de moitié", "Les taux de désintégration croissent sans limite sans observation"]],
+  ["Who proposed the delayed-choice thought experiment, including a cosmic version using light bent by a distant galaxy?",
+    ["John Wheeler", "Eugene Wigner", "John Bell", "Roger Penrose"],
+    "Qui a proposé l'expérience de pensée à choix retardé, y compris une version cosmique utilisant la lumière déviée par une galaxie lointaine ?",
+    ["John Wheeler", "Eugene Wigner", "John Bell", "Roger Penrose"]],
+  ["What does the Elitzur–Vaidman 'bomb tester' thought experiment of 1993 illustrate?",
+    ["Interaction-free measurement", "Faster-than-light signalling", "Quantum tunnelling of explosives", "Time travel of photons"],
+    "Qu'illustre l'expérience de pensée du « testeur de bombes » d'Elitzur et Vaidman de 1993 ?",
+    ["La mesure sans interaction", "La communication plus rapide que la lumière", "L'effet tunnel des explosifs", "Le voyage dans le temps des photons"]],
+  ["What celestial object did Einstein have in mind when he asked Abraham Pais whether it exists only when someone looks at it?",
+    ["The Moon", "The Sun", "Polaris", "Mars"],
+    "À quel astre Einstein pensait-il lorsqu'il demanda à Abraham Pais s'il n'existe que lorsqu'on le regarde ?",
+    ["La Lune", "Le Soleil", "L'étoile Polaire", "Mars"]],
+
+  // --- Solvay 1927 and the Bohr–Einstein debates ---
+  ["In which city was the famous fifth Solvay Conference of 1927 held?",
+    ["Brussels", "Copenhagen", "Göttingen", "Geneva"],
+    "Dans quelle ville s'est tenu le célèbre cinquième congrès Solvay de 1927 ?",
+    ["Bruxelles", "Copenhague", "Göttingen", "Genève"]],
+  ["What was the official theme of the 1927 Solvay Conference?",
+    ["Electrons and Photons", "Radiation and Quanta", "The Structure of Matter", "Gravitation and Light"],
+    "Quel était le thème officiel du congrès Solvay de 1927 ?",
+    ["Électrons et photons", "Le rayonnement et les quanta", "La structure de la matière", "La gravitation et la lumière"]],
+  ["Who was the only woman among the participants in the famous group photograph of the 1927 Solvay Conference?",
+    ["Marie Curie", "Lise Meitner", "Emmy Noether", "Irène Joliot-Curie"],
+    "Qui était la seule femme parmi les participants de la célèbre photo de groupe du congrès Solvay de 1927 ?",
+    ["Marie Curie", "Lise Meitner", "Emmy Noether", "Irène Joliot-Curie"]],
+  ["To whom did Einstein write in 1926 that he was convinced 'He does not throw dice'?",
+    ["Max Born", "Niels Bohr", "Erwin Schrödinger", "Max Planck"],
+    "À qui Einstein a-t-il écrit en 1926 qu'il était convaincu que « Lui ne joue pas aux dés » ?",
+    ["Max Born", "Niels Bohr", "Erwin Schrödinger", "Max Planck"]],
+  ["At the 1930 Solvay Conference, Bohr defeated Einstein's 'photon box' thought experiment by invoking which theory?",
+    ["Einstein's own general relativity", "Newton's law of universal gravitation", "Maxwell's electromagnetism", "Boltzmann's statistical mechanics"],
+    "Au congrès Solvay de 1930, Bohr a réfuté l'expérience de pensée de la « boîte à photons » d'Einstein en invoquant quelle théorie ?",
+    ["La relativité générale d'Einstein lui-même", "La gravitation universelle de Newton", "L'électromagnétisme de Maxwell", "La mécanique statistique de Boltzmann"]],
+
+  // --- Bell's theorem and the experiments ---
+  ["In which year did John Stewart Bell publish his famous theorem on hidden variables?",
+    ["In 1964", "In 1935", "In 1952", "In 1982"],
+    "En quelle année John Stewart Bell a-t-il publié son célèbre théorème sur les variables cachées ?",
+    ["En 1964", "En 1935", "En 1952", "En 1982"]],
+  ["What does Bell's theorem show?",
+    ["No local hidden-variable theory can reproduce all quantum predictions", "Quantum mechanics is inconsistent with energy conservation", "Hidden variables must exist in every quantum system", "Entanglement allows faster-than-light messaging"],
+    "Que montre le théorème de Bell ?",
+    ["Aucune théorie locale à variables cachées ne peut reproduire toutes les prédictions quantiques", "La mécanique quantique est incompatible avec la conservation de l'énergie", "Des variables cachées doivent exister dans tout système quantique", "L'intrication permet d'envoyer des messages plus vite que la lumière"]],
+  ["Local hidden-variable theories cap the CHSH quantity at 2; what is the maximum quantum mechanics allows, known as Tsirelson's bound?",
+    ["Two times the square root of two", "Exactly three", "Exactly four", "Pi"],
+    "Les théories locales à variables cachées plafonnent la quantité CHSH à 2 ; quel est le maximum permis par la mécanique quantique, appelé borne de Tsirelson ?",
+    ["Deux fois la racine carrée de deux", "Exactement trois", "Exactement quatre", "Pi"]],
+  ["Where did Alain Aspect carry out his landmark Bell-test experiments of the early 1980s?",
+    ["Orsay, near Paris", "Geneva, at CERN", "Innsbruck, in Austria", "Copenhagen"],
+    "Où Alain Aspect a-t-il mené ses expériences de test de Bell décisives du début des années 1980 ?",
+    ["À Orsay, près de Paris", "À Genève, au CERN", "À Innsbruck, en Autriche", "À Copenhague"]],
+  ["What key improvement did Aspect's 1982 experiment introduce over earlier Bell tests?",
+    ["Switching analyser settings while the photons were in flight", "Using electrons instead of photons", "Cooling the source to absolute zero", "Separating detectors by over 1,000 kilometres"],
+    "Quelle amélioration décisive l'expérience d'Aspect de 1982 a-t-elle apportée par rapport aux tests de Bell antérieurs ?",
+    ["Le changement des réglages des analyseurs pendant le vol des photons", "L'emploi d'électrons au lieu de photons", "Le refroidissement de la source au zéro absolu", "La séparation des détecteurs de plus de 1 000 kilomètres"]],
+  ["Which three physicists shared the 2022 Nobel Prize in Physics for experiments with entangled photons?",
+    ["Alain Aspect, John Clauser and Anton Zeilinger", "Alain Aspect, John Bell and Anton Zeilinger", "Serge Haroche, John Clauser and David Wineland", "Alain Aspect, Roger Penrose and Anton Zeilinger"],
+    "Quels trois physiciens ont partagé le prix Nobel de physique 2022 pour des expériences sur des photons intriqués ?",
+    ["Alain Aspect, John Clauser et Anton Zeilinger", "Alain Aspect, John Bell et Anton Zeilinger", "Serge Haroche, John Clauser et David Wineland", "Alain Aspect, Roger Penrose et Anton Zeilinger"]],
+  ["The 'C' in the CHSH inequality, first tested in 1972, stands for which later Nobel laureate?",
+    ["John Clauser", "Arthur Compton", "Steven Chu", "Eric Cornell"],
+    "Le « C » de l'inégalité CHSH, testée pour la première fois en 1972, désigne quel futur lauréat du prix Nobel ?",
+    ["John Clauser", "Arthur Compton", "Steven Chu", "Eric Cornell"]],
+  ["Which Dutch university reported one of the first loophole-free Bell tests in 2015, using electron spins in diamond?",
+    ["Delft University of Technology", "Leiden University", "University of Amsterdam", "Utrecht University"],
+    "Quelle université néerlandaise a publié en 2015 l'un des premiers tests de Bell sans échappatoire, à l'aide de spins électroniques dans le diamant ?",
+    ["L'université de technologie de Delft", "L'université de Leyde", "L'université d'Amsterdam", "L'université d'Utrecht"]],
+
+  // --- Tunnelling and applications ---
+  ["Which physicist explained alpha decay in 1928 as quantum tunnelling through the nuclear barrier?",
+    ["George Gamow", "Enrico Fermi", "Lise Meitner", "Hans Bethe"],
+    "Quel physicien a expliqué en 1928 la désintégration alpha comme un effet tunnel à travers la barrière nucléaire ?",
+    ["George Gamow", "Enrico Fermi", "Lise Meitner", "Hans Bethe"]],
+  ["How does the probability of tunnelling through a barrier change as the barrier gets wider?",
+    ["It falls off exponentially", "It rises steadily", "It stays constant", "It falls only linearly"],
+    "Comment la probabilité de franchir une barrière par effet tunnel évolue-t-elle quand la barrière s'élargit ?",
+    ["Elle décroît exponentiellement", "Elle augmente régulièrement", "Elle reste constante", "Elle ne décroît que linéairement"]],
+  ["Why does nuclear fusion in the Sun's core depend on quantum tunnelling?",
+    ["The core is too cool for protons to overcome their repulsion classically", "Neutrinos must tunnel out of the Sun to carry energy", "Light needs tunnelling to escape the solar surface", "Gravity alone pushes nuclei through each other"],
+    "Pourquoi la fusion nucléaire au cœur du Soleil dépend-elle de l'effet tunnel ?",
+    ["Le cœur est trop froid pour que les protons surmontent classiquement leur répulsion", "Les neutrinos doivent sortir du Soleil par effet tunnel pour emporter l'énergie", "La lumière a besoin de l'effet tunnel pour quitter la surface solaire", "La gravité seule fait traverser les noyaux les uns dans les autres"]],
+  ["Which two IBM Zurich researchers invented the scanning tunnelling microscope, sharing the 1986 Nobel Prize in Physics?",
+    ["Gerd Binnig and Heinrich Rohrer", "Ernst Ruska and Max Knoll", "Leo Esaki and Ivar Giaever", "John Bardeen and Walter Brattain"],
+    "Quels deux chercheurs d'IBM Zurich ont inventé le microscope à effet tunnel et partagé le prix Nobel de physique 1986 ?",
+    ["Gerd Binnig et Heinrich Rohrer", "Ernst Ruska et Max Knoll", "Leo Esaki et Ivar Giaever", "John Bardeen et Walter Brattain"]],
+  ["Using a scanning tunnelling microscope, IBM researchers famously spelled the company's logo with atoms of which element?",
+    ["Xenon", "Gold", "Silicon", "Carbon"],
+    "À l'aide d'un microscope à effet tunnel, des chercheurs d'IBM ont écrit le logo de l'entreprise avec des atomes de quel élément ?",
+    ["Le xénon", "L'or", "Le silicium", "Le carbone"]],
+  ["The first working laser, built by Theodore Maiman in 1960, used a crystal of which material?",
+    ["Ruby", "Quartz", "Diamond", "Emerald"],
+    "Le premier laser fonctionnel, construit par Theodore Maiman en 1960, utilisait un cristal de quel matériau ?",
+    ["Le rubis", "Le quartz", "Le diamant", "L'émeraude"]],
+  ["Magnetic resonance imaging (MRI) mainly detects the spin of the nuclei of which element in the body?",
+    ["Hydrogen", "Carbon", "Iron", "Phosphorus"],
+    "L'imagerie par résonance magnétique (IRM) détecte principalement le spin des noyaux de quel élément dans le corps ?",
+    ["L'hydrogène", "Le carbone", "Le fer", "Le phosphore"]],
+
+  // --- Quantum computing ---
+  ["Which physicist proposed in 1981 that quantum computers would be needed to simulate nature efficiently?",
+    ["Richard Feynman", "Alan Turing", "John von Neumann", "Claude Shannon"],
+    "Quel physicien a proposé en 1981 qu'il faudrait des ordinateurs quantiques pour simuler efficacement la nature ?",
+    ["Richard Feynman", "Alan Turing", "John von Neumann", "Claude Shannon"]],
+  ["Which geometric picture represents the pure state of a single qubit as a point on a surface?",
+    ["The Bloch sphere", "The Riemann sphere of light", "The Poincaré disc", "The Feynman circle"],
+    "Quelle représentation géométrique figure l'état pur d'un qubit unique comme un point sur une surface ?",
+    ["La sphère de Bloch", "La sphère de Riemann de la lumière", "Le disque de Poincaré", "Le cercle de Feynman"]],
+  ["What task does Shor's algorithm, published in 1994, perform exponentially faster than the best known classical methods?",
+    ["Factoring large integers", "Sorting long lists", "Searching unsorted databases", "Multiplying large matrices"],
+    "Quelle tâche l'algorithme de Shor, publié en 1994, effectue-t-il exponentiellement plus vite que les meilleures méthodes classiques connues ?",
+    ["La factorisation de grands entiers", "Le tri de longues listes", "La recherche dans des bases non triées", "La multiplication de grandes matrices"]],
+  ["What kind of speedup does Grover's search algorithm offer over classical search of an unsorted list?",
+    ["Quadratic", "Exponential", "Logarithmic", "None at all"],
+    "Quel type d'accélération l'algorithme de recherche de Grover offre-t-il par rapport à la recherche classique dans une liste non triée ?",
+    ["Quadratique", "Exponentielle", "Logarithmique", "Aucune"]],
+  ["Why is it misleading to say a quantum computer simply 'tries every answer at once'?",
+    ["A measurement yields only one outcome, so interference must favour the right one", "Qubits can only ever hold a 0 or a 1", "Quantum computers are slower than classical ones", "Superposition is limited to two qubits"],
+    "Pourquoi est-il trompeur de dire qu'un ordinateur quantique « essaie toutes les réponses à la fois » ?",
+    ["Une mesure ne donne qu'un résultat, donc l'interférence doit favoriser le bon", "Les qubits ne peuvent contenir qu'un 0 ou un 1", "Les ordinateurs quantiques sont plus lents que les classiques", "La superposition est limitée à deux qubits"]],
+  ["What was the name of the processor with which Google claimed quantum supremacy in 2019?",
+    ["Sycamore", "Willow", "Eagle", "Bristlecone"],
+    "Quel était le nom du processeur avec lequel Google a revendiqué la suprématie quantique en 2019 ?",
+    ["Sycamore", "Willow", "Eagle", "Bristlecone"]],
+  ["In 2019, Google claimed its 200-second quantum task would take the best classical supercomputer roughly how long?",
+    ["About 10,000 years", "About 10 minutes", "About 3 days", "About 10 billion years"],
+    "En 2019, Google a affirmé que sa tâche quantique de 200 secondes prendrait environ combien de temps au meilleur superordinateur classique ?",
+    ["Environ 10 000 ans", "Environ 10 minutes", "Environ 3 jours", "Environ 10 milliards d'années"]],
+
+  // --- Cryptography and teleportation ---
+  ["Which theorem, proved in 1982, forbids making a perfect copy of an unknown quantum state?",
+    ["The no-cloning theorem", "The no-hair theorem", "Noether's theorem", "The no-go theorem of Earnshaw"],
+    "Quel théorème, démontré en 1982, interdit de faire une copie parfaite d'un état quantique inconnu ?",
+    ["Le théorème de non-clonage", "Le théorème de calvitie", "Le théorème de Noether", "Le théorème d'Earnshaw"]],
+  ["Who devised the BB84 quantum key distribution protocol?",
+    ["Charles Bennett and Gilles Brassard", "Whitfield Diffie and Martin Hellman", "Ron Rivest and Adi Shamir", "Artur Ekert and David Deutsch"],
+    "Qui a conçu le protocole de distribution quantique de clés BB84 ?",
+    ["Charles Bennett et Gilles Brassard", "Whitfield Diffie et Martin Hellman", "Ron Rivest et Adi Shamir", "Artur Ekert et David Deutsch"]],
+  ["Why can an eavesdropper on a BB84 quantum key exchange be detected?",
+    ["Measuring the photons disturbs their states and creates errors", "Each photon carries a hidden digital signature", "Eavesdroppers must break an RSA code first", "Intercepted photons glow under ultraviolet light"],
+    "Pourquoi un espion lors d'un échange de clé quantique BB84 peut-il être détecté ?",
+    ["Mesurer les photons perturbe leurs états et crée des erreurs", "Chaque photon porte une signature numérique cachée", "Les espions doivent d'abord casser un code RSA", "Les photons interceptés brillent sous ultraviolet"]],
+  ["Which 1991 quantum key distribution protocol, named after its author, uses entangled pairs and a Bell test?",
+    ["E91, by Artur Ekert", "B92, by Charles Bennett", "SARG04, by Valerio Scarani", "RSA, by Ron Rivest"],
+    "Quel protocole de distribution quantique de clés de 1991, nommé d'après son auteur, utilise des paires intriquées et un test de Bell ?",
+    ["E91, d'Artur Ekert", "B92, de Charles Bennett", "SARG04, de Valerio Scarani", "RSA, de Ron Rivest"]],
+  ["Why can quantum teleportation not send information faster than light?",
+    ["It needs classical bits sent by ordinary means", "The entangled pair decays too quickly", "It only works over a few millimetres", "Photons slow down when teleported"],
+    "Pourquoi la téléportation quantique ne permet-elle pas d'envoyer de l'information plus vite que la lumière ?",
+    ["Elle exige des bits classiques transmis par des moyens ordinaires", "La paire intriquée se désintègre trop vite", "Elle ne fonctionne que sur quelques millimètres", "Les photons ralentissent lorsqu'ils sont téléportés"]],
+  ["How many classical bits must be sent to teleport the state of one qubit?",
+    ["Two", "One", "Four", "Eight"],
+    "Combien de bits classiques faut-il transmettre pour téléporter l'état d'un qubit ?",
+    ["Deux", "Un", "Quatre", "Huit"]],
+  ["In which year did Anton Zeilinger's team in Innsbruck report one of the first experimental quantum teleportations of a photon's state?",
+    ["In 1997", "In 1964", "In 1982", "In 2012"],
+    "En quelle année l'équipe d'Anton Zeilinger à Innsbruck a-t-elle publié l'une des premières téléportations quantiques expérimentales de l'état d'un photon ?",
+    ["En 1997", "En 1964", "En 1982", "En 2012"]]
+];
+
+if (Q.length !== 100) throw new Error(`Authored ${Q.length} questions, expected 100`);
+
+const upper = /^\p{Lu}/u;
+const seenEn = new Set();
+const seenFr = new Set();
+for (const [i, [en, eo, fr, fo]] of Q.entries()) {
+  if (eo.length !== 4 || fo.length !== 4) throw new Error(`Q${i + 1}: expected 4 options in each language`);
+  for (const opts of [eo, fo]) {
+    if (new Set(opts.map((o) => o.trim().toLowerCase())).size !== 4) throw new Error(`Q${i + 1}: duplicate options ${JSON.stringify(opts)}`);
+  }
+  for (const opt of [...eo, ...fo]) {
+    if (!upper.test(opt)) throw new Error(`Q${i + 1}: option not capitalized: "${opt}"`);
+    if (/^\d/.test(opt)) throw new Error(`Q${i + 1}: option starts with a digit: "${opt}"`);
+  }
+  const enKey = en.trim().toLowerCase();
+  const frKey = fr.trim().toLowerCase();
+  if (seenEn.has(enKey)) throw new Error(`Q${i + 1}: duplicate EN inquiry`);
+  if (seenFr.has(frKey)) throw new Error(`Q${i + 1}: duplicate FR inquiry`);
+  seenEn.add(enKey);
+  seenFr.add(frKey);
+  if (/\[|\bQ\d+\b|^\d+[.)]/.test(en) || /\[|^\d+[.)]/.test(fr)) throw new Error(`Q${i + 1}: prefix/numbering found`);
+  if (/[«»]/.test(en + eo.join(''))) throw new Error(`Q${i + 1}: French quotes in English text`);
+  if (/"/.test(fr + fo.join(''))) throw new Error(`Q${i + 1}: straight quotes in French text`);
+  const frText = fr + fo.join(' ');
+  if (/«(?! )|(?<! )»/.test(frText)) throw new Error(`Q${i + 1}: guillemets need inner spaces`);
+}
+
+// Answer-length bias: share of questions where the correct option is strictly the longest.
+const longestShare = (idx) => {
+  const n = Q.filter((q) => {
+    const opts = q[idx];
+    const len = opts[0].length;
+    return opts.slice(1).every((o) => o.length < len);
+  }).length;
+  return (n / Q.length) * 100;
+};
+const enPct = longestShare(1);
+const frPct = longestShare(3);
+console.log(`Correct option strictly longest: EN ${enPct.toFixed(0)}%, FR ${frPct.toFixed(0)}%`);
+if (enPct > 35 || frPct > 35) throw new Error('Answer-length bias exceeds 35%; rebalance distractors');
+if (enPct < 10 || frPct < 10) throw new Error('Correct option almost never longest; vary lengths');
+
+const quiz = {
+  name: 'Quantum Mechanics & Paradoxes',
+  nameFr: 'Mécanique Quantique et Paradoxes',
+  slug: SLUG,
+  category: 'science',
+  tags: ['physics', 'quantum'],
+  popular: true,
+  created_at: new Date().toISOString(),
+  questions: Q.map(([inquiry, options]) => ({ inquiry, options, score: 0, total: 0 })),
+  strings: {
+    fr: Q.map(([, , inquiry, options]) => ({ inquiry, options }))
+  }
+};
+
+validateQuiz(quiz);
+
+fs.writeFileSync(SEED_PATH, JSON.stringify(quiz, null, 2), 'utf8');
+
+const manifest = JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8'));
+manifest[SLUG] = { authentic: true, updatedAt: new Date().toISOString(), category: 'science' };
+fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest, null, 2) + '\n', 'utf8');
+
+console.log(`Saved ${SEED_PATH}\nManifest updated for ${SLUG}`);

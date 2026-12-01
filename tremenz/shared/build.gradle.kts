@@ -7,6 +7,7 @@ plugins {
     alias(libs.plugins.composeMultiplatform)
     alias(libs.plugins.composeCompiler)
     alias(libs.plugins.kotlinMultiplatform)
+    alias(libs.plugins.kotlinSerialization)
 }
 
 kotlin {
@@ -14,8 +15,12 @@ kotlin {
 
     android {
         namespace = "com.tregz.tremenz"
-        compileSdk = libs.versions.android.compileSdk.get().toInt()
-        minSdk = libs.versions.android.minSdk.get().toInt()
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 1
+            }
+        }
+        minSdk = 26
         androidResources.enable = true
 
         withHostTest {
@@ -36,8 +41,11 @@ kotlin {
             implementation(libs.compose.foundation)
             implementation(libs.compose.material3)
             implementation(libs.compose.ui)
+            implementation(libs.compose.uiBackhandler)
+            implementation(libs.compose.uiToolingPreview)
             implementation(libs.compose.components.resources)
             implementation(libs.kotlinx.coroutines.core)
+            implementation(libs.kotlinx.serialization.json)
         }
 
         androidMain.dependencies {
@@ -52,6 +60,7 @@ kotlin {
             implementation(libs.androidx.compose.ui)
             implementation(libs.androidx.compose.ui.graphics)
             implementation(libs.androidx.compose.ui.tooling.preview)
+            implementation(libs.compose.uiTooling)
             implementation(libs.androidx.core.ktx)
             implementation(libs.androidx.lifecycle.runtime.ktx)
 
@@ -74,7 +83,6 @@ kotlin {
 
         getByName("androidHostTest").dependencies {
             implementation(libs.junit)
-            implementation("org.json:json:20240303")
         }
     }
 }

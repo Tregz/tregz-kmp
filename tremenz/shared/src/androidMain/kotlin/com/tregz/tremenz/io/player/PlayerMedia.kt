@@ -7,7 +7,7 @@ package com.tregz.tremenz.io.player
  */
 actual class PlayerMedia actual constructor() {
 
-    val video: PlayerVideo = PlayerVideo()
+    val video: PlayerVideo by lazy { PlayerVideo() }
 
     actual val isPlaying: Boolean
         get() = video.isPlaying

@@ -1,13 +1,15 @@
 package com.tregz.tremenz.data
 
 import com.tregz.tremenz.io.model.ModelData
+import com.tregz.tremenz.io.model.searchWords
 import com.tregz.tremenz.ui.icon.IconKey
 import com.tregz.tremenz.ui.page.PAGE_NEWS_ENTRIES
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
-class ModelDataTest {
+class DataModelsTest {
 
     @Test
     fun testTrackModelInitializationAndFormatting() {
@@ -115,5 +117,42 @@ class ModelDataTest {
             assertTrue(entry.title.isNotBlank())
             assertTrue(entry.body.isNotBlank())
         }
+    }
+
+    @Test
+    fun testMediaMatchesNameOrTrack() {
+        val track = ModelData.Track("02", "Olivia Dean", null, null, null, null, "So Easy")
+        val mix = ModelData.Video("v", null, "valentin", "apero", "m4v", 2026, listOf(track))
+
+        assertTrue(mix.matches(""))
+        assertTrue(mix.matches("Valentin"))
+        assertTrue(mix.matches("  olivia   DEAN "))
+        assertTrue(mix.matches("dean easy"))
+        assertFalse(mix.matches("olivia valentin"))
+        assertFalse(mix.matches("Rihanna"))
+    }
+
+    @Test
+    fun testMediaMatchesIgnoringAccentsAndTypos() {
+        val track = ModelData.Track("01", "Beyoncé", null, null, null, null, "Déjà Vu")
+        val mix = ModelData.Video("v", null, "été", "club", "m4v", 2026, listOf(track))
+
+        assertTrue(mix.matches("beyonce"))
+        assertTrue(mix.matches("Beionce"))
+        assertTrue(mix.matches("beonce"))
+        assertTrue(mix.matches("beyo"))
+        assertTrue(mix.matches("deja vu"))
+        assertTrue(mix.matches("ETE"))
+        assertTrue(mix.matches("BEYONCÉ"))
+        assertFalse(mix.matches("bey vy"))
+        assertFalse(mix.matches("madonna"))
+    }
+
+    @Test
+    fun testSearchWordsFoldsEveryAccent() {
+        assertEquals(
+            listOf("aaaaaaaccceeeeeeiiiiilnnooooooouuuuuyyzss", "oeaess"),
+            searchWords("àáâãäåāçćčèéêëēěìíîïīłñńòóôõöøōùúûüūýÿžšś œæß")
+        )
     }
 }

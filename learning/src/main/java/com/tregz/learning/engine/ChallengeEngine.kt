@@ -2,9 +2,39 @@ package com.tregz.learning.engine
 
 import com.tregz.learning.data.Challenge
 import com.tregz.learning.data.Result
-import com.tregz.learning.data.TestCase
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.TimeoutCancellationException
+import kotlinx.coroutines.runInterruptible
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeout
 
 class ChallengeEngine {
+
+    /**
+     * Runs [execute] off the main thread with a deadline, so a solution that loops forever
+     * cannot freeze the UI. A solution stuck in a pure CPU loop cannot be interrupted and keeps
+     * its worker thread until it returns, but the caller always gets a timeout result.
+     */
+    suspend fun executeSafely(
+        challenge: Challenge,
+        className: String,
+        methodName: String,
+        timeoutMillis: Long = DEFAULT_TIMEOUT_MILLIS
+    ): List<Result> = try {
+        withContext(Dispatchers.Default) {
+            withTimeout(timeoutMillis) {
+                runInterruptible { execute(challenge, className, methodName) }
+            }
+        }
+    } catch (e: TimeoutCancellationException) {
+        listOf(
+            Result(
+                challengeId = challenge.id,
+                isSuccess = false,
+                error = "Timed out after ${timeoutMillis / 1000}s"
+            )
+        )
+    }
 
     /**
      * Executes a specified method of a given class using reflection.
@@ -30,7 +60,9 @@ class ChallengeEngine {
                 try {
                     val output = method.invoke(instance, testCase.input)
                     val outputString = output?.toString() ?: "null"
-                    val isSuccess = outputString == testCase.expectedOutput
+                    // Simulation solutions report "PASS"/"FAIL" on the first line, followed by details.
+                    val isSuccess = outputString == testCase.expectedOutput ||
+                        (testCase.expectedOutput == "PASS" && outputString.lineSequence().firstOrNull() == "PASS")
                     results.add(
                         Result(
                             challengeId = challenge.id,
@@ -38,26 +70,38 @@ class ChallengeEngine {
                             output = outputString
                         )
                     )
+                } catch (e: InterruptedException) {
+                    throw e
                 } catch (e: Exception) {
+                    val cause = e.cause ?: e
                     results.add(
                         Result(
                             challengeId = challenge.id,
                             isSuccess = false,
-                            error = e.cause?.message ?: e.message
+                            error = cause.message ?: cause.javaClass.simpleName
                         )
                     )
                 }
             }
+        } catch (e: InterruptedException) {
+            throw e
         } catch (e: Exception) {
-            results.add(
-                Result(
-                    challengeId = challenge.id,
-                    isSuccess = false,
-                    error = "Engine error: ${e.message}"
-                )
-            )
+            results.add(engineError(challenge, e))
+        } catch (e: LinkageError) {
+            // Missing or stripped solution classes (for example under R8) surface as errors, not exceptions.
+            results.add(engineError(challenge, e))
         }
 
         return results
+    }
+
+    private fun engineError(challenge: Challenge, e: Throwable) = Result(
+        challengeId = challenge.id,
+        isSuccess = false,
+        error = "Engine error: ${e.message ?: e.javaClass.simpleName}"
+    )
+
+    private companion object {
+        const val DEFAULT_TIMEOUT_MILLIS = 10_000L
     }
 }

@@ -1,7 +1,7 @@
 package com.tregz.quiz.compose.ui
 
 enum class Route(val page: Int) {
-    Profile(2),
+    Subject(0),
     Quiz(1),
-    Settings(0),
+    Profile(2),
 }

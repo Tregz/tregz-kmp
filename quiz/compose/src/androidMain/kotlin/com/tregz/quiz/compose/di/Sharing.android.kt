@@ -1,5 +1,6 @@
 package com.tregz.quiz.compose.di
 
+import android.content.ActivityNotFoundException
 import android.content.ClipData
 import android.content.Context
 import android.content.Intent
@@ -15,7 +16,11 @@ actual fun share(text: String, context: Any?) {
             type = "text/plain"
             putExtra(Intent.EXTRA_TEXT, text)
         }
-        it.startActivity(Intent.createChooser(intent, null))
+        try {
+            it.startActivity(Intent.createChooser(intent, null))
+        } catch (ex: ActivityNotFoundException) {
+            // No app can handle the share.
+        }
     }
 }
 
@@ -24,6 +29,10 @@ actual fun openInBrowser(url: String, context: Any?) {
         val intent = Intent(Intent.ACTION_VIEW, Uri.parse(url)).apply {
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         }
-        it.startActivity(intent)
+        try {
+            it.startActivity(intent)
+        } catch (ex: ActivityNotFoundException) {
+            // No browser installed.
+        }
     }
 }

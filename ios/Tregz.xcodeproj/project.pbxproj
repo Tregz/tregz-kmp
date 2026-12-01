@@ -409,7 +409,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "cd \"$SRCROOT/..\"\n./gradlew :quiz:shared:assembleQuizSharedKitDebugXCFramework\n./gradlew :quiz:shared:embedAndSignAppleFrameworkForXcode\n";
+			shellScript = "set -e\nif [ ! -f \"$SRCROOT/App/GoogleService-Info.plist\" ]; then\n  echo \"error: ios/App/GoogleService-Info.plist is missing. Copy ios/App/GoogleService-Info.example.plist and fill it from the Firebase console.\"\n  exit 1\nfi\nif [ ! -f \"$SRCROOT/Configuration/Config.xcconfig\" ]; then\n  if [ \"$CONFIGURATION\" = \"Release\" ]; then\n    echo \"error: ios/Configuration/Config.xcconfig is missing; AI would be disabled in this Release build. Copy Config.example.xcconfig.\"\n    exit 1\n  fi\n  echo \"warning: ios/Configuration/Config.xcconfig is missing; GEMINI_API_KEY stays blank and AI is disabled.\"\nfi\ncd \"$SRCROOT/..\"\n./gradlew :quiz:shared:embedAndSignAppleFrameworkForXcode\n";
 		};
 		02AFA98C2F9562E6000BEA84 /* ShellScript */ = {
 			isa = PBXShellScriptBuildPhase;

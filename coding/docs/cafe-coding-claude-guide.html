@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Coding – Dompter Claude : Devenir Bon, Vite</title>
+  <meta name="description" content="Présentation Café Coding : guide pratique accéléré pour maîtriser Claude (Anthropic) – prompts chirurgicaux RC-TEC, Artifacts, Projects, Claude Code CLI, hygiène de contexte et MCP." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0a0a10;
+      --surface: #131320;
+      --surface2: #1c1c2e;
+      --border: rgba(255,255,255,0.12);
+      --text: #f8f8fc;
+      --muted: #a6a6c4;
+      --accent-claude:   #d97706;
+      --accent-claude-light: #f59e0b;
+      --accent-terracotta: #e87948;
+      --accent-green:    #10b981;
+      --accent-rose:     #fb7185;
+      --accent-cyan:     #38bdf8;
+      --accent-purple:   #c084fc;
+      --grad-claude: linear-gradient(135deg, #e87948, #f59e0b);
+      --grad-hero:   linear-gradient(135deg, #2b1408 0%, #0a0a10 50%, #151022 100%);
+      --radius: 20px;
+      --radius-sm: 12px;
+      --slide-w: 1280px;
+      --slide-h: 720px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #000;
+      font-family: 'Inter', system-ui, sans-serif;
+      color: var(--text);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      user-select: none;
+    }
+    #stage-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+    }
+    #stage {
+      position: relative;
+      width: var(--slide-w);
+      height: var(--slide-h);
+      overflow: hidden;
+      border-radius: var(--radius);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.85);
+      border: 1px solid var(--border);
+    }
+    .slide {
+      position: absolute;
+      inset: 0;
+      width: var(--slide-w);
+      height: var(--slide-h);
+      padding: 50px 72px;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateX(50px);
+      transition: opacity .45s cubic-bezier(0.16, 1, 0.3, 1), transform .45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .slide.active {
+      opacity: 1;
+      pointer-events: all;
+      transform: translateX(0);
+    }
+    .slide.out {
+      opacity: 0;
+      transform: translateX(-50px);
+    }
+    #progress-bar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 4px;
+      background: var(--grad-claude);
+      transition: width .3s ease;
+      z-index: 99;
+    }
+    .slide-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .slide-chip {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--accent-claude-light);
+      background: rgba(245,158,11,0.12);
+      border: 1px solid rgba(245,158,11,0.28);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+    .slide-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: var(--muted);
+      opacity: .6;
+    }
+    h1 {
+      font-size: 46px;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+    }
+    h2 {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      color: #fff;
+    }
+    p {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    .gradient-text {
+      background: var(--grad, var(--grad-claude));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: var(--grad-hero);
+      overflow: hidden;
+      z-index: 0;
+    }
+    .hero-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(90px);
+      opacity: .25;
+      pointer-events: none;
+    }
+    .orb-1 { width: 480px; height: 480px; background: #e87948; top: -80px; right: -60px; }
+    .orb-2 { width: 380px; height: 380px; background: #f59e0b; bottom: -80px; left: -40px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: border-color .2s, transform .2s;
+    }
+    .card:hover {
+      border-color: rgba(245,158,11,0.4);
+      transform: translateY(-2px);
+    }
+    .card-title {
+      font-weight: 700;
+      font-size: 16px;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .card-desc {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .code-box {
+      background: #08080d;
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: var(--radius-sm);
+      padding: 14px 18px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12.5px;
+      color: #e2e8f0;
+      line-height: 1.55;
+      overflow-x: auto;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      flex: 1;
+    }
+    .three-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 18px;
+      flex: 1;
+    }
+    .four-col {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      flex: 1;
+    }
+    .badge-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 700;
+      background: rgba(245,158,11,0.15);
+      color: var(--accent-claude-light);
+      flex-shrink: 0;
+    }
+    #controls {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-top: 14px;
+      z-index: 100;
+    }
+    .nav-btn {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      transition: all .2s;
+    }
+    .nav-btn:hover:not(:disabled) {
+      background: var(--surface);
+      border-color: var(--accent-claude-light);
+      color: #fff;
+    }
+    .nav-btn:disabled {
+      opacity: .35;
+      cursor: not-allowed;
+    }
+    #slide-counter {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      color: var(--muted);
+      min-width: 60px;
+      text-align: center;
+    }
+    #kbd-hint {
+      margin-top: 6px;
+      font-size: 11.5px;
+      color: #555577;
+    }
+    kbd {
+      background: #181824;
+      border: 1px solid #333348;
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      color: #9999bb;
+    }
+  </style>
+</head>
+<body>
+
+<div id="stage-container">
+<div id="stage">
+  <div id="progress-bar"></div>
+
+  <!-- SLIDE 1 : HERO -->
+  <div class="slide active" id="slide-1">
+    <div class="hero-bg">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+    </div>
+    <div style="position:relative; z-index:1; display:flex; flex-direction:column; justify-content:center; height:100%;">
+      <div style="display:flex; align-items:center; gap:12px; margin-bottom:20px;">
+        <span class="pill"><span style="color:var(--accent-claude-light)">☕ Café Coding Trois-Rivières</span></span>
+        <span class="pill">Guide Accéléré 2026</span>
+        <span class="pill" style="border-color:rgba(232,121,72,0.4); color:var(--accent-terracotta);">Anthropic Claude</span>
+      </div>
+      <h1 style="margin-bottom:16px;">
+        Dompter <span class="gradient-text">Claude</span> :<br/>Devenir Redoutable, Vite.
+      </h1>
+      <p style="font-size:18px; max-width:780px; margin-bottom:34px; color:#c4c4dc;">
+        Comprendre ses superpouvoirs, adopter les bons réflexes de prompt chirurgical, et exploiter les <strong>Artifacts</strong>, <strong>Projects</strong>, <strong>Claude Code</strong> et <strong>MCP</strong>.
+      </p>
+      <div style="display:flex; flex-wrap:wrap; gap:10px;">
+        <span class="pill">⚡ Modèle Mental : Le Collaborateur Senior</span>
+        <span class="pill">🎯 Méthode RC-TEC</span>
+        <span class="pill">📑 Artifacts &amp; Prototypage</span>
+        <span class="pill">🧠 Projets &amp; Mémoire Long Terme</span>
+        <span class="pill">💻 Claude Code CLI &amp; MCP</span>
+      </div>
+    </div>
+    <div class="slide-num" style="position:absolute; bottom:24px; right:36px;">01 / 18</div>
+  </div>
+
+  <!-- SLIDE 2 : QUI EST CLAUDE ? L'ADN ANTHROPIC -->
+  <div class="slide" id="slide-2">
+    <div class="slide-header">
+      <span class="slide-chip">Positionnement &amp; ADN</span>
+      <span class="slide-num">02 / 18</span>
+    </div>
+    <h2 style="margin-bottom:8px;">Ce qui rend Claude fondamentalement différent</h2>
+    <p style="margin-bottom:26px;">Chaque IA a sa personnalité. Claude est conçu pour la rigueur, l'honnêteté intellectuelle et le code chirurgical.</p>
+    <div class="three-col">
+      <div class="card" style="border-top:3px solid var(--accent-claude-light);">
+        <div class="badge-icon">🎯</div>
+        <div class="card-title">Zéro Obséquiosité</div>
+        <div class="card-desc">
+          Là où d'autres modèles disent « oui » à tout pour flatter l'utilisateur, Claude est réputé <em>non-sycophantic</em> : il pointe poliment les failles logiques, refuse d'inventer et respecte les contraintes strictes.
+        </div>
+      </div>
+      <div class="card" style="border-top:3px solid var(--accent-terracotta);">
+        <div class="badge-icon">👑</div>
+        <div class="card-title">Le Roi du Code &amp; de l'Analyse</div>
+        <div class="card-desc">
+          Référence absolue sur <strong>SWE-bench</strong> (résolution de bugs logiciels réels). Exceptionnel pour comprendre de grandes architectures, lire des diffs complexes et manier des textes nuancés.
+        </div>
+      </div>
+      <div class="card" style="border-top:3px solid var(--accent-green);">
+        <div class="badge-icon">⚖️</div>
+        <div class="card-title">La Famille 3.5 &amp; 3.7</div>
+        <div class="card-desc">
+          <strong>Haiku</strong> : instantané et ultra-économique pour les micro-tâches.<br/>
+          <strong>Sonnet</strong> : l'équilibre parfait, le choix quotidien n°1 des développeurs.<br/>
+          <strong>Opus</strong> : réflexion stratégique maximale et écriture profonde.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 3 : LE PIÈGE DU DÉBUTANT -->
+  <div class="slide" id="slide-3">
+    <div class="slide-header">
+      <span class="slide-chip" style="color:var(--accent-rose); border-color:rgba(251,113,133,0.3);">Diagnostic</span>
+      <span class="slide-num">03 / 18</span>
+    </div>
+    <h2 style="margin-bottom:8px;">Pourquoi 80% des nouveaux utilisateurs sont déçus</h2>
+    <p style="margin-bottom:26px;">Le piège classique : utiliser Claude comme un moteur de recherche au lieu d'un collaborateur.</p>
+    <div class="two-col">
+      <div class="card" style="background:rgba(251,113,133,0.04); border-color:rgba(251,113,133,0.25);">
+        <div class="card-title" style="color:var(--accent-rose);">❌ L'Erreur : Le Prompt Paresseux</div>
+        <div class="card-desc" style="font-size:14px; margin-bottom:12px;">
+          <em>« Écris-moi une fonction pour trier mes données »</em> ou <em>« Fais-moi une page de vente »</em>.
+        </div>
+        <div class="card-desc">
+          • Claude ne connaît ni vos types, ni votre langage, ni votre cible.<br/>
+          • Il doit deviner et comble le vide par des généralités banales.<br/>
+          • Résultat : code verbeux, frameworks obsolètes ou architecture inadaptée.<br/>
+          • <strong>Loi absolue : Garbage In, Garbage Out.</strong>
+        </div>
+      </div>
+      <div class="card" style="background:rgba(16,185,129,0.04); border-color:rgba(16,185,129,0.25);">
+        <div class="card-title" style="color:var(--accent-green);">✅ Le Modèle Mental Gagnant</div>
+        <div class="card-desc" style="font-size:14px; margin-bottom:12px;">
+          Traitez Claude comme un <strong>tech lead brillant fraîchement recruté</strong>.
+        </div>
+        <div class="card-desc">
+          • Il a lu toute la documentation technique de la terre.<br/>
+          • Mais il est arrivé il y a 5 minutes dans votre entreprise.<br/>
+          • Donnez-lui le <strong>rôle</strong>, la <strong>stack</strong>, les <strong>règles</strong> et ce qu'il ne doit <strong>PAS</strong> faire.<br/>
+          • C'est vous qui pilotez : Claude exécute avec une précision chirurgicale.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 4 : LA MÉTHODE RC-TEC -->
+  <div class="slide" id="slide-4">
+    <div class="slide-header">
+      <span class="slide-chip">Méthodologie Clé</span>
+      <span class="slide-num">04 / 18</span>
+    </div>
+    <h2 style="margin-bottom:8px;">La formule du prompt chirurgical : RC-TEC</h2>
+    <p style="margin-bottom:24px;">30 secondes de cadrage initial évitent 30 minutes de refactoring fastidieux.</p>
+    <div class="four-col">
+      <div class="card">
+        <div class="slide-chip" style="width:fit-content;">R — Rôle</div>
+        <div class="card-title">Qui est-il ?</div>
+        <div class="card-desc">« Agis en ingénieur senior spécialisé en performance web et TypeScript strict. »</div>
+      </div>
+      <div class="card">
+        <div class="slide-chip" style="width:fit-content;">C — Contexte</div>
+        <div class="card-title">D'où part-on ?</div>
+        <div class="card-desc">« Application existante KMP / Webpack. Le DOM se fige lors du chargement de 1 000 éléments. »</div>
+      </div>
+      <div class="card">
+        <div class="slide-chip" style="width:fit-content;">T — Tâche</div>
+        <div class="card-title">Action Précise</div>
+        <div class="card-desc">« Écris une fonction de virtualisation de liste avec IntersectionObserver natif. »</div>
+      </div>
+      <div class="card" style="border-color:rgba(245,158,11,0.4);">
+        <div class="slide-chip" style="width:fit-content; color:var(--accent-terracotta);">E &amp; C — Contraintes</div>
+        <div class="card-title">Ce qu'il faut exclure</div>
+        <div class="card-desc">« 0 dépendance externe. Pas de jQuery. Code commenté en français. Explique en 3 lignes max. »</div>
+      </div>
+    </div>
+    <div style="margin-top:18px; padding:12px 18px; background:rgba(245,158,11,0.08); border-radius:var(--radius-sm); border:1px solid rgba(245,158,11,0.25); font-size:13px; color:#f0d8a8;">
+      💡 <strong>Règle d'or :</strong> Les contraintes négatives (<em>« Ce qu'il ne faut PAS faire »</em>) sont souvent 3× plus efficaces que les instructions positives pour canaliser Claude.
+    </div>
+  </div>
+
+  <!-- SLIDE 5 : DÉMO AVANT / APRÈS -->
+  <div class="slide" id="slide-5">
+    <div class="slide-header">
+      <span class="slide-chip">Cas Pratique</span>
+      <span class="slide-num">05 / 18</span>
+    </div>
+    <h2 style="margin-bottom:8px;">Le même besoin, deux mondes de résultat</h2>
+    <p style="margin-bottom:22px;">Cas d'usage : Intégrer une modal de confirmation de suppression dans un projet web.</p>
+    <div class="two-col">
+      <div class="card" style="border-color:rgba(251,113,133,0.3);">
+        <div class="card-title" style="color:var(--accent-rose);">❌ Prompt Vague (Le résultat jetable)</div>
+        <div class="code-box" style="margin-bottom:10px; color:#fca5a5;">
+          "Fais-moi une popup de confirmation en Javascript pour mon site."
+        </div>
+        <div class="card-desc" style="font-size:13px;">
+          Résultat généré :<br/>
+          • Un simple `alert()` ou un `&lt;div&gt;` mal positionné avec `z-index: 99999`.<br/>
+          • Aucun piège du focus (focus trap) pour l'accessibilité.<br/>
+          • Ne gère pas la touche <kbd>Échap</kbd> ni le clic extérieur.<br/>
+          • Dépend de librairies CSS externes non demandées.
+        </div>
+      </div>
+      <div class="card" style="border-color:rgba(16,185,129,0.3);">
+        <div class="card-title" style="color:var(--accent-green);">✅ Prompt Structuré RC-TEC</div>
+        <div class="code-box" style="margin-bottom:10px; color:#86efac;">
+          "Crée un composant modal accessible basé sur la balise native &lt;dialog&gt;.<br/>
+          Gère showModal(), la touche Échap, un backdrop semi-transparent flouté, et les callbacks onConfirm / onCancel.<br/>
+          HTML sémantique, CSS moderne avec variables, 0 framework JS."
+        </div>
+        <div class="card-desc" style="font-size:13px;">
+          Résultat généré :<br/>
+          • 25 lignes de code standard et moderne prêtes pour la production.<br/>
+          • Accessibilité WCAG AA native garantie par le navigateur.<br/>
+          • Intégration immédiate sans dette technique.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 6 : LES ARTIFACTS -->
+  <div class="slide" id="slide-6">
+    <div class="slide-header">
+      <span class="slide-chip">Interface Révolutionnaire</span>
+      <span class="slide-num">06 / 18</span>
+    </div>
+    <h2 style="margin-bottom:8px;">Superpouvoir #1 : Les Artifacts</h2>
+    <p style="margin-bottom:24px;">La séparation nette entre l'espace de conversation et l'espace de création de livrables.</p>
+    <div class="three-col">
+      <div class="card">
+        <div class="badge-icon">📑</div>
+        <div class="card-title">Panneau Latéral Dédié</div>
+        <div class="card-desc">
+          Les fichiers de code, pages HTML, documents Markdown ou schémas SVG/Mermaid ne polluent plus le fil du chat. Ils restent ouverts et éditables à droite.
+        </div>
+      </div>
+      <div class="card">
+        <div class="badge-icon">👁️</div>
+        <div class="card-title">Prévisualisation Interactive</div>
+        <div class="card-desc">
+          HTML5, Tailwind, React, Canvas et SVG sont rendus en direct dans le navigateur. Vous testez l'interactivité, le responsive et les boutons avant de copier le moindre fichier.
+        </div>
+      </div>
+      <div class="card">
+        <div class="badge-icon">⚡</div>
+        <div class="card-title">Itérations Ciblées</div>
+        <div class="card-desc">
+          Dites simplement : <em>« Dans l'Artifact, ajoute un bouton de réinitialisation et passe le fond en dark mode »</em>. Claude applique le changement sans régénérer tout le bavardage.
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:20px; padding:12px 18px; background:var(--surface2); border-radius:var(--radius-sm); border:1px solid var(--border); font-size:13px;">
+      💡 <strong>Tip pro :</strong> Vous pouvez demander à Claude de prototyper une application complète en composant React interactif dans un Artifact, puis lui faire exporter les composants séparés pour votre repo.
+    </div>
+  </div>
+
+  <!-- SLIDE 7 : PROJECTS & CUSTOM INSTRUCTIONS -->
+  <div class="slide" id="slide-7">
+    <div class="slide-header">
+      <span class="slide-chip">Mémoire &amp; Contexte</span>
+      <span class="slide-num">07 / 18</span>
+    </div>
+    <h2 style="margin-bottom:8px;">Superpouvoir #2 : Projects &amp; Custom Instructions</h2>
+    <p style="margin-bottom:24px;">L'antidote à l'amnésie : apprenez à Claude vos règles d'équipe une bonne fois pour toutes.</p>
+    <div class="two-col">
+      <div class="card" style="border-left:4px solid var(--accent-claude-light);">
+        <div class="card-title">📚 Project Knowledge (Base de Connaissance)</div>
+        <div class="card-desc" style="line-height:1.6;">
+          Téléversez vos fichiers structurants directement dans le Projet :<br/>
+          • Vos schémas de base de données (SQL, DDL, Prisma)<br/>
+          • Votre guide de style ou votre <code>AGENTS.md</code><br/>
+          • Vos conventions d'API et tokens de design<br/>
+          • Les dépendances déjà installées pour éviter les doublons.
+        </div>
+      </div>
+      <div class="card" style="border-left:4px solid var(--accent-cyan);">
+        <div class="card-title">⚙️ Instructions Personnalisées (System Prompt)</div>
+        <div class="card-desc" style="line-height:1.6;">
+          Verrouillez le comportement dans les réglages du projet :<br/>
+          • <em>« Réponds toujours en français, ton sobre de tech lead. »</em><br/>
+          • <em>« Préfère la librairie standard native, zéro dépendance inutile. »</em><br/>
+          • <em>« Fournis toujours les tests unitaires pour chaque fonction créée. »</em><br/>
+          • Chaque nouveau chat démarre avec 100% du contexte préchargé.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 8 : L'HYGIÈNE DE CONTEXTE -->
+  <div class="slide" id="slide-8">
+    <div class="slide-header">
+      <span class="slide-chip" style="color:var(--accent-cyan); border-color:rgba(56,189,248,0.3);">Règle de Performance</span>
+      <span class="slide-num">08 / 18</span>
+    </div>
+    <h2 style="margin-bottom:8px;">L'hygiène de contexte : La règle des 15–20 tours</h2>
+    <p style="margin-bottom:24px;">Plus un chat s'étire, plus Claude perd en précision. Évitez l'asphyxie du fil de discussion.</p>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title" style="color:var(--accent-rose);">⚠️ Le Phénomène d'Attention Drift</div>
+        <div class="card-desc" style="font-size:13.5px;">
+          Au-delà de 20 échanges dans un même chat :<br/>
+          • Les erreurs passées et les essais ratés restent dans la mémoire active.<br/>
+          • Le modèle commence à « oublier » les consignes initiales.<br/>
+          • Le coût en tokens explose et la latence de réponse augmente.<br/>
+          • Le modèle devient confus et s'obstine dans ses erreurs.
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--accent-green);">🧼 Le Protocole de Relais Propre</div>
+        <div class="card-desc" style="font-size:13.5px;">
+          Appliquez ces deux habitudes simples :<br/>
+          <strong>1. Un chat = Une mission unitaire</strong> (ex: "Concevoir l'API", puis nouveau chat pour "Écrire les tests").<br/>
+          <strong>2. Le prompt de synthèse de passage :</strong><br/>
+          <code style="color:var(--accent-claude-light); display:block; margin-top:6px; font-size:12px; background:#0c0c16; padding:8px; border-radius:6px;">
+            « Résume l'état d'avancement, les décisions d'architecture et les prochaines étapes en 5 puces pour que je démarre un nouveau chat vierge. »
+          </code>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 9 : LE MINIMALISME PONYTAIL -->
+  <div class="slide" id="slide-9">
+    <div class="slide-header">
+      <span class="slide-chip">Philosophie d'Ingénierie</span>
+      <span class="slide-num">09 / 18</span>
+    </div>
+    <h2 style="margin-bottom:8px;">Le Réflexe Ponytail : Moins de code = Moins de bugs</h2>
+    <p style="margin-bottom:24px;">Par défaut, les LLM ont tendance à sur-concevoir. Forcez Claude à la simplicité radicale.</p>
+    <div class="card" style="margin-bottom:16px;">
+      <div class="card-title" style="color:var(--accent-claude-light);">🪜 L'Échelle de Simplicité en 5 Échelons</div>
+      <div style="display:grid; grid-template-columns:repeat(5, 1fr); gap:12px; margin-top:8px;">
+        <div style="background:#090910; padding:10px; border-radius:8px; border:1px solid rgba(255,255,255,0.08); font-size:12.5px;">
+          <strong style="color:var(--accent-rose);">1. YAGNI</strong><br/>En a-t-on vraiment besoin ? Si spéculatif, supprimez.
+        </div>
+        <div style="background:#090910; padding:10px; border-radius:8px; border:1px solid rgba(255,255,255,0.08); font-size:12.5px;">
+          <strong style="color:var(--accent-claude-light);">2. Existant</strong><br/>Réutiliser ce qui est déjà écrit dans le projet.
+        </div>
+        <div style="background:#090910; padding:10px; border-radius:8px; border:1px solid rgba(255,255,255,0.08); font-size:12.5px;">
+          <strong style="color:var(--accent-cyan);">3. Standard Lib</strong><br/>L'API native du langage ou de l'OS suffit souvent.
+        </div>
+        <div style="background:#090910; padding:10px; border-radius:8px; border:1px solid rgba(255,255,255,0.08); font-size:12.5px;">
+          <strong style="color:var(--accent-purple);">4. Une ligne</strong><br/>Si ça tient en une ligne lisible, faites-le en une ligne.
+        </div>
+        <div style="background:#090910; padding:10px; border-radius:8px; border:1px solid rgba(255,255,255,0.08); font-size:12.5px;">
+          <strong style="color:var(--accent-green);">5. Minimum</strong><br/>Seulement alors : écrire le code le plus épuré possible.
+        </div>
+      </div>
+    </div>
+    <div class="code-box">
+      <span style="color:#6ee7b7;">// Prompt magique à ajouter à vos requêtes de dev :</span><br/>
+      "Propose la solution la plus concise et native possible. Pas d'abstraction prématurée, zéro nouvelle dépendance externe. Explique ton choix en 2 phrases."
+    </div>
+  </div>
+
+  <!-- SLIDE 10 : MODEL CONTEXT PROTOCOL (MCP) -->
+  <div class="slide" id="slide-10">
+    <div class="slide-header">
+      <span class="slide-chip" style="color:var(--accent-purple); border-color:rgba(192,132,252,0.3);">Standard Ouvert</span>
+      <span class="slide-num">10 / 18</span>
+    </div>
+    <h2 style="margin-bottom:8px;">Model Context Protocol (MCP) : Les mains de Claude</h2>
+    <p style="margin-bottom:24px;">Le protocole ouvert créé par Anthropic (fin 2024) devenu l'USB-C mondial de l'IA.</p>
+    <div class="two-col">
+      <div class="card" style="border-top:3px solid var(--accent-purple);">
+        <div class="card-title">🔌 Comment ça marche ?</div>
+        <div class="card-desc" style="font-size:13.5px; line-height:1.6;">
+          Au lieu d'isoler l'IA dans une boîte étanche de texte :<br/>
+          • <strong>Claude Desktop &amp; Claude Code</strong> agissent comme des clients MCP.<br/>
+          • Ils dialoguent via JSON-RPC avec des <strong>serveurs MCP locaux</strong>.<br/>
+          • Claude inspecte, lit, exécute et valide lui-même sans copier-coller manuel.
+        </div>
+      </div>
+      <div class="card" style="border-top:3px solid var(--accent-claude-light);">
+        <div class="card-title">🧰 Les Serveurs MCP Indispensables</div>
+        <div class="card-desc" style="font-size:13.5px; line-height:1.6;">
+          • <strong>Filesystem</strong> : lit et sauvegarde dans vos dossiers locaux.<br/>
+          • <strong>GitHub</strong> : inspecte issues, branches et ouvre des PRs.<br/>
+          • <strong>Postgres / SQLite</strong> : consulte schémas réels et requêtes SQL.<br/>
+          • <strong>Chrome DevTools</strong> : inspecte le DOM, la console JS et les perfs CWV.
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:16px; padding:10px 16px; background:var(--surface2); border-radius:var(--radius-sm); font-size:12.5px; color:#c084fc;">
+      ⚡ <strong>Configuration :</strong> S'active en 3 lignes dans <code>claude_desktop_config.json</code> sous macOS ou Windows.
+    </div>
+  </div>
+
+  <!-- SLIDE 11 : CLAUDE CODE CLI -->
+  <div class="slide" id="slide-11">
+    <div class="slide-header">
+      <span class="slide-chip">Outil Agentique</span>
+      <span class="slide-num">11 / 18</span>
+    </div>
+    <h2 style="margin-bottom:8px;">Claude Code : Le terminal sous stéroïdes</h2>
+    <p style="margin-bottom:24px;">L'outil officiel d'Anthropic pour les développeurs qui vivent dans leur terminal.</p>
+    <div class="three-col">
+      <div class="card">
+        <div class="badge-icon">🔍</div>
+        <div class="card-title">1. Exploration</div>
+        <div class="card-desc">
+          Claude Code lit votre arborescence git, lance des <code>ripgrep</code> ultra-rapides et cartographie vos dépendances sans intervention humaine.
+        </div>
+      </div>
+      <div class="card">
+        <div class="badge-icon">✍️</div>
+        <div class="card-title">2. Édition Directe</div>
+        <div class="card-desc">
+          Il applique des diffs chirurgicaux directement dans vos fichiers sources, respecte vos conventions de code et ne touche pas au code non concerné.
+        </div>
+      </div>
+      <div class="card">
+        <div class="badge-icon">🧪</div>
+        <div class="card-title">3. Boucle Test-Fix</div>
+        <div class="card-desc">
+          Il lance vos tests unitaires (<code>npm test</code>, <code>gradle test</code>). S'il y a une erreur, il lit la trace d'erreur et corrige son code jusqu'au feu vert.
+        </div>
+      </div>
+    </div>
+    <div class="code-box" style="margin-top:18px;">
+      <span style="color:#94a3b8;"># Installation &amp; utilisation en 1 ligne :</span><br/>
+      npm install -g @anthropic-ai/claude-code &amp;&amp; claude
+    </div>
+  </div>
+
+  <!-- SLIDE 12 : PIÈGES DU VIBE CODING -->
+  <div class="slide" id="slide-12">
+    <div class="slide-header">
+      <span class="slide-chip" style="color:var(--accent-rose); border-color:rgba(251,113,133,0.3);">Garde-Fous</span>
+      <span class="slide-num">12 / 18</span>
+    </div>
+    <h2 style="margin-bottom:8px;">Les 3 pièges mortels du « Vibe Coding »</h2>
+    <p style="margin-bottom:24px;">Générer du code à la vitesse de la lumière, oui — mais sans bâtir un château de cartes.</p>
+    <div class="three-col">
+      <div class="card" style="border-top:3px solid var(--accent-rose);">
+        <div class="card-title" style="color:var(--accent-rose);">1. L'Acceptation Aveugle</div>
+        <div class="card-desc">
+          Cliquer sur « Accepter » sans lire le diff git. Vous accumulez des bugs fantômes, des failles de sécurité et du code mort que personne ne comprend.
+        </div>
+      </div>
+      <div class="card" style="border-top:3px solid var(--accent-claude-light);">
+        <div class="card-title" style="color:var(--accent-claude-light);">2. La Boucle de Panique</div>
+        <div class="card-desc">
+          <em>« Ça ne marche pas, répare ! »</em> en boucle. Claude commence à casser d'autres modules. <strong>Règle :</strong> au bout de 2 échecs, faites un <code>git diff</code> ou un <code>git reset</code>.
+        </div>
+      </div>
+      <div class="card" style="border-top:3px solid var(--accent-cyan);">
+        <div class="card-title" style="color:var(--accent-cyan);">3. Le Délaissement des Tests</div>
+        <div class="card-desc">
+          Si l'IA génère du code sans test de non-régression, vous perdez tout moyen de vérifier qu'elle n'a pas détruit une fonctionnalité adjacente hier soir.
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:18px; text-align:center; font-weight:600; color:#e2e8f0; font-size:14px;">
+      🛡️ <strong>Règle d'or :</strong> Vous êtes l'architecte et le pilote. Claude est le copilote le plus rapide du monde.
+    </div>
+  </div>
+
+  <!-- SLIDE 13 : SÉCURITÉ & CONFIDENTIALITÉ -->
+  <div class="slide" id="slide-13">
+    <div class="slide-header">
+      <span class="slide-chip" style="color:var(--accent-rose); border-color:rgba(251,113,133,0.3);">Sécurité &amp; Éthique</span>
+      <span class="slide-num">13 / 18</span>
+    </div>
+    <h2 style="margin-bottom:8px;">Sécurité : Les 4 lignes rouges absolues</h2>
+    <p style="margin-bottom:24px;">Profiter de la puissance de Claude sans compromettre les secrets de votre organisation.</p>
+    <div class="four-col">
+      <div class="card">
+        <div class="badge-icon" style="background:rgba(251,113,133,0.15); color:var(--accent-rose);">🔒</div>
+        <div class="card-title">Zéro Secret</div>
+        <div class="card-desc">Jamais de clés d'API (<code>GEMINI_API_KEY</code>, Stripe, AWS), ni mots de passe, ni tokens JWT dans les prompts.</div>
+      </div>
+      <div class="card">
+        <div class="badge-icon" style="background:rgba(245,158,11,0.15); color:var(--accent-claude-light);">🛡️</div>
+        <div class="card-title">Anonymisation</div>
+        <div class="card-desc">Remplacez les noms réels de clients, données financières ou médicales par des pseudonymes (<code>Client_Alpha</code>).</div>
+      </div>
+      <div class="card">
+        <div class="badge-icon" style="background:rgba(56,189,248,0.15); color:var(--accent-cyan);">⚠️</div>
+        <div class="card-title">Prompt Injection</div>
+        <div class="card-desc">Méfiez-vous quand Claude lit des sites web ou des e-mails inconnus : du texte malveillant peut détourner ses actions.</div>
+      </div>
+      <div class="card">
+        <div class="badge-icon" style="background:rgba(16,185,129,0.15); color:var(--accent-green);">⚙️</div>
+        <div class="card-title">Vie Privée</div>
+        <div class="card-desc">Désactivez l'entraînement sur vos données dans les paramètres de votre compte Anthropic Team / Enterprise.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 14 : LES 5 PROMPTS MAGIQUES -->
+  <div class="slide" id="slide-14">
+    <div class="slide-header">
+      <span class="slide-chip">Boîte à Outils</span>
+      <span class="slide-num">14 / 18</span>
+    </div>
+    <h2 style="margin-bottom:8px;">5 prompts magiques à copier-coller</h2>
+    <p style="margin-bottom:22px;">Des formulations éprouvées qui élèvent instantanément le niveau de réponse de Claude.</p>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title" style="color:var(--accent-claude-light);">1. La Revue de Code Impitoyable</div>
+        <div class="code-box" style="font-size:12px;">
+          "Joue le rôle d'un tech lead impitoyable. Analyse ce code et identifie :<br/>
+          1) Deux failles de sécurité potentielles<br/>
+          2) Deux cas limites non gérés (null, timeout)<br/>
+          3) Une optimisation de performance évidente."
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title" style="color:var(--accent-green);">2. Le Patch Diff Chirurgical</div>
+        <div class="code-box" style="font-size:12px;">
+          "Fournis uniquement le patch diff unifié (-/+) pour corriger ce bug.<br/>
+          Ne réécris pas tout le fichier, n'ajoute pas de code mort.<br/>
+          Résume la cause racine en deux phrases."
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:14px;" class="card">
+      <div class="card-title" style="color:var(--accent-cyan);">3. Le Challenge des Compromis (Trade-offs)</div>
+      <div class="code-box" style="font-size:12px;">
+        "Ne me donne pas une seule solution. Propose deux architectures alternatives (ex: simple vs scalable) avec les compromis (trade-offs) de complexité, coût et maintenance pour chacune."
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 15 : PARCOURS ACCÉLÉRÉ SEMAINE 1 -->
+  <div class="slide" id="slide-15">
+    <div class="slide-header">
+      <span class="slide-chip">Plan d'Attaque</span>
+      <span class="slide-num">15 / 18</span>
+    </div>
+    <h2 style="margin-bottom:8px;">Devenir Redoutable : Votre plan sur 7 jours</h2>
+    <p style="margin-bottom:24px;">Pas besoin de tout faire le premier jour. Montez en puissance marche après marche.</p>
+    <div class="four-col">
+      <div class="card" style="border-top:3px solid var(--accent-claude-light);">
+        <div class="slide-chip" style="width:fit-content;">Jours 1 &amp; 2</div>
+        <div class="card-title">Le Réflexe RC-TEC</div>
+        <div class="card-desc">
+          Structurez chaque invite avec Rôle, Contexte, Tâche et Contraintes. Activez les Artifacts pour prévisualiser vos livrables.
+        </div>
+      </div>
+      <div class="card" style="border-top:3px solid var(--accent-terracotta);">
+        <div class="slide-chip" style="width:fit-content;">Jours 3 &amp; 4</div>
+        <div class="card-title">Votre 1er Projet</div>
+        <div class="card-desc">
+          Créez un « Project » dans claude.ai avec votre doc technique et vos instructions système (styleguide, standards d'équipe).
+        </div>
+      </div>
+      <div class="card" style="border-top:3px solid var(--accent-cyan);">
+        <div class="slide-chip" style="width:fit-content;">Jour 5</div>
+        <div class="card-title">Hygiène de Contexte</div>
+        <div class="card-desc">
+          Fermez vos chats au bout de 15 tours. Utilisez le prompt de relais de synthèse pour démarrer des sessions neuves et véloces.
+        </div>
+      </div>
+      <div class="card" style="border-top:3px solid var(--accent-green);">
+        <div class="slide-chip" style="width:fit-content;">Jours 6 &amp; 7</div>
+        <div class="card-title">Terminal &amp; MCP</div>
+        <div class="card-desc">
+          Installez Claude Desktop avec un serveur MCP (Filesystem) ou testez <strong>Claude Code</strong> sur un bug réel dans votre repo.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 16 : DÉBAT CAFÉ CODING -->
+  <div class="slide" id="slide-16">
+    <div class="slide-header">
+      <span class="slide-chip">Échanges &amp; Pratique</span>
+      <span class="slide-num">16 / 18</span>
+    </div>
+    <h2 style="margin-bottom:8px;">Questions pour le groupe ☕</h2>
+    <p style="margin-bottom:26px;">À vous la parole : partageons nos retours d'expérience et nos blocages du quotidien.</p>
+    <div class="three-col">
+      <div class="card" style="border-left:4px solid var(--accent-claude-light);">
+        <div class="card-title">1. Votre Expérience</div>
+        <div class="card-desc" style="font-size:14px; line-height:1.6;">
+          Avez-vous déjà constaté la baisse de qualité (attention drift) lors des très longues sessions de discussion ? Comment faites-vous pour rebondir ?
+        </div>
+      </div>
+      <div class="card" style="border-left:4px solid var(--accent-terracotta);">
+        <div class="card-title">2. Interface vs CLI</div>
+        <div class="card-desc" style="font-size:14px; line-height:1.6;">
+          Êtes-vous plutôt <strong>interface Web</strong> (avec les Artifacts interactifs) ou <strong>terminal / IDE</strong> (Claude Code, Cursor, Windsurf) ? Pour quels types de tâches ?
+        </div>
+      </div>
+      <div class="card" style="border-left:4px solid var(--accent-green);">
+        <div class="card-title">3. Le Grand Bluff</div>
+        <div class="card-desc" style="font-size:14px; line-height:1.6;">
+          Quelle est la tâche où Claude vous a le plus bluffé... et à l'inverse, l'erreur la plus sournoise qu'il vous a glissée dans votre code ?
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 17 : RESSOURCES & LIENS -->
+  <div class="slide" id="slide-17">
+    <div class="slide-header">
+      <span class="slide-chip">Pour Aller Plus Loin</span>
+      <span class="slide-num">17 / 18</span>
+    </div>
+    <h2 style="margin-bottom:8px;">Ressources essentielles &amp; boîte à outils</h2>
+    <p style="margin-bottom:24px;">Les adresses incontournables pour continuer votre progression.</p>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">📖 Documentation &amp; Standards</div>
+        <div class="card-desc" style="line-height:1.6;">
+          • <strong>Anthropic Docs</strong> : <code>docs.anthropic.com</code><br/>
+          • <strong>Anthropic Prompt Library</strong> : modèles officiels optimisés.<br/>
+          • <strong>Model Context Protocol</strong> : <code>modelcontextprotocol.io</code><br/>
+          • <strong>Claude Code Guide</strong> : <code>docs.anthropic.com/en/docs/claude-code</code>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">☕ L'Écosystème Café Coding</div>
+        <div class="card-desc" style="line-height:1.6;">
+          • <strong>Site &amp; Présentations</strong> : <code>tregz.com/coding/</code><br/>
+          • <strong>RTK (Rust Token Killer)</strong> : compression CLI de vos sorties terminal.<br/>
+          • <strong>Ponytail Skill</strong> : le garde-fou minimaliste pour agents de dev.<br/>
+          • <strong>Communauté</strong> : Groupe Facebook <em>Codeurs Trois-Rivières</em>.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 18 : CONCLUSION -->
+  <div class="slide" id="slide-18">
+    <div class="hero-bg">
+      <div class="hero-orb orb-1" style="background:#f59e0b; opacity:.2;"></div>
+      <div class="hero-orb orb-2" style="background:#e87948; opacity:.25;"></div>
+    </div>
+    <div style="position:relative; z-index:1; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; height:100%;">
+      <span class="slide-chip" style="margin-bottom:18px;">Café Coding Trois-Rivières</span>
+      <h1 style="font-size:42px; margin-bottom:16px;">
+        L'IA ne remplace pas l'ingénieur.<br/>
+        <span class="gradient-text">Elle amplifie la clarté de vos intentions.</span>
+      </h1>
+      <p style="font-size:18px; max-width:700px; margin-bottom:34px; color:#c4c4dc;">
+        Plus vous cadrez avec rigueur, plus Claude devient une extension naturelle de votre réflexion technique.
+      </p>
+      <div style="display:flex; gap:16px;">
+        <span class="pill" style="font-size:14px; padding:8px 20px;">☕ Merci et bonne discussion !</span>
+      </div>
+    </div>
+    <div class="slide-num" style="position:absolute; bottom:24px; right:36px;">18 / 18</div>
+  </div>
+
+</div>
+</div>
+
+<!-- Controls -->
+<div id="controls">
+  <button class="nav-btn" id="btn-prev" disabled>← Précédent</button>
+  <span id="slide-counter">1 / 18</span>
+  <button class="nav-btn" id="btn-next">Suivant →</button>
+  <button class="nav-btn" id="btn-pause" style="background:rgba(245,158,11,.12); border-color:rgba(245,158,11,.3); color:var(--accent-claude-light);">⏸ Pause</button>
+  <button class="nav-btn" id="btn-fullscreen" title="Plein écran (F)" style="padding:8px 14px; font-size:16px; line-height:1;">⛶</button>
+
+  <!-- Countdown ring -->
+  <div id="countdown-ring" title="Prochaine diapo dans 1 minute" style="display:flex; align-items:center; justify-content:center;">
+    <svg width="40" height="40" viewBox="0 0 46 46">
+      <circle cx="23" cy="23" r="19" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="3.5"/>
+      <circle id="countdown-circle" cx="23" cy="23" r="19" fill="none"
+        stroke="url(#ringGrad)" stroke-width="3.5"
+        stroke-linecap="round"
+        transform="rotate(-90 23 23)"
+        style="transition: stroke-dashoffset 0.2s linear;"/>
+      <defs>
+        <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#e87948"/>
+          <stop offset="100%" stop-color="#f59e0b"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+</div>
+<div id="kbd-hint">Naviguer : <kbd>←</kbd> <kbd>→</kbd> ou <kbd>Espace</kbd> &nbsp;|&nbsp; <kbd>P</kbd> Pause &nbsp;|&nbsp; <kbd>F</kbd> Plein écran</div>
+
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const total = slides.length;
+  let current = 0;
+  const btnPrev = document.getElementById('btn-prev');
+  const btnNext = document.getElementById('btn-next');
+  const counter = document.getElementById('slide-counter');
+  const progressBar = document.getElementById('progress-bar');
+  const stage = document.getElementById('stage');
+
+  // Responsive stage scaling
+  function resizeStage() {
+    const scale = Math.min(window.innerWidth / 1320, (window.innerHeight - 90) / 740, 1.15);
+    stage.style.transform = `scale(${Math.max(0.4, scale)})`;
+    stage.style.transformOrigin = 'center center';
+  }
+  window.addEventListener('resize', resizeStage);
+  resizeStage();
+
+  function goTo(index) {
+    if (index < 0 || index >= total) return;
+    slides[current].classList.remove('active');
+    slides[current].classList.add('out');
+    setTimeout(() => slides[current].classList.remove('out'), 500);
+    current = index;
+    slides[current].classList.add('active');
+    counter.textContent = (current + 1) + ' / ' + total;
+    btnPrev.disabled = current === 0;
+    btnNext.disabled = current === total - 1;
+    progressBar.style.width = ((current + 1) / total * 100) + '%';
+  }
+
+  // Auto-advance & Loop (1 minute)
+  const INTERVAL_MS = 60000;
+  let autoTimer = null;
+  let paused = false;
+  let elapsed = 0;
+  let tickTimer = null;
+
+  const ring = document.getElementById('countdown-ring');
+  const ringCircle = document.getElementById('countdown-circle');
+  const pauseBtn = document.getElementById('btn-pause');
+  const CIRCUMFERENCE = 2 * Math.PI * 19;
+  ringCircle.style.strokeDasharray = CIRCUMFERENCE;
+
+  function setRingProgress(fraction) {
+    ringCircle.style.strokeDashoffset = CIRCUMFERENCE * (1 - fraction);
+  }
+
+  function startAuto() {
+    elapsed = 0;
+    setRingProgress(1);
+    clearInterval(tickTimer);
+    clearTimeout(autoTimer);
+    tickTimer = setInterval(() => {
+      elapsed += 100;
+      setRingProgress(1 - elapsed / INTERVAL_MS);
+    }, 100);
+    autoTimer = setTimeout(() => {
+      const next = (current + 1) % total;
+      goTo(next);
+      startAuto();
+    }, INTERVAL_MS);
+  }
+
+  function pauseAuto() {
+    paused = true;
+    clearTimeout(autoTimer);
+    clearInterval(tickTimer);
+    pauseBtn.textContent = '▶ Reprendre';
+    ring.style.opacity = '0.35';
+  }
+
+  function resumeAuto() {
+    paused = false;
+    pauseBtn.textContent = '⏸ Pause';
+    ring.style.opacity = '1';
+    const remaining = INTERVAL_MS - elapsed;
+    clearInterval(tickTimer);
+    tickTimer = setInterval(() => {
+      elapsed += 100;
+      setRingProgress(1 - elapsed / INTERVAL_MS);
+    }, 100);
+    autoTimer = setTimeout(() => {
+      const next = (current + 1) % total;
+      goTo(next);
+      startAuto();
+    }, remaining);
+  }
+
+  pauseBtn.addEventListener('click', () => {
+    if (paused) resumeAuto(); else pauseAuto();
+  });
+
+  // Fullscreen
+  const fsBtn = document.getElementById('btn-fullscreen');
+  function toggleFullscreen() {
+    if (!document.fullscreenElement) {
+      document.documentElement.requestFullscreen().catch(err => console.log(err));
+    } else {
+      document.exitFullscreen().catch(err => console.log(err));
+    }
+  }
+  fsBtn.addEventListener('click', toggleFullscreen);
+  document.addEventListener('fullscreenchange', () => {
+    fsBtn.textContent = document.fullscreenElement ? '✕' : '⛶';
+    fsBtn.title = document.fullscreenElement ? 'Quitter le plein écran (F)' : 'Plein écran (F)';
+  });
+
+  // Keyboard navigation
+  btnNext.addEventListener('click', () => { goTo((current + 1) % total); startAuto(); });
+  btnPrev.addEventListener('click', () => { goTo((current - 1 + total) % total); startAuto(); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); goTo((current + 1) % total); startAuto(); }
+    if (e.key === 'ArrowLeft') { goTo((current - 1 + total) % total); startAuto(); }
+    if (e.key === 'p' || e.key === 'P') { if (paused) resumeAuto(); else pauseAuto(); }
+    if (e.key === 'f' || e.key === 'F') toggleFullscreen();
+  });
+
+  goTo(0);
+  startAuto();
+</script>
+</body>
+</html>

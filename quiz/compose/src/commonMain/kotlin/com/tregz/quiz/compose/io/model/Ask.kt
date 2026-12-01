@@ -11,7 +11,10 @@ data class Ask(val inquiry: String, val options: List<String>) {
 
     @Transient
     var answers: List<Pair<String, Boolean>> = options.mapIndexed { index, option ->
-        option to (index == 0)
+        val formatted = if (option.isNotEmpty() && option.first().isLowerCase()) {
+            option.replaceFirstChar { if (it.isLowerCase()) it.titlecase() else "$it" }
+        } else option
+        formatted to (index == 0)
     }.shuffled()
 
     val difficulty: Difficulty

@@ -1,5 +1,6 @@
 :root {
-    color-scheme: light dark;
+    /* The Compose canvas is light-only; a dark shell would flash before it paints. */
+    color-scheme: light;
 }
 
 html, body {
@@ -10,8 +11,10 @@ html, body {
 }
 
 body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     text-align: center;
-    align-content: center;
 }
 
 .spinner-track { stroke: #ccc; }
@@ -19,11 +22,6 @@ body {
     stroke: #333;
     transform-origin: 25px 25px;
     animation: spin 1s linear infinite;
-}
-
-@media (prefers-color-scheme: dark) {
-    .spinner-track { stroke: #444; }
-    .spinner-arc { stroke: #ddd; }
 }
 
 /* Slow the spinner instead of stopping it so the user still sees that work is in progress. */
@@ -48,3 +46,6 @@ body {
 }
 
 .no-script { margin: 0; padding: 1rem; text-align: center; }
+
+.load-error { margin: 0; padding: 1rem; font-family: sans-serif; color: #333; }
+.load-error a { color: #216344; }

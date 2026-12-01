@@ -37,12 +37,12 @@ import org.jetbrains.compose.resources.painterResource
 // ── Section helpers ───────────────────────────────────────────────────────────
 
 @Composable
-internal fun SectionTag(n: String, label: String, mono: FontFamily) {
+internal fun JeromeTitle(n: String, label: String, mono: FontFamily) {
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         Box(modifier = Modifier.size(24.dp).clip(CircleShape).border(0.5.dp, Rule2, CircleShape), contentAlignment = Alignment.Center) {
-            Text(n, fontFamily = mono, color = Ink2, fontSize = 10.sp)
+            Text(n, fontFamily = mono, color = Ink2, fontSize = 12.sp)
         }
-        Text(label.uppercase(), fontFamily = mono, color = Ink3, fontSize = 11.sp, letterSpacing = 1.4.sp)
+        Text(label.uppercase(), fontFamily = mono, color = Ink3, fontSize = 12.sp, letterSpacing = 1.4.sp)
     }
 }
 
@@ -84,8 +84,8 @@ internal fun PhotoPlaceholder(
                 else Modifier.paint(painterResource(drawableResource), contentScale = ContentScale.FillWidth)
             )
     ) {
-        Text(cornerLabel, fontFamily = mono, color = Ink3, fontSize = 10.5.sp, letterSpacing = 0.6.sp, modifier = Modifier.align(Alignment.TopEnd).padding(18.dp))
-        Text(bottomLabel.uppercase(), fontFamily = mono, color = Ink2, fontSize = 11.sp, letterSpacing = 0.8.sp,
+        Text(cornerLabel, fontFamily = mono, color = Ink3, fontSize = 12.sp, letterSpacing = 0.6.sp, modifier = Modifier.align(Alignment.TopEnd).padding(18.dp))
+        Text(bottomLabel.uppercase(), fontFamily = mono, color = Ink2, fontSize = 12.sp, letterSpacing = 0.8.sp,
             modifier = Modifier.align(Alignment.BottomStart).padding(18.dp).background(Color(0xD9FBF9F4), RoundedCornerShape(8.dp)).padding(horizontal = 10.dp, vertical = 7.dp))
     }
 }

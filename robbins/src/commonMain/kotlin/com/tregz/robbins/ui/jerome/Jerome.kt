@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -20,7 +21,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.onGloballyPositioned
-import androidx.compose.ui.layout.positionInRoot
+import androidx.compose.ui.layout.positionInParent
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
@@ -41,7 +42,6 @@ fun Jerome(onBack: () -> Unit) {
     val density     = LocalDensity.current
     val navPx       = remember(density) { with(density) { 65.dp.toPx().toInt() } }
 
-    // Stable section scroll offsets: positionInRoot().y (layout coords, unaffected by scroll)
     // minus nav bar height gives the exact animateScrollTo target for each section.
     var aboutY  by remember { mutableStateOf(0) }
     var skillsY by remember { mutableStateOf(0) }
@@ -59,10 +59,12 @@ fun Jerome(onBack: () -> Unit) {
 
     Box(modifier = Modifier.fillMaxSize().background(Cream)) {
         // Max-width centering wrapper — matches HTML max-width container behaviour
-        Box(modifier = Modifier.fillMaxWidth(), contentAlignment = Alignment.TopCenter) {
+        BoxWithConstraints(modifier = Modifier.fillMaxWidth(), contentAlignment = Alignment.TopCenter) {
+            // Wider windows get a wider column so the page does not sit as a narrow strip.
+            val contentMax = if (maxWidth >= 1600.dp) 1280.dp else 1100.dp
             Column(
                 modifier = Modifier
-                    .widthIn(max = 1100.dp)
+                    .widthIn(max = contentMax)
                     .fillMaxWidth()
                     .verticalScroll(scrollState)
                     .padding(top = 65.dp)
@@ -70,23 +72,23 @@ fun Jerome(onBack: () -> Unit) {
                 JeromeHero(geist, mono, serif, navigate)
                 JeromeMarquee(serif)
                 Box(modifier = Modifier.onGloballyPositioned { coords ->
-                    aboutY = (coords.positionInRoot().y - navPx).toInt().coerceAtLeast(0)
+                    aboutY = (coords.positionInParent().y - navPx).toInt().coerceAtLeast(0)
                 }) { JeromeAbout(geist, mono, serif) }
 
 
                 Box(modifier = Modifier.onGloballyPositioned { coords ->
-                    skillsY = (coords.positionInRoot().y - navPx).toInt().coerceAtLeast(0)
+                    skillsY = (coords.positionInParent().y - navPx).toInt().coerceAtLeast(0)
                 }) { JeromeSkills(geist, mono, serif) }
 
                 JeromeExpertise(geist, mono, serif)
 
                 Box(modifier = Modifier.onGloballyPositioned { coords ->
-                    contactY = (coords.positionInRoot().y - navPx).toInt().coerceAtLeast(0)
+                    contactY = (coords.positionInParent().y - navPx).toInt().coerceAtLeast(0)
                 }) { JeromeContact(geist, mono, serif) }
                 JeromeFooter(mono)
             }
         }
-        JeromeNavBar(
+        JeromeNav(
             onBack    = onBack,
             geist     = geist, mono = mono, serif = serif,
             onNavigate = navigate

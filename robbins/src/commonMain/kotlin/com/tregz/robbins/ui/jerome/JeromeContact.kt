@@ -34,7 +34,7 @@ internal fun JeromeContact(
     Column(modifier = Modifier.fillMaxWidth().background(Ink).padding(horizontal = 24.dp).padding(top = 56.dp, bottom = 40.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.padding(bottom = 32.dp)) {
             Box(modifier = Modifier.size(7.dp).clip(CircleShape).background(Accent))
-            Text("BESOIN D'AIDE AVEC UN PROJET ?", fontFamily = mono, color = Cream.copy(alpha = 0.5f), fontSize = 11.sp, letterSpacing = 1.4.sp)
+            Text("BESOIN D'AIDE AVEC UN PROJET ?", fontFamily = mono, color = Cream.copy(alpha = 0.7f), fontSize = 12.sp, letterSpacing = 1.4.sp)
         }
 
         Box(modifier = Modifier.fillMaxWidth().height(0.5.dp).background(Cream.copy(alpha = 0.15f)))
@@ -49,7 +49,7 @@ internal fun JeromeContact(
 @Composable
 private fun ContactBlock(label: String, value: String, sub: String, geist: FontFamily, mono: FontFamily) {
     Column {
-        Text(label.uppercase(), fontFamily = mono, color = Cream.copy(alpha = 0.4f), fontSize = 10.5.sp, letterSpacing = 1.4.sp)
+        Text(label.uppercase(), fontFamily = mono, color = Cream.copy(alpha = 0.65f), fontSize = 12.sp, letterSpacing = 1.4.sp)
         Spacer(Modifier.height(12.dp))
         Text(value, fontFamily = geist, color = Cream, fontSize = 18.sp, fontWeight = FontWeight.Medium, letterSpacing = (-0.1).sp, lineHeight = 22.sp)
         Spacer(Modifier.height(6.dp))
@@ -64,7 +64,7 @@ internal fun JeromeFooter(mono: FontFamily) {
     Column(modifier = Modifier.fillMaxWidth().background(Ink)) {
         Box(modifier = Modifier.fillMaxWidth().height(0.5.dp).background(Cream.copy(alpha = 0.12f)))
         Row(modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 24.dp), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
-            Text("© 2026 · Jérôme Robbins, dev", fontFamily = mono, color = Cream.copy(alpha = 0.55f), fontSize = 11.5.sp, letterSpacing = 0.4.sp)
+            Text("© 2026 · Jerome Robbins, dev", fontFamily = mono, color = Cream.copy(alpha = 0.55f), fontSize = 11.5.sp, letterSpacing = 0.4.sp)
             Text("v 3.0 · robbins.ca/jerome", fontFamily = mono, color = Cream.copy(alpha = 0.55f), fontSize = 11.5.sp, letterSpacing = 0.4.sp)
         }
     }

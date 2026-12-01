@@ -10,7 +10,8 @@ import kotlinx.coroutines.cancel
 abstract class Retain : RetainObserver {
     private val handler = CoroutineExceptionHandler { _, ex -> println("Unhandled: $ex") }
     val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate + handler)
-    val detached = CoroutineScope(Dispatchers.Default + handler)
+    // A supervisor, so one failed child never stops later work (scores, auth observer) from running.
+    val detached = CoroutineScope(SupervisorJob() + Dispatchers.Default + handler)
 
     override fun onEnteredComposition() {
         // do nothing
@@ -30,6 +31,8 @@ abstract class Retain : RetainObserver {
     }
 
     override fun onUnused() {
-        // do nothing
+        // Never retained: nothing will retire it, so stop its coroutines here.
+        scope.cancel()
+        detached.cancel()
     }
 }

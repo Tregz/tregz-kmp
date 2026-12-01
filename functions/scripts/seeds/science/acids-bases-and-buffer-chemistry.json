@@ -1,0 +1,2018 @@
+{
+  "name": "Acids, Bases & Buffer Chemistry",
+  "nameFr": "Acides, Bases et Solutions Tampons",
+  "slug": "acids-bases-and-buffer-chemistry",
+  "category": "science",
+  "tags": [
+    "chemistry",
+    "ph"
+  ],
+  "popular": true,
+  "created_at": "2026-11-20T01:11:20.126Z",
+  "questions": [
+    {
+      "inquiry": "The English word 'acid' comes from the Latin 'acidus'. What does 'acidus' mean?",
+      "options": [
+        "Sour",
+        "Burning",
+        "Sharp-smelling",
+        "Dissolving"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The word 'alkali' comes from an Arabic term referring to what?",
+      "options": [
+        "The ashes of burnt plants",
+        "Desert salt flats",
+        "Crushed seashells",
+        "Distilled urine"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which 17th-century scientist used syrup of violets to sort substances into acids and alkalis by colour change?",
+      "options": [
+        "Robert Boyle",
+        "Isaac Newton",
+        "Robert Hooke",
+        "Antoine Lavoisier"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Lavoisier wrongly believed that every acid contained which element, whose name he built from Greek for 'acid former'?",
+      "options": [
+        "Oxygen",
+        "Hydrogen",
+        "Nitrogen",
+        "Sulfur"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemist undermined Lavoisier's oxygen theory of acids around 1810 by showing that muriatic acid contains no oxygen?",
+      "options": [
+        "Humphry Davy",
+        "John Dalton",
+        "Joseph Priestley",
+        "Michael Faraday"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Svante Arrhenius first set out his theory of ionic dissociation in an 1884 doctoral thesis at which university?",
+      "options": [
+        "Uppsala University",
+        "Lund University",
+        "The University of Copenhagen",
+        "The University of Leipzig"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How was Arrhenius's 1884 thesis on electrolytic dissociation first received by his examiners?",
+      "options": [
+        "It earned only a low passing grade",
+        "It won the highest honours",
+        "It was rejected outright",
+        "It was declared a state secret"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which year did Svante Arrhenius receive the Nobel Prize in Chemistry for his theory of electrolytic dissociation?",
+      "options": [
+        "In 1903",
+        "In 1895",
+        "In 1911",
+        "In 1921"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Johannes Brønsted, who proposed the proton-transfer definition of acids in 1923, worked in which country?",
+      "options": [
+        "Denmark",
+        "Sweden",
+        "Norway",
+        "The Netherlands"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the conjugate base of the ammonium ion, NH4+?",
+      "options": [
+        "Ammonia",
+        "The amide ion",
+        "Nitric acid",
+        "The nitrate ion"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "When a water molecule acts as a Brønsted base, which species is formed as its conjugate acid?",
+      "options": [
+        "The hydronium ion",
+        "The hydroxide ion",
+        "Hydrogen peroxide",
+        "The oxide ion"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Boron trifluoride has an empty orbital and readily accepts a pair of electrons from ammonia. How is BF3 classed?",
+      "options": [
+        "As a Lewis acid",
+        "As a Lewis base",
+        "As an Arrhenius base",
+        "As a Brønsted acid"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What do we call a substance, such as water, that can behave either as an acid or as a base?",
+      "options": [
+        "Amphoteric",
+        "Isotonic",
+        "Hygroscopic",
+        "Deliquescent"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which year did Søren Sørensen introduce the pH scale?",
+      "options": [
+        "In 1909",
+        "In 1869",
+        "In 1923",
+        "In 1934"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "At which institution, funded by a brewery, did Søren Sørensen devise the pH scale?",
+      "options": [
+        "The Carlsberg Laboratory",
+        "The Pasteur Institute",
+        "The Guinness Research Laboratory",
+        "The Kaiser Wilhelm Institute"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What was Sørensen investigating when he needed a convenient way to express hydrogen ion concentration?",
+      "options": [
+        "How acidity affects enzymes and proteins",
+        "How yeast turns sugar into alcohol",
+        "Why copper brewing vats corrode",
+        "What gives dark beers their colour"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The 'p' in pH is popularly said to stand for which idea, though Sørensen never clearly explained it?",
+      "options": [
+        "Power, as in the power of ten",
+        "Proton, as in the hydrogen nucleus",
+        "Purity, as in pure water",
+        "Pressure, as in gas pressure"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In pure water at 25 °C, what is the concentration of hydrogen (hydronium) ions?",
+      "options": [
+        "About 10⁻⁷ mole per litre",
+        "About 10⁻¹⁴ mole per litre",
+        "About 10⁻¹ mole per litre",
+        "About 10⁻³ mole per litre"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the value of the ion product of water, Kw, at 25 °C?",
+      "options": [
+        "About 10⁻¹⁴",
+        "About 10⁻⁷",
+        "About 10⁻¹",
+        "About 10⁻²⁸"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "At 25 °C, a solution has a pOH of 3. What is its pH?",
+      "options": [
+        "A pH of 11",
+        "A pH of 3",
+        "A pH of 7",
+        "A pH of 17"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Pure water heated to 100 °C has a pH of about 6.1. What does this tell us?",
+      "options": [
+        "It is still neutral; neutral pH falls as water heats",
+        "It has become acidic from dissolved steam",
+        "It has absorbed carbon dioxide from the air",
+        "The pH scale stops working above 50 °C"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why does the ion product of water, Kw, increase as temperature rises?",
+      "options": [
+        "The self-ionisation of water is endothermic",
+        "Hot water dissolves more carbon dioxide",
+        "Hydroxide ions decompose when heated",
+        "Hydrogen bonds become stronger"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "However much you dilute hydrochloric acid with pure water, which pH does it approach?",
+      "options": [
+        "Just under 7, never above it",
+        "Exactly 0",
+        "About 14",
+        "It keeps rising without limit"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Car battery acid is a solution of which acid?",
+      "options": [
+        "Sulfuric acid",
+        "Hydrochloric acid",
+        "Nitric acid",
+        "Phosphoric acid"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which acid gives lemon juice most of its sourness?",
+      "options": [
+        "Citric acid",
+        "Malic acid",
+        "Tartaric acid",
+        "Oxalic acid"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Ordinary table vinegar contains roughly what percentage of acetic acid?",
+      "options": [
+        "About 5%",
+        "About 25%",
+        "About 50%",
+        "About 0.1%"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which acid gives many cola soft drinks their tangy bite?",
+      "options": [
+        "Phosphoric acid",
+        "Sulfuric acid",
+        "Formic acid",
+        "Hydrochloric acid"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Black coffee typically has a pH of about what?",
+      "options": [
+        "About 5",
+        "About 2",
+        "About 8",
+        "About 11"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Fresh cow's milk is best described as what on the pH scale?",
+      "options": [
+        "Very slightly acidic, about 6.7",
+        "Strongly acidic, about 3",
+        "Slightly alkaline, about 8.5",
+        "Strongly alkaline, about 11"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Household chlorine bleach is an alkaline solution of which compound?",
+      "options": [
+        "Sodium hypochlorite",
+        "Sodium chloride",
+        "Sodium bicarbonate",
+        "Calcium carbonate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Heavy-duty oven cleaners usually rely on which strong base?",
+      "options": [
+        "Sodium hydroxide",
+        "Magnesium hydroxide",
+        "Calcium carbonate",
+        "Ammonium chloride"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Dissolving washing soda (sodium carbonate) in water gives a solution that is what?",
+      "options": [
+        "Distinctly alkaline",
+        "Strongly acidic",
+        "Exactly neutral",
+        "Slightly acidic"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Cream of tartar, used in baking, is a salt of which acid found in grapes and wine?",
+      "options": [
+        "Tartaric acid",
+        "Citric acid",
+        "Ascorbic acid",
+        "Acetic acid"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Healthy human skin carries a so-called 'acid mantle'. What is its typical surface pH?",
+      "options": [
+        "About 5",
+        "About 7.4",
+        "About 9",
+        "About 2"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What pH range is usually recommended for swimming pool water?",
+      "options": [
+        "Slightly alkaline, about 7.2 to 7.8",
+        "Clearly acidic, about 5 to 6",
+        "Strongly alkaline, about 9 to 10",
+        "Strongly acidic, about 3 to 4"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "For safe home canning, foods count as 'high-acid' when their pH is at or below which threshold, linked to botulism bacteria?",
+      "options": [
+        "About pH 4.6",
+        "About pH 7.0",
+        "About pH 6.2",
+        "About pH 2.0"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why do strong bases such as lye feel slippery between the fingers?",
+      "options": [
+        "They turn skin oils into soap",
+        "They form a film of gel on the skin",
+        "They make the skin release water",
+        "They melt the outer layer of skin"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which of these acids is a strong acid that ionises fully in water?",
+      "options": [
+        "Nitric acid",
+        "Acetic acid",
+        "Citric acid",
+        "Carbonic acid"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which hydrogen halide, unlike its heavier relatives, is only a weak acid in water?",
+      "options": [
+        "Hydrogen fluoride",
+        "Hydrogen chloride",
+        "Hydrogen bromide",
+        "Hydrogen iodide"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why do hydrochloric, hydrobromic and hydroiodic acids all seem equally strong in water?",
+      "options": [
+        "Water converts each completely into hydronium ions",
+        "They all share the same molecular mass",
+        "Each releases exactly two protons",
+        "Their halide ions react with water"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What gives sparkling mineral water its slight acidity?",
+      "options": [
+        "Carbonic acid from dissolved carbon dioxide",
+        "Sulfuric acid from volcanic rock",
+        "Citric acid added for taste",
+        "Nitric acid from lightning"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How many protons can each molecule of citric acid donate?",
+      "options": [
+        "Three",
+        "One",
+        "Two",
+        "Four"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Acetic acid, the acid of vinegar, has a pKa of about what?",
+      "options": [
+        "About 4.8",
+        "About 1.2",
+        "About 9.2",
+        "About 12.5"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Adding sodium acetate to a solution of acetic acid suppresses the acid's ionisation. What is this called?",
+      "options": [
+        "The common-ion effect",
+        "The levelling effect",
+        "The salting-out effect",
+        "The Tyndall effect"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which mechanism explains the unusually fast movement of hydrogen ions through water, by hopping between molecules?",
+      "options": [
+        "The Grotthuss mechanism",
+        "The Haber–Bosch process",
+        "The Bohr effect",
+        "The Joule–Thomson effect"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Neutralising any strong acid with any strong base releases about how much heat per mole of water formed?",
+      "options": [
+        "About 57 kilojoules",
+        "About 5 kilojoules",
+        "About 570 kilojoules",
+        "About 2 kilojoules"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "When diluting concentrated sulfuric acid, why must you add the acid to water and never water to the acid?",
+      "options": [
+        "The mixing releases so much heat that added water can boil and spatter",
+        "Water turns the acid into a toxic gas",
+        "The acid would otherwise freeze solid",
+        "Water on top would make the acid explode"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Concentrated sulfuric acid poured onto table sugar produces a rising black column of what?",
+      "options": [
+        "Carbon",
+        "Sulfur",
+        "Iron oxide",
+        "Charred sulfate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "By what old name was concentrated sulfuric acid known to alchemists and early chemists?",
+      "options": [
+        "Oil of vitriol",
+        "Spirit of salt",
+        "Aqua fortis",
+        "Butter of antimony"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Hydrochloric acid sold for cleaning masonry is still often labelled with which old name?",
+      "options": [
+        "Muriatic acid",
+        "Prussic acid",
+        "Oil of vitriol",
+        "Aqua fortis"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Hydrofluoric acid is chemically a weak acid. Why is it nonetheless one of the most dangerous acids to spill on skin?",
+      "options": [
+        "It penetrates deep into tissue and binds calcium",
+        "It ignites spontaneously on contact with air",
+        "It is strongly radioactive",
+        "It freezes skin instantly"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which gel is the standard first-aid treatment for hydrofluoric acid burns?",
+      "options": [
+        "Calcium gluconate gel",
+        "Aloe vera gel",
+        "Sodium bicarbonate paste",
+        "Silver sulfadiazine cream"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which acid is famous for etching glass, a use exploited for frosted designs and in the chip industry?",
+      "options": [
+        "Hydrofluoric acid",
+        "Hydrochloric acid",
+        "Nitric acid",
+        "Sulfuric acid"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Aqua regia is a mixture of concentrated nitric acid and which other acid?",
+      "options": [
+        "Hydrochloric acid",
+        "Sulfuric acid",
+        "Acetic acid",
+        "Phosphoric acid"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Aqua regia, or 'royal water', earned its name by dissolving which 'king of metals'?",
+      "options": [
+        "Gold",
+        "Silver",
+        "Iridium",
+        "Titanium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In 1940, which Hungarian chemist dissolved two Nobel medals in aqua regia to hide them from the Nazis in Copenhagen?",
+      "options": [
+        "George de Hevesy",
+        "Leo Szilard",
+        "Eugene Wigner",
+        "Albert Szent-Györgyi"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Whose Nobel medals were dissolved in aqua regia at Niels Bohr's institute in 1940?",
+      "options": [
+        "Max von Laue and James Franck",
+        "Albert Einstein and Max Planck",
+        "Werner Heisenberg and Max Born",
+        "Otto Hahn and Walther Nernst"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What happened to the gold of the dissolved Nobel medals after the Second World War?",
+      "options": [
+        "It was recovered and the medals were recast",
+        "It was sold to fund refugee scientists",
+        "It was lost when the flask broke",
+        "It was buried under the institute"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "A superacid is conventionally defined as an acid stronger than what?",
+      "options": [
+        "Pure sulfuric acid",
+        "Concentrated hydrochloric acid",
+        "Glacial acetic acid",
+        "Gastric juice"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Fluoroantimonic acid, the strongest known superacid, is made by combining hydrogen fluoride with which compound?",
+      "options": [
+        "Antimony pentafluoride",
+        "Boron trifluoride",
+        "Sulfur trioxide",
+        "Phosphorus pentachloride"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Because fluoroantimonic acid attacks glass, in what kind of container is it usually kept?",
+      "options": [
+        "PTFE (Teflon) containers",
+        "Thick borosilicate glass",
+        "Stainless steel drums",
+        "Lead-lined wooden barrels"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The superacid known as 'magic acid' got its name after a sample dissolved what at a 1960s laboratory party?",
+      "options": [
+        "A piece of candle wax",
+        "A gold wedding ring",
+        "A glass beaker",
+        "A small diamond"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "George Olah won the 1994 Nobel Prize in Chemistry for using superacids to study which fleeting species?",
+      "options": [
+        "Carbocations",
+        "Free radicals",
+        "Carbenes",
+        "Enzyme intermediates"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What makes carborane superacids remarkably gentle despite being among the strongest isolable acids?",
+      "options": [
+        "Their conjugate base is extremely stable and unreactive",
+        "They contain no hydrogen at all",
+        "They only exist below minus 200 °C",
+        "They are always diluted in water"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which American biochemist first wrote the equation for buffer pH in 1908, later recast by Hasselbalch?",
+      "options": [
+        "Lawrence Joseph Henderson",
+        "Linus Pauling",
+        "Gilbert N. Lewis",
+        "Irving Langmuir"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "According to the Henderson–Hasselbalch equation, what is the pH when there is ten times more conjugate base than weak acid?",
+      "options": [
+        "One unit above the pKa",
+        "One unit below the pKa",
+        "Ten units above the pKa",
+        "Exactly equal to the pKa"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Within roughly what range around its pKa does a buffer work effectively?",
+      "options": [
+        "About one pH unit either side",
+        "About five pH units either side",
+        "Only at exactly the pKa",
+        "Anywhere from pH 0 to 14"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "When a little strong acid is added to an acetic acid and acetate buffer, what mops up most of the extra hydrogen ions?",
+      "options": [
+        "The acetate ions",
+        "The water molecules",
+        "The sodium ions",
+        "The acetic acid molecules"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Phosphate-buffered saline, common in biology labs, relies on which pair of ions?",
+      "options": [
+        "Dihydrogen phosphate and hydrogen phosphate",
+        "Phosphate and pyrophosphate",
+        "Sulfate and hydrogen sulfate",
+        "Carbonate and bicarbonate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The popular lab buffer Tris is notorious for which drawback?",
+      "options": [
+        "Its pH shifts noticeably with temperature",
+        "It is violently explosive when dry",
+        "It turns bright red in light",
+        "It only works above pH 12"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "HEPES and MES belong to a family of biological buffers named after which biochemist?",
+      "options": [
+        "Norman Good",
+        "Frederick Sanger",
+        "Arthur Kornberg",
+        "Hans Krebs"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The classic indicator litmus is extracted from what?",
+      "options": [
+        "Lichens",
+        "Red cabbage",
+        "Beetroot",
+        "Sea snails"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What colour does blue litmus paper turn when dipped in an acid?",
+      "options": [
+        "Red",
+        "Green",
+        "Yellow",
+        "Purple"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Phenolphthalein, the classic titration indicator, was long sold over the counter as what kind of medicine?",
+      "options": [
+        "A laxative",
+        "A painkiller",
+        "A cough syrup",
+        "A sleeping pill"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What colour is methyl orange in a strongly acidic solution?",
+      "options": [
+        "Red",
+        "Blue",
+        "Green",
+        "Colourless"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which colour does universal indicator show in a neutral solution?",
+      "options": [
+        "Green",
+        "Red",
+        "Violet",
+        "Orange"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Red cabbage juice works as a homemade pH indicator thanks to which pigments?",
+      "options": [
+        "Anthocyanins",
+        "Chlorophylls",
+        "Carotenoids",
+        "Betalains"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In acidic soil, bigleaf hydrangeas tend to produce flowers of which colour?",
+      "options": [
+        "Blue",
+        "Pink",
+        "White",
+        "Yellow"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which metal, more available to roots in acidic soil, turns hydrangea flowers blue?",
+      "options": [
+        "Aluminium",
+        "Iron",
+        "Copper",
+        "Magnesium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which graduated glass tube with a tap is used to deliver the titrant drop by drop during a titration?",
+      "options": [
+        "A burette",
+        "A pipette",
+        "A volumetric flask",
+        "A graduated cylinder"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which German chemist developed the glass electrode with Zygmunt Klemensiewicz in 1909?",
+      "options": [
+        "Fritz Haber",
+        "Walther Nernst",
+        "Wilhelm Ostwald",
+        "Carl Bosch"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Arnold Beckman built his 1934 pH meter to help a chemist measure the acidity of what product?",
+      "options": [
+        "Lemon juice",
+        "Tomato juice",
+        "Milk",
+        "Beer"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Before taking measurements, how is a pH meter normally calibrated?",
+      "options": [
+        "With standard buffer solutions of known pH",
+        "With distilled water only",
+        "With litmus paper",
+        "With a strong acid and a strong base"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Neutralising nitric acid with potassium hydroxide gives which salt, long known as saltpetre?",
+      "options": [
+        "Potassium nitrate",
+        "Potassium chloride",
+        "Sodium nitrate",
+        "Potassium sulfate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Slaked lime, used in mortar and to sweeten acidic soils, is which compound?",
+      "options": [
+        "Calcium hydroxide",
+        "Calcium oxide",
+        "Calcium sulfate",
+        "Calcium carbonate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the active ingredient of classic chalky antacid tablets such as Tums?",
+      "options": [
+        "Calcium carbonate",
+        "Sodium chloride",
+        "Citric acid",
+        "Potassium nitrate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Milk of magnesia, a traditional antacid, is a suspension of which compound?",
+      "options": [
+        "Magnesium hydroxide",
+        "Magnesium sulfate",
+        "Calcium carbonate",
+        "Aluminium chloride"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which colour does universal indicator show in a strongly alkaline solution such as oven cleaner?",
+      "options": [
+        "Violet",
+        "Green",
+        "Red",
+        "Orange"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Formic acid takes its name from the Latin word for which animal?",
+      "options": [
+        "Ant",
+        "Bee",
+        "Wasp",
+        "Spider"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Folk remedies treat bee stings with baking soda and wasp stings with vinegar. What does science say about this?",
+      "options": [
+        "Both venoms are complex mixtures, so neither trick is reliable",
+        "It works because bee venom is purely acidic",
+        "It works because wasp venom is pure ammonia",
+        "The remedies should be swapped round"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Swedish chemist first isolated lactic acid, from sour milk, in 1780?",
+      "options": [
+        "Carl Wilhelm Scheele",
+        "Jöns Jacob Berzelius",
+        "Svante Arrhenius",
+        "Anders Celsius"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Is lactic acid build-up the cause of the muscle soreness felt a day or two after hard exercise?",
+      "options": [
+        "No, lactate is cleared within about an hour",
+        "Yes, it crystallises inside the muscles",
+        "Yes, it lowers blood pH for days",
+        "Only in untrained people"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Acid rain is mainly caused by emissions of which two gases?",
+      "options": [
+        "Sulfur dioxide and nitrogen oxides",
+        "Carbon monoxide and methane",
+        "Ozone and chlorofluorocarbons",
+        "Ammonia and hydrogen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Because natural rain is already slightly acidic, below which pH is rain usually classed as acid rain?",
+      "options": [
+        "Below about 5.6",
+        "Below about 7.0",
+        "Below about 3.0",
+        "Below about 1.0"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Scottish chemist coined the term 'acid rain' in his 1872 book Air and Rain?",
+      "options": [
+        "Robert Angus Smith",
+        "Joseph Black",
+        "William Ramsay",
+        "Alexander Crum Brown"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Acid rain attacking marble statues turns their calcium carbonate into a crust of which mineral?",
+      "options": [
+        "Gypsum",
+        "Quartz",
+        "Halite",
+        "Dolomite"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Power station 'scrubbers' that cut acid rain remove sulfur dioxide from flue gases mainly by reacting it with what?",
+      "options": [
+        "A slurry of limestone or lime",
+        "Pure hydrogen gas",
+        "Activated charcoal",
+        "Liquid nitrogen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The fall of about 0.1 in surface ocean pH since the industrial era means roughly how much more hydrogen ion?",
+      "options": [
+        "About 30% more",
+        "About 3% more",
+        "About 300% more",
+        "About 1,000% more"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Farmers spread ground limestone on their fields mainly to do what?",
+      "options": [
+        "Raise the pH of acidic soil",
+        "Lower the pH of chalky soil",
+        "Add nitrogen for growth",
+        "Kill soil insects"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fruit shrub is famous for needing strongly acidic soil, around pH 4.5 to 5.5?",
+      "options": [
+        "The blueberry",
+        "The fig",
+        "The grapevine",
+        "The olive tree"
+      ],
+      "score": 0,
+      "total": 0
+    }
+  ],
+  "strings": {
+    "fr": [
+      {
+        "inquiry": "Le mot « acide » vient du latin « acidus ». Que signifie « acidus » ?",
+        "options": [
+          "Aigre",
+          "Brûlant",
+          "Odorant",
+          "Dissolvant"
+        ]
+      },
+      {
+        "inquiry": "Le mot « alcali » vient d'un terme arabe désignant quoi ?",
+        "options": [
+          "Les cendres de plantes brûlées",
+          "Les salines du désert",
+          "Les coquillages broyés",
+          "L'urine distillée"
+        ]
+      },
+      {
+        "inquiry": "Quel savant du XVIIe siècle utilisa du sirop de violette pour classer les substances en acides et alcalis selon leur changement de couleur ?",
+        "options": [
+          "Robert Boyle",
+          "Isaac Newton",
+          "Robert Hooke",
+          "Antoine Lavoisier"
+        ]
+      },
+      {
+        "inquiry": "Lavoisier croyait à tort que tout acide contenait quel élément, dont il forma le nom à partir du grec « générateur d'acide » ?",
+        "options": [
+          "L'oxygène",
+          "L'hydrogène",
+          "L'azote",
+          "Le soufre"
+        ]
+      },
+      {
+        "inquiry": "Quel chimiste ébranla vers 1810 la théorie de l'oxygène de Lavoisier en montrant que l'acide muriatique ne contient pas d'oxygène ?",
+        "options": [
+          "Humphry Davy",
+          "John Dalton",
+          "Joseph Priestley",
+          "Michael Faraday"
+        ]
+      },
+      {
+        "inquiry": "Svante Arrhenius exposa d'abord sa théorie de la dissociation ionique dans une thèse de doctorat de 1884, dans quelle université ?",
+        "options": [
+          "L'université d'Uppsala",
+          "L'université de Lund",
+          "L'université de Copenhague",
+          "L'université de Leipzig"
+        ]
+      },
+      {
+        "inquiry": "Comment la thèse d'Arrhenius de 1884 sur la dissociation électrolytique fut-elle d'abord accueillie par ses examinateurs ?",
+        "options": [
+          "Elle n'obtint qu'une mention passable",
+          "Elle reçut les plus hautes distinctions",
+          "Elle fut purement rejetée",
+          "Elle fut classée secret d'État"
+        ]
+      },
+      {
+        "inquiry": "En quelle année Svante Arrhenius reçut-il le prix Nobel de chimie pour sa théorie de la dissociation électrolytique ?",
+        "options": [
+          "En 1903",
+          "En 1895",
+          "En 1911",
+          "En 1921"
+        ]
+      },
+      {
+        "inquiry": "Johannes Brønsted, qui proposa en 1923 la définition des acides par transfert de proton, travaillait dans quel pays ?",
+        "options": [
+          "Le Danemark",
+          "La Suède",
+          "La Norvège",
+          "Les Pays-Bas"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la base conjuguée de l'ion ammonium, NH4+ ?",
+        "options": [
+          "L'ammoniac",
+          "L'ion amidure",
+          "L'acide nitrique",
+          "L'ion nitrate"
+        ]
+      },
+      {
+        "inquiry": "Lorsqu'une molécule d'eau agit comme base de Brønsted, quelle espèce se forme comme son acide conjugué ?",
+        "options": [
+          "L'ion oxonium",
+          "L'ion hydroxyde",
+          "Le peroxyde d'hydrogène",
+          "L'ion oxyde"
+        ]
+      },
+      {
+        "inquiry": "Le trifluorure de bore possède une orbitale vide et accepte volontiers un doublet d'électrons de l'ammoniac. Comment classe-t-on BF3 ?",
+        "options": [
+          "Comme un acide de Lewis",
+          "Comme une base de Lewis",
+          "Comme une base d'Arrhenius",
+          "Comme un acide de Brønsted"
+        ]
+      },
+      {
+        "inquiry": "Comment appelle-t-on une substance, comme l'eau, capable de se comporter soit en acide, soit en base ?",
+        "options": [
+          "Amphotère",
+          "Isotonique",
+          "Hygroscopique",
+          "Déliquescente"
+        ]
+      },
+      {
+        "inquiry": "En quelle année Søren Sørensen introduisit-il l'échelle de pH ?",
+        "options": [
+          "En 1909",
+          "En 1869",
+          "En 1923",
+          "En 1934"
+        ]
+      },
+      {
+        "inquiry": "Dans quelle institution, financée par une brasserie, Søren Sørensen conçut-il l'échelle de pH ?",
+        "options": [
+          "Le laboratoire Carlsberg",
+          "L'Institut Pasteur",
+          "Le laboratoire de recherche Guinness",
+          "L'Institut Kaiser-Wilhelm"
+        ]
+      },
+      {
+        "inquiry": "Qu'étudiait Sørensen lorsqu'il eut besoin d'un moyen pratique d'exprimer la concentration en ions hydrogène ?",
+        "options": [
+          "L'effet de l'acidité sur les enzymes et les protéines",
+          "La transformation du sucre en alcool par la levure",
+          "La corrosion des cuves de brassage en cuivre",
+          "L'origine de la couleur des bières brunes"
+        ]
+      },
+      {
+        "inquiry": "Le « p » de pH est souvent présenté comme signifiant quelle notion, bien que Sørensen ne l'ait jamais clairement expliqué ?",
+        "options": [
+          "La puissance, comme dans puissance de dix",
+          "Le proton, comme le noyau d'hydrogène",
+          "La pureté, comme l'eau pure",
+          "La pression, comme celle d'un gaz"
+        ]
+      },
+      {
+        "inquiry": "Dans l'eau pure à 25 °C, quelle est la concentration en ions hydrogène (oxonium) ?",
+        "options": [
+          "Environ 10⁻⁷ mole par litre",
+          "Environ 10⁻¹⁴ mole par litre",
+          "Environ 10⁻¹ mole par litre",
+          "Environ 10⁻³ mole par litre"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la valeur du produit ionique de l'eau, Ke, à 25 °C ?",
+        "options": [
+          "Environ 10⁻¹⁴",
+          "Environ 10⁻⁷",
+          "Environ 10⁻¹",
+          "Environ 10⁻²⁸"
+        ]
+      },
+      {
+        "inquiry": "À 25 °C, une solution a un pOH de 3. Quel est son pH ?",
+        "options": [
+          "Un pH de 11",
+          "Un pH de 3",
+          "Un pH de 7",
+          "Un pH de 17"
+        ]
+      },
+      {
+        "inquiry": "De l'eau pure chauffée à 100 °C a un pH d'environ 6,1. Qu'est-ce que cela nous apprend ?",
+        "options": [
+          "Elle reste neutre ; le pH neutre baisse quand l'eau chauffe",
+          "Elle est devenue acide à cause de la vapeur",
+          "Elle a absorbé du dioxyde de carbone de l'air",
+          "L'échelle de pH cesse de fonctionner au-delà de 50 °C"
+        ]
+      },
+      {
+        "inquiry": "Pourquoi le produit ionique de l'eau, Ke, augmente-t-il lorsque la température s'élève ?",
+        "options": [
+          "L'autoprotolyse de l'eau est endothermique",
+          "L'eau chaude dissout plus de dioxyde de carbone",
+          "Les ions hydroxyde se décomposent à la chaleur",
+          "Les liaisons hydrogène se renforcent"
+        ]
+      },
+      {
+        "inquiry": "Quelle que soit la dilution d'acide chlorhydrique dans de l'eau pure, de quel pH se rapproche-t-il ?",
+        "options": [
+          "Un peu moins de 7, jamais au-dessus",
+          "Exactement 0",
+          "Environ 14",
+          "Il augmente sans limite"
+        ]
+      },
+      {
+        "inquiry": "L'acide des batteries de voiture est une solution de quel acide ?",
+        "options": [
+          "L'acide sulfurique",
+          "L'acide chlorhydrique",
+          "L'acide nitrique",
+          "L'acide phosphorique"
+        ]
+      },
+      {
+        "inquiry": "Quel acide donne au jus de citron l'essentiel de son acidité ?",
+        "options": [
+          "L'acide citrique",
+          "L'acide malique",
+          "L'acide tartrique",
+          "L'acide oxalique"
+        ]
+      },
+      {
+        "inquiry": "Le vinaigre de table ordinaire contient environ quel pourcentage d'acide acétique ?",
+        "options": [
+          "Environ 5 %",
+          "Environ 25 %",
+          "Environ 50 %",
+          "Environ 0,1 %"
+        ]
+      },
+      {
+        "inquiry": "Quel acide donne à de nombreux sodas au cola leur piquant acidulé ?",
+        "options": [
+          "L'acide phosphorique",
+          "L'acide sulfurique",
+          "L'acide formique",
+          "L'acide chlorhydrique"
+        ]
+      },
+      {
+        "inquiry": "Le café noir a généralement un pH d'environ combien ?",
+        "options": [
+          "Environ 5",
+          "Environ 2",
+          "Environ 8",
+          "Environ 11"
+        ]
+      },
+      {
+        "inquiry": "Comment décrire au mieux le lait de vache frais sur l'échelle de pH ?",
+        "options": [
+          "Très légèrement acide, environ 6,7",
+          "Fortement acide, environ 3",
+          "Légèrement basique, environ 8,5",
+          "Fortement basique, environ 11"
+        ]
+      },
+      {
+        "inquiry": "L'eau de Javel ménagère est une solution basique de quel composé ?",
+        "options": [
+          "L'hypochlorite de sodium",
+          "Le chlorure de sodium",
+          "Le bicarbonate de sodium",
+          "Le carbonate de calcium"
+        ]
+      },
+      {
+        "inquiry": "Les nettoyants puissants pour four reposent généralement sur quelle base forte ?",
+        "options": [
+          "L'hydroxyde de sodium",
+          "L'hydroxyde de magnésium",
+          "Le carbonate de calcium",
+          "Le chlorure d'ammonium"
+        ]
+      },
+      {
+        "inquiry": "Dissoudre des cristaux de soude (carbonate de sodium) dans l'eau donne une solution de quelle nature ?",
+        "options": [
+          "Nettement basique",
+          "Fortement acide",
+          "Exactement neutre",
+          "Légèrement acide"
+        ]
+      },
+      {
+        "inquiry": "La crème de tartre, utilisée en pâtisserie, est un sel de quel acide présent dans le raisin et le vin ?",
+        "options": [
+          "L'acide tartrique",
+          "L'acide citrique",
+          "L'acide ascorbique",
+          "L'acide acétique"
+        ]
+      },
+      {
+        "inquiry": "La peau humaine saine porte un « manteau acide ». Quel est son pH de surface typique ?",
+        "options": [
+          "Environ 5",
+          "Environ 7,4",
+          "Environ 9",
+          "Environ 2"
+        ]
+      },
+      {
+        "inquiry": "Quelle plage de pH recommande-t-on habituellement pour l'eau des piscines ?",
+        "options": [
+          "Légèrement basique, environ 7,2 à 7,8",
+          "Nettement acide, environ 5 à 6",
+          "Fortement basique, environ 9 à 10",
+          "Fortement acide, environ 3 à 4"
+        ]
+      },
+      {
+        "inquiry": "Pour une conserve maison sûre, les aliments sont dits « très acides » quand leur pH est inférieur ou égal à quel seuil, lié à la bactérie du botulisme ?",
+        "options": [
+          "Environ pH 4,6",
+          "Environ pH 7,0",
+          "Environ pH 6,2",
+          "Environ pH 2,0"
+        ]
+      },
+      {
+        "inquiry": "Pourquoi les bases fortes comme la soude caustique paraissent-elles glissantes entre les doigts ?",
+        "options": [
+          "Elles transforment le sébum en savon",
+          "Elles forment une pellicule de gel sur la peau",
+          "Elles font libérer de l'eau à la peau",
+          "Elles font fondre la couche externe de la peau"
+        ]
+      },
+      {
+        "inquiry": "Lequel de ces acides est un acide fort, entièrement ionisé dans l'eau ?",
+        "options": [
+          "L'acide nitrique",
+          "L'acide acétique",
+          "L'acide citrique",
+          "L'acide carbonique"
+        ]
+      },
+      {
+        "inquiry": "Quel halogénure d'hydrogène, contrairement à ses voisins plus lourds, n'est qu'un acide faible dans l'eau ?",
+        "options": [
+          "Le fluorure d'hydrogène",
+          "Le chlorure d'hydrogène",
+          "Le bromure d'hydrogène",
+          "L'iodure d'hydrogène"
+        ]
+      },
+      {
+        "inquiry": "Pourquoi les acides chlorhydrique, bromhydrique et iodhydrique semblent-ils tous aussi forts dans l'eau ?",
+        "options": [
+          "L'eau les convertit tous entièrement en ions oxonium",
+          "Ils ont tous la même masse molaire",
+          "Chacun libère exactement deux protons",
+          "Leurs ions halogénure réagissent avec l'eau"
+        ]
+      },
+      {
+        "inquiry": "Qu'est-ce qui donne à l'eau minérale gazeuse sa légère acidité ?",
+        "options": [
+          "L'acide carbonique issu du CO2 dissous",
+          "L'acide sulfurique des roches volcaniques",
+          "L'acide citrique ajouté pour le goût",
+          "L'acide nitrique produit par la foudre"
+        ]
+      },
+      {
+        "inquiry": "Combien de protons chaque molécule d'acide citrique peut-elle céder ?",
+        "options": [
+          "Trois",
+          "Un",
+          "Deux",
+          "Quatre"
+        ]
+      },
+      {
+        "inquiry": "L'acide acétique, l'acide du vinaigre, a un pKa d'environ combien ?",
+        "options": [
+          "Environ 4,8",
+          "Environ 1,2",
+          "Environ 9,2",
+          "Environ 12,5"
+        ]
+      },
+      {
+        "inquiry": "Ajouter de l'acétate de sodium à une solution d'acide acétique réduit l'ionisation de l'acide. Comment appelle-t-on cela ?",
+        "options": [
+          "L'effet d'ion commun",
+          "L'effet nivelant",
+          "Le relargage",
+          "L'effet Tyndall"
+        ]
+      },
+      {
+        "inquiry": "Quel mécanisme explique le déplacement exceptionnellement rapide des ions hydrogène dans l'eau, par sauts de molécule en molécule ?",
+        "options": [
+          "Le mécanisme de Grotthuss",
+          "Le procédé Haber-Bosch",
+          "L'effet Bohr",
+          "L'effet Joule-Thomson"
+        ]
+      },
+      {
+        "inquiry": "Neutraliser n'importe quel acide fort par n'importe quelle base forte libère environ quelle quantité de chaleur par mole d'eau formée ?",
+        "options": [
+          "Environ 57 kilojoules",
+          "Environ 5 kilojoules",
+          "Environ 570 kilojoules",
+          "Environ 2 kilojoules"
+        ]
+      },
+      {
+        "inquiry": "Pourquoi, pour diluer de l'acide sulfurique concentré, faut-il verser l'acide dans l'eau et jamais l'eau dans l'acide ?",
+        "options": [
+          "Le mélange dégage tant de chaleur que l'eau versée peut bouillir et gicler",
+          "L'eau transforme l'acide en gaz toxique",
+          "L'acide gèlerait sinon",
+          "L'eau en surface ferait exploser l'acide"
+        ]
+      },
+      {
+        "inquiry": "De l'acide sulfurique concentré versé sur du sucre produit une colonne noire qui s'élève. De quoi est-elle faite ?",
+        "options": [
+          "De carbone",
+          "De soufre",
+          "D'oxyde de fer",
+          "De sulfate calciné"
+        ]
+      },
+      {
+        "inquiry": "Sous quel ancien nom l'acide sulfurique concentré était-il connu des alchimistes et des premiers chimistes ?",
+        "options": [
+          "L'huile de vitriol",
+          "L'esprit de sel",
+          "L'eau-forte",
+          "Le beurre d'antimoine"
+        ]
+      },
+      {
+        "inquiry": "L'acide chlorhydrique vendu pour nettoyer la maçonnerie porte encore souvent quel ancien nom ?",
+        "options": [
+          "L'acide muriatique",
+          "L'acide prussique",
+          "L'huile de vitriol",
+          "L'eau-forte"
+        ]
+      },
+      {
+        "inquiry": "L'acide fluorhydrique est chimiquement un acide faible. Pourquoi est-il pourtant l'un des plus dangereux à renverser sur la peau ?",
+        "options": [
+          "Il pénètre profondément et capte le calcium",
+          "Il s'enflamme spontanément à l'air",
+          "Il est fortement radioactif",
+          "Il gèle la peau instantanément"
+        ]
+      },
+      {
+        "inquiry": "Quel gel constitue le traitement de premiers secours de référence pour les brûlures à l'acide fluorhydrique ?",
+        "options": [
+          "Le gel de gluconate de calcium",
+          "Le gel d'aloe vera",
+          "La pâte de bicarbonate de sodium",
+          "La crème de sulfadiazine argentique"
+        ]
+      },
+      {
+        "inquiry": "Quel acide est célèbre pour graver le verre, un usage exploité pour les motifs dépolis et dans l'industrie des puces ?",
+        "options": [
+          "L'acide fluorhydrique",
+          "L'acide chlorhydrique",
+          "L'acide nitrique",
+          "L'acide sulfurique"
+        ]
+      },
+      {
+        "inquiry": "L'eau régale est un mélange d'acide nitrique concentré et de quel autre acide ?",
+        "options": [
+          "L'acide chlorhydrique",
+          "L'acide sulfurique",
+          "L'acide acétique",
+          "L'acide phosphorique"
+        ]
+      },
+      {
+        "inquiry": "L'eau régale doit son nom à sa capacité à dissoudre quel « roi des métaux » ?",
+        "options": [
+          "L'or",
+          "L'argent",
+          "L'iridium",
+          "Le titane"
+        ]
+      },
+      {
+        "inquiry": "En 1940, quel chimiste hongrois dissolvit deux médailles Nobel dans de l'eau régale pour les cacher aux nazis à Copenhague ?",
+        "options": [
+          "George de Hevesy",
+          "Leó Szilárd",
+          "Eugene Wigner",
+          "Albert Szent-Györgyi"
+        ]
+      },
+      {
+        "inquiry": "Les médailles Nobel de qui furent dissoutes dans de l'eau régale à l'institut de Niels Bohr en 1940 ?",
+        "options": [
+          "Max von Laue et James Franck",
+          "Albert Einstein et Max Planck",
+          "Werner Heisenberg et Max Born",
+          "Otto Hahn et Walther Nernst"
+        ]
+      },
+      {
+        "inquiry": "Qu'advint-il de l'or des médailles Nobel dissoutes après la Seconde Guerre mondiale ?",
+        "options": [
+          "Il fut récupéré et les médailles refondues",
+          "Il fut vendu pour aider des savants réfugiés",
+          "Il fut perdu quand le flacon se brisa",
+          "Il fut enterré sous l'institut"
+        ]
+      },
+      {
+        "inquiry": "Un superacide est conventionnellement défini comme un acide plus fort que quoi ?",
+        "options": [
+          "L'acide sulfurique pur",
+          "L'acide chlorhydrique concentré",
+          "L'acide acétique glacial",
+          "Le suc gastrique"
+        ]
+      },
+      {
+        "inquiry": "L'acide fluoroantimonique, le plus fort des superacides connus, est obtenu en combinant le fluorure d'hydrogène avec quel composé ?",
+        "options": [
+          "Le pentafluorure d'antimoine",
+          "Le trifluorure de bore",
+          "Le trioxyde de soufre",
+          "Le pentachlorure de phosphore"
+        ]
+      },
+      {
+        "inquiry": "Comme l'acide fluoroantimonique attaque le verre, dans quel type de récipient le conserve-t-on habituellement ?",
+        "options": [
+          "Des récipients en PTFE (téflon)",
+          "Du verre borosilicaté épais",
+          "Des fûts en acier inoxydable",
+          "Des tonneaux de bois doublés de plomb"
+        ]
+      },
+      {
+        "inquiry": "Le superacide appelé « acide magique » doit son nom au fait qu'un échantillon dissolvit quoi lors d'une fête de laboratoire dans les années 1960 ?",
+        "options": [
+          "Un morceau de bougie",
+          "Une alliance en or",
+          "Un bécher en verre",
+          "Un petit diamant"
+        ]
+      },
+      {
+        "inquiry": "George Olah reçut le prix Nobel de chimie 1994 pour avoir étudié, grâce aux superacides, quelles espèces fugaces ?",
+        "options": [
+          "Les carbocations",
+          "Les radicaux libres",
+          "Les carbènes",
+          "Les intermédiaires enzymatiques"
+        ]
+      },
+      {
+        "inquiry": "Qu'est-ce qui rend les superacides carboranes remarquablement doux bien qu'ils soient parmi les acides isolables les plus forts ?",
+        "options": [
+          "Leur base conjuguée est extrêmement stable et peu réactive",
+          "Ils ne contiennent aucun hydrogène",
+          "Ils n'existent qu'en dessous de moins 200 °C",
+          "Ils sont toujours dilués dans l'eau"
+        ]
+      },
+      {
+        "inquiry": "Quel biochimiste américain écrivit le premier, en 1908, l'équation du pH des tampons, reformulée plus tard par Hasselbalch ?",
+        "options": [
+          "Lawrence Joseph Henderson",
+          "Linus Pauling",
+          "Gilbert N. Lewis",
+          "Irving Langmuir"
+        ]
+      },
+      {
+        "inquiry": "D'après l'équation de Henderson-Hasselbalch, quel est le pH lorsqu'il y a dix fois plus de base conjuguée que d'acide faible ?",
+        "options": [
+          "Une unité au-dessus du pKa",
+          "Une unité en dessous du pKa",
+          "Dix unités au-dessus du pKa",
+          "Exactement égal au pKa"
+        ]
+      },
+      {
+        "inquiry": "Dans quelle plage approximative autour de son pKa un tampon est-il efficace ?",
+        "options": [
+          "Environ une unité de pH de part et d'autre",
+          "Environ cinq unités de pH de part et d'autre",
+          "Uniquement au pKa exact",
+          "N'importe où de pH 0 à 14"
+        ]
+      },
+      {
+        "inquiry": "Lorsqu'on ajoute un peu d'acide fort à un tampon acide acétique-acétate, qu'est-ce qui capte l'essentiel des ions hydrogène supplémentaires ?",
+        "options": [
+          "Les ions acétate",
+          "Les molécules d'eau",
+          "Les ions sodium",
+          "Les molécules d'acide acétique"
+        ]
+      },
+      {
+        "inquiry": "Le tampon phosphate salin, courant dans les laboratoires de biologie, repose sur quel couple d'ions ?",
+        "options": [
+          "Le dihydrogénophosphate et l'hydrogénophosphate",
+          "Le phosphate et le pyrophosphate",
+          "Le sulfate et l'hydrogénosulfate",
+          "Le carbonate et le bicarbonate"
+        ]
+      },
+      {
+        "inquiry": "Le tampon de laboratoire Tris, très utilisé, est connu pour quel défaut ?",
+        "options": [
+          "Son pH varie nettement avec la température",
+          "Il explose violemment une fois sec",
+          "Il vire au rouge vif à la lumière",
+          "Il ne fonctionne qu'au-dessus de pH 12"
+        ]
+      },
+      {
+        "inquiry": "HEPES et MES appartiennent à une famille de tampons biologiques portant le nom de quel biochimiste ?",
+        "options": [
+          "Norman Good",
+          "Frederick Sanger",
+          "Arthur Kornberg",
+          "Hans Krebs"
+        ]
+      },
+      {
+        "inquiry": "Le tournesol, indicateur classique, est extrait de quoi ?",
+        "options": [
+          "De lichens",
+          "Du chou rouge",
+          "De la betterave",
+          "D'escargots de mer"
+        ]
+      },
+      {
+        "inquiry": "De quelle couleur devient le papier de tournesol bleu trempé dans un acide ?",
+        "options": [
+          "Rouge",
+          "Vert",
+          "Jaune",
+          "Violet"
+        ]
+      },
+      {
+        "inquiry": "La phénolphtaléine, indicateur classique de titrage, fut longtemps vendue sans ordonnance comme quel type de médicament ?",
+        "options": [
+          "Un laxatif",
+          "Un antidouleur",
+          "Un sirop contre la toux",
+          "Un somnifère"
+        ]
+      },
+      {
+        "inquiry": "De quelle couleur est l'hélianthine (méthylorange) dans une solution fortement acide ?",
+        "options": [
+          "Rouge",
+          "Bleue",
+          "Verte",
+          "Incolore"
+        ]
+      },
+      {
+        "inquiry": "Quelle couleur l'indicateur universel prend-il dans une solution neutre ?",
+        "options": [
+          "Vert",
+          "Rouge",
+          "Violet",
+          "Orange"
+        ]
+      },
+      {
+        "inquiry": "Le jus de chou rouge sert d'indicateur de pH maison grâce à quels pigments ?",
+        "options": [
+          "Les anthocyanes",
+          "Les chlorophylles",
+          "Les caroténoïdes",
+          "Les bétalaïnes"
+        ]
+      },
+      {
+        "inquiry": "Dans un sol acide, les hortensias à grandes feuilles ont tendance à produire des fleurs de quelle couleur ?",
+        "options": [
+          "Bleue",
+          "Rose",
+          "Blanche",
+          "Jaune"
+        ]
+      },
+      {
+        "inquiry": "Quel métal, plus accessible aux racines dans un sol acide, fait bleuir les fleurs d'hortensia ?",
+        "options": [
+          "L'aluminium",
+          "Le fer",
+          "Le cuivre",
+          "Le magnésium"
+        ]
+      },
+      {
+        "inquiry": "Quel tube de verre gradué muni d'un robinet sert à verser le réactif titrant goutte à goutte lors d'un titrage ?",
+        "options": [
+          "Une burette",
+          "Une pipette",
+          "Une fiole jaugée",
+          "Une éprouvette graduée"
+        ]
+      },
+      {
+        "inquiry": "Quel chimiste allemand mit au point l'électrode de verre avec Zygmunt Klemensiewicz en 1909 ?",
+        "options": [
+          "Fritz Haber",
+          "Walther Nernst",
+          "Wilhelm Ostwald",
+          "Carl Bosch"
+        ]
+      },
+      {
+        "inquiry": "Arnold Beckman construisit son pH-mètre de 1934 pour aider un chimiste à mesurer l'acidité de quel produit ?",
+        "options": [
+          "Le jus de citron",
+          "Le jus de tomate",
+          "Le lait",
+          "La bière"
+        ]
+      },
+      {
+        "inquiry": "Avant de mesurer, comment étalonne-t-on normalement un pH-mètre ?",
+        "options": [
+          "Avec des solutions tampons étalons de pH connu",
+          "Avec de l'eau distillée seulement",
+          "Avec du papier de tournesol",
+          "Avec un acide fort et une base forte"
+        ]
+      },
+      {
+        "inquiry": "Neutraliser l'acide nitrique par l'hydroxyde de potassium donne quel sel, connu de longue date sous le nom de salpêtre ?",
+        "options": [
+          "Le nitrate de potassium",
+          "Le chlorure de potassium",
+          "Le nitrate de sodium",
+          "Le sulfate de potassium"
+        ]
+      },
+      {
+        "inquiry": "La chaux éteinte, utilisée dans le mortier et pour amender les sols acides, est quel composé ?",
+        "options": [
+          "L'hydroxyde de calcium",
+          "L'oxyde de calcium",
+          "Le sulfate de calcium",
+          "Le carbonate de calcium"
+        ]
+      },
+      {
+        "inquiry": "Quel est le principe actif des comprimés antiacides crayeux classiques comme Tums ?",
+        "options": [
+          "Le carbonate de calcium",
+          "Le chlorure de sodium",
+          "L'acide citrique",
+          "Le nitrate de potassium"
+        ]
+      },
+      {
+        "inquiry": "Le lait de magnésie, antiacide traditionnel, est une suspension de quel composé ?",
+        "options": [
+          "L'hydroxyde de magnésium",
+          "Le sulfate de magnésium",
+          "Le carbonate de calcium",
+          "Le chlorure d'aluminium"
+        ]
+      },
+      {
+        "inquiry": "Quelle couleur l'indicateur universel prend-il dans une solution fortement basique comme un nettoyant pour four ?",
+        "options": [
+          "Violet",
+          "Vert",
+          "Rouge",
+          "Orange"
+        ]
+      },
+      {
+        "inquiry": "L'acide formique tire son nom du mot latin désignant quel animal ?",
+        "options": [
+          "La fourmi",
+          "L'abeille",
+          "La guêpe",
+          "L'araignée"
+        ]
+      },
+      {
+        "inquiry": "Des remèdes populaires traitent les piqûres d'abeille au bicarbonate et celles de guêpe au vinaigre. Qu'en dit la science ?",
+        "options": [
+          "Les deux venins sont des mélanges complexes ; aucune astuce n'est fiable",
+          "Cela marche car le venin d'abeille est purement acide",
+          "Cela marche car le venin de guêpe est de l'ammoniac pur",
+          "Il faudrait inverser les remèdes"
+        ]
+      },
+      {
+        "inquiry": "Quel chimiste suédois isola le premier l'acide lactique, à partir de lait aigre, en 1780 ?",
+        "options": [
+          "Carl Wilhelm Scheele",
+          "Jöns Jacob Berzelius",
+          "Svante Arrhenius",
+          "Anders Celsius"
+        ]
+      },
+      {
+        "inquiry": "L'accumulation d'acide lactique est-elle la cause des courbatures ressenties un ou deux jours après un effort intense ?",
+        "options": [
+          "Non, le lactate est éliminé en une heure environ",
+          "Oui, il cristallise dans les muscles",
+          "Oui, il abaisse le pH sanguin pendant des jours",
+          "Seulement chez les personnes non entraînées"
+        ]
+      },
+      {
+        "inquiry": "Les pluies acides sont principalement causées par les émissions de quels deux gaz ?",
+        "options": [
+          "Le dioxyde de soufre et les oxydes d'azote",
+          "Le monoxyde de carbone et le méthane",
+          "L'ozone et les chlorofluorocarbures",
+          "L'ammoniac et l'hydrogène"
+        ]
+      },
+      {
+        "inquiry": "La pluie naturelle étant déjà légèrement acide, en dessous de quel pH parle-t-on généralement de pluie acide ?",
+        "options": [
+          "En dessous d'environ 5,6",
+          "En dessous d'environ 7,0",
+          "En dessous d'environ 3,0",
+          "En dessous d'environ 1,0"
+        ]
+      },
+      {
+        "inquiry": "Quel chimiste écossais forgea l'expression « pluie acide » dans son livre Air and Rain de 1872 ?",
+        "options": [
+          "Robert Angus Smith",
+          "Joseph Black",
+          "William Ramsay",
+          "Alexander Crum Brown"
+        ]
+      },
+      {
+        "inquiry": "Les pluies acides attaquant les statues de marbre transforment leur carbonate de calcium en une croûte de quel minéral ?",
+        "options": [
+          "Le gypse",
+          "Le quartz",
+          "La halite",
+          "La dolomite"
+        ]
+      },
+      {
+        "inquiry": "Les « laveurs » des centrales qui réduisent les pluies acides éliminent le dioxyde de soufre des fumées surtout en le faisant réagir avec quoi ?",
+        "options": [
+          "Une bouillie de calcaire ou de chaux",
+          "De l'hydrogène pur",
+          "Du charbon actif",
+          "De l'azote liquide"
+        ]
+      },
+      {
+        "inquiry": "La baisse d'environ 0,1 du pH des eaux océaniques de surface depuis l'ère industrielle correspond à environ combien d'ions hydrogène en plus ?",
+        "options": [
+          "Environ 30 % de plus",
+          "Environ 3 % de plus",
+          "Environ 300 % de plus",
+          "Environ 1 000 % de plus"
+        ]
+      },
+      {
+        "inquiry": "Les agriculteurs épandent du calcaire broyé sur leurs champs principalement dans quel but ?",
+        "options": [
+          "Relever le pH d'un sol acide",
+          "Abaisser le pH d'un sol calcaire",
+          "Apporter de l'azote",
+          "Tuer les insectes du sol"
+        ]
+      },
+      {
+        "inquiry": "Quel arbuste fruitier est célèbre pour exiger un sol très acide, autour de pH 4,5 à 5,5 ?",
+        "options": [
+          "Le myrtillier",
+          "Le figuier",
+          "La vigne",
+          "L'olivier"
+        ]
+      }
+    ]
+  }
+}

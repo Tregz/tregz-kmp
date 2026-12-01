@@ -71,22 +71,25 @@ private val Variants = List(LAYERS + 1) { layer ->
  * [progress] is read inside the draw phase, so a looping 0..1 value animates the ring without
  * recomposition. Each band is phase-shifted by its depth, which gives a ripple across the ring.
  */
-fun Modifier.goldBackdrop(progress: () -> Float = { 0f }): Modifier = drawBehind {
-    val scale = max(size.width, size.height) / VIEWPORT
+fun Modifier.goldBackdrop(progress: () -> Float = { 0f }): Modifier {
+    // One Path per modifier instance, reset per band, instead of a new one on every frame.
     val path = Path().apply { fillType = PathFillType.EvenOdd }
-    val angle = progress() * 2f * PI.toFloat()
-    withTransform({
-        translate(size.width / 2f, size.height / 2f)
-        scale(scale, scale, pivot = Offset.Zero)
-    }) {
-        for (layer in 0 until LAYERS) {
-            val depth = layer / (LAYERS - 1f)
-            val phase = angle - depth * 2f * PI.toFloat()
-            val radius = lerpFloat(OUTER_RADIUS, INNER_RADIUS + 1.5f, depth) * (1f + BREATH * sin(phase))
-            path.reset()
-            path.octagon(radius, WOBBLE_DEGREES * sin(phase), Variants[layer])
-            path.octagon(INNER_RADIUS, 0f, Variants[LAYERS])
-            drawPath(path, Variants[layer].color)
+    return drawBehind {
+        val scale = max(size.width, size.height) / VIEWPORT
+        val angle = progress() * 2f * PI.toFloat()
+        withTransform({
+            translate(size.width / 2f, size.height / 2f)
+            scale(scale, scale, pivot = Offset.Zero)
+        }) {
+            for (layer in 0 until LAYERS) {
+                val depth = layer / (LAYERS - 1f)
+                val phase = angle - depth * 2f * PI.toFloat()
+                val radius = lerpFloat(OUTER_RADIUS, INNER_RADIUS + 1.5f, depth) * (1f + BREATH * sin(phase))
+                path.reset()
+                path.octagon(radius, WOBBLE_DEGREES * sin(phase), Variants[layer])
+                path.octagon(INNER_RADIUS, 0f, Variants[LAYERS])
+                drawPath(path, Variants[layer].color)
+            }
         }
     }
 }
@@ -110,15 +113,10 @@ private fun lerpFloat(start: Float, stop: Float, fraction: Float) = start + (sto
 
 private fun Path.octagon(radius: Float, rotationDegrees: Float, variant: Variant) {
     val offset = (rotationDegrees + variant.tilt) * PI.toFloat() / 180f
-    fun vertex(index: Int): Offset {
-        val theta = offset + (index * 2f * PI.toFloat() / VERTICES) - PI.toFloat() / 2f
-        val length = radius + variant.radius[index]
-        return Offset(length * cos(theta), length * sin(theta))
-    }
     for (index in 0 until VERTICES) {
-        val previous = vertex((index + VERTICES - 1) % VERTICES)
-        val corner = vertex(index)
-        val next = vertex((index + 1) % VERTICES)
+        val previous = vertex(radius, offset, variant, (index + VERTICES - 1) % VERTICES)
+        val corner = vertex(radius, offset, variant, index)
+        val next = vertex(radius, offset, variant, (index + 1) % VERTICES)
         val entry = Offset(
             corner.x + (previous.x - corner.x) * variant.corner,
             corner.y + (previous.y - corner.y) * variant.corner
@@ -131,4 +129,10 @@ private fun Path.octagon(radius: Float, rotationDegrees: Float, variant: Variant
         quadraticTo(corner.x, corner.y, exit.x, exit.y)
     }
     close()
+}
+
+private fun vertex(radius: Float, offset: Float, variant: Variant, index: Int): Offset {
+    val theta = offset + (index * 2f * PI.toFloat() / VERTICES) - PI.toFloat() / 2f
+    val length = radius + variant.radius[index]
+    return Offset(length * cos(theta), length * sin(theta))
 }

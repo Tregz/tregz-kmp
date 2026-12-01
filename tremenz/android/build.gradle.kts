@@ -8,14 +8,18 @@ kotlin {
     jvmToolchain(17)
     android {
         namespace = "com.tregz.tremenz.android"
-        compileSdk = libs.versions.android.compileSdk.get().toInt()
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 1
+            }
+        }
 
         defaultConfig {
             applicationId = "com.tregz.tremenz.android"
-            minSdk = libs.versions.android.minSdk.get().toInt()
-            targetSdk = libs.versions.android.compileSdk.get().toInt()
-            versionCode = 1
-            versionName = "1.1.1"
+            minSdk = 26
+            targetSdk = 37
+            versionCode = 20261123
+            versionName = "1.1.0"
 
             testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         }
@@ -23,7 +27,7 @@ kotlin {
         buildTypes {
             release {
                 optimization {
-                    enable = false
+                    enable = true
                 }
             }
         }
@@ -44,6 +48,7 @@ kotlin {
         implementation(libs.androidx.appcompat)
         implementation(libs.androidx.compose.material3)
         implementation(libs.androidx.compose.ui)
+        implementation(libs.androidx.compose.ui.tooling.preview)
         implementation(libs.androidx.compose.ui.graphics)
         implementation(libs.androidx.core.ktx)
         implementation(libs.androidx.lifecycle.runtime.ktx)
@@ -51,7 +56,6 @@ kotlin {
         // Firebase
         implementation(libs.google.firebase.analytics)
         implementation(libs.google.firebase.auth)
-        implementation(libs.firebase.appcheck.debug)
 
         // Cast
         implementation(libs.google.play.services.cast.framework)
@@ -62,6 +66,7 @@ kotlin {
         androidTestImplementation(libs.androidx.compose.ui.test.junit4)
         androidTestImplementation(libs.androidx.espresso.core)
         androidTestImplementation(libs.androidx.junit)
+        debugImplementation(libs.firebase.appcheck.debug)
         debugImplementation(libs.androidx.compose.ui.test.manifest)
         debugImplementation(libs.androidx.compose.ui.tooling)
     }

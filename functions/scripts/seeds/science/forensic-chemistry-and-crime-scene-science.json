@@ -1,0 +1,2018 @@
+{
+  "name": "Forensic Chemistry & Crime Scene Science",
+  "nameFr": "Chimie Médico-Légale et Sciences Criminelles",
+  "slug": "forensic-chemistry-and-crime-scene-science",
+  "category": "science",
+  "tags": [
+    "forensics",
+    "chemistry"
+  ],
+  "popular": true,
+  "created_at": "2026-11-21T02:49:09.936Z",
+  "questions": [
+    {
+      "inquiry": "Edmond Locard's maxim that \"every contact leaves a trace\" is known as which principle?",
+      "options": [
+        "The exchange principle",
+        "The uncertainty principle",
+        "The precautionary principle",
+        "The equivalence principle"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which French city did Edmond Locard open one of the first police crime laboratories in 1910?",
+      "options": [
+        "Lyon",
+        "Paris",
+        "Marseille",
+        "Bordeaux"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which French professor of legal medicine, Locard's mentor, linked a bullet to a gun barrel by its grooves in 1889?",
+      "options": [
+        "Alexandre Lacassagne",
+        "Paul Brouardel",
+        "Ambroise Tardieu",
+        "Claude Bernard"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Paris police official devised an identification system based on precise body measurements in the 1880s?",
+      "options": [
+        "Alphonse Bertillon",
+        "Eugène François Vidocq",
+        "Louis Lépine",
+        "Gustave Macé"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Austrian jurist, author of a famous 1893 handbook for investigating magistrates, is credited with founding criminalistics?",
+      "options": [
+        "Hans Gross",
+        "Cesare Lombroso",
+        "Richard von Krafft-Ebing",
+        "Rudolf Virchow"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which 13th-century Chinese official wrote one of the earliest known manuals of forensic medicine, often translated as \"Washing Away of Wrongs\"?",
+      "options": [
+        "Song Ci",
+        "Bao Zheng",
+        "Shen Kuo",
+        "Zhu Xi"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Scottish physician working in Tokyo suggested in an 1880 letter to Nature that fingerprints could identify criminals?",
+      "options": [
+        "Henry Faulds",
+        "Joseph Bell",
+        "Arthur Conan Doyle",
+        "John Snow"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Victorian polymath published the book Finger Prints in 1892, arguing that prints are unique and permanent?",
+      "options": [
+        "Francis Galton",
+        "Charles Darwin",
+        "Karl Pearson",
+        "Thomas Henry Huxley"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fingerprint classification, devised in British India, was adopted by Scotland Yard in 1901?",
+      "options": [
+        "The Henry system",
+        "The Bertillon system",
+        "The Vucetich system",
+        "The Purkinje system"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which country did Juan Vucetich's fingerprint files help solve the 1892 Francisca Rojas murder case?",
+      "options": [
+        "Argentina",
+        "Chile",
+        "Uruguay",
+        "Spain"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which is the most common of the three basic fingerprint pattern types?",
+      "options": [
+        "The loop",
+        "The whorl",
+        "The arch",
+        "The tented arch"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which basic fingerprint pattern is the rarest, found on only about 5% of fingers?",
+      "options": [
+        "The arch",
+        "The loop",
+        "The whorl",
+        "The double loop"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What do examiners call the point where a single friction ridge splits into two?",
+      "options": [
+        "A bifurcation",
+        "A ridge ending",
+        "A core",
+        "An island"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Ninhydrin develops latent fingerprints on paper by reacting with which constituents of sweat residue?",
+      "options": [
+        "Amino acids",
+        "Fatty acids",
+        "Sodium salts",
+        "Carbohydrates"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which coloured compound forms when ninhydrin reacts with fingerprint residue?",
+      "options": [
+        "Ruhemann's purple",
+        "Prussian blue",
+        "Perkin's mauve",
+        "Scheele's green"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Fuming with the vapour of which adhesive develops latent prints on non-porous surfaces such as plastic and glass?",
+      "options": [
+        "Cyanoacrylate (superglue)",
+        "Epoxy resin",
+        "Polyvinyl acetate",
+        "Polyurethane"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which ninhydrin analogue makes latent prints on paper fluoresce under green light?",
+      "options": [
+        "DFO",
+        "Amido black",
+        "Gentian violet",
+        "Sudan black"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Silver nitrate develops fingerprints by reacting with which ion left in sweat?",
+      "options": [
+        "Chloride",
+        "Sulfate",
+        "Nitrate",
+        "Phosphate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which element's vapour gives latent fingerprints a temporary yellow-brown colour that soon fades?",
+      "options": [
+        "Iodine",
+        "Bromine",
+        "Chlorine",
+        "Sulfur"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Luminol reveals hidden blood because iron in haemoglobin catalyses which kind of light emission?",
+      "options": [
+        "Chemiluminescence",
+        "Fluorescence",
+        "Phosphorescence",
+        "Incandescence"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What colour is the glow produced when luminol reacts with blood?",
+      "options": [
+        "Blue",
+        "Red",
+        "Green",
+        "Orange"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which household product is a well-known cause of false positives with luminol?",
+      "options": [
+        "Bleach",
+        "Vinegar",
+        "Table salt",
+        "Baking soda"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In the Kastle–Meyer presumptive blood test, which colour signals a positive result?",
+      "options": [
+        "Pink",
+        "Blue",
+        "Green",
+        "Black"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What does a positive presumptive test at a crime scene actually establish?",
+      "options": [
+        "That a substance may be present",
+        "That a substance is certainly present",
+        "Whose body produced the sample",
+        "How old the stain is"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which German scientist developed the precipitin test in 1901 to distinguish human blood from animal blood?",
+      "options": [
+        "Paul Uhlenhuth",
+        "Karl Landsteiner",
+        "Robert Koch",
+        "Paul Ehrlich"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which enzyme, abundant in seminal fluid, is the target of a common presumptive test for semen?",
+      "options": [
+        "Acid phosphatase",
+        "Alkaline phosphatase",
+        "Lipase",
+        "Trypsin"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Under which kind of light do body fluids such as semen and saliva often fluoresce during a scene search?",
+      "options": [
+        "Ultraviolet or blue light",
+        "Red light",
+        "Infrared light",
+        "Yellow sodium light"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In bloodstain pattern analysis, the impact angle of a drop is the inverse of which function applied to the stain's width-to-length ratio?",
+      "options": [
+        "Sine",
+        "Tangent",
+        "Cosine",
+        "Logarithm"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "A perfectly round bloodstain on a flat surface suggests the drop struck at roughly what angle?",
+      "options": [
+        "About ninety degrees",
+        "About thirty degrees",
+        "About forty-five degrees",
+        "About ten degrees"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which bloodstain type is produced by blood expelled from the mouth or airways, often containing air bubbles?",
+      "options": [
+        "Expirated",
+        "Cast-off",
+        "Transfer",
+        "Passive drip"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What do analysts call a blank area in a spatter pattern where an object or person blocked the blood?",
+      "options": [
+        "A void",
+        "A satellite",
+        "A skeleton",
+        "A wipe"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Very fine, mist-like blood spatter with droplets under about 1 mm is most typically associated with what?",
+      "options": [
+        "A gunshot",
+        "A punch",
+        "A dripping wound",
+        "Footsteps in blood"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What does the abbreviation STR stand for in forensic DNA profiling?",
+      "options": [
+        "Short tandem repeat",
+        "Single tandem restriction",
+        "Sequence-tagged region",
+        "Short transcribed RNA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Since 2017, how many core STR loci does the FBI's CODIS database use?",
+      "options": [
+        "Twenty",
+        "Thirteen",
+        "Ten",
+        "Sixteen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which country launched the world's first national criminal DNA database in 1995?",
+      "options": [
+        "The United Kingdom",
+        "The United States",
+        "The Netherlands",
+        "Germany"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which marker, included in standard STR kits, indicates the sex of a DNA donor?",
+      "options": [
+        "Amelogenin",
+        "Myoglobin",
+        "Dystrophin",
+        "Collagen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which technique separates fluorescently labelled STR fragments by size in modern DNA labs?",
+      "options": [
+        "Capillary electrophoresis",
+        "Gas chromatography",
+        "Thin-layer chromatography",
+        "Atomic absorption"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which type of DNA marker follows only the paternal line and is useful for male DNA in mixed samples?",
+      "options": [
+        "Y-STRs",
+        "X-STRs",
+        "Mitochondrial markers",
+        "Autosomal SNPs"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which public genealogy database helped investigators identify the Golden State Killer in 2018?",
+      "options": [
+        "GEDmatch",
+        "LivingDNA",
+        "AncestryDNA",
+        "MyHeritage"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which organisation, founded in New York in 1992, uses DNA testing to free wrongfully convicted people?",
+      "options": [
+        "The Innocence Project",
+        "Amnesty International",
+        "Human Rights Watch",
+        "The Marshall Project"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which year was O. J. Simpson acquitted of murder after a trial in which the handling of DNA evidence was fiercely contested?",
+      "options": [
+        "In 1995",
+        "In 1991",
+        "In 1998",
+        "In 2001"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which British chemist devised a highly sensitive test for arsenic in 1836?",
+      "options": [
+        "James Marsh",
+        "Humphry Davy",
+        "Michael Faraday",
+        "John Dalton"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In the Marsh test, arsenic in a sample is converted into which gas?",
+      "options": [
+        "Arsine",
+        "Phosphine",
+        "Stibine",
+        "Hydrogen sulfide"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What visible result signals arsenic when the Marsh test gas is heated?",
+      "options": [
+        "A silvery-black mirror",
+        "A yellow flame",
+        "A blue precipitate",
+        "A white smoke ring"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Menorca-born chemist, author of an 1813 treatise on poisons, is often called the father of toxicology?",
+      "options": [
+        "Mathieu Orfila",
+        "Jean-Servais Stas",
+        "Robert Christison",
+        "Antoine Lavoisier"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Who was convicted in France in 1840 of poisoning her husband with arsenic, in a landmark toxicology trial?",
+      "options": [
+        "Marie Lafarge",
+        "Madeleine Smith",
+        "Florence Maybrick",
+        "Mary Ann Cotton"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In the 1851 Bocarmé case, Belgian chemist Jean-Servais Stas was the first to extract which poison from a victim's body?",
+      "options": [
+        "Nicotine",
+        "Strychnine",
+        "Morphine",
+        "Atropine"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The Stas–Otto method is designed to isolate which class of poisons from tissues?",
+      "options": [
+        "Alkaloids",
+        "Heavy metals",
+        "Volatile solvents",
+        "Corrosive acids"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which poison is traditionally said to smell of bitter almonds, although many people cannot detect the odour?",
+      "options": [
+        "Hydrogen cyanide",
+        "Arsine",
+        "Hydrogen sulfide",
+        "Phosgene"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "A cherry-red discolouration of the skin after death classically suggests poisoning by which gas?",
+      "options": [
+        "Carbon monoxide",
+        "Carbon dioxide",
+        "Methane",
+        "Nitrous oxide"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What are the white transverse bands across the fingernails seen after arsenic poisoning called?",
+      "options": [
+        "Mees' lines",
+        "Beau's lines",
+        "Muehrcke's lines",
+        "Terry's nails"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Roughly how fast does scalp hair grow, allowing toxicologists to date drug exposure along a strand?",
+      "options": [
+        "About 1 cm per month",
+        "About 1 mm per month",
+        "About 5 cm per month",
+        "About 1 cm per year"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Bulgarian dissident Georgi Markov was killed in London in 1978 by a tiny pellet containing which toxin?",
+      "options": [
+        "Ricin",
+        "Sarin",
+        "Botulinum toxin",
+        "Tetrodotoxin"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which radioactive isotope was identified as the poison that killed Alexander Litvinenko in London in 2006?",
+      "options": [
+        "Polonium-210",
+        "Caesium-137",
+        "Strontium-90",
+        "Plutonium-239"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In the original Breathalyzer, alcohol reduced which orange compound to a green product?",
+      "options": [
+        "Potassium dichromate",
+        "Potassium permanganate",
+        "Copper sulfate",
+        "Iron(III) chloride"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Swedish scientist gave his name to a classic formula for estimating blood alcohol concentration?",
+      "options": [
+        "Erik Widmark",
+        "Svante Arrhenius",
+        "Jöns Jacob Berzelius",
+        "Anders Celsius"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Benzoylecgonine found in urine is the main metabolite of which drug?",
+      "options": [
+        "Cocaine",
+        "Heroin",
+        "Cannabis",
+        "Amphetamine"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which hyphenated technique is widely regarded as the gold standard for confirming drugs and many poisons?",
+      "options": [
+        "GC-MS",
+        "ELISA immunoassay",
+        "Thin-layer chromatography",
+        "Colour spot testing"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which botanist invented chromatography in the early 1900s by separating plant pigments in a column?",
+      "options": [
+        "Mikhail Tsvet",
+        "Archer Martin",
+        "Richard Synge",
+        "Dmitri Ivanovsky"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which inert gas is most commonly used as the carrier gas in gas chromatography?",
+      "options": [
+        "Helium",
+        "Argon",
+        "Neon",
+        "Xenon"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In gas chromatography, what is the time a compound takes to travel through the column called?",
+      "options": [
+        "Retention time",
+        "Dwell time",
+        "Half-life",
+        "Lag time"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "By which quantity does a mass spectrometer sort ions?",
+      "options": [
+        "Mass-to-charge ratio",
+        "Boiling point",
+        "Refractive index",
+        "Density"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The Marquis reagent, a field colour test for drugs, combines formaldehyde with which concentrated acid?",
+      "options": [
+        "Sulfuric acid",
+        "Nitric acid",
+        "Hydrochloric acid",
+        "Acetic acid"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What colour does the cobalt thiocyanate (Scott) test classically give with cocaine?",
+      "options": [
+        "Blue",
+        "Red",
+        "Yellow",
+        "Violet"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The Duquenois–Levine colour test is a presumptive test for which drug?",
+      "options": [
+        "Cannabis",
+        "Heroin",
+        "LSD",
+        "Methamphetamine"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which technique, often applied to paint chips and fibres, records a molecule's vibrational absorption spectrum using an interferometer?",
+      "options": [
+        "FTIR spectroscopy",
+        "X-ray fluorescence",
+        "NMR spectroscopy",
+        "ICP-MS"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Raman spectroscopy, which can analyse some substances through a glass vial, relies on which phenomenon?",
+      "options": [
+        "Inelastic scattering of laser light",
+        "Absorption of X-rays",
+        "Nuclear magnetic resonance",
+        "Radioactive decay"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What does X-ray fluorescence (XRF) analysis mainly reveal about a sample?",
+      "options": [
+        "Its elemental composition",
+        "Its molecular structure",
+        "Its age",
+        "Its DNA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which trio of elements fused in a single particle is characteristic of classic gunshot residue?",
+      "options": [
+        "Lead, barium and antimony",
+        "Iron, copper and zinc",
+        "Sodium, potassium and calcium",
+        "Mercury, cadmium and arsenic"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which instrumental method is the standard for identifying gunshot residue particles?",
+      "options": [
+        "SEM-EDX",
+        "Atomic absorption spectroscopy",
+        "Polarised light microscopy",
+        "UV-visible spectroscopy"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What shape are characteristic gunshot residue particles typically?",
+      "options": [
+        "Spherical",
+        "Cubic",
+        "Needle-like",
+        "Flat and plate-like"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which older gunshot residue test, using melted wax casts of the hands and diphenylamine, was abandoned as unreliable?",
+      "options": [
+        "The paraffin test",
+        "The Griess test",
+        "The Reinsch test",
+        "The Takayama test"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which instrument lets a firearms examiner view two bullets side by side in a single field of view?",
+      "options": [
+        "The comparison microscope",
+        "The stereo microscope",
+        "The phase-contrast microscope",
+        "The confocal microscope"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which American firearms expert famously examined the guns linked to the 1929 St Valentine's Day Massacre?",
+      "options": [
+        "Calvin Goddard",
+        "Eliot Ness",
+        "J. Edgar Hoover",
+        "August Vollmer"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Fire debris suspected of containing accelerant residue is usually packaged in what?",
+      "options": [
+        "Airtight metal cans",
+        "Paper envelopes",
+        "Ordinary plastic bags",
+        "Cardboard boxes"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which simple chromatographic technique is classically used to compare the dyes in inks on questioned documents?",
+      "options": [
+        "Thin-layer chromatography",
+        "Gas chromatography",
+        "Ion-exchange chromatography",
+        "Size-exclusion chromatography"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which device reveals indented writing left on a sheet of paper that lay beneath the page written on?",
+      "options": [
+        "The ESDA",
+        "The polygraph",
+        "The comparison microscope",
+        "The refractometer"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which forgery, published by Stern magazine in 1983, was exposed partly because its paper contained post-war optical brighteners?",
+      "options": [
+        "The Hitler Diaries",
+        "The Vinland Map",
+        "The Piltdown Man",
+        "The Protocols of the Elders of Zion"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "When a glass fragment is immersed in an oil of matching refractive index, which bright halo disappears?",
+      "options": [
+        "The Becke line",
+        "Newton's rings",
+        "The Airy disk",
+        "The Fraunhofer line"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which cracks radiate outward like spokes from a bullet hole in a pane of glass?",
+      "options": [
+        "Radial fractures",
+        "Concentric fractures",
+        "Conchoidal fractures",
+        "Spiral fractures"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which optical property, seen under a polarising microscope, helps examiners distinguish synthetic fibres?",
+      "options": [
+        "Birefringence",
+        "Radioactivity",
+        "Magnetism",
+        "Conductivity"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The 1982 conviction of Wayne Williams in the Atlanta child murders relied heavily on what kind of trace evidence?",
+      "options": [
+        "Carpet fibres",
+        "Bite marks",
+        "Shoe prints",
+        "Tool marks"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which colour-notation system do forensic geologists commonly use to describe soil samples?",
+      "options": [
+        "Munsell",
+        "Pantone",
+        "RAL",
+        "CMYK"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the study of pollen and spores as trace evidence called?",
+      "options": [
+        "Forensic palynology",
+        "Forensic odontology",
+        "Dendrochronology",
+        "Forensic mycology"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which insects are usually the first to colonise a corpse, helping estimate the time since death?",
+      "options": [
+        "Blowflies",
+        "Carrion beetles",
+        "Ants",
+        "Wasps"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Rigor mortis results mainly from the depletion of which molecule in muscle cells?",
+      "options": [
+        "ATP",
+        "Haemoglobin",
+        "Insulin",
+        "Collagen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Roughly how long after death is rigor mortis commonly said to be fully established?",
+      "options": [
+        "About 12 hours",
+        "About 1 hour",
+        "About 3 days",
+        "About a week"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which term describes the gradual cooling of the body after death?",
+      "options": [
+        "Algor mortis",
+        "Pallor mortis",
+        "Autolysis",
+        "Putrefaction"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the settling of blood in the lowest parts of a body after death called?",
+      "options": [
+        "Livor mortis",
+        "Rigor mortis",
+        "Marbling",
+        "Tache noire"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Rising potassium concentration in which body fluid is used to help estimate time since death?",
+      "options": [
+        "Vitreous humour",
+        "Blood plasma",
+        "Urine",
+        "Saliva"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the waxy substance formed from body fat in damp, airless conditions called?",
+      "options": [
+        "Adipocere",
+        "Ambergris",
+        "Lanolin",
+        "Spermaceti"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which part of the adult skeleton is generally the most reliable for estimating sex?",
+      "options": [
+        "The pelvis",
+        "The femur",
+        "The skull",
+        "The humerus"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "At which university did anthropologist William Bass found the first \"Body Farm\" for studying human decomposition in 1981?",
+      "options": [
+        "The University of Tennessee",
+        "Texas State University",
+        "Harvard University",
+        "The University of Chicago"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In the 1910 Dr Crippen case, which drug was found in the human remains buried in his cellar?",
+      "options": [
+        "Hyoscine",
+        "Arsenic",
+        "Strychnine",
+        "Cyanide"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Dr Crippen was arrested in 1910 after the captain of which liner recognised him and sent a wireless message?",
+      "options": [
+        "SS Montrose",
+        "RMS Titanic",
+        "RMS Lusitania",
+        "RMS Mauretania"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the documented record of everyone who handled a piece of evidence, and when, called?",
+      "options": [
+        "The chain of custody",
+        "The discovery record",
+        "The voir dire",
+        "The habeas corpus"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "The 1923 Frye v. United States ruling concerned the admissibility of which early technique?",
+      "options": [
+        "A systolic blood-pressure lie detector",
+        "Fingerprint comparison",
+        "ABO blood typing",
+        "Bullet comparison"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What test did the Frye standard set for admitting scientific evidence?",
+      "options": [
+        "General acceptance in the relevant field",
+        "A minimum number of publications",
+        "Approval by a government agency",
+        "A known error rate of zero"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Under the Daubert standard set by the US Supreme Court in 1993, who acts as the \"gatekeeper\" for expert scientific evidence?",
+      "options": [
+        "The trial judge",
+        "The jury",
+        "The prosecutor",
+        "A panel of experts"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What does the so-called \"CSI effect\" describe?",
+      "options": [
+        "Jurors expecting forensic evidence in every case",
+        "Criminals copying TV crime methods",
+        "A surge in forensic science enrolments only",
+        "Police adopting TV gadgets"
+      ],
+      "score": 0,
+      "total": 0
+    }
+  ],
+  "strings": {
+    "fr": [
+      {
+        "inquiry": "La maxime d'Edmond Locard selon laquelle « tout contact laisse une trace » est connue sous quel nom ?",
+        "options": [
+          "Le principe d'échange",
+          "Le principe d'incertitude",
+          "Le principe de précaution",
+          "Le principe d'équivalence"
+        ]
+      },
+      {
+        "inquiry": "Dans quelle ville française Edmond Locard ouvrit-il en 1910 l'un des premiers laboratoires de police scientifique ?",
+        "options": [
+          "Lyon",
+          "Paris",
+          "Marseille",
+          "Bordeaux"
+        ]
+      },
+      {
+        "inquiry": "Quel professeur français de médecine légale, mentor de Locard, relia en 1889 une balle à un canon grâce à ses rayures ?",
+        "options": [
+          "Alexandre Lacassagne",
+          "Paul Brouardel",
+          "Ambroise Tardieu",
+          "Claude Bernard"
+        ]
+      },
+      {
+        "inquiry": "Quel fonctionnaire de la préfecture de police de Paris conçut dans les années 1880 un système d'identification fondé sur des mensurations corporelles ?",
+        "options": [
+          "Alphonse Bertillon",
+          "Eugène-François Vidocq",
+          "Louis Lépine",
+          "Gustave Macé"
+        ]
+      },
+      {
+        "inquiry": "Quel juriste autrichien, auteur en 1893 d'un célèbre manuel pour juges d'instruction, est considéré comme le fondateur de la criminalistique ?",
+        "options": [
+          "Hans Gross",
+          "Cesare Lombroso",
+          "Richard von Krafft-Ebing",
+          "Rudolf Virchow"
+        ]
+      },
+      {
+        "inquiry": "Quel fonctionnaire chinois du XIIIe siècle rédigea l'un des plus anciens manuels connus de médecine légale, le Xi Yuan Ji Lu ?",
+        "options": [
+          "Song Ci",
+          "Bao Zheng",
+          "Shen Kuo",
+          "Zhu Xi"
+        ]
+      },
+      {
+        "inquiry": "Quel médecin écossais exerçant à Tokyo suggéra dans une lettre à Nature en 1880 que les empreintes digitales pourraient identifier les criminels ?",
+        "options": [
+          "Henry Faulds",
+          "Joseph Bell",
+          "Arthur Conan Doyle",
+          "John Snow"
+        ]
+      },
+      {
+        "inquiry": "Quel érudit victorien publia en 1892 le livre Finger Prints, soutenant que les empreintes sont uniques et permanentes ?",
+        "options": [
+          "Francis Galton",
+          "Charles Darwin",
+          "Karl Pearson",
+          "Thomas Henry Huxley"
+        ]
+      },
+      {
+        "inquiry": "Quelle classification des empreintes digitales, mise au point en Inde britannique, fut adoptée par Scotland Yard en 1901 ?",
+        "options": [
+          "Le système Henry",
+          "Le système Bertillon",
+          "Le système Vucetich",
+          "Le système Purkinje"
+        ]
+      },
+      {
+        "inquiry": "Dans quel pays les fichiers d'empreintes de Juan Vucetich permirent-ils de résoudre l'affaire du meurtre commis par Francisca Rojas en 1892 ?",
+        "options": [
+          "L'Argentine",
+          "Le Chili",
+          "L'Uruguay",
+          "L'Espagne"
+        ]
+      },
+      {
+        "inquiry": "Quel est le plus fréquent des trois types fondamentaux de dessins digitaux ?",
+        "options": [
+          "La boucle",
+          "Le verticille",
+          "L'arc",
+          "L'arc en tente"
+        ]
+      },
+      {
+        "inquiry": "Quel dessin digital fondamental est le plus rare, présent sur environ 5 % des doigts seulement ?",
+        "options": [
+          "L'arc",
+          "La boucle",
+          "Le verticille",
+          "La double boucle"
+        ]
+      },
+      {
+        "inquiry": "Comment les experts appellent-ils le point où une crête papillaire se divise en deux ?",
+        "options": [
+          "Une bifurcation",
+          "Une terminaison",
+          "Un noyau",
+          "Un îlot"
+        ]
+      },
+      {
+        "inquiry": "La ninhydrine révèle les empreintes latentes sur papier en réagissant avec quels constituants des résidus de sueur ?",
+        "options": [
+          "Les acides aminés",
+          "Les acides gras",
+          "Les sels de sodium",
+          "Les glucides"
+        ]
+      },
+      {
+        "inquiry": "Quel composé coloré se forme lorsque la ninhydrine réagit avec les résidus d'une empreinte ?",
+        "options": [
+          "Le pourpre de Ruhemann",
+          "Le bleu de Prusse",
+          "La mauvéine de Perkin",
+          "Le vert de Scheele"
+        ]
+      },
+      {
+        "inquiry": "La fumigation avec la vapeur de quel adhésif révèle les empreintes latentes sur les surfaces non poreuses comme le plastique et le verre ?",
+        "options": [
+          "Le cyanoacrylate (superglue)",
+          "La résine époxy",
+          "L'acétate de polyvinyle",
+          "Le polyuréthane"
+        ]
+      },
+      {
+        "inquiry": "Quel analogue de la ninhydrine fait fluorescer les empreintes latentes sur papier sous lumière verte ?",
+        "options": [
+          "Le DFO",
+          "Le noir amido",
+          "Le violet de gentiane",
+          "Le noir Soudan"
+        ]
+      },
+      {
+        "inquiry": "Le nitrate d'argent révèle les empreintes en réagissant avec quel ion présent dans la sueur ?",
+        "options": [
+          "Le chlorure",
+          "Le sulfate",
+          "Le nitrate",
+          "Le phosphate"
+        ]
+      },
+      {
+        "inquiry": "La vapeur de quel élément donne aux empreintes latentes une teinte jaune-brun temporaire qui s'estompe vite ?",
+        "options": [
+          "L'iode",
+          "Le brome",
+          "Le chlore",
+          "Le soufre"
+        ]
+      },
+      {
+        "inquiry": "Le luminol révèle le sang caché parce que le fer de l'hémoglobine catalyse quel type d'émission lumineuse ?",
+        "options": [
+          "La chimiluminescence",
+          "La fluorescence",
+          "La phosphorescence",
+          "L'incandescence"
+        ]
+      },
+      {
+        "inquiry": "De quelle couleur est la lueur produite quand le luminol réagit avec du sang ?",
+        "options": [
+          "Bleue",
+          "Rouge",
+          "Verte",
+          "Orange"
+        ]
+      },
+      {
+        "inquiry": "Quel produit ménager est une cause bien connue de faux positifs avec le luminol ?",
+        "options": [
+          "L'eau de Javel",
+          "Le vinaigre",
+          "Le sel de table",
+          "Le bicarbonate de soude"
+        ]
+      },
+      {
+        "inquiry": "Dans le test présomptif de Kastle-Meyer pour le sang, quelle couleur signale un résultat positif ?",
+        "options": [
+          "Le rose",
+          "Le bleu",
+          "Le vert",
+          "Le noir"
+        ]
+      },
+      {
+        "inquiry": "Qu'établit réellement un test présomptif positif sur une scène de crime ?",
+        "options": [
+          "Qu'une substance est peut-être présente",
+          "Qu'une substance est présente à coup sûr",
+          "De quelle personne provient l'échantillon",
+          "L'âge de la tache"
+        ]
+      },
+      {
+        "inquiry": "Quel scientifique allemand mit au point en 1901 le test des précipitines pour distinguer le sang humain du sang animal ?",
+        "options": [
+          "Paul Uhlenhuth",
+          "Karl Landsteiner",
+          "Robert Koch",
+          "Paul Ehrlich"
+        ]
+      },
+      {
+        "inquiry": "Quelle enzyme, abondante dans le liquide séminal, est la cible d'un test présomptif courant du sperme ?",
+        "options": [
+          "La phosphatase acide",
+          "La phosphatase alcaline",
+          "La lipase",
+          "La trypsine"
+        ]
+      },
+      {
+        "inquiry": "Sous quel type de lumière les fluides corporels comme le sperme et la salive fluorescent-ils souvent lors d'une recherche sur scène ?",
+        "options": [
+          "La lumière ultraviolette ou bleue",
+          "La lumière rouge",
+          "La lumière infrarouge",
+          "La lumière jaune au sodium"
+        ]
+      },
+      {
+        "inquiry": "En morphoanalyse des traces de sang, l'angle d'impact d'une goutte est l'inverse de quelle fonction appliquée au rapport largeur sur longueur de la tache ?",
+        "options": [
+          "Le sinus",
+          "La tangente",
+          "Le cosinus",
+          "Le logarithme"
+        ]
+      },
+      {
+        "inquiry": "Une tache de sang parfaitement ronde sur une surface plane suggère que la goutte a frappé selon quel angle environ ?",
+        "options": [
+          "Environ quatre-vingt-dix degrés",
+          "Environ trente degrés",
+          "Environ quarante-cinq degrés",
+          "Environ dix degrés"
+        ]
+      },
+      {
+        "inquiry": "Quel type de trace de sang est produit par du sang expulsé par la bouche ou les voies respiratoires, contenant souvent des bulles d'air ?",
+        "options": [
+          "Les projections expirées",
+          "Les projections par élan",
+          "Les traces de transfert",
+          "Les gouttes passives"
+        ]
+      },
+      {
+        "inquiry": "Comment les analystes appellent-ils une zone vierge dans des projections, là où un objet ou une personne a fait écran au sang ?",
+        "options": [
+          "Une zone vide",
+          "Une goutte satellite",
+          "Un squelette",
+          "Un essuyage"
+        ]
+      },
+      {
+        "inquiry": "Des projections de sang très fines, en brouillard, aux gouttelettes de moins de 1 mm environ, sont le plus souvent associées à quoi ?",
+        "options": [
+          "Un coup de feu",
+          "Un coup de poing",
+          "Une plaie qui goutte",
+          "Des pas dans du sang"
+        ]
+      },
+      {
+        "inquiry": "Que signifie l'abréviation STR en profilage génétique médico-légal ?",
+        "options": [
+          "Répétition courte en tandem",
+          "Restriction simple en tandem",
+          "Région marquée par séquence",
+          "ARN court transcrit"
+        ]
+      },
+      {
+        "inquiry": "Depuis 2017, combien de loci STR principaux la base de données CODIS du FBI utilise-t-elle ?",
+        "options": [
+          "Vingt",
+          "Treize",
+          "Dix",
+          "Seize"
+        ]
+      },
+      {
+        "inquiry": "Quel pays a lancé en 1995 la première base de données génétiques criminelles nationale au monde ?",
+        "options": [
+          "Le Royaume-Uni",
+          "Les États-Unis",
+          "Les Pays-Bas",
+          "L'Allemagne"
+        ]
+      },
+      {
+        "inquiry": "Quel marqueur, inclus dans les kits STR standards, indique le sexe du donneur d'ADN ?",
+        "options": [
+          "L'amélogénine",
+          "La myoglobine",
+          "La dystrophine",
+          "Le collagène"
+        ]
+      },
+      {
+        "inquiry": "Quelle technique sépare par taille les fragments STR marqués par fluorescence dans les laboratoires d'ADN modernes ?",
+        "options": [
+          "L'électrophorèse capillaire",
+          "La chromatographie en phase gazeuse",
+          "La chromatographie sur couche mince",
+          "L'absorption atomique"
+        ]
+      },
+      {
+        "inquiry": "Quel type de marqueur génétique suit uniquement la lignée paternelle et sert à isoler l'ADN masculin dans des mélanges ?",
+        "options": [
+          "Les Y-STR",
+          "Les X-STR",
+          "Les marqueurs mitochondriaux",
+          "Les SNP autosomiques"
+        ]
+      },
+      {
+        "inquiry": "Quelle base de données généalogique publique a aidé les enquêteurs à identifier le Golden State Killer en 2018 ?",
+        "options": [
+          "GEDmatch",
+          "LivingDNA",
+          "AncestryDNA",
+          "MyHeritage"
+        ]
+      },
+      {
+        "inquiry": "Quelle organisation fondée à New York en 1992 utilise les tests ADN pour libérer des personnes condamnées à tort ?",
+        "options": [
+          "L'Innocence Project",
+          "Amnesty International",
+          "Human Rights Watch",
+          "Le Marshall Project"
+        ]
+      },
+      {
+        "inquiry": "En quelle année O. J. Simpson fut-il acquitté de meurtre à l'issue d'un procès où la manipulation des preuves ADN fut vivement contestée ?",
+        "options": [
+          "En 1995",
+          "En 1991",
+          "En 1998",
+          "En 2001"
+        ]
+      },
+      {
+        "inquiry": "Quel chimiste britannique mit au point en 1836 un test très sensible de l'arsenic ?",
+        "options": [
+          "James Marsh",
+          "Humphry Davy",
+          "Michael Faraday",
+          "John Dalton"
+        ]
+      },
+      {
+        "inquiry": "Dans le test de Marsh, l'arsenic d'un échantillon est converti en quel gaz ?",
+        "options": [
+          "L'arsine",
+          "La phosphine",
+          "La stibine",
+          "Le sulfure d'hydrogène"
+        ]
+      },
+      {
+        "inquiry": "Quel résultat visible signale l'arsenic lorsque le gaz du test de Marsh est chauffé ?",
+        "options": [
+          "Un miroir noir argenté",
+          "Une flamme jaune",
+          "Un précipité bleu",
+          "Un anneau de fumée blanche"
+        ]
+      },
+      {
+        "inquiry": "Quel chimiste né à Minorque, auteur d'un traité des poisons en 1813, est souvent appelé le père de la toxicologie ?",
+        "options": [
+          "Mathieu Orfila",
+          "Jean-Servais Stas",
+          "Robert Christison",
+          "Antoine Lavoisier"
+        ]
+      },
+      {
+        "inquiry": "Qui fut condamnée en France en 1840 pour avoir empoisonné son mari à l'arsenic, lors d'un procès marquant pour la toxicologie ?",
+        "options": [
+          "Marie Lafarge",
+          "Madeleine Smith",
+          "Florence Maybrick",
+          "Mary Ann Cotton"
+        ]
+      },
+      {
+        "inquiry": "Lors de l'affaire Bocarmé en 1851, le chimiste belge Jean-Servais Stas fut le premier à extraire quel poison du corps d'une victime ?",
+        "options": [
+          "La nicotine",
+          "La strychnine",
+          "La morphine",
+          "L'atropine"
+        ]
+      },
+      {
+        "inquiry": "La méthode de Stas-Otto est conçue pour isoler quelle classe de poisons à partir des tissus ?",
+        "options": [
+          "Les alcaloïdes",
+          "Les métaux lourds",
+          "Les solvants volatils",
+          "Les acides corrosifs"
+        ]
+      },
+      {
+        "inquiry": "Quel poison aurait traditionnellement une odeur d'amande amère, bien que beaucoup de gens ne puissent pas la percevoir ?",
+        "options": [
+          "Le cyanure d'hydrogène",
+          "L'arsine",
+          "Le sulfure d'hydrogène",
+          "Le phosgène"
+        ]
+      },
+      {
+        "inquiry": "Une coloration rouge cerise de la peau après la mort évoque classiquement une intoxication par quel gaz ?",
+        "options": [
+          "Le monoxyde de carbone",
+          "Le dioxyde de carbone",
+          "Le méthane",
+          "Le protoxyde d'azote"
+        ]
+      },
+      {
+        "inquiry": "Comment appelle-t-on les bandes blanches transversales sur les ongles observées après une intoxication à l'arsenic ?",
+        "options": [
+          "Les stries de Mees",
+          "Les lignes de Beau",
+          "Les lignes de Muehrcke",
+          "Les ongles de Terry"
+        ]
+      },
+      {
+        "inquiry": "À quelle vitesse les cheveux poussent-ils environ, ce qui permet aux toxicologues de dater une exposition le long d'une mèche ?",
+        "options": [
+          "Environ 1 cm par mois",
+          "Environ 1 mm par mois",
+          "Environ 5 cm par mois",
+          "Environ 1 cm par an"
+        ]
+      },
+      {
+        "inquiry": "Le dissident bulgare Georgi Markov fut tué à Londres en 1978 par une minuscule bille contenant quelle toxine ?",
+        "options": [
+          "La ricine",
+          "Le sarin",
+          "La toxine botulique",
+          "La tétrodotoxine"
+        ]
+      },
+      {
+        "inquiry": "Quel isotope radioactif a été identifié comme le poison ayant tué Alexandre Litvinenko à Londres en 2006 ?",
+        "options": [
+          "Le polonium 210",
+          "Le césium 137",
+          "Le strontium 90",
+          "Le plutonium 239"
+        ]
+      },
+      {
+        "inquiry": "Dans le Breathalyzer d'origine, l'alcool réduisait quel composé orange en un produit vert ?",
+        "options": [
+          "Le dichromate de potassium",
+          "Le permanganate de potassium",
+          "Le sulfate de cuivre",
+          "Le chlorure de fer(III)"
+        ]
+      },
+      {
+        "inquiry": "Quel scientifique suédois a donné son nom à une formule classique d'estimation de l'alcoolémie ?",
+        "options": [
+          "Erik Widmark",
+          "Svante Arrhenius",
+          "Jöns Jacob Berzelius",
+          "Anders Celsius"
+        ]
+      },
+      {
+        "inquiry": "La benzoylecgonine retrouvée dans l'urine est le principal métabolite de quelle drogue ?",
+        "options": [
+          "La cocaïne",
+          "L'héroïne",
+          "Le cannabis",
+          "L'amphétamine"
+        ]
+      },
+      {
+        "inquiry": "Quelle technique couplée est largement considérée comme la référence pour confirmer les drogues et de nombreux poisons ?",
+        "options": [
+          "La CPG-SM (GC-MS)",
+          "Le dosage immunologique ELISA",
+          "La chromatographie sur couche mince",
+          "Les tests colorimétriques"
+        ]
+      },
+      {
+        "inquiry": "Quel botaniste inventa la chromatographie au début des années 1900 en séparant des pigments végétaux dans une colonne ?",
+        "options": [
+          "Mikhaïl Tswett",
+          "Archer Martin",
+          "Richard Synge",
+          "Dmitri Ivanovski"
+        ]
+      },
+      {
+        "inquiry": "Quel gaz inerte est le plus couramment utilisé comme gaz vecteur en chromatographie en phase gazeuse ?",
+        "options": [
+          "L'hélium",
+          "L'argon",
+          "Le néon",
+          "Le xénon"
+        ]
+      },
+      {
+        "inquiry": "En chromatographie en phase gazeuse, comment appelle-t-on le temps que met un composé à traverser la colonne ?",
+        "options": [
+          "Le temps de rétention",
+          "Le temps de séjour",
+          "La demi-vie",
+          "Le temps de latence"
+        ]
+      },
+      {
+        "inquiry": "Selon quelle grandeur un spectromètre de masse trie-t-il les ions ?",
+        "options": [
+          "Le rapport masse sur charge",
+          "Le point d'ébullition",
+          "L'indice de réfraction",
+          "La densité"
+        ]
+      },
+      {
+        "inquiry": "Le réactif de Marquis, test colorimétrique de terrain pour les drogues, associe le formaldéhyde à quel acide concentré ?",
+        "options": [
+          "L'acide sulfurique",
+          "L'acide nitrique",
+          "L'acide chlorhydrique",
+          "L'acide acétique"
+        ]
+      },
+      {
+        "inquiry": "Quelle couleur le test au thiocyanate de cobalt (test de Scott) donne-t-il classiquement avec la cocaïne ?",
+        "options": [
+          "Le bleu",
+          "Le rouge",
+          "Le jaune",
+          "Le violet"
+        ]
+      },
+      {
+        "inquiry": "Le test colorimétrique de Duquenois-Levine est un test présomptif de quelle drogue ?",
+        "options": [
+          "Le cannabis",
+          "L'héroïne",
+          "Le LSD",
+          "La méthamphétamine"
+        ]
+      },
+      {
+        "inquiry": "Quelle technique, souvent appliquée aux éclats de peinture et aux fibres, enregistre le spectre d'absorption vibrationnelle d'une molécule à l'aide d'un interféromètre ?",
+        "options": [
+          "La spectroscopie IRTF",
+          "La fluorescence X",
+          "La spectroscopie RMN",
+          "L'ICP-MS"
+        ]
+      },
+      {
+        "inquiry": "La spectroscopie Raman, qui peut analyser certaines substances à travers un flacon en verre, repose sur quel phénomène ?",
+        "options": [
+          "La diffusion inélastique de la lumière laser",
+          "L'absorption des rayons X",
+          "La résonance magnétique nucléaire",
+          "La désintégration radioactive"
+        ]
+      },
+      {
+        "inquiry": "Que révèle principalement l'analyse par fluorescence X (XRF) d'un échantillon ?",
+        "options": [
+          "Sa composition élémentaire",
+          "Sa structure moléculaire",
+          "Son âge",
+          "Son ADN"
+        ]
+      },
+      {
+        "inquiry": "Quel trio d'éléments fusionnés dans une même particule est caractéristique des résidus de tir classiques ?",
+        "options": [
+          "Plomb, baryum et antimoine",
+          "Fer, cuivre et zinc",
+          "Sodium, potassium et calcium",
+          "Mercure, cadmium et arsenic"
+        ]
+      },
+      {
+        "inquiry": "Quelle méthode instrumentale est la référence pour identifier les particules de résidus de tir ?",
+        "options": [
+          "Le MEB-EDX",
+          "La spectrométrie d'absorption atomique",
+          "La microscopie en lumière polarisée",
+          "La spectroscopie UV-visible"
+        ]
+      },
+      {
+        "inquiry": "Quelle forme ont généralement les particules caractéristiques de résidus de tir ?",
+        "options": [
+          "Sphérique",
+          "Cubique",
+          "En aiguille",
+          "Plate et lamellaire"
+        ]
+      },
+      {
+        "inquiry": "Quel ancien test de résidus de tir, utilisant des moulages de cire fondue sur les mains et la diphénylamine, fut abandonné faute de fiabilité ?",
+        "options": [
+          "Le test à la paraffine",
+          "Le test de Griess",
+          "Le test de Reinsch",
+          "Le test de Takayama"
+        ]
+      },
+      {
+        "inquiry": "Quel instrument permet à un expert en balistique de voir deux balles côte à côte dans un même champ de vision ?",
+        "options": [
+          "Le microscope de comparaison",
+          "La loupe binoculaire",
+          "Le microscope à contraste de phase",
+          "Le microscope confocal"
+        ]
+      },
+      {
+        "inquiry": "Quel expert américain en armes à feu examina les armes liées au massacre de la Saint-Valentin de 1929 ?",
+        "options": [
+          "Calvin Goddard",
+          "Eliot Ness",
+          "J. Edgar Hoover",
+          "August Vollmer"
+        ]
+      },
+      {
+        "inquiry": "Les débris d'incendie soupçonnés de contenir des résidus d'accélérant sont généralement conditionnés dans quoi ?",
+        "options": [
+          "Des boîtes métalliques hermétiques",
+          "Des enveloppes en papier",
+          "Des sacs plastique ordinaires",
+          "Des cartons"
+        ]
+      },
+      {
+        "inquiry": "Quelle technique chromatographique simple est classiquement utilisée pour comparer les colorants des encres sur des documents contestés ?",
+        "options": [
+          "La chromatographie sur couche mince",
+          "La chromatographie en phase gazeuse",
+          "La chromatographie échangeuse d'ions",
+          "La chromatographie d'exclusion stérique"
+        ]
+      },
+      {
+        "inquiry": "Quel appareil révèle les foulages d'écriture laissés sur une feuille placée sous la page écrite ?",
+        "options": [
+          "L'ESDA",
+          "Le polygraphe",
+          "Le microscope de comparaison",
+          "Le réfractomètre"
+        ]
+      },
+      {
+        "inquiry": "Quel faux, publié par le magazine Stern en 1983, fut démasqué notamment parce que son papier contenait des azurants optiques d'après-guerre ?",
+        "options": [
+          "Les carnets d'Hitler",
+          "La carte du Vinland",
+          "L'homme de Piltdown",
+          "Les Protocoles des Sages de Sion"
+        ]
+      },
+      {
+        "inquiry": "Lorsqu'un fragment de verre est plongé dans une huile de même indice de réfraction, quel halo lumineux disparaît ?",
+        "options": [
+          "La ligne de Becke",
+          "Les anneaux de Newton",
+          "La tache d'Airy",
+          "La raie de Fraunhofer"
+        ]
+      },
+      {
+        "inquiry": "Quelles fissures rayonnent comme des rayons de roue autour d'un impact de balle dans une vitre ?",
+        "options": [
+          "Les fractures radiales",
+          "Les fractures concentriques",
+          "Les fractures conchoïdales",
+          "Les fractures spiralées"
+        ]
+      },
+      {
+        "inquiry": "Quelle propriété optique, observée au microscope polarisant, aide les experts à distinguer les fibres synthétiques ?",
+        "options": [
+          "La biréfringence",
+          "La radioactivité",
+          "Le magnétisme",
+          "La conductivité"
+        ]
+      },
+      {
+        "inquiry": "La condamnation de Wayne Williams en 1982 dans l'affaire des meurtres d'enfants d'Atlanta reposait largement sur quel type de trace ?",
+        "options": [
+          "Des fibres de moquette",
+          "Des morsures",
+          "Des empreintes de chaussures",
+          "Des traces d'outils"
+        ]
+      },
+      {
+        "inquiry": "Quel système de notation des couleurs les géologues judiciaires utilisent-ils couramment pour décrire les sols ?",
+        "options": [
+          "Munsell",
+          "Pantone",
+          "RAL",
+          "CMJN"
+        ]
+      },
+      {
+        "inquiry": "Comment appelle-t-on l'étude des pollens et des spores en tant que traces ?",
+        "options": [
+          "La palynologie médico-légale",
+          "L'odontologie médico-légale",
+          "La dendrochronologie",
+          "La mycologie médico-légale"
+        ]
+      },
+      {
+        "inquiry": "Quels insectes sont généralement les premiers à coloniser un cadavre, aidant à estimer le délai depuis la mort ?",
+        "options": [
+          "Les mouches à viande",
+          "Les nécrophores",
+          "Les fourmis",
+          "Les guêpes"
+        ]
+      },
+      {
+        "inquiry": "La rigidité cadavérique résulte principalement de l'épuisement de quelle molécule dans les cellules musculaires ?",
+        "options": [
+          "L'ATP",
+          "L'hémoglobine",
+          "L'insuline",
+          "Le collagène"
+        ]
+      },
+      {
+        "inquiry": "Environ combien de temps après la mort la rigidité cadavérique est-elle couramment dite complète ?",
+        "options": [
+          "Environ 12 heures",
+          "Environ 1 heure",
+          "Environ 3 jours",
+          "Environ une semaine"
+        ]
+      },
+      {
+        "inquiry": "Quel terme désigne le refroidissement progressif du corps après la mort ?",
+        "options": [
+          "L'algor mortis",
+          "Le pallor mortis",
+          "L'autolyse",
+          "La putréfaction"
+        ]
+      },
+      {
+        "inquiry": "Comment appelle-t-on l'accumulation du sang dans les parties déclives du corps après la mort ?",
+        "options": [
+          "Les lividités cadavériques",
+          "La rigidité cadavérique",
+          "Le réseau veineux de putréfaction",
+          "La tache noire sclérale"
+        ]
+      },
+      {
+        "inquiry": "L'augmentation de la concentration en potassium dans quel liquide corporel sert à estimer le délai depuis la mort ?",
+        "options": [
+          "L'humeur vitrée",
+          "Le plasma sanguin",
+          "L'urine",
+          "La salive"
+        ]
+      },
+      {
+        "inquiry": "Comment appelle-t-on la substance cireuse formée à partir des graisses du corps en milieu humide et privé d'air ?",
+        "options": [
+          "L'adipocire",
+          "L'ambre gris",
+          "La lanoline",
+          "Le spermaceti"
+        ]
+      },
+      {
+        "inquiry": "Quelle partie du squelette adulte est généralement la plus fiable pour estimer le sexe ?",
+        "options": [
+          "Le bassin",
+          "Le fémur",
+          "Le crâne",
+          "L'humérus"
+        ]
+      },
+      {
+        "inquiry": "Dans quelle université l'anthropologue William Bass fonda-t-il en 1981 la première « ferme des corps » consacrée à l'étude de la décomposition humaine ?",
+        "options": [
+          "L'université du Tennessee",
+          "L'université d'État du Texas",
+          "L'université Harvard",
+          "L'université de Chicago"
+        ]
+      },
+      {
+        "inquiry": "Dans l'affaire du docteur Crippen en 1910, quelle substance fut retrouvée dans les restes humains enterrés dans sa cave ?",
+        "options": [
+          "La hyoscine",
+          "L'arsenic",
+          "La strychnine",
+          "Le cyanure"
+        ]
+      },
+      {
+        "inquiry": "Le docteur Crippen fut arrêté en 1910 après que le capitaine de quel paquebot l'eut reconnu et eut envoyé un message par télégraphie sans fil ?",
+        "options": [
+          "Le SS Montrose",
+          "Le RMS Titanic",
+          "Le RMS Lusitania",
+          "Le RMS Mauretania"
+        ]
+      },
+      {
+        "inquiry": "Comment appelle-t-on le registre documentant chaque personne ayant manipulé un élément de preuve, et à quel moment ?",
+        "options": [
+          "La chaîne de traçabilité",
+          "Le registre de communication",
+          "Le voir-dire",
+          "L'habeas corpus"
+        ]
+      },
+      {
+        "inquiry": "L'arrêt Frye c. États-Unis de 1923 portait sur l'admissibilité de quelle technique naissante ?",
+        "options": [
+          "Un détecteur de mensonge à pression systolique",
+          "La comparaison d'empreintes digitales",
+          "Le groupage sanguin ABO",
+          "La comparaison de balles"
+        ]
+      },
+      {
+        "inquiry": "Quel critère la norme Frye fixait-elle pour admettre une preuve scientifique ?",
+        "options": [
+          "L'acceptation générale dans le domaine concerné",
+          "Un nombre minimal de publications",
+          "L'approbation d'une agence gouvernementale",
+          "Un taux d'erreur nul démontré"
+        ]
+      },
+      {
+        "inquiry": "Selon la norme Daubert fixée par la Cour suprême des États-Unis en 1993, qui joue le rôle de « gardien » de la preuve scientifique d'expert ?",
+        "options": [
+          "Le juge du procès",
+          "Le jury",
+          "Le procureur",
+          "Un comité d'experts"
+        ]
+      },
+      {
+        "inquiry": "Que décrit l'« effet CSI » ?",
+        "options": [
+          "Des jurés qui attendent des preuves scientifiques dans chaque affaire",
+          "Des criminels qui imitent les séries télévisées",
+          "Une simple hausse des inscriptions en criminalistique",
+          "Une police qui adopte des gadgets de séries"
+        ]
+      }
+    ]
+  }
+}

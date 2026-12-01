@@ -47,6 +47,18 @@ private const val ENDING_LEAD_SECONDS = 10.0
  */
 private const val SWAP_TIMEOUT_TICKS = 6
 
+/** The only origin that may receive commands from, or be heard by, the player decks. */
+private const val YOUTUBE_ORIGIN = "https://www.youtube.com"
+
+/**
+ * State shared between the song-request effect and the crossfade running in the poll effect: a
+ * song picked mid-fade is parked here rather than written to the deck that is fading in.
+ */
+private class DeckGate {
+    var isFading = false
+    var queuedId: String? = null
+}
+
 private fun embedUrl(videoId: String) =
     "https://www.youtube.com/embed/$videoId?enablejsapi=1&autoplay=1&playsinline=1"
 
@@ -127,6 +139,25 @@ actual fun MediaEmbedVideo(
     val currentOnError by rememberUpdatedState(onError)
     val currentOnEnding by rememberUpdatedState(onEnding)
     val currentOnAdDetected by rememberUpdatedState(onAdDetected)
+    val currentContinuousMix by rememberUpdatedState(isContinuousMix)
+    val currentIsPlaying by rememberUpdatedState(isPlaying)
+
+    val gate = remember { DeckGate() }
+
+    // Stage the song out of sight; the swap happens once the deck reports playback. The gate
+    // stays closed until that rotation completes, otherwise the poll re-requests the next song
+    // every second and keeps resetting this src.
+    fun stageVideo(id: String) {
+        isTransitionPending = true
+        stagedId = id
+        lastState[stagingDeck - 1] = -1
+
+        val staging = frameOf(stagingDeck)
+        staging.style.visibility = "hidden"
+        staging.style.opacity = "0"
+        staging.style.zIndex = Z_STAGING
+        staging.src = embedUrl(id)
+    }
 
     DisposableEffect(Unit) {
         document.body?.appendChild(deck1)
@@ -140,23 +171,27 @@ actual fun MediaEmbedVideo(
         var currentDuration = 0.0
         var currentVideoTime = 0.0
 
+        // The ad heuristic reports once per song, not once per player message.
+        var isAdReported = false
+
         // The YouTube player discards messages that arrive before it has booted, so this is resent
         // on every poll rather than once. The id is what routes the player's replies back to a
         // deck, so it has to be present on every handshake.
         fun handshake(deck: Int) {
             frameOf(deck).contentWindow?.postMessage(
-                """{"event":"listening","id":${deckIdOf(deck)}}""", "*"
+                """{"event":"listening","id":${deckIdOf(deck)}}""", YOUTUBE_ORIGIN
             )
         }
 
         fun command(deck: Int, func: String, args: String = "\"\"") {
             frameOf(deck).contentWindow?.postMessage(
-                """{"event":"command","func":"$func","args":$args}""", "*"
+                """{"event":"command","func":"$func","args":$args}""", YOUTUBE_ORIGIN
             )
         }
 
         fun beginSwap(incomingDeck: Int) {
             if (fadeTimer != null || incomingDeck == activeDeck) return
+            gate.isFading = true
 
             // Pinned for the whole fade: the timer below must keep addressing the deck it started
             // with, not whatever is active by the time a tick runs.
@@ -215,6 +250,14 @@ actual fun MediaEmbedVideo(
                     stagedId = null
                     swapWaitTicks = 0
                     isTransitionPending = false
+                    isAdReported = false
+                    gate.isFading = false
+
+                    // A song picked during the fade goes to the new stage only now.
+                    gate.queuedId?.let { queued ->
+                        gate.queuedId = null
+                        stageVideo(queued)
+                    }
                 }
             }, FADE_STEP_MS)
         }
@@ -260,10 +303,21 @@ actual fun MediaEmbedVideo(
 
         val messageListener = object : EventListener {
             override fun handleEvent(event: Event) {
-                try {
-                    val dataAny: dynamic = event.asDynamic().data
-                    if (dataAny != null && js("typeof dataAny") == "string") {
-                        val parsed = JSON.parse<dynamic>(dataAny)
+                // Any frame on the page can post a message; only the player decks are heard.
+                val source: dynamic = event.asDynamic().source
+                val isDeck = source === deck1.contentWindow || source === deck2.contentWindow ||
+                    source === deck3.contentWindow
+                if (!isDeck || event.asDynamic().origin != YOUTUBE_ORIGIN) return
+
+                val dataAny: dynamic = event.asDynamic().data
+                if (dataAny != null && js("typeof dataAny") == "string") {
+                    // Unparseable frames are normal chatter; real bugs below must still surface.
+                    val parsed: dynamic = try {
+                        JSON.parse<dynamic>(dataAny)
+                    } catch (_: Throwable) {
+                        return
+                    }
+                    run {
                         val id = parsed.id as? Int
 
                         val eventDeck = when (id) {
@@ -294,7 +348,8 @@ actual fun MediaEmbedVideo(
                                         if (duration > 0.0) currentDuration = duration
                                         if (time > 0.0) currentVideoTime = time
 
-                                        if (duration > 0.0 && duration <= 35.0) {
+                                        if (!isAdReported && duration > 0.0 && duration <= 35.0) {
+                                            isAdReported = true
                                             currentOnAdDetected()
                                         }
                                     }
@@ -309,13 +364,12 @@ actual fun MediaEmbedVideo(
                             }
                         }
                     }
-                } catch (_: Throwable) {
                 }
             }
         }
         window.addEventListener("message", messageListener)
 
-        pollTimer = window.setInterval({
+        fun poll() {
             // Re-register every deck. A staging deck that never registers never reports the
             // playing state that drives the swap, which leaves the outgoing video stuck on top.
             handshake(activeDeck)
@@ -326,6 +380,12 @@ actual fun MediaEmbedVideo(
             // player's boot exactly like the handshake does, so it is reasserted here until the
             // crossfade takes over the volume ramp.
             if (fadeTimer == null) command(stagingDeck, "setVolume", "[0]")
+
+            // A play or pause pressed while the iframe was still booting is lost; keep asserting
+            // it until the deck has reported a state of its own.
+            if (lastState[activeDeck - 1] == -1) {
+                command(activeDeck, if (currentIsPlaying) "playVideo" else "pauseVideo")
+            }
 
             if (isTransitionPending) {
                 swapWaitTicks += 1
@@ -343,7 +403,7 @@ actual fun MediaEmbedVideo(
                         beginSwap(stagingDeck)
                     }
                 }
-            } else {
+            } else if (currentContinuousMix) {
                 swapWaitTicks = 0
 
                 val remaining = currentDuration - currentVideoTime
@@ -358,9 +418,18 @@ actual fun MediaEmbedVideo(
                     currentOnEnding()
                 }
             }
-        }, POLL_MS)
+        }
+
+        pollTimer = window.setInterval({ poll() }, POLL_MS)
+
+        // Hidden tabs throttle timers and frames to a crawl; catch up the moment the tab returns.
+        val visibilityListener = EventListener {
+            if (document.asDynamic().visibilityState == "visible") poll()
+        }
+        document.addEventListener("visibilitychange", visibilityListener)
 
         onDispose {
+            document.removeEventListener("visibilitychange", visibilityListener)
             fadeTimer?.let { window.clearInterval(it) }
             window.clearInterval(pollTimer)
             deck1.removeEventListener("load", loadListener1)
@@ -385,24 +454,16 @@ actual fun MediaEmbedVideo(
             active.style.opacity = "1"
             applyStacking()
         } else {
-            // Stage the song out of sight; the swap happens once the deck reports playback. The
-            // gate stays closed until that rotation completes, otherwise the poll re-requests the
-            // next song every second and keeps resetting this src.
-            isTransitionPending = true
-            stagedId = videoId
-            lastState[stagingDeck - 1] = -1
-
-            val staging = frameOf(stagingDeck)
-            staging.style.visibility = "hidden"
-            staging.style.opacity = "0"
-            staging.style.zIndex = Z_STAGING
-            staging.src = embedUrl(videoId)
+            // While a fade runs the staging deck is the one fading in, so the pick waits for it.
+            if (gate.isFading) gate.queuedId = videoId else stageVideo(videoId)
         }
     }
 
     val overlayTop = LocalPlayerOverlayTop.current
 
-    LaunchedEffect(bounds, overlayTop) {
+    val viewport = rememberMediaViewport()
+
+    LaunchedEffect(bounds, overlayTop, viewport) {
         val b = bounds ?: return@LaunchedEffect
         val dpr = window.devicePixelRatio.takeIf { it > 0 } ?: 1.0
         val left = "${(b.left / dpr).toInt()}px"
@@ -452,7 +513,7 @@ actual fun MediaEmbedVideo(
     LaunchedEffect(isPlaying) {
         val cmd = if (isPlaying) "playVideo" else "pauseVideo"
         frameOf(activeDeck).contentWindow?.postMessage(
-            """{"event":"command","func":"$cmd","args":""}""", "*"
+            """{"event":"command","func":"$cmd","args":""}""", YOUTUBE_ORIGIN
         )
     }
 
@@ -485,6 +546,7 @@ private fun audioEmbedUrl(url: String?): String? {
 actual fun MediaEmbedAudio(url: String?, modifier: Modifier) {
     var bounds by remember { mutableStateOf<Rect?>(null) }
     val overlayTop = LocalPlayerOverlayTop.current
+    val viewport = rememberMediaViewport()
 
     val iframe = remember {
         (document.createElement("iframe") as HTMLIFrameElement).apply {
@@ -517,7 +579,7 @@ actual fun MediaEmbedAudio(url: String?, modifier: Modifier) {
         }
     }
 
-    LaunchedEffect(bounds, overlayTop) {
+    LaunchedEffect(bounds, overlayTop, viewport) {
         val b = bounds ?: return@LaunchedEffect
         val dpr = window.devicePixelRatio.takeIf { it > 0 } ?: 1.0
         val topPx = (b.top / dpr).toInt()

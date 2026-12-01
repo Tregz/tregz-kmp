@@ -21,7 +21,7 @@
         android:theme="@style/Theme.Tregz">
         <activity
             android:name="com.tregz.tremenz.ui.MainActivity"
-            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|density|uiMode|keyboard|keyboardHidden|navigation"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|density|uiMode|keyboard|keyboardHidden|navigation|fontScale|locale|layoutDirection"
             android:exported="true"
             android:hardwareAccelerated="true"
             android:theme="@style/Theme.Tregz"
@@ -36,6 +36,10 @@
         <receiver
             android:name="com.tregz.tremenz.io.receiver.ReceiverMain"
             android:exported="false" />
+
+        <receiver
+            android:name="androidx.mediarouter.media.MediaTransferReceiver"
+            android:exported="true" />
 
         <service
             android:name="com.tregz.tremenz.io.notify.NotifyService"

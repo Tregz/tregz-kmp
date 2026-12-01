@@ -16,6 +16,8 @@ actual fun MediaSurface(player: PlayerMedia, modifier: Modifier) {
                 holder.addCallback(player.video)
             }
         },
+        // The player is static, so a callback left behind would pile up per surface.
+        onRelease = { it.holder.removeCallback(player.video) },
         modifier = modifier
     )
 }

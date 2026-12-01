@@ -1,0 +1,86 @@
+[
+  {
+    "id": "geography",
+    "name": {
+      "en": "Geography & Travel",
+      "fr": "Géographie & Voyages"
+    },
+    "description": {
+      "en": "Explore world capitals, country flags, landmarks, and global geography.",
+      "fr": "Explorez les capitales du monde, les drapeaux, les monuments et la géographie mondiale."
+    },
+    "icon": "🌍"
+  },
+  {
+    "id": "science",
+    "name": {
+      "en": "Science & Nature",
+      "fr": "Sciences & Nature"
+    },
+    "description": {
+      "en": "Test your knowledge on astronomy, physics, biology, and the natural world.",
+      "fr": "Testez vos connaissances en astronomie, physique, biologie et sciences naturelles."
+    },
+    "icon": "🔬"
+  },
+  {
+    "id": "history",
+    "name": {
+      "en": "History & Civilizations",
+      "fr": "Histoire & Civilisations"
+    },
+    "description": {
+      "en": "Journey through ancient civilizations, major historical eras, and world events.",
+      "fr": "Voyagez à travers les civilisations anciennes, les grandes époques et les événements mondiaux."
+    },
+    "icon": "🏛️"
+  },
+  {
+    "id": "music",
+    "name": {
+      "en": "Music & Artists",
+      "fr": "Musique & Artistes"
+    },
+    "description": {
+      "en": "Trivia about legendary bands, iconic hits, music history, and composers.",
+      "fr": "Quiz sur les groupes légendaires, les tubes emblématiques et les compositeurs."
+    },
+    "icon": "🎵"
+  },
+  {
+    "id": "cinema",
+    "name": {
+      "en": "Cinema & TV Shows",
+      "fr": "Cinéma & Séries"
+    },
+    "description": {
+      "en": "Questions on cinema masterpieces, award-winning films, and iconic TV series.",
+      "fr": "Questions sur les chefs-d'œuvre du cinéma, les films primés et les séries cultes."
+    },
+    "icon": "🎬"
+  },
+  {
+    "id": "literature",
+    "name": {
+      "en": "Arts & Literature",
+      "fr": "Arts & Littérature"
+    },
+    "description": {
+      "en": "Discover trivia on classical novels, renowned authors, philosophy, and fine arts.",
+      "fr": "Découvrez des quiz sur les romans classiques, auteurs renommés et beaux-arts."
+    },
+    "icon": "📚"
+  },
+  {
+    "id": "pop-culture",
+    "name": {
+      "en": "Pop Culture & Gaming",
+      "fr": "Culture Pop & Jeux"
+    },
+    "description": {
+      "en": "Video games, superhero universes, retro nostalgia, and entertainment trends.",
+      "fr": "Jeux vidéo, univers de super-héros, nostalgie rétro et tendances pop."
+    },
+    "icon": "🎮"
+  }
+]

@@ -1,6 +1,8 @@
 package com.tregz.tremenz.ui.media
 
+import android.content.Context
 import android.util.Log
+import android.view.View
 import android.webkit.WebView
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -15,7 +17,19 @@ import com.tregz.tremenz.ui.web.loadYouTubeVideo
 import com.tregz.tremenz.ui.web.pauseYouTubeVideo
 import com.tregz.tremenz.ui.web.play
 import com.tregz.tremenz.ui.web.playYouTubeVideo
+import com.tregz.tremenz.ui.web.release
 import com.tregz.tremenz.ui.web.setContinuousMix
+
+/**
+ * A device without a usable WebView provider (disabled, updating, missing) throws on creation.
+ * An empty view keeps the screen alive; the player simply never reports, which the host handles.
+ */
+private fun createWebView(ctx: Context, setup: WebView.() -> Unit): View = try {
+    WebView(ctx).apply(setup)
+} catch (e: Exception) {
+    Log.e("TremenzPlayer", "WebView unavailable: ${e.message}")
+    View(ctx)
+}
 
 @Composable
 actual fun MediaEmbedVideo(
@@ -39,7 +53,7 @@ actual fun MediaEmbedVideo(
 
     AndroidView(
         factory = { ctx ->
-            WebView(ctx).apply {
+            createWebView(ctx) {
                 initYouTube(
                     videoId,
                     { state -> currentOnStateChange(state) },
@@ -49,7 +63,8 @@ actual fun MediaEmbedVideo(
                 )
             }
         },
-        update = { webView ->
+        update = { view ->
+            val webView = view as? WebView ?: return@AndroidView
             Log.d(
                 "TremenzPlayer",
                 "MediaEmbedVideo update: id=$videoId, isPlaying=$isPlaying, currentVideoId=$currentVideoId"
@@ -72,22 +87,29 @@ actual fun MediaEmbedVideo(
                 }
             }
         },
+        onRelease = { (it as? WebView)?.release() },
         modifier = modifier
     )
 }
 
 @Composable
 actual fun MediaEmbedAudio(url: String?, modifier: Modifier) {
-    // Mixcloud iframe widget
+    // Mixcloud iframe widget; reloading it on every recomposition would restart the track
+    var loadedUrl by remember { mutableStateOf<String?>(null) }
     AndroidView(
         factory = { ctx ->
-            WebView(ctx).apply {
+            createWebView(ctx) {
                 play(url)
+                loadedUrl = url
             }
         },
-        update = { webView ->
-            webView.play(url)
+        update = { view ->
+            if (loadedUrl != url) {
+                loadedUrl = url
+                (view as? WebView)?.play(url)
+            }
         },
+        onRelease = { (it as? WebView)?.release() },
         modifier = modifier
     )
 }

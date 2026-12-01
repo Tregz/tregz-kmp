@@ -20,17 +20,17 @@ class AuthJS : Auth {
 
     override suspend fun login(context: Any?): Response<User> {
         return suspendCancellableCoroutine { continuation ->
-            val uid = Firebase.auth.currentUser?.uid
             signInWithPopup(getAuth(), GoogleAuthProvider().apply {
                 addScope("email")
             }).then { credential ->
+                // The popup replaces the anonymous session: the Firestore rules need the new uid.
                 val user = User(
                     credential.user.email,
                     credential.user.displayName,
-                    uid ?: credential.user.uid)
-                continuation.resume(Response(user))
+                    credential.user.uid).apply { id = credential.user.uid }
+                if (continuation.isActive) continuation.resume(Response(user))
             }.catch { error ->
-                continuation.resume(Response(throwable = error))
+                if (continuation.isActive) continuation.resume(Response(throwable = error))
             }
         }
     }

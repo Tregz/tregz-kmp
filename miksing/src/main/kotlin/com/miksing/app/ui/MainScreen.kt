@@ -31,6 +31,11 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.miksing.app.MainViewModel
@@ -40,7 +45,7 @@ import com.miksing.app.ui.theme.*
 
 @Composable
 fun MainScreen(viewModel: MainViewModel) {
-    val uiState by viewModel.uiState.collectAsState()
+    val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     val context = LocalContext.current
     val scrollState = rememberScrollState()
 
@@ -67,8 +72,7 @@ fun MainScreen(viewModel: MainViewModel) {
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .statusBarsPadding()
-                .navigationBarsPadding()
+                .safeDrawingPadding()
                 .verticalScroll(scrollState)
                 .padding(20.dp),
             horizontalAlignment = Alignment.CenterHorizontally
@@ -78,29 +82,46 @@ fun MainScreen(viewModel: MainViewModel) {
 
             Spacer(modifier = Modifier.height(24.dp))
 
-            // Audio Source Selector Card
-            SourceSelectorCard(
-                uiState = uiState,
-                onSelectDemo = { viewModel.selectDemo() },
-                onPickFile = { filePickerLauncher.launch("audio/*") }
-            )
+            val source: @Composable () -> Unit = {
+                // Audio Source Selector Card
+                SourceSelectorCard(
+                    uiState = uiState,
+                    onSelectDemo = { viewModel.selectDemo() },
+                    onPickFile = { filePickerLauncher.launch("audio/*") }
+                )
 
-            Spacer(modifier = Modifier.height(20.dp))
+                Spacer(modifier = Modifier.height(20.dp))
 
-            // Run Separation Trigger Section
-            SeparationTriggerSection(
-                uiState = uiState,
-                onSeparate = { viewModel.runSourceSeparation() }
-            )
+                // Run Separation Trigger Section
+                SeparationTriggerSection(
+                    uiState = uiState,
+                    onSeparate = { viewModel.runSourceSeparation() }
+                )
+            }
+            val playback: @Composable () -> Unit = {
+                // Playback Dashboard
+                PlaybackDashboardSection(
+                    uiState = uiState,
+                    onPlayStem = { viewModel.playStem(it) },
+                    onSeek = { viewModel.seekTo(it) }
+                )
+            }
 
-            Spacer(modifier = Modifier.height(20.dp))
-
-            // Playback Dashboard
-            PlaybackDashboardSection(
-                uiState = uiState,
-                onPlayStem = { viewModel.playStem(it) },
-                onSeek = { viewModel.seekTo(it) }
-            )
+            BoxWithConstraints(modifier = Modifier.widthIn(max = 1200.dp)) {
+                if (maxWidth >= 840.dp) {
+                    // Wide windows: inputs on the left, the playback dashboard beside them.
+                    Row(horizontalArrangement = Arrangement.spacedBy(24.dp), verticalAlignment = Alignment.Top) {
+                        Column(modifier = Modifier.weight(1f)) { source() }
+                        Column(modifier = Modifier.weight(1.3f)) { playback() }
+                    }
+                } else {
+                    Column {
+                        source()
+                        Spacer(modifier = Modifier.height(20.dp))
+                        playback()
+                    }
+                }
+            }
 
             Spacer(modifier = Modifier.height(30.dp))
 
@@ -139,7 +160,7 @@ private fun HeaderSection() {
                 Text(
                     text = "DSP STEM SEPARATION",
                     color = NeonCyan,
-                    fontSize = 11.sp,
+                    fontSize = 12.sp,
                     fontWeight = FontWeight.Bold,
                     letterSpacing = 1.5.sp
                 )
@@ -171,6 +192,8 @@ private fun SourceSelectorCard(
     onSelectDemo: () -> Unit,
     onPickFile: () -> Unit
 ) {
+    // The source is locked while a file is being imported or separated.
+    val isBusy = uiState.isSeparating || uiState.isImporting
     Card(
         modifier = Modifier
             .fillMaxWidth()
@@ -204,7 +227,7 @@ private fun SourceSelectorCard(
                             if (uiState.isDemoSelected) NeonIndigo else Color.Transparent,
                             RoundedCornerShape(12.dp)
                         )
-                        .clickable { onSelectDemo() }
+                        .clickable(enabled = !isBusy) { onSelectDemo() }
                         .padding(12.dp),
                     contentAlignment = Alignment.Center
                 ) {
@@ -235,7 +258,7 @@ private fun SourceSelectorCard(
                             if (!uiState.isDemoSelected) NeonIndigo else Color.Transparent,
                             RoundedCornerShape(12.dp)
                         )
-                        .clickable { onPickFile() }
+                        .clickable(enabled = !isBusy) { onPickFile() }
                         .padding(12.dp),
                     contentAlignment = Alignment.Center
                 ) {
@@ -276,15 +299,17 @@ private fun SourceSelectorCard(
                         tint = NeonCyan,
                         modifier = Modifier.size(20.dp)
                     )
-                    Column {
+                    Column(modifier = Modifier.weight(1f)) {
                         Text(
                             text = "Active Track:",
-                            fontSize = 10.sp,
+                            fontSize = 12.sp,
                             color = MutedSlate,
                             fontWeight = FontWeight.SemiBold
                         )
                         Text(
                             text = uiState.inputFileName,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
                             fontSize = 13.sp,
                             color = LightSlate,
                             fontWeight = FontWeight.Bold
@@ -350,6 +375,7 @@ private fun SeparationTriggerSection(
     } else {
         Button(
             onClick = onSeparate,
+            enabled = !uiState.isImporting,
             modifier = Modifier
                 .fillMaxWidth()
                 .heightIn(min = 56.dp)
@@ -466,7 +492,7 @@ private fun PlaybackDashboardSection(
                         Spacer(modifier = Modifier.width(6.dp))
                         Text(
                             text = "Playing: $activeStemLabel",
-                            fontSize = 11.sp,
+                            fontSize = 12.sp,
                             fontWeight = FontWeight.Bold,
                             color = NeonCyan
                         )
@@ -491,12 +517,12 @@ private fun PlaybackDashboardSection(
                     ) {
                         Text(
                             text = uiState.playbackCurrentTimeText,
-                            fontSize = 11.sp,
+                            fontSize = 12.sp,
                             color = MutedSlate
                         )
                         Text(
                             text = uiState.playbackDurationText,
-                            fontSize = 11.sp,
+                            fontSize = 12.sp,
                             color = MutedSlate
                         )
                     }
@@ -584,7 +610,7 @@ private fun StemPlayRow(
             )
             Text(
                 text = subtitle,
-                fontSize = 11.sp,
+                fontSize = 12.sp,
                 color = if (isEnabled) MutedSlate else MutedSlate.copy(alpha = 0.4f)
             )
         }
@@ -616,7 +642,7 @@ private fun StemPlayRow(
             ) {
                 Text(
                     text = "Locked",
-                    fontSize = 10.sp,
+                    fontSize = 12.sp,
                     color = MutedSlate.copy(alpha = 0.5f),
                     fontWeight = FontWeight.Bold
                 )
@@ -630,6 +656,7 @@ private fun ErrorBanner(error: String) {
     Card(
         modifier = Modifier
             .fillMaxWidth()
+            .semantics { liveRegion = LiveRegionMode.Assertive }
             .border(1.dp, SoftRed.copy(alpha = 0.5f), RoundedCornerShape(12.dp)),
         colors = CardDefaults.cardColors(containerColor = SoftRed.copy(alpha = 0.15f)),
         shape = RoundedCornerShape(12.dp)
@@ -641,7 +668,7 @@ private fun ErrorBanner(error: String) {
         ) {
             Icon(
                 imageVector = Icons.Rounded.Error,
-                contentDescription = "Error",
+                contentDescription = null,
                 tint = SoftRed,
                 modifier = Modifier.size(22.dp)
             )

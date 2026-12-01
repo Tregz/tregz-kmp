@@ -1,18 +1,35 @@
-This is a Kotlin Multiplatform project targeting Android, iOS, Web.
+This is a Kotlin Multiplatform project targeting Android, iOS, and Web.
 
-* [/quiz/shared](./quiz/shared/src) is for Quiz domain logic and UI shared across Android, iOS, and Web.
-  It contains several subfolders:
-  - [commonMain](./quiz/shared/src/commonMain/kotlin) is for code that’s common for all targets.
-  - Other folders are for Kotlin code that will be compiled for only the platform indicated in the folder name (e.g. `androidMain`, `iosMain`, `jsMain`, `webMain`).
+## Architecture & Modules
 
-* [/quiz/compose](./quiz/compose/src) provides Compose Multiplatform UI components and design system for Quiz (`QuizComposeKit`).
+### Quiz Architecture (`quiz/compose` vs. `quiz/shared`)
+See [:quiz README](./quiz/README.md) for detailed architecture, offline catalog generation, cloud group scoreboards, and multiplatform testing documentation.
 
-* [/quiz/android](./quiz/android/src) is the Quiz Android application host (`com.tregz.quiz.android`).
+The Quiz project separates pure UI presentation from backend infrastructure and platform integration via dependency inversion:
 
-* [/ios](./ios/App) contains iOS applications. Even if you’re sharing your UI with Compose Multiplatform,
-  you need this entry point for your iOS app. This is also where you should add SwiftUI code for your project.
+* [/quiz/compose](./quiz/compose/src) (**`QuizComposeKit` — Presentation Layer**):
+  - Pure Compose Multiplatform UI components, screen layouts (`Home`, `Quiz`, `Profile`, `Settings`), design tokens, and shared resources/drawables.
+  - Defines domain models and abstract backend contracts (`CloudBackend` interface) with mock previews (`CloudBackendPreview`).
+  - Contains **zero heavy infrastructure dependencies** (no Firebase, no Gemini AI keys, no secrets), enabling rapid compile times, isolated unit/UI testing, and instant previews.
 
-* [/tremenz](./tremenz) is the Jetpack Compose Android app module (`com.tregz.tremenz`) migrated from standalone `tremenz`. See [:tremenz README](./tremenz/README.md) for detailed architecture, Firebase App Check setup, and testing documentation.
+* [/quiz/shared](./quiz/shared/src) (**`QuizSharedKit` — Integration & Infrastructure Layer**):
+  - Depends on `quiz/compose` (`implementation(projects.quiz.compose)`).
+  - Supplies concrete backend implementations (`Cloud : CloudBackend`), wiring GitLive Firebase (Auth, Firestore, Analytics) and Gemini AI.
+  - Manages target-specific secrets and platform bridges:
+    - `commonMain`: Shared logic, root `App()` composable wiring backend to UI, and cloud providers.
+    - `androidMain`, `iosMain`, `jsMain`: Platform-specific secrets resolution, Google Auth, and logging.
+    - `webMain`: Web browser entry point (`main.kt` hosting the Compose Canvas/DOM viewport).
+
+* [/quiz/android](./quiz/android/src):
+  - The Quiz Android application host (`com.tregz.quiz.android`, application ID `com.tregz.app`), consuming `quiz/shared`.
+
+* [/ios](./ios):
+  - Contains iOS application targets:
+    - `App`: Full production iOS app embedding `QuizSharedKit.xcframework`.
+    - `AppLight`: Lightweight developer preview target embedding only `QuizComposeKit.framework` without backend or Firebase overhead.
+
+* [/tremenz](./tremenz):
+  - Jetpack Compose Android & KMP shared module (`com.tregz.tremenz`) migrated from standalone `tremenz`. See [:tremenz README](./tremenz/README.md) for detailed architecture, Firebase App Check setup, and testing documentation.
 
 ### Build and Run Tremenz App Module
 

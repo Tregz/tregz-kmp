@@ -44,7 +44,7 @@ class MainActivity : ComponentActivity() {
                         backStack = backStack,
                         modifier = Modifier.padding(innerPadding),
                         onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) },
-                        sceneStrategy = listDetailStrategy
+                        sceneStrategies = listOf(listDetailStrategy)
                     ) { key ->
                         when (key) {
                             is Dest.ChallengeList -> NavEntry(
@@ -75,7 +75,9 @@ class MainActivity : ComponentActivity() {
                                     Text("Challenge not found")
                                 }
                             }
-                            else -> error("Unknown key: $key")
+                            else -> NavEntry(key = key) {
+                                Text("Unknown destination")
+                            }
                         }
                     }
                 }
@@ -115,7 +117,7 @@ private fun AppPreview() {
         // Mocking the behavior for preview
         NavDisplay(
             backStack = backStack,
-            sceneStrategy = listDetailStrategy
+            sceneStrategies = listOf(listDetailStrategy)
         ) { key ->
             when (key) {
                 is Dest.ChallengeList -> NavEntry(
@@ -135,7 +137,9 @@ private fun AppPreview() {
                 ) {
                     ChallengeDetailScreen(challenge = ChallengeRepository.challenges.first())
                 }
-                else -> error("Unknown key: $key")
+                else -> NavEntry(key = key) {
+                                Text("Unknown destination")
+                            }
             }
         }
     }

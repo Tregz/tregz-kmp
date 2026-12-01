@@ -47,7 +47,7 @@ fun Embedded(
         ) {
             Text(strings.txEmbedded, textAlign = TextAlign.Center,
                 modifier = Modifier.padding(horizontal = 28.dp))
-            val quiz = if (subject == Initializer.DEFAULT) "" else "/?quiz=$subject"
+            val quiz = if (subject == Initializer.DEFAULT) "" else "/?quiz=${subject.encodeUrlComponent()}"
             val url = "https://tregz.com$quiz"
             Spacer(modifier = Modifier.height(14.dp))
             Button(onClick = {

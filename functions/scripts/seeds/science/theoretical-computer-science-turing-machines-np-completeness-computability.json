@@ -1,0 +1,2013 @@
+{
+  "name": "Theoretical Computer Science: Turing Machines, NP-Completeness & Computability",
+  "slug": "theoretical-computer-science-turing-machines-np-completeness-computability",
+  "category": "science",
+  "popular": true,
+  "created_at": "2026-10-26T23:29:11.594Z",
+  "questions": [
+    {
+      "inquiry": "What is the chemical symbol of the element Helium?",
+      "options": [
+        "He",
+        "C",
+        "N",
+        "O"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Carbon?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "26"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "options": [
+        "Heisenberg Uncertainty Principle",
+        "Pauli Exclusion Principle",
+        "Schrodinger Equation",
+        "Photoelectric Effect"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "options": [
+        "Sodium",
+        "Chlorine",
+        "Hydrogen",
+        "Helium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Helium?",
+      "options": [
+        "He",
+        "C",
+        "N",
+        "O"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Hydrogen?",
+      "options": [
+        "1",
+        "2",
+        "6",
+        "7"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "options": [
+        "First Law of Thermodynamics",
+        "Carnot Cycle",
+        "Zeroth Law",
+        "Third Law"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "options": [
+        "Oxygen",
+        "Iron",
+        "Gold",
+        "Uranium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "options": [
+        "U",
+        "Na",
+        "Cl",
+        "H"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Hydrogen?",
+      "options": [
+        "1",
+        "2",
+        "6",
+        "7"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "options": [
+        "Newton's First Law",
+        "Hooke's Law",
+        "Coulomb's Law",
+        "Ohm's Law"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "options": [
+        "Nitrogen",
+        "Oxygen",
+        "Iron",
+        "Gold"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Uranium?",
+      "options": [
+        "U",
+        "Na",
+        "Cl",
+        "H"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Chlorine?",
+      "options": [
+        "17",
+        "1",
+        "2",
+        "6"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "options": [
+        "DNA Double Helix Structure",
+        "Central Dogma",
+        "Operon Model",
+        "Sanger Sequencing"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "options": [
+        "Hydrogen",
+        "Helium",
+        "Carbon",
+        "Nitrogen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "options": [
+        "N",
+        "O",
+        "Fe",
+        "Au"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Iron?",
+      "options": [
+        "26",
+        "79",
+        "92",
+        "11"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "options": [
+        "Hubble-Lemaitre Law",
+        "Kepler's Third Law",
+        "Doppler Effect",
+        "Lorentz Transformation"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "options": [
+        "Sodium",
+        "Chlorine",
+        "Hydrogen",
+        "Helium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Helium?",
+      "options": [
+        "He",
+        "C",
+        "N",
+        "O"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Carbon?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "26"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "options": [
+        "Heisenberg Uncertainty Principle",
+        "Pauli Exclusion Principle",
+        "Schrodinger Equation",
+        "Photoelectric Effect"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Alkali metal that reacts vigorously with water\"?",
+      "options": [
+        "Sodium",
+        "Chlorine",
+        "Hydrogen",
+        "Helium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "options": [
+        "Na",
+        "Cl",
+        "H",
+        "He"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Helium?",
+      "options": [
+        "2",
+        "6",
+        "7",
+        "8"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "options": [
+        "First Law of Thermodynamics",
+        "Carnot Cycle",
+        "Zeroth Law",
+        "Third Law"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "options": [
+        "Iron",
+        "Gold",
+        "Uranium",
+        "Sodium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Sodium?",
+      "options": [
+        "Na",
+        "Cl",
+        "H",
+        "He"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Helium?",
+      "options": [
+        "2",
+        "6",
+        "7",
+        "8"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "options": [
+        "Newton's First Law",
+        "Hooke's Law",
+        "Coulomb's Law",
+        "Ohm's Law"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "options": [
+        "Nitrogen",
+        "Oxygen",
+        "Iron",
+        "Gold"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "options": [
+        "O",
+        "Fe",
+        "Au",
+        "U"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Uranium?",
+      "options": [
+        "92",
+        "11",
+        "17",
+        "1"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "options": [
+        "DNA Double Helix Structure",
+        "Central Dogma",
+        "Operon Model",
+        "Sanger Sequencing"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "options": [
+        "Helium",
+        "Carbon",
+        "Nitrogen",
+        "Oxygen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Iron?",
+      "options": [
+        "Fe",
+        "Au",
+        "U",
+        "Na"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Uranium?",
+      "options": [
+        "92",
+        "11",
+        "17",
+        "1"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "options": [
+        "Hubble-Lemaitre Law",
+        "Kepler's Third Law",
+        "Doppler Effect",
+        "Lorentz Transformation"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "options": [
+        "Chlorine",
+        "Hydrogen",
+        "Helium",
+        "Carbon"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "options": [
+        "N",
+        "O",
+        "Fe",
+        "Au"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Nitrogen?",
+      "options": [
+        "7",
+        "8",
+        "26",
+        "79"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "options": [
+        "Heisenberg Uncertainty Principle",
+        "Pauli Exclusion Principle",
+        "Schrodinger Equation",
+        "Photoelectric Effect"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "options": [
+        "Uranium",
+        "Sodium",
+        "Chlorine",
+        "Hydrogen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "options": [
+        "H",
+        "He",
+        "C",
+        "N"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Hydrogen?",
+      "options": [
+        "1",
+        "2",
+        "6",
+        "7"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "options": [
+        "First Law of Thermodynamics",
+        "Carnot Cycle",
+        "Zeroth Law",
+        "Third Law"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Highly unreactive transition metal with yellow luster\"?",
+      "options": [
+        "Gold",
+        "Uranium",
+        "Sodium",
+        "Chlorine"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Chlorine?",
+      "options": [
+        "Cl",
+        "H",
+        "He",
+        "C"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Chlorine?",
+      "options": [
+        "17",
+        "1",
+        "2",
+        "6"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "options": [
+        "Newton's First Law",
+        "Hooke's Law",
+        "Coulomb's Law",
+        "Ohm's Law"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "options": [
+        "Iron",
+        "Gold",
+        "Uranium",
+        "Sodium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Iron?",
+      "options": [
+        "Fe",
+        "Au",
+        "U",
+        "Na"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Chlorine?",
+      "options": [
+        "17",
+        "1",
+        "2",
+        "6"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "options": [
+        "DNA Double Helix Structure",
+        "Central Dogma",
+        "Operon Model",
+        "Sanger Sequencing"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Makes up 78% of Earth's atmosphere\"?",
+      "options": [
+        "Nitrogen",
+        "Oxygen",
+        "Iron",
+        "Gold"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Oxygen?",
+      "options": [
+        "O",
+        "Fe",
+        "Au",
+        "U"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Oxygen?",
+      "options": [
+        "8",
+        "26",
+        "79",
+        "92"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "options": [
+        "Hubble-Lemaitre Law",
+        "Kepler's Third Law",
+        "Doppler Effect",
+        "Lorentz Transformation"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "options": [
+        "Hydrogen",
+        "Helium",
+        "Carbon",
+        "Nitrogen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "options": [
+        "H",
+        "He",
+        "C",
+        "N"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Iron?",
+      "options": [
+        "26",
+        "79",
+        "92",
+        "11"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "options": [
+        "Heisenberg Uncertainty Principle",
+        "Pauli Exclusion Principle",
+        "Schrodinger Equation",
+        "Photoelectric Effect"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "options": [
+        "Uranium",
+        "Sodium",
+        "Chlorine",
+        "Hydrogen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Helium?",
+      "options": [
+        "He",
+        "C",
+        "N",
+        "O"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Hydrogen?",
+      "options": [
+        "1",
+        "2",
+        "6",
+        "7"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "options": [
+        "First Law of Thermodynamics",
+        "Carnot Cycle",
+        "Zeroth Law",
+        "Third Law"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Heavy actinide used in nuclear fission\"?",
+      "options": [
+        "Uranium",
+        "Sodium",
+        "Chlorine",
+        "Hydrogen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Gold?",
+      "options": [
+        "Au",
+        "U",
+        "Na",
+        "Cl"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Sodium?",
+      "options": [
+        "11",
+        "17",
+        "1",
+        "2"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "options": [
+        "Newton's First Law",
+        "Hooke's Law",
+        "Coulomb's Law",
+        "Ohm's Law"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "options": [
+        "Oxygen",
+        "Iron",
+        "Gold",
+        "Uranium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Gold?",
+      "options": [
+        "Au",
+        "U",
+        "Na",
+        "Cl"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Gold?",
+      "options": [
+        "79",
+        "92",
+        "11",
+        "17"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "options": [
+        "DNA Double Helix Structure",
+        "Central Dogma",
+        "Operon Model",
+        "Sanger Sequencing"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Basis of all known organic chemistry\"?",
+      "options": [
+        "Carbon",
+        "Nitrogen",
+        "Oxygen",
+        "Iron"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Iron?",
+      "options": [
+        "Fe",
+        "Au",
+        "U",
+        "Na"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Gold?",
+      "options": [
+        "79",
+        "92",
+        "11",
+        "17"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "options": [
+        "Hubble-Lemaitre Law",
+        "Kepler's Third Law",
+        "Doppler Effect",
+        "Lorentz Transformation"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Lightest and most abundant element\"?",
+      "options": [
+        "Hydrogen",
+        "Helium",
+        "Carbon",
+        "Nitrogen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Carbon?",
+      "options": [
+        "C",
+        "N",
+        "O",
+        "Fe"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Nitrogen?",
+      "options": [
+        "7",
+        "8",
+        "26",
+        "79"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Position and momentum of a particle cannot both be precisely determined\"?",
+      "options": [
+        "Heisenberg Uncertainty Principle",
+        "Pauli Exclusion Principle",
+        "Schrodinger Equation",
+        "Photoelectric Effect"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "options": [
+        "Chlorine",
+        "Hydrogen",
+        "Helium",
+        "Carbon"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Hydrogen?",
+      "options": [
+        "H",
+        "He",
+        "C",
+        "N"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Helium?",
+      "options": [
+        "2",
+        "6",
+        "7",
+        "8"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Energy cannot be created or destroyed, only transformed\"?",
+      "options": [
+        "First Law of Thermodynamics",
+        "Carnot Cycle",
+        "Zeroth Law",
+        "Third Law"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Central metal ion in hemoglobin\"?",
+      "options": [
+        "Iron",
+        "Gold",
+        "Uranium",
+        "Sodium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Gold?",
+      "options": [
+        "Au",
+        "U",
+        "Na",
+        "Cl"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Helium?",
+      "options": [
+        "2",
+        "6",
+        "7",
+        "8"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"An object remains at rest or in uniform motion unless acted upon by a net force\"?",
+      "options": [
+        "Newton's First Law",
+        "Hooke's Law",
+        "Coulomb's Law",
+        "Ohm's Law"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Essential for aerobic cellular respiration\"?",
+      "options": [
+        "Oxygen",
+        "Iron",
+        "Gold",
+        "Uranium"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Iron?",
+      "options": [
+        "Fe",
+        "Au",
+        "U",
+        "Na"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Sodium?",
+      "options": [
+        "11",
+        "17",
+        "1",
+        "2"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Discovered by Watson, Crick and Franklin in 1953\"?",
+      "options": [
+        "DNA Double Helix Structure",
+        "Central Dogma",
+        "Operon Model",
+        "Sanger Sequencing"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Second lightest noble gas\"?",
+      "options": [
+        "Helium",
+        "Carbon",
+        "Nitrogen",
+        "Oxygen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the chemical symbol of the element Nitrogen?",
+      "options": [
+        "N",
+        "O",
+        "Fe",
+        "Au"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the atomic number of Gold?",
+      "options": [
+        "79",
+        "92",
+        "11",
+        "17"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which fundamental scientific law states: \"Galaxies are receding from Earth with velocities proportional to their distance\"?",
+      "options": [
+        "Hubble-Lemaitre Law",
+        "Kepler's Third Law",
+        "Doppler Effect",
+        "Lorentz Transformation"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical element is characterized by: \"Halogen gas forming table salt with sodium\"?",
+      "options": [
+        "Chlorine",
+        "Hydrogen",
+        "Helium",
+        "Carbon"
+      ],
+      "score": 0,
+      "total": 0
+    }
+  ],
+  "strings": {
+    "fr": [
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "options": [
+          "He",
+          "C",
+          "N",
+          "O"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "26"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "options": [
+          "Le Principe d'Incertitude d'Heisenberg",
+          "Pauli Exclusion Principle",
+          "Schrodinger Equation",
+          "Photoelectric Effect"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "options": [
+          "Le Sodium",
+          "Le Chlore",
+          "L'Hydrogène",
+          "L'Hélium"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "options": [
+          "He",
+          "C",
+          "N",
+          "O"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "options": [
+          "1",
+          "2",
+          "6",
+          "7"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "options": [
+          "Le Premier Principe de la Thermodynamique",
+          "Carnot Cycle",
+          "Zeroth Law",
+          "Third Law"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "options": [
+          "L'Oxygène",
+          "Le Fer",
+          "L'Or",
+          "L'Uranium"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "options": [
+          "U",
+          "Na",
+          "Cl",
+          "H"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "options": [
+          "1",
+          "2",
+          "6",
+          "7"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "options": [
+          "La Première Loi de Newton",
+          "Hooke's Law",
+          "Coulomb's Law",
+          "Ohm's Law"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "options": [
+          "L'Azote",
+          "L'Oxygène",
+          "Le Fer",
+          "L'Or"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément l'Uranium ?",
+        "options": [
+          "U",
+          "Na",
+          "Cl",
+          "H"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "options": [
+          "17",
+          "1",
+          "2",
+          "6"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "options": [
+          "La Structure en Double Hélice de l'ADN",
+          "Central Dogma",
+          "Operon Model",
+          "Sanger Sequencing"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "options": [
+          "L'Hydrogène",
+          "L'Hélium",
+          "Le Carbone",
+          "L'Azote"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "options": [
+          "N",
+          "O",
+          "Fe",
+          "Au"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "options": [
+          "26",
+          "79",
+          "92",
+          "11"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "options": [
+          "La Loi de Hubble-Lemaître",
+          "Kepler's Third Law",
+          "Doppler Effect",
+          "Lorentz Transformation"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "options": [
+          "Le Sodium",
+          "Le Chlore",
+          "L'Hydrogène",
+          "L'Hélium"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "options": [
+          "He",
+          "C",
+          "N",
+          "O"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de le Carbone ?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "26"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "options": [
+          "Le Principe d'Incertitude d'Heisenberg",
+          "Pauli Exclusion Principle",
+          "Schrodinger Equation",
+          "Photoelectric Effect"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Métal alcalin réagissant violemment avec l'eau » ?",
+        "options": [
+          "Le Sodium",
+          "Le Chlore",
+          "L'Hydrogène",
+          "L'Hélium"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "options": [
+          "Na",
+          "Cl",
+          "H",
+          "He"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "options": [
+          "2",
+          "6",
+          "7",
+          "8"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "options": [
+          "Le Premier Principe de la Thermodynamique",
+          "Carnot Cycle",
+          "Zeroth Law",
+          "Third Law"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "options": [
+          "Le Fer",
+          "L'Or",
+          "L'Uranium",
+          "Le Sodium"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément le Sodium ?",
+        "options": [
+          "Na",
+          "Cl",
+          "H",
+          "He"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "options": [
+          "2",
+          "6",
+          "7",
+          "8"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "options": [
+          "La Première Loi de Newton",
+          "Hooke's Law",
+          "Coulomb's Law",
+          "Ohm's Law"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "options": [
+          "L'Azote",
+          "L'Oxygène",
+          "Le Fer",
+          "L'Or"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "options": [
+          "O",
+          "Fe",
+          "Au",
+          "U"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "options": [
+          "92",
+          "11",
+          "17",
+          "1"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "options": [
+          "La Structure en Double Hélice de l'ADN",
+          "Central Dogma",
+          "Operon Model",
+          "Sanger Sequencing"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "options": [
+          "L'Hélium",
+          "Le Carbone",
+          "L'Azote",
+          "L'Oxygène"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "options": [
+          "Fe",
+          "Au",
+          "U",
+          "Na"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de l'Uranium ?",
+        "options": [
+          "92",
+          "11",
+          "17",
+          "1"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "options": [
+          "La Loi de Hubble-Lemaître",
+          "Kepler's Third Law",
+          "Doppler Effect",
+          "Lorentz Transformation"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "options": [
+          "Le Chlore",
+          "L'Hydrogène",
+          "L'Hélium",
+          "Le Carbone"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "options": [
+          "N",
+          "O",
+          "Fe",
+          "Au"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "options": [
+          "7",
+          "8",
+          "26",
+          "79"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "options": [
+          "Le Principe d'Incertitude d'Heisenberg",
+          "Pauli Exclusion Principle",
+          "Schrodinger Equation",
+          "Photoelectric Effect"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "options": [
+          "L'Uranium",
+          "Le Sodium",
+          "Le Chlore",
+          "L'Hydrogène"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "options": [
+          "H",
+          "He",
+          "C",
+          "N"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "options": [
+          "1",
+          "2",
+          "6",
+          "7"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "options": [
+          "Le Premier Principe de la Thermodynamique",
+          "Carnot Cycle",
+          "Zeroth Law",
+          "Third Law"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Métal de transition très peu réactif au reflet jaune » ?",
+        "options": [
+          "L'Or",
+          "L'Uranium",
+          "Le Sodium",
+          "Le Chlore"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément le Chlore ?",
+        "options": [
+          "Cl",
+          "H",
+          "He",
+          "C"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "options": [
+          "17",
+          "1",
+          "2",
+          "6"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "options": [
+          "La Première Loi de Newton",
+          "Hooke's Law",
+          "Coulomb's Law",
+          "Ohm's Law"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "options": [
+          "Le Fer",
+          "L'Or",
+          "L'Uranium",
+          "Le Sodium"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "options": [
+          "Fe",
+          "Au",
+          "U",
+          "Na"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de le Chlore ?",
+        "options": [
+          "17",
+          "1",
+          "2",
+          "6"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "options": [
+          "La Structure en Double Hélice de l'ADN",
+          "Central Dogma",
+          "Operon Model",
+          "Sanger Sequencing"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Constitue 78% de l'atmosphère terrestre » ?",
+        "options": [
+          "L'Azote",
+          "L'Oxygène",
+          "Le Fer",
+          "L'Or"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément l'Oxygène ?",
+        "options": [
+          "O",
+          "Fe",
+          "Au",
+          "U"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de l'Oxygène ?",
+        "options": [
+          "8",
+          "26",
+          "79",
+          "92"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "options": [
+          "La Loi de Hubble-Lemaître",
+          "Kepler's Third Law",
+          "Doppler Effect",
+          "Lorentz Transformation"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "options": [
+          "L'Hydrogène",
+          "L'Hélium",
+          "Le Carbone",
+          "L'Azote"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "options": [
+          "H",
+          "He",
+          "C",
+          "N"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de le Fer ?",
+        "options": [
+          "26",
+          "79",
+          "92",
+          "11"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "options": [
+          "Le Principe d'Incertitude d'Heisenberg",
+          "Pauli Exclusion Principle",
+          "Schrodinger Equation",
+          "Photoelectric Effect"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "options": [
+          "L'Uranium",
+          "Le Sodium",
+          "Le Chlore",
+          "L'Hydrogène"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément l'Hélium ?",
+        "options": [
+          "He",
+          "C",
+          "N",
+          "O"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de l'Hydrogène ?",
+        "options": [
+          "1",
+          "2",
+          "6",
+          "7"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "options": [
+          "Le Premier Principe de la Thermodynamique",
+          "Carnot Cycle",
+          "Zeroth Law",
+          "Third Law"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Actinide lourd utilisé dans la fission nucléaire » ?",
+        "options": [
+          "L'Uranium",
+          "Le Sodium",
+          "Le Chlore",
+          "L'Hydrogène"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "options": [
+          "Au",
+          "U",
+          "Na",
+          "Cl"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "options": [
+          "11",
+          "17",
+          "1",
+          "2"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "options": [
+          "La Première Loi de Newton",
+          "Hooke's Law",
+          "Coulomb's Law",
+          "Ohm's Law"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "options": [
+          "L'Oxygène",
+          "Le Fer",
+          "L'Or",
+          "L'Uranium"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "options": [
+          "Au",
+          "U",
+          "Na",
+          "Cl"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "options": [
+          "79",
+          "92",
+          "11",
+          "17"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "options": [
+          "La Structure en Double Hélice de l'ADN",
+          "Central Dogma",
+          "Operon Model",
+          "Sanger Sequencing"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Base de toute la chimie organique connue » ?",
+        "options": [
+          "Le Carbone",
+          "L'Azote",
+          "L'Oxygène",
+          "Le Fer"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "options": [
+          "Fe",
+          "Au",
+          "U",
+          "Na"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "options": [
+          "79",
+          "92",
+          "11",
+          "17"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "options": [
+          "La Loi de Hubble-Lemaître",
+          "Kepler's Third Law",
+          "Doppler Effect",
+          "Lorentz Transformation"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Élément le plus léger et le plus abondant » ?",
+        "options": [
+          "L'Hydrogène",
+          "L'Hélium",
+          "Le Carbone",
+          "L'Azote"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément le Carbone ?",
+        "options": [
+          "C",
+          "N",
+          "O",
+          "Fe"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de l'Azote ?",
+        "options": [
+          "7",
+          "8",
+          "26",
+          "79"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « La position et la quantité de mouvement d'une particule ne peuvent être mesurées simultanément avec une précision absolue » ?",
+        "options": [
+          "Le Principe d'Incertitude d'Heisenberg",
+          "Pauli Exclusion Principle",
+          "Schrodinger Equation",
+          "Photoelectric Effect"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "options": [
+          "Le Chlore",
+          "L'Hydrogène",
+          "L'Hélium",
+          "Le Carbone"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément l'Hydrogène ?",
+        "options": [
+          "H",
+          "He",
+          "C",
+          "N"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "options": [
+          "2",
+          "6",
+          "7",
+          "8"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « L'énergie ne peut être ni créée ni détruite, seulement transformée » ?",
+        "options": [
+          "Le Premier Principe de la Thermodynamique",
+          "Carnot Cycle",
+          "Zeroth Law",
+          "Third Law"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Ion métallique central de l'hémoglobine » ?",
+        "options": [
+          "Le Fer",
+          "L'Or",
+          "L'Uranium",
+          "Le Sodium"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément l'Or ?",
+        "options": [
+          "Au",
+          "U",
+          "Na",
+          "Cl"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de l'Hélium ?",
+        "options": [
+          "2",
+          "6",
+          "7",
+          "8"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « Un corps reste au repos ou en mouvement uniforme sauf si une force s'exerce sur lui » ?",
+        "options": [
+          "La Première Loi de Newton",
+          "Hooke's Law",
+          "Coulomb's Law",
+          "Ohm's Law"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Indispensable à la respiration cellulaire aérobie » ?",
+        "options": [
+          "L'Oxygène",
+          "Le Fer",
+          "L'Or",
+          "L'Uranium"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément le Fer ?",
+        "options": [
+          "Fe",
+          "Au",
+          "U",
+          "Na"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de le Sodium ?",
+        "options": [
+          "11",
+          "17",
+          "1",
+          "2"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « Découverte par Watson, Crick et Franklin en 1953 » ?",
+        "options": [
+          "La Structure en Double Hélice de l'ADN",
+          "Central Dogma",
+          "Operon Model",
+          "Sanger Sequencing"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Gaz noble le plus léger » ?",
+        "options": [
+          "L'Hélium",
+          "Le Carbone",
+          "L'Azote",
+          "L'Oxygène"
+        ]
+      },
+      {
+        "inquiry": "Quel est le symbole chimique de l'élément l'Azote ?",
+        "options": [
+          "N",
+          "O",
+          "Fe",
+          "Au"
+        ]
+      },
+      {
+        "inquiry": "Quel est le numéro atomique de l'Or ?",
+        "options": [
+          "79",
+          "92",
+          "11",
+          "17"
+        ]
+      },
+      {
+        "inquiry": "Quel grand principe scientifique affirme : « Les galaxies s'éloignent de la Terre à une vitesse proportionnelle à leur distance » ?",
+        "options": [
+          "La Loi de Hubble-Lemaître",
+          "Kepler's Third Law",
+          "Doppler Effect",
+          "Lorentz Transformation"
+        ]
+      },
+      {
+        "inquiry": "Quel élément chimique est caractérisé par : « Gaz halogène formant le sel de table avec le sodium » ?",
+        "options": [
+          "Le Chlore",
+          "L'Hydrogène",
+          "L'Hélium",
+          "Le Carbone"
+        ]
+      }
+    ]
+  }
+}

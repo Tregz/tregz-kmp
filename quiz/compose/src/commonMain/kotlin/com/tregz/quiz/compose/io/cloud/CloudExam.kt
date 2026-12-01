@@ -6,6 +6,7 @@ import com.tregz.quiz.compose.io.model.Trivia
 
 interface CloudExam {
     suspend fun all() : List<String>
+    suspend fun catalog(): Map<String, List<String>> = emptyMap()
     suspend fun exists(subject: String) : Boolean
     suspend fun insert(data: Trivia) : String
     suspend fun insert(id: String, data: Ask)

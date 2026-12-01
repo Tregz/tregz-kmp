@@ -1,0 +1,2018 @@
+{
+  "name": "Cellular Respiration & Krebs Cycle",
+  "nameFr": "Respiration Cellulaire et Cycle de Krebs",
+  "slug": "cellular-respiration-and-krebs-cycle",
+  "category": "science",
+  "tags": [
+    "biology",
+    "cellular-respiration"
+  ],
+  "popular": true,
+  "created_at": "2026-11-05T22:04:11.701Z",
+  "questions": [
+    {
+      "inquiry": "What is the approximate standard Gibbs free energy change (ΔG°') for the complete aerobic oxidation of one mole of glucose into carbon dioxide and water?",
+      "options": [
+        "Negative 2870 kilojoules per mole",
+        "Negative 1420 kilojoules per mole",
+        "Positive 2870 kilojoules per mole",
+        "Negative 30.5 kilojoules per mole"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which mathematical expression defines the adenylate energy charge of a living cell, as originally formulated by Daniel Atkinson?",
+      "options": [
+        "The concentration of ATP plus half the concentration of ADP, divided by the total sum of ATP, ADP, and AMP",
+        "The concentration of ATP divided directly by the steady-state concentration of ADP in the cytoplasmic matrix",
+        "The sum of ATP and ADP concentrations divided by the steady-state concentration of AMP",
+        "The product of ATP and AMP concentrations divided by the square of the ADP concentration"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which specific chemical linkages in adenosine triphosphate (ATP) release large amounts of free energy when hydrolyzed?",
+      "options": [
+        "Phosphoanhydride bonds connecting adjacent phosphate groups",
+        "Phosphoester bonds connecting the alpha-phosphate to ribose",
+        "N-glycosidic bonds linking the adenine ring to the pentose sugar",
+        "Hydrogen bonds connecting the adenine purine ring to water"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why does the hydrolysis of ATP to ADP and inorganic phosphate proceed with a large negative standard free energy change?",
+      "options": [
+        "Electrostatic repulsion between negative charges is relieved, and the released phosphate is resonance-stabilized",
+        "Covalent carbon-nitrogen bonds within the adenine purine ring undergo spontaneous homolytic cleavage",
+        "Surrounding ribosomal proteins in the cytosol undergo immediate conformational denaturation upon turnover",
+        "Covalent disulfide bonds spontaneously assemble between nearby chaperone enzymes in the aqueous solution"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What fundamentally distinguishes cellular respiration from simple metabolic fermentation?",
+      "options": [
+        "Electrons extracted from metabolic fuels flow through an electron transport chain to an external terminal electron acceptor",
+        "Organic substrates are converted into organic acids without any net oxidation-reduction changes in the aqueous cytosol",
+        "Adenosine triphosphate is generated solely through cytoplasmic substrate-level phosphorylation reactions",
+        "Molecular oxygen is directly incorporated into hydrocarbon chains via cytoplasmic oxygenase enzymes"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What serves as the terminal electron acceptor in anaerobic respiration carried out by specialized prokaryotic organisms?",
+      "options": [
+        "Inorganic compounds such as nitrate, sulfate, or carbon dioxide",
+        "Molecular oxygen maintained exclusively under high hydrostatic pressure",
+        "Endogenous organic metabolites such as pyruvate or acetaldehyde",
+        "Phosphocreatine molecules dissolved in the cytoplasmic fluid"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How is adenosine triphosphate (ATP) synthesized during substrate-level phosphorylation?",
+      "options": [
+        "Enzymatic transfer of a high-energy phosphate group from a phosphorylated metabolic intermediate directly to ADP",
+        "Dissipation of a transmembrane electrochemical proton gradient through a rotary membrane-bound enzyme complex in the inner membrane",
+        "Absorption of photon energy by light-harvesting pigments coupled to the photochemical oxidation of water",
+        "Spontaneous non-enzymatic condensation of orthophosphate with adenosine in aqueous intracellular solution"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What does a more positive standard reduction potential (E°') indicate regarding a biochemical redox couple?",
+      "options": [
+        "A greater affinity for electrons and a stronger tendency to undergo reduction",
+        "A greater tendency to donate electrons and act as a powerful reducing agent",
+        "A faster catalytic turnover rate that is completely independent of substrate availability",
+        "An absolute inability to participate in mitochondrial electron transport mechanisms"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How many electrons and protons are accepted by oxidized nicotinamide adenine dinucleotide (NAD+) during its reduction to NADH?",
+      "options": [
+        "Two electrons and one proton as a hydride ion",
+        "Two electrons and two protons as two hydrogen atoms",
+        "One electron and one proton as a neutral hydrogen radical",
+        "Four electrons and two protons simultaneously"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why is flavin adenine dinucleotide (FAD) uniquely capable of coupling two-electron oxidations with one-electron respiratory carriers?",
+      "options": [
+        "It can accept or donate single electrons by forming a stable semiquinone radical intermediate",
+        "It diffuses freely across both mitochondrial membranes and travels freely into the cytosol",
+        "It possesses a standard reduction potential considerably higher than molecular oxygen",
+        "It forms covalent phosphoanhydride bonds directly with adenosine monophosphate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which subcellular compartment do all ten enzymatic reactions of the glycolytic pathway occur in eukaryotic cells?",
+      "options": [
+        "The cytosol",
+        "The mitochondrial matrix",
+        "The intermembrane space",
+        "The endoplasmic reticulum"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which divalent metal cation is an essential cofactor for hexokinase, shielding the negative charges of ATP?",
+      "options": [
+        "Magnesium (Mg2+)",
+        "Calcium (Ca2+) or manganese (Mn2+)",
+        "Zinc (Zn2+)",
+        "Copper (Cu2+)"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the primary physiological purpose of phosphorylating free glucose to glucose-6-phosphate immediately upon cellular entry?",
+      "options": [
+        "The negative charge of the phosphate group prevents glucose from diffusing backward through GLUT transporters",
+        "Phosphorylation destabilizes the pyranose ring so it can undergo spontaneous non-enzymatic cleavage into phosphorylated trioses",
+        "Glucose-6-phosphate is rapidly transported directly into the mitochondrial matrix through porin channels",
+        "The addition of a phosphate group prevents glucose from being incorporated into intracellular glycogen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How does liver glucokinase (hexokinase IV) differ kinetically and regulatory from hexokinases I, II, and III?",
+      "options": [
+        "It has a significantly higher Km for glucose and is not allosterically inhibited by glucose-6-phosphate",
+        "It has an extremely low Km for glucose and is strongly inhibited by physiological levels of fructose-6-phosphate",
+        "It utilizes guanosine triphosphate (GTP) instead of ATP as its obligate phosphoryl donor",
+        "It resides permanently inside the mitochondrial intermembrane space rather than in the cytoplasm"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What type of isomerization reaction does phosphoglucose isomerase catalyze in the second step of glycolysis?",
+      "options": [
+        "The reversible conversion of an aldose sugar to a ketose sugar via an enediol intermediate",
+        "The conversion of an active D-enantiomer into an inactive L-enantiomer via an enolate",
+        "The intramolecular transfer of a phosphate ester from carbon 6 to carbon 1 of the ring",
+        "The reversible hydrolytic cleavage of a hexose ring into two phosphorylated trioses"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why is the phosphofructokinase-1 (PFK-1) reaction recognized as the committed step of the glycolytic pathway?",
+      "options": [
+        "Fructose-1,6-bisphosphate is dedicated exclusively to glycolysis and cannot enter alternative metabolic pathways",
+        "The reaction catalyzed by PFK-1 is fully reversible under standard physiological conditions across all mammalian tissues",
+        "PFK-1 is the only enzyme in the preparatory phase of glycolysis that consumes adenosine triphosphate",
+        "The reaction produces the first molecule of reduced nicotinamide adenine dinucleotide (NADH) in the cytoplasm"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which pair of metabolites acts as allosteric inhibitors of phosphofructokinase-1, signaling an abundant energy supply?",
+      "options": [
+        "High concentrations of ATP and cytosolic citrate",
+        "Elevated concentrations of AMP and inorganic phosphate",
+        "High concentrations of fructose-2,6-bisphosphate and ADP",
+        "Elevated concentrations of pyruvate and free glucose"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which regulatory molecule is the most potent physiological allosteric activator of phosphofructokinase-1 in hepatocytes?",
+      "options": [
+        "Fructose-2,6-bisphosphate",
+        "Glucose-1,6-bisphosphate isomer",
+        "Adenosine diphosphate",
+        "Phosphoenolpyruvate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How does glucagon signaling suppress glycolytic flux in liver cells during fasting?",
+      "options": [
+        "Protein kinase A phosphorylates PFK-2/FBPase-2, activating phosphatase activity and lowering fructose-2,6-bisphosphate",
+        "Insulin-dependent protein phosphatase 1 removes inhibitory phosphate groups from phosphofructokinase-1",
+        "Circulating epinephrine binds directly to phosphofructokinase-1 and triggers its degradation in lysosomes",
+        "Glucagon stimulates the direct export of triose phosphates from the cytosol into the extracellular blood plasma"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which two three-carbon phosphorylated sugars are generated when aldolase cleaves fructose-1,6-bisphosphate?",
+      "options": [
+        "Dihydroxyacetone phosphate and glyceraldehyde-3-phosphate",
+        "The 3-phosphoglycerate and 2-phosphoglycerate isomers",
+        "Phosphoenolpyruvate and pyruvate",
+        "Glycerol-3-phosphate and lactate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What kinetic characteristic makes triose phosphate isomerase (TIM) a classic example of a catalytically perfect enzyme?",
+      "options": [
+        "Its catalytic rate is limited only by the rate at which substrate diffuses into the active site",
+        "It requires no cofactors and synthesizes one molecule of ATP during each catalytic cycle",
+        "It forms an unbreakable covalent bond with dihydroxyacetone phosphate under physiological conditions",
+        "It operates exclusively through an irreversible ordered sequential kinetic mechanism"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which high-energy acyl-phosphate intermediate and reduced cofactor are produced by glyceraldehyde-3-phosphate dehydrogenase (GAPDH)?",
+      "options": [
+        "Bisphosphoglycerate (1,3-BPG) and NADH",
+        "Bisphosphoglycerate (2,3-BPG) and FADH2",
+        "Phosphoenolpyruvate and NADPH",
+        "Phosphoglycerate (3-PG) and ATP"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which nucleophilic amino acid residue in the active site of GAPDH forms a transient covalent thiohemiacetal with the substrate?",
+      "options": [
+        "A catalytic cysteine residue",
+        "A phosphorylated serine residue",
+        "A basic lysine residue",
+        "An unprotonated histidine residue"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How does inorganic arsenate (AsO4^3-) uncouple ATP production during the payoff phase of glycolysis?",
+      "options": [
+        "It substitutes for phosphate in the GAPDH reaction, creating an unstable intermediate that hydrolyzes without yielding ATP",
+        "It irreversibly chelates magnesium ions needed by all cytoplasmic mutases and isomerases throughout the glycolytic pathway",
+        "It permanently blocks the catalytic thiol group of pyruvate kinase, preventing phosphoenolpyruvate conversion",
+        "It competes with glucose for binding to GLUT facilitated diffusion transporters on the plasma membrane"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which reaction represents the first substrate-level phosphorylation step of glycolysis, producing ATP?",
+      "options": [
+        "The conversion of 1,3-bisphosphoglycerate to 3-phosphoglycerate by phosphoglycerate kinase",
+        "The dephosphorylation of glucose-6-phosphate by glucose-6-phosphatase in hepatocytes",
+        "The phosphorylation of fructose-6-phosphate to fructose-1,6-bisphosphate by PFK-1",
+        "The cleavage of phosphoenolpyruvate to pyruvate by pyruvate kinase in muscle cells"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the physiological role of 2,3-bisphosphoglycerate (2,3-BPG), generated via the Rapoport-Luebering shunt in erythrocytes?",
+      "options": [
+        "It binds allosterically to deoxyhemoglobin to decrease its oxygen affinity, facilitating oxygen release in peripheral tissues",
+        "It stimulates mitochondrial ATP synthase to pump protons across the red blood cell plasma membrane into extracellular fluid",
+        "It acts as a primary high-energy phosphate donor to rephosphorylate glucose during erythrocyte starvation",
+        "It protects erythrocyte structural lipids against oxidative crosslinking mediated by free hydroxyl radicals"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which catalytic intermediate participates in the phosphoryl transfer mechanism of phosphoglycerate mutase?",
+      "options": [
+        "A phospho-histidine residue that transfers a phosphate group via a 2,3-bisphosphoglycerate intermediate",
+        "A covalent Schiff base formed between an active site lysine and the substrate carboxylate",
+        "A transient acyl-adenylate mixed anhydride requiring cyclic adenosine monophosphate",
+        "A stable free radical intermediate stabilized by an adjacent active site tyrosine residue"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical reaction does enolase catalyze to yield a product with exceptionally high phosphate group-transfer potential?",
+      "options": [
+        "The dehydration of 2-phosphoglycerate to generate phosphoenolpyruvate",
+        "The hydration of fumarate to produce stereospecific L-malate",
+        "The oxidative decarboxylation of oxaloacetate to generate pyruvate",
+        "The isomerization of dihydroxyacetone phosphate to glyceraldehyde-3-phosphate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why is sodium fluoride added to clinical blood tubes intended for blood glucose determination?",
+      "options": [
+        "Fluoride forms a complex with magnesium and phosphate that inhibits enolase, stopping glycolysis in vitro",
+        "Fluoride accelerates hexokinase turnover so that all free glucose is permanently trapped as G6P",
+        "Fluoride degrades endogenous glycogen reserves, stabilizing free glucose levels against enzymatic decay",
+        "Fluoride acts as a potent proteolytic anticoagulant by irreversibly cleaving fibrinogen monomers"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical products are formed in the irreversible substrate-level phosphorylation catalyzed by pyruvate kinase?",
+      "options": [
+        "Pyruvate and adenosine triphosphate (ATP)",
+        "Phosphoenolpyruvate and adenosine diphosphate (ADP)",
+        "Oxaloacetate and guanosine triphosphate (GTP)",
+        "Acetyl-CoA and reduced nicotinamide adenine dinucleotide (NADH)"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How does fructose-1,6-bisphosphate regulate pyruvate kinase activity in downstream glycolysis?",
+      "options": [
+        "It serves as an allosteric feedforward activator, stimulating pyruvate kinase activity to keep pace with upstream flux",
+        "It functions as a competitive inhibitor, binding directly to the phosphoenolpyruvate catalytic pocket with very high affinity",
+        "It recruits cytosolic ubiquitin ligases that target pyruvate kinase for rapid proteasomal destruction",
+        "It stimulates protein kinase A to phosphorylate and covalently inhibit pyruvate kinase tetramers"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the net stoichiometric yield of glycolysis per molecule of glucose processed under aerobic conditions?",
+      "options": [
+        "Two molecules of pyruvate, two ATP, two NADH, and two water molecules",
+        "Two molecules of pyruvate, four ATP, four NADH, and zero water molecules",
+        "One molecule of pyruvate, two ATP, one NADH, and two carbon dioxide molecules",
+        "Two molecules of acetyl-CoA, two ATP, two FADH2, and four water molecules"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the critical physiological purpose of reducing pyruvate to lactate during vigorous anaerobic exertion?",
+      "options": [
+        "To reoxidize NADH back to NAD+, allowing the GAPDH reaction of glycolysis to continue producing ATP",
+        "To generate extra high-energy phosphoanhydride bonds directly through substrate-level phosphorylation",
+        "To acidify the cytoplasm to promote oxygen unloading from myoglobin in working red muscle fibers",
+        "To provide an emergency carbohydrate precursor for the immediate synthesis of muscle glycogen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which cytosolic enzyme catalyzes the reversible interconversion of pyruvate and L-lactate using NADH in human tissues?",
+      "options": [
+        "Lactate dehydrogenase",
+        "Pyruvate decarboxylase",
+        "Alcohol dehydrogenase",
+        "Malate dehydrogenase"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which two organs coordinate in the Cori cycle to recycle metabolic lactate produced by anaerobic glycolysis?",
+      "options": [
+        "Skeletal muscle and the liver",
+        "Cardiac muscle and the spleen",
+        "Erythrocytes and the lungs",
+        "Pancreatic islets and the brain"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which two consecutive enzymes convert pyruvate into ethanol and carbon dioxide in fermenting yeast cells?",
+      "options": [
+        "Pyruvate decarboxylase and alcohol dehydrogenase",
+        "Lactate dehydrogenase and aldehyde oxidase",
+        "Pyruvate dehydrogenase and acetyl-CoA synthetase",
+        "Citrate lyase and ethanol oxidoreductase"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How does pyruvate cross the inner mitochondrial membrane into the matrix?",
+      "options": [
+        "Through the mitochondrial pyruvate carrier (MPC) via proton-coupled symport",
+        "By passive non-facilitated simple diffusion across the phospholipid bilayer",
+        "Through non-selective outer membrane voltage-dependent anion channels (VDAC)",
+        "Coupled directly to ATP export through the adenine nucleotide translocase"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What are the chemical products of the oxidative decarboxylation of one pyruvate molecule catalyzed by PDC?",
+      "options": [
+        "One molecule of acetyl-CoA, one NADH, and one molecule of carbon dioxide",
+        "One molecule of acetyl-CoA, one FADH2, and two molecules of carbon dioxide",
+        "One molecule of oxaloacetate, one ATP, and one molecule of water",
+        "Two molecules of acetyl-CoA and two molecules of reduced coenzyme Q"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which three distinct catalytic enzymes constitute the multienzyme pyruvate dehydrogenase complex?",
+      "options": [
+        "E1 (pyruvate dehydrogenase), E2 (dihydrolipoyl transacetylase), and E3 (dihydrolipoyl dehydrogenase)",
+        "E1 (citrate synthase), E2 (cis-aconitase decarboxylase), and E3 (isocitrate dehydrogenase oxidoreductase)",
+        "E1 (hexokinase), E2 (phosphofructokinase), and E3 (pyruvate kinase)",
+        "E1 (succinate dehydrogenase), E2 (fumarate hydratase), and E3 (malate dehydrogenase)"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which five coenzymes participate in the complete reaction cycle of the pyruvate dehydrogenase complex?",
+      "options": [
+        "Thiamine pyrophosphate, lipoamide, Coenzyme A, FAD, and NAD+",
+        "Biotin, cobalamin, tetrahydrofolate, pyridoxal phosphate, and ATP",
+        "Ascorbic acid, reduced glutathione, coenzyme Q, cytochrome c, and NADP+",
+        "S-adenosylmethionine, lipoic acid, pantothenic acid, GTP, and FMN"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which prosthetic group in the E1 subunit of PDC initiates pyruvate decarboxylation by attacking its carbonyl carbon?",
+      "options": [
+        "Thiamine pyrophosphate (TPP)",
+        "Pyridoxal 5'-phosphate (PLP)",
+        "Biocytin",
+        "Flavin mononucleotide (FMN)"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why does severe nutritional deficiency of thiamine (vitamin B1) cause neurological and cardiovascular dysfunction in beriberi?",
+      "options": [
+        "Inability to synthesize TPP impairs both PDC and alpha-ketoglutarate dehydrogenase, crippling aerobic energy metabolism",
+        "Thiamine is an obligate structural cofactor for glycogen phosphorylase in cardiac and skeletal muscle fibers throughout the body",
+        "Thiamine deficiency arrests mitochondrial transcription by blocking mitochondrial RNA polymerase activity",
+        "Without thiamine, cytochrome c oxidase fails to assemble binuclear copper centers in the inner membrane"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What mechanical role is carried out by the lipoyllysyl swinging arm of the E2 subunit in PDC?",
+      "options": [
+        "It transfers the acetyl group from hydroxyethyl-TPP to Coenzyme A while conveying reducing equivalents to E3",
+        "It gathers carbon dioxide from the surrounding matrix and condenses it into incoming pyruvate molecules inside the complex",
+        "It translocates protons across the inner mitochondrial membrane into the intermembrane space",
+        "It binds adenosine diphosphate and directly catalyzes substrate-level phosphorylation"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why are trivalent arsenite (AsO3^3-) and organic arsenicals lethal poisons of the pyruvate dehydrogenase complex?",
+      "options": [
+        "They form a stable bidentate chelate with the vicinal sulfhydryl groups of reduced dihydrolipoamide, halting turnover",
+        "They displace magnesium ions from the catalytic nucleotide-binding pocket of mitochondrial ATP synthase",
+        "They oxidize the heme iron of cytochrome c, blocking electron flow to Complex IV of the respiratory chain",
+        "They hydrolyze cardiolipin molecules in the inner mitochondrial membrane, causing immediate osmotic lysis"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How does the flavoprotein subunit E3 regenerate the oxidized lipoamide cofactor in PDC?",
+      "options": [
+        "Electrons pass from dihydrolipoamide to enzyme-bound FAD, which then transfers them to NAD+ to form NADH",
+        "Molecular oxygen oxidizes dihydrolipoamide directly to lipoamide, releasing hydrogen peroxide into the matrix",
+        "A high-energy molecule of ATP phosphorylates dihydrolipoamide, driving spontaneous oxidation by water",
+        "Soluble cytochrome c accepts electrons directly from dihydrolipoamide within the matrix compartment"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the key advantage of substrate channeling within the architecture of the pyruvate dehydrogenase complex?",
+      "options": [
+        "Intermediates pass directly between active sites without diffusing into bulk solution, accelerating rates and preventing side reactions",
+        "Substrates are freely exposed to the solvent, allowing surrounding cytosolic enzymes to modulate metabolic flux throughout the cell",
+        "It completely eliminates the cellular requirement for divalent metal cofactors such as magnesium",
+        "It allows the complete complex to synthesize ATP directly without requiring an electron transport chain"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How is the mammalian pyruvate dehydrogenase complex regulated by reversible covalent modification?",
+      "options": [
+        "Phosphorylation of specific serine residues on E1 by PDH kinase inactivates PDC; dephosphorylation by PDH phosphatase reactivates it",
+        "Acetylation of lysine residues on E2 by acetyl-CoA irreversibly activates PDC until target degradation occurs in the cell",
+        "Polyubiquitination of E3 targets the entire multienzyme complex for destruction in matrix proteasomes",
+        "Reversible methylation of active site histidine residues on E1 activates PDC during periods of starvation"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which intramitochondrial signal in exercising skeletal muscle stimulates PDH phosphatase, rapidly activating PDC flux?",
+      "options": [
+        "An increase in calcium ion concentration (Ca2+)",
+        "An increase in the ratio of ATP to ADP in the matrix",
+        "An accumulation of acetyl-CoA",
+        "A sharp drop in pyruvate concentration"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which specific cellular compartment are the soluble enzymes of the citric acid cycle located in eukaryotic cells?",
+      "options": [
+        "The mitochondrial matrix",
+        "The mitochondrial intermembrane space",
+        "The outer mitochondrial membrane",
+        "The cytoplasmic peroxisomes"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which two substrates undergo condensation in the citrate synthase reaction to form citrate and initiate the cycle?",
+      "options": [
+        "Oxaloacetate and acetyl-CoA",
+        "Pyruvate and alpha-ketoglutarate",
+        "Citrate and isocitrate",
+        "Succinate and Coenzyme A"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why does citrate synthase bind oxaloacetate prior to acetyl-CoA during the ordered sequential condensation?",
+      "options": [
+        "Oxaloacetate binding induces a conformational shift that creates the acetyl-CoA pocket and prevents wasteful thioester hydrolysis",
+        "Oxaloacetate phosphorylates a catalytic serine residue that is strictly required for acetyl-CoA binding",
+        "Oxaloacetate acts as a competitive inhibitor that must be isomerized before acetyl-CoA can access the cleft",
+        "Acetyl-CoA is too large to enter the mitochondrial matrix without being covalently escorted by oxaloacetate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Through which enzyme-bound unsaturated intermediate does aconitase isomerize citrate into isocitrate?",
+      "options": [
+        "Cis-aconitate",
+        "Oxalosuccinate",
+        "Fumarate",
+        "Succinyl-CoA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which catalytic prosthetic group in aconitase coordinates both the substrate and water during stereospecific isomerization?",
+      "options": [
+        "A non-heme [4Fe-4S] iron-sulfur cluster",
+        "A heme b protoporphyrin IX complex",
+        "A binuclear copper coordination center",
+        "A structural zinc-finger coordination motif"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How does the poison fluoroacetate (Compound 1080) inhibit the citric acid cycle?",
+      "options": [
+        "It is condensed into fluorocitrate by citrate synthase, which binds and potently inhibits aconitase as a suicide inhibitor",
+        "It binds directly to succinate dehydrogenase and irreversibly alkylates catalytic flavin groups in the active site",
+        "It precipitates matrix calcium ions, arresting the catalytic activity of isocitrate dehydrogenase",
+        "It oxidizes the lipoamide arms of alpha-ketoglutarate dehydrogenase, blocking thioester formation"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What physiological role does cytosolic aconitase perform when intracellular iron reserves are depleted?",
+      "options": [
+        "It loses its [4Fe-4S] cluster to become Iron Regulatory Protein 1 (IRP1), regulating ferritin and transferrin receptor mRNAs",
+        "It migrates into the cell nucleus to stimulate transcription of mitochondrial biogenesis factor genes during metabolic stress",
+        "It binds to the outer mitochondrial membrane and opens voltage-dependent anion channels to release cytochrome c",
+        "It catalyzes the direct cleavage of cytosolic citrate into acetyl-CoA for de novo fatty acid synthesis"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which reaction represents the first oxidative decarboxylation of the citric acid cycle, producing both CO2 and NADH?",
+      "options": [
+        "The oxidation of isocitrate to alpha-ketoglutarate catalyzed by isocitrate dehydrogenase",
+        "The oxidative conversion of alpha-ketoglutarate to succinyl-CoA by alpha-ketoglutarate dehydrogenase",
+        "The oxidation of L-malate to oxaloacetate catalyzed by malate dehydrogenase",
+        "The decarboxylation of pyruvate to acetyl-CoA catalyzed by the pyruvate dehydrogenase complex"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which allosteric regulators modulate the activity of mitochondrial NAD+-dependent isocitrate dehydrogenase?",
+      "options": [
+        "It is allosterically activated by ADP and calcium ions, and inhibited by ATP and NADH",
+        "It is allosterically activated by ATP and citrate, and inhibited by AMP and NAD+",
+        "It is activated by succinate and fumarate, and inhibited by glucose-6-phosphate",
+        "It is activated by fatty acyl-CoA esters, and inhibited by oxaloacetate and GTP"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which chemical products are generated in the second oxidative decarboxylation step of the citric acid cycle?",
+      "options": [
+        "Succinyl-CoA, carbon dioxide, and NADH",
+        "Succinate, guanosine triphosphate (GTP), and Coenzyme A",
+        "Fumarate, FADH2, and carbon dioxide",
+        "Citroyl-CoA, NADH, and water"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which catalytic component is identical and structurally shared between the alpha-ketoglutarate dehydrogenase complex and PDC?",
+      "options": [
+        "The E3 subunit (dihydrolipoyl dehydrogenase)",
+        "The E1 subunit (alpha-keto acid decarboxylase)",
+        "The E2 subunit (transacylase core)",
+        "The regulatory pyruvate dehydrogenase kinase"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which high-energy nucleotide is directly synthesized during substrate-level phosphorylation catalyzed by succinyl-CoA synthetase?",
+      "options": [
+        "Guanosine triphosphate (GTP) or adenosine triphosphate (ATP)",
+        "Adenosine triphosphate (ATP) or uridine triphosphate (UTP)",
+        "Cytidine triphosphate (CTP) exclusively",
+        "Cyclic adenosine monophosphate (cAMP)"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which covalent intermediate is formed on the active site of succinyl-CoA synthetase during phosphoryl transfer?",
+      "options": [
+        "A phospho-histidine residue on the alpha subunit of the enzyme",
+        "An acyl-enzyme mixed anhydride with an active site serine residue",
+        "A stable thioester linkage with an essential active site cysteine",
+        "A mixed disulfide linkage with a molecule of reduced glutathione"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why do gluconeogenic tissues such as the liver and kidney express a GTP-specific isoform of succinyl-CoA synthetase?",
+      "options": [
+        "The synthesized GTP is channeled directly to phosphoenolpyruvate carboxykinase (PEPCK) for gluconeogenesis",
+        "GTP is required to fuel nuclear pore transport of fatty acids synthesized in the matrix during active cellular lipogenesis",
+        "Hepatocytes are devoid of enzymes capable of hydrolyzing adenosine triphosphate in the matrix",
+        "GTP functions as an allosteric inhibitor preventing excessive glycogenolysis in hepatic tissue"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which feature uniquely distinguishes succinate dehydrogenase from all other enzymes of the citric acid cycle?",
+      "options": [
+        "It is an integral inner mitochondrial membrane protein that directly forms Complex II of the electron transport chain",
+        "It is localized entirely within the cytosol and transports its reaction products across the outer membrane into the matrix",
+        "It is the only enzyme of the citric acid cycle that consumes molecular oxygen as a direct cosubstrate",
+        "It functions without requiring any prosthetic groups, metal centers, or organic cofactors"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why is malonate a classic competitive inhibitor of succinate dehydrogenase?",
+      "options": [
+        "It is a structural analog with three carbons and two carboxylates that binds the active site without reacting",
+        "It irreversibly alkylates active site cysteine thiols, destroying the catalytic iron-sulfur centers in Complex II",
+        "It binds to an allosteric regulatory site and triggers subunit dissociation into inactive monomers",
+        "It reduces the enzyme-bound FAD prosthetic group to an inactive, irreversibly bleached state"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which stereospecific isomer is generated when fumarase hydrates fumarate in the seventh step of the citric acid cycle?",
+      "options": [
+        "L-Malate",
+        "D-Malate",
+        "Meso-tartrate",
+        "Citramalate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which oxidized dinucleotide coenzyme accepts electrons during the oxidation of L-malate catalyzed by malate dehydrogenase?",
+      "options": [
+        "Nicotinamide adenine dinucleotide (NAD+)",
+        "Flavin adenine dinucleotide (FAD)",
+        "Nicotinamide adenine dinucleotide phosphate (NADP+)",
+        "Flavin mononucleotide (FMN)"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why does the malate dehydrogenase reaction proceed forward in vivo despite a highly endergonic standard free energy change (ΔG°' = +29.7 kJ/mol)?",
+      "options": [
+        "Rapid oxaloacetate consumption by the exergonic citrate synthase reaction pulls the equilibrium forward",
+        "The enzyme couples malate oxidation directly to the simultaneous hydrolysis of two matrix ATP molecules",
+        "Oxaloacetate spontaneously precipitates from solution, maintaining infinitely low dissolved concentrations",
+        "The transmembrane electrical potential directly alters the active site geometry of malate dehydrogenase"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the net yield of reduced cofactors, high-energy nucleotides, and CO2 from one single turn of the citric acid cycle per acetyl-CoA?",
+      "options": [
+        "Three NADH, one FADH2, one GTP (or ATP), and two CO2 molecules",
+        "Two NADH, two FADH2, two ATP, and one CO2 molecule",
+        "Four NADH, zero FADH2, one ATP, and three CO2 molecules",
+        "Three NADH, two FADH2, two GTP, and four CO2 molecules in the matrix"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In isotopic carbon-labeling experiments, what is the fate of the two carbons entering the citric acid cycle as acetyl-CoA during the initial turn?",
+      "options": [
+        "They remain incorporated into four-carbon intermediates and are not released as CO2 until subsequent turns",
+        "Both incoming carbon atoms are immediately released as the two molecules of CO2 during the very first turn",
+        "One carbon atom is released by isocitrate dehydrogenase while the other remains in oxaloacetate",
+        "They are converted directly into carbonate ions and exported through outer membrane porins"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why is the citric acid cycle accurately designated as an amphibolic metabolic pathway?",
+      "options": [
+        "It serves both catabolic roles in nutrient oxidation and anabolic roles in providing biosynthetic precursors",
+        "It operates simultaneously in the cytoplasmic matrix and inside the mitochondrial intermembrane space during active respiration",
+        "It can utilize both D-sugars and L-amino acids without requiring any stereochemical modification",
+        "It displays identical catalytic velocity whether molecular oxygen is fully saturated or completely absent"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the definitive biochemical function of an anaplerotic reaction in cellular metabolism?",
+      "options": [
+        "To replenish pools of catalytic intermediates that have been extracted from the cycle for biosynthetic pathways",
+        "To hydrolyze excess adenosine triphosphate when the cellular energy charge exceeds physiological thresholds in the cell",
+        "To convert toxic ammonium ions into urea within hepatic mitochondrial matrix compartments",
+        "To translocate long-chain fatty acids across the inner mitochondrial membrane via the carnitine shuttle"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which biotin-dependent mitochondrial enzyme represents the primary anaplerotic reaction in mammalian liver and kidney tissues?",
+      "options": [
+        "Pyruvate carboxylase",
+        "Pyruvate kinase",
+        "Phosphoenolpyruvate carboxykinase",
+        "Malic enzyme"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which metabolic intermediate functions as an obligate allosteric activator of pyruvate carboxylase?",
+      "options": [
+        "Acetyl-CoA",
+        "Citrate",
+        "Succinyl-CoA",
+        "Adenosine monophosphate"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which two unique enzymes allow plants, fungi, and bacteria to synthesize carbohydrates from fatty acids via the glyoxylate cycle?",
+      "options": [
+        "Isocitrate lyase and malate synthase",
+        "Citrate lyase and malate dehydrogenase",
+        "Succinate dehydrogenase and fumarase",
+        "Pyruvate decarboxylase and aldolase"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which specialized diphosphatidylglycerol lipid is enriched in the inner mitochondrial membrane and required for respiratory supercomplex stability?",
+      "options": [
+        "Cardiolipin",
+        "Sphingomyelin",
+        "Phosphatidylcholine",
+        "Phosphatidylserine"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What prosthetic groups and proton translocation stoichiometry characterize Complex I (NADH:ubiquinone oxidoreductase)?",
+      "options": [
+        "Flavin mononucleotide (FMN) and iron-sulfur clusters, pumping four protons across the membrane per pair of electrons",
+        "Flavin adenine dinucleotide (FAD) and heme c, pumping two protons across the membrane per pair of electrons transported",
+        "Binuclear copper centers and heme a3, pumping zero protons across the membrane per pair of electrons",
+        "Biotin and lipoamide swinging arms, pumping six protons across the membrane per pair of electrons"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which set of inhibitors specifically blocks electron transfer within Complex I of the mitochondrial respiratory chain?",
+      "options": [
+        "Rotenone, piericidin A, and amytal",
+        "Antimycin A, stigmatellin, and myxothiazol",
+        "Cyanide and carbon monoxide",
+        "Oligomycin and venturicidin"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why does Complex II (succinate dehydrogenase) not pump protons across the inner mitochondrial membrane?",
+      "options": [
+        "The standard free energy change of electron transfer from succinate to ubiquinone is too small to drive proton translocation",
+        "Complex II lacks any transmembrane segments that span across the inner mitochondrial membrane bilayer into the matrix space",
+        "Protons translocated by Complex II are immediately consumed in the matrix to neutralize superoxide radicals",
+        "Electrons from succinate bypass ubiquinone and are dumped directly onto peripheral cytochrome c"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What structural property allows Coenzyme Q (ubiquinone) to function as a mobile electron shuttle in the electron transport chain?",
+      "options": [
+        "A long hydrophobic polyisoprenoid tail that anchors it within the core of the inner membrane bilayer",
+        "A polar polyphosphate headgroup that forms ionic bonds with the outer mitochondrial membrane in the intermembrane space",
+        "A covalent thioester linkage that anchors it permanently to the active site of Complex I",
+        "A hydrophilic peptide scaffold that permits rapid diffusion through the aqueous matrix fluid"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which intermediate redox state of ubiquinone is capable of accidental single-electron leakage to oxygen, forming superoxide?",
+      "options": [
+        "The semiquinone radical intermediate (QH•)",
+        "The fully reduced ubiquinol species (QH2)",
+        "The fully oxidized ubiquinone molecule (Q)",
+        "The dihydroflavin mononucleotide complex"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which three redox-active components constitute the catalytic core of Complex III (cytochrome bc1 complex)?",
+      "options": [
+        "Cytochrome b, cytochrome c1, and the Rieske iron-sulfur protein",
+        "Cytochrome a, cytochrome a3, and copper centers CuA and CuB",
+        "Cytochrome P450, flavin adenine dinucleotide, and ferredoxin",
+        "Cytochrome c, plastocyanin, and manganese-calcium clusters"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the net stoichiometry of proton pumping achieved by the Q-cycle in Complex III per pair of electrons transferred to cytochrome c?",
+      "options": [
+        "Four protons pumped into the intermembrane space with two protons consumed from the matrix",
+        "Two protons pumped into the intermembrane space with four protons consumed from the matrix",
+        "Zero protons pumped because Complex III is an electroneutral electron carrier",
+        "Eight protons translocated into the intermembrane space simultaneously"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which specific inhibitor binds to the Qi center on the matrix side of Complex III to block electron transfer?",
+      "options": [
+        "Antimycin A",
+        "Myxothiazol",
+        "Stigmatellin",
+        "Rotenone"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How does cytochrome c transport electrons between Complex III and Complex IV?",
+      "options": [
+        "As a water-soluble hemeprotein diffusing in the intermembrane space, carrying one electron at a time",
+        "As an integral membrane rotor that mechanically rotates within the phospholipid bilayer",
+        "As an insoluble matrix enzyme that forms permanent covalent bonds with Complex IV",
+        "By carrying hydride ions across the outer membrane into the cytoplasmic matrix"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What major cell death pathway is initiated when cytochrome c is released from the intermembrane space into the cytosol?",
+      "options": [
+        "The intrinsic apoptotic pathway triggered by apoptosome formation with Apaf-1 and procaspase-9",
+        "The rapid necrotic pathway triggered by activation of plasma membrane phospholipase A2 and massive calcium influx",
+        "The autophagic survival response triggered by direct transcriptional activation of LC3",
+        "The paraptosis pathway mediated by osmotic swelling of the endoplasmic reticulum"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the ultimate terminal electron acceptor in the electron transport chain, and what product is formed at Complex IV?",
+      "options": [
+        "Molecular oxygen (O2) is reduced to form two molecules of water (H2O)",
+        "Carbon dioxide (CO2) is reduced to form one molecule of methane (CH4)",
+        "Hydrogen peroxide (H2O2) is reduced to release molecular oxygen (O2)",
+        "Nicotinamide adenine dinucleotide (NAD+) is reduced to form NADH"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which binuclear catalytic center in Complex IV binds and reduces molecular oxygen?",
+      "options": [
+        "Heme a3 and the copper ion CuB",
+        "Heme a and the copper ion CuA",
+        "Heme c1 and the Rieske iron-sulfur cluster",
+        "Heme bL and the semiquinone radical"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why are cyanide (CN-) and carbon monoxide (CO) rapidly lethal to aerobic organisms?",
+      "options": [
+        "They bind with high affinity to the heme iron of Complex IV, arresting electron transport and ATP synthesis",
+        "They uncouple the mitochondrial membrane potential, converting all proton gradient energy into heat in the matrix",
+        "They competitively inhibit hexokinase, immediately halting the entry of glucose into glycolysis",
+        "They crosslink the c-subunits of ATP synthase, seizing mechanical rotation of the central stalk"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What central postulate of Peter Mitchell's chemiosmotic hypothesis explained the coupling of electron transport to ATP synthesis?",
+      "options": [
+        "Protons pumped across the inner membrane establish an electrochemical gradient that powers ATP synthesis through ATP synthase",
+        "High-energy covalent phosphorylated intermediates link respiratory electron carriers directly to ADP phosphorylation in the matrix",
+        "Respiratory complexes physically compress the matrix space, mechanically forcing ADP and phosphate together",
+        "Cytochrome oxidase synthesizes pyrophosphate intermediates that diffuse to the matrix to phosphorylate ADP"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What two thermodynamic components constitute the proton-motive force (Δp) across the inner mitochondrial membrane?",
+      "options": [
+        "The electrical membrane potential (ΔΨ) and the chemical proton concentration gradient (ΔpH)",
+        "The hydrostatic pressure gradient and the gravitational potential difference across the inner membrane",
+        "The osmotic sodium gradient and the intracellular potassium resting potential",
+        "The cytoplasmic ATP/ADP ratio and the redox potential of molecular oxygen"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How are the F0 and F1 sectors of mitochondrial ATP synthase structurally and functionally organized?",
+      "options": [
+        "F0 is membrane-embedded and translocates protons; F1 projects into the matrix and catalyzes ATP synthesis",
+        "F0 projects into the intermembrane space to bind ADP; F1 forms an integral membrane proton pore in the inner membrane",
+        "F0 is located in the cytoplasm to bind glucose; F1 is attached to outer membrane porins",
+        "F0 and F1 form two independent soluble enzymes floating freely within the mitochondrial matrix"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "According to Paul Boyer's binding change mechanism, which three conformations do the catalytic beta subunits of ATP synthase adopt?",
+      "options": [
+        "Open (O, very low affinity), Loose (L, binds ADP and Pi), and Tight (T, synthesizes ATP)",
+        "Active (phosphorylated), Resting (dephosphorylated), and Inactive (ubiquitinated) conformations",
+        "Monomeric (soluble), Dimeric (membrane-anchored), and Trimeric (aggregated)",
+        "Reduced (electron-rich), Radical (semiquinone), and Oxidized (electron-depleted)"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How was the physical mechanical rotation of the central gamma subunit of ATP synthase experimentally demonstrated by Noji and colleagues in 1997?",
+      "options": [
+        "By attaching a fluorescent actin filament to the gamma subunit and visualizing its rotation under a fluorescence microscope",
+        "By detecting gamma-ray radiation emitted from radioisotopes passing through the static alpha3-beta3 ring during catalysis",
+        "By observing single electrons tunneling through microinjected copper wires into isolated mitochondria",
+        "By tracking the mechanical displacement of iron nanoparticles injected into living yeast vacuoles"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How does the antibiotic oligomycin inhibit ATP synthesis during oxidative phosphorylation?",
+      "options": [
+        "It binds to the c-subunit ring of the F0 sector, physically blocking proton translocation through the channel",
+        "It competitively displaces ADP from the catalytic binding pockets of the F1 beta subunits with very high affinity",
+        "It uncouples the proton gradient by carrying protons directly across the lipid bilayer into the matrix",
+        "It enzymatically cleaves the central gamma shaft, disconnecting F0 rotation from the F1 stator head"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Based on modern structural and proton stoichiometry determinations, what are the accepted P/O ratios for matrix NADH and FADH2?",
+      "options": [
+        "Approximately 2.5 ATP per NADH and 1.5 ATP per FADH2",
+        "Exactly 3.0 ATP per NADH and 2.0 ATP per FADH2",
+        "Approximately 4.0 ATP per NADH and 2.0 ATP per FADH2",
+        "Approximately 1.0 ATP per NADH and 0.5 ATP per FADH2"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the consensus theoretical net yield of ATP per molecule of glucose completely oxidized to CO2 and water in aerobic respiration?",
+      "options": [
+        "Approximately thirty to thirty-two ATP molecules",
+        "Exactly thirty-six to thirty-eight ATP molecules",
+        "Exactly forty-four to forty-eight ATP molecules",
+        "Approximately twelve to fourteen ATP molecules"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which shuttle system in cardiac and hepatic tissues transfers reducing equivalents from cytosolic NADH into the matrix without energetic loss?",
+      "options": [
+        "The malate-aspartate shuttle",
+        "The glycerol-3-phosphate shuttle",
+        "The citrate-malate antiporter",
+        "The carnitine palmitoyl shuttle"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Why does the glycerol-3-phosphate shuttle yield only about 1.5 ATP per cytosolic NADH in skeletal muscle and brain?",
+      "options": [
+        "Electrons are transferred to mitochondrial FAD, entering the respiratory chain at ubiquinone and bypassing Complex I",
+        "The shuttle consumes one molecule of ATP during the membrane translocation of dihydroxyacetone phosphate across cristae",
+        "Protons are pumped backwards from the intermembrane space into the matrix during each transport cycle",
+        "Half of the cytosolic glyceraldehyde molecules are degraded into methylglyoxal before reaching the shuttle"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which transport protein in the inner mitochondrial membrane exports newly synthesized ATP4- into the intermembrane space in exchange for ADP3-?",
+      "options": [
+        "The adenine nucleotide translocase (ANT)",
+        "The phosphate carrier (Pi/H+ symporter)",
+        "The dicarboxylate carrier protein",
+        "The voltage-dependent anion channel (VDAC)"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "How do chemical uncouplers like 2,4-dinitrophenol (DNP) and the protein thermogenin (UCP-1) affect oxidative phosphorylation?",
+      "options": [
+        "They dissipate the transmembrane proton gradient, releasing metabolic energy as heat instead of driving ATP synthesis",
+        "They directly inhibit Complex IV of the respiratory chain, halting electron transfer to molecular oxygen in the cristae",
+        "They irreversibly phosphorylate and inactivate the beta subunits of the F1 catalytic head of ATP synthase",
+        "They prevent pyruvate entry into the mitochondrial matrix by degrading the mitochondrial pyruvate carrier"
+      ],
+      "score": 0,
+      "total": 0
+    }
+  ],
+  "strings": {
+    "fr": [
+      {
+        "inquiry": "Quelle est la variation d'énergie libre standard de Gibbs (ΔG°') approximative pour l'oxydation aérobie complète d'une mole de glucose en dioxyde de carbone et en eau ?",
+        "options": [
+          "Moins 2870 kilojoules par mole",
+          "Moins 1420 kilojoules par mole",
+          "Plus 2870 kilojoules par mole",
+          "Moins 30,5 kilojoules par mole"
+        ]
+      },
+      {
+        "inquiry": "Quelle expression mathématique définit la charge énergétique adénylique d'une cellule vivante selon la formulation de Daniel Atkinson ?",
+        "options": [
+          "La concentration d'ATP plus la moitié de celle d'ADP, divisée par la somme totale d'ATP, d'ADP et d'AMP",
+          "La concentration d'ATP divisée directement par la concentration basale d'ADP au sein du cytosol cellulaire",
+          "La somme des concentrations d'ATP et d'ADP divisée par la concentration basale d'AMP",
+          "Le produit des concentrations d'ATP et d'AMP divisé par le carré de la concentration d'ADP"
+        ]
+      },
+      {
+        "inquiry": "Quelles liaisons chimiques spécifiques de l'adénosine triphosphate (ATP) libèrent une grande quantité d'énergie libre lors de leur hydrolyse ?",
+        "options": [
+          "Les liaisons phosphoanhydres reliant les groupes phosphate adjacents",
+          "Les liaisons phosphoesters reliant le phosphate alpha au ribose",
+          "Les liaisons N-glycosidiques reliant l'adénine au sucre pentose",
+          "Les liaisons hydrogène reliant l'hétérocycle adénine aux molécules d'eau"
+        ]
+      },
+      {
+        "inquiry": "Pourquoi l'hydrolyse de l'ATP en ADP et phosphate inorganique s'accompagne-t-elle d'une forte variation négative d'énergie libre standard ?",
+        "options": [
+          "La répulsion électrostatique entre charges négatives diminue, et le phosphate libéré est stabilisé par résonance",
+          "Les liaisons covalentes carbone-azote au sein du cycle purique subissent un clivage homolytique spontané",
+          "Les protéines ribosomiques environnantes du cytosol subissent une dénaturation conformationnelle immédiate",
+          "Des ponts disulfures covalents s'assemblent spontanément entre enzymes chaperonnes dans la solution aqueuse"
+        ]
+      },
+      {
+        "inquiry": "Qu'est-ce qui distingue fondamentalement la respiration cellulaire d'une simple fermentation métabolique ?",
+        "options": [
+          "Les électrons arrachés aux combustibles métaboliques traversent une chaîne de transport jusqu'à un accepteur terminal externe",
+          "Les substrats organiques sont convertis en acides organiques sans aucune variation redox globale dans le cytosol aqueux",
+          "L'adénosine triphosphate est synthétisée uniquement par phosphorylations au niveau du substrat cytosolique",
+          "L'oxygène moléculaire est directement incorporé aux chaînes carbonées par des oxygénases cytosoliques"
+        ]
+      },
+      {
+        "inquiry": "Qu'est-ce qui sert d'accepteur terminal d'électrons dans la respiration anaérobie menée par des procaryotes spécialisés ?",
+        "options": [
+          "Des composés inorganiques tels que le nitrate, le sulfate ou le dioxyde de carbone",
+          "L'oxygène moléculaire maintenu exclusivement sous très forte pression hydrostatique",
+          "Des métabolites organiques endogènes tels que le pyruvate ou l'acétaldéhyde",
+          "Des molécules de phosphocréatine dissoutes dans le fluide cytoplasmique"
+        ]
+      },
+      {
+        "inquiry": "Comment l'adénosine triphosphate (ATP) est-elle synthétisée lors d'une phosphorylation au niveau du substrat ?",
+        "options": [
+          "Par transfert enzymatique direct d'un groupe phosphate à haut potentiel d'un intermédiaire métabolique vers l'ADP",
+          "Par dissipation d'un gradient électrochimique transmembranaire de protons à travers un complexe enzymatique rotatif",
+          "Par absorption d'énergie photonique par des pigments collecteurs couplée à l'oxydation photochimique de l'eau",
+          "Par condensation non enzymatique spontanée d'orthophosphate avec l'adénosine en solution aqueuse intracellulaire"
+        ]
+      },
+      {
+        "inquiry": "Qu'indique un potentiel standard de réduction (E°') plus positif pour un couple d'oxydoréduction biologique ?",
+        "options": [
+          "Une affinité plus élevée pour les électrons et une propension accrue à être réduit",
+          "Une plus forte tendance à donner des électrons et à agir comme un agent réducteur puissant",
+          "Une vitesse de renouvellement catalytique accrue totalement indépendante de la concentration du substrat",
+          "Une incapacité absolue à participer aux mécanismes de transport électronique mitochondrial"
+        ]
+      },
+      {
+        "inquiry": "Combien d'électrons et de protons le nicotinamide adénine dinucléotide oxydé (NAD+) accepte-t-il lors de sa réduction en NADH ?",
+        "options": [
+          "Deux électrons et un proton sous la forme d'un ion hydrure",
+          "Deux électrons et deux protons sous la forme de deux atomes d'hydrogène",
+          "Un électron et un proton sous la forme d'un radical hydrogène neutre",
+          "Quatre électrons et deux protons de façon simultanée"
+        ]
+      },
+      {
+        "inquiry": "Pourquoi le flavine adénine dinucléotide (FAD) peut-il coupler des oxydations à deux électrons aux transporteurs respiratoires à un électron ?",
+        "options": [
+          "Il peut accepter ou donner des électrons un par un en formant un intermédiaire radicalaire semiquinone stable",
+          "Il diffuse librement à travers les deux membranes mitochondriales et circule dans le cytosol",
+          "Il possède un potentiel standard de réduction considérablement supérieur à celui de l'oxygène moléculaire",
+          "Il forme des liaisons phosphoanhydres directes avec l'adénosine monophosphate"
+        ]
+      },
+      {
+        "inquiry": "Dans quel compartiment subcellulaire se déroulent les dix réactions enzymatiques de la glycolyse chez les cellules eucaryotes ?",
+        "options": [
+          "Le cytosol",
+          "La matrice mitochondriale",
+          "L'espace intermembranaire",
+          "Le réticulum endoplasmique"
+        ]
+      },
+      {
+        "inquiry": "Quel cation métallique bivalent est un cofacteur indispensable de l'hexokinase, neutralisant les charges négatives de l'ATP ?",
+        "options": [
+          "Le magnésium (Mg2+)",
+          "Le calcium (Ca2+) ou le manganèse",
+          "Le zinc (Zn2+)",
+          "Le cuivre (Cu2+)"
+        ]
+      },
+      {
+        "inquiry": "Quel est le but physiologique fondamental de la phosphorylation du glucose libre en glucose-6-phosphate dès son entrée cellulaire ?",
+        "options": [
+          "La charge négative du phosphate empêche le glucose de ressortir à travers les transporteurs membranaires GLUT",
+          "La phosphorylation déstabilise le cycle pyranose pour permettre un clivage non enzymatique spontané en trioses phosphorylés",
+          "Le glucose-6-phosphate est transporté directement dans la matrice mitochondriale via les canaux de porine",
+          "L'addition d'un groupe phosphate empêche le glucose d'être polymérisé en glycogène intracellulaire"
+        ]
+      },
+      {
+        "inquiry": "En quoi la glucokinase hépatique (hexokinase IV) diffère-t-elle des hexokinases I, II et III sur les plans cinétique et régulateur ?",
+        "options": [
+          "Elle présente un Km beaucoup plus élevé pour le glucose et n'est pas inhibée par le glucose-6-phosphate",
+          "Elle possède un Km extrêmement bas pour le glucose et est inhibée par le fructose-6-phosphate",
+          "Elle utilise le guanosine triphosphate (GTP) à la place de l'ATP comme donneur obligatoire de phosphoryle",
+          "Elle est localisée en permanence dans l'espace intermembranaire mitochondrial et non dans le cytosol"
+        ]
+      },
+      {
+        "inquiry": "Quel type de réaction d'isomérisation la phosphoglucose isomérase catalyse-t-elle lors de la deuxième étape de la glycolyse ?",
+        "options": [
+          "La conversion réversible d'un sucre aldose en sucre cétose via un intermédiaire ènediol",
+          "La conversion d'un énantiomère D actif en énantiomère L inactif via un énolate",
+          "Le transfert intramoléculaire d'un ester de phosphate du carbone 6 au carbone 1 du cycle",
+          "Le clivage hydrolytique réversible d'un cycle hexose en deux trioses phosphorylés distincts"
+        ]
+      },
+      {
+        "inquiry": "Pourquoi la réaction de la phosphofructokinase-1 (PFK-1) est-elle reconnue comme l'étape engagée de la voie glycolytique ?",
+        "options": [
+          "Le fructose-1,6-bisphosphate est voué exclusivement à la glycolyse et ne peut intégrer d'autres voies métaboliques",
+          "La réaction catalysée par la PFK-1 est totalement réversible dans les conditions physiologiques de tous les tissus mammaliens",
+          "La PFK-1 est la seule enzyme de la phase préparatoire de la glycolyse qui consomme de l'adénosine triphosphate",
+          "Cette réaction produit la première molécule de nicotinamide adénine dinucléotide réduit (NADH) du cytosol"
+        ]
+      },
+      {
+        "inquiry": "Quelle paire de métabolites agit comme inhibiteurs allostériques de la phosphofructokinase-1, signalant une pléthore énergétique ?",
+        "options": [
+          "Des concentrations élevées d'ATP et de citrate cytosolique",
+          "Des concentrations accrues d'AMP et de phosphate inorganique",
+          "Des concentrations élevées de fructose-2,6-bisphosphate et d'ADP",
+          "Des concentrations accrues de pyruvate et de glucose libre"
+        ]
+      },
+      {
+        "inquiry": "Quelle molécule régulatrice est l'activateur allostérique physiologique le plus puissant de la phosphofructokinase-1 dans les hépatocytes ?",
+        "options": [
+          "Le fructose-2,6-bisphosphate",
+          "Le glucose-1,6-bisphosphate actif",
+          "L'adénosine diphosphate",
+          "Le phosphoénolpyruvate"
+        ]
+      },
+      {
+        "inquiry": "Comment la signalisation par le glucagon freine-t-elle le flux glycolytique hépatique en période de jeûne ?",
+        "options": [
+          "La protéine kinase A phosphoryle PFK-2/FBPase-2, activant la phosphatase et abaissant le fructose-2,6-bisphosphate",
+          "La protéine phosphatase 1 dépendante de l'insuline retire les phosphates inhibiteurs portés par la PFK-1",
+          "L'adrénaline circulante se lie directement à la phosphofructokinase-1 et provoque sa protéolyse lysosomale",
+          "Le glucagon stimule l'export direct des trioses phosphates cytosoliques vers le compartiment plasmatique"
+        ]
+      },
+      {
+        "inquiry": "Quels sont les deux sucres phosphorylés à trois carbones formés lorsque l'aldolase clive le fructose-1,6-bisphosphate ?",
+        "options": [
+          "Le dihydroxyacétone phosphate et le glycéraldéhyde-3-phosphate",
+          "Les isomères 3-phosphoglycérate et 2-phosphoglycérate",
+          "Le phosphoénolpyruvate et le pyruvate",
+          "Le glycérol-3-phosphate et le lactate"
+        ]
+      },
+      {
+        "inquiry": "Quelle caractéristique cinétique fait de la triose phosphate isomérase (TIM) un exemple d'enzyme catalytiquement parfaite ?",
+        "options": [
+          "Sa vitesse catalytique n'est limitée que par la vitesse de diffusion du substrat dans le site actif",
+          "Elle ne nécessite aucun cofacteur métallique et synthétise une molécule d'ATP à chaque cycle catalytique dans la cellule",
+          "Elle forme une liaison covalente incassable avec le dihydroxyacétone phosphate in vivo",
+          "Elle fonctionne exclusivement selon un mécanisme cinétique ordonné séquentiel irréversible"
+        ]
+      },
+      {
+        "inquiry": "Quel intermédiaire acyl-phosphate à haute énergie et quel cofacteur réduit sont formés par la GAPDH ?",
+        "options": [
+          "Le 1,3-bisphosphoglycérate et le NADH",
+          "Le 2,3-bisphosphoglycérate et le FADH2",
+          "Le phosphoénolpyruvate et le NADPH",
+          "Le 3-phosphoglycérate et l'ATP"
+        ]
+      },
+      {
+        "inquiry": "Quel résidu d'acide aminé nucléophile du site actif de la GAPDH forme un thiohémiacétal covalent transitoire avec le substrat ?",
+        "options": [
+          "Un résidu cystéine catalytique",
+          "Un résidu sérine phosphorylé",
+          "Un résidu lysine basique",
+          "Un résidu histidine non protoné"
+        ]
+      },
+      {
+        "inquiry": "Comment l'arséniate inorganique (AsO4^3-) découple-t-il la synthèse d'ATP lors de la phase de rendement de la glycolyse ?",
+        "options": [
+          "Il se substitue au phosphate dans la GAPDH, formant un composé instable hydrolysé sans produire d'ATP",
+          "Il chélate irréversiblement les ions magnésium nécessaires aux mutases et isomérases du cytosol",
+          "Il bloque définitivement le thiol catalytique de la pyruvate kinase, empêchant la conversion du substrat",
+          "Il rivalise avec le glucose pour la fixation sur les transporteurs de diffusion facilitée GLUT"
+        ]
+      },
+      {
+        "inquiry": "Quelle réaction constitue la première étape de phosphorylation au niveau du substrat de la glycolyse, produisant de l'ATP ?",
+        "options": [
+          "La conversion du 1,3-bisphosphoglycérate en 3-phosphoglycérate par la phosphoglycérate kinase",
+          "La déphosphorylation du glucose-6-phosphate par la glucose-6-phosphatase dans les hépatocytes",
+          "La phosphorylation du fructose-6-phosphate en fructose-1,6-bisphosphate par la PFK-1",
+          "Le clivage du phosphoénolpyruvate en pyruvate par la pyruvate kinase dans les cellules musculaires"
+        ]
+      },
+      {
+        "inquiry": "Quel est le rôle physiologique du 2,3-bisphosphoglycérate (2,3-BPG), produit par la dérivation de Rapoport-Luebering dans les hématies ?",
+        "options": [
+          "Il se lie de façon allostérique à la désoxyhémoglobine pour réduire son affinité pour l'oxygène et faciliter sa libération",
+          "Il stimule l'ATP synthase pour pomper des protons à travers la membrane plasmique érythrocytaire vers le milieu extracellulaire",
+          "Il agit comme donneur principal de phosphate pour rephosphoryler le glucose lors du jeûne cellulaire",
+          "Il protège les lipides membranaires érythrocytaires contre le pontage oxydatif par les radicaux hydroxyles"
+        ]
+      },
+      {
+        "inquiry": "Quel intermédiaire catalytique participe au mécanisme de transfert de phosphoryle de la phosphoglycérate mutase ?",
+        "options": [
+          "Un résidu phospho-histidine transférant un groupe phosphate via le 2,3-bisphosphoglycérate",
+          "Une base de Schiff covalente formée entre une lysine du site actif et le carboxylate du substrat",
+          "Un anhydride mixte acyl-adénylate transitoire nécessitant de l'adénosine monophosphate cyclique",
+          "Un intermédiaire radicalaire stable protégé par un résidu tyrosine voisin au sein du site actif"
+        ]
+      },
+      {
+        "inquiry": "Quelle réaction chimique l'énolase catalyse-t-elle pour former un produit à très haut potentiel de transfert de phosphoryle ?",
+        "options": [
+          "La déshydratation du 2-phosphoglycérate pour former le phosphoénolpyruvate",
+          "L'hydratation du fumarate pour produire le L-malate stéréospécifique",
+          "La décarboxylation oxydative de l'oxaloacétate pour générer le pyruvate",
+          "L'isomérisation du dihydroxyacétone phosphate en glycéraldéhyde-3-phosphate"
+        ]
+      },
+      {
+        "inquiry": "Pourquoi ajoute-t-on du fluorure de sodium aux tubes de prélèvement sanguin destinés au dosage de la glycémie ?",
+        "options": [
+          "Le fluorure forme un complexe avec le magnésium et le phosphate qui inhibe l'énolase, arrêtant la glycolyse in vitro",
+          "Le fluorure accélère l'hexokinase pour que tout le glucose libre soit immédiatement piégé sous forme de G6P",
+          "Le fluorure dégrade les réserves de glycogène, stabilisant le glucose libre contre la dégradation enzymatique",
+          "Le fluorure agit comme un anticoagulant protéolytique puissant en clivant irréversiblement le fibrinogène"
+        ]
+      },
+      {
+        "inquiry": "Quels produits chimiques sont formés lors de la phosphorylation irréversible au niveau du substrat catalysée par la pyruvate kinase ?",
+        "options": [
+          "Le pyruvate et l'adénosine triphosphate (ATP)",
+          "Le phosphoénolpyruvate et l'adénosine diphosphate (ADP)",
+          "L'oxaloacétate et le guanosine triphosphate (GTP)",
+          "L'acétyl-CoA et le nicotinamide adénine dinucléotide réduit (NADH)"
+        ]
+      },
+      {
+        "inquiry": "Comment le fructose-1,6-bisphosphate régule-t-il l'activité de la pyruvate kinase en aval de la glycolyse ?",
+        "options": [
+          "Il agit comme un activateur allostérique par anticipation, stimulant la pyruvate kinase pour suivre le flux en amont",
+          "Il fonctionne comme un inhibiteur compétitif, se fixant dans la poche catalytique du phosphoénolpyruvate avec une très forte affinité",
+          "Il recrute des ubiquitine ligases cytosoliques ciblant la pyruvate kinase pour une protéolyse rapide",
+          "Il stimule la protéine kinase A pour phosphoryler et inhiber de façon covalente les tétramères d'enzyme"
+        ]
+      },
+      {
+        "inquiry": "Quel est le bilan stœchiométrique net de la glycolyse pour une molécule de glucose traitée en aérobiose ?",
+        "options": [
+          "Deux molécules de pyruvate, deux ATP, deux NADH et deux molécules d'eau",
+          "Deux molécules de pyruvate, quatre ATP, quatre NADH et zéro molécule d'eau",
+          "Une molécule de pyruvate, deux ATP, un NADH et deux molécules de dioxyde de carbone",
+          "Deux molécules d'acétyl-CoA, deux ATP, deux FADH2 et quatre molécules d'eau"
+        ]
+      },
+      {
+        "inquiry": "Quel est le but physiologique fondamental de la réduction du pyruvate en lactate lors d'un effort anaérobie intense ?",
+        "options": [
+          "Réoxyder le NADH en NAD+ pour permettre à la réaction de la GAPDH de poursuivre la synthèse d'ATP",
+          "Générer des liaisons phosphoanhydres supplémentaires directement par phosphorylation au niveau du substrat",
+          "Acidifier le cytoplasme afin de stimuler le déchargement de l'oxygène de la myoglobine musculaire",
+          "Fournir un précurseur glucidique d'urgence pour la synthèse immédiate de glycogène dans le muscle"
+        ]
+      },
+      {
+        "inquiry": "Quelle enzyme cytosolique catalyse l'interconversion réversible du pyruvate et du L-lactate à l'aide de NADH dans les tissus humains ?",
+        "options": [
+          "La lactate déshydrogénase",
+          "La pyruvate décarboxylase",
+          "L'alcool déshydrogénase",
+          "La malate déshydrogénase"
+        ]
+      },
+      {
+        "inquiry": "Quels sont les deux organes qui se coordonnent dans le cycle de Cori pour recycler le lactate issu de la glycolyse anaérobie ?",
+        "options": [
+          "Les muscles squelettiques et le foie",
+          "Le muscle cardiaque et la rate",
+          "Les érythrocytes et les poumons",
+          "Les îlots pancréatiques et le cerveau"
+        ]
+      },
+      {
+        "inquiry": "Quelles sont les deux enzymes consécutives qui transforment le pyruvate en éthanol et dioxyde de carbone chez la levure en fermentation ?",
+        "options": [
+          "La pyruvate décarboxylase et l'alcool déshydrogénase",
+          "La lactate déshydrogénase et l'aldéhyde oxydase",
+          "La pyruvate déshydrogénase et l'acétyl-CoA synthétase",
+          "La citrate lyase et l'éthanol oxydoréductase"
+        ]
+      },
+      {
+        "inquiry": "Comment le pyruvate franchit-il la membrane mitochondriale interne pour pénétrer dans la matrice ?",
+        "options": [
+          "Par le transporteur mitochondrial de pyruvate (MPC) en symport avec un proton",
+          "Par diffusion simple passive non facilitée à travers la bicouche phospholipidique",
+          "À travers les canaux anioniques voltage-dépendants non sélectifs de la membrane externe",
+          "Couplé directement à l'export d'ATP par la translocase des nucléotides adényliques"
+        ]
+      },
+      {
+        "inquiry": "Quels sont les produits chimiques de la décarboxylation oxydative d'une molécule de pyruvate catalysée par le PDC ?",
+        "options": [
+          "Une molécule d'acétyl-CoA, un NADH et une molécule de dioxyde de carbone",
+          "Une molécule d'acétyl-CoA, un FADH2 et deux molécules de dioxyde de carbone",
+          "Une molécule d'oxaloacétate, un ATP et une molécule d'eau",
+          "Deux molécules d'acétyl-CoA et deux molécules de coenzyme Q réduit"
+        ]
+      },
+      {
+        "inquiry": "Quelles trois enzymes catalytiques distinctes constituent le complexe multienzymatique de la pyruvate déshydrogénase ?",
+        "options": [
+          "E1 (pyruvate déshydrogénase), E2 (dihydrolipoyl transacétylase) et E3 (dihydrolipoyl déshydrogénase)",
+          "E1 (citrate synthase), E2 (cis-aconitase décarboxylase) et E3 (isocitrate déshydrogénase oxydoréductase)",
+          "E1 (hexokinase), E2 (phosphofructokinase) et E3 (pyruvate kinase)",
+          "E1 (succinate déshydrogénase), E2 (fumarate hydratase) et E3 (malate déshydrogénase)"
+        ]
+      },
+      {
+        "inquiry": "Quels cinq coenzymes participent au cycle réactionnel complet du complexe pyruvate déshydrogénase ?",
+        "options": [
+          "Le pyrophosphate de thiamine, le lipoamide, le coenzyme A, le FAD et le NAD+",
+          "La biotine, la cobalamine, le tétrahydrofolate, le pyridoxal phosphate et l'ATP",
+          "L'acide ascorbique, le glutathion réduit, le coenzyme Q, le cytochrome c et le NADP+",
+          "La S-adénosylméthionine, l'acide lipoïque, l'acide pantothénique, le GTP et le FMN"
+        ]
+      },
+      {
+        "inquiry": "Quel groupe prosthétique de la sous-unité E1 du PDC amorce la décarboxylation du pyruvate en attaquant son carbone carbonyle ?",
+        "options": [
+          "Le pyrophosphate de thiamine (TPP)",
+          "Le pyridoxal 5'-phosphate (PLP)",
+          "La biocytine",
+          "Le flavine mononucléotide (FMN)"
+        ]
+      },
+      {
+        "inquiry": "Pourquoi une carence nutritionnelle sévère en thiamine (vitamine B1) provoque-t-elle les troubles du béribéri ?",
+        "options": [
+          "Le défaut de TPP paralyse le PDC et l'alpha-cétoglutarate déshydrogénase, bloquant le métabolisme aérobie",
+          "La thiamine est un cofacteur structural obligatoire de la glycogène phosphorylase musculaire et cardiaque",
+          "La carence en thiamine bloque la transcription mitochondriale en inhibant l'ARN polymérase",
+          "Sans thiamine, la cytochrome c oxydase ne peut pas assembler ses centres binucléaires à cuivre"
+        ]
+      },
+      {
+        "inquiry": "Quel rôle mécanique est assuré par le bras oscillant lipoyllysyl de la sous-unité E2 dans le PDC ?",
+        "options": [
+          "Il transfère le groupe acétyle de l'hydroxyéthyl-TPP au coenzyme A tout en convoyant les électrons vers E3",
+          "Il capte le dioxyde de carbone matriciel et le condense sur les molécules de pyruvate entrantes au cœur du complexe",
+          "Il transfère des protons à travers la membrane mitochondriale interne vers l'espace intermembranaire",
+          "Il lie l'adénosine diphosphate et catalyse directement une phosphorylation au niveau du substrat"
+        ]
+      },
+      {
+        "inquiry": "Pourquoi l'arsénite trivalent (AsO3^3-) et les dérivés arsenicaux sont-ils des poisons mortels du complexe pyruvate déshydrogénase ?",
+        "options": [
+          "Ils forment un chélate bidenté stable avec les sulfhydryles vicinaux du dihydrolipoamide réduit, bloquant le cycle",
+          "Ils déplacent les ions magnésium de la poche de liaison des nucléotides de l'ATP synthase mitochondriale",
+          "Ils oxydent le fer héminique du cytochrome c, bloquant le flux d'électrons vers le complexe IV respiratoire",
+          "Ils hydrolysent les molécules de cardiolipine de la membrane interne, entraînant une lyse osmotique"
+        ]
+      },
+      {
+        "inquiry": "Comment la sous-unité flavoprotéique E3 régénère-t-elle le lipoamide oxydé au sein du complexe PDC ?",
+        "options": [
+          "Les électrons passent du dihydrolipoamide au FAD lié à l'enzyme, qui les transfère ensuite au NAD+ pour former du NADH",
+          "L'oxygène moléculaire oxyde directement le dihydrolipoamide en lipoamide en libérant de l'eau oxygénée",
+          "Une molécule d'ATP phosphoryle le dihydrolipoamide, entraînant son oxydation spontanée par l'eau",
+          "Le cytochrome c soluble accepte directement les électrons cédés par le dihydrolipoamide dans la matrice"
+        ]
+      },
+      {
+        "inquiry": "Quel est l'avantage fondamental du canal de substrat au sein de l'architecture du complexe pyruvate déshydrogénase ?",
+        "options": [
+          "Les intermédiaires passent directement d'un site actif à l'autre sans diffuser, accélérant la vitesse et évitant les pertes",
+          "Les substrats sont exposés au solvant, permettant aux enzymes cytosoliques d'ajuster le flux métabolique global dans toute la cellule",
+          "Il élimine totalement la nécessité cellulaire de recourir à des cofacteurs métalliques bivalents comme le magnésium",
+          "Il permet au complexe de synthétiser directement de l'ATP sans passer par la chaîne de transport d'électrons"
+        ]
+      },
+      {
+        "inquiry": "Comment le complexe pyruvate déshydrogénase des mammifères est-il régulé par modification covalente réversible ?",
+        "options": [
+          "La phosphorylation de sérines sur E1 par la PDH kinase l'inactive ; la déphosphorylation par la PDH phosphatase le réactive",
+          "L'acétylation de résidus lysine sur E2 par l'acétyl-CoA active le PDC de façon irréversible jusqu'à sa protéolyse cellulaire",
+          "La polyubiquitination de E3 cible l'ensemble du complexe multienzymatique pour protéolyse dans la matrice",
+          "La méthylation réversible d'histidines du site actif de E1 active le PDC lors des périodes de jeûne prolongé"
+        ]
+      },
+      {
+        "inquiry": "Quel signal intramitochondrial dans le muscle squelettique à l'effort stimule la PDH phosphatase pour activer le flux du PDC ?",
+        "options": [
+          "Une augmentation de la concentration en ions calcium (Ca2+)",
+          "Une élévation marquée du rapport de l'ATP sur l'ADP dans la matrice",
+          "Une accumulation marquée d'acétyl-CoA",
+          "Une chute brutale de la concentration de pyruvate"
+        ]
+      },
+      {
+        "inquiry": "Dans quel compartiment cellulaire précis les enzymes solubles du cycle de Krebs sont-elles localisées chez les eucaryotes ?",
+        "options": [
+          "La matrice mitochondriale",
+          "L'espace intermembranaire mitochondrial",
+          "La membrane mitochondriale externe",
+          "Les peroxysomes cytoplasmiques"
+        ]
+      },
+      {
+        "inquiry": "Quels sont les deux substrats qui subissent une condensation par la citrate synthase pour former le citrate et initier le cycle ?",
+        "options": [
+          "L'oxaloacétate et l'acétyl-CoA",
+          "Le pyruvate et l'alpha-cétoglutarate",
+          "Le citrate et l'isocitrate",
+          "Le succinate et le coenzyme A"
+        ]
+      },
+      {
+        "inquiry": "Pourquoi la citrate synthase fixe-t-elle l'oxaloacétate avant l'acétyl-CoA selon un mécanisme séquentiel ordonné ?",
+        "options": [
+          "La fixation de l'oxaloacétate induit un changement créant la poche de l'acétyl-CoA et évitant une hydrolyse futile",
+          "L'oxaloacétate phosphoryle une sérine catalytique strictement requise pour la liaison ultérieure de l'acétyl-CoA",
+          "L'oxaloacétate agit comme un inhibiteur compétitif devant être isomérisé avant tout accès au site catalytique",
+          "L'acétyl-CoA est trop volumineux pour pénétrer dans la matrice sans être convoyé par l'oxaloacétate"
+        ]
+      },
+      {
+        "inquiry": "Par l'intermédiaire de quel composé insaturé lié à l'enzyme l'aconitase isomérise-t-elle le citrate en isocitrate ?",
+        "options": [
+          "Le cis-aconitate",
+          "L'oxalosuccinate",
+          "Le fumarate",
+          "Le succinyl-CoA"
+        ]
+      },
+      {
+        "inquiry": "Quel groupe prosthétique de l'aconitase coordonne à la fois le substrat et l'eau lors de l'isomérisation stéréospécifique ?",
+        "options": [
+          "Un centre fer-soufre non héminique [4Fe-4S]",
+          "Un complexe de protoporphyrine IX à hème b",
+          "Un centre de coordination binucléaire à cuivre",
+          "Un motif structural de coordination en doigt de zinc"
+        ]
+      },
+      {
+        "inquiry": "Comment le poison fluoroacétate (composé 1080) inhibe-t-il le cycle de l'acide citrique ?",
+        "options": [
+          "Il est condensé en fluorocitrate par la citrate synthase, qui agit comme un inhibiteur suicide puissant de l'aconitase",
+          "Il se lie directement à la succinate déshydrogénase et alkyle irréversiblement les groupements flaviniques catalytiques",
+          "Il précipite les ions calcium de la matrice, bloquant ainsi l'activité de l'isocitrate déshydrogénase",
+          "Il oxyde les bras lipoamide de l'alpha-cétoglutarate déshydrogénase, empêchant la synthèse de thioesters"
+        ]
+      },
+      {
+        "inquiry": "Quel rôle physiologique l'aconitase cytosolique joue-t-elle lorsque les réserves intracellulaires en fer sont épuisées ?",
+        "options": [
+          "Elle perd son centre [4Fe-4S] et devient la protéine IRP1, régulant la traduction des ARNm du métabolisme du fer",
+          "Elle migre dans le noyau pour stimuler la transcription des gènes des facteurs de biogenèse mitochondriale lors du stress",
+          "Elle se lie à la membrane externe et ouvre les canaux VDAC pour libérer massivement le cytochrome c",
+          "Elle catalyse le clivage direct du citrate cytosolique en acétyl-CoA pour la lipogenèse de novo"
+        ]
+      },
+      {
+        "inquiry": "Quelle réaction constitue la première décarboxylation oxydative du cycle de Krebs, générant à la fois du CO2 et du NADH ?",
+        "options": [
+          "L'oxydation de l'isocitrate en alpha-cétoglutarate catalysée par l'isocitrate déshydrogénase",
+          "La conversion oxydative de l'alpha-cétoglutarate en succinyl-CoA par l'alpha-cétoglutarate déshydrogénase",
+          "L'oxydation du L-malate en oxaloacétate catalysée par la malate déshydrogénase",
+          "La décarboxylation du pyruvate en acétyl-CoA catalysée par le complexe pyruvate déshydrogénase"
+        ]
+      },
+      {
+        "inquiry": "Quels régulateurs allostériques modulent l'activité de l'isocitrate déshydrogénase mitochondriale dépendante du NAD+ ?",
+        "options": [
+          "Elle est activée de façon allostérique par l'ADP et le calcium, et inhibée par l'ATP et le NADH",
+          "Elle est activée de façon allostérique par l'ATP et le citrate, et inhibée par l'AMP et le NAD+",
+          "Elle est stimulée par le succinate et le fumarate, et inhibée par le glucose-6-phosphate",
+          "Elle est stimulée par les esters d'acyl-CoA gras, et inhibée par l'oxaloacétate et le GTP"
+        ]
+      },
+      {
+        "inquiry": "Quels produits chimiques sont générés lors de la deuxième étape de décarboxylation oxydative du cycle de Krebs ?",
+        "options": [
+          "Le succinyl-CoA, le dioxyde de carbone et le NADH",
+          "Le succinate, le guanosine triphosphate (GTP) et le coenzyme A",
+          "Le fumarate, le FADH2 et le dioxyde de carbone",
+          "Le citroyl-CoA, le NADH et l'eau"
+        ]
+      },
+      {
+        "inquiry": "Quel composant catalytique est identique et partagé entre le complexe alpha-cétoglutarate déshydrogénase et le PDC ?",
+        "options": [
+          "La sous-unité E3 (dihydrolipoyl déshydrogénase)",
+          "La sous-unité E1 (alpha-cétoacide décarboxylase)",
+          "La sous-unité E2 (cœur transacylase)",
+          "La kinase régulatrice pyruvate déshydrogénase"
+        ]
+      },
+      {
+        "inquiry": "Quel nucléotide riche en énergie est directement synthétisé lors de la phosphorylation au niveau du substrat de la succinyl-CoA synthétase ?",
+        "options": [
+          "Le guanosine triphosphate (GTP) ou l'adénosine triphosphate (ATP)",
+          "L'adénosine triphosphate (ATP) ou l'uridine triphosphate (UTP)",
+          "Le cytidine triphosphate (CTP) exclusivement",
+          "L'adénosine monophosphate cyclique (AMPc)"
+        ]
+      },
+      {
+        "inquiry": "Quel intermédiaire covalent se forme sur le site actif de la succinyl-CoA synthétase lors du transfert de phosphoryle ?",
+        "options": [
+          "Un résidu phospho-histidine sur la sous-unité alpha de l'enzyme",
+          "Un anhydride mixte acyl-enzyme avec une sérine du site actif",
+          "Une liaison thioester stable avec une cystéine catalytique",
+          "Un pont disulfure mixte avec une molécule de glutathion réduit"
+        ]
+      },
+      {
+        "inquiry": "Pourquoi les tissus néoglucogéniques comme le foie et les reins expriment-ils une isoforme de succinyl-CoA synthétase spécifique du GTP ?",
+        "options": [
+          "Le GTP produit est utilisé directement par la phosphoénolpyruvate carboxykinase (PEPCK) pour la néoglucogenèse",
+          "Le GTP est requis pour alimenter le transport nucléaire des acides gras synthétisés dans la matrice lors de la lipogenèse",
+          "Les hépatocytes sont dépourvus d'enzymes capables d'hydrolyser l'ATP dans le compartiment matriciel",
+          "Le GTP agit comme un régulateur allostérique inhibant toute glycogénolyse excessive dans le foie"
+        ]
+      },
+      {
+        "inquiry": "Quelle caractéristique distingue de manière unique la succinate déshydrogénase des autres enzymes du cycle de Krebs ?",
+        "options": [
+          "C'est une protéine membranaire intégrale formant directement le complexe II de la chaîne respiratoire",
+          "Elle est localisée entièrement dans le cytosol et transporte ses produits à travers la membrane externe",
+          "C'est la seule enzyme du cycle qui consomme directement de l'oxygène moléculaire comme cosubstrat",
+          "Elle fonctionne sans nécessiter de groupe prosthétique, de centre métallique ou de cofacteur"
+        ]
+      },
+      {
+        "inquiry": "Pourquoi le malonate est-il un inhibiteur compétitif classique de la succinate déshydrogénase ?",
+        "options": [
+          "C'est un analogue structural dicarboxylique à trois carbones qui se fixe au site actif sans réagir",
+          "Il alkyle de façon irréversible les thiols du site actif, détruisant les centres fer-soufre catalytiques",
+          "Il se fixe sur un site allostérique et provoque la dissociation du tétramère en monomères inactifs",
+          "Il réduit le groupe prosthétique FAD lié à l'enzyme en un état décoloré inactif de façon irréversible"
+        ]
+      },
+      {
+        "inquiry": "Quel isomère stéréospécifique est formé lorsque la fumarase hydrate le fumarate lors de la septième étape du cycle de Krebs ?",
+        "options": [
+          "Le L-malate",
+          "Le D-malate",
+          "Le méso-tartrate",
+          "Le citramalate"
+        ]
+      },
+      {
+        "inquiry": "Quel coenzyme dinucléotidique oxydé accepte les électrons lors de l'oxydation du L-malate catalysée par la malate déshydrogénase ?",
+        "options": [
+          "Le nicotinamide adénine dinucléotide (NAD+)",
+          "Le flavine adénine dinucléotide (FAD)",
+          "Le nicotinamide adénine dinucléotide phosphate (NADP+)",
+          "Le flavine mononucléotide (FMN)"
+        ]
+      },
+      {
+        "inquiry": "Pourquoi la réaction de la malate déshydrogénase avance-t-elle in vivo malgré un ΔG°' très endergonique (+29,7 kJ/mol) ?",
+        "options": [
+          "La consommation rapide de l'oxaloacétate par la citrate synthase exergonique tire l'équilibre vers l'avant",
+          "L'enzyme couple l'oxydation du malate à l'hydrolyse simultanée de deux molécules d'ATP",
+          "L'oxaloacétate précipite spontanément, maintenant une concentration dissoute infiniment faible",
+          "Le potentiel électrique transmembranaire modifie directement la géométrie du site catalytique"
+        ]
+      },
+      {
+        "inquiry": "Quel est le bilan net en cofacteurs réduits, nucléotides et CO2 pour un tour de cycle de Krebs par acétyl-CoA ?",
+        "options": [
+          "Trois NADH, un FADH2, un GTP (ou ATP) et deux molécules de CO2",
+          "Deux NADH, deux FADH2, deux ATP et une molécule de CO2",
+          "Quatre NADH, zéro FADH2, un ATP et trois molécules de CO2",
+          "Trois NADH, deux FADH2, deux GTP et quatre molécules de CO2 matricielles"
+        ]
+      },
+      {
+        "inquiry": "Lors d'expériences de traçage isotopique, que deviennent les deux carbones entrant sous forme d'acétyl-CoA au premier tour ?",
+        "options": [
+          "Ils restent incorporés dans les intermédiaires à quatre carbones et ne sont libérés en CO2 qu'aux tours suivants",
+          "Les deux atomes de carbone sont immédiatement libérés sous forme de CO2 dès le tout premier tour de cycle",
+          "Un carbone est libéré par l'isocitrate déshydrogénase tandis que l'autre demeure dans l'oxaloacétate",
+          "Ils sont convertis directement en ions carbonate et exportés par les porines membranaires externes"
+        ]
+      },
+      {
+        "inquiry": "Pourquoi le cycle de l'acide citrique est-il qualifié de voie métabolique amphibolique ?",
+        "options": [
+          "Il assure à la fois des rôles cataboliques d'oxydation et des rôles anaboliques de fourniture de précurseurs",
+          "Il opère simultanément dans le cytosol cellulaire et à l'intérieur de l'espace intermembranaire pendant la respiration active",
+          "Il peut utiliser des sucres D et des acides aminés L sans aucune modification stéréochimique préalable",
+          "Il conserve une vitesse catalytique rigoureusement identique en présence ou en absence totale d'oxygène"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la fonction biochimique fondamentale d'une réaction anaplérotique dans le métabolisme cellulaire ?",
+        "options": [
+          "Reconstituer les intermédiaires catalytiques du cycle prélevés pour diverses voies de biosynthèse",
+          "Hydrolyser l'adénosine triphosphate excédentaire lorsque la charge énergétique devient trop élevée",
+          "Convertir les ions ammonium toxiques en urée dans la matrice mitochondriale des hépatocytes",
+          "Transloquer les acides gras à longue chaîne à travers la membrane mitochondriale interne via la carnitine"
+        ]
+      },
+      {
+        "inquiry": "Quelle enzyme mitochondriale dépendante de la biotine assure la principale réaction anaplérotique dans le foie et les reins ?",
+        "options": [
+          "La pyruvate carboxylase",
+          "La pyruvate kinase",
+          "La phosphoénolpyruvate carboxykinase",
+          "L'enzyme malique"
+        ]
+      },
+      {
+        "inquiry": "Quel intermédiaire métabolique agit comme un activateur allostérique obligatoire de la pyruvate carboxylase ?",
+        "options": [
+          "L'acétyl-CoA",
+          "Le citrate",
+          "Le succinyl-CoA",
+          "L'adénosine monophosphate"
+        ]
+      },
+      {
+        "inquiry": "Quelles sont les deux enzymes uniques qui permettent aux plantes, champignons et bactéries de produire des glucides via le cycle du glyoxylate ?",
+        "options": [
+          "L'isocitrate lyase et la malate synthase",
+          "La citrate lyase et la malate déshydrogénase",
+          "La succinate déshydrogénase et la fumarase",
+          "La pyruvate décarboxylase et l'aldolase"
+        ]
+      },
+      {
+        "inquiry": "Quel phospholipide diphosphatidylglycérol spécialisé est abondant dans la membrane interne et indispensable aux supercomplexes respiratoires ?",
+        "options": [
+          "La cardiolipine",
+          "La sphingomyéline",
+          "La phosphatidylcholine",
+          "La phosphatidylsérine"
+        ]
+      },
+      {
+        "inquiry": "Quels groupes prosthétiques et quelle stœchiométrie de pompage de protons caractérisent le complexe I (NADH:ubiquinone oxydoréductase) ?",
+        "options": [
+          "Le flavine mononucléotide (FMN) et des centres fer-soufre, pompant quatre protons par paire d'électrons",
+          "Le flavine adénine dinucléotide (FAD) et l'hème c, pompant deux protons par paire d'électrons transportés",
+          "Des centres à cuivre binucléaires et l'hème a3, ne pompant aucun proton par paire d'électrons",
+          "La biotine et des bras oscillants lipoamide, pompant six protons par paire d'électrons"
+        ]
+      },
+      {
+        "inquiry": "Quel ensemble d'inhibiteurs bloque spécifiquement le transfert d'électrons au sein du complexe I de la chaîne respiratoire ?",
+        "options": [
+          "La roténone, la piericidine A et l'amytal",
+          "L'antimycine A, la stigmatelline et le myxothiazol",
+          "Le cyanure et le monoxyde de carbone",
+          "L'oligomycine et la venturicidine"
+        ]
+      },
+      {
+        "inquiry": "Pourquoi le complexe II (succinate déshydrogénase) ne pompe-t-il aucun proton à travers la membrane mitochondriale interne ?",
+        "options": [
+          "La variation d'énergie libre standard du transfert du succinate à l'ubiquinone est insuffisante pour mouvoir des protons",
+          "Le complexe II ne possède aucun segment transmembranaire traversant la bicouche lipidique interne vers la matrice",
+          "Les protons transférés par le complexe II sont neutralisés par les radicaux superoxydes matriciels",
+          "Les électrons issus du succinate contournent l'ubiquinone pour être transférés directement au cytochrome c"
+        ]
+      },
+      {
+        "inquiry": "Quelle propriété structurale permet au coenzyme Q (ubiquinone) d'agir comme une navette mobile d'électrons dans la membrane interne ?",
+        "options": [
+          "Une longue queue polyisoprénique hydrophobe qui l'ancre au sein de la bicouche lipidique interne",
+          "Une tête polaire polyphosphate qui forme des liaisons ioniques avec la membrane mitochondriale externe",
+          "Une liaison thioester covalente qui l'ancre en permanence au site actif du complexe I",
+          "Une structure peptidique hydrophile qui autorise une diffusion rapide dans le fluide matriciel"
+        ]
+      },
+      {
+        "inquiry": "Quel état d'oxydoréduction intermédiaire de l'ubiquinone peut céder accidentellement un électron à l'oxygène pour former du superoxyde ?",
+        "options": [
+          "L'intermédiaire radicalaire semiquinone (QH•)",
+          "L'espèce ubiquinol totalement réduite (QH2)",
+          "La molécule d'ubiquinone totalement oxydée (Q)",
+          "Le complexe dihydroflavine mononucléotide"
+        ]
+      },
+      {
+        "inquiry": "Quels trois composants d'oxydoréduction constituent le cœur catalytique du complexe III (complexe cytochrome bc1) ?",
+        "options": [
+          "Le cytochrome b, le cytochrome c1 et la protéine fer-soufre de Rieske",
+          "Le cytochrome a, le cytochrome a3 et les centres à cuivre CuA et CuB",
+          "Le cytochrome P450, le flavine adénine dinucléotide et la ferrédoxine",
+          "Le cytochrome c, la plastocyanine et les amas manganèse-calcium"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la stœchiométrie nette de protons pompés par le cycle Q du complexe III par paire d'électrons cédée au cytochrome c ?",
+        "options": [
+          "Quatre protons pompés vers l'espace intermembranaire avec deux protons prélevés dans la matrice",
+          "Deux protons pompés vers l'espace intermembranaire avec quatre protons prélevés dans la matrice",
+          "Zéro proton pompé car le complexe III est un transporteur d'électrons électroneutre",
+          "Huit protons transférés vers l'espace intermembranaire de manière synchrone"
+        ]
+      },
+      {
+        "inquiry": "Quel inhibiteur spécifique se fixe sur le site Qi orienté vers la matrice du complexe III pour bloquer le transfert d'électrons ?",
+        "options": [
+          "L'antimycine A",
+          "Le myxothiazol",
+          "La stigmatelline",
+          "La roténone"
+        ]
+      },
+      {
+        "inquiry": "Comment le cytochrome c transporte-t-il les électrons entre le complexe III et le complexe IV ?",
+        "options": [
+          "Comme une hémoprotéine hydrosoluble diffusant dans l'espace intermembranaire, transportant un électron à la fois",
+          "Comme un rotor membranaire intégral qui tourne mécaniquement au sein de la bicouche lipidique",
+          "Comme une enzyme matricielle insoluble formant des liaisons covalentes stables avec le complexe IV",
+          "En transportant des ions hydrures à travers la membrane externe vers le cytosol cellulaire"
+        ]
+      },
+      {
+        "inquiry": "Quelle voie de mort cellulaire est amorcée lorsque le cytochrome c s'échappe de l'espace intermembranaire vers le cytosol ?",
+        "options": [
+          "La voie apoptotique intrinsèque déclenchée par l'assemblage de l'apoptosome avec Apaf-1 et la procaspase-9",
+          "La voie nécrotique rapide déclenchée par l'activation de la phospholipase A2 et l'influx massif de calcium",
+          "La réponse de survie autophagique stimulée par l'activation transcriptionnelle de LC3",
+          "La voie de paraptose médiée par le gonflement osmotique du réticulum endoplasmique"
+        ]
+      },
+      {
+        "inquiry": "Quel est l'accepteur final d'électrons de la chaîne respiratoire, et quel produit est formé au niveau du complexe IV ?",
+        "options": [
+          "L'oxygène moléculaire (O2) est réduit pour former deux molécules d'eau (H2O)",
+          "Le dioxyde de carbone (CO2) est réduit pour former une molécule de méthane (CH4)",
+          "Le peroxyde d'hydrogène (H2O2) est réduit pour libérer de l'oxygène moléculaire (O2)",
+          "Le nicotinamide adénine dinucléotide (NAD+) est réduit pour former du NADH"
+        ]
+      },
+      {
+        "inquiry": "Quel centre catalytique binucléaire du complexe IV fixe et réduit directement la molécule d'oxygène ?",
+        "options": [
+          "L'hème a3 et l'ion cuivre CuB",
+          "L'hème a et l'ion cuivre CuA",
+          "L'hème c1 et le centre fer-soufre de Rieske",
+          "L'hème bL et le radical semiquinone"
+        ]
+      },
+      {
+        "inquiry": "Pourquoi le cyanure (CN-) et le monoxyde de carbone (CO) sont-ils mortels pour les organismes aérobies ?",
+        "options": [
+          "Ils se lient avec une haute affinité au fer héminique du complexe IV, bloquant la respiration et la synthèse d'ATP",
+          "Ils découplent le potentiel de membrane mitochondrial, dissipant toute l'énergie du gradient sous forme de chaleur",
+          "Ils inhibent de façon compétitive l'hexokinase, bloquant immédiatement toute utilisation du glucose",
+          "Ils réticulent les sous-unités c de l'ATP synthase, bloquant la rotation mécanique de la tige centrale"
+        ]
+      },
+      {
+        "inquiry": "Quel postulat central de l'hypothèse chimiosmotique de Peter Mitchell a expliqué le couplage de la respiration à la synthèse d'ATP ?",
+        "options": [
+          "Les protons pompés à travers la membrane créent un gradient électrochimique qui actionne l'ATP synthase",
+          "Des intermédiaires phosphorylés covalents à haute énergie lient les transporteurs d'électrons à la phosphorylation de l'ADP",
+          "Les complexes respiratoires compriment l'espace matriciel, forçant mécaniquement l'union de l'ADP et du phosphate",
+          "La cytochrome oxydase produit des pyrophosphates solubles diffusant vers la matrice pour phosphoryler l'ADP"
+        ]
+      },
+      {
+        "inquiry": "Quelles sont les deux composantes thermodynamiques qui constituent la force proton-motrice (Δp) à travers la membrane interne ?",
+        "options": [
+          "Le potentiel de membrane électrique (ΔΨ) et le gradient chimique de concentration en protons (ΔpH)",
+          "Le gradient de pression hydrostatique et la différence de potentiel gravitationnel à travers la membrane",
+          "Le gradient osmotique de sodium et le potentiel de repos intracellulaire du potassium",
+          "Le rapport cytosolique ATP/ADP et le potentiel d'oxydoréduction de l'oxygène moléculaire"
+        ]
+      },
+      {
+        "inquiry": "Comment les secteurs F0 et F1 de l'ATP synthase mitochondriale sont-ils organisés structuralement et fonctionnellement ?",
+        "options": [
+          "F0 est inséré dans la membrane et conduit les protons ; F1 fait saillie dans la matrice et catalyse la synthèse d'ATP",
+          "F0 fait saillie dans l'espace intermembranaire pour lier l'ADP ; F1 forme un pore à protons dans la membrane interne",
+          "F0 est situé dans le cytoplasme pour fixer le glucose ; F1 est rattaché aux porines de la membrane externe",
+          "F0 et F1 sont deux enzymes solubles indépendantes flottant librement au sein de la matrice mitochondriale"
+        ]
+      },
+      {
+        "inquiry": "Selon le mécanisme du changement de liaison de Paul Boyer, quelles conformations adoptent les sous-unités bêta catalytiques de l'ATP synthase ?",
+        "options": [
+          "Ouvert (O, très faible affinité), Lâche (L, lie l'ADP et le Pi) et Serré (T, synthétise l'ATP)",
+          "Actif (phosphorylé), Au repos (déphosphorylé) et Inactif (ubiquitiné) dans la sous-unité bêta",
+          "Monomérique (soluble), Dimérique (ancré à la membrane) et Trimérique (agrégé)",
+          "Réduit (riche en électrons), Radicalaire (semiquinone) et Oxydé (dépourvu d'électrons)"
+        ]
+      },
+      {
+        "inquiry": "Comment la rotation mécanique physique de la sous-unité gamma de l'ATP synthase a-t-elle été démontrée en 1997 par Noji et ses collègues ?",
+        "options": [
+          "En fixant un filament d'actine fluorescent sur la sous-unité gamma et en observant sa rotation au microscope",
+          "En détectant le rayonnement gamma émis par des radio-isotopes traversant l'anneau fixe alpha3-bêta3",
+          "En observant des électrons franchir par effet tunnel des microfils de cuivre injectés dans des mitochondries",
+          "En mesurant le déplacement mécanique de nanoparticules de fer injectées dans des vacuoles de levures"
+        ]
+      },
+      {
+        "inquiry": "Comment l'antibiotique oligomycine inhibe-t-il la synthèse d'ATP lors de la phosphorylation oxydative ?",
+        "options": [
+          "Il se lie à l'anneau de sous-unités c du secteur F0, bloquant l'acheminement des protons dans le canal",
+          "Il déplace de manière compétitive l'ADP des poches catalytiques des sous-unités bêta de F1",
+          "Il découple le gradient de protons en transportant directement les protons à travers la bicouche lipidique",
+          "Il hydrolyse la tige centrale gamma, déconnectant la rotation de F0 de la tête catalytique F1"
+        ]
+      },
+      {
+        "inquiry": "D'après les données structurales et stœchiométriques modernes, quels sont les rapports P/O admis pour le NADH et le FADH2 matriciels ?",
+        "options": [
+          "Environ 2,5 ATP par NADH et 1,5 ATP par FADH2",
+          "Exactement 3,0 ATP par NADH et 2,0 ATP par FADH2",
+          "Environ 4,0 ATP par NADH et 2,0 ATP par FADH2",
+          "Environ 1,0 ATP par NADH et 0,5 ATP par FADH2"
+        ]
+      },
+      {
+        "inquiry": "Quel est le rendement théorique net consensuel en ATP par molécule de glucose complètement oxydée en CO2 et en eau ?",
+        "options": [
+          "Environ trente à trente-deux molécules d'ATP",
+          "Exactement trente-six à trente-huit molécules d'ATP",
+          "Exactement quarante-quatre à quarante-huit molécules d'ATP",
+          "Environ douze à quatorze molécules d'ATP"
+        ]
+      },
+      {
+        "inquiry": "Quel système de navette dans le cœur et le foie transfère les électrons du NADH cytosolique vers la matrice sans perte énergétique ?",
+        "options": [
+          "La navette malate-aspartate",
+          "La navette du glycérol-3-phosphate",
+          "L'antiport citrate-malate",
+          "La navette carnitine palmitoyl"
+        ]
+      },
+      {
+        "inquiry": "Pourquoi la navette du glycérol-3-phosphate ne génère-t-elle qu'environ 1,5 ATP par NADH cytosolique dans le muscle et le cerveau ?",
+        "options": [
+          "Les électrons sont transférés au FAD mitochondrial, entrant au niveau de l'ubiquinone et court-circuitant le complexe I",
+          "La navette consomme directement une molécule d'ATP lors de la translocation du dihydroxyacétone phosphate",
+          "Des protons sont pompés en sens inverse de l'espace intermembranaire vers la matrice à chaque cycle de transport",
+          "La moitié des molécules cytosoliques de glycéraldéhyde est dégradée en méthylglyoxal avant d'atteindre la navette"
+        ]
+      },
+      {
+        "inquiry": "Quelle protéine de transport de la membrane interne exporte l'ATP4- nouvellement synthétisé en échange d'ADP3- ?",
+        "options": [
+          "La translocase des nucléotides adényliques (ANT)",
+          "Le transporteur de phosphate (symport Pi/H+)",
+          "La protéine transporteuse de dicarboxylates",
+          "Le canal anionique voltage-dépendant (VDAC)"
+        ]
+      },
+      {
+        "inquiry": "Comment les découpleurs chimiques comme le 2,4-dinitrophénol (DNP) et la thermogénine (UCP-1) affectent-ils la phosphorylation oxydative ?",
+        "options": [
+          "Ils dissipent le gradient transmembranaire de protons, libérant l'énergie sous forme de chaleur plutôt qu'en ATP",
+          "Ils inhibent directement le complexe IV de la chaîne respiratoire, bloquant tout transfert d'électrons vers l'oxygène",
+          "Ils phosphorylent de façon irréversible les sous-unités bêta de la tête catalytique F1 de l'ATP synthase",
+          "Ils empêchent l'entrée du pyruvate dans la matrice mitochondriale en dégradant le transporteur MPC"
+        ]
+      }
+    ]
+  }
+}

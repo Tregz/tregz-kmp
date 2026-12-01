@@ -18,12 +18,13 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.minimumInteractiveComponentSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -31,6 +32,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.tregz.tremenz.io.model.ModelData
 import com.tregz.tremenz.ui.icon.IconKey
@@ -38,6 +40,7 @@ import com.tregz.tremenz.ui.icon.iconPainter
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
 import com.tregz.tremenz.ui.media.MediaImage
+import com.tregz.tremenz.ui.theme.TregzTheme
 
 @Composable
 fun CardMedia(
@@ -49,7 +52,7 @@ fun CardMedia(
     onInfoClick: (() -> Unit)? = null,
     onOpenLink: ((String) -> Unit)? = null
 ) {
-    var isExpanded by remember { mutableStateOf(false) }
+    var isExpanded by rememberSaveable { mutableStateOf(false) }
     val scheme = MaterialTheme.colorScheme
 
     Card(
@@ -73,7 +76,7 @@ fun CardMedia(
                 // Cover Image
                 MediaImage(
                     url = media.posterUrl,
-                    contentDescription = "Cover Image",
+                    contentDescription = null,
                     modifier = Modifier
                         .size(64.dp)
                         .clip(RoundedCornerShape(4.dp))
@@ -118,7 +121,7 @@ fun CardMedia(
                 ) {
                     Icon(
                         painter = iconPainter(if (isExpanded) IconKey.COLLAPSE else IconKey.INFO),
-                        contentDescription = if (isExpanded) "Collapse" else "Details",
+                        contentDescription = labelText(if (isExpanded) LabelKey.MEDIA_COLLAPSE else LabelKey.MEDIA_DETAILS),
                         tint = if (isExpanded) scheme.primary else scheme.onSurfaceVariant
                     )
                 }
@@ -232,6 +235,26 @@ fun CardMedia(
                     }
                 }
             }
+        }
+    }
+}
+
+@Preview
+@Composable
+private fun CardMediaPreview() {
+    TregzTheme {
+        Surface {
+            CardMedia(
+                media = ModelData.Song(
+                    id = "dQw4w9WgXcQ",
+                    artist = "Tremenz",
+                    name = "Apero Sunset Mix",
+                    genre = "House",
+                    year = 2026
+                ),
+                isPlaying = true,
+                onPlayClick = {}
+            )
         }
     }
 }

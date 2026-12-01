@@ -3,6 +3,7 @@ package com.tregz.tremenz.ui.screen
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -39,11 +40,27 @@ class ScreenAppDeviceTest {
 
     @Test
     fun testMixesScreenElements() {
-        // Verify Audio Only toggle and section headers exist
-        composeTestRule.onNodeWithText("Audio only").assertIsDisplayed()
+        // On Android, Audio only lives in Settings; Mixes shows the category headers.
+        composeTestRule.onNodeWithText("Audio only").assertDoesNotExist()
         composeTestRule.onNodeWithText("Apero").assertIsDisplayed()
         composeTestRule.onNodeWithText("Bistro").assertIsDisplayed()
         composeTestRule.onNodeWithText("Club").assertIsDisplayed()
+    }
+
+    @Test
+    fun testSettingsScreenNavigation() {
+        composeTestRule.onNodeWithContentDescription("Settings").performClick()
+        composeTestRule.waitForIdle()
+
+        composeTestRule.onNodeWithText("Settings").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Audio only").assertDoesNotExist()
+        composeTestRule.onNodeWithText("Share").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Tremenz website").assertIsDisplayed()
+
+        composeTestRule.onNodeWithContentDescription("Back").performClick()
+        composeTestRule.waitForIdle()
+
+        composeTestRule.onNodeWithText("Apero").assertIsDisplayed()
     }
 
     @Test

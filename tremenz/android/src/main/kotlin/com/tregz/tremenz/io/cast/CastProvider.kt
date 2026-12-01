@@ -45,6 +45,7 @@ class CastProvider : OptionsProvider {
             .setCastMediaOptions(mediaOptions)
             .setEnableReconnectionService(true)
             .setResumeSavedSession(true)
+            .setShowSystemOutputSwitcherOnCastIconClick(true)
             .build()
     }
 

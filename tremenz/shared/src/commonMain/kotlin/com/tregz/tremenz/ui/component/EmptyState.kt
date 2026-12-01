@@ -6,11 +6,14 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import com.tregz.tremenz.ui.theme.TregzTheme
 
 /** Placeholder a Web exclusive page shows until Phase 5 wires its content source. */
 @Composable
@@ -37,6 +40,16 @@ fun EmptyState(
                 color = scheme.onSurfaceVariant,
                 style = MaterialTheme.typography.bodyMedium
             )
+        }
+    }
+}
+
+@Preview
+@Composable
+private fun EmptyStatePreview() {
+    TregzTheme {
+        Surface {
+            EmptyState(message = "Nothing to display yet.")
         }
     }
 }

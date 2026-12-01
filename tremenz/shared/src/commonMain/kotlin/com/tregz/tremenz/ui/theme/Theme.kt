@@ -1,11 +1,14 @@
 package com.tregz.tremenz.ui.theme
 
+import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.graphics.Color
+import com.tregz.design.theme.TregzShapes
 
 private val BrandDarkScheme = darkColorScheme(
     primary = TremenzCoralBright,
@@ -14,8 +17,19 @@ private val BrandDarkScheme = darkColorScheme(
     onPrimaryContainer = TremenzCoralContainerLight,
     secondary = TremenzCoralBright,
     onSecondary = TremenzMaroonCrimson,
+    secondaryContainer = TremenzCrimsonContainerDark,
+    onSecondaryContainer = TremenzCoralContainerLight,
     tertiary = TremenzStageGold,
     onTertiary = TremenzStageGoldDark,
+    tertiaryContainer = TremenzStageGoldDark,
+    onTertiaryContainer = TremenzStageGold,
+    error = Color(0xFFFFB4AB),
+    onError = Color(0xFF690005),
+    errorContainer = Color(0xFF93000A),
+    onErrorContainer = Color(0xFFFFDAD6),
+    inverseSurface = TremenzOnSurface,
+    inverseOnSurface = TremenzBlack,
+    inversePrimary = TremenzDayRed,
     background = TremenzBlack,
     onBackground = TremenzOnSurface,
     surface = TremenzBlack,
@@ -32,14 +46,38 @@ private val BrandDarkScheme = darkColorScheme(
 )
 
 private val BrandLightScheme = lightColorScheme(
-    primary = TremenzOrange,
+    primary = TremenzDayRed,
     onPrimary = Color.White,
-    primaryContainer = TremenzOrangeContainerLight,
-    onPrimaryContainer = Color(0xFF380D00),
-    secondary = TremenzOrange,
+    primaryContainer = TremenzDayRedContainer,
+    onPrimaryContainer = TremenzDayOnRedContainer,
+    secondary = TremenzDaySalmon,
     onSecondary = Color.White,
-    tertiary = TremenzPlum,
-    onTertiary = Color.White
+    secondaryContainer = TremenzDaySalmonContainer,
+    onSecondaryContainer = TremenzDayOnSalmonContainer,
+    tertiary = TremenzDayGold,
+    onTertiary = Color.White,
+    tertiaryContainer = TremenzDayGoldContainer,
+    onTertiaryContainer = TremenzDayOnGoldContainer,
+    error = Color(0xFFBA1A1A),
+    onError = Color.White,
+    errorContainer = Color(0xFFFFDAD6),
+    onErrorContainer = Color(0xFF93000A),
+    inverseSurface = TremenzDayInverseSurface,
+    inverseOnSurface = TremenzDayInverseOnSurface,
+    inversePrimary = TremenzCoralBright,
+    background = TremenzDayCream,
+    onBackground = TremenzDayOnCream,
+    surface = TremenzDayCream,
+    onSurface = TremenzDayOnCream,
+    surfaceVariant = TremenzDayBlush,
+    onSurfaceVariant = TremenzDayOnBlush,
+    surfaceContainerLowest = Color.White,
+    surfaceContainerLow = TremenzDayContainerLow,
+    surfaceContainer = TremenzDayContainer,
+    surfaceContainerHigh = TremenzDayContainerHigh,
+    surfaceContainerHighest = TremenzDayContainerHighest,
+    outline = TremenzDayOutline,
+    outlineVariant = TremenzDayOutlineVariant
 )
 
 /**
@@ -51,9 +89,11 @@ expect fun dynamicColorScheme(darkTheme: Boolean): ColorScheme?
 
 @Composable
 fun TregzTheme(
-    // Tremenz ships one dark brand identity — every surface is dark by design — so the bundled dark
-    // scheme is the default on both targets rather than tracking the system setting.
-    darkTheme: Boolean = true,
+    // Follows the system day or night setting by default; the web host overrides this when its
+    // debug toggle is used.
+    darkTheme: Boolean = isSystemInDarkTheme(),
+    // Null hides the toolbar's day and night toggle, which only a local web build offers for debugging.
+    onDarkThemeChange: ((Boolean) -> Unit)? = null,
     // Wallpaper-derived color pulls Android away from that shared identity, so it stays opt-in.
     dynamicColor: Boolean = false,
     content: @Composable () -> Unit
@@ -62,9 +102,17 @@ fun TregzTheme(
     val colorScheme = dynamic
         ?: if (darkTheme) BrandDarkScheme else BrandLightScheme
 
-    MaterialTheme(
-        colorScheme = colorScheme,
-        typography = tremenzTypography(),
-        content = content
+    val themeSwitch = ThemeSwitch(
+        isNight = darkTheme,
+        onToggle = onDarkThemeChange?.let { change -> { change(!darkTheme) } }
     )
+
+    CompositionLocalProvider(LocalThemeSwitch provides themeSwitch) {
+        MaterialTheme(
+            colorScheme = colorScheme,
+            typography = tremenzTypography(),
+            shapes = TregzShapes,
+            content = content
+        )
+    }
 }

@@ -14,6 +14,8 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -31,13 +33,20 @@ import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.State
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.SpanStyle
@@ -51,6 +60,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.tregz.design.motion.isReducedMotion
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.isActive
 
 // ── Hero ─────────────────────────────────────────────────────────────────────
 
@@ -62,13 +72,16 @@ internal fun JeromeHero(
     onNavigate: (Section) -> Unit = {},
 ) {
     val reducedMotion = isReducedMotion()
-    val infiniteTransition = rememberInfiniteTransition(label = "pulse")
-    val animatedPulse by infiniteTransition.animateFloat(
-        initialValue = 0f, targetValue = 1f,
-        animationSpec = infiniteRepeatable(tween(2200, easing = LinearEasing), RepeatMode.Restart),
-        label = "pulse"
-    )
-    val pulse = if (reducedMotion) 0f else animatedPulse
+    // No infinite transition at all under reduced motion; the pulse is read in the draw phase only.
+    val pulse: State<Float> = if (reducedMotion) {
+        remember { mutableStateOf(0f) }
+    } else {
+        rememberInfiniteTransition(label = "pulse").animateFloat(
+            initialValue = 0f, targetValue = 1f,
+            animationSpec = infiniteRepeatable(tween(2200, easing = LinearEasing), RepeatMode.Restart),
+            label = "pulse"
+        )
+    }
 
     BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
         val isWide = maxWidth > 760.dp
@@ -87,7 +100,7 @@ internal fun JeromeHero(
                         Spacer(Modifier.height(40.dp))
                     }
                     Box(modifier = Modifier.weight(0.85f), contentAlignment = Alignment.BottomEnd) {
-                        DeviceSection(geist, mono, serif)
+                        JeromeDevice(geist, mono, serif)
                     }
                 }
                 HeroStats(geist, mono, serif)
@@ -103,7 +116,7 @@ internal fun JeromeHero(
                     HeroActions(geist, onNavigate)
                     Spacer(Modifier.height(32.dp))
                 }
-                DeviceSection(geist, mono, serif)
+                JeromeDevice(geist, mono, serif)
                 Column(modifier = Modifier.padding(horizontal = 24.dp)) {
                     HeroStats(geist, mono, serif)
                     Spacer(Modifier.height(40.dp))
@@ -114,17 +127,23 @@ internal fun JeromeHero(
 }
 
 @Composable
-private fun HeroEyebrow(pulse: Float, mono: FontFamily) {
+private fun HeroEyebrow(pulse: State<Float>, mono: FontFamily) {
     Row(
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(10.dp),
         modifier = Modifier.padding(bottom = 28.dp)
     ) {
-        Box(contentAlignment = Alignment.Center, modifier = Modifier.size(20.dp)) {
-            Box(modifier = Modifier.size((7f + pulse * 14f).dp).clip(CircleShape).background(Accent.copy(alpha = (1f - pulse) * 0.5f)))
+        Box(
+            contentAlignment = Alignment.Center,
+            modifier = Modifier.size(20.dp).drawBehind {
+                // Read here, in the draw phase, so each frame only redraws this node.
+                val p = pulse.value
+                drawCircle(Accent.copy(alpha = ((1f - p) * 0.5f).coerceIn(0f, 1f)), radius = (7f + p * 14f).dp.toPx() / 2f)
+            }
+        ) {
             Box(modifier = Modifier.size(7.dp).clip(CircleShape).background(Accent))
         }
-        Text("Indisponible pour projets", fontFamily = mono, color = Ink3, fontSize = 11.sp, letterSpacing = 0.5.sp)
+        Text("Indisponible pour projets", fontFamily = mono, color = Ink3, fontSize = 12.sp, letterSpacing = 0.5.sp)
         Box(modifier = Modifier.width(32.dp).height(1.dp).background(Rule2))
     }
 }
@@ -158,11 +177,17 @@ private fun HeroLede(geist: FontFamily) {
     )
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun HeroActions(geist: FontFamily, onNavigate: (Section) -> Unit) {
-    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+    val uriHandler = LocalUriHandler.current
+    FlowRow(
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+        verticalArrangement = Arrangement.spacedBy(10.dp)
+    ) {
         CtaButton("En savoir plus →", geist) { onNavigate(Section.About) }
         GhostButton("Voir le portfolio", geist, onClick = { onNavigate(Section.Portfolio) })
+        GhostButton("Curriculum vitæ ↗", geist, onClick = { uriHandler.openUri("/jerome/cv") })
     }
 }
 
@@ -205,7 +230,7 @@ private fun StatCell(
     modifier: Modifier = Modifier,
 ) {
     Column(modifier = modifier.padding(end = 12.dp, top = 20.dp, bottom = 20.dp)) {
-        Text(label, fontFamily = mono, color = Ink3, fontSize = 10.5.sp, letterSpacing = 1.2.sp, lineHeight = 14.sp)
+        Text(label, fontFamily = mono, color = Ink3, fontSize = 12.sp, letterSpacing = 1.2.sp, lineHeight = 14.sp)
         Spacer(Modifier.height(14.dp))
         Text(value, lineHeight = 30.sp, letterSpacing = (-0.5).sp)
         Spacer(Modifier.height(8.dp))
@@ -256,43 +281,63 @@ internal fun JeromeMarquee(serif: FontFamily) {
     val items = listOf(
         "Kotlin" to false, "Swift" to true, "Compose" to false, "Firebase" to true, "Claude" to false, "Gemini" to true
     )
-    val seq = items + items
     val scrollState = rememberScrollState()
     val reducedMotion = isReducedMotion()
+    val density = LocalDensity.current
+    // Width of one full set of items: the exact period of the loop.
+    var setWidth by remember { mutableIntStateOf(0) }
 
-    LaunchedEffect(reducedMotion) {
-        if (reducedMotion) return@LaunchedEffect
-        while (true) {
-            while (scrollState.maxValue == 0) delay(50)
-            val half = scrollState.maxValue / 2
-            if (half > 0) scrollState.animateScrollTo(half, animationSpec = tween(38000, easing = LinearEasing))
-            scrollState.scrollTo(0)
-        }
-    }
+    BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
+        val viewportPx = with(density) { maxWidth.roundToPx() }
+        // Enough copies to fill the viewport and still have one whole set to scroll across.
+        val copies = if (setWidth > 0) (viewportPx / setWidth + 2).coerceIn(2, 12) else 2
 
-    Box(
-        modifier = Modifier.fillMaxWidth()
-            .drawBehind {
-                drawLine(Rule, Offset(0f, 0f), Offset(size.width, 0f), 0.5f)
-                drawLine(Rule, Offset(0f, size.height), Offset(size.width, size.height), 0.5f)
+        LaunchedEffect(reducedMotion, setWidth, copies) {
+            if (reducedMotion || setWidth <= 0) return@LaunchedEffect
+            val millis = (setWidth / density.density / MARQUEE_DP_PER_SECOND * 1000f).toInt().coerceAtLeast(1000)
+            while (isActive) {
+                if (scrollState.maxValue < setWidth) {
+                    delay(50)
+                    continue
+                }
+                scrollState.animateScrollTo(setWidth, animationSpec = tween(millis, easing = LinearEasing))
+                scrollState.scrollTo(0)
             }
-            .background(Cream2)
-            .padding(vertical = 20.dp)
-    ) {
-        Row(modifier = Modifier.horizontalScroll(scrollState, enabled = false), verticalAlignment = Alignment.CenterVertically) {
-            Spacer(Modifier.width(24.dp))
-            seq.forEach { (name, isEm) ->
-                Text(
-                    name,
-                    fontFamily = serif,
-                    color = if (isEm) Accent else Ink,
-                    fontSize = 24.sp,
-                    fontStyle = if (isEm) FontStyle.Italic else FontStyle.Normal
-                )
-                Spacer(Modifier.width(48.dp))
-                Box(modifier = Modifier.size(6.dp).clip(CircleShape).background(Ink3))
-                Spacer(Modifier.width(48.dp))
+        }
+
+        Box(
+            modifier = Modifier.fillMaxWidth()
+                .drawBehind {
+                    drawLine(Rule, Offset(0f, 0f), Offset(size.width, 0f), 0.5f)
+                    drawLine(Rule, Offset(0f, size.height), Offset(size.width, size.height), 0.5f)
+                }
+                .background(Cream2)
+                .padding(vertical = 20.dp)
+        ) {
+            Row(modifier = Modifier.horizontalScroll(scrollState, enabled = false), verticalAlignment = Alignment.CenterVertically) {
+                repeat(copies) { copy ->
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        modifier = if (copy == 0) Modifier.onSizeChanged { setWidth = it.width } else Modifier
+                    ) {
+                        Spacer(Modifier.width(24.dp))
+                        items.forEach { (name, isEm) ->
+                            Text(
+                                name,
+                                fontFamily = serif,
+                                color = if (isEm) Accent else Ink,
+                                fontSize = 24.sp,
+                                fontStyle = if (isEm) FontStyle.Italic else FontStyle.Normal
+                            )
+                            Spacer(Modifier.width(48.dp))
+                            Box(modifier = Modifier.size(6.dp).clip(CircleShape).background(Ink3))
+                            Spacer(Modifier.width(48.dp))
+                        }
+                    }
+                }
             }
         }
     }
 }
+
+private const val MARQUEE_DP_PER_SECOND = 18f

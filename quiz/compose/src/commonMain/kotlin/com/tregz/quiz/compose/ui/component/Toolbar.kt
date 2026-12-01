@@ -19,6 +19,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.tregz.quiz.compose.ai.Strings
@@ -38,7 +39,8 @@ fun Toolbar(
     strings: () -> Strings,
     toLogin: suspend () -> Unit,
     toQuiz: suspend () -> Unit,
-    toSettings: suspend () -> Unit
+    toSubject: suspend () -> Unit,
+    isLoading: () -> Boolean = { false }
 ) {
     Box(
         modifier = Modifier.width(380.dp),
@@ -52,22 +54,20 @@ fun Toolbar(
         )
         Row(modifier = Modifier.fillMaxWidth()) {
             Icon(Res.drawable.ic_question_mark,
-                strings().btSettingText,
-                { scope.launch { toSettings() } })
+                strings().tfSubjectLabel,
+                onClick = { scope.launch { toSubject() } })
             Spacer(modifier = Modifier.weight(1f))
             Icon(if (!user().username.isNullOrEmpty())
                     Res.drawable.ic_account_on
                 else Res.drawable.ic_account_off,
                 strings().btLoginText,
-                { scope.launch { toLogin() } })
+                onClick = { scope.launch { toLogin() } })
         }
 
-        Image(
-            painter = painterResource(resource = Res.drawable.ic_launcher_blue),
+        BlueLogo(
+            isLoading = isLoading,
             contentDescription = strings().txTitle,
-            modifier = Modifier
-                .minimumInteractiveComponentSize()
-                .clickable { scope.launch { toQuiz() } }
+            onClick = { scope.launch { toQuiz() } }
         )
 
         Column(
@@ -79,20 +79,24 @@ fun Toolbar(
                     strings().txTitle,
                     textAlign = TextAlign.Start,
                     style = MaterialTheme.typography.labelMedium,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
                     modifier = Modifier
                         .width(120.dp)
                         .minimumInteractiveComponentSize()
-                        .clickable { scope.launch { toSettings() } }
+                        .clickable(interactionSource = null, indication = null) { scope.launch { toSubject() } }
                 )
                 Spacer(modifier = Modifier.width(40.dp))
                 Text(
                     user().username ?: strings().txAnonymous,
                     textAlign = TextAlign.End,
                     style = MaterialTheme.typography.labelMedium,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
                     modifier = Modifier
                         .width(120.dp)
                         .minimumInteractiveComponentSize()
-                        .clickable { scope.launch { toLogin() } }
+                        .clickable(interactionSource = null, indication = null) { scope.launch { toLogin() } }
                 )
             }
             Row(modifier = Modifier.width(280.dp)) {
@@ -100,10 +104,14 @@ fun Toolbar(
                     subject(),
                     textAlign = TextAlign.Start,
                     style = MaterialTheme.typography.labelMedium,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
                     modifier = Modifier
                         .width(120.dp)
                         .minimumInteractiveComponentSize()
-                        .clickable { scope.launch { toSettings() } }
+                        .clickable(interactionSource = null, indication = null) {
+                            scope.launch { toSubject() }
+                        }
                 )
                 Spacer(modifier = Modifier.width(40.dp))
                 Text(
@@ -111,10 +119,12 @@ fun Toolbar(
                         strings().btLogoutText else strings().btLoginText,
                     textAlign = TextAlign.End,
                     style = MaterialTheme.typography.labelMedium,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
                     modifier = Modifier
                         .width(120.dp)
                         .minimumInteractiveComponentSize()
-                        .clickable { scope.launch { toLogin() } }
+                        .clickable(interactionSource = null, indication = null) { scope.launch { toLogin() } }
                 )
             }
         }

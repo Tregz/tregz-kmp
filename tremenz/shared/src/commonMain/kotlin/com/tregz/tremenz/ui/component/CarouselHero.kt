@@ -6,6 +6,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -22,9 +23,11 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.tregz.design.motion.isReducedMotion
+import com.tregz.tremenz.ui.theme.TregzTheme
 import kotlinx.coroutines.delay
 import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.painterResource
@@ -32,6 +35,9 @@ import tregz.tremenz.shared.generated.resources.Res
 import tregz.tremenz.shared.generated.resources.me_orange
 import tregz.tremenz.shared.generated.resources.me_red_cue
 import tregz.tremenz.shared.generated.resources.me_red_mix
+import com.tregz.tremenz.ui.label.LabelKey
+import com.tregz.tremenz.ui.label.labelText
+import com.tregz.tremenz.ui.media.LocalPlayerOverlayTop
 
 private val SLIDES: List<DrawableResource> = listOf(
     Res.drawable.me_red_cue,
@@ -49,10 +55,12 @@ fun CarouselHero(
 ) {
     val pagerState = rememberPagerState(initialPage = 0, pageCount = { SLIDES.size })
 
-    // Auto-advancing slides are decorative motion, so they stop when the user asked for less of it.
+    // Auto-advancing slides are decorative motion, so they stop when the user asked for less of it,
+    // and while an expanded tab covers the whole player.
     val reducedMotion = isReducedMotion()
-    LaunchedEffect(pagerState, reducedMotion) {
-        while (!reducedMotion) {
+    val isCovered = LocalPlayerOverlayTop.current?.let { it <= 0.dp } == true
+    LaunchedEffect(pagerState, reducedMotion, isCovered) {
+        while (!reducedMotion && !isCovered) {
             delay(SLIDE_DURATION_MS)
             if (!pagerState.isScrollInProgress) {
                 val nextPage = (pagerState.currentPage + 1) % SLIDES.size
@@ -71,7 +79,7 @@ fun CarouselHero(
         ) { page ->
             Image(
                 painter = painterResource(SLIDES[page]),
-                contentDescription = "Photo of Jerome Tremenz",
+                contentDescription = labelText(LabelKey.HERO_PHOTO),
                 modifier = Modifier.fillMaxSize(),
                 contentScale = ContentScale.Crop
             )
@@ -106,9 +114,21 @@ fun CarouselHero(
             Text(
                 text = CREDIT_LABEL,
                 color = Color.White.copy(alpha = 0.9f),
-                fontSize = 11.sp,
+                fontSize = 12.sp,
                 fontWeight = FontWeight.Medium
             )
         }
+    }
+}
+
+@Preview
+@Composable
+private fun CarouselHeroPreview() {
+    TregzTheme {
+        CarouselHero(
+            modifier = Modifier
+                .fillMaxWidth()
+                .aspectRatio(16f / 9f)
+        )
     }
 }

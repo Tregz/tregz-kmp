@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="terms_title">Termes et conditions</string>
+    <string name="hero_photo">Photo de Jerome Tremenz</string>
+    <string name="info_hide">Masquer l\'information</string>
+    <string name="info_show">Afficher l\'information</string>
     <string name="output_title">Sorties audio</string>
     <string name="terms_message">Vous devez d\'abord reconnaitre et accepter que ces enregistrements
         sont là pour usage promotionnel seulement. Ils ne sont pas autorisés pour jouer dans des
@@ -9,4 +12,27 @@
     <string name="service_notification_title">Service de lecture</string>
     <string name="service_notification_message">Lecture en arrière plan</string>
     <string name="channel_off_air">Rien de prévu à cette heure</string>
+    <string name="action_back">Retour</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_clear">Effacer la recherche</string>
+    <string name="action_retry">Réessayer</string>
+    <string name="audio_only_off">Audio uniquement désactivé</string>
+    <string name="audio_only_on">Audio uniquement activé</string>
+    <string name="channel_other">Autre</string>
+    <string name="media_collapse">Réduire</string>
+    <string name="media_details">Détails</string>
+    <string name="media_expand">Développer</string>
+    <string name="media_search">Rechercher un artiste, un titre ou un mix</string>
+    <string name="media_sort_alpha">Trier par ordre alphabétique</string>
+    <string name="media_sort_year">Trier par année de sortie</string>
+    <string name="photo_logo" formatted="false">Logo de %s</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_play">Lecture</string>
+    <string name="player_unavailable">Cette vidéo ne peut pas être lue.</string>
+    <string name="privacy_policy">Politique de confidentialité</string>
+    <string name="settings_legal">Mentions légales</string>
+    <string name="settings_title">Paramètres</string>
+    <string name="share_website">Site web Tremenz</string>
+    <string name="status_empty">Rien ici pour l\'instant</string>
+    <string name="status_failed">Chargement impossible. Vérifiez votre connexion et réessayez.</string>
 </resources>

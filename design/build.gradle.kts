@@ -10,14 +10,20 @@ kotlin {
 
     android {
         namespace = "com.tregz.design"
-        compileSdk = libs.versions.android.compileSdk.get().toInt()
-        minSdk = libs.versions.android.minSdk.get().toInt()
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 1
+            }
+        }
+        minSdk = 26
 
         withHostTest {}
     }
 
     js {
         browser()
+        // Compose bundles js tests with webpack only for an executable, which loads Skiko (CMP-4906).
+        binaries.executable()
     }
 
     listOf(
@@ -29,6 +35,7 @@ kotlin {
         commonMain.dependencies {
             implementation(libs.compose.runtime)
             implementation(libs.compose.foundation)
+            implementation(libs.compose.material3)
             implementation(libs.compose.ui)
         }
 

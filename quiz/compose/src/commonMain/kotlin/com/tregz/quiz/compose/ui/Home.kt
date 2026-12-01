@@ -1,5 +1,13 @@
 package com.tregz.quiz.compose.ui
 
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -14,9 +22,11 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.retain.retain
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -26,14 +36,18 @@ import androidx.compose.ui.unit.dp
 import com.tregz.quiz.compose.ai.Intelligence
 import com.tregz.quiz.compose.ai.IntelligencePreview
 import com.tregz.quiz.compose.ai.Resources
-import com.tregz.quiz.compose.di.console
 import com.tregz.quiz.compose.di.runtime
 import com.tregz.quiz.compose.io.Initializer
 import com.tregz.quiz.compose.io.Presenter
 import com.tregz.quiz.compose.io.cloud.CloudBackend
 import com.tregz.quiz.compose.io.cloud.CloudBackendPreview
+import com.tregz.quiz.compose.io.model.Status
 import com.tregz.quiz.compose.ui.component.Toolbar
 import com.tregz.quiz.compose.ui.popup.PopupFailure
+import kotlinx.coroutines.launch
+
+// A floor, not a fixed height: long questions or large fonts grow the pager instead of clipping.
+private val PAGER_MIN_HEIGHT = 420.dp
 
 @Composable
 fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intelligence) {
@@ -55,12 +69,134 @@ fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intellig
     val subject by presenter.subject.collectAsState()
     val trivia by presenter.trivia.collectAsState()
     val user by presenter.user.collectAsState()
-    presenter.member(runtime.getContext())
-
-    val isPreview = runtime.isPreview()
-    console.log("Home", "Create", "isPreview $isPreview")
+    val score by presenter.score.collectAsState()
+    val selected by presenter.selected.collectAsState()
+    val revealed by presenter.revealed.collectAsState()
+    val status by presenter.status.collectAsState()
+    val catalog by presenter.catalog.collectAsState()
+    val groupCode by presenter.groupCode.collectAsState()
+    val context = runtime.getContext()
+    // Out of the composition body: observed once per Activity, and cancelled with it.
+    LaunchedEffect(context) { presenter.member(context) }
+    // Hoisted from the Profile page, which the pager may dispose before a login failure arrives.
+    var failure by remember { mutableStateOf("") }
+    var showDialog by remember { mutableStateOf(false) }
 
     Theme {
+        val scope = rememberCoroutineScope()
+        var isScoreboardVisible by remember { mutableStateOf(false) }
+        var toQuizAction: () -> Unit = {}
+
+        val subjectPane: @Composable () -> Unit = {
+            Subject(
+                { subject },
+                catalog = { catalog },
+                strings = { strings },
+                onSelect = { selection ->
+                    scope.launch {
+                        toQuizAction()
+                        // A failed load keeps the previous quiz, so say why instead of switching back silently.
+                        val response = presenter.submit(selection, true)
+                        if (response.isFailure) {
+                            failure = response.error ?: strings.txQuizLoadFailure
+                            showDialog = true
+                        }
+                    }
+                },
+                onEvaluate = { candidate ->
+                    presenter.evaluate(candidate)
+                }
+            )
+        }
+        val scoreboardPane: @Composable () -> Unit = {
+            Scoreboard(
+                { groupCode },
+                { players },
+                { strings },
+                { trivia },
+                onBack = { isScoreboardVisible = false },
+                onSuggest = { presenter.suggest() },
+                onGroupChanged = { code -> presenter.join(code) },
+                onReloadTranslations = {
+                    presenter.translate(trivia)
+                }
+            )
+        }
+        val quizPane: @Composable () -> Unit = {
+            Quiz(
+                { question },
+                { strings },
+                { status },
+                { score },
+                { selected },
+                { revealed },
+                { presenter.select(it) },
+                { presenter.reveal() },
+                { presenter.next() },
+                {
+                    resources.retry()
+                    presenter.retry()
+                },
+                onScoreClick = {
+                    isScoreboardVisible = true
+                    presenter.update()
+                })
+        }
+        val quizContent: @Composable () -> Unit = {
+            AnimatedContent(
+                targetState = isScoreboardVisible,
+                transitionSpec = {
+                    if (targetState) {
+                        (slideInVertically(
+                            animationSpec = tween(durationMillis = 350, easing = FastOutSlowInEasing),
+                            initialOffsetY = { fullHeight -> fullHeight }
+                        ) + fadeIn(
+                            animationSpec = tween(durationMillis = 350)
+                        )).togetherWith(
+                            fadeOut(animationSpec = tween(durationMillis = 300))
+                        )
+                    } else {
+                        fadeIn(animationSpec = tween(durationMillis = 300)).togetherWith(
+                            slideOutVertically(
+                                animationSpec = tween(durationMillis = 350, easing = FastOutSlowInEasing),
+                                targetOffsetY = { fullHeight -> fullHeight }
+                            ) + fadeOut(animationSpec = tween(durationMillis = 350))
+                        )
+                    }
+                },
+                label = "QuizToScoreboard"
+            ) { showScoreboard ->
+                if (showScoreboard) {
+                    scoreboardPane()
+                } else {
+                    quizPane()
+                }
+            }
+        }
+        val profilePane: @Composable () -> Unit = {
+            Profile(
+                { user },
+                { strings },
+                { trivia },
+                {
+                    presenter.login(context) { error ->
+                        failure = error
+                        showDialog = true
+                    }
+                },
+                {
+                    presenter.first(it)
+                })
+        }
+
+        if (showDialog) {
+            PopupFailure(
+                failure.ifEmpty { strings.txErrorTitle },
+                { strings },
+                { showDialog = false }
+            )
+        }
+
         Column(
             modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()),
             horizontalAlignment = Alignment.CenterHorizontally,
@@ -69,91 +205,56 @@ fun Home(initializer: Initializer, backend: CloudBackend, intelligence: Intellig
             Spacer(modifier = Modifier.height(24.dp))
 
             val state = rememberPagerState(pageCount = { Route.entries.size }, initialPage = Route.Quiz.page)
+            LaunchedEffect(state.currentPage) {
+                if (state.currentPage != Route.Quiz.page) isScoreboardVisible = false
+            }
+            // targetPage, not currentPage: a tap mid-animation must not flip the direction.
             val toLogin = suspend {
-                if (state.currentPage != Route.Profile.page) {
+                isScoreboardVisible = false
+                if (state.targetPage != Route.Profile.page) {
                     state.animateScrollToPage(Route.Profile.page)
                 } else {
                     state.animateScrollToPage(Route.Quiz.page)
                 }
             }
             val toQuiz = suspend {
-                if (state.currentPage != Route.Quiz.page) {
+                isScoreboardVisible = false
+                if (state.targetPage != Route.Quiz.page) {
                     state.animateScrollToPage(Route.Quiz.page)
                 }
             }
-            val toSettings = suspend {
-                if (state.currentPage != Route.Settings.page) {
-                    state.animateScrollToPage(Route.Settings.page)
-                    presenter.update()
+            // The subject picker replaces the former settings page as the subject configuration.
+            val toSubject = suspend {
+                isScoreboardVisible = false
+                if (state.targetPage != Route.Subject.page) {
+                    state.animateScrollToPage(Route.Subject.page)
                 } else {
                     state.animateScrollToPage(Route.Quiz.page)
                 }
             }
+
+            toQuizAction = { scope.launch { toQuiz() } }
+
             Toolbar(
                 { subject },
                 { user },
                 { strings },
                 toLogin,
                 toQuiz,
-                toSettings
+                toSubject,
+                isLoading = { status == Status.Loading }
             )
-
-            Spacer(modifier = Modifier.height(4.dp))
 
             HorizontalPager(
                 state = state,
-                modifier = Modifier.heightIn(300.dp),
-                verticalAlignment = Alignment.CenterVertically
+                modifier = Modifier.fillMaxWidth().heightIn(min = PAGER_MIN_HEIGHT),
+                verticalAlignment = Alignment.Top
             ) { page ->
-                Box(contentAlignment = Alignment.Center, modifier = Modifier.fillMaxWidth()) {
+                Box(contentAlignment = Alignment.TopCenter, modifier = Modifier.fillMaxWidth()) {
                     when (page) {
-                        /*0*/ Route.Settings.page -> {
-                        Settings(
-                            { subject },
-                            { presenter.all() },
-                            { players },
-                            { strings },
-                            { trivia },
-                            { subject, isValid ->
-                                presenter.submit(subject, isValid)
-                            }, {
-                                presenter.translate(trivia)
-                            })
-                    }
-                        /*1*/ Route.Quiz.page -> {
-                        Quiz(
-                            { trivia },
-                            { user },
-                            { question },
-                            { strings },
-                            { success, onUpdated -> presenter.record(success, { onUpdated() }) },
-                            { presenter.next() })
-                    }
-                        /*2*/ Route.Profile.page -> {
-                        val context = runtime.getContext()
-                        var failure by remember { mutableStateOf(strings.txErrorTitle) }
-                        var showDialog by remember { mutableStateOf(false) }
-                        if (showDialog) {
-                            PopupFailure(
-                                failure,
-                                { strings },
-                                { showDialog = false }
-                            )
-                        }
-                        Profile(
-                            { user },
-                            { strings },
-                            { trivia },
-                            {
-                                presenter.login(context) { error ->
-                                    failure = error
-                                    showDialog = true
-                                }
-                            },
-                            {
-                                presenter.first(it)
-                            })
-                    }
+                        Route.Subject.page -> subjectPane()
+                        Route.Quiz.page -> quizContent()
+                        Route.Profile.page -> profilePane()
                     }
                 }
             }

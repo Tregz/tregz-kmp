@@ -3,6 +3,7 @@ package com.tregz.tremenz.ui.web
 import android.annotation.SuppressLint
 import android.graphics.Bitmap
 import android.graphics.Color
+import android.net.Uri
 import android.util.Log
 import android.webkit.ConsoleMessage
 import android.webkit.JavascriptInterface
@@ -14,6 +15,25 @@ import android.webkit.WebView
 import android.webkit.WebViewClient
 import java.net.URLEncoder
 
+/** Hosts the YouTube player may navigate to; anything else is a stray link and is blocked. */
+private val YOUTUBE_HOSTS = listOf(
+    "youtube.com", "youtube-nocookie.com", "google.com", "gstatic.com", "ytimg.com", "googlevideo.com"
+)
+
+/** Hosts the audio widgets may navigate to. */
+private val WIDGET_HOSTS = listOf("soundcloud.com", "sndcdn.com", "mixcloud.com")
+
+private fun isAllowedNavigation(target: Uri?, hosts: List<String>): Boolean {
+    target ?: return false
+    if (target.scheme == "about" || target.scheme == "data") return true
+    if (target.scheme != "https") return false
+    val host = target.host ?: return false
+    return hosts.any { host == it || host.endsWith(".$it") }
+}
+
+/** YouTube ids are `[A-Za-z0-9_-]`; anything else is dropped before it reaches HTML or script. */
+private fun safeVideoId(id: String): String = id.filter { it.isLetterOrDigit() || it == '_' || it == '-' }
+
 class YouTubeBridge(
     private val onStateChangeCallback: (Int) -> Unit,
     private val onErrorCallback: (Int) -> Unit = {},
@@ -23,6 +43,8 @@ class YouTubeBridge(
     @JavascriptInterface
     fun onPlayerStateChange(state: Int) {
         Log.d("TremenzYT", "YouTubeBridge onPlayerStateChange: state=$state")
+        // The bridge is reachable from every frame in the page, so only known states pass.
+        if (state !in -1..5) return
         onStateChangeCallback(state)
     }
 
@@ -58,7 +80,7 @@ fun WebView.play(url: String?) {
         "https://w.soundcloud.com/player/?url=$encoded&color=%23ff5500&auto_play=true&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"
     } else {
         val path = url.removePrefix("https://www.mixcloud.com").removePrefix("http://www.mixcloud.com")
-        val feed = path.replace("/", "%2F")
+        val feed = URLEncoder.encode(path, "UTF-8")
         "https://player-widget.mixcloud.com/widget/iframe/?light=1&autoplay=1&feed=$feed"
     }
     val allow = "encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;"
@@ -66,7 +88,12 @@ fun WebView.play(url: String?) {
     settings.javaScriptEnabled = true
     settings.mediaPlaybackRequiresUserGesture = false
     settings.setUserAgentString("1")
-    webViewClient = WebViewClient()
+    settings.allowFileAccess = false
+    settings.allowContentAccess = false
+    webViewClient = object : WebViewClient() {
+        override fun shouldOverrideUrlLoading(view: WebView?, request: WebResourceRequest?): Boolean =
+            !isAllowedNavigation(request?.url, WIDGET_HOSTS)
+    }
     loadDataWithBaseURL(
         null,
         "<html><body style=\"background-color: #000000; margin: 0; padding: 0;\">$iframe</body></html>",
@@ -90,8 +117,8 @@ fun WebView.initYouTube(
         javaScriptEnabled = true
         domStorageEnabled = true
         mediaPlaybackRequiresUserGesture = false
-        allowContentAccess = true
-        allowFileAccess = true
+        allowContentAccess = false
+        allowFileAccess = false
     }
     webChromeClient = object : WebChromeClient() {
         override fun onConsoleMessage(consoleMessage: ConsoleMessage?): Boolean {
@@ -103,6 +130,9 @@ fun WebView.initYouTube(
         }
     }
     webViewClient = object : WebViewClient() {
+        override fun shouldOverrideUrlLoading(view: WebView?, request: WebResourceRequest?): Boolean =
+            !isAllowedNavigation(request?.url, YOUTUBE_HOSTS)
+
         override fun onPageStarted(view: WebView?, url: String?, favicon: Bitmap?) {
             Log.d("TremenzYT", "Page started: $url")
             super.onPageStarted(view, url, favicon)
@@ -139,7 +169,7 @@ fun WebView.initYouTube(
     }
     addJavascriptInterface(YouTubeBridge(onStateChange, onError, onEnding, onAdDetected), "AndroidBridge")
 
-    val html = buildYouTubeHtml(videoId)
+    val html = buildYouTubeHtml(safeVideoId(videoId))
 
     loadDataWithBaseURL(
         "https://miksing.com",
@@ -172,7 +202,6 @@ fun buildYouTubeHtml(videoId: String): String = """
                 }
             };
         </script>
-        <script src="https://www.youtube.com/iframe_api"></script>
     </head>
     <body>
         <div id="player_1" class="player-deck"></div>
@@ -192,6 +221,34 @@ fun buildYouTubeHtml(videoId: String): String = """
             var hasTriggeredEnding = false;
             var hasSkippedAd = false;
             var isContinuousMixEnabled = true;
+            var apiReady = false;
+            var pendingVideoId = null;
+
+            // Reports a player that can never start (script blocked, offline, no answer) as an
+            // error so the host stops showing "preparing" and can move on.
+            function reportLoadFailure(reason) {
+                console.error("YouTube API load failed: " + reason);
+                if (apiReady) return;
+                apiReady = true;
+                if (window.AndroidBridge && window.AndroidBridge.onPlayerError) {
+                    window.AndroidBridge.onPlayerError(-1);
+                }
+            }
+
+            function cancelFade() {
+                clearInterval(time_In);
+                clearInterval(timeOut);
+                isTransitioning = false;
+                var s = players[stopped];
+                if (s && typeof s.stopVideo === 'function') {
+                    s.stopVideo();
+                }
+                var p = players[playing];
+                if (p && typeof p.unMute === 'function') {
+                    p.unMute();
+                    p.setVolume(100);
+                }
+            }
 
             function checkAdvertisement() {
                 if (hasSkippedAd) return;
@@ -328,7 +385,14 @@ fun buildYouTubeHtml(videoId: String): String = """
                 }
                 if (idx === 1) {
                     players[1].setVolume(100);
-                    players[1].playVideo();
+                    if (pendingVideoId) {
+                        // A song picked before the player booted
+                        currentVideoIds[playing] = pendingVideoId;
+                        players[1].loadVideoById(pendingVideoId);
+                        pendingVideoId = null;
+                    } else {
+                        players[1].playVideo();
+                    }
                 } else {
                     players[2].setVolume(0);
                 }
@@ -357,11 +421,8 @@ fun buildYouTubeHtml(videoId: String): String = """
                     if (idx === playing && !isTransitioning) {
                         stopCountdown();
                     }
-                    if (state === 0 && idx === playing && !isTransitioning) {
-                        if (window.AndroidBridge && window.AndroidBridge.onEnding) {
-                            window.AndroidBridge.onEnding();
-                        }
-                    }
+                    // A natural end already reached the host as state 0 above; calling onEnding
+                    // as well would advance the queue twice and skip a song.
                 } else if (state === 3 && idx === playing) { // BUFFERING
                     checkAdvertisement();
                 }
@@ -369,6 +430,7 @@ fun buildYouTubeHtml(videoId: String): String = """
 
             function onYouTubeIframeAPIReady() {
                 console.log("onYouTubeIframeAPIReady fired for dual-deck");
+                apiReady = true;
                 players[1] = new YT.Player('player_1', {
                     height: '100%',
                     width: '100%',
@@ -386,6 +448,7 @@ fun buildYouTubeHtml(videoId: String): String = """
                         'onReady': function() { onDeckReady(1); },
                         'onStateChange': function(e) { onDeckStateChange(1, e.data); },
                         'onError': function(e) {
+                            if (isTransitioning) cancelFade();
                             if (window.AndroidBridge && window.AndroidBridge.onPlayerError) {
                                 window.AndroidBridge.onPlayerError(e.data);
                             }
@@ -410,6 +473,7 @@ fun buildYouTubeHtml(videoId: String): String = """
                         'onReady': function() { onDeckReady(2); },
                         'onStateChange': function(e) { onDeckStateChange(2, e.data); },
                         'onError': function(e) {
+                            if (isTransitioning) cancelFade();
                             if (window.AndroidBridge && window.AndroidBridge.onPlayerError) {
                                 window.AndroidBridge.onPlayerError(e.data);
                             }
@@ -441,6 +505,12 @@ fun buildYouTubeHtml(videoId: String): String = """
                 hasTriggeredEnding = false;
                 hasSkippedAd = false;
                 stopCountdown();
+                // A pick during a crossfade supersedes it; leaving the fade running would overlap audio
+                if (isTransitioning) cancelFade();
+                if (!players[playing] || typeof players[playing].loadVideoById !== 'function') {
+                    pendingVideoId = id;
+                    return;
+                }
 
                 var currentP = players[playing];
                 var isCurrentPlaying = currentP && typeof currentP.getPlayerState === 'function' && currentP.getPlayerState() === 1;
@@ -487,6 +557,15 @@ fun buildYouTubeHtml(videoId: String): String = """
                     startCountdown();
                 }
             }
+
+            // Loaded last so the callbacks above exist whenever the API answers.
+            (function() {
+                var script = document.createElement('script');
+                script.src = 'https://www.youtube.com/iframe_api';
+                script.onerror = function() { reportLoadFailure('script error'); };
+                document.head.appendChild(script);
+                setTimeout(function() { if (!apiReady) reportLoadFailure('timeout'); }, 15000);
+            })();
         </script>
     </body>
     </html>
@@ -503,8 +582,21 @@ fun WebView.pauseYouTubeVideo() {
 }
 
 fun WebView.loadYouTubeVideo(id: String) {
-    Log.d("TremenzYT", "loadYouTubeVideo evaluateJavascript: id=$id")
-    evaluateJavascript("if (typeof loadVideo === 'function') loadVideo('$id');", null)
+    val safe = safeVideoId(id)
+    Log.d("TremenzYT", "loadYouTubeVideo evaluateJavascript: id=$safe")
+    evaluateJavascript("if (typeof loadVideo === 'function') loadVideo('$safe');", null)
+}
+
+/** Detaches the bridge and frees the renderer; the page holds Activity lambdas until then. */
+fun WebView.release() {
+    try {
+        stopLoading()
+        removeJavascriptInterface("AndroidBridge")
+        loadUrl("about:blank")
+        destroy()
+    } catch (e: Exception) {
+        Log.w("TremenzYT", "WebView release failed: ${e.message}")
+    }
 }
 
 fun WebView.setContinuousMix(enabled: Boolean) {

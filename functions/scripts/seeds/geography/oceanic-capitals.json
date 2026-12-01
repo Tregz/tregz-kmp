@@ -1,0 +1,2013 @@
+{
+  "name": "Oceanic Capitals",
+  "slug": "oceanic-capitals",
+  "category": "geography",
+  "popular": true,
+  "created_at": "2026-10-27T07:58:51.056Z",
+  "questions": [
+    {
+      "inquiry": "What is the capital city of Fiji?",
+      "options": [
+        "Suva",
+        "Nadi",
+        "Lautoka",
+        "Ba"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city serves as the seat of government for the Solomon Islands?",
+      "options": [
+        "Honiara",
+        "Gizo",
+        "Auki",
+        "Kirakira"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of the Federated States of Micronesia?",
+      "options": [
+        "Palikir",
+        "Kolonia",
+        "Weno",
+        "Tofol"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Pacific island nation has its capital at Port Moresby?",
+      "options": [
+        "Papua New Guinea",
+        "Vanuatu",
+        "Samoa",
+        "Tonga"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Vanuatu?",
+      "options": [
+        "Port Vila",
+        "Luganville",
+        "Norsup",
+        "Isangel"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which city is the capital of Samoa?",
+      "options": [
+        "Apia",
+        "Salelologa",
+        "Vaitele",
+        "Faleula"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of Tonga?",
+      "options": [
+        "Nuku'alofa",
+        "Neiafu",
+        "Hihifo",
+        "Pangai"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city is located on the island of Tongatapu?",
+      "options": [
+        "Nuku'alofa",
+        "Suva",
+        "Apia",
+        "Funafuti"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of Tuvalu?",
+      "options": [
+        "Funafuti",
+        "Vaiaku",
+        "Asau",
+        "Savave"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which island nation has its capital at Majuro?",
+      "options": [
+        "Marshall Islands",
+        "Palau",
+        "Nauru",
+        "Kiribati"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of Palau?",
+      "options": [
+        "Ngerulmud",
+        "Koror",
+        "Airai",
+        "Peleliu"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Pacific island nation does not have an official capital city, though government offices are located in Yaren district?",
+      "options": [
+        "Nauru",
+        "Tuvalu",
+        "Kiribati",
+        "Niue"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of Kiribati?",
+      "options": [
+        "South Tarawa",
+        "Kiritimati",
+        "Bikenibeu",
+        "Betio"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which city serves as the capital of the Cook Islands?",
+      "options": [
+        "Avarua",
+        "Arorangi",
+        "Titikaveka",
+        "Muri"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of Niue?",
+      "options": [
+        "Alofi",
+        "Avatele",
+        "Hakupu",
+        "Liku"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city is located on the island of Upolu?",
+      "options": [
+        "Apia",
+        "Suva",
+        "Port Vila",
+        "Honiara"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of French Polynesia?",
+      "options": [
+        "Papeete",
+        "Faa'a",
+        "Punaauia",
+        "Uturoa"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which city is the capital of New Caledonia?",
+      "options": [
+        "Noumea",
+        "Dumbéa",
+        "Le Mont-Dore",
+        "Koné"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of Wallis and Futuna?",
+      "options": [
+        "Mata-Utu",
+        "Leava",
+        "Alo",
+        "Sigave"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city is located on Tahiti?",
+      "options": [
+        "Papeete",
+        "Noumea",
+        "Suva",
+        "Apia"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of the territory of Guam?",
+      "options": [
+        "Hagatna",
+        "Dededo",
+        "Tamuning",
+        "Barrigada"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which city is the capital of the Northern Mariana Islands?",
+      "options": [
+        "Saipan",
+        "Tinian",
+        "Rota",
+        "Garapan"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of American Samoa?",
+      "options": [
+        "Pago Pago",
+        "Tafuna",
+        "Nu'uuli",
+        "Leone"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city is situated on the island of Viti Levu?",
+      "options": [
+        "Suva",
+        "Apia",
+        "Port Vila",
+        "Honiara"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of Pitcairn Islands?",
+      "options": [
+        "Adamstown",
+        "Pite",
+        "Bounty Bay",
+        "Henderson"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city serves as the administrative center for Tokelau?",
+      "options": [
+        "Tokelau does not have a single capital, as administration rotates among three atolls",
+        "Atafu",
+        "Nukunonu",
+        "Fakaofo"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of the Australian external territory of Norfolk Island?",
+      "options": [
+        "Kingston",
+        "Burnt Pine",
+        "Cascade",
+        "Anson Bay"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which settlement serves as the administrative headquarters of Christmas Island?",
+      "options": [
+        "Flying Fish Cove",
+        "Drumsite",
+        "Silver City",
+        "Poon Saan"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the main settlement and administrative center of the Cocos (Keeling) Islands?",
+      "options": [
+        "West Island",
+        "Home Island",
+        "Direction Island",
+        "South Island"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city is located on the island of Efate?",
+      "options": [
+        "Port Vila",
+        "Luganville",
+        "Suva",
+        "Honiara"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of the Republic of Nauru if evaluated by government district usage?",
+      "options": [
+        "Yaren",
+        "Aiwo",
+        "Denigomodu",
+        "Anabar"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city lies on the atoll of Majuro?",
+      "options": [
+        "Majuro",
+        "Tarawa",
+        "Funafuti",
+        "Palikir"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of the independent nation of Tuvalu, specifically situated on the Funafuti atoll?",
+      "options": [
+        "Vaiaku",
+        "Funafuti",
+        "Fongafale",
+        "Asau"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Pacific capital is famously vulnerable to rising sea levels due to being situated on a low-lying coral atoll?",
+      "options": [
+        "Funafuti",
+        "Port Moresby",
+        "Suva",
+        "Wellington"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of the Solomon Islands, located on the island of Guadalcanal?",
+      "options": [
+        "Honiara",
+        "Auki",
+        "Gizo",
+        "Tulagi"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city served as the administrative capital of Papua and New Guinea before independence?",
+      "options": [
+        "Port Moresby",
+        "Lae",
+        "Rabaul",
+        "Madang"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of the Micronesian state of Pohnpei, which also serves as the national capital of the FSM?",
+      "options": [
+        "Palikir",
+        "Kolonia",
+        "Weno",
+        "Tofol"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which city is the capital of the Republic of Palau, replacing Koror in 2006?",
+      "options": [
+        "Ngerulmud",
+        "Airai",
+        "Meyungs",
+        "Malakal"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of the French overseas collectivity of Wallis and Futuna?",
+      "options": [
+        "Mata-Utu",
+        "Uturoa",
+        "Papeete",
+        "Noumea"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city is located on the island of Espiritu Santo's neighbor, Efate, in Vanuatu?",
+      "options": [
+        "Port Vila",
+        "Luganville",
+        "Norsup",
+        "Lenakel"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of the United States territory of Guam?",
+      "options": [
+        "Hagatna",
+        "Tamuning",
+        "Dededo",
+        "Yigo"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which city is the capital of the Commonwealth of the Northern Mariana Islands?",
+      "options": [
+        "Saipan",
+        "Garapan",
+        "San Jose",
+        "Songsong"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of the Republic of Kiribati, located on South Tarawa?",
+      "options": [
+        "Bairiki",
+        "Kiritimati",
+        "Betio",
+        "Bikenibeu"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city serves as the economic and cultural hub of French Polynesia on Tahiti?",
+      "options": [
+        "Papeete",
+        "Faa'a",
+        "Punaauia",
+        "Arue"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of the Cook Islands, situated on the island of Rarotonga?",
+      "options": [
+        "Avarua",
+        "Arorangi",
+        "Muri",
+        "Titikaveka"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city is located on the island of Tongatapu and houses the royal palace of Tonga?",
+      "options": [
+        "Nuku'alofa",
+        "Neiafu",
+        "Pangai",
+        "Ohonua"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of Samoa, known for hosting writer Robert Louis Stevenson's former home at Vailima?",
+      "options": [
+        "Apia",
+        "Salelologa",
+        "Asau",
+        "Mulifanua"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which city serves as the capital of New Caledonia and is built around a protected deep-water bay?",
+      "options": [
+        "Noumea",
+        "Dumbéa",
+        "Païta",
+        "Bouloupari"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital of the small island nation of Niue?",
+      "options": [
+        "Alofi",
+        "Avatele",
+        "Hakupu",
+        "Mutalau"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city is the easternmost sovereign capital in Oceania by timezone and geographic location?",
+      "options": [
+        "Nuku'alofa",
+        "Apia",
+        "Suva",
+        "Port Vila"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Pacific capital city is known for being divided into four municipal districts, including Matunga and Lami nearby?",
+      "options": [
+        "Suva",
+        "Apia",
+        "Port Vila",
+        "Nuku'alofa"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city features the historic Basilica of our Lady of Peace and is the political hub of a French overseas collectivity?",
+      "options": [
+        "Papeete",
+        "Noumea",
+        "Avarua",
+        "Hagatna"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What geographical hazard famously threatens the low-lying capital of Funafuti in Tuvalu?",
+      "options": [
+        "Sea-level rise and coastal erosion",
+        "Frequent catastrophic earthquakes",
+        "Active stratovolcanic eruptions",
+        "Severe prolonged winter blizzards"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Pacific island capital is situated on the island of Tongatapu and serves as the royal residence of the reigning monarch?",
+      "options": [
+        "Nuku'alofa",
+        "Tarawa",
+        "Majuro",
+        "Palikir"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the name of the traditional lagoon atoll that functions as the capital district and most populous area of Kiribati?",
+      "options": [
+        "South Tarawa",
+        "Funafuti Atoll",
+        "Majuro Atoll",
+        "Aitutaki"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city hosts the University of the South Pacific's main Laucala Campus?",
+      "options": [
+        "Suva",
+        "Port Moresby",
+        "Honiara",
+        "Apia"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city of a Micronesian nation is located on a barrier reef enclosing a vast deep-water lagoon, sharing its name with the atoll?",
+      "options": [
+        "Majuro",
+        "Palikir",
+        "Yaren",
+        "Delap"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "In which capital city would you find the historic St. Mary's Cathedral and the central landmark known as the Independence Garden?",
+      "options": [
+        "Port Vila",
+        "Nuku'alofa",
+        "Apia",
+        "Hagatna"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city is not officially designated by a constitutional article, yet houses all the major government administrative offices of Nauru?",
+      "options": [
+        "Yaren",
+        "Aiwo",
+        "Denigomodu",
+        "Meneng"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the primary spoken indigenous Polynesian language in the capital city of Apia?",
+      "options": [
+        "Samoan",
+        "Tongan",
+        "Tuvaluan",
+        "Maori"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Oceanic capital is famous for its extensive coral reefs and the wreck of the SS President Coolidge nearby?",
+      "options": [
+        "Port Vila",
+        "Papeete",
+        "Noumea",
+        "Suva"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What administrative status does the capital city of Avarua hold within the realm of New Zealand?",
+      "options": [
+        "Capital of the self-governing Cook Islands",
+        "Capital of an autonomous Niue territory",
+        "Capital of the Pitcairn Islands colony",
+        "Capital of the Tokelau island group"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city was founded in 1840 by Captain William Hobson and named after a prominent British statesman?",
+      "options": [
+        "Auckland",
+        "Wellington",
+        "Christchurch",
+        "Dunedin"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What was the original reason for moving New Zealand's capital from Auckland to Wellington in 1865?",
+      "options": [
+        "Its more central geographical location within the country",
+        "Better strategic defense against maritime invasions",
+        "Proximity to the largest gold mining fields",
+        "The destruction of Auckland by a major volcanic eruption"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Pacific territory capital is home to the Tjibaou Cultural Centre, designed by renowned architect Renzo Piano?",
+      "options": [
+        "Noumea",
+        "Papeete",
+        "Hagatna",
+        "Alofi"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city of Niue is one of the smallest national capitals in the world by population?",
+      "options": [
+        "Alofi",
+        "Avarua",
+        "Mata-Utu",
+        "Hagatna"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What historic square in downtown Papeete serves as the vibrant hub for local food trucks known as 'roulottes'?",
+      "options": [
+        "Place Tarahoi",
+        "Place de la Concorde",
+        "Plage de Vaia",
+        "Square Bougainville"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city features the historic Basilica of the Sacred Heart and is located on Upolu island?",
+      "options": [
+        "Apia",
+        "Suva",
+        "Nuku'alofa",
+        "Port Vila"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Oceanic capital is famous for its iconic waterfront skyline backed by the steep Rimutaka and Tararua mountain ranges?",
+      "options": [
+        "Wellington",
+        "Canberra",
+        "Suva",
+        "Port Moresby"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the primary official language used in the parliamentary proceedings of Wellington?",
+      "options": [
+        "English and Māori",
+        "English only",
+        "English and French",
+        "Māori and Samoan"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city is situated on the coral atoll of Majuro and contains the neighborhood of Delap-Uliga-Darrit?",
+      "options": [
+        "Majuro",
+        "Tarawa",
+        "Funafuti",
+        "Palikir"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city was entirely designed by Walter Burley Griffin and Marion Mahony Griffin following an international competition?",
+      "options": [
+        "Canberra",
+        "Wellington",
+        "Port Moresby",
+        "Suva"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What artificial water feature forms the central ornamental centerpiece of Canberra?",
+      "options": [
+        "Lake Burley Griffin",
+        "Lake Alexander",
+        "Lake Rotorua",
+        "Lake Taupo"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city features the historic Parliament House with its iconic grass-covered ramps leading to the roof?",
+      "options": [
+        "Canberra",
+        "Wellington",
+        "Suva",
+        "Port Vila"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of the United States territory of Guam in the western Pacific?",
+      "options": [
+        "Hagatna",
+        "Pago Pago",
+        "Avarua",
+        "Alofi"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city serves as the government seat for American Samoa?",
+      "options": [
+        "Pago Pago",
+        "Hagatna",
+        "Apia",
+        "Nuku'alofa"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city is known for its distinctive French colonial architecture, vibrant municipal market, and coastal promenade along Anse Vata?",
+      "options": [
+        "Noumea",
+        "Papeete",
+        "Port Vila",
+        "Mata-Utu"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of the Pitcairn Islands, notable for being one of the most remote settlements in the world?",
+      "options": [
+        "Adamstown",
+        "Avarua",
+        "Alofi",
+        "Hagatna"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city is situated on Norfolk Island, an external territory of Australia?",
+      "options": [
+        "Kingston",
+        "Flying Fish Cove",
+        "West Island",
+        "Hobart"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital and largest settlement of Christmas Island, an Australian territory in the Indian Ocean region close to maritime Oceania?",
+      "options": [
+        "Flying Fish Cove",
+        "Kingston",
+        "West Island",
+        "Avarua"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which coral atoll serves as the capital of the Cocos (Keeling) Islands administration?",
+      "options": [
+        "West Island",
+        "Home Island",
+        "Direction Island",
+        "Horsburgh Island"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Oceanic capital features the historic Robert Louis Stevenson Museum at Vailima, where the famous author spent his final years?",
+      "options": [
+        "Apia",
+        "Suva",
+        "Port Vila",
+        "Nuku'alofa"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of the Republic of Vanuatu, located on the island of Efate?",
+      "options": [
+        "Port Vila",
+        "Luganville",
+        "Nuku'alofa",
+        "Honiara"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city houses the National Parliament of Papua New Guinea, designed to mirror traditional Sepik 'haus tambaran' architecture?",
+      "options": [
+        "Port Moresby",
+        "Lae",
+        "Madang",
+        "Goroka"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city of a Micronesian state is nestled in the mountainous interior of Pohnpei island rather than directly on the coast?",
+      "options": [
+        "Palikir",
+        "Kolonia",
+        "Weno",
+        "Yap"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What historic European explorer is commemorated by the landmark statue in downtown Papeete, Tahiti?",
+      "options": [
+        "Louis Antoine de Bougainville",
+        "James Cook",
+        "Willem Schouten",
+        "Abel Tasman"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city hosts the annual Teuila Festival, celebrating traditional Samoan culture and arts?",
+      "options": [
+        "Apia",
+        "Suva",
+        "Nuku'alofa",
+        "Port Vila"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city contains the significant historical site of the Royal Tombs of Mua?",
+      "options": [
+        "Nuku'alofa",
+        "Apia",
+        "Suva",
+        "Papeete"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the name of the legislative assembly building located in the capital of Tuvalu?",
+      "options": [
+        "Fale Fono",
+        "Lalaga",
+        "Maneaba",
+        "Fono O Tuvalu"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city of the Cook Islands features the Punanga Nui Market, famous for black pearls and local crafts?",
+      "options": [
+        "Avarua",
+        "Alofi",
+        "Mata-Utu",
+        "Adamstown"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city in Oceania is built around the shores of a drowned river valley forming Port Jackson harbor?",
+      "options": [
+        "Sydney",
+        "Canberra",
+        "Wellington",
+        "Brisbane"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Although Melbourne is a major state hub, what is the federally designated capital of Australia?",
+      "options": [
+        "Canberra",
+        "Sydney",
+        "Brisbane",
+        "Perth"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city is known as the 'Paris of the Pacific' due to its distinct French cultural influences?",
+      "options": [
+        "Papeete",
+        "Noumea",
+        "Port Vila",
+        "Mata-Utu"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What is the capital city of the autonomous region of Bougainville within Papua New Guinea?",
+      "options": [
+        "Buka",
+        "Arawa",
+        "Kieta",
+        "Panau"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city serves as the administrative center for the French territory of New Caledonia?",
+      "options": [
+        "Noumea",
+        "Papeete",
+        "Port Vila",
+        "Alofi"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which capital city features the historic Mount Ainslie lookout offering panoramic views of the entire urban grid plan?",
+      "options": [
+        "Canberra",
+        "Wellington",
+        "Suva",
+        "Port Moresby"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "What traditional Polynesian chiefdom title is held by the paramount leaders residing near the capital of Nuku'alofa?",
+      "options": [
+        "Tu'i Tonga",
+        "Matai",
+        "Ariki",
+        "Ali'i"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which Pacific capital city is situated on the world's largest double-atoll and serves as the seat of government for Kiribati?",
+      "options": [
+        "TARAWA",
+        "MAJURO",
+        "FUNAFUTI",
+        "APIA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Known as the 'Garden City', which Oceanic capital features extensive botanical gardens and is built around the extinct volcanic crater of Mount Victoria?",
+      "options": [
+        "SUVA",
+        "WELLINGTON",
+        "PORT MORESBY",
+        "HONIARA"
+      ],
+      "score": 0,
+      "total": 0
+    },
+    {
+      "inquiry": "Which remote capital city is built entirely on a raised coral reef and is the political center of Niue?",
+      "options": [
+        "ALOFI",
+        "AVARUA",
+        "NUKU'ALOFA",
+        "PAPEETE"
+      ],
+      "score": 0,
+      "total": 0
+    }
+  ],
+  "strings": {
+    "fr": [
+      {
+        "inquiry": "Quelle est la capitale des Fidji ?",
+        "options": [
+          "Suva",
+          "Nadi",
+          "Lautoka",
+          "Ba"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale sert de siège au gouvernement des Îles Salomon ?",
+        "options": [
+          "Honiara",
+          "Gizo",
+          "Auki",
+          "Kirakira"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale des États fédérés de Micronésie ?",
+        "options": [
+          "Palikir",
+          "Kolonia",
+          "Weno",
+          "Tofol"
+        ]
+      },
+      {
+        "inquiry": "Quelle nation insulaire du Pacifique a pour capitale Port Moresby ?",
+        "options": [
+          "Papouasie-Nouvelle-Guinée",
+          "Vanuatu",
+          "Samoa",
+          "Tonga"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale du Vanuatu ?",
+        "options": [
+          "Port Vila",
+          "Luganville",
+          "Norsup",
+          "Isangel"
+        ]
+      },
+      {
+        "inquiry": "Quelle ville est la capitale des Samoa ?",
+        "options": [
+          "Apia",
+          "Salelologa",
+          "Vaitele",
+          "Faleula"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale des Tonga ?",
+        "options": [
+          "Nuku'alofa",
+          "Neiafu",
+          "Hihifo",
+          "Pangai"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale est située sur l'île de Tongatapu ?",
+        "options": [
+          "Nuku'alofa",
+          "Suva",
+          "Apia",
+          "Funafuti"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de Tuvalu ?",
+        "options": [
+          "Funafuti",
+          "Vaiaku",
+          "Asau",
+          "Savave"
+        ]
+      },
+      {
+        "inquiry": "Quelle nation insulaire a pour capitale Majuro ?",
+        "options": [
+          "Îles Marshall",
+          "Palaos",
+          "Nauru",
+          "Kiribati"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale des Palaos ?",
+        "options": [
+          "Ngerulmud",
+          "Koror",
+          "Airai",
+          "Peleliu"
+        ]
+      },
+      {
+        "inquiry": "Quelle nation insulaire du Pacifique n'a pas de capitale officielle, bien que les bureaux du gouvernement soient situés dans le district de Yaren ?",
+        "options": [
+          "Nauru",
+          "Tuvalu",
+          "Kiribati",
+          "Niue"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale des Kiribati ?",
+        "options": [
+          "Tarawa-Sud",
+          "Kiritimati",
+          "Bikenibeu",
+          "Betio"
+        ]
+      },
+      {
+        "inquiry": "Quelle ville sert de capitale aux Îles Cook ?",
+        "options": [
+          "Avarua",
+          "Arorangi",
+          "Titikaveka",
+          "Muri"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de Niue ?",
+        "options": [
+          "Alofi",
+          "Avatele",
+          "Hakupu",
+          "Liku"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale est située sur l'île d'Upolu ?",
+        "options": [
+          "Apia",
+          "Suva",
+          "Port Vila",
+          "Honiara"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la Polynésie française ?",
+        "options": [
+          "Papeete",
+          "Faa'a",
+          "Punaauia",
+          "Uturoa"
+        ]
+      },
+      {
+        "inquiry": "Quelle ville est la capitale de la Nouvelle-Calédonie ?",
+        "options": [
+          "Nouméa",
+          "Dumbéa",
+          "Le Mont-Dore",
+          "Koné"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de Wallis-et-Futuna ?",
+        "options": [
+          "Mata-Utu",
+          "Leava",
+          "Alo",
+          "Sigave"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale est située sur Tahiti ?",
+        "options": [
+          "Papeete",
+          "Nouméa",
+          "Suva",
+          "Apia"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale du territoire de Guam ?",
+        "options": [
+          "Hagåtña",
+          "Dededo",
+          "Tamuning",
+          "Barrigada"
+        ]
+      },
+      {
+        "inquiry": "Quelle ville est la capitale des Îles Mariannes du Nord ?",
+        "options": [
+          "Saipan",
+          "Tinian",
+          "Rota",
+          "Garapan"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale des Samoa américaines ?",
+        "options": [
+          "Pago Pago",
+          "Tafuna",
+          "Nu'uuli",
+          "Leone"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale est située sur l'île de Viti Levu ?",
+        "options": [
+          "Suva",
+          "Apia",
+          "Port Vila",
+          "Honiara"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale des Îles Pitcairn ?",
+        "options": [
+          "Adamstown",
+          "Pite",
+          "Bounty Bay",
+          "Henderson"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale sert de centre administratif pour Tokelau ?",
+        "options": [
+          "Tokelau n'a pas de capitale unique, l'administration alternant entre trois atolls",
+          "Atafu",
+          "Nukunonu",
+          "Fakaofo"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale du territoire extérieur australien de l'île Norfolk ?",
+        "options": [
+          "Kingston",
+          "Burnt Pine",
+          "Cascade",
+          "Anson Bay"
+        ]
+      },
+      {
+        "inquiry": "Quelle localité sert de centre administratif à l'île Christmas ?",
+        "options": [
+          "Flying Fish Cove",
+          "Drumsite",
+          "Silver City",
+          "Poon Saan"
+        ]
+      },
+      {
+        "inquiry": "Quel est le principal établissement et centre administratif des îles Cocos (Keeling) ?",
+        "options": [
+          "West Island",
+          "Home Island",
+          "Direction Island",
+          "South Island"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale est située sur l'île d'Efate ?",
+        "options": [
+          "Port Vila",
+          "Luganville",
+          "Suva",
+          "Honiara"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la République de Nauru selon l'utilisation du district gouvernemental ?",
+        "options": [
+          "Yaren",
+          "Aiwo",
+          "Denigomodu",
+          "Anabar"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale se trouve sur l'atoll de Majuro ?",
+        "options": [
+          "Majuro",
+          "Tarawa",
+          "Funafuti",
+          "Palikir"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la nation indépendante de Tuvalu, située spécifiquement sur l'atoll de Funafuti ?",
+        "options": [
+          "Vaiaku",
+          "Funafuti",
+          "Fongafale",
+          "Asau"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale du Pacifique est particulièrement vulnérable à la montée du niveau de la mer en raison de sa situation sur un atoll corallien de faible altitude ?",
+        "options": [
+          "Funafuti",
+          "Port Moresby",
+          "Suva",
+          "Wellington"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale des Îles Salomon, située sur l'île de Guadalcanal ?",
+        "options": [
+          "Honiara",
+          "Auki",
+          "Gizo",
+          "Tulagi"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale a servi de capitale administrative de la Papouasie et de la Nouvelle-Guinée avant l'indépendance ?",
+        "options": [
+          "Port Moresby",
+          "Lae",
+          "Rabaul",
+          "Madang"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de l'État micronésien de Pohnpei, qui sert également de capitale nationale aux FSM ?",
+        "options": [
+          "Palikir",
+          "Kolonia",
+          "Weno",
+          "Tofol"
+        ]
+      },
+      {
+        "inquiry": "Quelle ville est la capitale de la République des Palaos, ayant remplacé Koror en 2006 ?",
+        "options": [
+          "Ngerulmud",
+          "Airai",
+          "Meyungs",
+          "Malakal"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la collectivité d'outre-mer française de Wallis-et-Futuna ?",
+        "options": [
+          "Mata-Utu",
+          "Uturoa",
+          "Papeete",
+          "Nouméa"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale est située près de l'île d'Espiritu Santo, sur l'île d'Efate au Vanuatu ?",
+        "options": [
+          "Port Vila",
+          "Luganville",
+          "Norsup",
+          "Lenakel"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale du territoire américain de Guam ?",
+        "options": [
+          "Hagåtña",
+          "Tamuning",
+          "Dededo",
+          "Yigo"
+        ]
+      },
+      {
+        "inquiry": "Quelle ville est la capitale du Commonwealth des Îles Mariannes du Nord ?",
+        "options": [
+          "Saipan",
+          "Garapan",
+          "San Jose",
+          "Songsong"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la République des Kiribati, située sur Tarawa-Sud ?",
+        "options": [
+          "Bairiki",
+          "Kiritimati",
+          "Betio",
+          "Bikenibeu"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale sert de pôle économique et culturel de la Polynésie française à Tahiti ?",
+        "options": [
+          "Papeete",
+          "Faa'a",
+          "Punaauia",
+          "Arue"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale des Îles Cook, située sur l'île de Rarotonga ?",
+        "options": [
+          "Avarua",
+          "Arorangi",
+          "Muri",
+          "Titikaveka"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale est située sur l'île de Tongatapu et abrite le palais royal des Tonga ?",
+        "options": [
+          "Nuku'alofa",
+          "Neiafu",
+          "Pangai",
+          "Ohonua"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale des Samoa, connue pour abriter l'ancienne demeure de l'écrivain Robert Louis Stevenson à Vailima ?",
+        "options": [
+          "Apia",
+          "Salelologa",
+          "Asau",
+          "Mulifanua"
+        ]
+      },
+      {
+        "inquiry": "Quelle ville sert de capitale à la Nouvelle-Calédonie et est construite autour d'une baignade en eau profonde protégée ?",
+        "options": [
+          "Nouméa",
+          "Dumbéa",
+          "Païta",
+          "Bouloupari"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la petite nation insulaire de Niue ?",
+        "options": [
+          "Alofi",
+          "Avatele",
+          "Hakupu",
+          "Mutalau"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale est la capitale souveraine la plus à l'est d'Océanie en termes de fuseau horaire et de localisation géographique ?",
+        "options": [
+          "Nuku'alofa",
+          "Apia",
+          "Suva",
+          "Port Vila"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale du Pacifique est connue pour être divisée en quatre districts municipaux, incluant Matunga et Lami à proximité ?",
+        "options": [
+          "Suva",
+          "Apia",
+          "Port Vila",
+          "Nuku'alofa"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale abrite la basilique historique Notre-Dame-de-la-Paix et constitue le centre politique d'une collectivité d'outre-mer française ?",
+        "options": [
+          "Papeete",
+          "Noumea",
+          "Avarua",
+          "Hagatna"
+        ]
+      },
+      {
+        "inquiry": "Quel danger géographique menace notoirement la capitale de Funafuti, située sur des terres de basse altitude à Tuvalu ?",
+        "options": [
+          "L'élévation du niveau de la mer et l'érosion côtière",
+          "Des séismes fréquents et catastrophiques",
+          "Des éruptions stratovolcaniques actives",
+          "De graves tempêtes de neige hivernales prolongées"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale d'île du Pacifique est située sur l'île de Tongatapu et sert de résidence royale au monarque régnant ?",
+        "options": [
+          "Nuku'alofa",
+          "Tarawa",
+          "Majuro",
+          "Palikir"
+        ]
+      },
+      {
+        "inquiry": "Quel est le nom de l'atoll lagon traditionnel qui fait office de district de la capitale et de zone la plus peuplée des Kiribati ?",
+        "options": [
+          "South Tarawa",
+          "Funafuti Atoll",
+          "Majuro Atoll",
+          "Aitutaki"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale abrite le campus principal Laucala de l'Université du Pacifique Sud ?",
+        "options": [
+          "Suva",
+          "Port Moresby",
+          "Honiara",
+          "Apia"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale d'une nation micronésienne est située sur une barrière de corail entourant un vaste lagon en eau profonde, partageant son nom avec l'atoll ?",
+        "options": [
+          "Majuro",
+          "Palikir",
+          "Yaren",
+          "Delap"
+        ]
+      },
+      {
+        "inquiry": "Dans quelle capitale trouveriez-vous la cathédrale historique Sainte-Marie et le monument central connu sous le nom de jardin de l'Indépendance ?",
+        "options": [
+          "Port Vila",
+          "Nuku'alofa",
+          "Apia",
+          "Hagatna"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale n'est pas officiellement désignée par un article constitutionnel, mais abrite tous les principaux bureaux administratifs du gouvernement de Nauru ?",
+        "options": [
+          "Yaren",
+          "Aiwo",
+          "Denigomodu",
+          "Meneng"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la principale langue polynésienne indigène parlée dans la capitale Apia ?",
+        "options": [
+          "Samoan",
+          "Tongan",
+          "Tuvaluan",
+          "Maori"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale océanique est célèbre pour ses récifs coralliens étendus et l'épave du SS President Coolidge à proximité ?",
+        "options": [
+          "Port Vila",
+          "Papeete",
+          "Noumea",
+          "Suva"
+        ]
+      },
+      {
+        "inquiry": "Quel statut administratif la capitale Avarua détient-elle au sein du royaume de Nouvelle-Zélande ?",
+        "options": [
+          "Capitale des Îles Cook autonomes",
+          "Capitale d'un territoire autonome de Niue",
+          "Capitale de la colonie des îles Pitcairn",
+          "Capitale du groupe d'îles Tokelau"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale a été fondée en 1840 par le capitaine William Hobson et nommée d'après un éminent homme d'État britannique ?",
+        "options": [
+          "Auckland",
+          "Wellington",
+          "Christchurch",
+          "Dunedin"
+        ]
+      },
+      {
+        "inquiry": "Quelle a été la raison initiale du transfert de la capitale de la Nouvelle-Zélande d'Auckland à Wellington en 1865 ?",
+        "options": [
+          "Sa situation géographique plus centrale dans le pays",
+          "Une meilleure défense stratégique contre les invasions maritimes",
+          "La proximité des plus grands gisements aurifères",
+          "La destruction d'Auckland par une éruption volcanique majeure"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale d'un territoire du Pacifique abrite le Centre culturel Tjibaou, conçu par le célèbre architecte Renzo Piano ?",
+        "options": [
+          "Noumea",
+          "Papeete",
+          "Hagatna",
+          "Alofi"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale de Niue est l'une des plus petites capitales nationales au monde en termes de population ?",
+        "options": [
+          "Alofi",
+          "Avarua",
+          "Mata-Utu",
+          "Hagatna"
+        ]
+      },
+      {
+        "inquiry": "Quelle place historique du centre-ville de Papeete sert de carrefour animé pour les camions de cuisine de rue locaux appelés 'roulottes' ?",
+        "options": [
+          "Place Tarahoi",
+          "Place de la Concorde",
+          "Plage de Vaia",
+          "Square Bougainville"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale abrite la basilique historique du Sacré-Cœur et est située sur l'île d'Upolu ?",
+        "options": [
+          "Apia",
+          "Suva",
+          "Nuku'alofa",
+          "Port Vila"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale océanique est célèbre pour sa ligne d'horizon emblématique au bord de l'eau, adossée aux chaînes de montagnes abruptes de Rimutaka et Tararua ?",
+        "options": [
+          "Wellington",
+          "Canberra",
+          "Suva",
+          "Port Moresby"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la principale langue officielle utilisée lors des travaux parlementaires à Wellington ?",
+        "options": [
+          "Anglais et maori",
+          "Anglais seulement",
+          "Anglais et français",
+          "Maori et samoan"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale est située sur l'atoll corallien de Majuro et comprend le quartier de Delap-Uliga-Darrit ?",
+        "options": [
+          "Majuro",
+          "Tarawa",
+          "Funafuti",
+          "Palikir"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale a été entièrement conçue par Walter Burley Griffin et Marion Mahony Griffin à la suite d'un concours international ?",
+        "options": [
+          "Canberra",
+          "Wellington",
+          "Port Moresby",
+          "Suva"
+        ]
+      },
+      {
+        "inquiry": "Quel aménagement aquatique artificiel constitue la pièce maîtresse ornementale centrale de Canberra ?",
+        "options": [
+          "Lake Burley Griffin",
+          "Lake Alexander",
+          "Lake Rotorua",
+          "Lake Taupo"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale abrite le bâtiment historique du Parlement doté de ses rampes emblématiques recouvertes de gazon menant au toit ?",
+        "options": [
+          "Canberra",
+          "Wellington",
+          "Suva",
+          "Port Vila"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale du territoire américain de Guam dans le Pacifique occidental ?",
+        "options": [
+          "Hagatna",
+          "Pago Pago",
+          "Avarua",
+          "Alofi"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale sert de siège au gouvernement des Samoa américaines ?",
+        "options": [
+          "Pago Pago",
+          "Hagatna",
+          "Apia",
+          "Nuku'alofa"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale est connue pour son architecture coloniale française caractéristique, son marché municipal animé et sa promenade côtière le long de l'Anse Vata ?",
+        "options": [
+          "Noumea",
+          "Papeete",
+          "Port Vila",
+          "Mata-Utu"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale des îles Pitcairn, remarquable pour être l'un des établissements les plus isolés au monde ?",
+        "options": [
+          "Adamstown",
+          "Avarua",
+          "Alofi",
+          "Hagatna"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale est située sur l'île Norfolk, un territoire extérieur de l'Australie ?",
+        "options": [
+          "Kingston",
+          "Flying Fish Cove",
+          "West Island",
+          "Hobart"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale et la plus grande agglomération de l'île Christmas, un territoire australien de la région de l'océan Indien proche de l'Océanie maritime ?",
+        "options": [
+          "Flying Fish Cove",
+          "Kingston",
+          "West Island",
+          "Avarua"
+        ]
+      },
+      {
+        "inquiry": "Quel atoll corallien sert de capitale à l'administration des îles Cocos (Keeling) ?",
+        "options": [
+          "West Island",
+          "Home Island",
+          "Direction Island",
+          "Horsburgh Island"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale abrite le musée historique Robert Louis Stevenson à Vailima, où le célèbre auteur a passé ses dernières années ?",
+        "options": [
+          "Apia",
+          "Suva",
+          "Port Vila",
+          "Nuku'alofa"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la République de Vanuatu, située sur l'île d'Éfaté ?",
+        "options": [
+          "Port Vila",
+          "Luganville",
+          "Nuku'alofa",
+          "Honiara"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale abrite le Parlement national de Papouasie-Nouvelle-Guinée, conçu pour refléter l'architecture traditionnelle des 'haus tambaran' du Sepik ?",
+        "options": [
+          "Port Moresby",
+          "Lae",
+          "Madang",
+          "Goroka"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale d'un État micronésien est nichée dans l'intérieur montagneux de l'île de Pohnpei plutôt que directement sur la côte ?",
+        "options": [
+          "Palikir",
+          "Kolonia",
+          "Weno",
+          "Yap"
+        ]
+      },
+      {
+        "inquiry": "Quel explorateur européen historique est commémoré par la statue emblématique du centre-ville de Papeete, à Tahiti ?",
+        "options": [
+          "Louis Antoine de Bougainville",
+          "James Cook",
+          "Willem Schouten",
+          "Abel Tasman"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale accueille le festival annuel Teuila, célébrant la culture et les arts traditionnels samoans ?",
+        "options": [
+          "Apia",
+          "Suva",
+          "Nuku'alofa",
+          "Port Vila"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale abrite le site historique important des tombes royales de Mua ?",
+        "options": [
+          "Nuku'alofa",
+          "Apia",
+          "Suva",
+          "Papeete"
+        ]
+      },
+      {
+        "inquiry": "Quel est le nom du bâtiment de l'assemblée législative situé dans la capitale de Tuvalu ?",
+        "options": [
+          "Fale Fono",
+          "Lalaga",
+          "Maneaba",
+          "Fono O Tuvalu"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale des Îles Cook abrite le marché de Punanga Nui, célèbre pour ses perles noires et son artisanat local ?",
+        "options": [
+          "Avarua",
+          "Alofi",
+          "Mata-Utu",
+          "Adamstown"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale en Oceania est construite autour des rives d'une vallée fluviale noyée formant le port de Port Jackson ?",
+        "options": [
+          "Sydney",
+          "Canberra",
+          "Wellington",
+          "Brisbane"
+        ]
+      },
+      {
+        "inquiry": "Bien que Melbourne soit un pôle étatique majeur, quelle est la capitale fédérale désignée de l'Australie ?",
+        "options": [
+          "Canberra",
+          "Sydney",
+          "Brisbane",
+          "Perth"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale est connue sous le nom de 'Paris du Pacifique' en raison de ses influences culturelles françaises prononcées ?",
+        "options": [
+          "Papeete",
+          "Noumea",
+          "Port Vila",
+          "Mata-Utu"
+        ]
+      },
+      {
+        "inquiry": "Quelle est la capitale de la région autonome de Bougainville en Papouasie-Nouvelle-Guinée ?",
+        "options": [
+          "Buka",
+          "Arawa",
+          "Kieta",
+          "Panau"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale sert de centre administratif pour le territoire français de la Nouvelle-Calédonie ?",
+        "options": [
+          "Noumea",
+          "Papeete",
+          "Port Vila",
+          "Alofi"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale abrite le belvédère historique du mont Ainslie offrant une vue panoramique sur l'ensemble du plan de la grille urbaine ?",
+        "options": [
+          "Canberra",
+          "Wellington",
+          "Suva",
+          "Port Moresby"
+        ]
+      },
+      {
+        "inquiry": "Quel titre de chefferie polynésienne traditionnel est détenu par les dirigeants suprêmes résidant près de la capitale de Nuku'alofa ?",
+        "options": [
+          "Tu'i Tonga",
+          "Matai",
+          "Ariki",
+          "Ali'i"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale du Pacifique est située sur le plus grand double atoll du monde et sert de siège au gouvernement de Kiribati ?",
+        "options": [
+          "TARAWA",
+          "MAJURO",
+          "FUNAFUTI",
+          "APIA"
+        ]
+      },
+      {
+        "inquiry": "Connue sous le nom de « ville-jardin », quelle capitale océanique possède de vastes jardins botaniques et est construite autour du cratère volcanique éteint du mont Victoria ?",
+        "options": [
+          "SUVA",
+          "WELLINGTON",
+          "PORT MORESBY",
+          "HONIARA"
+        ]
+      },
+      {
+        "inquiry": "Quelle capitale isolée est entièrement construite sur un récif corallien surélevé et constitue le centre politique de Niue ?",
+        "options": [
+          "ALOFI",
+          "AVARUA",
+          "NUKU'ALOFA",
+          "PAPEETE"
+        ]
+      }
+    ]
+  }
+}

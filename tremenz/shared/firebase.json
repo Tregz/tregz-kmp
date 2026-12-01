@@ -7,6 +7,13 @@
       "**/.*",
       "**/node_modules/**"
     ],
+    "redirects": [
+      {
+        "source": "/docs/privacy.pdf",
+        "destination": "/privacy.html",
+        "type": 301
+      }
+    ],
     "headers": [
       {
         "source": "**",

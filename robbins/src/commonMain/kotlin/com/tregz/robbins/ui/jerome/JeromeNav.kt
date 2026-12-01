@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -20,12 +21,15 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Text
+import androidx.compose.material3.minimumInteractiveComponentSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
@@ -35,7 +39,7 @@ import androidx.compose.ui.unit.sp
 // ── Nav bar ───────────────────────────────────────────────────────────────────
 
 @Composable
-internal fun JeromeNavBar(
+internal fun JeromeNav(
     onBack: () -> Unit,
     geist: FontFamily,
     mono: FontFamily,
@@ -43,12 +47,13 @@ internal fun JeromeNavBar(
     onNavigate: (Section) -> Unit = {},
 ) {
     BoxWithConstraints {
-        val isWide = maxWidth > 600.dp
+        // Scale the breakpoint with the font so large text switches to the compact bar sooner.
+        val isWide = maxWidth > 600.dp * LocalDensity.current.fontScale.coerceAtLeast(1f)
         Column(modifier = Modifier.fillMaxWidth()) {
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(65.dp)
+                    .heightIn(min = 65.dp)
                     .background(Cream.copy(alpha = 0.90f))
                     .padding(horizontal = 20.dp),
                 verticalAlignment = Alignment.CenterVertically,
@@ -62,6 +67,7 @@ internal fun JeromeNavBar(
                             .clip(RoundedCornerShape(999.dp))
                             .border(0.75.dp, Rule2, RoundedCornerShape(999.dp))
                             .clickable(onClick = onBack)
+                            .minimumInteractiveComponentSize()
                             .padding(horizontal = 14.dp, vertical = 8.dp),
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(6.dp)
@@ -82,13 +88,14 @@ internal fun JeromeNavBar(
                     }
                     if (isWide) {
                         Column {
-                            Text("Jérôme Robbins", fontFamily = geist, color = Ink, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, letterSpacing = (-0.2).sp, lineHeight = 17.sp)
-                            Text("DÉVELOPPEUR MOBILE", fontFamily = mono, color = Ink3, fontSize = 9.sp, letterSpacing = 1.2.sp, lineHeight = 13.sp)
+                            Text("Jerome Robbins", fontFamily = geist, color = Ink, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, letterSpacing = (-0.2).sp, lineHeight = 17.sp)
+                            Text("DÉVELOPPEUR MOBILE", fontFamily = mono, color = Ink3, fontSize = 12.sp, letterSpacing = 1.2.sp, lineHeight = 13.sp)
                         }
                     }
                 }
 
-                // Nav links + CTA — visible on wide screens only
+                // Nav links + CTA
+                val uriHandler = LocalUriHandler.current
                 if (isWide) {
                     Row(horizontalArrangement = Arrangement.spacedBy(4.dp), verticalAlignment = Alignment.CenterVertically) {
                         val links = listOf(
@@ -105,11 +112,22 @@ internal fun JeromeNavBar(
                                     .clip(RoundedCornerShape(999.dp))
                                     .border(0.5.dp, Rule2, RoundedCornerShape(999.dp))
                                     .clickable { onNavigate(section) }
+                                    .minimumInteractiveComponentSize()
                                     .padding(horizontal = 14.dp, vertical = 8.dp)
                             )
                         }
+                        Text(
+                            "CV ↗",
+                            fontFamily = geist, color = Ink, fontSize = 14.sp, fontWeight = FontWeight.Medium,
+                            letterSpacing = (-0.1).sp,
+                            modifier = Modifier
+                                .clip(RoundedCornerShape(999.dp))
+                                .border(0.75.dp, Rule2, RoundedCornerShape(999.dp))
+                                .clickable { uriHandler.openUri("/jerome/cv") }
+                                .minimumInteractiveComponentSize()
+                                .padding(horizontal = 14.dp, vertical = 8.dp)
+                        )
                         Spacer(Modifier.width(6.dp))
-                        // "Working together" CTA — navigates back
                         Button(
                             onClick = { onNavigate(Section.Contact) },
                             shape = CircleShape,
@@ -119,6 +137,17 @@ internal fun JeromeNavBar(
                             Text("Travaillons ensemble →", fontFamily = geist, fontSize = 13.sp, fontWeight = FontWeight.Medium)
                         }
                     }
+                } else {
+                    Text(
+                        "CV ↗",
+                        fontFamily = geist, color = Ink, fontSize = 13.sp, fontWeight = FontWeight.Medium,
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(999.dp))
+                            .border(0.75.dp, Rule2, RoundedCornerShape(999.dp))
+                            .clickable { uriHandler.openUri("/jerome/cv") }
+                            .minimumInteractiveComponentSize()
+                            .padding(horizontal = 14.dp, vertical = 8.dp)
+                    )
                 }
             }
             Box(modifier = Modifier.fillMaxWidth().height(0.5.dp).background(Rule))

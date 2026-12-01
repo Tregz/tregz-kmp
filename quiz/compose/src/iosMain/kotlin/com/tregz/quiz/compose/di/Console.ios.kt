@@ -12,7 +12,7 @@ class ConsoleIOS : Console {
         if (!isPreview) {
             logToFirebase(diagnostic)
         }
-        NSLog(diagnostic)
+        NSLog("%@", diagnostic)
     }
 
     private fun logToFirebase(diagnostic: String) {

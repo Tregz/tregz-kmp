@@ -8,7 +8,11 @@ kotlin {
     jvmToolchain(17)
     android {
         namespace = "com.tregz.learning"
-        compileSdk = 37
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 1
+            }
+        }
 
         defaultConfig {
             applicationId = "com.tregz.learning.android"
@@ -51,6 +55,7 @@ kotlin {
         implementation(libs.androidx.lifecycle.runtime.ktx)
         implementation(libs.androidx.navigation3.runtime)
         implementation(libs.androidx.navigation3.ui)
+        implementation(libs.kotlinx.coroutines.core)
         implementation(libs.kotlinx.serialization.json)
 
         testImplementation(libs.junit)

@@ -6,11 +6,14 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.ui.semantics.Role
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -22,24 +25,28 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.tregz.tremenz.ui.component.Title
 import com.tregz.tremenz.ui.component.EmptyState
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
 import com.tregz.tremenz.ui.media.MediaImage
+import com.tregz.tremenz.ui.theme.TregzTheme
 
 data class PagePhotoVenue(
     val title: String,
@@ -102,7 +109,7 @@ fun PagePhotos(
     modifier: Modifier = Modifier
 ) {
     val scheme = MaterialTheme.colorScheme
-    var selectedPhoto by remember { mutableStateOf<String?>(null) }
+    var selectedPhoto by rememberSaveable { mutableStateOf<String?>(null) }
 
     LazyColumn(
         modifier = modifier.fillMaxSize(),
@@ -143,7 +150,7 @@ fun PagePhotos(
                             ) {
                                 MediaImage(
                                     url = venue.logoUrl,
-                                    contentDescription = "${venue.title} Logo",
+                                    contentDescription = labelText(LabelKey.PHOTO_LOGO).replace("%s", venue.title),
                                     modifier = Modifier
                                         .size(44.dp)
                                         .clip(RoundedCornerShape(8.dp))
@@ -195,28 +202,34 @@ fun PagePhotos(
                         HorizontalDivider(color = scheme.outline)
                         Spacer(modifier = Modifier.height(12.dp))
 
-                        val photoRows = remember(venue.photos) { venue.photos.chunked(3) }
-                        photoRows.forEachIndexed { index, row ->
-                            if (index > 0) Spacer(modifier = Modifier.height(8.dp))
-                            Row(
-                                modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.spacedBy(8.dp)
-                            ) {
-                                row.forEach { photoUrl ->
-                                    MediaImage(
-                                        url = photoUrl,
-                                        contentDescription = "${venue.title} photo",
-                                        modifier = Modifier
-                                            .weight(1f)
-                                            .aspectRatio(1f)
-                                            .clip(RoundedCornerShape(8.dp))
-                                            .background(scheme.surfaceVariant)
-                                            .clickable { selectedPhoto = photoUrl },
-                                        contentScale = ContentScale.Crop
-                                    )
-                                }
-                                repeat(3 - row.size) {
-                                    Row(modifier = Modifier.weight(1f)) {}
+                        BoxWithConstraints {
+                            // Squares stay around 140 dp however wide the page is: 3 columns on a phone, up to 6.
+                            val columns = (maxWidth / 140.dp).toInt().coerceIn(3, 6)
+                            val photoRows = remember(venue.photos, columns) { venue.photos.chunked(columns) }
+                            Column {
+                                photoRows.forEachIndexed { index, row ->
+                                    if (index > 0) Spacer(modifier = Modifier.height(8.dp))
+                                    Row(
+                                        modifier = Modifier.fillMaxWidth(),
+                                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                                    ) {
+                                        row.forEach { photoUrl ->
+                                            MediaImage(
+                                                url = photoUrl,
+                                                contentDescription = "${venue.title} photo",
+                                                modifier = Modifier
+                                                    .weight(1f)
+                                                    .aspectRatio(1f)
+                                                    .clip(RoundedCornerShape(8.dp))
+                                                    .background(scheme.surfaceVariant)
+                                                    .clickable(role = Role.Button) { selectedPhoto = photoUrl },
+                                                contentScale = ContentScale.Crop
+                                            )
+                                        }
+                                        repeat(columns - row.size) {
+                                            Row(modifier = Modifier.weight(1f)) {}
+                                        }
+                                    }
                                 }
                             }
                         }
@@ -238,14 +251,26 @@ fun PagePhotos(
             text = {
                 MediaImage(
                     url = selectedPhoto,
-                    contentDescription = "Enlarged photo",
+                    contentDescription = null,
                     modifier = Modifier
                         .fillMaxWidth()
+                        // Short windows would otherwise push the Close button off screen.
+                        .heightIn(max = 360.dp)
                         .aspectRatio(4f / 3f)
                         .clip(RoundedCornerShape(8.dp)),
                     contentScale = ContentScale.Fit
                 )
             }
         )
+    }
+}
+
+@Preview
+@Composable
+private fun PagePhotosPreview() {
+    TregzTheme {
+        Surface {
+            PagePhotos()
+        }
     }
 }

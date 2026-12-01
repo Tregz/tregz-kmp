@@ -2,11 +2,34 @@ package com.tregz.tremenz.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-/** Brand orange — high-contrast accent shared across Android and Web. */
-val TremenzOrange = Color(0xFFA23F00)
-val TremenzOrangeBright = Color(0xFFFF8A50)
-val TremenzOrangeContainerDark = Color(0xFF792F00)
-val TremenzOrangeContainerLight = Color(0xFFFFDBCF)
+/**
+ * Day palette: the Material 3 Fidelity scheme seeded from the previous website's nav red (#EC3520),
+ * so the primary container keeps that vivid red. Its tertiary is taken from the Tonal Spot scheme of
+ * the same seed instead, a warm gold that mirrors the night theme's stage gold.
+ */
+val TremenzDayRed = Color(0xFFBA0C00) // Tone 40
+val TremenzDayRedContainer = Color(0xFFDF2B18)
+val TremenzDayOnRedContainer = Color(0xFFFFFBFF)
+val TremenzDaySalmon = Color(0xFFA73929)
+val TremenzDaySalmonContainer = Color(0xFFFD7863)
+val TremenzDayOnSalmonContainer = Color(0xFF701006)
+val TremenzDayGold = Color(0xFF6F5C2E)
+val TremenzDayGoldContainer = Color(0xFFFBE0A6)
+val TremenzDayOnGoldContainer = Color(0xFF564519)
+
+/** Warm cream page, close to the previous website's #FFF9F3 background. */
+val TremenzDayCream = Color(0xFFFFF8F6)
+val TremenzDayOnCream = Color(0xFF281714)
+val TremenzDayBlush = Color(0xFFFFDAD4)
+val TremenzDayOnBlush = Color(0xFF5D403B)
+val TremenzDayContainerLow = Color(0xFFFFF0EE)
+val TremenzDayContainer = Color(0xFFFFE9E5)
+val TremenzDayContainerHigh = Color(0xFFFFE2DD)
+val TremenzDayContainerHighest = Color(0xFFFCDBD6)
+val TremenzDayOutline = Color(0xFF916F69)
+val TremenzDayOutlineVariant = Color(0xFFE6BDB6)
+val TremenzDayInverseSurface = Color(0xFF3F2C28)
+val TremenzDayInverseOnSurface = Color(0xFFFFEDEA)
 
 /** Rich crimson maroon matching the original Android seed palette and stage light beams (Tone 20). */
 val TremenzMaroonCrimson = Color(0xFF680000)

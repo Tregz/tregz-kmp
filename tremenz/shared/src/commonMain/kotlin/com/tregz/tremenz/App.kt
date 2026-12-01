@@ -3,17 +3,22 @@ package com.tregz.tremenz
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.AlertDialog
@@ -22,6 +27,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarDefaults
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Scaffold
@@ -30,15 +36,13 @@ import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.SnackbarResult
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.CenterAlignedTopAppBar
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.minimumInteractiveComponentSize
 import androidx.compose.foundation.layout.Row
-import androidx.compose.material3.NavigationRail
-import androidx.compose.material3.NavigationRailItem
-import androidx.compose.material3.NavigationRailItemDefaults
 import com.tregz.design.motion.MotionSpring
 import com.tregz.design.motion.isReducedMotion
 import com.tregz.design.window.WindowProvider
@@ -47,16 +51,24 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.movableContentOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.ExperimentalComposeUiApi
+import androidx.compose.ui.backhandler.BackHandler
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalClipboardManager
+import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.launch
 import com.tregz.tremenz.io.audio.rememberAudioRouter
@@ -71,21 +83,24 @@ import com.tregz.tremenz.ui.label.labelText
 import com.tregz.tremenz.ui.media.LocalPlayerOverlayTop
 import com.tregz.tremenz.ui.media.MediaCast
 import com.tregz.tremenz.ui.route.RouteKey
+import com.tregz.tremenz.ui.route.hasSettings
+import com.tregz.tremenz.ui.route.isAndroid
 import com.tregz.tremenz.ui.route.routeSet
 import com.tregz.tremenz.ui.screen.ScreenChannels
-import com.tregz.tremenz.ui.screen.ScreenSite
 import com.tregz.tremenz.ui.screen.ScreenLibrary
+import com.tregz.tremenz.ui.screen.ScreenPreferences
+import com.tregz.tremenz.ui.screen.ScreenSite
 import com.tregz.tremenz.ui.screen.ScreenTracks
+import com.tregz.tremenz.ui.theme.LocalThemeSwitch
+import com.tregz.tremenz.ui.theme.TregzTheme
 import com.tregz.tremenz.ui.display.isImmersiveLandscape
 import com.tregz.tremenz.ui.display.isLandscape
 import com.tregz.tremenz.ui.area.isTabConstrained
+import com.tregz.tremenz.ui.area.isTabOverPlayer
 import com.tregz.tremenz.ui.area.nextTabExpanded
 import com.tregz.tremenz.ui.area.playerHeight
 import com.tregz.tremenz.ui.area.tabContentHeight
 import com.tregz.tremenz.ui.area.tabTopPadding
-
-/** Share of a two-pane window the player takes, the browsing pane getting the rest. */
-private const val PLAYER_PANE_WEIGHT = 1.3f
 
 /**
  * The app shell, shared by every target: the scaffold, the navigation bar, the persistent player
@@ -95,7 +110,7 @@ private const val PLAYER_PANE_WEIGHT = 1.3f
  * [routeSet] rather than in here — Web offers Mixes, Edits and Channels, Android Mixes only. The
  * host supplies playback state and [onOpenLink]; nothing platform specific leaks in.
  */
-@OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalComposeUiApi::class)
 @Composable
 fun App(
     currentMedia: ModelData.Media?,
@@ -115,37 +130,59 @@ fun App(
     fsNotification: NotifyPlayback?,
     hasAcceptedTerms: Boolean,
     onAcceptTerms: () -> Unit,
-    // Carried over from ScreenApp, where it was already unused. Kept so the host contract does not
-    // change in this phase; it wants a stop affordance in the shell, which Phase 5 can place.
+    // Cancels playback; the player offers it while a prepare is still running.
     onStopPlayback: () -> Unit = {},
     onPlayMedia: (ModelData.Media) -> Unit,
     onOpenLink: (String) -> Unit = {},
-    routes: List<RouteKey> = routeSet()
+    routes: List<RouteKey> = routeSet(),
+    hasSettings: Boolean = hasSettings()
 ) {
     val scheme = MaterialTheme.colorScheme
+    val themeSwitch = LocalThemeSwitch.current
     val router = rememberAudioRouter()
 
-    var route by remember(routes) { mutableStateOf(routes.first()) }
+    // The route is saved by name: an enum is not something every target's saved state can hold.
+    // An empty route set falls back to the first key rather than crashing.
+    var routeName by rememberSaveable(routes) {
+        mutableStateOf((routes.firstOrNull() ?: RouteKey.entries.first()).name)
+    }
+    val route = routes.firstOrNull { it.name == routeName } ?: routes.firstOrNull() ?: RouteKey.entries.first()
     var termsAccepted by remember(hasAcceptedTerms) { mutableStateOf(hasAcceptedTerms) }
-    var showOutputDialog by remember { mutableStateOf(false) }
-    var showShareDialog by remember { mutableStateOf(false) }
-    var isInfoOpen by remember { mutableStateOf(false) }
+    var showOutputDialog by rememberSaveable { mutableStateOf(false) }
+    var showShareDialog by rememberSaveable { mutableStateOf(false) }
+    var isInfoOpen by rememberSaveable { mutableStateOf(false) }
+    var isSettingsOpen by rememberSaveable { mutableStateOf(false) }
+    var isAudioOnly by rememberSaveable { mutableStateOf(false) }
 
     val clipboardManager = LocalClipboardManager.current
+    val focusManager = LocalFocusManager.current
     val scope = rememberCoroutineScope()
 
     // Whether the content area is too short for a tab to be readable under the player, and whether
     // the tab is currently lifted over it. Measured in the scaffold body, read here because the
     // navigation bar is the other place a tab click can toggle the overlay.
-    var canExpandTabs by remember { mutableStateOf(true) }
-    var isTabExpanded by remember { mutableStateOf(false) }
+    var canExpandTabs by remember { mutableStateOf(false) }
+    var isTabExpanded by rememberSaveable { mutableStateOf(false) }
+    // While the Mixes search field has focus, its results cover the player whatever the height.
+    var isSearching by remember { mutableStateOf(false) }
+
+    // Back closes Settings, the Info panel, or collapses the expanded tab before it leaves the app.
+    BackHandler(enabled = isSettingsOpen || isInfoOpen || isTabExpanded) {
+        when {
+            isSettingsOpen -> isSettingsOpen = false
+            isInfoOpen -> isInfoOpen = false
+            else -> isTabExpanded = false
+        }
+    }
 
     val snackbarHostState = remember { SnackbarHostState() }
-    val termsMessage = labelText(LabelKey.TERMS_MESSAGE)
-    val agreeLabel = labelText(LabelKey.ACTION_AGREE)
+    // Read through State so a language change updates the text without restarting the snackbar.
+    val termsMessage by rememberUpdatedState(labelText(LabelKey.TERMS_MESSAGE))
+    val agreeLabel by rememberUpdatedState(labelText(LabelKey.ACTION_AGREE))
 
-    LaunchedEffect(termsAccepted, termsMessage, agreeLabel) {
-        if (!termsAccepted) {
+    LaunchedEffect(termsAccepted) {
+        // Loops because showTransient dismisses whatever is on screen, the terms included.
+        while (!termsAccepted) {
             val result = snackbarHostState.showSnackbar(
                 message = termsMessage,
                 actionLabel = agreeLabel,
@@ -158,7 +195,24 @@ fun App(
         }
     }
 
-    val outputs = remember { router.outputs() }
+    // A short notice replaces the current snackbar instead of queueing behind the Indefinite one.
+    val showTransient: (String) -> Unit = { message ->
+        scope.launch {
+            snackbarHostState.currentSnackbarData?.dismiss()
+            snackbarHostState.showSnackbar(message)
+        }
+    }
+
+    val unavailableMessage = labelText(LabelKey.PLAYER_UNAVAILABLE)
+    val onSongErrorShown: (Int) -> Unit = { code ->
+        showTransient(unavailableMessage)
+        onSongError(code)
+    }
+
+    // Asked again when the dialog opens or the media changes, so a device connected since is listed.
+    val outputs = remember(router, currentMedia, showOutputDialog) {
+        runCatching { router.outputs() }.getOrDefault(emptyList())
+    }
     if (showOutputDialog) {
         AlertDialog(
             onDismissRequest = { showOutputDialog = false },
@@ -172,7 +226,7 @@ fun App(
                                 .fillMaxWidth()
                                 .minimumInteractiveComponentSize()
                                 .clickable {
-                                    router.select(device)
+                                    runCatching { router.select(device) }
                                     showOutputDialog = false
                                 }
                                 .padding(vertical = 12.dp, horizontal = 8.dp),
@@ -229,9 +283,7 @@ fun App(
                     onClick = {
                         clipboardManager.setText(AnnotatedString(shareUrl))
                         showShareDialog = false
-                        scope.launch {
-                            snackbarHostState.showSnackbar(linkCopiedMsg)
-                        }
+                        showTransient(linkCopiedMsg)
                     }
                 ) {
                     Text(labelText(LabelKey.ACTION_COPY))
@@ -246,164 +298,232 @@ fun App(
     }
 
 
+    // The latest arguments, read by the movable player below so it never draws stale captures.
+    val latestPlayer = rememberUpdatedState<@Composable (Modifier) -> Unit> { playerModifier ->
+        ContainerPlayer(
+            mediaItem = currentMedia,
+            player = player,
+            isPreparingVideo = isPreparingVideo,
+            isVideoPlaying = isVideoPlaying,
+            onVideoPlayToggle = { play ->
+                if (play) {
+                    isTabExpanded = false
+                }
+                onVideoPlayToggle(play)
+            },
+            isPreparingSong = isPreparingSong,
+            isSongPlaying = isSongPlaying,
+            onSongStateChange = onSongStateChange,
+            onSongError = onSongErrorShown,
+            onSongEnding = onSongEnding,
+            onSongAdDetected = onSongAdDetected,
+            onStop = onStopPlayback,
+            fsNotification = fsNotification,
+            modifier = playerModifier
+        )
+    }
+    // One player for both layouts: rotating moves the embed and its state instead of remounting them.
+    val playerContent = remember {
+        movableContentOf { playerModifier: Modifier -> latestPlayer.value(playerModifier) }
+    }
+
     // Rotating a phone is a request for full screen playback. A browser window is landscape almost
     // always, so the Web shell keeps its navigation instead — see isImmersiveLandscape().
-    if (isLandscape() && isImmersiveLandscape()) {
+    if (!isSettingsOpen && isLandscape() && isImmersiveLandscape()) {
         Box(
             modifier = Modifier
                 .fillMaxSize()
                 .background(Color.Black)
         ) {
-            ContainerPlayer(
-                mediaItem = currentMedia,
-                player = player,
-                isPreparingVideo = isPreparingVideo,
-                isVideoPlaying = isVideoPlaying,
-                onVideoPlayToggle = onVideoPlayToggle,
-                isPreparingSong = isPreparingSong,
-                isSongPlaying = isSongPlaying,
-                onSongStateChange = onSongStateChange,
-                onSongError = onSongError,
-                onSongEnding = onSongEnding,
-                onSongAdDetected = onSongAdDetected,
-                fsNotification = fsNotification,
-                modifier = Modifier.fillMaxSize()
-            )
+            playerContent(Modifier.fillMaxSize())
         }
         return
     }
 
     val onDestinationClick: (RouteKey) -> Unit = { destination ->
-        isTabExpanded = nextTabExpanded(
+        val nextExpanded = nextTabExpanded(
             canExpand = canExpandTabs,
             isExpanded = isTabExpanded,
             isSameTab = route == destination
         )
-        route = destination
+        if (!nextExpanded) {
+            focusManager.clearFocus()
+        }
+        isTabExpanded = nextExpanded
+        routeName = destination.name
     }
 
     WindowProvider { windowClass ->
         Row(modifier = Modifier.fillMaxSize()) {
-            if (!isInfoOpen && routes.size > 1 && windowClass.hasRail) {
-                NavigationRail(
-                    containerColor = scheme.surface,
-                    contentColor = scheme.primary
-                ) {
-                    Spacer(modifier = Modifier.weight(1f))
-                    routes.forEach { destination ->
-                        val title = labelText(destination.label)
-                        NavigationRailItem(
-                            selected = route == destination,
-                            onClick = { onDestinationClick(destination) },
-                            icon = {
-                                Icon(
-                                    painter = iconPainter(destination.icon),
-                                    contentDescription = title
-                                )
-                            },
-                            label = {
-                                Text(
-                                    text = title,
-                                    fontWeight = FontWeight.Bold
-                                )
-                            },
-                            colors = NavigationRailItemDefaults.colors(
-                                selectedIconColor = scheme.primary,
-                                selectedTextColor = scheme.primary,
-                                indicatorColor = scheme.primary.copy(alpha = 0.2f),
-                                unselectedIconColor = scheme.onSurfaceVariant,
-                                unselectedTextColor = scheme.onSurfaceVariant
-                            )
-                        )
-                    }
-                    Spacer(modifier = Modifier.weight(1f))
-                }
-            }
             Scaffold(
                 modifier = Modifier.weight(1f),
                 topBar = {
                     CenterAlignedTopAppBar(
                         navigationIcon = {
-                            IconButton(
-                                onClick = { showShareDialog = true }
-                            ) {
-                                Icon(
-                                    painter = iconPainter(IconKey.TREMENZ),
-                                    contentDescription = labelText(LabelKey.ACTION_SHARE),
-                                    tint = scheme.onSurface,
-                                    modifier = Modifier.size(28.dp)
-                                )
+                            if (isSettingsOpen) {
+                                IconButton(
+                                    onClick = { isSettingsOpen = false }
+                                ) {
+                                    Icon(
+                                        painter = iconPainter(IconKey.BACK),
+                                        contentDescription = labelText(LabelKey.ACTION_BACK),
+                                        tint = themeSwitch.onToolbarColor
+                                    )
+                                }
+                            } else {
+                                IconButton(
+                                    onClick = {
+                                        if (hasSettings) isSettingsOpen = true else showShareDialog = true
+                                    }
+                                ) {
+                                    Icon(
+                                        painter = iconPainter(IconKey.TREMENZ),
+                                        contentDescription = labelText(
+                                            if (hasSettings) LabelKey.SETTINGS_TITLE else LabelKey.ACTION_SHARE
+                                        ),
+                                        tint = themeSwitch.onToolbarColor,
+                                        modifier = Modifier.size(28.dp)
+                                    )
+                                }
                             }
                         },
                         title = {
-                            Icon(
-                                painter = iconPainter(IconKey.WORDMARK),
-                                contentDescription = "Tremenz",
-                                tint = scheme.primary,
-                                modifier = Modifier
-                                    .height(64.dp)
-                                    .padding(vertical = 4.dp)
-                                    .aspectRatio(712.8f / 126.44f, matchHeightConstraintsFirst = true)
-                            )
+                            if (isSettingsOpen) {
+                                Text(
+                                    text = labelText(LabelKey.SETTINGS_TITLE),
+                                    color = themeSwitch.onToolbarColor,
+                                    style = MaterialTheme.typography.titleLarge
+                                )
+                            } else {
+                                Icon(
+                                    painter = iconPainter(IconKey.WORDMARK),
+                                    contentDescription = "Tremenz",
+                                    tint = themeSwitch.onToolbarColor,
+                                    // Horizontal padding keeps the wordmark off the leading and trailing buttons;
+                                    // the height cap lets it shrink to the slot width on small screens.
+                                    modifier = Modifier
+                                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                                        .heightIn(max = if (isAndroid()) 36.dp else 56.dp)
+                                        .aspectRatio(712.8f / 126.44f)
+                                )
+                            }
                         },
                         colors = TopAppBarDefaults.topAppBarColors(
-                            containerColor = scheme.surface,
-                            navigationIconContentColor = scheme.onSurface,
-                            actionIconContentColor = scheme.onSurface
+                            containerColor = themeSwitch.toolbarColor,
+                            navigationIconContentColor = themeSwitch.onToolbarColor,
+                            actionIconContentColor = themeSwitch.onToolbarColor
                         ),
                         actions = {
-                            MediaCast(
-                                isInfoOpen = isInfoOpen,
-                                onInfoToggle = { isInfoOpen = !isInfoOpen },
-                                modifier = Modifier
-                                    .padding(horizontal = 8.dp)
-                                    .size(24.dp)
-                            )
+                            if (!isSettingsOpen) {
+                                val onThemeToggle = themeSwitch.onToggle
+                                if (onThemeToggle != null) {
+                                    IconButton(onClick = onThemeToggle) {
+                                        Icon(
+                                            painter = iconPainter(if (themeSwitch.isNight) IconKey.DAY else IconKey.NIGHT),
+                                            contentDescription = labelText(
+                                                if (themeSwitch.isNight) LabelKey.THEME_DAY else LabelKey.THEME_NIGHT
+                                            )
+                                        )
+                                    }
+                                }
 
-                            // Audio Output Selection Menu
-                            if (currentMedia is ModelData.Audio && outputs.isNotEmpty()) {
-                                IconButton(onClick = { showOutputDialog = true }) {
-                                    Icon(
-                                        painter = iconPainter(IconKey.OUTPUT),
-                                        contentDescription = "Output",
-                                        tint = scheme.onSurface
-                                    )
+                                MediaCast(
+                                    isInfoOpen = isInfoOpen,
+                                    onInfoToggle = { isInfoOpen = !isInfoOpen },
+                                    modifier = Modifier
+                                        .padding(horizontal = 8.dp)
+                                        .size(24.dp)
+                                )
+
+                                // Audio Output Selection Menu
+                                if (currentMedia is ModelData.Audio && outputs.isNotEmpty()) {
+                                    IconButton(onClick = { showOutputDialog = true }) {
+                                        Icon(
+                                            painter = iconPainter(IconKey.OUTPUT),
+                                            contentDescription = labelText(LabelKey.OUTPUT_TITLE),
+                                            tint = themeSwitch.onToolbarColor
+                                        )
+                                    }
                                 }
                             }
                         }
                     )
                 },
                 bottomBar = {
-                    if (!isInfoOpen && routes.size > 1 && !windowClass.hasRail) {
-                        NavigationBar(
-                            containerColor = scheme.surface,
-                            contentColor = scheme.primary
-                        ) {
-                            routes.forEach { destination ->
-                                val title = labelText(destination.label)
-                                NavigationBarItem(
-                                    selected = route == destination,
-                                    onClick = { onDestinationClick(destination) },
-                                    icon = {
-                                        Icon(
-                                            painter = iconPainter(destination.icon),
-                                            contentDescription = title
+                    if (!isSettingsOpen && !isInfoOpen) {
+                        if (routes.size > 1) {
+                            NavigationBar(
+                                containerColor = scheme.surfaceContainerHigh,
+                                contentColor = scheme.primary
+                            ) {
+                                routes.forEach { destination ->
+                                    val title = labelText(destination.label)
+                                    NavigationBarItem(
+                                        selected = route == destination,
+                                        onClick = { onDestinationClick(destination) },
+                                        icon = {
+                                            Icon(
+                                                painter = iconPainter(destination.icon),
+                                                contentDescription = title
+                                            )
+                                        },
+                                        label = {
+                                            Text(
+                                                text = title,
+                                                fontWeight = FontWeight.Bold
+                                            )
+                                        },
+                                        colors = NavigationBarItemDefaults.colors(
+                                            selectedIconColor = scheme.primary,
+                                            selectedTextColor = scheme.primary,
+                                            indicatorColor = scheme.primary.copy(alpha = 0.2f),
+                                            unselectedIconColor = scheme.onSurfaceVariant,
+                                            unselectedTextColor = scheme.onSurfaceVariant
                                         )
-                                    },
-                                    label = {
-                                        Text(
-                                            text = title,
-                                            fontWeight = FontWeight.Bold
-                                        )
-                                    },
-                                    colors = NavigationBarItemDefaults.colors(
-                                        selectedIconColor = scheme.primary,
-                                        selectedTextColor = scheme.primary,
-                                        indicatorColor = scheme.primary.copy(alpha = 0.2f),
-                                        unselectedIconColor = scheme.onSurfaceVariant,
-                                        unselectedTextColor = scheme.onSurfaceVariant
                                     )
-                                )
+                                }
+                            }
+                        } else if (canExpandTabs) {
+                            Surface(
+                                color = scheme.surfaceContainerHigh,
+                                contentColor = scheme.primary
+                            ) {
+                                Row(
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .windowInsetsPadding(NavigationBarDefaults.windowInsets)
+                                        .clickable(
+                                            role = Role.Button,
+                                            onClick = { onDestinationClick(route) }
+                                        )
+                                        .minimumInteractiveComponentSize()
+                                        .padding(horizontal = 20.dp, vertical = 14.dp),
+                                    verticalAlignment = Alignment.CenterVertically,
+                                    horizontalArrangement = Arrangement.Center
+                                ) {
+                                    Icon(
+                                        painter = iconPainter(route.icon),
+                                        contentDescription = null,
+                                        tint = scheme.primary,
+                                        modifier = Modifier.size(20.dp)
+                                    )
+                                    Spacer(modifier = Modifier.width(8.dp))
+                                    Text(
+                                        text = labelText(route.label),
+                                        color = scheme.primary,
+                                        style = MaterialTheme.typography.labelLarge,
+                                        fontWeight = FontWeight.Bold
+                                    )
+                                    Spacer(modifier = Modifier.width(8.dp))
+                                    Icon(
+                                        painter = iconPainter(if (isTabExpanded) IconKey.EXPAND else IconKey.COLLAPSE),
+                                        contentDescription = labelText(
+                                            if (isTabExpanded) LabelKey.MEDIA_COLLAPSE else LabelKey.MEDIA_EXPAND
+                                        ),
+                                        tint = scheme.primary,
+                                        modifier = Modifier.size(20.dp)
+                                    )
+                                }
                             }
                         }
                     }
@@ -423,15 +543,16 @@ fun App(
                     modifier = Modifier
                         .fillMaxSize()
                         .padding(innerPadding)
+                        // So the search bar's imePadding does not add the navigation bar twice.
+                        .consumeWindowInsets(innerPadding)
                         .background(scheme.background)
                 ) {
                     val hasPlayer = !isInfoOpen && (route.hasPlayer || currentMedia != null)
-                    // Wide windows put the player and the browsing pane side by side, so nothing is ever
-                    // lifted over the player there.
-                    val isTwoPane = hasPlayer && windowClass.hasTwoPanes
                     val availableTabHeight = tabContentHeight(maxWidth, maxHeight, hasPlayer)
-                    val isConstrained = !isTwoPane && isTabConstrained(availableTabHeight, hasPlayer)
+                    val isConstrained = isTabConstrained(availableTabHeight, hasPlayer)
 
+                    // Synced for the navigation bar, which is outside this measure; drawing below
+                    // reads isConstrained directly.
                     SideEffect {
                         if (canExpandTabs != isConstrained) {
                             canExpandTabs = isConstrained
@@ -442,17 +563,28 @@ fun App(
                     }
 
                     val actualPlayerHeight = playerHeight(maxWidth, hasPlayer, maxHeight)
+                    // Read from this frame's measure, not the synced flags, so crossing the
+                    // threshold never draws one frame with the previous state.
+                    val isOverPlayer = isSettingsOpen || isTabOverPlayer(
+                        hasPlayer = hasPlayer,
+                        isExpanded = isTabExpanded,
+                        isConstrained = isConstrained,
+                        isSearching = isSearching
+                    )
 
-                    val topPadding by animateDpAsState(
+                    // The expressive spring overshoots its target, which dips below zero when the overlay
+                    // settles flush with the top, and padding rejects negative values.
+                    val animatedTopPadding by animateDpAsState(
                         targetValue = tabTopPadding(
                             playerHeight = actualPlayerHeight,
-                            isExpanded = hasPlayer && isTabExpanded,
+                            isExpanded = isOverPlayer,
                             isConstrained = isConstrained,
                             collapsedPadding = maxHeight
                         ),
                         animationSpec = MotionSpring.spatial(isReducedMotion()),
                         label = "TabTopPadding"
                     )
+                    val topPadding = animatedTopPadding.coerceAtLeast(0.dp)
 
                     val playAndCollapse: (ModelData.Media) -> Unit = { media ->
                         isTabExpanded = false
@@ -479,31 +611,14 @@ fun App(
                         }
                     }
 
-                    val player: @Composable (Modifier) -> Unit = { playerModifier ->
-                        ContainerPlayer(
-                            mediaItem = currentMedia,
-                            player = player,
-                            isPreparingVideo = isPreparingVideo,
-                            isVideoPlaying = isVideoPlaying,
-                            onVideoPlayToggle = { play ->
-                                if (play) {
-                                    isTabExpanded = false
-                                }
-                                onVideoPlayToggle(play)
-                            },
-                            isPreparingSong = isPreparingSong,
-                            isSongPlaying = isSongPlaying,
-                            onSongStateChange = onSongStateChange,
-                            onSongError = onSongError,
-                            onSongEnding = onSongEnding,
-                            onSongAdDetected = onSongAdDetected,
-                            fsNotification = fsNotification,
-                            modifier = playerModifier
-                        )
-                    }
-
                     val screens: @Composable () -> Unit = {
-                        if (isInfoOpen) {
+                        if (isSettingsOpen) {
+                            ScreenPreferences(
+                                onShareWebsite = { showShareDialog = true },
+                                onOpenLink = onOpenLink,
+                                modifier = Modifier.fillMaxSize()
+                            )
+                        } else if (isInfoOpen) {
                             ScreenSite(
                                 onOpenLink = onOpenLink,
                                 isConstrained = false,
@@ -519,7 +634,11 @@ fun App(
                                     isPreparingVideo = isPreparingVideo,
                                     onPlayMedia = playAndCollapse,
                                     onOpenLink = onOpenLink,
-                                    modifier = Modifier.fillMaxSize()
+                                    onSearchFocusChange = { isSearching = it },
+                                    modifier = Modifier.fillMaxSize(),
+                                    isAudioOnly = isAudioOnly,
+                                    onAudioOnlyChange = { isAudioOnly = it },
+                                    showAudioOnly = !hasSettings
                                 )
 
                                 RouteKey.PLAYLISTS -> ScreenTracks(
@@ -543,60 +662,57 @@ fun App(
                         }
                     }
 
-                    if (isTwoPane) {
-                        Row(modifier = Modifier.fillMaxSize()) {
+                    // 16:9 Video/Audio Player container. It stays mounted while browsing a page-only
+                    // destination so that navigating away does not tear down playback.
+                    if (hasPlayer) {
+                        CompositionLocalProvider(
+                            LocalPlayerOverlayTop provides if (isConstrained || isOverPlayer) topPadding else null
+                        ) {
                             Box(
                                 modifier = Modifier
-                                    .weight(PLAYER_PANE_WEIGHT)
-                                    .fillMaxHeight()
-                                    .background(Color.Black),
+                                    .fillMaxWidth()
+                                    .height(actualPlayerHeight)
+                                    .background(scheme.background),
                                 contentAlignment = Alignment.Center
                             ) {
-                                player(Modifier.fillMaxWidth().aspectRatio(16f / 9f))
-                            }
-                            Box(
-                                modifier = Modifier
-                                    .weight(1f)
-                                    .fillMaxHeight()
-                                    .background(scheme.background)
-                            ) {
-                                screens()
+                                playerContent(Modifier.fillMaxHeight().aspectRatio(16f / 9f))
                             }
                         }
-                    } else {
-                        // 16:9 Video/Audio Player container. It stays mounted while browsing a page-only
-                        // destination so that navigating away does not tear down playback.
-                        if (hasPlayer) {
-                            CompositionLocalProvider(
-                                LocalPlayerOverlayTop provides if (canExpandTabs) topPadding else null
-                            ) {
-                                Box(
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .height(actualPlayerHeight)
-                                        .background(Color.Black),
-                                    contentAlignment = Alignment.Center
-                                ) {
-                                    player(Modifier.fillMaxHeight().aspectRatio(16f / 9f))
-                                }
-                            }
-                        }
+                    }
 
-                        // Drawn over the player, opaque, and inset from the top by everything the player
-                        // takes until a tab click asks for the whole box. The player underneath is
-                        // untouched either way: same constraints, same composition, no remount.
-                        Box(
-                            modifier = Modifier
-                                .fillMaxSize()
-                                .padding(top = topPadding)
-                                .background(scheme.background)
-                        ) {
-                            screens()
-                        }
+                    // Drawn over the player, opaque, and inset from the top by everything the player
+                    // takes until a tab click asks for the whole box. The player underneath is
+                    // untouched either way: same constraints, same composition, no remount.
+                    Box(
+                        modifier = Modifier
+                            .fillMaxSize()
+                            .padding(top = topPadding)
+                            .background(scheme.background)
+                    ) {
+                        screens()
                     }
                 }
             }
         }
+    }
+}
+
+@Preview
+@Composable
+private fun AppPreview() {
+    TregzTheme {
+        App(
+            currentMedia = null,
+            player = remember { PlayerMedia() },
+            isPreparingVideo = false,
+            isVideoPlaying = false,
+            onVideoPlayToggle = {},
+            fsNotification = null,
+            hasAcceptedTerms = true,
+            onAcceptTerms = {},
+            onPlayMedia = {},
+            routes = RouteKey.entries
+        )
     }
 }
 

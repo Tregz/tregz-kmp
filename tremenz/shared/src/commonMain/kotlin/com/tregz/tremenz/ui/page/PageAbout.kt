@@ -11,15 +11,18 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.tregz.polyglot.di.language
 import com.tregz.tremenz.ui.component.Title
 import com.tregz.tremenz.ui.label.LabelKey
 import com.tregz.tremenz.ui.label.labelText
+import com.tregz.tremenz.ui.theme.TregzTheme
 
 /** The crawlable twin of this page. It carries the same copy as plain HTML for search and AI bots. */
 const val ABOUT_URL = "https://tremenz.com/about.html"
@@ -90,5 +93,15 @@ fun PageAbout(
             Text(text = labelText(LabelKey.ABOUT_MORE), color = scheme.primary)
         }
         Spacer(modifier = Modifier.height(16.dp))
+    }
+}
+
+@Preview
+@Composable
+private fun PageAboutPreview() {
+    TregzTheme {
+        Surface {
+            PageAbout(onOpenLink = {})
+        }
     }
 }

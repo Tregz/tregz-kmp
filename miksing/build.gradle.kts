@@ -8,12 +8,16 @@ kotlin {
     jvmToolchain(17)
     android {
         namespace = "com.miksing.app"
-        compileSdk = libs.versions.android.compileSdk.get().toInt()
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 1
+            }
+        }
 
         defaultConfig {
             applicationId = "com.miksing.app"
-            minSdk = libs.versions.android.minSdk.get().toInt()
-            targetSdk = libs.versions.android.compileSdk.get().toInt()
+            minSdk = 26
+            targetSdk = 37
             versionCode = 1
             versionName = "1.0"
 

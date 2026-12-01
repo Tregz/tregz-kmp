@@ -5,43 +5,53 @@ import com.tregz.quiz.compose.io.cloud.CloudInterpret
 import com.tregz.quiz.compose.di.language
 import com.tregz.quiz.compose.ai.Strings
 import dev.gitlive.firebase.Firebase
-import dev.gitlive.firebase.auth.auth
 import dev.gitlive.firebase.firestore.firestore
+import kotlinx.coroutines.CancellationException
 
-class Localize : CloudInterpret {
-    private val file = Localize::class.simpleName
+class CloudLocalize : CloudInterpret {
+    private val file = CloudLocalize::class.simpleName
 
     override suspend fun retrieve() : Strings? {
-        if (Firebase.auth.currentUser == null) Firebase.auth.signInAnonymously()
-        val collection = Firebase.firestore.collection("strings")
-        val document = collection.document(language.code)
-        val snapshot = document.get()
-
-        if (!snapshot.exists) return null
-        val version = snapshot.get<Int?>("version")
-        if (version != Strings.VERSION_INT) {
-            logging.debug(file, ::retrieve.name, "Delete outdated strings")
-            document.delete()
-            return null
-        }
-
-        var data: Strings? = null
         try {
-            data = snapshot.data<Strings>()
+            ensureSignedIn(file)
+            val collection = Firebase.firestore.collection("strings")
+            val document = collection.document(language.code)
+            val snapshot = document.get()
+
+            if (!snapshot.exists) return null
+            val version = runCatching { snapshot.get<Int?>("version") }.getOrNull()
+            if (version != Strings.VERSION_INT) {
+                // The document is shared by every app version: never delete it from the client,
+                // otherwise two versions would keep erasing each other's cache.
+                logging.debug(file, ::retrieve.name, "Skip strings of version $version")
+                return null
+            }
+            return snapshot.data<Strings>()
+        } catch (ex: CancellationException) {
+            throw ex
         } catch (ex: Exception) {
             logging.debug(file, ::retrieve.name, ex.message)
+            return null
         }
-        return data
     }
 
     override suspend fun upload(data: Strings) {
-        if (Firebase.auth.currentUser == null) Firebase.auth.signInAnonymously()
-        val collection = Firebase.firestore.collection("strings")
-        val ref = collection.document(language.code)
-        val document = ref.get()
-        if (!document.exists)
-            ref.set(data)
-        else
-            ref.update(data)
+        try {
+            ensureSignedIn(file)
+            val collection = Firebase.firestore.collection("strings")
+            val ref = collection.document(language.code)
+            // A newer app version already published its strings: do not overwrite them with older ones.
+            val stored = runCatching { ref.get().get<Int?>("version") }.getOrNull()
+            if (stored != null && stored > Strings.VERSION_INT) {
+                logging.debug(file, ::upload.name, "Keep strings of newer version $stored")
+                return
+            }
+            // A single merged write replaces the former check-then-write race.
+            ref.set(data, merge = true)
+        } catch (ex: CancellationException) {
+            throw ex
+        } catch (ex: Exception) {
+            logging.debug(file, ::upload.name, ex.message)
+        }
     }
 }
