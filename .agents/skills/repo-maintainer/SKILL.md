@@ -43,9 +43,12 @@ For Gradle-based codebases (Kotlin Multiplatform / Android / Java):
 
 ### In Multi-module / KMP Projects:
 - Target specific modules when testing isolated components to conserve resources:
-  - `./gradlew :tremenz:test`
-  - `./gradlew :shared:jvmTest` (or desktop/web targets)
-- Note project rules (e.g. `com.tregz.tremenz` is migrated inside `/tremenz/`).
+  - `./gradlew :tremenz:shared:testAndroidHostTest`
+  - `./gradlew :tremenz:android:assembleDebug`
+  - `./gradlew :polyglot:testAndroidHostTest`
+  - `./gradlew :quiz:shared:testAndroidHostTest`
+- Note project rules (e.g. `com.tregz.tremenz` is migrated inside `/tremenz/`, never the legacy standalone `tremenz` repo).
+- For Android / Play Store / Firebase Hosting release checklists (`compileSdk 37.1`, R8 `optimization`, `MediaTransferReceiver`, HTML privacy policy, and Cloudflare `?v=` cache-busting), see `.agents/skills/android-play-and-web-release/SKILL.md`.
 
 ---
 

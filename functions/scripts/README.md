@@ -23,6 +23,8 @@ functions/scripts/
 ├── export-static-html.js      # Zero-cold-start static HTML pre-renderer (SSG) & XML sitemap builder
 ├── build-cdn-assets.js        # High-performance CDN metadata packaging
 ├── upload-bulk.js             # Firestore production sync and batch update utility
+├── build-authentic-catalog.js # App allow-list of authentic quizzes (placeholders stay hidden)
+├── check-firestore-names.js   # Read-only: catalog names without an exact Firestore match
 └── test-seo-invariants.js     # Automated validation suite for SEO, JSON-LD, and crawler compliance
 ```
 
@@ -64,11 +66,13 @@ To achieve zero-cold-start delivery and maximum search engine indexation, quizze
 node functions/scripts/export-static-html.js
 ```
 
+Pages are written to `quiz/shared/src/jsMain/resources/`, which the web build merges with the hand-written pages in `shared/src/webMain/resources/`. A quiz that already has a hand-written page there (for example `quiz/the-beatles.html`) is skipped, so the two never collide.
+
 ### Technical SEO & Crawlability Requirements
 - **Schema.org Structured Data**: Pre-rendered pages inject inline JSON-LD (`@type: "Quiz"`, `WebApplication`, `WebSite`) with safe unicode escaping (`\u003c`, `\u003e`, `\u0026`).
 - **Multilingual Alternates**: Bidirectional `hreflang` tags link English (`https://tregz.com/quiz/<slug>.html`) and French (`https://tregz.com/fr/quiz/<slug>.html`) counterparts, with `x-default` targeting English.
 - **Localized Names**: French pages (title, meta, JSON-LD, breadcrumb, heading, category hubs) use the seed's `nameFr`, falling back to `catalog-detailed.json`'s `nameFr`. "Play" links keep the English `name`, which the app uses to look the quiz up.
-- **AI Crawler Directives**: `robots.txt` explicitly authorizes modern AI ingestion agents (`PerplexityBot`, `GPTBot`, `ClaudeBot`, `Google-Extended`).
+- **AI Crawler Directives**: `robots.txt` (hand-written, in `shared/src/webMain/resources/`) explicitly authorizes modern AI ingestion agents (`PerplexityBot`, `GPTBot`, `ClaudeBot`, `Google-Extended`).
 - **Internal Link Graphs**: Category hubs and index pages provide pre-rendered anchor links (`<a href="...">`) to eliminate orphan leaf page crawl traps.
 
 ---
