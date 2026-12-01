@@ -44,7 +44,7 @@ class MainActivity : ComponentActivity() {
                         backStack = backStack,
                         modifier = Modifier.padding(innerPadding),
                         onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) },
-                        sceneStrategy = listDetailStrategy
+                        sceneStrategies = listOf(listDetailStrategy)
                     ) { key ->
                         when (key) {
                             is Dest.ChallengeList -> NavEntry(
@@ -117,7 +117,7 @@ private fun AppPreview() {
         // Mocking the behavior for preview
         NavDisplay(
             backStack = backStack,
-            sceneStrategy = listDetailStrategy
+            sceneStrategies = listOf(listDetailStrategy)
         ) { key ->
             when (key) {
                 is Dest.ChallengeList -> NavEntry(
