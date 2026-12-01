@@ -22,6 +22,8 @@ kotlin {
 
     js {
         browser()
+        // Compose bundles js tests with webpack only for an executable, which loads Skiko (CMP-4906).
+        binaries.executable()
     }
 
     listOf(
